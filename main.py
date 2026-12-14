@@ -21,7 +21,7 @@ from images import get_best_image
 
 from formatter import format_telegram_post
 
-from filters import is_blocked_url
+from filters import is_blocked_url, is_blocked_news
 
 
 # ============================================================
@@ -266,6 +266,18 @@ def process_news(news):
 
         return False
 
+
+    # --------------------------------------------------------
+    # فیلتر موضوعی خبرهای خاص 101GreatGoals
+    # --------------------------------------------------------
+
+    if is_blocked_news(news):
+
+        log(
+            f"⛔ خبر موضوعی فیلتر شد: {title}"
+        )
+
+        return False
 
     # --------------------------------------------------------
     # بررسی URLهای غیرقابل انتشار
