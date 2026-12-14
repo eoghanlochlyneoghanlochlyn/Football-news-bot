@@ -49,6 +49,14 @@ TRUSTED_RSS_SOURCES = {
 }
 
 
+def is_thehardtackle_article(article_url):
+    try:
+        host = (urlsplit(article_url).hostname or "").lower()
+        return host in {"thehardtackle.com", "www.thehardtackle.com"}
+    except Exception:
+        return False
+
+
 def _normalise_wordpress_image_url(url):
     """Remove WordPress size suffixes so the original image can be tried."""
     if not url:
