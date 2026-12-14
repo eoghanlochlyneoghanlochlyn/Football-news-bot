@@ -44,6 +44,11 @@ from image.image_page import (
     get_article_image_candidates,
 )
 
+from image.image_thehardtackle import (
+    get_thehardtackle_image,
+    is_thehardtackle_article,
+)
+
 from image.image_frenchfootballweekly import (
     get_french_football_weekly_image,
     is_french_football_weekly,
@@ -588,6 +593,19 @@ def get_best_image(
     """
 
     article_image = ""
+
+    # --------------------------------------------------------
+    # The Hard Tackle
+    #
+    # برای این رسانه فقط تصویر اختصاصی و تأییدشده پذیرفته می‌شود.
+    # اگر تصویر معتبر پیدا نشود، خبر بدون تصویر منتشر خواهد شد.
+    # --------------------------------------------------------
+
+    if is_thehardtackle_article(article_url):
+        return get_thehardtackle_image(
+            entry,
+            article_url
+        )
 
     # --------------------------------------------------------
     # French Football Weekly
