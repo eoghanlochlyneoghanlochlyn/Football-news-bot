@@ -64,7 +64,7 @@ def _normalise_wordpress_image_url(url):
 
     url = url.strip()
     return re.sub(
-        r"-\\d{2,4}x\\d{2,4}(?=\\.(?:jpe?g|png|webp)$)",
+        r"-\d{2,4}x\d{2,4}(?=\.(?:jpe?g|png|webp)(?:$|\\?))",
         "",
         url,
         flags=re.IGNORECASE,
