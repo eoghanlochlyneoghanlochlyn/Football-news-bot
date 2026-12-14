@@ -1,3 +1,5 @@
+import html
+import json
 import re
 from urllib.parse import urlsplit
 
@@ -13,6 +15,7 @@ from image.image_page import (
     fetch_article_page,
     get_article_image_candidates,
 )
+from utils import make_absolute_url
 from image.image_rss import get_rss_image_candidates
 from image.image_dimensions import get_real_image_dimensions
 
@@ -40,7 +43,7 @@ TRUSTED_PAGE_SOURCES = {
     "og:image": 500,
     "og:image:url": 480,
     "twitter:image": 420,
-    "jsonld": 400,
+    "article_jsonld": 460,
 }
 
 TRUSTED_RSS_SOURCES = {
@@ -96,6 +99,74 @@ def _is_editorial_image_url(url):
 
     return True
 
+
+
+def _extract_article_jsonld_images(page, article_url):
+    """Read image fields only from Article/NewsArticle JSON-LD objects."""
+    found = []
+    blocks = re.findall(
+        r'<script[^>]+type=["\\']application/ld\\+json["\\'][^>]*>(.*?)</script>',
+        page,
+        re.IGNORECASE | re.DOTALL,
+    )
+
+    accepted_types = {
+        "article",
+        "newsarticle",
+        "blogposting",
+        "reportagenewsarticle",
+    }
+
+    def add_image_value(value):
+        if isinstance(value, str):
+            image_url = value
+        elif isinstance(value, dict):
+            image_url = value.get("url") or value.get("contentUrl") or ""
+        else:
+            return
+
+        image_url = make_absolute_url(image_url, article_url)
+        if image_url:
+            found.append({
+                "url": image_url,
+                "score": TRUSTED_PAGE_SOURCES["article_jsonld"],
+                "source": "article_jsonld",
+            })
+
+    for block in blocks:
+        try:
+            data = json.loads(html.unescape(block.strip()))
+        except Exception:
+            continue
+
+        objects = data if isinstance(data, list) else [data]
+        expanded = []
+
+        for obj in objects:
+            if not isinstance(obj, dict):
+                continue
+            expanded.append(obj)
+            graph = obj.get("@graph")
+            if isinstance(graph, list):
+                expanded.extend(item for item in graph if isinstance(item, dict))
+
+        for obj in expanded:
+            if not isinstance(obj, dict):
+                continue
+
+            raw_type = obj.get("@type", "")
+            types = raw_type if isinstance(raw_type, list) else [raw_type]
+            if not any(str(item).lower() in accepted_types for item in types):
+                continue
+
+            image = obj.get("image")
+            if isinstance(image, list):
+                for item in image:
+                    add_image_value(item)
+            elif image:
+                add_image_value(image)
+
+    return found
 
 def _image_is_reachable_and_large_enough(url):
     """Check that the candidate is an actual image and meets poster dimensions."""
@@ -154,7 +225,7 @@ def get_thehardtackle_image(entry, article_url):
     if page:
         for item in get_article_image_candidates(page, article_url):
             source = item.get("source", "")
-            if source not in TRUSTED_PAGE_SOURCES:
+            if source not in {"og:image", "og:image:url", "twitter:image"}:
                 continue
 
             url = _normalise_wordpress_image_url(item.get("url", ""))
@@ -165,6 +236,15 @@ def get_thehardtackle_image(entry, article_url):
                 "url": url,
                 "score": TRUSTED_PAGE_SOURCES[source],
                 "source": source,
+            })
+
+        for item in _extract_article_jsonld_images(page, article_url):
+            url = _normalise_wordpress_image_url(item.get("url", ""))
+            if not _is_editorial_image_url(url):
+                continue
+            candidates.append({
+                **item,
+                "url": url,
             })
 
     # RSS media_content/enclosure is article-scoped and safer than arbitrary
