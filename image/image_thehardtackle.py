@@ -105,7 +105,7 @@ def _extract_article_jsonld_images(page, article_url):
     """Read image fields only from Article/NewsArticle JSON-LD objects."""
     found = []
     blocks = re.findall(
-        r'<script[^>]+type=["\\']application/ld\\+json["\\'][^>]*>(.*?)</script>',
+        r"""<script[^>]+type=["']application/ld\+json["'][^>]*>(.*?)</script>""",
         page,
         re.IGNORECASE | re.DOTALL,
     )
