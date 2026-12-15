@@ -2,15 +2,15 @@ import re
 from urllib.parse import urlsplit
 
 BLOCKED_URL_PATTERNS = [
-    r"^https?://(?:www\\.)?101greatgoals\\.com/match-previews/",
-    r"^https?://(?:www\\.)?101greatgoals\\.com/live/",
-    r"^https?://(?:www\\.)?101greatgoals\\.com/.*/line-ups-confirmed(?:/|$)",
-    r"^https?://(?:www\\.)?101greatgoals\\.com/.*/where-to-watch(?:/|$)",
-    r"^https?://(?:www\\.)?101greatgoals\\.com/.*/prediction(?:/|$)",
-    r"^https?://(?:www\\.)?football-italia\\.net/serie-a-week-\\d+-liveblog-",
-    r"^https?://(?:www\\.)?fourfourtwo\\.com/products-kit(?:/|$)",
-    r"^https?://(?:www\\.)?fourfourtwo\\.com/.*/watch-.*",
-    r"^https?://(?:www\\.)?bulinews\\.com/confirmed-lineups-.*",
+    r"^https?://(?:www\.)?101greatgoals\.com/match-previews/",
+    r"^https?://(?:www\.)?101greatgoals\.com/live/",
+    r"^https?://(?:www\.)?101greatgoals\.com/.*/line-ups-confirmed(?:/|$)",
+    r"^https?://(?:www\.)?101greatgoals\.com/.*/where-to-watch(?:/|$)",
+    r"^https?://(?:www\.)?101greatgoals\.com/.*/prediction(?:/|$)",
+    r"^https?://(?:www\.)?football-italia\.net/serie-a-week-\d+-liveblog-",
+    r"^https?://(?:www\.)?fourfourtwo\.com/products-kit(?:/|$)",
+    r"^https?://(?:www\.)?fourfourtwo\.com/.*/watch-.*",
+    r"^https?://(?:www\.)?bulinews\.com/confirmed-lineups-.*",
 ]
 
 
