@@ -54,6 +54,10 @@ from image.image_frenchfootballweekly import (
     is_french_football_weekly,
 )
 
+from image.image_caughtoffside import (
+    get_caughtoffside_image,
+)
+
 # ============================================================
 # تنظیمات داخلی
 # ============================================================
@@ -593,6 +597,23 @@ def get_best_image(
     """
 
     article_image = ""
+
+    # --------------------------------------------------------
+    # CaughtOffside
+    #
+    # تصاویر بدنه و مطالب مرتبط ممکن است تصویر بازیکنان دیگری
+    # مانند هالند را وارد فهرست کنند. فقط تصویر metadata همان
+    # مقاله (OG/Twitter یا JSON-LD منطبق با URL خبر) پذیرفته می‌شود.
+    # در صورت نبود تصویر معتبر، خبر بدون عکس منتشر می‌شود.
+    # --------------------------------------------------------
+
+    try:
+        hostname = (urlsplit(article_url).hostname or "").lower()
+    except Exception:
+        hostname = ""
+
+    if hostname in {"caughtoffside.com", "www.caughtoffside.com"}:
+        return get_caughtoffside_image(article_url)
 
     # --------------------------------------------------------
     # The Hard Tackle
