@@ -613,7 +613,7 @@ def get_best_image(
         hostname = ""
 
     if hostname in {"caughtoffside.com", "www.caughtoffside.com"}:
-        return get_caughtoffside_image(article_url)
+        return get_caughtoffside_image(article_url, entry)
 
     # --------------------------------------------------------
     # The Hard Tackle
