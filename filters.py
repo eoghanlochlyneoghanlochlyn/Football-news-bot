@@ -29,6 +29,44 @@ def is_blocked_news(news):
     except Exception:
         return False
 
+    # CBS Sports: راهنماهای تماشای مسابقات و پخش زنده
+    # فقط مقاله‌های فوتبال با موضوع راهنمای تماشا مسدود می‌شوند.
+    if hostname in {"cbssports.com", "www.cbssports.com"}:
+        entry = news.get("entry") or {}
+        parts = [
+            news.get("title", ""),
+            news.get("summary", ""),
+            news.get("description", ""),
+        ]
+        for field in ("title", "summary", "description"):
+            try:
+                parts.append(entry.get(field, ""))
+            except Exception:
+                pass
+
+        text = " ".join(str(part or "") for part in parts).lower()
+        is_soccer_article = path.startswith("/soccer/")
+        is_watch_guide = (
+            "where-to-watch" in path
+            or (
+                any(term in text for term in (
+                    "where to watch", "live stream", "kickoff time",
+                    "how to watch",
+                ))
+                and any(term in text for term in (
+                    "games", "matches", "schedule", "carabao cup",
+                    "league cup", "fa cup", "champions league",
+                    "premier league",
+                ))
+            )
+        )
+
+        if is_soccer_article and is_watch_guide:
+            print(f"⛔ Blocked CBS Sports soccer viewing guide: {url}")
+            return True
+
+        return False
+
     if hostname not in {"101greatgoals.com", "www.101greatgoals.com"}:
         return False
 
