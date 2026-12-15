@@ -7,6 +7,7 @@ from config import MIN_IMAGE_HEIGHT, MIN_IMAGE_WIDTH
 from image.image_dimensions import get_real_image_dimensions
 from image.image_filters import looks_like_site_asset_url, looks_like_thumbnail_url
 from image.image_page import fetch_article_page
+from image.image_rss import get_best_rss_image
 
 
 def _normalize_article_url(url):
@@ -149,7 +150,7 @@ def extract_caughtoffside_candidates(content, article_url):
     return unique
 
 
-def get_caughtoffside_image(article_url):
+def get_caughtoffside_image(article_url, entry=None):
     if not article_url:
         return ""
 
@@ -161,7 +162,7 @@ def get_caughtoffside_image(article_url):
     candidates = extract_caughtoffside_candidates(content, article_url)
     if not candidates:
         print("⚠️ CaughtOffside: تصویر اختصاصی مقاله در metadata پیدا نشد.")
-        return ""
+        return _get_caughtoffside_rss_fallback(entry)
 
     for candidate in candidates:
         image_url = candidate["url"]
@@ -184,5 +185,47 @@ def get_caughtoffside_image(article_url):
         print(image_url)
         return image_url
 
-    print("⚠️ CaughtOffside: هیچ تصویر اختصاصی با ابعاد معتبر پیدا نشد؛ خبر بدون عکس ارسال می‌شود.")
-    return ""
+    print("⚠️ CaughtOffside: تصویر معتبر از metadata پیدا نشد.")
+    return _get_caughtoffside_rss_fallback(entry)
+
+
+def _get_caughtoffside_rss_fallback(entry):
+    """
+    فقط در صورت شکست تصویر metadata مقاله، از تصویر همان آیتم RSS
+    استفاده می‌کند؛ تصاویر بدنه و مطالب مرتبط صفحه هرگز fallback نیستند.
+    """
+    if entry is None:
+        print("⚠️ CaughtOffside: آیتم RSS برای fallback در دسترس نیست.")
+        return ""
+
+    try:
+        result = get_best_rss_image(entry) or {}
+        image_url = (result.get("url") or "").strip()
+        if not image_url:
+            print("⚠️ CaughtOffside: تصویر در RSS این خبر هم پیدا نشد.")
+            return ""
+
+        if looks_like_site_asset_url(image_url) or looks_like_thumbnail_url(image_url):
+            print(f"⛔ CaughtOffside: تصویر RSS لوگو/thumbnail است: {image_url}")
+            return ""
+
+        width, height = get_real_image_dimensions(image_url)
+        if width > 0 and height > 0 and (
+            width < MIN_IMAGE_WIDTH or height < MIN_IMAGE_HEIGHT
+        ):
+            print(
+                "⛔ CaughtOffside: تصویر RSS کوچک است؛ "
+                f"{width}x{height}: {image_url}"
+            )
+            return ""
+
+        print(
+            "✓ CaughtOffside: تصویر از RSS همان خبر به‌عنوان fallback انتخاب شد "
+            f"({width}x{height})."
+        )
+        print(image_url)
+        return image_url
+
+    except Exception as error:
+        print(f"⚠️ CaughtOffside: خطا در fallback تصویر RSS: {error}")
+        return ""
