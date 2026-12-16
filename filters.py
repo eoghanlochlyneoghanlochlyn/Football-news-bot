@@ -2,18 +2,21 @@ import re
 from urllib.parse import urlsplit
 
 BLOCKED_URL_PATTERNS = [
-    r"^https?://(?:www\.)?101greatgoals\.com/match-previews/",
-    r"^https?://(?:www\.)?101greatgoals\.com/live/",
-    r"^https?://(?:www\.)?101greatgoals\.com/.*/line-ups-confirmed(?:/|$)",
-    r"^https?://(?:www\.)?101greatgoals\.com/.*/where-to-watch(?:/|$)",
-    r"^https?://(?:www\.)?101greatgoals\.com/.*/prediction(?:/|$)",
-    r"^https?://(?:www\.)?football-italia\.net/serie-a-week-\d+-liveblog-",
-    r"^https?://(?:www\.)?fourfourtwo\.com/products-kit(?:/|$)",
-    r"^https?://(?:www\.)?fourfourtwo\.com/.*/watch-.*",
-    r"^https?://(?:www\.)?bulinews\.com/confirmed-lineups-.*",
+    r"^https?://(?:www\\.)?101greatgoals\\.com/match-previews/",
+    r"^https?://(?:www\\.)?101greatgoals\\.com/live/",
+    r"^https?://(?:www\\.)?101greatgoals\\.com/.*/line-ups-confirmed(?:/|$)",
+    r"^https?://(?:www\\.)?101greatgoals\\.com/.*/where-to-watch(?:/|$)",
+    r"^https?://(?:www\\.)?101greatgoals\\.com/.*/prediction(?:/|$)",
+    r"^https?://(?:www\\.)?football-italia\\.net/serie-a-week-\\d+-liveblog-",
+    r"^https?://(?:www\\.)?fourfourtwo\\.com/products-kit(?:/|$)",
+    r"^https?://(?:www\\.)?fourfourtwo\\.com/.*/watch-.*",
+    r"^https?://(?:www\\.)?bulinews\\.com/confirmed-lineups-.*",
+    # Bulinews fantasy-football content (tips, scout squads, fantasy shows, etc.)
+    # appears under both legacy slugs and /news/<id>/fantasy-... URLs.
+    r"^https?://(?:www\\.)?bulinews\\.com/(?:news/\\d+/)?fantasy(?:[-/]|$)",
     # French Football Weekly has republished match line-ups after the fixture was played.
     # Its RSS publication date alone cannot distinguish these stale match posts.
-    r"^https?://(?:www\.)?frenchfootballweekly\.com/\d{4}/\d{2}/\d{2}/[^?#]*(?:official-line-ups|probable-compositions|line-ups|lineup|compositions)(?:/|$)",
+    r"^https?://(?:www\\.)?frenchfootballweekly\\.com/\\d{4}/\\d{2}/\\d{2}/[^?#]*(?:official-line-ups|probable-compositions|line-ups|lineup|compositions)(?:/|$)",
 ]
 
 
