@@ -11,6 +11,9 @@ BLOCKED_URL_PATTERNS = [
     r"^https?://(?:www\.)?fourfourtwo\.com/products-kit(?:/|$)",
     r"^https?://(?:www\.)?fourfourtwo\.com/.*/watch-.*",
     r"^https?://(?:www\.)?bulinews\.com/confirmed-lineups-.*",
+    # French Football Weekly has republished match line-ups after the fixture was played.
+    # Its RSS publication date alone cannot distinguish these stale match posts.
+    r"^https?://(?:www\.)?frenchfootballweekly\.com/\d{4}/\d{2}/\d{2}/[^?#]*(?:official-line-ups|probable-compositions|line-ups|lineup|compositions)(?:/|$)",
 ]
 
 
