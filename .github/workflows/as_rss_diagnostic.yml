@@ -1,0 +1,141 @@
+name: AS Club RSS Diagnostic
+
+on:
+  workflow_dispatch:
+
+permissions:
+  contents: read
+
+jobs:
+  check-as-club-feeds:
+    runs-on: ubuntu-latest
+    timeout-minutes: 5
+    steps:
+      - name: Check Real Madrid and Barcelona RSS feeds
+        shell: bash
+        run: |
+          python - <<'PY'
+          import email.utils
+          import sys
+          import urllib.request
+          import xml.etree.ElementTree as ET
+          from datetime import datetime, timezone, timedelta
+          from urllib.parse import urljoin
+
+          FEEDS = {
+              "Real Madrid": "https://feeds.as.com/mrss-s/list/as/site/as.com/tag/real_madrid_a/",
+              "Barcelona": "https://feeds.as.com/mrss-s/list/as/site/as.com/tag/fc_barcelona_a/",
+          }
+          now = datetime.now(timezone.utc)
+          cutoff = now - timedelta(hours=24)
+
+          def local_name(tag):
+              return tag.rsplit("}", 1)[-1].lower()
+
+          def child_text(node, names):
+              for child in list(node):
+                  if local_name(child.tag) in names:
+                      if child.text and child.text.strip():
+                          return child.text.strip()
+                      href = child.attrib.get("href")
+                      if href:
+                          return href.strip()
+              return ""
+
+          def parse_date(value):
+              if not value:
+                  return None
+              value = value.strip()
+              try:
+                  parsed = datetime.fromisoformat(value.replace("Z", "+00:00"))
+                  return parsed.replace(tzinfo=timezone.utc) if parsed.tzinfo is None else parsed.astimezone(timezone.utc)
+              except ValueError:
+                  try:
+                      parsed = email.utils.parsedate_to_datetime(value)
+                      return parsed.replace(tzinfo=timezone.utc) if parsed.tzinfo is None else parsed.astimezone(timezone.utc)
+                  except (TypeError, ValueError, OverflowError):
+                      return None
+
+          overall_failed = False
+          print(f"Checked at: {now.isoformat()}")
+          print("Window: previous 24 hours\n")
+
+          for club, url in FEEDS.items():
+              print("=" * 72)
+              print(f"{club}: {url}")
+              request = urllib.request.Request(
+                  url,
+                  headers={
+                      "User-Agent": "Mozilla/5.0 (compatible; Hooshball-RSS-Diagnostic/1.0)",
+                      "Accept": "application/rss+xml, application/atom+xml, application/xml, text/xml, */*",
+                  },
+              )
+              try:
+                  with urllib.request.urlopen(request, timeout=25) as response:
+                      status = response.status
+                      final_url = response.geturl()
+                      content_type = response.headers.get("Content-Type", "")
+                      body = response.read()
+                  print(f"HTTP status: {status}")
+                  print(f"Final URL: {final_url}")
+                  print(f"Content-Type: {content_type}")
+                  print(f"Downloaded bytes: {len(body)}")
+                  if status != 200 or not body:
+                      raise RuntimeError("HTTP response was not a usable non-empty 200 response")
+
+                  root = ET.fromstring(body)
+                  entries = [
+                      node for node in root.iter()
+                      if local_name(node.tag) in {"item", "entry"}
+                  ]
+                  if not entries:
+                      raise RuntimeError("Valid XML, but no RSS item / Atom entry elements were found")
+
+                  parsed_entries = []
+                  dated_entries = 0
+                  recent = []
+                  for entry in entries:
+                      title = child_text(entry, {"title"}) or "(no title)"
+                      link = child_text(entry, {"link"})
+                      if link and not link.startswith(("http://", "https://")):
+                          link = urljoin(final_url, link)
+                      date_value = child_text(entry, {"pubdate", "published", "updated", "date"})
+                      published = parse_date(date_value)
+                      if published:
+                          dated_entries += 1
+                      parsed_entries.append((title, link, published))
+                      if published and cutoff <= published <= now:
+                          recent.append((title, link, published))
+
+                  print(f"XML: VALID")
+                  print(f"Entries in feed: {len(entries)}")
+                  print(f"Entries with parseable publication date: {dated_entries}")
+                  if dated_entries:
+                      print(f"Published in last 24 hours: {len(recent)}")
+                  else:
+                      print("Published in last 24 hours: UNKNOWN (no parseable dates)")
+                      overall_failed = True
+
+                  print("Latest entries:")
+                  for title, link, published in sorted(
+                      parsed_entries,
+                      key=lambda row: row[2] or datetime.min.replace(tzinfo=timezone.utc),
+                      reverse=True,
+                  )[:8]:
+                      stamp = published.isoformat() if published else "date unavailable"
+                      print(f"- [{stamp}] {title}")
+                      if link:
+                          print(f"  {link}")
+
+                  if not dated_entries:
+                      overall_failed = True
+              except Exception as exc:
+                  overall_failed = True
+                  print(f"CHECK FAILED: {type(exc).__name__}: {exc}")
+
+          print("\n" + "=" * 72)
+          if overall_failed:
+              print("RESULT: One or more feeds could not be fully validated.")
+              sys.exit(1)
+          print("RESULT: Both feeds returned valid XML and publication dates were counted.")
+          PY
