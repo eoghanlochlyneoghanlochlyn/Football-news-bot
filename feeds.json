@@ -74,5 +74,13 @@
   {
     "name": "BBC Sport - Europa League",
     "url": "https://feeds.bbci.co.uk/sport/football/europa-league/rss.xml"
+  },
+  {
+    "name": "AS - Real Madrid",
+    "url": "https://feeds.as.com/mrss-s/list/as/site/as.com/tag/real_madrid_a/"
+  },
+  {
+    "name": "AS - Barcelona",
+    "url": "https://feeds.as.com/mrss-s/list/as/site/as.com/tag/fc_barcelona_a/"
   }
 ]
