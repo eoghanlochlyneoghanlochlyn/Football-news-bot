@@ -9,6 +9,8 @@ BLOCKED_URL_PATTERNS = [
     r"^https?://(?:www\.)?101greatgoals\.com/.*/prediction(?:/|$)",
     r"^https?://(?:www\.)?football-italia\.net/serie-a-week-\d+-liveblog-",
     r"^https?://(?:www\.)?fourfourtwo\.com/products-kit(?:/|$)",
+    # FourFourTwo quiz articles are non-news content and should not be published.
+    r"^https?://(?:www\.)?fourfourtwo\.com/quiz(?:/|$)",
     r"^https?://(?:www\.)?fourfourtwo\.com/.*/watch-.*",
     r"^https?://(?:www\.)?bulinews\.com/confirmed-lineups-.*",
     # Bulinews fantasy-football content (tips, scout squads, fantasy shows, etc.)
