@@ -1,6 +1,6 @@
 import unittest
 
-from filters import is_blocked_news
+from filters import is_blocked_news, is_blocked_url
 
 
 class TestBBCQuizHeadlineFilter(unittest.TestCase):
@@ -47,6 +47,23 @@ class TestCBSSportsViewingGuideFilter(unittest.TestCase):
             "title": "Where to watch football games",
         }
         self.assertFalse(is_blocked_news(news))
+
+
+class TestFourFourTwoQuizUrlFilter(unittest.TestCase):
+    def test_blocks_fourfourtwo_quiz_article(self):
+        self.assertTrue(is_blocked_url(
+            "https://www.fourfourtwo.com/quiz/friday-football-quiz-181226"
+        ))
+
+    def test_does_not_block_regular_fourfourtwo_article(self):
+        self.assertFalse(is_blocked_url(
+            "https://www.fourfourtwo.com/features/premier-league-news"
+        ))
+
+    def test_does_not_block_quiz_path_on_other_sites(self):
+        self.assertFalse(is_blocked_url(
+            "https://example.com/quiz/friday-football-quiz"
+        ))
 
 
 if __name__ == "__main__":
