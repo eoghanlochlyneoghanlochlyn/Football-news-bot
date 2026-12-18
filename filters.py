@@ -36,6 +36,13 @@ def is_blocked_news(news):
     except Exception:
         return False
 
+    # BBC Sport: آزمون‌ها و مسابقه‌های دانستنی (Quiz / Quizzes) خبر محسوب نمی‌شوند.
+    if hostname in {"bbc.co.uk", "www.bbc.co.uk", "bbc.com", "www.bbc.com"}:
+        title = str(news.get("title", "") or "")
+        if re.search(r"\b(?:quiz|quizzes|quizz(?:ed|ing))\b", title, flags=re.IGNORECASE):
+            print(f"⛔ Blocked BBC quiz headline: {title}")
+            return True
+
     # CBS Sports: راهنماهای تماشای مسابقات و پخش زنده
     # فقط مقاله‌های فوتبال با موضوع راهنمای تماشا مسدود می‌شوند.
     if hostname in {"cbssports.com", "www.cbssports.com"}:
