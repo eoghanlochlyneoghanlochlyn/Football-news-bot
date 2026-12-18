@@ -3,6 +3,28 @@ import unittest
 from filters import is_blocked_news
 
 
+class TestBBCQuizHeadlineFilter(unittest.TestCase):
+    def test_blocks_quiz_and_quizzes_headlines(self):
+        for title in ("Quiz: Name every Premier League winner", "Quizzes: Test your football knowledge"):
+            with self.subTest(title=title):
+                self.assertTrue(is_blocked_news({
+                    "link": "https://www.bbc.co.uk/sport/football/articles/example",
+                    "title": title,
+                }))
+
+    def test_does_not_block_bbc_headline_without_quiz_term(self):
+        self.assertFalse(is_blocked_news({
+            "link": "https://www.bbc.co.uk/sport/football/articles/example",
+            "title": "Premier League: Latest team news",
+        }))
+
+    def test_does_not_block_quiz_word_from_other_sources(self):
+        self.assertFalse(is_blocked_news({
+            "link": "https://example.com/football/quiz/",
+            "title": "Football quiz",
+        }))
+
+
 class TestCBSSportsViewingGuideFilter(unittest.TestCase):
     def test_blocks_carabao_cup_where_to_watch_article(self):
         news = {
