@@ -3,7 +3,7 @@ from urllib.parse import urlsplit
 
 BLOCKED_URL_PATTERNS = [
     # AS.com: مطالب رأی‌گیری Biwenger / Superpica درباره بهترین بازیکن هر مسابقه.
-    r"^https?://(?:www\\.)?as\\.com/futbol/primera/[^?#]*(?:superpica|biwenger)[^?#]*(?:[/?#]|$)",
+    r"^https?://(?:www\.)?as\.com/futbol/primera/[^?#]*(?:superpica|biwenger)[^?#]*(?:[/?#]|$)",
     # AS.com: صفحه جدول رده‌بندی لالیگا، نه خبر قابل انتشار.
     r"^https?://(?:www\\.)?as\\.com/resultados/futbol/primera/clasificacion(?:/|$)",
     r"^https?://(?:www\.)?101greatgoals\.com/match-previews/",
