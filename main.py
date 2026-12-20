@@ -23,6 +23,8 @@ from formatter import format_telegram_post
 
 from filters import is_blocked_url, is_blocked_news
 
+from editorial import select_important_news
+
 
 # ============================================================
 # لاگ
@@ -670,6 +672,42 @@ def run_cycle():
     log(
         f"✓ تعداد خبرهای دریافت‌شده: "
         f"{len(news_list)}"
+    )
+
+    # --------------------------------------------------------
+    # انتخاب تحریریه: فقط خبرهای مهم یا واقعاً خاص
+    # --------------------------------------------------------
+
+    log(
+        "🧠 ارزیابی ارزش خبری با موتور تحریریه..."
+    )
+
+    try:
+
+        news_list = select_important_news(
+            news_list
+        )
+
+    except Exception as error:
+
+        log(
+            f"❌ ارزیابی تحریریه ناموفق بود؛ "
+            f"برای جلوگیری از انتشار خبرهای ارزیابی‌نشده، "
+            f"این چرخه متوقف شد: {error}"
+        )
+
+        return 0
+
+    if not news_list:
+
+        log(
+            "ℹ️ هیچ خبر واجد شرایطی برای انتشار تشخیص داده نشد."
+        )
+
+        return 0
+
+    log(
+        f"✓ خبرهای تأییدشده تحریریه: {len(news_list)}"
     )
 
     # --------------------------------------------------------
