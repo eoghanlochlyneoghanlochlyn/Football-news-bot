@@ -215,8 +215,6 @@ def _classify_batch(batch: list[dict]) -> list[dict]:
                 decoded,
                 {item["id"] for item in prepared},
             )
-            for decision in decisions:
-                decision["id"] = prepared[decision["id"]]["id"]
             return decisions
         except Exception as error:
             errors.append(f"attempt {offset + 1}: {error}")
