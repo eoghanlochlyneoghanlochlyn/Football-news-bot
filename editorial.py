@@ -1,0 +1,264 @@
+"""Editorial selection for Football News Bot.
+
+Only high-value or genuinely distinctive football stories are sent to translation.
+The classifier evaluates RSS title + available RSS summary; it does not pretend that
+an unavailable full article has been read. Any API/validation failure is fail-closed.
+"""
+import html
+import json
+import re
+import time
+from typing import Any
+
+import requests
+
+from translator import (
+    GEMINI_API_KEYS,
+    GEMINI_API_URL,
+    GEMINI_RATE_LIMIT_DELAY,
+    REQUEST_TIMEOUT,
+    clean_model_response,
+    extract_gemini_text,
+)
+
+BATCH_SIZE = 15
+MIN_PUBLISH_SCORE = 72
+MAX_SUMMARY_LENGTH = 1800
+MAX_TITLE_LENGTH = 350
+MAX_ATTEMPTS_PER_BATCH = 2
+
+EDITORIAL_PROMPT = """You are the senior editor of a high-quality Persian football news channel.
+Your job is to select ONLY stories that are genuinely important OR unusually distinctive.
+The channel already has separate match-results, fixtures and live-event coverage. Be selective.
+
+PUBLISH when the supplied title/summary supports at least one of these:
+- Official or near-official major transfers, signed contracts, confirmed bids or decisive negotiations.
+- Major club/manager decisions: appointment, dismissal, resignation, takeover, serious sanctions.
+- Significant injuries, suspensions, returns or availability news affecting important players/teams.
+- Major competition, governance, disciplinary, financial or legal developments.
+- Important match-related developments that are actual news (not routine previews, lineups, predictions or watch guides).
+- Exceptional records, milestones, unusual incidents, or genuinely exclusive/distinctive reporting.
+- A credible report that adds material new information to an ongoing story.
+
+DO NOT PUBLISH:
+- Routine transfer speculation, vague interest, recycled rumours or unsupported claims.
+- Generic opinion, tactical analysis, player ratings, routine interviews or promotional content.
+- Match previews, predictions, probable/confirmed lineups, live blogs, schedules, where-to-watch guides.
+- Quizzes, polls, fantasy football, rankings/lists without a meaningful news event, merchandise or ads.
+- Routine training updates, routine press-conference quotes, generic injury roundups or evergreen explainers.
+- A second article about the same event that adds no material new fact.
+
+Editorial rules:
+1. Judge the actual news value, not merely the fame of a club/player or the source's name.
+2. A small source can carry an important official announcement; a famous source can publish low-value content.
+3. Distinguish a genuinely new development from another rewrite of an existing story.
+4. If multiple items describe the same event, normally select only the strongest/most informative item.
+   Select an additional item only when its supplied summary clearly contains a material new fact.
+5. Do not infer facts that are absent from the supplied RSS data.
+6. When the summary is missing or too vague to establish importance, reject it.
+7. Be conservative: select only items with score >= 72. Scores reflect news value, distinctiveness,
+   credibility indicated by the supplied text, and freshness.
+8. Do not impose a daily publication quota. Return every item that independently meets the bar.
+
+Return ONLY valid JSON in this exact structure:
+{"selected":[{"id":0,"score":88,"category":"official_transfer","reason":"Short factual explanation"}]}
+
+Allowed categories:
+official_transfer, transfer_development, club_decision, injury_suspension,
+competition_governance, match_development, record_milestone, exclusive_report,
+other_important.
+
+The id must be one of the supplied integer IDs. Do not return rejected items.
+Reason must be concise and based only on supplied information.
+"""
+
+_ALLOWED_CATEGORIES = {
+    "official_transfer",
+    "transfer_development",
+    "club_decision",
+    "injury_suspension",
+    "competition_governance",
+    "match_development",
+    "record_milestone",
+    "exclusive_report",
+    "other_important",
+}
+
+
+def _plain_text(value: Any) -> str:
+    """Convert common RSS values to bounded plain text."""
+    if value is None:
+        return ""
+    if isinstance(value, list):
+        parts = []
+        for item in value:
+            if isinstance(item, dict):
+                item = item.get("value", "")
+            if item:
+                parts.append(str(item))
+        value = " ".join(parts)
+    elif isinstance(value, dict):
+        value = value.get("value", "")
+    text = html.unescape(str(value))
+    text = re.sub(r"(?is)<(script|style)\b[^>]*>.*?</\1>", " ", text)
+    text = re.sub(r"(?s)<[^>]+>", " ", text)
+    return re.sub(r"\s+", " ", text).strip()
+
+
+def _news_summary(news: dict) -> str:
+    parts = []
+    for key in ("summary", "description", "content", "text"):
+        value = _plain_text(news.get(key))
+        if value and value not in parts:
+            parts.append(value)
+    entry = news.get("entry")
+    if isinstance(entry, dict):
+        for key in ("summary", "description", "content"):
+            value = _plain_text(entry.get(key))
+            if value and value not in parts:
+                parts.append(value)
+    return " ".join(parts)[:MAX_SUMMARY_LENGTH]
+
+
+def _prepare_batch(batch: list[dict]) -> list[dict]:
+    prepared = []
+    for local_id, news in enumerate(batch):
+        if not isinstance(news, dict):
+            continue
+        title = _plain_text(news.get("title"))[:MAX_TITLE_LENGTH]
+        if not title:
+            continue
+        prepared.append({
+            "id": local_id,
+            "title": title,
+            "source": _plain_text(news.get("source"))[:100],
+            "summary": _news_summary(news),
+        })
+    return prepared
+
+
+def _validate_selection(payload: Any, valid_ids: set[int]) -> list[dict]:
+    if not isinstance(payload, dict) or not isinstance(payload.get("selected"), list):
+        raise ValueError("Editorial response must contain a selected array.")
+
+    selected = []
+    seen_ids = set()
+    for item in payload["selected"]:
+        if not isinstance(item, dict):
+            raise ValueError("Editorial selection item is not an object.")
+        item_id = item.get("id")
+        score = item.get("score")
+        category = item.get("category")
+        reason = item.get("reason")
+
+        if isinstance(item_id, bool) or not isinstance(item_id, int) or item_id not in valid_ids:
+            raise ValueError("Editorial response contains an unknown item id.")
+        if item_id in seen_ids:
+            raise ValueError("Editorial response contains a duplicate item id.")
+        if isinstance(score, bool) or not isinstance(score, int) or not 0 <= score <= 100:
+            raise ValueError("Editorial score is invalid.")
+        if category not in _ALLOWED_CATEGORIES:
+            raise ValueError("Editorial category is invalid.")
+        if not isinstance(reason, str) or not reason.strip() or len(reason) > 300:
+            raise ValueError("Editorial reason is invalid.")
+
+        seen_ids.add(item_id)
+        if score >= MIN_PUBLISH_SCORE:
+            selected.append({
+                "id": item_id,
+                "score": score,
+                "category": category,
+                "reason": reason.strip(),
+            })
+    return selected
+
+
+def _classify_batch(batch: list[dict]) -> list[dict]:
+    if not GEMINI_API_KEYS:
+        raise RuntimeError("No Gemini API key is configured for editorial selection.")
+
+    prepared = _prepare_batch(batch)
+    if not prepared:
+        return []
+
+    prompt = (
+        EDITORIAL_PROMPT
+        + "\n\nRSS items (JSON):\n"
+        + json.dumps(prepared, ensure_ascii=False)
+    )
+    request_payload = {
+        "contents": [{"parts": [{"text": prompt}]}],
+        "generationConfig": {
+            "temperature": 0.1,
+            "responseMimeType": "application/json",
+        },
+    }
+
+    errors = []
+    attempts = min(len(GEMINI_API_KEYS), MAX_ATTEMPTS_PER_BATCH)
+    for offset in range(attempts):
+        api_key = GEMINI_API_KEYS[offset]
+        try:
+            time.sleep(GEMINI_RATE_LIMIT_DELAY)
+            response = requests.post(
+                GEMINI_API_URL + "?key=" + api_key,
+                json=request_payload,
+                headers={"Content-Type": "application/json"},
+                timeout=REQUEST_TIMEOUT,
+            )
+            response.raise_for_status()
+            raw_text = extract_gemini_text(response.json())
+            if not raw_text:
+                raise ValueError("Gemini returned an empty editorial response.")
+            decoded = json.loads(clean_model_response(raw_text))
+            decisions = _validate_selection(
+                decoded,
+                {item["id"] for item in prepared},
+            )
+            for decision in decisions:
+                decision["id"] = prepared[decision["id"]]["id"]
+            return decisions
+        except Exception as error:
+            errors.append(f"attempt {offset + 1}: {error}")
+
+    raise RuntimeError("Editorial classification failed: " + " | ".join(errors))
+
+
+def select_important_news(news_list: list[dict]) -> list[dict]:
+    """Return only editorially approved news, preserving original RSS order.
+
+    A failed or malformed batch is rejected rather than silently publishing
+    unreviewed stories. The caller can then log the failure and publish none
+    of the unclassified batch.
+    """
+    if not isinstance(news_list, list) or not news_list:
+        return []
+
+    selected_ids = set()
+    decisions_by_id = {}
+
+    for start in range(0, len(news_list), BATCH_SIZE):
+        batch = news_list[start:start + BATCH_SIZE]
+        decisions = _classify_batch(batch)
+        for decision in decisions:
+            original_index = start + decision["id"]
+            if 0 <= original_index < len(news_list):
+                selected_ids.add(original_index)
+                decisions_by_id[original_index] = decision
+
+    selected = []
+    for index, news in enumerate(news_list):
+        if index not in selected_ids:
+            continue
+        decision = decisions_by_id[index]
+        approved = dict(news)
+        approved["editorial_score"] = decision["score"]
+        approved["editorial_category"] = decision["category"]
+        approved["editorial_reason"] = decision["reason"]
+        selected.append(approved)
+
+    print(
+        f"🧠 Editorial selection: {len(selected)} of "
+        f"{len(news_list)} stories approved (minimum score {MIN_PUBLISH_SCORE})."
+    )
+    return selected
