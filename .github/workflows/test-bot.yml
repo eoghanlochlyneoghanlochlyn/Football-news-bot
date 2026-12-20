@@ -15,8 +15,11 @@ jobs:
     runs-on: ubuntu-latest
 
     steps:
-      - name: دریافت کد مخزن
+      - name: دریافت آخرین نسخه مخزن
         uses: actions/checkout@v4
+        with:
+          ref: main
+          fetch-depth: 0
 
       - name: راه‌اندازی Python
         uses: actions/setup-python@v5
@@ -55,13 +58,23 @@ jobs:
         run: |
           python main.py
 
-      - name: ذخیره seen_news
+      - name: ذخیره امن seen_news
         run: |
-          git config --global user.name "github-actions[bot]"
-          git config --global user.email "41898282+github-actions[bot]@users.noreply.github.com"
+          set -e
+
+          git config user.name "github-actions[bot]"
+          git config user.email "41898282+users.noreply.github.com"
 
           git add seen_news.json
 
-          git commit -m "Update seen news cache" || echo "No changes to commit"
+          if git diff --cached --quiet; then
+            echo "No changes to seen_news.json"
+            exit 0
+          fi
 
-          git push
+          git commit -m "Update seen news cache"
+
+          # همگام‌سازی با آخرین main برای جلوگیری از push نسخه قدیمی
+          git fetch origin main
+          git rebase origin/main
+          git push origin HEAD:main
