@@ -614,6 +614,8 @@ def process_news(news):
             f"{error}"
         )
 
+        return False
+
     # --------------------------------------------------------
 
     log(
