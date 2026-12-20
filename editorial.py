@@ -45,19 +45,17 @@ DO NOT PUBLISH:
 - Match previews, predictions, probable/confirmed lineups, live blogs, schedules, where-to-watch guides.
 - Quizzes, polls, fantasy football, rankings/lists without a meaningful news event, merchandise or ads.
 - Routine training updates, routine press-conference quotes, generic injury roundups or evergreen explainers.
-- A second article about the same event that adds no material new fact.
-
 Editorial rules:
 1. Judge the actual news value, not merely the fame of a club/player or the source's name.
 2. A small source can carry an important official announcement; a famous source can publish low-value content.
-3. Distinguish a genuinely new development from another rewrite of an existing story.
-4. If multiple items describe the same event, normally select only the strongest/most informative item.
-   Select an additional item only when its supplied summary clearly contains a material new fact.
-5. Do not infer facts that are absent from the supplied RSS data.
-6. When the summary is missing or too vague to establish importance, reject it.
-7. Be conservative: select only items with score >= 72. Scores reflect news value, distinctiveness,
+3. Evaluate every supplied RSS item independently for news value. Do not reject an item because another
+   article, source, or earlier report covers the same event or subject. Duplicate publication prevention
+   is handled separately by the bot after Gemini's editorial review.
+4. Do not infer facts that are absent from the supplied RSS data.
+5. When the summary is missing or too vague to establish importance, reject it.
+6. Be conservative: select only items with score >= 72. Scores reflect news value, distinctiveness,
    credibility indicated by the supplied text, and freshness.
-8. Do not impose a daily publication quota. Return every item that independently meets the bar.
+7. Do not impose a daily publication quota. Return every item that independently meets the bar.
 
 Return ONLY valid JSON in this exact structure:
 {"selected":[{"id":0,"score":88,"category":"official_transfer","reason":"Short factual explanation"}]}
