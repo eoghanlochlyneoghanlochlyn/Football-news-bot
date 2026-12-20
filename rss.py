@@ -509,66 +509,6 @@ def sort_news_by_time(
 
 
 # ============================================================
-# حذف خبرهای تکراری داخل همان RSSها
-# ============================================================
-
-def remove_duplicate_news(
-    news_list
-):
-    """
-    خبرهایی که لینک یکسان دارند را حذف می‌کند.
-
-    این تابع فقط تکراری‌های موجود در همان اجرای فعلی
-    را حذف می‌کند.
-
-    تشخیص خبرهایی که قبلاً در کانال منتشر شده‌اند
-    وظیفه seen_news است.
-    """
-
-    if not news_list:
-
-        return []
-
-    unique_news = []
-
-    seen_links = set()
-
-    for news in news_list:
-
-        if not isinstance(
-            news,
-            dict
-        ):
-
-            continue
-
-        link = str(
-            news.get(
-                "link",
-                ""
-            )
-        ).strip()
-
-        if not link:
-
-            continue
-
-        if link in seen_links:
-
-            continue
-
-        seen_links.add(
-            link
-        )
-
-        unique_news.append(
-            news
-        )
-
-    return unique_news
-
-
-# ============================================================
 # دریافت خبرهای جدید در پنجره زمانی
 # ============================================================
 
@@ -590,10 +530,6 @@ def collect_recent_news():
 
     recent_news = filter_by_time(
         all_news
-    )
-
-    recent_news = remove_duplicate_news(
-        recent_news
     )
 
     recent_news = sort_news_by_time(
