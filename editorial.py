@@ -58,15 +58,18 @@ Editorial rules:
 7. Do not impose a daily publication quota. Return every item that independently meets the bar.
 
 Return ONLY valid JSON in this exact structure:
-{"selected":[{"id":0,"score":88,"category":"official_transfer","reason":"Short factual explanation"}]}
+{"decisions":[{"id":0,"score":88,"category":"official_transfer","approved":true,"reason":"Short factual explanation"}]}
 
 Allowed categories:
 official_transfer, transfer_development, club_decision, injury_suspension,
 competition_governance, match_development, record_milestone, exclusive_report,
 other_important.
 
-The id must be one of the supplied integer IDs. Do not return rejected items.
-Reason must be concise and based only on supplied information.
+Return exactly one decision for EVERY supplied item ID, including rejected items.
+Set approved=true only when score >= 72; otherwise set approved=false.
+For rejected items, provide a concise factual reason explaining why the supplied information
+does not meet the publication threshold. Do not omit rejected items.
+Reason must be based only on supplied information.
 """
 
 _ALLOWED_CATEGORIES = {
@@ -135,14 +138,14 @@ def _prepare_batch(batch: list[dict]) -> list[dict]:
 
 
 def _validate_selection(payload: Any, valid_ids: set[int]) -> list[dict]:
-    if not isinstance(payload, dict) or not isinstance(payload.get("selected"), list):
-        raise ValueError("Editorial response must contain a selected array.")
+    if not isinstance(payload, dict) or not isinstance(payload.get("decisions"), list):
+        raise ValueError("Editorial response must contain a decisions array.")
 
-    selected = []
+    decisions = []
     seen_ids = set()
-    for item in payload["selected"]:
+    for item in payload["decisions"]:
         if not isinstance(item, dict):
-            raise ValueError("Editorial selection item is not an object.")
+            raise ValueError("Editorial decision item is not an object.")
         item_id = item.get("id")
         score = item.get("score")
         category = item.get("category")
@@ -160,15 +163,19 @@ def _validate_selection(payload: Any, valid_ids: set[int]) -> list[dict]:
             raise ValueError("Editorial reason is invalid.")
 
         seen_ids.add(item_id)
-        if score >= MIN_PUBLISH_SCORE:
-            selected.append({
-                "id": item_id,
-                "score": score,
-                "category": category,
-                "reason": reason.strip(),
-            })
-    return selected
+        decisions.append({
+            "id": item_id,
+            "score": score,
+            "category": category,
+            "approved": score >= MIN_PUBLISH_SCORE,
+            "reason": reason.strip(),
+        })
 
+    if seen_ids != valid_ids:
+        missing_ids = sorted(valid_ids - seen_ids)
+        raise ValueError(f"Editorial response omitted item IDs: {missing_ids}")
+
+    return decisions
 
 def _classify_batch(batch: list[dict]) -> list[dict]:
     if not GEMINI_API_KEYS:
@@ -220,7 +227,7 @@ def _classify_batch(batch: list[dict]) -> list[dict]:
 
 
 def select_important_news(news_list: list[dict]) -> list[dict]:
-    """Return only editorially approved news, preserving original RSS order.
+    """Return editorially approved news and log every rejected RSS item.
 
     A failed or malformed batch is rejected rather than silently publishing
     unreviewed stories. The caller can then log the failure and publish none
@@ -238,8 +245,16 @@ def select_important_news(news_list: list[dict]) -> list[dict]:
         for decision in decisions:
             original_index = start + decision["id"]
             if 0 <= original_index < len(news_list):
-                selected_ids.add(original_index)
                 decisions_by_id[original_index] = decision
+                if decision["approved"]:
+                    selected_ids.add(original_index)
+                else:
+                    title = _plain_text(news_list[original_index].get("title")) or "(بدون عنوان)"
+                    print(
+                        "🧠 Editorial rejected: "
+                        f"title={title} | score={decision['score']} | "
+                        f"category={decision['category']} | reason={decision['reason']}"
+                    )
 
     selected = []
     for index, news in enumerate(news_list):
