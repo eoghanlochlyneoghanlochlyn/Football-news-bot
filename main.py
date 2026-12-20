@@ -598,9 +598,10 @@ def process_news(news):
 
     try:
 
-        mark_seen(
-            news
-        )
+        if not mark_seen(news):
+            raise RuntimeError(
+                "ذخیره خبر در seen_news ناموفق بود."
+            )
 
         log(
             "✓ خبر در seen_news ثبت شد."
@@ -609,7 +610,7 @@ def process_news(news):
     except Exception as error:
 
         log(
-            "⚠️ خبر منتشر شد اما ثبت نشد: "
+            "❌ خبر منتشر شد اما ثبت سابقه ناموفق بود: "
             f"{error}"
         )
 
