@@ -6,33 +6,36 @@ import editorial
 
 class EditorialValidationTests(unittest.TestCase):
 
-    def test_rejects_scores_below_threshold(self):
+    def test_returns_approved_and_rejected_decisions(self):
         result = editorial._validate_selection(
             {
-                "selected": [
+                "decisions": [
                     {
                         "id": 0,
                         "score": 71,
                         "category": "official_transfer",
+                        "approved": False,
                         "reason": "Not sufficiently important.",
                     },
                     {
                         "id": 1,
                         "score": 72,
                         "category": "injury_suspension",
+                        "approved": True,
                         "reason": "A significant injury update.",
                     },
                 ]
             },
             {0, 1},
         )
-        self.assertEqual([item["id"] for item in result], [1])
+        self.assertEqual([item["approved"] for item in result], [False, True])
+        self.assertEqual([item["id"] for item in result], [0, 1])
 
-    def test_rejects_unknown_or_duplicate_ids(self):
+    def test_rejects_unknown_duplicate_or_missing_ids(self):
         with self.assertRaises(ValueError):
             editorial._validate_selection(
                 {
-                    "selected": [
+                    "decisions": [
                         {
                             "id": 5,
                             "score": 90,
@@ -47,7 +50,7 @@ class EditorialValidationTests(unittest.TestCase):
         with self.assertRaises(ValueError):
             editorial._validate_selection(
                 {
-                    "selected": [
+                    "decisions": [
                         {
                             "id": 0,
                             "score": 90,
@@ -65,24 +68,41 @@ class EditorialValidationTests(unittest.TestCase):
                 {0},
             )
 
-    def test_preserves_original_indices_when_invalid_items_are_skipped(self):
+        with self.assertRaises(ValueError):
+            editorial._validate_selection(
+                {
+                    "decisions": [
+                        {
+                            "id": 0,
+                            "score": 90,
+                            "category": "official_transfer",
+                            "reason": "Official announcement.",
+                        }
+                    ]
+                },
+                {0, 1},
+            )
+
+    def test_preserves_original_indices_and_only_publishes_approved(self):
         news = [
             {"title": "Major club confirms new manager", "link": "https://a.test/1"},
             None,
-            {"title": "Star player ruled out for months", "link": "https://a.test/2"},
+            {"title": "Routine training update", "link": "https://a.test/2"},
         ]
         decisions = [
             {
                 "id": 0,
                 "score": 92,
                 "category": "club_decision",
+                "approved": True,
                 "reason": "Confirmed managerial appointment.",
             },
             {
                 "id": 2,
-                "score": 88,
-                "category": "injury_suspension",
-                "reason": "Major injury confirmed.",
+                "score": 40,
+                "category": "other_important",
+                "approved": False,
+                "reason": "Routine training update.",
             },
         ]
         with patch.object(editorial, "_classify_batch", return_value=decisions):
@@ -90,10 +110,7 @@ class EditorialValidationTests(unittest.TestCase):
 
         self.assertEqual(
             [item["title"] for item in selected],
-            [
-                "Major club confirms new manager",
-                "Star player ruled out for months",
-            ],
+            ["Major club confirms new manager"],
         )
 
     def test_missing_summary_is_not_invented(self):
