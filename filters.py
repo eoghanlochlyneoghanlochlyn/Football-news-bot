@@ -3,26 +3,28 @@ from urllib.parse import urlsplit
 
 BLOCKED_URL_PATTERNS = [
     # AS.com: مطالب رأی‌گیری Biwenger / Superpica درباره بهترین بازیکن هر مسابقه.
-    r"^https?://(?:www\.)?as\.com/futbol/primera/[^?#]*(?:superpica|biwenger)[^?#]*(?:[/?#]|$)",
+    r"^https?://(?:www\\.)?as\\.com/futbol/primera/[^?#]*(?:superpica|biwenger)[^?#]*(?:[/?#]|$)",
     # AS.com: صفحه جدول رده‌بندی لالیگا، نه خبر قابل انتشار.
-    r"^https?://(?:www\.)?as\.com/resultados/futbol/primera/clasificacion(?:/|$)",
-    r"^https?://(?:www\.)?101greatgoals\.com/match-previews/",
-    r"^https?://(?:www\.)?101greatgoals\.com/live/",
-    r"^https?://(?:www\.)?101greatgoals\.com/.*/line-ups-confirmed(?:/|$)",
-    r"^https?://(?:www\.)?101greatgoals\.com/.*/where-to-watch(?:/|$)",
-    r"^https?://(?:www\.)?101greatgoals\.com/.*/prediction(?:/|$)",
-    r"^https?://(?:www\.)?football-italia\.net/serie-a-week-\d+-liveblog-",
-    r"^https?://(?:www\.)?fourfourtwo\.com/products-kit(?:/|$)",
+    r"^https?://(?:www\\.)?as\\.com/resultados/futbol/primera/clasificacion(?:/|$)",
+    r"^https?://(?:www\\.)?101greatgoals\\.com/match-previews/",
+    r"^https?://(?:www\\.)?101greatgoals\\.com/live/",
+    r"^https?://(?:www\\.)?101greatgoals\\.com/.*/line-ups-confirmed(?:/|$)",
+    r"^https?://(?:www\\.)?101greatgoals\\.com/.*/where-to-watch(?:/|$)",
+    r"^https?://(?:www\\.)?101greatgoals\\.com/.*/prediction(?:/|$)",
+    r"^https?://(?:www\\.)?football-italia\\.net/serie-a-week-\\d+-liveblog-",
+    r"^https?://(?:www\\.)?fourfourtwo\\.com/products-kit(?:/|$)",
     # FourFourTwo quiz articles are non-news content and should not be published.
-    r"^https?://(?:www\.)?fourfourtwo\.com/quiz(?:/|$)",
-    r"^https?://(?:www\.)?fourfourtwo\.com/.*/watch-.*",
-    r"^https?://(?:www\.)?bulinews\.com/confirmed-lineups-.*",
+    r"^https?://(?:www\\.)?fourfourtwo\\.com/quiz(?:/|$)",
+    r"^https?://(?:www\\.)?fourfourtwo\\.com/.*/watch-.*",
+    r"^https?://(?:www\\.)?bulinews\\.com/confirmed-lineups-.*",
+    # Bulinews confirmed lineups for the 2. Bundesliga are also non-news posts.
+    r"^https?://(?:www\\.)?bulinews\\.com/confirmed-2-bundesliga-lineups(?:-|/|$)",
     # Bulinews fantasy-football content (tips, scout squads, fantasy shows, etc.)
     # appears under both legacy slugs and /news/<id>/fantasy-... URLs.
-    r"^https?://(?:www\.)?bulinews\.com/(?:news/\d+/)?fantasy(?:[-/]|$)",
+    r"^https?://(?:www\\.)?bulinews\\.com/(?:news/\\d+/)?fantasy(?:[-/]|$)",
     # French Football Weekly has republished match line-ups after the fixture was played.
     # Its RSS publication date alone cannot distinguish these stale match posts.
-    r"^https?://(?:www\.)?frenchfootballweekly\.com/\d{4}/\d{2}/\d{2}/[^?#]*(?:official-line-ups|probable-compositions|line-ups|lineup|compositions)(?:/|$)",
+    r"^https?://(?:www\\.)?frenchfootballweekly\\.com/\\d{4}/\\d{2}/\\d{2}/[^?#]*(?:official-line-ups|probable-compositions|line-ups|lineup|compositions)(?:/|$)",
 ]
 
 
@@ -45,7 +47,7 @@ def is_blocked_news(news):
     # BBC Sport: آزمون‌ها و مسابقه‌های دانستنی (Quiz / Quizzes) خبر محسوب نمی‌شوند.
     if hostname in {"bbc.co.uk", "www.bbc.co.uk", "bbc.com", "www.bbc.com"}:
         title = str(news.get("title", "") or "")
-        if re.search(r"\b(?:quiz|quizzes|quizz(?:ed|ing))\b", title, flags=re.IGNORECASE):
+        if re.search(r"\\b(?:quiz|quizzes|quizz(?:ed|ing))\\b", title, flags=re.IGNORECASE):
             print(f"⛔ Blocked BBC quiz headline: {title}")
             return True
 
