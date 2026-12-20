@@ -177,6 +177,7 @@ def _validate_selection(payload: Any, valid_ids: set[int]) -> list[dict]:
 
     return decisions
 
+
 def _classify_batch(batch: list[dict]) -> list[dict]:
     if not GEMINI_API_KEYS:
         raise RuntimeError("No Gemini API key is configured for editorial selection.")
