@@ -21,11 +21,10 @@ from translator import (
     extract_gemini_text,
 )
 
-BATCH_SIZE = 15
+BATCH_SIZE = 30
 MIN_PUBLISH_SCORE = 72
 MAX_SUMMARY_LENGTH = 1800
 MAX_TITLE_LENGTH = 350
-MAX_ATTEMPTS_PER_BATCH = 2
 
 EDITORIAL_PROMPT = """You are the senior editor of a high-quality Persian football news channel.
 Your job is to select ONLY stories that are genuinely important OR unusually distinctive.
@@ -195,7 +194,7 @@ def _classify_batch(batch: list[dict]) -> list[dict]:
     }
 
     errors = []
-    attempts = min(len(GEMINI_API_KEYS), MAX_ATTEMPTS_PER_BATCH)
+    attempts = len(GEMINI_API_KEYS)
     for offset in range(attempts):
         api_key = GEMINI_API_KEYS[offset]
         try:
