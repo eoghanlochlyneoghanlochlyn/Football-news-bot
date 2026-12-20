@@ -7,14 +7,6 @@ from config import (
 
 from rss import collect_recent_news
 
-from seen import (
-    load_seen,
-    prepare_seen,
-    is_duplicate,
-    mark_as_seen,
-    save_seen,
-)
-
 from translator import translate_news
 
 from images import get_best_image
@@ -41,48 +33,6 @@ def log(message):
     )
 
 # ============================================================
-# بررسی و ثبت خبرهای ارسال‌شده
-# ============================================================
-
-def is_seen(news):
-
-    seen = load_seen()
-
-    seen, changed = prepare_seen(
-        seen
-    )
-
-    if changed:
-        save_seen(
-            seen
-        )
-
-    return is_duplicate(
-        news,
-        seen
-    )
-
-
-def mark_seen(news):
-
-    seen = load_seen()
-
-    success = mark_as_seen(
-        news,
-        seen
-    )
-
-    if not success:
-        return False
-
-    return save_seen(
-        seen
-    )
-    
-# ============================================================
-#  API
-# ============================================================
-
 TELEGRAM_API = (
     "https://api.telegram.org/bot"
     + TELEGRAM_BOT_TOKEN
@@ -299,30 +249,7 @@ def process_news(news):
         return False
 
     # --------------------------------------------------------
-    # بررسی تکراری بودن
-    # --------------------------------------------------------
-
-    try:
-
-        if is_seen(news):
-
-            log(
-                f"⏭ خبر تکراری: {title}"
-            )
-
-            return False
-
-    except Exception as error:
-
-        log(
-            f"❌ خطا در بررسی خبرهای ارسال‌شده: "
-            f"{error}"
-        )
-
-        return False
-
-    # --------------------------------------------------------
-    # شروع پردازش
+        # شروع پردازش
     # --------------------------------------------------------
 
     log("")
@@ -595,27 +522,7 @@ def process_news(news):
     )
 
     # --------------------------------------------------------
-    # ثبت خبر
-    # --------------------------------------------------------
-
-    try:
-
-        mark_seen(
-            news
-        )
-
         log(
-            "✓ خبر در seen_news ثبت شد."
-        )
-
-    except Exception as error:
-
-        log(
-            "⚠️ خبر منتشر شد اما ثبت نشد: "
-            f"{error}"
-        )
-
-    log(
         "----------------------------------------"
     )
 
