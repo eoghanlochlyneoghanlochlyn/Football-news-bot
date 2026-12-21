@@ -1,11 +1,4 @@
 {
-  "https://bulinews.com/vincent-kompany-fear-for-his-job-amid-bayern-recent-slump": {
-    "title": "Does Vincent Kompany have to fear for his job amid Bayern's recent slump?",
-    "normalized_title": "does vincent kompany have to fear for his job amid bayerns recent slump",
-    "source": "Bulinews",
-    "published": "2026-12-14T10:26:00+00:00",
-    "sent_at": "2026-12-14T10:31:07.669822+00:00"
-  },
   "https://www.football365.com/match-preview/hull-vs-tottenham-prediction-the-tigers-to-maintain-their-unbeaten-home-record": {
     "title": "Hull vs Tottenham prediction: The Tigers to maintain their unbeaten home record",
     "normalized_title": "hull vs tottenham prediction the tigers to maintain their unbeaten home record",
@@ -10948,6 +10941,20 @@
         "link": "https://frenchfootballweekly.com/2026/12/21/bundesliga-bayern-munich-concludes-2026-by-dominating-werder-bremen",
         "last_score": 38,
         "last_reason": "Routine match report summarizing a Bundesliga game without significant distinctive news value."
+      },
+      "url:https://www.caughtoffside.com/2026/12/21/from-spain-struggling-man-united-winger-draws-interest": {
+        "count": 1,
+        "title": "From Spain: Struggling Man United winger draws interest from La Liga & Serie A",
+        "link": "https://www.caughtoffside.com/2026/12/21/from-spain-struggling-man-united-winger-draws-interest",
+        "last_score": 58,
+        "last_reason": "Routine transfer speculation involving vague interest and monitoring without any confirmed bids, agreements, or decisive negotiations."
+      },
+      "title:from spain struggling man united winger draws interest from la liga & serie a": {
+        "count": 1,
+        "title": "From Spain: Struggling Man United winger draws interest from La Liga & Serie A",
+        "link": "https://www.caughtoffside.com/2026/12/21/from-spain-struggling-man-united-winger-draws-interest",
+        "last_score": 58,
+        "last_reason": "Routine transfer speculation involving vague interest and monitoring without any confirmed bids, agreements, or decisive negotiations."
       }
     },
     "blacklist": {
