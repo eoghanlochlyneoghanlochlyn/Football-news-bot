@@ -12175,18 +12175,60 @@
         "last_reason": "Routine transfer speculation regarding a player being offered to a club, lacking a confirmed bid or agreement."
       },
       "url:https://www.caughtoffside.com/2026/12/21/arsenal-eye-e35m-swiss-sensation-as-arteta-considers-fresh-midfield-addition": {
-        "count": 1,
+        "count": 2,
         "title": "Arsenal eye €35m Swiss sensation as Arteta considers fresh midfield addition",
         "link": "https://www.caughtoffside.com/2026/12/21/arsenal-eye-e35m-swiss-sensation-as-arteta-considers-fresh-midfield-addition",
         "last_score": 58,
-        "last_reason": "Routine transfer interest and speculation linking a player to a club without any concrete negotiations or agreement."
+        "last_reason": "Routine transfer speculation regarding general interest without a confirmed bid or decisive negotiations."
       },
       "title:arsenal eye €35m swiss sensation as arteta considers fresh midfield addition": {
-        "count": 1,
+        "count": 2,
         "title": "Arsenal eye €35m Swiss sensation as Arteta considers fresh midfield addition",
         "link": "https://www.caughtoffside.com/2026/12/21/arsenal-eye-e35m-swiss-sensation-as-arteta-considers-fresh-midfield-addition",
         "last_score": 58,
-        "last_reason": "Routine transfer interest and speculation linking a player to a club without any concrete negotiations or agreement."
+        "last_reason": "Routine transfer speculation regarding general interest without a confirmed bid or decisive negotiations."
+      },
+      "url:https://www.101greatgoals.com/football/premier-league/chelsea-vs-aston-villa-live-alysson-goal-gary-neville-acheampong-colwill": {
+        "count": 1,
+        "title": "Chelsea vs Aston Villa live: Neville accuses Blues defenders after Alysson scores",
+        "link": "https://www.101greatgoals.com/football/premier-league/chelsea-vs-aston-villa-live-alysson-goal-gary-neville-acheampong-colwill",
+        "last_score": 38,
+        "last_reason": "Live match reporting and in-game commentary which falls under excluded live coverage."
+      },
+      "title:chelsea vs aston villa live neville accuses blues defenders after alysson scores": {
+        "count": 1,
+        "title": "Chelsea vs Aston Villa live: Neville accuses Blues defenders after Alysson scores",
+        "link": "https://www.101greatgoals.com/football/premier-league/chelsea-vs-aston-villa-live-alysson-goal-gary-neville-acheampong-colwill",
+        "last_score": 38,
+        "last_reason": "Live match reporting and in-game commentary which falls under excluded live coverage."
+      },
+      "url:https://www.footballfancast.com/spurs-open-talks-to-sign-tresoldi-elite-upgrade-on-dominic-solanke": {
+        "count": 1,
+        "title": "Spurs open talks to sign an elite upgrade on Dominic Solanke",
+        "link": "https://www.footballfancast.com/spurs-open-talks-to-sign-tresoldi-elite-upgrade-on-dominic-solanke",
+        "last_score": 40,
+        "last_reason": "Vague transfer speculation and opinion piece about a potential striker signing without concrete official developments."
+      },
+      "title:spurs open talks to sign an elite upgrade on dominic solanke": {
+        "count": 1,
+        "title": "Spurs open talks to sign an elite upgrade on Dominic Solanke",
+        "link": "https://www.footballfancast.com/spurs-open-talks-to-sign-tresoldi-elite-upgrade-on-dominic-solanke",
+        "last_score": 40,
+        "last_reason": "Vague transfer speculation and opinion piece about a potential striker signing without concrete official developments."
+      },
+      "url:https://www.footballfancast.com/man-utd-in-talks-to-sign-watkins-who-will-make-fernandes-unstoppable": {
+        "count": 1,
+        "title": "Man Utd hold talks to sign 15-goal star who will make Fernandes unstoppable",
+        "link": "https://www.footballfancast.com/man-utd-in-talks-to-sign-watkins-who-will-make-fernandes-unstoppable",
+        "last_score": 53,
+        "last_reason": "Speculative transfer report without official confirmation or concrete bids."
+      },
+      "title:man utd hold talks to sign 15-goal star who will make fernandes unstoppable": {
+        "count": 1,
+        "title": "Man Utd hold talks to sign 15-goal star who will make Fernandes unstoppable",
+        "link": "https://www.footballfancast.com/man-utd-in-talks-to-sign-watkins-who-will-make-fernandes-unstoppable",
+        "last_score": 53,
+        "last_reason": "Speculative transfer report without official confirmation or concrete bids."
       }
     },
     "blacklist": {
@@ -14601,6 +14643,18 @@
         "link": "https://football-italia.net/report-kovacic-offered-to-milan-free-agent",
         "rejections": 2,
         "reason": "Routine transfer speculation regarding a player being offered to a club, lacking a confirmed bid or agreement."
+      },
+      "url:https://www.caughtoffside.com/2026/12/21/arsenal-eye-e35m-swiss-sensation-as-arteta-considers-fresh-midfield-addition": {
+        "title": "Arsenal eye €35m Swiss sensation as Arteta considers fresh midfield addition",
+        "link": "https://www.caughtoffside.com/2026/12/21/arsenal-eye-e35m-swiss-sensation-as-arteta-considers-fresh-midfield-addition",
+        "rejections": 2,
+        "reason": "Routine transfer speculation regarding general interest without a confirmed bid or decisive negotiations."
+      },
+      "title:arsenal eye €35m swiss sensation as arteta considers fresh midfield addition": {
+        "title": "Arsenal eye €35m Swiss sensation as Arteta considers fresh midfield addition",
+        "link": "https://www.caughtoffside.com/2026/12/21/arsenal-eye-e35m-swiss-sensation-as-arteta-considers-fresh-midfield-addition",
+        "rejections": 2,
+        "reason": "Routine transfer speculation regarding general interest without a confirmed bid or decisive negotiations."
       }
     }
   },
