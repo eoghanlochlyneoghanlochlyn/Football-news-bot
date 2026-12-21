@@ -1,32 +1,4 @@
 {
-  "https://www.transfermarkt.co.uk/premier-league-transfer-latest-arsenal-want-esposito-three-way-battle-for-qpr-wonderkid/view/news/488436": {
-    "title": "Premier League transfer LATEST: Arsenal want Pio Esposito, three-way battle for QPR wonderkid Leon Scarlett",
-    "normalized_title": "premier league transfer latest arsenal want pio esposito three-way battle for qpr wonderkid leon scarlett",
-    "source": "Transfermarkt",
-    "published": "2026-12-14T09:05:32+00:00",
-    "sent_at": "2026-12-14T09:11:14.293562+00:00"
-  },
-  "https://www.footballfancast.com/monster-vs-hibs-rangers-kim-dethroned-naderi-best-player": {
-    "title": "9/10 Rangers star has dethroned Naderi as their best player",
-    "normalized_title": "9/10 rangers star has dethroned naderi as their best player",
-    "source": "FootballFanCast",
-    "published": "2026-12-14T09:10:12+00:00",
-    "sent_at": "2026-12-14T09:11:22.037711+00:00"
-  },
-  "https://www.footballfancast.com/leeds-thorp-arch-white-can-replace-sean-longstaff": {
-    "title": "16-goal Leeds wonderkid can officially replace Sean Longstaff",
-    "normalized_title": "16-goal leeds wonderkid can officially replace sean longstaff",
-    "source": "FootballFanCast",
-    "published": "2026-12-14T09:10:12+00:00",
-    "sent_at": "2026-12-14T09:11:28.778753+00:00"
-  },
-  "https://www.footballfancast.com/man-utd-burst-into-transfer-race-to-sign-nazinho-fulham-yoro": {
-    "title": "Man Utd burst into the race to sign £25m Fulham target with same agent as Yoro",
-    "normalized_title": "man utd burst into the race to sign £25m fulham target with same agent as yoro",
-    "source": "FootballFanCast",
-    "published": "2026-12-14T09:10:12+00:00",
-    "sent_at": "2026-12-14T09:11:56.581396+00:00"
-  },
   "https://bulinews.com/leipzig-reportedly-planning-stick-demichelis-despite-mounting-criticism": {
     "title": "RB Leipzig reportedly planning to stick with Demichelis despite mounting criticism",
     "normalized_title": "rb leipzig reportedly planning to stick with demichelis despite mounting criticism",
@@ -10908,18 +10880,18 @@
         "last_reason": "Routine transfer speculation linking multiple clubs with Feyenoord's Givairo Read without any official bids or advanced negotiations."
       },
       "url:https://www.footballfancast.com/better-than-naderi-no-one-talking-about-chukwuani-rangers": {
-        "count": 1,
+        "count": 2,
         "title": "Better than Naderi: No one is talking about how good 8/10 Rangers star was",
         "link": "https://www.footballfancast.com/better-than-naderi-no-one-talking-about-chukwuani-rangers",
-        "last_score": 20,
-        "last_reason": "Generic match review and player performance commentary lacking significant news value."
+        "last_score": 30,
+        "last_reason": "Routine player performance review and match reaction without major news value."
       },
       "title:better than naderi no one is talking about how good 8/10 rangers star was": {
-        "count": 1,
+        "count": 2,
         "title": "Better than Naderi: No one is talking about how good 8/10 Rangers star was",
         "link": "https://www.footballfancast.com/better-than-naderi-no-one-talking-about-chukwuani-rangers",
-        "last_score": 20,
-        "last_reason": "Generic match review and player performance commentary lacking significant news value."
+        "last_score": 30,
+        "last_reason": "Routine player performance review and match reaction without major news value."
       },
       "url:https://www.footballfancast.com/arsenal-ready-to-make-antonio-nusa-transfer-champions-league": {
         "count": 1,
@@ -10936,18 +10908,32 @@
         "last_reason": "Vague transfer speculation regarding a potential record signing without concrete bids or finalized agreement details."
       },
       "url:https://www.footballfancast.com/farke-has-another-muharemovic-warming-bench-stach-at-leeds": {
-        "count": 1,
+        "count": 2,
         "title": "Farke already has another Muharemovic warming the bench at Leeds",
         "link": "https://www.footballfancast.com/farke-has-another-muharemovic-warming-bench-stach-at-leeds",
-        "last_score": 25,
-        "last_reason": "Opinionated squad analysis and commentary following a routine match victory."
+        "last_score": 20,
+        "last_reason": "Opinion piece and routine squad discussion following a match victory."
       },
       "title:farke already has another muharemovic warming the bench at leeds": {
-        "count": 1,
+        "count": 2,
         "title": "Farke already has another Muharemovic warming the bench at Leeds",
         "link": "https://www.footballfancast.com/farke-has-another-muharemovic-warming-bench-stach-at-leeds",
-        "last_score": 25,
-        "last_reason": "Opinionated squad analysis and commentary following a routine match victory."
+        "last_score": 20,
+        "last_reason": "Opinion piece and routine squad discussion following a match victory."
+      },
+      "url:https://as.com/futbol/videos/sale-a-la-luz-lo-que-dijo-lamine-en-la-expulsion-de-gerard-martin-no-le-hizo-gracia-f202612-v": {
+        "count": 1,
+        "title": "Sale a la luz lo que dijo Lamine en la expulsión de Gerard Martín: no le hizo gracia",
+        "link": "https://as.com/futbol/videos/sale-a-la-luz-lo-que-dijo-lamine-en-la-expulsion-de-gerard-martin-no-le-hizo-gracia-f202612-v",
+        "last_score": 40,
+        "last_reason": "Anecdotal coverage of player reactions during a match incident rather than major news."
+      },
+      "title:sale a la luz lo que dijo lamine en la expulsión de gerard martín no le hizo gracia": {
+        "count": 1,
+        "title": "Sale a la luz lo que dijo Lamine en la expulsión de Gerard Martín: no le hizo gracia",
+        "link": "https://as.com/futbol/videos/sale-a-la-luz-lo-que-dijo-lamine-en-la-expulsion-de-gerard-martin-no-le-hizo-gracia-f202612-v",
+        "last_score": 40,
+        "last_reason": "Anecdotal coverage of player reactions during a match incident rather than major news."
       }
     },
     "blacklist": {
@@ -11442,6 +11428,30 @@
         "link": "https://www.caughtoffside.com/2026/12/21/just-in-arsenal-man-city-intense-battle-attacking-full-back",
         "rejections": 2,
         "reason": "Routine transfer speculation linking multiple clubs with Feyenoord's Givairo Read without any official bids or advanced negotiations."
+      },
+      "url:https://www.footballfancast.com/better-than-naderi-no-one-talking-about-chukwuani-rangers": {
+        "title": "Better than Naderi: No one is talking about how good 8/10 Rangers star was",
+        "link": "https://www.footballfancast.com/better-than-naderi-no-one-talking-about-chukwuani-rangers",
+        "rejections": 2,
+        "reason": "Routine player performance review and match reaction without major news value."
+      },
+      "title:better than naderi no one is talking about how good 8/10 rangers star was": {
+        "title": "Better than Naderi: No one is talking about how good 8/10 Rangers star was",
+        "link": "https://www.footballfancast.com/better-than-naderi-no-one-talking-about-chukwuani-rangers",
+        "rejections": 2,
+        "reason": "Routine player performance review and match reaction without major news value."
+      },
+      "url:https://www.footballfancast.com/farke-has-another-muharemovic-warming-bench-stach-at-leeds": {
+        "title": "Farke already has another Muharemovic warming the bench at Leeds",
+        "link": "https://www.footballfancast.com/farke-has-another-muharemovic-warming-bench-stach-at-leeds",
+        "rejections": 2,
+        "reason": "Opinion piece and routine squad discussion following a match victory."
+      },
+      "title:farke already has another muharemovic warming the bench at leeds": {
+        "title": "Farke already has another Muharemovic warming the bench at Leeds",
+        "link": "https://www.footballfancast.com/farke-has-another-muharemovic-warming-bench-stach-at-leeds",
+        "rejections": 2,
+        "reason": "Opinion piece and routine squad discussion following a match victory."
       }
     }
   },
@@ -11521,5 +11531,12 @@
     "source": "Football Italia",
     "published": "2026-12-21T09:03:05+00:00",
     "sent_at": "2026-12-21T09:06:02.823729+00:00"
+  },
+  "https://www.footballfancast.com/arsenal-ready-to-make-antonio-nusa-transfer-champions-league": {
+    "title": "Arsenal ready to make Champions League star their most expensive signing in history",
+    "normalized_title": "arsenal ready to make champions league star their most expensive signing in history",
+    "source": "FootballFanCast",
+    "published": "2026-12-21T09:10:12+00:00",
+    "sent_at": "2026-12-21T09:16:05.779289+00:00"
   }
 }
