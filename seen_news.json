@@ -10460,18 +10460,88 @@
         "last_reason": "Opinion-based player ratings and speculative commentary following a match, which is excluded."
       },
       "url:https://www.footballfancast.com/arsenal-madueke-was-even-worse-than-gabriel-vs-man-united": {
-        "count": 1,
+        "count": 2,
         "title": "3/10 Arsenal star was even worse than Gabriel vs Man Utd",
         "link": "https://www.footballfancast.com/arsenal-madueke-was-even-worse-than-gabriel-vs-man-united",
-        "last_score": 23,
-        "last_reason": "Generic match critique and player performance opinion piece, lacking hard news value."
+        "last_score": 38,
+        "last_reason": "Generic player ratings and opinion piece following a fixture, which does not meet the publication threshold."
       },
       "title:3/10 arsenal star was even worse than gabriel vs man utd": {
-        "count": 1,
+        "count": 2,
         "title": "3/10 Arsenal star was even worse than Gabriel vs Man Utd",
         "link": "https://www.footballfancast.com/arsenal-madueke-was-even-worse-than-gabriel-vs-man-united",
-        "last_score": 23,
-        "last_reason": "Generic match critique and player performance opinion piece, lacking hard news value."
+        "last_score": 38,
+        "last_reason": "Generic player ratings and opinion piece following a fixture, which does not meet the publication threshold."
+      },
+      "url:https://thehardtackle.com/transfer-news/2026/12/21/andoni-iraola-set-to-make-trey-nyoni-the-cornerstone-of-liverpool-project": {
+        "count": 1,
+        "title": "Andoni Iraola set to make Trey Nyoni the cornerstone of Liverpool project",
+        "link": "https://thehardtackle.com/transfer-news/2026/12/21/andoni-iraola-set-to-make-trey-nyoni-the-cornerstone-of-liverpool-project",
+        "last_score": 58,
+        "last_reason": "Routine speculation regarding a manager and a young player without official confirmation or a decisive agreement."
+      },
+      "title:andoni iraola set to make trey nyoni the cornerstone of liverpool project": {
+        "count": 1,
+        "title": "Andoni Iraola set to make Trey Nyoni the cornerstone of Liverpool project",
+        "link": "https://thehardtackle.com/transfer-news/2026/12/21/andoni-iraola-set-to-make-trey-nyoni-the-cornerstone-of-liverpool-project",
+        "last_score": 58,
+        "last_reason": "Routine speculation regarding a manager and a young player without official confirmation or a decisive agreement."
+      },
+      "url:https://thehardtackle.com/transfer-news/2026/12/21/ayden-heaven-increasingly-likely-to-stay-at-manchester-united-reason-revealed": {
+        "count": 1,
+        "title": "Ayden Heaven increasingly likely to stay at Manchester United, reason revealed",
+        "link": "https://thehardtackle.com/transfer-news/2026/12/21/ayden-heaven-increasingly-likely-to-stay-at-manchester-united-reason-revealed",
+        "last_score": 63,
+        "last_reason": "Speculative report regarding a player's future and retention without official contract announcements."
+      },
+      "title:ayden heaven increasingly likely to stay at manchester united reason revealed": {
+        "count": 1,
+        "title": "Ayden Heaven increasingly likely to stay at Manchester United, reason revealed",
+        "link": "https://thehardtackle.com/transfer-news/2026/12/21/ayden-heaven-increasingly-likely-to-stay-at-manchester-united-reason-revealed",
+        "last_score": 63,
+        "last_reason": "Speculative report regarding a player's future and retention without official contract announcements."
+      },
+      "url:https://thehardtackle.com/transfer-news/2026/12/21/rodrigo-bentancur-committed-to-tottenham-amid-exit-links": {
+        "count": 1,
+        "title": "Rodrigo Bentancur committed to Tottenham amid exit links",
+        "link": "https://thehardtackle.com/transfer-news/2026/12/21/rodrigo-bentancur-committed-to-tottenham-amid-exit-links",
+        "last_score": 45,
+        "last_reason": "Routine player commitment statement amid minor exit links, lacking a significant transfer development."
+      },
+      "title:rodrigo bentancur committed to tottenham amid exit links": {
+        "count": 1,
+        "title": "Rodrigo Bentancur committed to Tottenham amid exit links",
+        "link": "https://thehardtackle.com/transfer-news/2026/12/21/rodrigo-bentancur-committed-to-tottenham-amid-exit-links",
+        "last_score": 45,
+        "last_reason": "Routine player commitment statement amid minor exit links, lacking a significant transfer development."
+      },
+      "url:https://as.com/futbol/primera/en-busca-del-mejor-mbappe-f202612-n": {
+        "count": 1,
+        "title": "En busca del mejor Mbappé",
+        "link": "https://as.com/futbol/primera/en-busca-del-mejor-mbappe-f202612-n",
+        "last_score": 40,
+        "last_reason": "General statistical projection and birthday feature piece without major club or transfer news."
+      },
+      "title:en busca del mejor mbappé": {
+        "count": 1,
+        "title": "En busca del mejor Mbappé",
+        "link": "https://as.com/futbol/primera/en-busca-del-mejor-mbappe-f202612-n",
+        "last_score": 40,
+        "last_reason": "General statistical projection and birthday feature piece without major club or transfer news."
+      },
+      "url:https://frenchfootballweekly.com/2026/12/21/can-manchester-united-really-be-relegated-at-the-end-of-the-season": {
+        "count": 1,
+        "title": "Can Manchester United really be relegated at the end of the season?",
+        "link": "https://frenchfootballweekly.com/2026/12/21/can-manchester-united-really-be-relegated-at-the-end-of-the-season",
+        "last_score": 43,
+        "last_reason": "Speculative opinion piece discussing a hypothetical relegation scenario without substantive news value."
+      },
+      "title:can manchester united really be relegated at the end of the season": {
+        "count": 1,
+        "title": "Can Manchester United really be relegated at the end of the season?",
+        "link": "https://frenchfootballweekly.com/2026/12/21/can-manchester-united-really-be-relegated-at-the-end-of-the-season",
+        "last_score": 43,
+        "last_reason": "Speculative opinion piece discussing a hypothetical relegation scenario without substantive news value."
       }
     },
     "blacklist": {
@@ -10498,7 +10568,26 @@
         "link": "https://www.footballfancast.com/worse-than-shaw-man-utd-mount-heading-for-bench-after-arsenal",
         "rejections": 2,
         "reason": "Opinion-based player ratings and speculative commentary following a match, which is excluded."
+      },
+      "url:https://www.footballfancast.com/arsenal-madueke-was-even-worse-than-gabriel-vs-man-united": {
+        "title": "3/10 Arsenal star was even worse than Gabriel vs Man Utd",
+        "link": "https://www.footballfancast.com/arsenal-madueke-was-even-worse-than-gabriel-vs-man-united",
+        "rejections": 2,
+        "reason": "Generic player ratings and opinion piece following a fixture, which does not meet the publication threshold."
+      },
+      "title:3/10 arsenal star was even worse than gabriel vs man utd": {
+        "title": "3/10 Arsenal star was even worse than Gabriel vs Man Utd",
+        "link": "https://www.footballfancast.com/arsenal-madueke-was-even-worse-than-gabriel-vs-man-united",
+        "rejections": 2,
+        "reason": "Generic player ratings and opinion piece following a fixture, which does not meet the publication threshold."
       }
     }
+  },
+  "https://bulinews.com/schalke-ayhan-living-the-dream-after-dramatic-late-winner-against-gladbach": {
+    "title": "Schalke’s Ayhan living the dream after dramatic late winner against Gladbach",
+    "normalized_title": "schalkes ayhan living the dream after dramatic late winner against gladbach",
+    "source": "Bulinews",
+    "published": "2026-12-21T06:15:00+00:00",
+    "sent_at": "2026-12-21T06:21:05.367879+00:00"
   }
 }
