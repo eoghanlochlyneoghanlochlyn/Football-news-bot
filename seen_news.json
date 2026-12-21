@@ -10537,18 +10537,18 @@
         "last_reason": "Routine match report describing a late winner in a regular league fixture, lacking major broader news significance."
       },
       "url:https://www.caughtoffside.com/2026/12/21/bruno-fernandes-big-man-united-claim-after-latest-defeat": {
-        "count": 1,
+        "count": 2,
         "title": "“It won’t happen” – Bruno Fernandes makes big Man United claim after latest defeat",
         "link": "https://www.caughtoffside.com/2026/12/21/bruno-fernandes-big-man-united-claim-after-latest-defeat",
         "last_score": 68,
-        "last_reason": "Post-match reaction and player quotes following a regular league match, representing routine commentary rather than major club news."
+        "last_reason": "Contains routine post-match quotes and reaction from a player following a match result rather than a major club decision, official transfer, or significant news event."
       },
       "title:it wont happen – bruno fernandes makes big man united claim after latest defeat": {
-        "count": 1,
+        "count": 2,
         "title": "“It won’t happen” – Bruno Fernandes makes big Man United claim after latest defeat",
         "link": "https://www.caughtoffside.com/2026/12/21/bruno-fernandes-big-man-united-claim-after-latest-defeat",
         "last_score": 68,
-        "last_reason": "Post-match reaction and player quotes following a regular league match, representing routine commentary rather than major club news."
+        "last_reason": "Contains routine post-match quotes and reaction from a player following a match result rather than a major club decision, official transfer, or significant news event."
       },
       "url:https://www.footballfancast.com/ipswich-considering-move-for-oneil-replacement-kim-hellberg-manager": {
         "count": 2,
@@ -10685,6 +10685,18 @@
         "link": "https://www.footballfancast.com/ipswich-considering-move-for-oneil-replacement-kim-hellberg-manager",
         "rejections": 2,
         "reason": "Vague speculation about Ipswich considering a managerial replacement, lacking official confirmation or advanced decisive negotiations."
+      },
+      "url:https://www.caughtoffside.com/2026/12/21/bruno-fernandes-big-man-united-claim-after-latest-defeat": {
+        "title": "“It won’t happen” – Bruno Fernandes makes big Man United claim after latest defeat",
+        "link": "https://www.caughtoffside.com/2026/12/21/bruno-fernandes-big-man-united-claim-after-latest-defeat",
+        "rejections": 2,
+        "reason": "Contains routine post-match quotes and reaction from a player following a match result rather than a major club decision, official transfer, or significant news event."
+      },
+      "title:it wont happen – bruno fernandes makes big man united claim after latest defeat": {
+        "title": "“It won’t happen” – Bruno Fernandes makes big Man United claim after latest defeat",
+        "link": "https://www.caughtoffside.com/2026/12/21/bruno-fernandes-big-man-united-claim-after-latest-defeat",
+        "rejections": 2,
+        "reason": "Contains routine post-match quotes and reaction from a player following a match result rather than a major club decision, official transfer, or significant news event."
       }
     }
   },
@@ -10701,5 +10713,12 @@
     "source": "CaughtOffside",
     "published": "2026-12-21T06:34:17+00:00",
     "sent_at": "2026-12-21T06:41:18.146015+00:00"
+  },
+  "https://thehardtackle.com/transfer-news/2026/12/21/manchester-united-increasingly-unlikely-to-sign-donyell-malen-in-january": {
+    "title": "Manchester United increasingly unlikely to sign Donyell Malen in January",
+    "normalized_title": "manchester united increasingly unlikely to sign donyell malen in january",
+    "source": "The Hard Tackle",
+    "published": "2026-12-21T06:54:13+00:00",
+    "sent_at": "2026-12-21T06:56:03.050385+00:00"
   }
 }
