@@ -12231,18 +12231,32 @@
         "last_reason": "Routine round-up and summary of league standings at the half-way stage of the Frauen-Bundesliga."
       },
       "url:https://football-italia.net/report-emerson-palmieri-agent-met-juventus": {
-        "count": 1,
+        "count": 2,
         "title": "Report Emerson Palmieri agent met with Juventus for January 2027 bargain",
         "link": "https://football-italia.net/report-emerson-palmieri-agent-met-juventus",
         "last_score": 63,
-        "last_reason": "Routine transfer speculation and preliminary agent meetings regarding a player with a recent knee injury."
+        "last_reason": "Routine transfer speculation regarding a meeting and potential January target."
       },
       "title:report emerson palmieri agent met with juventus for january 2027 bargain": {
-        "count": 1,
+        "count": 2,
         "title": "Report Emerson Palmieri agent met with Juventus for January 2027 bargain",
         "link": "https://football-italia.net/report-emerson-palmieri-agent-met-juventus",
         "last_score": 63,
-        "last_reason": "Routine transfer speculation and preliminary agent meetings regarding a player with a recent knee injury."
+        "last_reason": "Routine transfer speculation regarding a meeting and potential January target."
+      },
+      "url:https://bulinews.com/former-borussia-dortmund-boss-among-contenders-replace-wilcox-manchester-united": {
+        "count": 1,
+        "title": "Former Borussia Dortmund boss among contenders to replace Wilcox at Manchester United",
+        "link": "https://bulinews.com/former-borussia-dortmund-boss-among-contenders-replace-wilcox-manchester-united",
+        "last_score": 68,
+        "last_reason": "Vague speculation linking a former Borussia Dortmund figure to a vacant role at Manchester United."
+      },
+      "title:former borussia dortmund boss among contenders to replace wilcox at manchester united": {
+        "count": 1,
+        "title": "Former Borussia Dortmund boss among contenders to replace Wilcox at Manchester United",
+        "link": "https://bulinews.com/former-borussia-dortmund-boss-among-contenders-replace-wilcox-manchester-united",
+        "last_score": 68,
+        "last_reason": "Vague speculation linking a former Borussia Dortmund figure to a vacant role at Manchester United."
       }
     },
     "blacklist": {
@@ -14753,6 +14767,18 @@
         "link": "https://bulinews.com/frauen-bundesliga-bayern-end-hinrunde-perfect-record-hsv-and-mainz-occupy-relegation-spots",
         "rejections": 2,
         "reason": "Routine round-up and summary of league standings at the half-way stage of the Frauen-Bundesliga."
+      },
+      "url:https://football-italia.net/report-emerson-palmieri-agent-met-juventus": {
+        "title": "Report Emerson Palmieri agent met with Juventus for January 2027 bargain",
+        "link": "https://football-italia.net/report-emerson-palmieri-agent-met-juventus",
+        "rejections": 2,
+        "reason": "Routine transfer speculation regarding a meeting and potential January target."
+      },
+      "title:report emerson palmieri agent met with juventus for january 2027 bargain": {
+        "title": "Report Emerson Palmieri agent met with Juventus for January 2027 bargain",
+        "link": "https://football-italia.net/report-emerson-palmieri-agent-met-juventus",
+        "rejections": 2,
+        "reason": "Routine transfer speculation regarding a meeting and potential January target."
       }
     }
   },
