@@ -1,18 +1,4 @@
 {
-  "https://www.football365.com/news/nicolas-jackson-chelsea-sherwood-bayern-munich-no-chance": {
-    "title": "Nicolas Jackson sticking it to Chelsea, Sherwood and Bayern Munich after their ‘no chance’ dig",
-    "normalized_title": "nicolas jackson sticking it to chelsea sherwood and bayern munich after their no chance dig",
-    "source": "Football365",
-    "published": "2026-12-14T12:50:48+00:00",
-    "sent_at": "2026-12-14T12:55:46.603938+00:00"
-  },
-  "https://football-italia.net/malago-results-right-italy-coach-mancini": {
-    "title": "Malagò: ‘Results have proved me right’ over Italy coach Mancini",
-    "normalized_title": "malagò results have proved me right over italy coach mancini",
-    "source": "Football Italia",
-    "published": "2026-12-14T12:55:08+00:00",
-    "sent_at": "2026-12-14T12:55:56.522967+00:00"
-  },
   "https://bulinews.com/every-day-helps-bayern-boss-offers-hope-over-olise-and-urbig-returns-ahead-werder-bremen-clash": {
     "title": "\"Every day helps\" – Bayern boss offers hope over Olise and Urbig returns ahead of Werder Bremen clash",
     "normalized_title": "every day helps – bayern boss offers hope over olise and urbig returns ahead of werder bremen clash",
@@ -11195,18 +11181,32 @@
         "last_reason": "Speculative rumours and generic commentary about Vinicius Jr's future without concrete club actions."
       },
       "url:https://football-italia.net/supercoppa-inter-and-lazio-team-news-as-chivu-gets-calhanoglu-boost": {
-        "count": 1,
+        "count": 2,
         "title": "Supercoppa: Inter and Lazio team news as Chivu gets Calhanoglu boost",
         "link": "https://football-italia.net/supercoppa-inter-and-lazio-team-news-as-chivu-gets-calhanoglu-boost",
-        "last_score": 63,
-        "last_reason": "Routine pre-match team news and minor injury doubts for an upcoming cup match."
+        "last_score": 53,
+        "last_reason": "Routine match preview and team news focusing on pre-match injury doubts and training updates."
       },
       "title:supercoppa inter and lazio team news as chivu gets calhanoglu boost": {
-        "count": 1,
+        "count": 2,
         "title": "Supercoppa: Inter and Lazio team news as Chivu gets Calhanoglu boost",
         "link": "https://football-italia.net/supercoppa-inter-and-lazio-team-news-as-chivu-gets-calhanoglu-boost",
-        "last_score": 63,
-        "last_reason": "Routine pre-match team news and minor injury doubts for an upcoming cup match."
+        "last_score": 53,
+        "last_reason": "Routine match preview and team news focusing on pre-match injury doubts and training updates."
+      },
+      "url:https://bulinews.com/matthaus-warns-bayern-against-january-move-for-havertz-backs-injured-squad-recover": {
+        "count": 1,
+        "title": "Matthäus warns Bayern against January move for Havertz as he backs injured stars to recover",
+        "link": "https://bulinews.com/matthaus-warns-bayern-against-january-move-for-havertz-backs-injured-squad-recover",
+        "last_score": 43,
+        "last_reason": "Consists of pundit opinion and warning regarding a potential transfer."
+      },
+      "title:matthäus warns bayern against january move for havertz as he backs injured stars to recover": {
+        "count": 1,
+        "title": "Matthäus warns Bayern against January move for Havertz as he backs injured stars to recover",
+        "link": "https://bulinews.com/matthaus-warns-bayern-against-january-move-for-havertz-backs-injured-squad-recover",
+        "last_score": 43,
+        "last_reason": "Consists of pundit opinion and warning regarding a potential transfer."
       }
     },
     "blacklist": {
@@ -12253,6 +12253,18 @@
         "link": "https://www.football365.com/news/vinicius-jr-sent-eight-word-warning-over-real-madrid-future-endrick-small-fish",
         "rejections": 2,
         "reason": "Speculative rumours and generic commentary about Vinicius Jr's future without concrete club actions."
+      },
+      "url:https://football-italia.net/supercoppa-inter-and-lazio-team-news-as-chivu-gets-calhanoglu-boost": {
+        "title": "Supercoppa: Inter and Lazio team news as Chivu gets Calhanoglu boost",
+        "link": "https://football-italia.net/supercoppa-inter-and-lazio-team-news-as-chivu-gets-calhanoglu-boost",
+        "rejections": 2,
+        "reason": "Routine match preview and team news focusing on pre-match injury doubts and training updates."
+      },
+      "title:supercoppa inter and lazio team news as chivu gets calhanoglu boost": {
+        "title": "Supercoppa: Inter and Lazio team news as Chivu gets Calhanoglu boost",
+        "link": "https://football-italia.net/supercoppa-inter-and-lazio-team-news-as-chivu-gets-calhanoglu-boost",
+        "rejections": 2,
+        "reason": "Routine match preview and team news focusing on pre-match injury doubts and training updates."
       }
     }
   },
