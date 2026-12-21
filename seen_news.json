@@ -11006,18 +11006,32 @@
         "last_reason": "Vague transfer reports about an impending departure without official confirmation or concrete details."
       },
       "url:https://frenchfootballweekly.com/2026/12/21/real-madrid-endrick-has-agreed-with-ac-milan": {
-        "count": 1,
+        "count": 2,
         "title": "Real Madrid: Endrick has agreed with AC Milan",
         "link": "https://frenchfootballweekly.com/2026/12/21/real-madrid-endrick-has-agreed-with-ac-milan",
-        "last_score": 48,
-        "last_reason": "Vague transfer speculation and an unconfirmed agreement claim without official confirmation from the clubs involved."
+        "last_score": 53,
+        "last_reason": "Vague transfer rumor about an alleged agreement lacking official confirmation or solid details."
       },
       "title:real madrid endrick has agreed with ac milan": {
-        "count": 1,
+        "count": 2,
         "title": "Real Madrid: Endrick has agreed with AC Milan",
         "link": "https://frenchfootballweekly.com/2026/12/21/real-madrid-endrick-has-agreed-with-ac-milan",
-        "last_score": 48,
-        "last_reason": "Vague transfer speculation and an unconfirmed agreement claim without official confirmation from the clubs involved."
+        "last_score": 53,
+        "last_reason": "Vague transfer rumor about an alleged agreement lacking official confirmation or solid details."
+      },
+      "url:https://as.com/futbol/primera/apelacion-retira-la-multa-al-barca-por-julian-alvarez-f202612-n": {
+        "count": 1,
+        "title": "Apelación retira la multa al Barça por Julián Alvarez",
+        "link": "https://as.com/futbol/primera/apelacion-retira-la-multa-al-barca-por-julian-alvarez-f202612-n",
+        "last_score": 58,
+        "last_reason": "Minor disciplinary fine cancellation regarding a player inquiry does not meet the major governance or legal development threshold."
+      },
+      "title:apelación retira la multa al barça por julián alvarez": {
+        "count": 1,
+        "title": "Apelación retira la multa al Barça por Julián Alvarez",
+        "link": "https://as.com/futbol/primera/apelacion-retira-la-multa-al-barca-por-julian-alvarez-f202612-n",
+        "last_score": 58,
+        "last_reason": "Minor disciplinary fine cancellation regarding a player inquiry does not meet the major governance or legal development threshold."
       }
     },
     "blacklist": {
@@ -11836,6 +11850,18 @@
         "link": "https://www.football365.com/news/first-tottenham-transfer-of-the-january-transfer-window-has-been-struck-with-fee-revealed",
         "rejections": 2,
         "reason": "Vague transfer reports about an impending departure without official confirmation or concrete details."
+      },
+      "url:https://frenchfootballweekly.com/2026/12/21/real-madrid-endrick-has-agreed-with-ac-milan": {
+        "title": "Real Madrid: Endrick has agreed with AC Milan",
+        "link": "https://frenchfootballweekly.com/2026/12/21/real-madrid-endrick-has-agreed-with-ac-milan",
+        "rejections": 2,
+        "reason": "Vague transfer rumor about an alleged agreement lacking official confirmation or solid details."
+      },
+      "title:real madrid endrick has agreed with ac milan": {
+        "title": "Real Madrid: Endrick has agreed with AC Milan",
+        "link": "https://frenchfootballweekly.com/2026/12/21/real-madrid-endrick-has-agreed-with-ac-milan",
+        "rejections": 2,
+        "reason": "Vague transfer rumor about an alleged agreement lacking official confirmation or solid details."
       }
     }
   },
