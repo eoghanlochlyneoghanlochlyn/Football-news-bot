@@ -1,25 +1,4 @@
 {
-  "https://bulinews.com/dortmund-and-arsenal-vying-for-milan-prodigy-yanis-messaoudi": {
-    "title": "Dortmund and Arsenal vying for AC Milan prodigy Yanis Messaoudi",
-    "normalized_title": "dortmund and arsenal vying for ac milan prodigy yanis messaoudi",
-    "source": "Bulinews",
-    "published": "2026-12-14T16:55:00+00:00",
-    "sent_at": "2026-12-14T17:01:19.515932+00:00"
-  },
-  "https://www.101greatgoals.com/football/premier-league/manchester-united-going-down-unless-they-spend-big-in-january-says-former-liverpool-captain-gerrard": {
-    "title": "Manchester United are going down unless they spend big in January, says former Liverpool captain Gerrard",
-    "normalized_title": "manchester united are going down unless they spend big in january says former liverpool captain gerrard",
-    "source": "101 Great Goals",
-    "published": "2026-12-14T16:56:55+00:00",
-    "sent_at": "2026-12-14T17:01:29.815505+00:00"
-  },
-  "https://www.caughtoffside.com/2026/12/14/man-united-receive-major-boost-with-69-goal-european-forward-keen-on-old-trafford-move": {
-    "title": "Man United receive major boost with 69-goal European forward keen on Old Trafford move",
-    "normalized_title": "man united receive major boost with 69-goal european forward keen on old trafford move",
-    "source": "CaughtOffside",
-    "published": "2026-12-14T17:00:00+00:00",
-    "sent_at": "2026-12-14T17:01:43.859358+00:00"
-  },
   "https://www.101greatgoals.com/football/premier-league/football-on-tv-boxing-day-christmas-new-year-fixture-changes-december-january-matches-channels-live-online-streams-where-watch-kick-off-times-schedule": {
     "title": "Full list of Premier League fixtures and TV picks over Christmas and New Year",
     "normalized_title": "full list of premier league fixtures and tv picks over christmas and new year",
@@ -11587,18 +11566,46 @@
         "last_reason": "Speculation regarding Villarreal's asking price for Renato Veiga amid Manchester United's interest lacks a confirmed bid or decisive agreement."
       },
       "url:https://www.caughtoffside.com/2026/12/21/romeo-lavia-liverpool-fans-comments-moises-caicedo-chelsea": {
-        "count": 1,
+        "count": 2,
         "title": "Romeo Lavia takes swipe at Liverpool fans with bold claim involving Moises Caicedo",
         "link": "https://www.caughtoffside.com/2026/12/21/romeo-lavia-liverpool-fans-comments-moises-caicedo-chelsea",
         "last_score": 48,
-        "last_reason": "Routine interview comments and player opinions do not meet the threshold for significant news."
+        "last_reason": "Contains routine player comments and historical rivalry remarks rather than substantive transfer or match news."
       },
       "title:romeo lavia takes swipe at liverpool fans with bold claim involving moises caicedo": {
-        "count": 1,
+        "count": 2,
         "title": "Romeo Lavia takes swipe at Liverpool fans with bold claim involving Moises Caicedo",
         "link": "https://www.caughtoffside.com/2026/12/21/romeo-lavia-liverpool-fans-comments-moises-caicedo-chelsea",
         "last_score": 48,
-        "last_reason": "Routine interview comments and player opinions do not meet the threshold for significant news."
+        "last_reason": "Contains routine player comments and historical rivalry remarks rather than substantive transfer or match news."
+      },
+      "url:https://www.football365.com/news/keane-man-utd-star-sky-sports-fury-strays-lost-hunger": {
+        "count": 1,
+        "title": "Keane rips into Man Utd star as Sky Sports pal catches fury strays – ‘He’s lost the hunger’",
+        "link": "https://www.football365.com/news/keane-man-utd-star-sky-sports-fury-strays-lost-hunger",
+        "last_score": 38,
+        "last_reason": "Pundit commentary and criticism following a match do not meet the threshold for major news."
+      },
+      "title:keane rips into man utd star as sky sports pal catches fury strays – hes lost the hunger": {
+        "count": 1,
+        "title": "Keane rips into Man Utd star as Sky Sports pal catches fury strays – ‘He’s lost the hunger’",
+        "link": "https://www.football365.com/news/keane-man-utd-star-sky-sports-fury-strays-lost-hunger",
+        "last_score": 38,
+        "last_reason": "Pundit commentary and criticism following a match do not meet the threshold for major news."
+      },
+      "url:https://bulinews.com/sub-par-bundesliga-season-deny-bayern-stars-bonus-earnings": {
+        "count": 1,
+        "title": "A sub-par Bundesliga season could deny Bayern stars of bonus earnings",
+        "link": "https://bulinews.com/sub-par-bundesliga-season-deny-bayern-stars-bonus-earnings",
+        "last_score": 53,
+        "last_reason": "Speculative or conditional financial impacts on player bonuses based on league standings are not official club decisions or concrete news."
+      },
+      "title:a sub-par bundesliga season could deny bayern stars of bonus earnings": {
+        "count": 1,
+        "title": "A sub-par Bundesliga season could deny Bayern stars of bonus earnings",
+        "link": "https://bulinews.com/sub-par-bundesliga-season-deny-bayern-stars-bonus-earnings",
+        "last_score": 53,
+        "last_reason": "Speculative or conditional financial impacts on player bonuses based on league standings are not official club decisions or concrete news."
       }
     },
     "blacklist": {
@@ -13233,6 +13240,18 @@
         "link": "https://bulinews.com/3-liga-viktoria-koln-top-the-pile-heading-into-2027-fortuna-duesseldorf-end-difficult-year-derby-win-front-49-044-fans",
         "rejections": 2,
         "reason": "Routine lower-division league status update heading into the winter break, lacking major international news value."
+      },
+      "url:https://www.caughtoffside.com/2026/12/21/romeo-lavia-liverpool-fans-comments-moises-caicedo-chelsea": {
+        "title": "Romeo Lavia takes swipe at Liverpool fans with bold claim involving Moises Caicedo",
+        "link": "https://www.caughtoffside.com/2026/12/21/romeo-lavia-liverpool-fans-comments-moises-caicedo-chelsea",
+        "rejections": 2,
+        "reason": "Contains routine player comments and historical rivalry remarks rather than substantive transfer or match news."
+      },
+      "title:romeo lavia takes swipe at liverpool fans with bold claim involving moises caicedo": {
+        "title": "Romeo Lavia takes swipe at Liverpool fans with bold claim involving Moises Caicedo",
+        "link": "https://www.caughtoffside.com/2026/12/21/romeo-lavia-liverpool-fans-comments-moises-caicedo-chelsea",
+        "rejections": 2,
+        "reason": "Contains routine player comments and historical rivalry remarks rather than substantive transfer or match news."
       }
     }
   },
