@@ -1,11 +1,4 @@
 {
-  "https://football-italia.net/galliani-malago-wish-me-lack-leave-2-years": {
-    "title": "Galliani: ‘Malagò wished me luck’ I’ll leave in two years",
-    "normalized_title": "galliani malagò wished me luck ill leave in two years",
-    "source": "Football Italia",
-    "published": "2026-12-14T14:23:04+00:00",
-    "sent_at": "2026-12-14T14:26:10.007053+00:00"
-  },
   "https://bulinews.com/the-same-lahm-reacts-bayern-crisis-talk": {
     "title": "\"It's always the same\" – Lahm reacts to Bayern crisis talk",
     "normalized_title": "its always the same – lahm reacts to bayern crisis talk",
@@ -11377,18 +11370,18 @@
         "last_reason": "General discussion and overview of Manchester United's plans for the January transfer window without specific completed deals or confirmed bids."
       },
       "url:https://www.football365.com/news/man-utd-thiago-brentford-transfer-first-pochettino-signing": {
-        "count": 1,
+        "count": 2,
         "title": "Man Utd want 30-goal Premier League striker as first Pochettino signing in January",
         "link": "https://www.football365.com/news/man-utd-thiago-brentford-transfer-first-pochettino-signing",
-        "last_score": 68,
-        "last_reason": "Routine transfer speculation regarding an enquiry for a player ahead of the transfer window."
+        "last_score": 58,
+        "last_reason": "Routine transfer speculation regarding an initial enquiry without a confirmed agreement or official bid."
       },
       "title:man utd want 30-goal premier league striker as first pochettino signing in january": {
-        "count": 1,
+        "count": 2,
         "title": "Man Utd want 30-goal Premier League striker as first Pochettino signing in January",
         "link": "https://www.football365.com/news/man-utd-thiago-brentford-transfer-first-pochettino-signing",
-        "last_score": 68,
-        "last_reason": "Routine transfer speculation regarding an enquiry for a player ahead of the transfer window."
+        "last_score": 58,
+        "last_reason": "Routine transfer speculation regarding an initial enquiry without a confirmed agreement or official bid."
       }
     },
     "blacklist": {
@@ -12711,6 +12704,18 @@
         "link": "https://www.bbc.co.uk/sport/football/articles/cmvggxz6ve3wo",
         "rejections": 2,
         "reason": "General discussion and overview of Manchester United's plans for the January transfer window without specific completed deals or confirmed bids."
+      },
+      "url:https://www.football365.com/news/man-utd-thiago-brentford-transfer-first-pochettino-signing": {
+        "title": "Man Utd want 30-goal Premier League striker as first Pochettino signing in January",
+        "link": "https://www.football365.com/news/man-utd-thiago-brentford-transfer-first-pochettino-signing",
+        "rejections": 2,
+        "reason": "Routine transfer speculation regarding an initial enquiry without a confirmed agreement or official bid."
+      },
+      "title:man utd want 30-goal premier league striker as first pochettino signing in january": {
+        "title": "Man Utd want 30-goal Premier League striker as first Pochettino signing in January",
+        "link": "https://www.football365.com/news/man-utd-thiago-brentford-transfer-first-pochettino-signing",
+        "rejections": 2,
+        "reason": "Routine transfer speculation regarding an initial enquiry without a confirmed agreement or official bid."
       }
     }
   },
@@ -12930,5 +12935,12 @@
     "source": "101 Great Goals",
     "published": "2026-12-21T14:10:02+00:00",
     "sent_at": "2026-12-21T14:11:03.575835+00:00"
+  },
+  "https://www.cbssports.com/soccer/news/roberto-martinez-takes-usmnt-job-puzzle-of-american-soccer-we-want-to-take-risks": {
+    "title": "Roberto Martinez takes on USMNT job and 'puzzle' of American soccer: 'We want to take risks'",
+    "normalized_title": "roberto martinez takes on usmnt job and puzzle of american soccer we want to take risks",
+    "source": "CBS Sports",
+    "published": "2026-12-21T14:03:11+00:00",
+    "sent_at": "2026-12-21T14:26:20.592321+00:00"
   }
 }
