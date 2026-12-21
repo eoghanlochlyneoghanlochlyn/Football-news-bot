@@ -1,11 +1,4 @@
 {
-  "https://www.football365.com/news/arsenal-want-ramon-como-arteta-intrigued-chelsea-serious": {
-    "title": "Arsenal want unstoppable Spaniard who Arteta is intrigued by – but Chelsea are also serious",
-    "normalized_title": "arsenal want unstoppable spaniard who arteta is intrigued by – but chelsea are also serious",
-    "source": "Football365",
-    "published": "2026-12-14T12:42:03+00:00",
-    "sent_at": "2026-12-14T12:45:55.400170+00:00"
-  },
   "https://www.football365.com/news/nicolas-jackson-chelsea-sherwood-bayern-munich-no-chance": {
     "title": "Nicolas Jackson sticking it to Chelsea, Sherwood and Bayern Munich after their ‘no chance’ dig",
     "normalized_title": "nicolas jackson sticking it to chelsea sherwood and bayern munich after their no chance dig",
@@ -11174,18 +11167,32 @@
         "last_reason": "Speculative report regarding departure rumors and managerial comments on a young player."
       },
       "url:https://football-italia.net/15-italians-serie-a-stars-tevez-testimonial": {
-        "count": 1,
+        "count": 2,
         "title": "15 former Italy internationals and Serie A stars involved in Tevez testimonial",
         "link": "https://football-italia.net/15-italians-serie-a-stars-tevez-testimonial",
-        "last_score": 40,
-        "last_reason": "Covers an exhibition testimonial match for Carlos Tevez, which lacks competitive news value."
+        "last_score": 60,
+        "last_reason": "Covers a friendly testimonial match for Carlos Tevez, which lacks competitive or strategic news significance."
       },
       "title:15 former italy internationals and serie a stars involved in tevez testimonial": {
-        "count": 1,
+        "count": 2,
         "title": "15 former Italy internationals and Serie A stars involved in Tevez testimonial",
         "link": "https://football-italia.net/15-italians-serie-a-stars-tevez-testimonial",
-        "last_score": 40,
-        "last_reason": "Covers an exhibition testimonial match for Carlos Tevez, which lacks competitive news value."
+        "last_score": 60,
+        "last_reason": "Covers a friendly testimonial match for Carlos Tevez, which lacks competitive or strategic news significance."
+      },
+      "url:https://www.football365.com/news/vinicius-jr-sent-eight-word-warning-over-real-madrid-future-endrick-small-fish": {
+        "count": 1,
+        "title": "Vinicius Jr sent eight-word warning over Real Madrid future as Endrick labelled ‘a small fish’",
+        "link": "https://www.football365.com/news/vinicius-jr-sent-eight-word-warning-over-real-madrid-future-endrick-small-fish",
+        "last_score": 58,
+        "last_reason": "Consists of general speculation and commentary regarding Vinicius Jr and Endrick's future without a confirmed transfer action."
+      },
+      "title:vinicius jr sent eight-word warning over real madrid future as endrick labelled a small fish": {
+        "count": 1,
+        "title": "Vinicius Jr sent eight-word warning over Real Madrid future as Endrick labelled ‘a small fish’",
+        "link": "https://www.football365.com/news/vinicius-jr-sent-eight-word-warning-over-real-madrid-future-endrick-small-fish",
+        "last_score": 58,
+        "last_reason": "Consists of general speculation and commentary regarding Vinicius Jr and Endrick's future without a confirmed transfer action."
       }
     },
     "blacklist": {
@@ -12208,6 +12215,18 @@
         "link": "https://frenchfootballweekly.com/2026/12/21/real-madrid-jose-mourinho-puts-a-huge-stop-to-the-departure-rumors-around-thiago-pitarch",
         "rejections": 2,
         "reason": "Speculative report regarding departure rumors and managerial comments on a young player."
+      },
+      "url:https://football-italia.net/15-italians-serie-a-stars-tevez-testimonial": {
+        "title": "15 former Italy internationals and Serie A stars involved in Tevez testimonial",
+        "link": "https://football-italia.net/15-italians-serie-a-stars-tevez-testimonial",
+        "rejections": 2,
+        "reason": "Covers a friendly testimonial match for Carlos Tevez, which lacks competitive or strategic news significance."
+      },
+      "title:15 former italy internationals and serie a stars involved in tevez testimonial": {
+        "title": "15 former Italy internationals and Serie A stars involved in Tevez testimonial",
+        "link": "https://football-italia.net/15-italians-serie-a-stars-tevez-testimonial",
+        "rejections": 2,
+        "reason": "Covers a friendly testimonial match for Carlos Tevez, which lacks competitive or strategic news significance."
       }
     }
   },
