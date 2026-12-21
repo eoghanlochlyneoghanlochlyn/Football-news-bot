@@ -12021,46 +12021,60 @@
         "last_reason": "Routine fixture and TV schedule announcement, which is explicitly excluded from publication."
       },
       "url:https://www.football365.com/news/chelsea-takes-aim-liverpool-fans-regret-2023-decision-blame-klopp-for": {
-        "count": 1,
+        "count": 2,
         "title": "Chelsea star aims dig at Liverpool fans who are ‘first to say bad things’ after 2023 ‘regret’",
         "link": "https://www.football365.com/news/chelsea-takes-aim-liverpool-fans-regret-2023-decision-blame-klopp-for",
         "last_score": 38,
-        "last_reason": "Generic player interview comments and fan reactions, lacking material news value."
+        "last_reason": "Routine player comments and fan reactions do not meet the publication threshold."
       },
       "title:chelsea star aims dig at liverpool fans who are first to say bad things after 2023 regret": {
-        "count": 1,
+        "count": 2,
         "title": "Chelsea star aims dig at Liverpool fans who are ‘first to say bad things’ after 2023 ‘regret’",
         "link": "https://www.football365.com/news/chelsea-takes-aim-liverpool-fans-regret-2023-decision-blame-klopp-for",
         "last_score": 38,
-        "last_reason": "Generic player interview comments and fan reactions, lacking material news value."
+        "last_reason": "Routine player comments and fan reactions do not meet the publication threshold."
       },
       "url:https://frenchfootballweekly.com/2026/12/21/real-madrid-vinicius-jr-responds-to-yan-diomande": {
-        "count": 1,
+        "count": 2,
         "title": "Real Madrid: Vinicius Jr responds to Yan Diomandé",
         "link": "https://frenchfootballweekly.com/2026/12/21/real-madrid-vinicius-jr-responds-to-yan-diomande",
-        "last_score": 33,
-        "last_reason": "Vague social media reaction or message without concrete news substance."
+        "last_score": 43,
+        "last_reason": "Vague social media response and general player remarks lack substantive news value."
       },
       "title:real madrid vinicius jr responds to yan diomandé": {
-        "count": 1,
+        "count": 2,
         "title": "Real Madrid: Vinicius Jr responds to Yan Diomandé",
         "link": "https://frenchfootballweekly.com/2026/12/21/real-madrid-vinicius-jr-responds-to-yan-diomande",
-        "last_score": 33,
-        "last_reason": "Vague social media reaction or message without concrete news substance."
+        "last_score": 43,
+        "last_reason": "Vague social media response and general player remarks lack substantive news value."
       },
       "url:https://www.football365.com/news/ollie-watkins-manchester-united-al-hilal-january-2027-transfer-decision-reached": {
-        "count": 1,
+        "count": 2,
         "title": "Ollie Watkins makes Man Utd transfer decision and explains why",
         "link": "https://www.football365.com/news/ollie-watkins-manchester-united-al-hilal-january-2027-transfer-decision-reached",
         "last_score": 48,
-        "last_reason": "Speculative transfer report regarding a player's stance on a potential move."
+        "last_reason": "Speculative transfer commentary regarding a player's stance without a formal club bid or confirmed agreement."
       },
       "title:ollie watkins makes man utd transfer decision and explains why": {
-        "count": 1,
+        "count": 2,
         "title": "Ollie Watkins makes Man Utd transfer decision and explains why",
         "link": "https://www.football365.com/news/ollie-watkins-manchester-united-al-hilal-january-2027-transfer-decision-reached",
         "last_score": 48,
-        "last_reason": "Speculative transfer report regarding a player's stance on a potential move."
+        "last_reason": "Speculative transfer commentary regarding a player's stance without a formal club bid or confirmed agreement."
+      },
+      "url:https://as.com/futbol/un-barca-lanzado-f202612-n": {
+        "count": 1,
+        "title": "Un Barça lanzado",
+        "link": "https://as.com/futbol/un-barca-lanzado-f202612-n",
+        "last_score": 53,
+        "last_reason": "General league standings overview and managerial praise constitute routine journalistic commentary rather than distinct breaking news."
+      },
+      "title:un barça lanzado": {
+        "count": 1,
+        "title": "Un Barça lanzado",
+        "link": "https://as.com/futbol/un-barca-lanzado-f202612-n",
+        "last_score": 53,
+        "last_reason": "General league standings overview and managerial praise constitute routine journalistic commentary rather than distinct breaking news."
       }
     },
     "blacklist": {
@@ -14283,6 +14297,42 @@
         "link": "https://www.101greatgoals.com/football/premier-league/football-on-tv-boxing-day-christmas-new-year-fixture-changes-december-january-matches-channels-live-online-streams-where-watch-kick-off-times-schedule",
         "rejections": 2,
         "reason": "Routine fixture and TV schedule announcement, which is explicitly excluded from publication."
+      },
+      "url:https://www.football365.com/news/chelsea-takes-aim-liverpool-fans-regret-2023-decision-blame-klopp-for": {
+        "title": "Chelsea star aims dig at Liverpool fans who are ‘first to say bad things’ after 2023 ‘regret’",
+        "link": "https://www.football365.com/news/chelsea-takes-aim-liverpool-fans-regret-2023-decision-blame-klopp-for",
+        "rejections": 2,
+        "reason": "Routine player comments and fan reactions do not meet the publication threshold."
+      },
+      "title:chelsea star aims dig at liverpool fans who are first to say bad things after 2023 regret": {
+        "title": "Chelsea star aims dig at Liverpool fans who are ‘first to say bad things’ after 2023 ‘regret’",
+        "link": "https://www.football365.com/news/chelsea-takes-aim-liverpool-fans-regret-2023-decision-blame-klopp-for",
+        "rejections": 2,
+        "reason": "Routine player comments and fan reactions do not meet the publication threshold."
+      },
+      "url:https://frenchfootballweekly.com/2026/12/21/real-madrid-vinicius-jr-responds-to-yan-diomande": {
+        "title": "Real Madrid: Vinicius Jr responds to Yan Diomandé",
+        "link": "https://frenchfootballweekly.com/2026/12/21/real-madrid-vinicius-jr-responds-to-yan-diomande",
+        "rejections": 2,
+        "reason": "Vague social media response and general player remarks lack substantive news value."
+      },
+      "title:real madrid vinicius jr responds to yan diomandé": {
+        "title": "Real Madrid: Vinicius Jr responds to Yan Diomandé",
+        "link": "https://frenchfootballweekly.com/2026/12/21/real-madrid-vinicius-jr-responds-to-yan-diomande",
+        "rejections": 2,
+        "reason": "Vague social media response and general player remarks lack substantive news value."
+      },
+      "url:https://www.football365.com/news/ollie-watkins-manchester-united-al-hilal-january-2027-transfer-decision-reached": {
+        "title": "Ollie Watkins makes Man Utd transfer decision and explains why",
+        "link": "https://www.football365.com/news/ollie-watkins-manchester-united-al-hilal-january-2027-transfer-decision-reached",
+        "rejections": 2,
+        "reason": "Speculative transfer commentary regarding a player's stance without a formal club bid or confirmed agreement."
+      },
+      "title:ollie watkins makes man utd transfer decision and explains why": {
+        "title": "Ollie Watkins makes Man Utd transfer decision and explains why",
+        "link": "https://www.football365.com/news/ollie-watkins-manchester-united-al-hilal-january-2027-transfer-decision-reached",
+        "rejections": 2,
+        "reason": "Speculative transfer commentary regarding a player's stance without a formal club bid or confirmed agreement."
       }
     }
   },
