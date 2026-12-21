@@ -1,39 +1,4 @@
 {
-  "https://football-italia.net/sarri-can-finally-feel-atalanta-are-my-team": {
-    "title": "Sarri ‘can finally feel Atalanta are my team’ after 3-0 victory",
-    "normalized_title": "sarri can finally feel atalanta are my team after 3-0 victory",
-    "source": "Football Italia",
-    "published": "2026-12-14T20:29:52+00:00",
-    "sent_at": "2026-12-14T20:30:59.870788+00:00"
-  },
-  "https://www.caughtoffside.com/2026/12/14/chelsea-lead-premier-league-interest-in-striker-after-remarkable-36-goal-youth-campaign": {
-    "title": "Chelsea lead Premier League interest in striker after remarkable 36-goal youth campaign",
-    "normalized_title": "chelsea lead premier league interest in striker after remarkable 36-goal youth campaign",
-    "source": "CaughtOffside",
-    "published": "2026-12-14T20:30:00+00:00",
-    "sent_at": "2026-12-14T20:35:57.511254+00:00"
-  },
-  "https://www.101greatgoals.com/football/premier-league/hull-vs-tottenham-live-kinsky-goal-mcburnie-penalty-kudus-handball": {
-    "title": "Hull vs Spurs: Kinsky ‘stinker’ gifts City goal before McBurnie doubles lead on return",
-    "normalized_title": "hull vs spurs kinsky stinker gifts city goal before mcburnie doubles lead on return",
-    "source": "101 Great Goals",
-    "published": "2026-12-14T20:40:35+00:00",
-    "sent_at": "2026-12-14T20:41:03.041636+00:00"
-  },
-  "https://www.footballfancast.com/bye-bye-zirkzee-osimhen-wants-to-join-man-utd": {
-    "title": "Bye-bye Zirkzee: Elite striker is now keen on signing for Man Utd in 2027",
-    "normalized_title": "bye-bye zirkzee elite striker is now keen on signing for man utd in 2027",
-    "source": "FootballFanCast",
-    "published": "2026-12-14T20:45:12+00:00",
-    "sent_at": "2026-12-14T20:45:58.986094+00:00"
-  },
-  "https://www.footballfancast.com/liverpool-working-to-sign-their-brand-new-sadio-mane-sega-mbodji": {
-    "title": "Liverpool now working to sign their brand new Sadio Mane",
-    "normalized_title": "liverpool now working to sign their brand new sadio mane",
-    "source": "FootballFanCast",
-    "published": "2026-12-14T20:45:12+00:00",
-    "sent_at": "2026-12-14T20:46:14.902074+00:00"
-  },
   "https://bulinews.com/fenerbahce-make-shock-approach-for-leverkusen-playmaker-aleix-garcia": {
     "title": "Fenerbahçe make shock approach for Leverkusen playmaker Aleix García",
     "normalized_title": "fenerbahçe make shock approach for leverkusen playmaker aleix garcía",
@@ -12231,32 +12196,32 @@
         "last_reason": "Vague transfer speculation regarding January talks with no concrete official agreements or decisive negotiations."
       },
       "url:https://www.footballfancast.com/liverpool-josh-abe-is-a-bigger-talent-than-ngumoha-and-nyoni": {
-        "count": 1,
+        "count": 2,
         "title": "Liverpool's exciting wonderkid is a bigger talent than Ngumoha and Nyoni",
         "link": "https://www.footballfancast.com/liverpool-josh-abe-is-a-bigger-talent-than-ngumoha-and-nyoni",
-        "last_score": 20,
-        "last_reason": "Opinion-based piece comparing academy players and club form rather than reporting a major concrete development."
+        "last_score": 30,
+        "last_reason": "The article is a speculative opinion piece comparing youth talents and does not report a major official event or verified news."
       },
       "title:liverpools exciting wonderkid is a bigger talent than ngumoha and nyoni": {
-        "count": 1,
+        "count": 2,
         "title": "Liverpool's exciting wonderkid is a bigger talent than Ngumoha and Nyoni",
         "link": "https://www.footballfancast.com/liverpool-josh-abe-is-a-bigger-talent-than-ngumoha-and-nyoni",
-        "last_score": 20,
-        "last_reason": "Opinion-based piece comparing academy players and club form rather than reporting a major concrete development."
+        "last_score": 30,
+        "last_reason": "The article is a speculative opinion piece comparing youth talents and does not report a major official event or verified news."
       },
       "url:https://www.footballfancast.com/their-new-aubameyang-antonio-nusa-ready-to-join-arsenal-in-january": {
-        "count": 1,
+        "count": 2,
         "title": "Their new Aubameyang: £109m star is ready to join Arsenal in January",
         "link": "https://www.footballfancast.com/their-new-aubameyang-antonio-nusa-ready-to-join-arsenal-in-january",
         "last_score": 43,
-        "last_reason": "Speculative transfer report about a potential January signing without official confirmation or a concrete bid."
+        "last_reason": "The summary speculates on potential January signings without concrete bids, negotiations, or official club confirmation."
       },
       "title:their new aubameyang £109m star is ready to join arsenal in january": {
-        "count": 1,
+        "count": 2,
         "title": "Their new Aubameyang: £109m star is ready to join Arsenal in January",
         "link": "https://www.footballfancast.com/their-new-aubameyang-antonio-nusa-ready-to-join-arsenal-in-january",
         "last_score": 43,
-        "last_reason": "Speculative transfer report about a potential January signing without official confirmation or a concrete bid."
+        "last_reason": "The summary speculates on potential January signings without concrete bids, negotiations, or official club confirmation."
       }
     },
     "blacklist": {
@@ -14719,6 +14684,30 @@
         "link": "https://www.footballfancast.com/man-utd-in-talks-to-sign-watkins-who-will-make-fernandes-unstoppable",
         "rejections": 2,
         "reason": "Vague transfer speculation regarding January talks with no concrete official agreements or decisive negotiations."
+      },
+      "url:https://www.footballfancast.com/liverpool-josh-abe-is-a-bigger-talent-than-ngumoha-and-nyoni": {
+        "title": "Liverpool's exciting wonderkid is a bigger talent than Ngumoha and Nyoni",
+        "link": "https://www.footballfancast.com/liverpool-josh-abe-is-a-bigger-talent-than-ngumoha-and-nyoni",
+        "rejections": 2,
+        "reason": "The article is a speculative opinion piece comparing youth talents and does not report a major official event or verified news."
+      },
+      "title:liverpools exciting wonderkid is a bigger talent than ngumoha and nyoni": {
+        "title": "Liverpool's exciting wonderkid is a bigger talent than Ngumoha and Nyoni",
+        "link": "https://www.footballfancast.com/liverpool-josh-abe-is-a-bigger-talent-than-ngumoha-and-nyoni",
+        "rejections": 2,
+        "reason": "The article is a speculative opinion piece comparing youth talents and does not report a major official event or verified news."
+      },
+      "url:https://www.footballfancast.com/their-new-aubameyang-antonio-nusa-ready-to-join-arsenal-in-january": {
+        "title": "Their new Aubameyang: £109m star is ready to join Arsenal in January",
+        "link": "https://www.footballfancast.com/their-new-aubameyang-antonio-nusa-ready-to-join-arsenal-in-january",
+        "rejections": 2,
+        "reason": "The summary speculates on potential January signings without concrete bids, negotiations, or official club confirmation."
+      },
+      "title:their new aubameyang £109m star is ready to join arsenal in january": {
+        "title": "Their new Aubameyang: £109m star is ready to join Arsenal in January",
+        "link": "https://www.footballfancast.com/their-new-aubameyang-antonio-nusa-ready-to-join-arsenal-in-january",
+        "rejections": 2,
+        "reason": "The summary speculates on potential January signings without concrete bids, negotiations, or official club confirmation."
       }
     }
   },
@@ -15099,5 +15088,12 @@
     "source": "Football Italia",
     "published": "2026-12-21T20:23:49+00:00",
     "sent_at": "2026-12-21T20:25:59.503895+00:00"
+  },
+  "https://football-italia.net/report-emerson-palmieri-agent-met-juventus": {
+    "title": "Report Emerson Palmieri agent met with Juventus for January 2027 bargain",
+    "normalized_title": "report emerson palmieri agent met with juventus for january 2027 bargain",
+    "source": "Football Italia",
+    "published": "2026-12-21T20:48:29+00:00",
+    "sent_at": "2026-12-21T20:51:47.095679+00:00"
   }
 }
