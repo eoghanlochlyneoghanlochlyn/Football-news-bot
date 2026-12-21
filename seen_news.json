@@ -12112,18 +12112,32 @@
         "last_reason": "Routine fixture list and where-to-watch guide, which is explicitly excluded from publication."
       },
       "url:https://www.football365.com/news/carragher-pochettino-rashford-unbelievable-man-utd": {
-        "count": 1,
+        "count": 2,
         "title": "Carragher tells Pochettino what to do with Marcus Rashford after ‘unbelievable’ Man Utd moment",
         "link": "https://www.football365.com/news/carragher-pochettino-rashford-unbelievable-man-utd",
-        "last_score": 23,
-        "last_reason": "Pundit commentary and tactical opinions regarding a player's performance, lacking news value."
+        "last_score": 38,
+        "last_reason": "Jamie Carragher offering tactical advice and opinions regarding Marcus Rashford does not meet news value thresholds."
       },
       "title:carragher tells pochettino what to do with marcus rashford after unbelievable man utd moment": {
-        "count": 1,
+        "count": 2,
         "title": "Carragher tells Pochettino what to do with Marcus Rashford after ‘unbelievable’ Man Utd moment",
         "link": "https://www.football365.com/news/carragher-pochettino-rashford-unbelievable-man-utd",
-        "last_score": 23,
-        "last_reason": "Pundit commentary and tactical opinions regarding a player's performance, lacking news value."
+        "last_score": 38,
+        "last_reason": "Jamie Carragher offering tactical advice and opinions regarding Marcus Rashford does not meet news value thresholds."
+      },
+      "url:https://www.caughtoffside.com/2026/12/21/liverpool-lead-race-for-premier-league-sensation-as-80m-asking-price-emerges": {
+        "count": 1,
+        "title": "Liverpool lead race for Premier League sensation as £80m asking price emerges",
+        "link": "https://www.caughtoffside.com/2026/12/21/liverpool-lead-race-for-premier-league-sensation-as-80m-asking-price-emerges",
+        "last_score": 53,
+        "last_reason": "Recycled speculation regarding Adam Wharton's valuation and general interest from various clubs ahead of next summer without a concrete bid or official negotiation."
+      },
+      "title:liverpool lead race for premier league sensation as £80m asking price emerges": {
+        "count": 1,
+        "title": "Liverpool lead race for Premier League sensation as £80m asking price emerges",
+        "link": "https://www.caughtoffside.com/2026/12/21/liverpool-lead-race-for-premier-league-sensation-as-80m-asking-price-emerges",
+        "last_score": 53,
+        "last_reason": "Recycled speculation regarding Adam Wharton's valuation and general interest from various clubs ahead of next summer without a concrete bid or official negotiation."
       }
     },
     "blacklist": {
@@ -14454,6 +14468,18 @@
         "link": "https://www.101greatgoals.com/football/premier-league/boxing-day-fixtures-schedule-kick-off-times-where-to-watch-matches-live-tv-online-streams",
         "rejections": 2,
         "reason": "Routine fixture list and where-to-watch guide, which is explicitly excluded from publication."
+      },
+      "url:https://www.football365.com/news/carragher-pochettino-rashford-unbelievable-man-utd": {
+        "title": "Carragher tells Pochettino what to do with Marcus Rashford after ‘unbelievable’ Man Utd moment",
+        "link": "https://www.football365.com/news/carragher-pochettino-rashford-unbelievable-man-utd",
+        "rejections": 2,
+        "reason": "Jamie Carragher offering tactical advice and opinions regarding Marcus Rashford does not meet news value thresholds."
+      },
+      "title:carragher tells pochettino what to do with marcus rashford after unbelievable man utd moment": {
+        "title": "Carragher tells Pochettino what to do with Marcus Rashford after ‘unbelievable’ Man Utd moment",
+        "link": "https://www.football365.com/news/carragher-pochettino-rashford-unbelievable-man-utd",
+        "rejections": 2,
+        "reason": "Jamie Carragher offering tactical advice and opinions regarding Marcus Rashford does not meet news value thresholds."
       }
     }
   },
