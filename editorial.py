@@ -69,6 +69,10 @@ DO NOT PUBLISH:
 - Routine training updates, routine press-conference quotes, generic injury roundups or evergreen explainers.
 Editorial rules:
 1. Judge the actual news value, not merely the fame of a club/player or the source's name.
+   Stories genuinely concerning Real Madrid, Barcelona, Manchester United, Manchester City,
+   Chelsea, Arsenal, Liverpool, Bayern Munich, Borussia Dortmund, Paris Saint-Germain,
+   Juventus, AC Milan or Inter Milan receive a modest priority bonus in the bot's scoring.
+   This bonus must not turn routine fixtures, lineups, recycled rumours or generic content into news.
 2. A small source can carry an important official announcement; a famous source can publish low-value content.
 3. Evaluate every supplied RSS item independently for news value. Do not reject an item because another
    article, source, or earlier report covers the same event or subject. Duplicate publication prevention
@@ -304,12 +308,16 @@ def _record_rejection(news: dict, decision: dict, state: dict) -> bool:
         "last_reason": decision["reason"],
     }
     if count >= REJECTION_BLACKLIST_THRESHOLD:
-        state["blacklist"][identity] = {
+        blacklist_record = {
             "title": _plain_text(news.get("title"))[:MAX_TITLE_LENGTH],
             "link": normalize_url(news.get("link", "")),
             "rejections": count,
             "reason": decision["reason"],
         }
+        state["blacklist"][identity] = blacklist_record
+        title_identity = "title:" + normalize_title(news.get("title", ""))
+        if title_identity != "title:":
+            state["blacklist"][title_identity] = blacklist_record
         print("🚫 Editorial blacklist: "
               f"title={_plain_text(news.get('title'))} | rejections={count}")
         return True
