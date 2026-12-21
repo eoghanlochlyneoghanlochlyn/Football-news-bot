@@ -1,11 +1,4 @@
 {
-  "https://www.fourfourtwo.com/transfer/arsenal-report-ostracised-star-set-to-be-first-january-transfer": {
-    "title": "Arsenal report: 'Ostracised' star set to be first January transfer",
-    "normalized_title": "arsenal report ostracised star set to be first january transfer",
-    "source": "FourFourTwo",
-    "published": "2026-12-14T15:20:28+00:00",
-    "sent_at": "2026-12-14T15:25:59.161550+00:00"
-  },
   "https://football-italia.net/galliani-mancini-italy-coach-ranieri-resign": {
     "title": "Galliani: ‘Mancini will remain Italy coach, Ranieri resignation accepted’",
     "normalized_title": "galliani mancini will remain italy coach ranieri resignation accepted",
@@ -11475,18 +11468,18 @@
         "last_reason": "Generic pundit opinion and commentary lacking a definitive news event."
       },
       "url:https://bulinews.com/being-whispered-bayern-rumored-offer-neuer-contract-extension": {
-        "count": 1,
+        "count": 2,
         "title": "\"It's being whispered\" – Bayern rumored to offer Neuer a contract extension",
         "link": "https://bulinews.com/being-whispered-bayern-rumored-offer-neuer-contract-extension",
-        "last_score": 48,
-        "last_reason": "Vague rumor based on whispered sources regarding a potential contract extension for Manuel Neuer."
+        "last_score": 53,
+        "last_reason": "Vague rumor based on whispers and hearsay regarding a potential contract extension, lacking concrete club confirmation."
       },
       "title:its being whispered – bayern rumored to offer neuer a contract extension": {
-        "count": 1,
+        "count": 2,
         "title": "\"It's being whispered\" – Bayern rumored to offer Neuer a contract extension",
         "link": "https://bulinews.com/being-whispered-bayern-rumored-offer-neuer-contract-extension",
-        "last_score": 48,
-        "last_reason": "Vague rumor based on whispered sources regarding a potential contract extension for Manuel Neuer."
+        "last_score": 53,
+        "last_reason": "Vague rumor based on whispers and hearsay regarding a potential contract extension, lacking concrete club confirmation."
       }
     },
     "blacklist": {
@@ -12917,6 +12910,18 @@
         "link": "https://www.football365.com/news/man-utd-merson-must-swallow-avoid-relegation-delusional-fernandes-slammed",
         "rejections": 2,
         "reason": "Generic pundit opinion and commentary lacking a definitive news event."
+      },
+      "url:https://bulinews.com/being-whispered-bayern-rumored-offer-neuer-contract-extension": {
+        "title": "\"It's being whispered\" – Bayern rumored to offer Neuer a contract extension",
+        "link": "https://bulinews.com/being-whispered-bayern-rumored-offer-neuer-contract-extension",
+        "rejections": 2,
+        "reason": "Vague rumor based on whispers and hearsay regarding a potential contract extension, lacking concrete club confirmation."
+      },
+      "title:its being whispered – bayern rumored to offer neuer a contract extension": {
+        "title": "\"It's being whispered\" – Bayern rumored to offer Neuer a contract extension",
+        "link": "https://bulinews.com/being-whispered-bayern-rumored-offer-neuer-contract-extension",
+        "rejections": 2,
+        "reason": "Vague rumor based on whispers and hearsay regarding a potential contract extension, lacking concrete club confirmation."
       }
     }
   },
