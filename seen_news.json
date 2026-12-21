@@ -1,11 +1,4 @@
 {
-  "https://bulinews.com/lukeba-unlikely-fit-for-leipzig-showdown-dortmund": {
-    "title": "Lukeba unlikely to be fit for Leipzig's showdown with Dortmund",
-    "normalized_title": "lukeba unlikely to be fit for leipzigs showdown with dortmund",
-    "source": "Bulinews",
-    "published": "2026-12-14T18:21:00+00:00",
-    "sent_at": "2026-12-14T18:25:53.602661+00:00"
-  },
   "https://www.caughtoffside.com/2026/12/14/man-united-offered-chance-to-bring-prolific-51m-star-back-to-the-premier-league": {
     "title": "Man United offered chance to bring prolific £51m star back to the Premier League",
     "normalized_title": "man united offered chance to bring prolific £51m star back to the premier league",
@@ -11972,18 +11965,18 @@
         "last_reason": "Pundit commentary and media opinions regarding former players and club management."
       },
       "url:https://thehardtackle.com/opinion/bruno-fernandes-and-more-tht-fpl-top-transfer-tips-gameweek-17": {
-        "count": 1,
+        "count": 2,
         "title": "Bruno Fernandes and more – THT FPL Top Transfer Tips: Gameweek 17",
         "link": "https://thehardtackle.com/opinion/bruno-fernandes-and-more-tht-fpl-top-transfer-tips-gameweek-17",
-        "last_score": 20,
-        "last_reason": "Fantasy football tips and guides, explicitly excluded from publication."
+        "last_score": 0,
+        "last_reason": "Fantasy football tips and guides are explicitly excluded from publication."
       },
       "title:bruno fernandes and more – tht fpl top transfer tips gameweek 17": {
-        "count": 1,
+        "count": 2,
         "title": "Bruno Fernandes and more – THT FPL Top Transfer Tips: Gameweek 17",
         "link": "https://thehardtackle.com/opinion/bruno-fernandes-and-more-tht-fpl-top-transfer-tips-gameweek-17",
-        "last_score": 20,
-        "last_reason": "Fantasy football tips and guides, explicitly excluded from publication."
+        "last_score": 0,
+        "last_reason": "Fantasy football tips and guides are explicitly excluded from publication."
       },
       "url:https://frenchfootballweekly.com/2026/12/21/serie-a-milan-and-como-part-in-a-draw": {
         "count": 1,
@@ -11998,6 +11991,34 @@
         "link": "https://frenchfootballweekly.com/2026/12/21/serie-a-milan-and-como-part-in-a-draw",
         "last_score": 68,
         "last_reason": "Routine match result reporting for a league draw."
+      },
+      "url:https://www.cbssports.com/soccer/news/how-to-watch-inter-vs-lazio-supercoppa-italiana-prediction-odds-kickoff-time-lineups": {
+        "count": 1,
+        "title": "How to watch Inter vs. Lazio: Supercoppa Italiana prediction, odds, kickoff time, lineups",
+        "link": "https://www.cbssports.com/soccer/news/how-to-watch-inter-vs-lazio-supercoppa-italiana-prediction-odds-kickoff-time-lineups",
+        "last_score": 18,
+        "last_reason": "Match previews, predictions, lineups, and watch guides are explicitly excluded from publication."
+      },
+      "title:how to watch inter vs lazio supercoppa italiana prediction odds kickoff time lineups": {
+        "count": 1,
+        "title": "How to watch Inter vs. Lazio: Supercoppa Italiana prediction, odds, kickoff time, lineups",
+        "link": "https://www.cbssports.com/soccer/news/how-to-watch-inter-vs-lazio-supercoppa-italiana-prediction-odds-kickoff-time-lineups",
+        "last_score": 18,
+        "last_reason": "Match previews, predictions, lineups, and watch guides are explicitly excluded from publication."
+      },
+      "url:https://bulinews.com/dortmund-show-desire-for-psv-dest-salzburg-look-hijack-regula-interest": {
+        "count": 1,
+        "title": "Dortmund show desire for PSV's Dest as Salzburg look to hijack Regula interest",
+        "link": "https://bulinews.com/dortmund-show-desire-for-psv-dest-salzburg-look-hijack-regula-interest",
+        "last_score": 33,
+        "last_reason": "The summary contains routine transfer speculation and vague interest without concrete negotiations or bids."
+      },
+      "title:dortmund show desire for psvs dest as salzburg look to hijack regula interest": {
+        "count": 1,
+        "title": "Dortmund show desire for PSV's Dest as Salzburg look to hijack Regula interest",
+        "link": "https://bulinews.com/dortmund-show-desire-for-psv-dest-salzburg-look-hijack-regula-interest",
+        "last_score": 33,
+        "last_reason": "The summary contains routine transfer speculation and vague interest without concrete negotiations or bids."
       }
     },
     "blacklist": {
@@ -14076,6 +14097,18 @@
         "link": "https://www.football365.com/news/gary-neville-calls-out-rooney-four-man-utd-pundits-carrick-attack",
         "rejections": 2,
         "reason": "Pundit commentary and media opinions regarding former players and club management."
+      },
+      "url:https://thehardtackle.com/opinion/bruno-fernandes-and-more-tht-fpl-top-transfer-tips-gameweek-17": {
+        "title": "Bruno Fernandes and more – THT FPL Top Transfer Tips: Gameweek 17",
+        "link": "https://thehardtackle.com/opinion/bruno-fernandes-and-more-tht-fpl-top-transfer-tips-gameweek-17",
+        "rejections": 2,
+        "reason": "Fantasy football tips and guides are explicitly excluded from publication."
+      },
+      "title:bruno fernandes and more – tht fpl top transfer tips gameweek 17": {
+        "title": "Bruno Fernandes and more – THT FPL Top Transfer Tips: Gameweek 17",
+        "link": "https://thehardtackle.com/opinion/bruno-fernandes-and-more-tht-fpl-top-transfer-tips-gameweek-17",
+        "rejections": 2,
+        "reason": "Fantasy football tips and guides are explicitly excluded from publication."
       }
     }
   },
@@ -14407,5 +14440,12 @@
     "source": "Bulinews",
     "published": "2026-12-21T18:15:00+00:00",
     "sent_at": "2026-12-21T18:21:14.020567+00:00"
+  },
+  "https://frenchfootballweekly.com/2026/12/21/serie-a-milan-and-como-part-in-a-draw": {
+    "title": "Serie A: Milan and Como part in a draw",
+    "normalized_title": "serie a milan and como part in a draw",
+    "source": "French Football Weekly",
+    "published": "2026-12-21T18:20:21+00:00",
+    "sent_at": "2026-12-21T18:26:32.491509+00:00"
   }
 }
