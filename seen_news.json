@@ -11454,32 +11454,32 @@
         "last_reason": "Routine transfer speculation concerning a player's intention to leave, lacking a confirmed deal or bid."
       },
       "url:https://www.fourfourtwo.com/competition/womens-football-2026-wrapped-from-alexia-putellas-blockbuster-transfer-to-jamaica-stunning-the-usa": {
-        "count": 1,
+        "count": 2,
         "title": "Women's football 2026 Wrapped: From Alexia Putellas' blockbuster transfer to Jamaica stunning the USA",
         "link": "https://www.fourfourtwo.com/competition/womens-football-2026-wrapped-from-alexia-putellas-blockbuster-transfer-to-jamaica-stunning-the-usa",
-        "last_score": 45,
-        "last_reason": "An end-of-year review article looking back at past moments from 2026 rather than breaking news."
+        "last_score": 40,
+        "last_reason": "This is a retrospective review or year-in-review summary of past 2026 events rather than breaking news."
       },
       "title:womens football 2026 wrapped from alexia putellas blockbuster transfer to jamaica stunning the usa": {
-        "count": 1,
+        "count": 2,
         "title": "Women's football 2026 Wrapped: From Alexia Putellas' blockbuster transfer to Jamaica stunning the USA",
         "link": "https://www.fourfourtwo.com/competition/womens-football-2026-wrapped-from-alexia-putellas-blockbuster-transfer-to-jamaica-stunning-the-usa",
-        "last_score": 45,
-        "last_reason": "An end-of-year review article looking back at past moments from 2026 rather than breaking news."
+        "last_score": 40,
+        "last_reason": "This is a retrospective review or year-in-review summary of past 2026 events rather than breaking news."
       },
       "url:https://www.football365.com/news/man-utd-merson-must-swallow-avoid-relegation-delusional-fernandes-slammed": {
-        "count": 1,
+        "count": 2,
         "title": "Merson reveals what Man Utd must ‘swallow’ to avoid relegation; ‘delusional’ Fernandes is slammed",
         "link": "https://www.football365.com/news/man-utd-merson-must-swallow-avoid-relegation-delusional-fernandes-slammed",
-        "last_score": 33,
-        "last_reason": "Pundit opinion and commentary piece, lacking concrete club news."
+        "last_score": 28,
+        "last_reason": "Generic pundit opinion and commentary lacking a definitive news event."
       },
       "title:merson reveals what man utd must swallow to avoid relegation delusional fernandes is slammed": {
-        "count": 1,
+        "count": 2,
         "title": "Merson reveals what Man Utd must ‘swallow’ to avoid relegation; ‘delusional’ Fernandes is slammed",
         "link": "https://www.football365.com/news/man-utd-merson-must-swallow-avoid-relegation-delusional-fernandes-slammed",
-        "last_score": 33,
-        "last_reason": "Pundit opinion and commentary piece, lacking concrete club news."
+        "last_score": 28,
+        "last_reason": "Generic pundit opinion and commentary lacking a definitive news event."
       }
     },
     "blacklist": {
@@ -12886,6 +12886,30 @@
         "link": "https://football-italia.net/mancini-five-word-message-tevez-messi-aguero",
         "rejections": 2,
         "reason": "Exhibition/testimonial match social media post and photo, not competitive news."
+      },
+      "url:https://www.fourfourtwo.com/competition/womens-football-2026-wrapped-from-alexia-putellas-blockbuster-transfer-to-jamaica-stunning-the-usa": {
+        "title": "Women's football 2026 Wrapped: From Alexia Putellas' blockbuster transfer to Jamaica stunning the USA",
+        "link": "https://www.fourfourtwo.com/competition/womens-football-2026-wrapped-from-alexia-putellas-blockbuster-transfer-to-jamaica-stunning-the-usa",
+        "rejections": 2,
+        "reason": "This is a retrospective review or year-in-review summary of past 2026 events rather than breaking news."
+      },
+      "title:womens football 2026 wrapped from alexia putellas blockbuster transfer to jamaica stunning the usa": {
+        "title": "Women's football 2026 Wrapped: From Alexia Putellas' blockbuster transfer to Jamaica stunning the USA",
+        "link": "https://www.fourfourtwo.com/competition/womens-football-2026-wrapped-from-alexia-putellas-blockbuster-transfer-to-jamaica-stunning-the-usa",
+        "rejections": 2,
+        "reason": "This is a retrospective review or year-in-review summary of past 2026 events rather than breaking news."
+      },
+      "url:https://www.football365.com/news/man-utd-merson-must-swallow-avoid-relegation-delusional-fernandes-slammed": {
+        "title": "Merson reveals what Man Utd must ‘swallow’ to avoid relegation; ‘delusional’ Fernandes is slammed",
+        "link": "https://www.football365.com/news/man-utd-merson-must-swallow-avoid-relegation-delusional-fernandes-slammed",
+        "rejections": 2,
+        "reason": "Generic pundit opinion and commentary lacking a definitive news event."
+      },
+      "title:merson reveals what man utd must swallow to avoid relegation delusional fernandes is slammed": {
+        "title": "Merson reveals what Man Utd must ‘swallow’ to avoid relegation; ‘delusional’ Fernandes is slammed",
+        "link": "https://www.football365.com/news/man-utd-merson-must-swallow-avoid-relegation-delusional-fernandes-slammed",
+        "rejections": 2,
+        "reason": "Generic pundit opinion and commentary lacking a definitive news event."
       }
     }
   },
