@@ -1,11 +1,4 @@
 {
-  "https://www.football365.com/news/man-utd-relegation-dogfight-four-players-never-play-again-mediawatch": {
-    "title": "Eagle-eyed Man Utd legend spots relegation danger as four stars may have played their final game",
-    "normalized_title": "eagle-eyed man utd legend spots relegation danger as four stars may have played their final game",
-    "source": "Football365",
-    "published": "2026-12-14T12:19:04+00:00",
-    "sent_at": "2026-12-14T12:20:51.476207+00:00"
-  },
   "https://frenchfootballweekly.com/2026/12/14/arsenal-mikel-arteta-is-still-in-shock-from-kylian-mbappe": {
     "title": "Arsenal: Mikel Arteta is still in shock from Kylian Mbappé",
     "normalized_title": "arsenal mikel arteta is still in shock from kylian mbappé",
@@ -11153,18 +11146,46 @@
         "last_reason": "Speculative transfer interest linking West Ham with Harrison Reed without a confirmed bid or agreement."
       },
       "url:https://football-italia.net/roma-1-week-off-3-losses-fans-boos": {
-        "count": 1,
+        "count": 2,
         "title": "Roma given a week off after three straight defeats and fans’ boos",
         "link": "https://football-italia.net/roma-1-week-off-3-losses-fans-boos",
-        "last_score": 60,
-        "last_reason": "Routine report about Roma coach Gian Piero Gasperini giving players a short break following a poor run of form, not a major structural club decision."
+        "last_score": 68,
+        "last_reason": "Routine team management update regarding a week off for players following poor results, lacking major club decision impact like a sacking or appointment."
       },
       "title:roma given a week off after three straight defeats and fans boos": {
-        "count": 1,
+        "count": 2,
         "title": "Roma given a week off after three straight defeats and fans’ boos",
         "link": "https://football-italia.net/roma-1-week-off-3-losses-fans-boos",
-        "last_score": 60,
-        "last_reason": "Routine report about Roma coach Gian Piero Gasperini giving players a short break following a poor run of form, not a major structural club decision."
+        "last_score": 68,
+        "last_reason": "Routine team management update regarding a week off for players following poor results, lacking major club decision impact like a sacking or appointment."
+      },
+      "url:https://thehardtackle.com/transfer-news/2026/12/21/leeds-united-rule-out-zaidu-sanusi-move-continue-left-wing-back-search": {
+        "count": 1,
+        "title": "Leeds United rule out Zaidu Sanusi move, continue left wing-back search",
+        "link": "https://thehardtackle.com/transfer-news/2026/12/21/leeds-united-rule-out-zaidu-sanusi-move-continue-left-wing-back-search",
+        "last_score": 50,
+        "last_reason": "Routine report about a club ruling out a potential transfer target."
+      },
+      "title:leeds united rule out zaidu sanusi move continue left wing-back search": {
+        "count": 1,
+        "title": "Leeds United rule out Zaidu Sanusi move, continue left wing-back search",
+        "link": "https://thehardtackle.com/transfer-news/2026/12/21/leeds-united-rule-out-zaidu-sanusi-move-continue-left-wing-back-search",
+        "last_score": 50,
+        "last_reason": "Routine report about a club ruling out a potential transfer target."
+      },
+      "url:https://frenchfootballweekly.com/2026/12/21/real-madrid-jose-mourinho-puts-a-huge-stop-to-the-departure-rumors-around-thiago-pitarch": {
+        "count": 1,
+        "title": "Real Madrid: José Mourinho puts a huge stop to the departure rumors around Thiago Pitarch",
+        "link": "https://frenchfootballweekly.com/2026/12/21/real-madrid-jose-mourinho-puts-a-huge-stop-to-the-departure-rumors-around-thiago-pitarch",
+        "last_score": 68,
+        "last_reason": "Speculative comments regarding player departure rumors rather than a major official announcement."
+      },
+      "title:real madrid josé mourinho puts a huge stop to the departure rumors around thiago pitarch": {
+        "count": 1,
+        "title": "Real Madrid: José Mourinho puts a huge stop to the departure rumors around Thiago Pitarch",
+        "link": "https://frenchfootballweekly.com/2026/12/21/real-madrid-jose-mourinho-puts-a-huge-stop-to-the-departure-rumors-around-thiago-pitarch",
+        "last_score": 68,
+        "last_reason": "Speculative comments regarding player departure rumors rather than a major official announcement."
       }
     },
     "blacklist": {
@@ -12151,6 +12172,18 @@
         "link": "https://www.footballfancast.com/west-ham-increasingly-likely-to-sign-harrison-reed-transfer-parker",
         "rejections": 2,
         "reason": "Speculative transfer interest linking West Ham with Harrison Reed without a confirmed bid or agreement."
+      },
+      "url:https://football-italia.net/roma-1-week-off-3-losses-fans-boos": {
+        "title": "Roma given a week off after three straight defeats and fans’ boos",
+        "link": "https://football-italia.net/roma-1-week-off-3-losses-fans-boos",
+        "rejections": 2,
+        "reason": "Routine team management update regarding a week off for players following poor results, lacking major club decision impact like a sacking or appointment."
+      },
+      "title:roma given a week off after three straight defeats and fans boos": {
+        "title": "Roma given a week off after three straight defeats and fans’ boos",
+        "link": "https://football-italia.net/roma-1-week-off-3-losses-fans-boos",
+        "rejections": 2,
+        "reason": "Routine team management update regarding a week off for players following poor results, lacking major club decision impact like a sacking or appointment."
       }
     }
   },
