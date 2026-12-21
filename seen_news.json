@@ -1,18 +1,4 @@
 {
-  "https://football-italia.net/spalletti-a-pleasure-see-kenan-yildiz-juventus": {
-    "title": "Spalletti: ‘A pleasure to see Kenan Yildiz, Juventus attacking potential not normal’",
-    "normalized_title": "spalletti a pleasure to see kenan yildiz juventus attacking potential not normal",
-    "source": "Football Italia",
-    "published": "2026-12-14T19:41:39+00:00",
-    "sent_at": "2026-12-14T19:46:12.290148+00:00"
-  },
-  "https://www.footballfancast.com/game-changer-arsenal-in-talks-to-seal-nusa-best-signing-since-rice": {
-    "title": "He's a game-changer: Arsenal in talks to seal their best signing since Rice",
-    "normalized_title": "hes a game-changer arsenal in talks to seal their best signing since rice",
-    "source": "FootballFanCast",
-    "published": "2026-12-14T19:45:12+00:00",
-    "sent_at": "2026-12-14T19:46:26.037852+00:00"
-  },
   "https://www.caughtoffside.com/2026/12/14/man-united-target-e45m-rated-argentine-midfielder-as-january-transfer-battle-intensifies": {
     "title": "Man United target €45m-rated Argentine midfielder as January transfer battle intensifies",
     "normalized_title": "man united target €45m-rated argentine midfielder as january transfer battle intensifies",
@@ -12084,18 +12070,46 @@
         "last_reason": "Vague transfer speculation regarding general European interest in goalkeeper Gregor Kobel without concrete bids or advanced negotiations."
       },
       "url:https://football-italia.net/supercoppa-italiana-inter-vs-lazio-probable": {
-        "count": 1,
+        "count": 2,
         "title": "Supercoppa Italiana: Inter vs. Lazio probable line-ups",
         "link": "https://football-italia.net/supercoppa-italiana-inter-vs-lazio-probable",
-        "last_score": 28,
-        "last_reason": "Routine match preview and probable line-ups for the Supercoppa Italiana, which are explicitly excluded from publication."
+        "last_score": 38,
+        "last_reason": "Probable line-ups and match preview for the Supercoppa Italiana, which are explicitly excluded from publication."
       },
       "title:supercoppa italiana inter vs lazio probable line-ups": {
-        "count": 1,
+        "count": 2,
         "title": "Supercoppa Italiana: Inter vs. Lazio probable line-ups",
         "link": "https://football-italia.net/supercoppa-italiana-inter-vs-lazio-probable",
-        "last_score": 28,
-        "last_reason": "Routine match preview and probable line-ups for the Supercoppa Italiana, which are explicitly excluded from publication."
+        "last_score": 38,
+        "last_reason": "Probable line-ups and match preview for the Supercoppa Italiana, which are explicitly excluded from publication."
+      },
+      "url:https://www.caughtoffside.com/2026/12/21/man-utd-urged-to-sign-29-year-old-premier-league-star-to-rescue-their-season": {
+        "count": 1,
+        "title": "Man Utd urged to sign 29-year-old Premier League star to rescue their season",
+        "link": "https://www.caughtoffside.com/2026/12/21/man-utd-urged-to-sign-29-year-old-premier-league-star-to-rescue-their-season",
+        "last_score": 48,
+        "last_reason": "Routine pundit opinion and urging by Ian Wright regarding potential transfer targets, not an official club move or advanced negotiation."
+      },
+      "title:man utd urged to sign 29-year-old premier league star to rescue their season": {
+        "count": 1,
+        "title": "Man Utd urged to sign 29-year-old Premier League star to rescue their season",
+        "link": "https://www.caughtoffside.com/2026/12/21/man-utd-urged-to-sign-29-year-old-premier-league-star-to-rescue-their-season",
+        "last_score": 48,
+        "last_reason": "Routine pundit opinion and urging by Ian Wright regarding potential transfer targets, not an official club move or advanced negotiation."
+      },
+      "url:https://www.101greatgoals.com/football/premier-league/boxing-day-fixtures-schedule-kick-off-times-where-to-watch-matches-live-tv-online-streams": {
+        "count": 1,
+        "title": "Full list of Boxing Day Premier League fixtures, where to watch and start times",
+        "link": "https://www.101greatgoals.com/football/premier-league/boxing-day-fixtures-schedule-kick-off-times-where-to-watch-matches-live-tv-online-streams",
+        "last_score": 20,
+        "last_reason": "Routine fixture list, schedule, and where-to-watch guide for Boxing Day matches, which are explicitly excluded."
+      },
+      "title:full list of boxing day premier league fixtures where to watch and start times": {
+        "count": 1,
+        "title": "Full list of Boxing Day Premier League fixtures, where to watch and start times",
+        "link": "https://www.101greatgoals.com/football/premier-league/boxing-day-fixtures-schedule-kick-off-times-where-to-watch-matches-live-tv-online-streams",
+        "last_score": 20,
+        "last_reason": "Routine fixture list, schedule, and where-to-watch guide for Boxing Day matches, which are explicitly excluded."
       }
     },
     "blacklist": {
@@ -14390,6 +14404,18 @@
         "link": "https://bulinews.com/real-madrid-psg-and-manchester-united-named-among-suitors-for-dortmund-shot-stopper-kobel",
         "rejections": 2,
         "reason": "Vague transfer speculation regarding general European interest in goalkeeper Gregor Kobel without concrete bids or advanced negotiations."
+      },
+      "url:https://football-italia.net/supercoppa-italiana-inter-vs-lazio-probable": {
+        "title": "Supercoppa Italiana: Inter vs. Lazio probable line-ups",
+        "link": "https://football-italia.net/supercoppa-italiana-inter-vs-lazio-probable",
+        "rejections": 2,
+        "reason": "Probable line-ups and match preview for the Supercoppa Italiana, which are explicitly excluded from publication."
+      },
+      "title:supercoppa italiana inter vs lazio probable line-ups": {
+        "title": "Supercoppa Italiana: Inter vs. Lazio probable line-ups",
+        "link": "https://football-italia.net/supercoppa-italiana-inter-vs-lazio-probable",
+        "rejections": 2,
+        "reason": "Probable line-ups and match preview for the Supercoppa Italiana, which are explicitly excluded from publication."
       }
     }
   },
