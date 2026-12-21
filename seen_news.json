@@ -11363,18 +11363,32 @@
         "last_reason": "This is a generic opinion ranking list of Premier League clubs, which does not meet news value criteria."
       },
       "url:https://www.bbc.co.uk/sport/football/articles/cmvggxz6ve3wo": {
-        "count": 1,
+        "count": 2,
         "title": "Striker, centre-back and left-back - rock bottom Man Utd's January transfer plan",
         "link": "https://www.bbc.co.uk/sport/football/articles/cmvggxz6ve3wo",
         "last_score": 40,
-        "last_reason": "The summary is too vague and discusses general January transfer plans rather than a confirmed or decisive negotiation."
+        "last_reason": "General discussion and overview of Manchester United's plans for the January transfer window without specific completed deals or confirmed bids."
       },
       "title:striker centre-back and left-back - rock bottom man utds january transfer plan": {
-        "count": 1,
+        "count": 2,
         "title": "Striker, centre-back and left-back - rock bottom Man Utd's January transfer plan",
         "link": "https://www.bbc.co.uk/sport/football/articles/cmvggxz6ve3wo",
         "last_score": 40,
-        "last_reason": "The summary is too vague and discusses general January transfer plans rather than a confirmed or decisive negotiation."
+        "last_reason": "General discussion and overview of Manchester United's plans for the January transfer window without specific completed deals or confirmed bids."
+      },
+      "url:https://www.football365.com/news/man-utd-thiago-brentford-transfer-first-pochettino-signing": {
+        "count": 1,
+        "title": "Man Utd want 30-goal Premier League striker as first Pochettino signing in January",
+        "link": "https://www.football365.com/news/man-utd-thiago-brentford-transfer-first-pochettino-signing",
+        "last_score": 68,
+        "last_reason": "Routine transfer speculation regarding an enquiry for a player ahead of the transfer window."
+      },
+      "title:man utd want 30-goal premier league striker as first pochettino signing in january": {
+        "count": 1,
+        "title": "Man Utd want 30-goal Premier League striker as first Pochettino signing in January",
+        "link": "https://www.football365.com/news/man-utd-thiago-brentford-transfer-first-pochettino-signing",
+        "last_score": 68,
+        "last_reason": "Routine transfer speculation regarding an enquiry for a player ahead of the transfer window."
       }
     },
     "blacklist": {
@@ -12685,6 +12699,18 @@
         "link": "https://www.fourfourtwo.com/competition/ranking-the-20-premier-league-clubs-by-who-would-have-the-best-christmas-night-out",
         "rejections": 2,
         "reason": "This is a generic opinion ranking list of Premier League clubs, which does not meet news value criteria."
+      },
+      "url:https://www.bbc.co.uk/sport/football/articles/cmvggxz6ve3wo": {
+        "title": "Striker, centre-back and left-back - rock bottom Man Utd's January transfer plan",
+        "link": "https://www.bbc.co.uk/sport/football/articles/cmvggxz6ve3wo",
+        "rejections": 2,
+        "reason": "General discussion and overview of Manchester United's plans for the January transfer window without specific completed deals or confirmed bids."
+      },
+      "title:striker centre-back and left-back - rock bottom man utds january transfer plan": {
+        "title": "Striker, centre-back and left-back - rock bottom Man Utd's January transfer plan",
+        "link": "https://www.bbc.co.uk/sport/football/articles/cmvggxz6ve3wo",
+        "rejections": 2,
+        "reason": "General discussion and overview of Manchester United's plans for the January transfer window without specific completed deals or confirmed bids."
       }
     }
   },
