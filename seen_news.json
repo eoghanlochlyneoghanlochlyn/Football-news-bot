@@ -1,11 +1,4 @@
 {
-  "https://football-italia.net/arsenal-director-berta-contacted-by-serie-a": {
-    "title": "Arsenal director Berta: ‘I was contacted by Serie A clubs but chose Premier League’",
-    "normalized_title": "arsenal director berta i was contacted by serie a clubs but chose premier league",
-    "source": "Football Italia",
-    "published": "2026-12-14T09:35:00+00:00",
-    "sent_at": "2026-12-14T09:36:52.011422+00:00"
-  },
   "https://www.fourfourtwo.com/quiz/the-big-manchester-city-crossword": {
     "title": "The Big Manchester City Crossword",
     "normalized_title": "the big manchester city crossword",
@@ -10894,18 +10887,18 @@
         "last_reason": "Generic report on player reactions to a match incident without significant disciplinary or legal consequences."
       },
       "url:https://frenchfootballweekly.com/2026/12/21/its-done-for-kylian-mbappe": {
-        "count": 1,
+        "count": 2,
         "title": "It’s done for Kylian Mbappé",
         "link": "https://frenchfootballweekly.com/2026/12/21/its-done-for-kylian-mbappe",
-        "last_score": 45,
-        "last_reason": "The summary is incomplete and too vague to clearly establish the specific record or milestone achieved by Kylian Mbappé."
+        "last_score": 65,
+        "last_reason": "Summary is incomplete and cuts off mid-sentence, failing to establish the full context of the milestone."
       },
       "title:its done for kylian mbappé": {
-        "count": 1,
+        "count": 2,
         "title": "It’s done for Kylian Mbappé",
         "link": "https://frenchfootballweekly.com/2026/12/21/its-done-for-kylian-mbappe",
-        "last_score": 45,
-        "last_reason": "The summary is incomplete and too vague to clearly establish the specific record or milestone achieved by Kylian Mbappé."
+        "last_score": 65,
+        "last_reason": "Summary is incomplete and cuts off mid-sentence, failing to establish the full context of the milestone."
       },
       "url:https://www.football365.com/news/real-madrid-mourinho-makes-vinicius-jr-arsenal-stance-clear-after-another-benching": {
         "count": 2,
@@ -10922,32 +10915,32 @@
         "last_reason": "Relies on routine transfer speculation regarding Vinicius Jr and a reported stance on an Arsenal move following a benching."
       },
       "url:https://www.transfermarkt.co.uk/the-100-most-valuable-british-football-clubs-man-united-6th-rangers-24th-portsmouth-43rd/view/news/488863": {
-        "count": 1,
+        "count": 2,
         "title": "The 100 Most Valuable British Football Clubs: Man United 6th, Celtic 26th",
         "link": "https://www.transfermarkt.co.uk/the-100-most-valuable-british-football-clubs-man-united-6th-rangers-24th-portsmouth-43rd/view/news/488863",
-        "last_score": 53,
-        "last_reason": "Generic valuation list of British clubs without a major breaking news event."
+        "last_score": 48,
+        "last_reason": "A general valuation list of clubs without a specific breaking news event."
       },
       "title:the 100 most valuable british football clubs man united 6th celtic 26th": {
-        "count": 1,
+        "count": 2,
         "title": "The 100 Most Valuable British Football Clubs: Man United 6th, Celtic 26th",
         "link": "https://www.transfermarkt.co.uk/the-100-most-valuable-british-football-clubs-man-united-6th-rangers-24th-portsmouth-43rd/view/news/488863",
-        "last_score": 53,
-        "last_reason": "Generic valuation list of British clubs without a major breaking news event."
+        "last_score": 48,
+        "last_reason": "A general valuation list of clubs without a specific breaking news event."
       },
       "url:https://www.football365.com/news/watkins-to-man-utd-agreement-claim-made-as-he-could-become-highest-earner": {
-        "count": 1,
+        "count": 2,
         "title": "Watkins to Man Utd ‘agreement’ claim made as he could become ‘highest earner’",
         "link": "https://www.football365.com/news/watkins-to-man-utd-agreement-claim-made-as-he-could-become-highest-earner",
-        "last_score": 48,
-        "last_reason": "Vague transfer speculation and unverified claims regarding Ollie Watkins and Manchester United."
+        "last_score": 58,
+        "last_reason": "Routine transfer speculation and reported interest ahead of an upcoming window."
       },
       "title:watkins to man utd agreement claim made as he could become highest earner": {
-        "count": 1,
+        "count": 2,
         "title": "Watkins to Man Utd ‘agreement’ claim made as he could become ‘highest earner’",
         "link": "https://www.football365.com/news/watkins-to-man-utd-agreement-claim-made-as-he-could-become-highest-earner",
-        "last_score": 48,
-        "last_reason": "Vague transfer speculation and unverified claims regarding Ollie Watkins and Manchester United."
+        "last_score": 58,
+        "last_reason": "Routine transfer speculation and reported interest ahead of an upcoming window."
       }
     },
     "blacklist": {
@@ -11502,6 +11495,42 @@
         "link": "https://www.football365.com/news/real-madrid-mourinho-makes-vinicius-jr-arsenal-stance-clear-after-another-benching",
         "rejections": 2,
         "reason": "Relies on routine transfer speculation regarding Vinicius Jr and a reported stance on an Arsenal move following a benching."
+      },
+      "url:https://frenchfootballweekly.com/2026/12/21/its-done-for-kylian-mbappe": {
+        "title": "It’s done for Kylian Mbappé",
+        "link": "https://frenchfootballweekly.com/2026/12/21/its-done-for-kylian-mbappe",
+        "rejections": 2,
+        "reason": "Summary is incomplete and cuts off mid-sentence, failing to establish the full context of the milestone."
+      },
+      "title:its done for kylian mbappé": {
+        "title": "It’s done for Kylian Mbappé",
+        "link": "https://frenchfootballweekly.com/2026/12/21/its-done-for-kylian-mbappe",
+        "rejections": 2,
+        "reason": "Summary is incomplete and cuts off mid-sentence, failing to establish the full context of the milestone."
+      },
+      "url:https://www.transfermarkt.co.uk/the-100-most-valuable-british-football-clubs-man-united-6th-rangers-24th-portsmouth-43rd/view/news/488863": {
+        "title": "The 100 Most Valuable British Football Clubs: Man United 6th, Celtic 26th",
+        "link": "https://www.transfermarkt.co.uk/the-100-most-valuable-british-football-clubs-man-united-6th-rangers-24th-portsmouth-43rd/view/news/488863",
+        "rejections": 2,
+        "reason": "A general valuation list of clubs without a specific breaking news event."
+      },
+      "title:the 100 most valuable british football clubs man united 6th celtic 26th": {
+        "title": "The 100 Most Valuable British Football Clubs: Man United 6th, Celtic 26th",
+        "link": "https://www.transfermarkt.co.uk/the-100-most-valuable-british-football-clubs-man-united-6th-rangers-24th-portsmouth-43rd/view/news/488863",
+        "rejections": 2,
+        "reason": "A general valuation list of clubs without a specific breaking news event."
+      },
+      "url:https://www.football365.com/news/watkins-to-man-utd-agreement-claim-made-as-he-could-become-highest-earner": {
+        "title": "Watkins to Man Utd ‘agreement’ claim made as he could become ‘highest earner’",
+        "link": "https://www.football365.com/news/watkins-to-man-utd-agreement-claim-made-as-he-could-become-highest-earner",
+        "rejections": 2,
+        "reason": "Routine transfer speculation and reported interest ahead of an upcoming window."
+      },
+      "title:watkins to man utd agreement claim made as he could become highest earner": {
+        "title": "Watkins to Man Utd ‘agreement’ claim made as he could become ‘highest earner’",
+        "link": "https://www.football365.com/news/watkins-to-man-utd-agreement-claim-made-as-he-could-become-highest-earner",
+        "rejections": 2,
+        "reason": "Routine transfer speculation and reported interest ahead of an upcoming window."
       }
     }
   },
