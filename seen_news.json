@@ -10635,18 +10635,32 @@
         "last_reason": "Speculative transfer interest without concrete negotiations, bids, or official developments."
       },
       "url:https://thehardtackle.com/transfer-news/2026/12/21/arsenal-willing-to-break-transfer-record-to-sign-antonio-nusa": {
-        "count": 1,
+        "count": 2,
         "title": "Arsenal willing to break transfer record to sign Antonio Nusa",
         "link": "https://thehardtackle.com/transfer-news/2026/12/21/arsenal-willing-to-break-transfer-record-to-sign-antonio-nusa",
-        "last_score": 63,
-        "last_reason": "Routine transfer speculation and interest without any official bid, agreement, or decisive negotiation mentioned."
+        "last_score": 58,
+        "last_reason": "This is routine transfer speculation without any confirmed bid or signed contract."
       },
       "title:arsenal willing to break transfer record to sign antonio nusa": {
-        "count": 1,
+        "count": 2,
         "title": "Arsenal willing to break transfer record to sign Antonio Nusa",
         "link": "https://thehardtackle.com/transfer-news/2026/12/21/arsenal-willing-to-break-transfer-record-to-sign-antonio-nusa",
-        "last_score": 63,
-        "last_reason": "Routine transfer speculation and interest without any official bid, agreement, or decisive negotiation mentioned."
+        "last_score": 58,
+        "last_reason": "This is routine transfer speculation without any confirmed bid or signed contract."
+      },
+      "url:https://www.football365.com/news/man-utd-owen-worried-pochettino-arsenal": {
+        "count": 1,
+        "title": "Man Utd: Owen ‘worried’ by Pochettino claim after loss to Arsenal – ‘He’s got to be more pragmatic’",
+        "link": "https://www.football365.com/news/man-utd-owen-worried-pochettino-arsenal",
+        "last_score": 48,
+        "last_reason": "This is generic opinion and punditry following a match, lacking material new news."
+      },
+      "title:man utd owen worried by pochettino claim after loss to arsenal – hes got to be more pragmatic": {
+        "count": 1,
+        "title": "Man Utd: Owen ‘worried’ by Pochettino claim after loss to Arsenal – ‘He’s got to be more pragmatic’",
+        "link": "https://www.football365.com/news/man-utd-owen-worried-pochettino-arsenal",
+        "last_score": 48,
+        "last_reason": "This is generic opinion and punditry following a match, lacking material new news."
       }
     },
     "blacklist": {
@@ -10841,6 +10855,18 @@
         "link": "https://www.footballfancast.com/spurs-can-bench-solanke-with-deal-to-sign-pavlidis",
         "rejections": 2,
         "reason": "Speculative transfer interest without concrete negotiations, bids, or official developments."
+      },
+      "url:https://thehardtackle.com/transfer-news/2026/12/21/arsenal-willing-to-break-transfer-record-to-sign-antonio-nusa": {
+        "title": "Arsenal willing to break transfer record to sign Antonio Nusa",
+        "link": "https://thehardtackle.com/transfer-news/2026/12/21/arsenal-willing-to-break-transfer-record-to-sign-antonio-nusa",
+        "rejections": 2,
+        "reason": "This is routine transfer speculation without any confirmed bid or signed contract."
+      },
+      "title:arsenal willing to break transfer record to sign antonio nusa": {
+        "title": "Arsenal willing to break transfer record to sign Antonio Nusa",
+        "link": "https://thehardtackle.com/transfer-news/2026/12/21/arsenal-willing-to-break-transfer-record-to-sign-antonio-nusa",
+        "rejections": 2,
+        "reason": "This is routine transfer speculation without any confirmed bid or signed contract."
       }
     }
   },
