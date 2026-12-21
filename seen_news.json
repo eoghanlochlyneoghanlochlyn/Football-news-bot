@@ -11426,18 +11426,18 @@
         "last_reason": "The summary contains no information about Roberto Martinez being named boss of the United States."
       },
       "url:https://www.football365.com/news/liverpool-game-over-winger-decided-leave-anfield-fabrizio-romano": {
-        "count": 1,
+        "count": 2,
         "title": "Liverpool: GAME OVER as winger has ‘decided to leave’ Anfield – Fabrizio Romano",
         "link": "https://www.football365.com/news/liverpool-game-over-winger-decided-leave-anfield-fabrizio-romano",
         "last_score": 68,
-        "last_reason": "Routine transfer speculation concerning a player's intention to leave, lacking a confirmed deal or bid."
+        "last_reason": "Vague summary referencing an exit-linked winger wanting to leave Liverpool, duplicating details covered more thoroughly in item 0."
       },
       "title:liverpool game over as winger has decided to leave anfield – fabrizio romano": {
-        "count": 1,
+        "count": 2,
         "title": "Liverpool: GAME OVER as winger has ‘decided to leave’ Anfield – Fabrizio Romano",
         "link": "https://www.football365.com/news/liverpool-game-over-winger-decided-leave-anfield-fabrizio-romano",
         "last_score": 68,
-        "last_reason": "Routine transfer speculation concerning a player's intention to leave, lacking a confirmed deal or bid."
+        "last_reason": "Vague summary referencing an exit-linked winger wanting to leave Liverpool, duplicating details covered more thoroughly in item 0."
       },
       "url:https://www.fourfourtwo.com/competition/womens-football-2026-wrapped-from-alexia-putellas-blockbuster-transfer-to-jamaica-stunning-the-usa": {
         "count": 2,
@@ -11480,6 +11480,20 @@
         "link": "https://bulinews.com/being-whispered-bayern-rumored-offer-neuer-contract-extension",
         "last_score": 53,
         "last_reason": "Vague rumor based on whispers and hearsay regarding a potential contract extension, lacking concrete club confirmation."
+      },
+      "url:https://www.football365.com/news/man-utd-form-comparison-relegated-premier-league-teams": {
+        "count": 1,
+        "title": "Rotten Man Utd leakier than 12 of last 15 relegated Premier League sides…",
+        "link": "https://www.football365.com/news/man-utd-form-comparison-relegated-premier-league-teams",
+        "last_score": 38,
+        "last_reason": "Opinion and statistical comparison piece regarding Manchester United's defensive record rather than hard news."
+      },
+      "title:rotten man utd leakier than 12 of last 15 relegated premier league sides…": {
+        "count": 1,
+        "title": "Rotten Man Utd leakier than 12 of last 15 relegated Premier League sides…",
+        "link": "https://www.football365.com/news/man-utd-form-comparison-relegated-premier-league-teams",
+        "last_score": 38,
+        "last_reason": "Opinion and statistical comparison piece regarding Manchester United's defensive record rather than hard news."
       }
     },
     "blacklist": {
@@ -12922,6 +12936,18 @@
         "link": "https://bulinews.com/being-whispered-bayern-rumored-offer-neuer-contract-extension",
         "rejections": 2,
         "reason": "Vague rumor based on whispers and hearsay regarding a potential contract extension, lacking concrete club confirmation."
+      },
+      "url:https://www.football365.com/news/liverpool-game-over-winger-decided-leave-anfield-fabrizio-romano": {
+        "title": "Liverpool: GAME OVER as winger has ‘decided to leave’ Anfield – Fabrizio Romano",
+        "link": "https://www.football365.com/news/liverpool-game-over-winger-decided-leave-anfield-fabrizio-romano",
+        "rejections": 2,
+        "reason": "Vague summary referencing an exit-linked winger wanting to leave Liverpool, duplicating details covered more thoroughly in item 0."
+      },
+      "title:liverpool game over as winger has decided to leave anfield – fabrizio romano": {
+        "title": "Liverpool: GAME OVER as winger has ‘decided to leave’ Anfield – Fabrizio Romano",
+        "link": "https://www.football365.com/news/liverpool-game-over-winger-decided-leave-anfield-fabrizio-romano",
+        "rejections": 2,
+        "reason": "Vague summary referencing an exit-linked winger wanting to leave Liverpool, duplicating details covered more thoroughly in item 0."
       }
     }
   },
@@ -13169,5 +13195,12 @@
     "source": "Football Italia",
     "published": "2026-12-21T15:03:17+00:00",
     "sent_at": "2026-12-21T15:06:37.019033+00:00"
+  },
+  "https://football-italia.net/lazio-assure-will-avoid-transfer-restrictions": {
+    "title": "Lazio assure they will avoid transfer restrictions in January 2027 window",
+    "normalized_title": "lazio assure they will avoid transfer restrictions in january 2027 window",
+    "source": "Football Italia",
+    "published": "2026-12-21T15:26:50+00:00",
+    "sent_at": "2026-12-21T15:31:16.916383+00:00"
   }
 }
