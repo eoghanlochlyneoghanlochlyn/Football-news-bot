@@ -1,18 +1,4 @@
 {
-  "https://bulinews.com/leverkusen-veto-winter-sale-quansah-chelsea-and-manchester-united-circle": {
-    "title": "Leverkusen veto winter sale of Quansah as Chelsea and Manchester United circle",
-    "normalized_title": "leverkusen veto winter sale of quansah as chelsea and manchester united circle",
-    "source": "Bulinews",
-    "published": "2026-12-14T19:18:00+00:00",
-    "sent_at": "2026-12-14T19:21:03.127478+00:00"
-  },
-  "https://frenchfootballweekly.com/2026/12/14/fc-barcelona-hansi-flick-tempers-for-his-extension": {
-    "title": "FC Barcelona: Hansi Flick tempers for his extension",
-    "normalized_title": "fc barcelona hansi flick tempers for his extension",
-    "source": "French Football Weekly",
-    "published": "2026-12-14T19:20:40+00:00",
-    "sent_at": "2026-12-14T19:21:14.588938+00:00"
-  },
   "https://football-italia.net/serie-a-atalanta-3-0-genoa-krstovic-cant-stop": {
     "title": "Serie A | Atalanta 3-0 Genoa: Krstovic can’t stop and Dea leapfrog Napoli",
     "normalized_title": "serie a | atalanta 3-0 genoa krstovic cant stop and dea leapfrog napoli",
@@ -12021,18 +12007,60 @@
         "last_reason": "Mentions Udinese's interest and director quotes regarding Artem Dovbyk, but it remains speculative interest and potential loan talks rather than a confirmed move."
       },
       "url:https://www.101greatgoals.com/football/premier-league/football-on-tv-boxing-day-christmas-new-year-fixture-changes-december-january-matches-channels-live-online-streams-where-watch-kick-off-times-schedule": {
-        "count": 1,
+        "count": 2,
         "title": "Full list of Premier League fixtures and TV picks over Christmas and New Year",
         "link": "https://www.101greatgoals.com/football/premier-league/football-on-tv-boxing-day-christmas-new-year-fixture-changes-december-january-matches-channels-live-online-streams-where-watch-kick-off-times-schedule",
-        "last_score": 10,
-        "last_reason": "Routine television fixture and schedule list, which is explicitly excluded from publication."
+        "last_score": 20,
+        "last_reason": "Routine fixture and TV schedule announcement, which is explicitly excluded from publication."
       },
       "title:full list of premier league fixtures and tv picks over christmas and new year": {
-        "count": 1,
+        "count": 2,
         "title": "Full list of Premier League fixtures and TV picks over Christmas and New Year",
         "link": "https://www.101greatgoals.com/football/premier-league/football-on-tv-boxing-day-christmas-new-year-fixture-changes-december-january-matches-channels-live-online-streams-where-watch-kick-off-times-schedule",
-        "last_score": 10,
-        "last_reason": "Routine television fixture and schedule list, which is explicitly excluded from publication."
+        "last_score": 20,
+        "last_reason": "Routine fixture and TV schedule announcement, which is explicitly excluded from publication."
+      },
+      "url:https://www.football365.com/news/chelsea-takes-aim-liverpool-fans-regret-2023-decision-blame-klopp-for": {
+        "count": 1,
+        "title": "Chelsea star aims dig at Liverpool fans who are ‘first to say bad things’ after 2023 ‘regret’",
+        "link": "https://www.football365.com/news/chelsea-takes-aim-liverpool-fans-regret-2023-decision-blame-klopp-for",
+        "last_score": 38,
+        "last_reason": "Generic player interview comments and fan reactions, lacking material news value."
+      },
+      "title:chelsea star aims dig at liverpool fans who are first to say bad things after 2023 regret": {
+        "count": 1,
+        "title": "Chelsea star aims dig at Liverpool fans who are ‘first to say bad things’ after 2023 ‘regret’",
+        "link": "https://www.football365.com/news/chelsea-takes-aim-liverpool-fans-regret-2023-decision-blame-klopp-for",
+        "last_score": 38,
+        "last_reason": "Generic player interview comments and fan reactions, lacking material news value."
+      },
+      "url:https://frenchfootballweekly.com/2026/12/21/real-madrid-vinicius-jr-responds-to-yan-diomande": {
+        "count": 1,
+        "title": "Real Madrid: Vinicius Jr responds to Yan Diomandé",
+        "link": "https://frenchfootballweekly.com/2026/12/21/real-madrid-vinicius-jr-responds-to-yan-diomande",
+        "last_score": 33,
+        "last_reason": "Vague social media reaction or message without concrete news substance."
+      },
+      "title:real madrid vinicius jr responds to yan diomandé": {
+        "count": 1,
+        "title": "Real Madrid: Vinicius Jr responds to Yan Diomandé",
+        "link": "https://frenchfootballweekly.com/2026/12/21/real-madrid-vinicius-jr-responds-to-yan-diomande",
+        "last_score": 33,
+        "last_reason": "Vague social media reaction or message without concrete news substance."
+      },
+      "url:https://www.football365.com/news/ollie-watkins-manchester-united-al-hilal-january-2027-transfer-decision-reached": {
+        "count": 1,
+        "title": "Ollie Watkins makes Man Utd transfer decision and explains why",
+        "link": "https://www.football365.com/news/ollie-watkins-manchester-united-al-hilal-january-2027-transfer-decision-reached",
+        "last_score": 48,
+        "last_reason": "Speculative transfer report regarding a player's stance on a potential move."
+      },
+      "title:ollie watkins makes man utd transfer decision and explains why": {
+        "count": 1,
+        "title": "Ollie Watkins makes Man Utd transfer decision and explains why",
+        "link": "https://www.football365.com/news/ollie-watkins-manchester-united-al-hilal-january-2027-transfer-decision-reached",
+        "last_score": 48,
+        "last_reason": "Speculative transfer report regarding a player's stance on a potential move."
       }
     },
     "blacklist": {
@@ -14243,6 +14271,18 @@
         "link": "https://www.footballfancast.com/thanks-to-ajala-taty-castellanos-officially-finished-at-west-ham",
         "rejections": 2,
         "reason": "Opinion and speculation regarding a player's future at West Ham following an academy match performance."
+      },
+      "url:https://www.101greatgoals.com/football/premier-league/football-on-tv-boxing-day-christmas-new-year-fixture-changes-december-january-matches-channels-live-online-streams-where-watch-kick-off-times-schedule": {
+        "title": "Full list of Premier League fixtures and TV picks over Christmas and New Year",
+        "link": "https://www.101greatgoals.com/football/premier-league/football-on-tv-boxing-day-christmas-new-year-fixture-changes-december-january-matches-channels-live-online-streams-where-watch-kick-off-times-schedule",
+        "rejections": 2,
+        "reason": "Routine fixture and TV schedule announcement, which is explicitly excluded from publication."
+      },
+      "title:full list of premier league fixtures and tv picks over christmas and new year": {
+        "title": "Full list of Premier League fixtures and TV picks over Christmas and New Year",
+        "link": "https://www.101greatgoals.com/football/premier-league/football-on-tv-boxing-day-christmas-new-year-fixture-changes-december-january-matches-channels-live-online-streams-where-watch-kick-off-times-schedule",
+        "rejections": 2,
+        "reason": "Routine fixture and TV schedule announcement, which is explicitly excluded from publication."
       }
     }
   },
@@ -14602,5 +14642,19 @@
     "source": "Bulinews",
     "published": "2026-12-21T19:02:00+00:00",
     "sent_at": "2026-12-21T19:06:15.833122+00:00"
+  },
+  "https://football-italia.net/udinese-favourites-for-dovbyk-bologna-loan": {
+    "title": "Udinese favourites for Dovbyk after failure of Bologna loan spell",
+    "normalized_title": "udinese favourites for dovbyk after failure of bologna loan spell",
+    "source": "Football Italia",
+    "published": "2026-12-21T19:14:06+00:00",
+    "sent_at": "2026-12-21T19:21:55.541534+00:00"
+  },
+  "https://as.com/futbol/irune-la-pionera-de-la-fabrica-f202612-n": {
+    "title": "Irune, la pionera de La Fábrica",
+    "normalized_title": "irune la pionera de la fábrica",
+    "source": "AS - Real Madrid",
+    "published": "2026-12-21T19:16:45+00:00",
+    "sent_at": "2026-12-21T19:22:04.543912+00:00"
   }
 }
