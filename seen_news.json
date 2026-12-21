@@ -10649,18 +10649,32 @@
         "last_reason": "This is routine transfer speculation without any confirmed bid or signed contract."
       },
       "url:https://www.football365.com/news/man-utd-owen-worried-pochettino-arsenal": {
-        "count": 1,
+        "count": 2,
         "title": "Man Utd: Owen ‘worried’ by Pochettino claim after loss to Arsenal – ‘He’s got to be more pragmatic’",
         "link": "https://www.football365.com/news/man-utd-owen-worried-pochettino-arsenal",
-        "last_score": 48,
-        "last_reason": "This is generic opinion and punditry following a match, lacking material new news."
+        "last_score": 43,
+        "last_reason": "This is generic pundit opinion and tactical criticism rather than significant club news."
       },
       "title:man utd owen worried by pochettino claim after loss to arsenal – hes got to be more pragmatic": {
-        "count": 1,
+        "count": 2,
         "title": "Man Utd: Owen ‘worried’ by Pochettino claim after loss to Arsenal – ‘He’s got to be more pragmatic’",
         "link": "https://www.football365.com/news/man-utd-owen-worried-pochettino-arsenal",
+        "last_score": 43,
+        "last_reason": "This is generic pundit opinion and tactical criticism rather than significant club news."
+      },
+      "url:https://www.caughtoffside.com/2026/12/21/sky-pundit-pinpoints-man-united-improvement-at-arsenal": {
+        "count": 1,
+        "title": "Sky pundit pinpoints why Man United’s improvement wasn’t enough at Arsenal",
+        "link": "https://www.caughtoffside.com/2026/12/21/sky-pundit-pinpoints-man-united-improvement-at-arsenal",
         "last_score": 48,
-        "last_reason": "This is generic opinion and punditry following a match, lacking material new news."
+        "last_reason": "This item primarily contains post-match pundit analysis and commentary on a completed match rather than a major new club development."
+      },
+      "title:sky pundit pinpoints why man uniteds improvement wasnt enough at arsenal": {
+        "count": 1,
+        "title": "Sky pundit pinpoints why Man United’s improvement wasn’t enough at Arsenal",
+        "link": "https://www.caughtoffside.com/2026/12/21/sky-pundit-pinpoints-man-united-improvement-at-arsenal",
+        "last_score": 48,
+        "last_reason": "This item primarily contains post-match pundit analysis and commentary on a completed match rather than a major new club development."
       }
     },
     "blacklist": {
@@ -10867,6 +10881,18 @@
         "link": "https://thehardtackle.com/transfer-news/2026/12/21/arsenal-willing-to-break-transfer-record-to-sign-antonio-nusa",
         "rejections": 2,
         "reason": "This is routine transfer speculation without any confirmed bid or signed contract."
+      },
+      "url:https://www.football365.com/news/man-utd-owen-worried-pochettino-arsenal": {
+        "title": "Man Utd: Owen ‘worried’ by Pochettino claim after loss to Arsenal – ‘He’s got to be more pragmatic’",
+        "link": "https://www.football365.com/news/man-utd-owen-worried-pochettino-arsenal",
+        "rejections": 2,
+        "reason": "This is generic pundit opinion and tactical criticism rather than significant club news."
+      },
+      "title:man utd owen worried by pochettino claim after loss to arsenal – hes got to be more pragmatic": {
+        "title": "Man Utd: Owen ‘worried’ by Pochettino claim after loss to Arsenal – ‘He’s got to be more pragmatic’",
+        "link": "https://www.football365.com/news/man-utd-owen-worried-pochettino-arsenal",
+        "rejections": 2,
+        "reason": "This is generic pundit opinion and tactical criticism rather than significant club news."
       }
     }
   },
