@@ -10775,46 +10775,46 @@
         "last_reason": "Generic opinion piece and tactical analysis discussing Barcelona's performance with ten men."
       },
       "url:https://www.football365.com/news/moyes-sack-followed-by-rival-hijack-everton-minerals": {
-        "count": 1,
+        "count": 2,
         "title": "Moyes sack should be followed by rival hijack but Everton do not have the minerals",
         "link": "https://www.football365.com/news/moyes-sack-followed-by-rival-hijack-everton-minerals",
-        "last_score": 20,
-        "last_reason": "Opinion piece about David Moyes and Everton without any official club decision announced."
+        "last_score": 30,
+        "last_reason": "Opinion piece discussing David Moyes and Everton without reporting a concrete club decision, transfer, or news event."
       },
       "title:moyes sack should be followed by rival hijack but everton do not have the minerals": {
-        "count": 1,
+        "count": 2,
         "title": "Moyes sack should be followed by rival hijack but Everton do not have the minerals",
         "link": "https://www.football365.com/news/moyes-sack-followed-by-rival-hijack-everton-minerals",
-        "last_score": 20,
-        "last_reason": "Opinion piece about David Moyes and Everton without any official club decision announced."
+        "last_score": 30,
+        "last_reason": "Opinion piece discussing David Moyes and Everton without reporting a concrete club decision, transfer, or news event."
       },
       "url:https://www.footballfancast.com/west-ham-unearthed-bigger-talent-than-ajala-golambeckis": {
-        "count": 1,
+        "count": 2,
         "title": "West Ham have already unearthed a bigger talent than Ajala",
         "link": "https://www.footballfancast.com/west-ham-unearthed-bigger-talent-than-ajala-golambeckis",
-        "last_score": 15,
-        "last_reason": "Generic opinion and academy comparison article."
+        "last_score": 25,
+        "last_reason": "Opinion and comparison article regarding West Ham academy graduates, lacking a major news event."
       },
       "title:west ham have already unearthed a bigger talent than ajala": {
-        "count": 1,
+        "count": 2,
         "title": "West Ham have already unearthed a bigger talent than Ajala",
         "link": "https://www.footballfancast.com/west-ham-unearthed-bigger-talent-than-ajala-golambeckis",
-        "last_score": 15,
-        "last_reason": "Generic opinion and academy comparison article."
+        "last_score": 25,
+        "last_reason": "Opinion and comparison article regarding West Ham academy graduates, lacking a major news event."
       },
       "url:https://www.football365.com/news/man-utd-transfers-romano-update-veiga-simakan-mateta": {
-        "count": 1,
+        "count": 2,
         "title": "Man Utd transfers: Romano gives huge update on five targets and three potential exits",
         "link": "https://www.football365.com/news/man-utd-transfers-romano-update-veiga-simakan-mateta",
         "last_score": 48,
-        "last_reason": "General transfer speculation and routine updates on multiple targets without confirmed deals or bids."
+        "last_reason": "Recycled transfer speculation and general updates on multiple targets and exits without a confirmed bid or official agreement."
       },
       "title:man utd transfers romano gives huge update on five targets and three potential exits": {
-        "count": 1,
+        "count": 2,
         "title": "Man Utd transfers: Romano gives huge update on five targets and three potential exits",
         "link": "https://www.football365.com/news/man-utd-transfers-romano-update-veiga-simakan-mateta",
         "last_score": 48,
-        "last_reason": "General transfer speculation and routine updates on multiple targets without confirmed deals or bids."
+        "last_reason": "Recycled transfer speculation and general updates on multiple targets and exits without a confirmed bid or official agreement."
       }
     },
     "blacklist": {
@@ -11129,6 +11129,42 @@
         "link": "https://as.com/futbol/primera/flick-y-la-paradoja-del-barca-con-10-f202612-n",
         "rejections": 2,
         "reason": "Generic opinion piece and tactical analysis discussing Barcelona's performance with ten men."
+      },
+      "url:https://www.football365.com/news/moyes-sack-followed-by-rival-hijack-everton-minerals": {
+        "title": "Moyes sack should be followed by rival hijack but Everton do not have the minerals",
+        "link": "https://www.football365.com/news/moyes-sack-followed-by-rival-hijack-everton-minerals",
+        "rejections": 2,
+        "reason": "Opinion piece discussing David Moyes and Everton without reporting a concrete club decision, transfer, or news event."
+      },
+      "title:moyes sack should be followed by rival hijack but everton do not have the minerals": {
+        "title": "Moyes sack should be followed by rival hijack but Everton do not have the minerals",
+        "link": "https://www.football365.com/news/moyes-sack-followed-by-rival-hijack-everton-minerals",
+        "rejections": 2,
+        "reason": "Opinion piece discussing David Moyes and Everton without reporting a concrete club decision, transfer, or news event."
+      },
+      "url:https://www.footballfancast.com/west-ham-unearthed-bigger-talent-than-ajala-golambeckis": {
+        "title": "West Ham have already unearthed a bigger talent than Ajala",
+        "link": "https://www.footballfancast.com/west-ham-unearthed-bigger-talent-than-ajala-golambeckis",
+        "rejections": 2,
+        "reason": "Opinion and comparison article regarding West Ham academy graduates, lacking a major news event."
+      },
+      "title:west ham have already unearthed a bigger talent than ajala": {
+        "title": "West Ham have already unearthed a bigger talent than Ajala",
+        "link": "https://www.footballfancast.com/west-ham-unearthed-bigger-talent-than-ajala-golambeckis",
+        "rejections": 2,
+        "reason": "Opinion and comparison article regarding West Ham academy graduates, lacking a major news event."
+      },
+      "url:https://www.football365.com/news/man-utd-transfers-romano-update-veiga-simakan-mateta": {
+        "title": "Man Utd transfers: Romano gives huge update on five targets and three potential exits",
+        "link": "https://www.football365.com/news/man-utd-transfers-romano-update-veiga-simakan-mateta",
+        "rejections": 2,
+        "reason": "Recycled transfer speculation and general updates on multiple targets and exits without a confirmed bid or official agreement."
+      },
+      "title:man utd transfers romano gives huge update on five targets and three potential exits": {
+        "title": "Man Utd transfers: Romano gives huge update on five targets and three potential exits",
+        "link": "https://www.football365.com/news/man-utd-transfers-romano-update-veiga-simakan-mateta",
+        "rejections": 2,
+        "reason": "Recycled transfer speculation and general updates on multiple targets and exits without a confirmed bid or official agreement."
       }
     }
   },
