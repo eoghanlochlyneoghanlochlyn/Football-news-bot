@@ -11293,18 +11293,18 @@
         "last_reason": "Routine match preview and tournament rules explanation, lacking distinct breaking news."
       },
       "url:https://www.football365.com/news/rio-ngumoha-shocked-liverpool-reach-decision-accepting-bayern-munich-bid": {
-        "count": 1,
+        "count": 2,
         "title": "Rio Ngumoha: ‘Shocked’ Liverpool reach decision on accepting Bayern Munich bid",
         "link": "https://www.football365.com/news/rio-ngumoha-shocked-liverpool-reach-decision-accepting-bayern-munich-bid",
-        "last_score": 53,
-        "last_reason": "Speculative transfer report about a potential future bid without a confirmed offer or agreement."
+        "last_score": 63,
+        "last_reason": "The summary discusses speculative future interest and internal reactions without a confirmed bid, signed contract, or official club announcement."
       },
       "title:rio ngumoha shocked liverpool reach decision on accepting bayern munich bid": {
-        "count": 1,
+        "count": 2,
         "title": "Rio Ngumoha: ‘Shocked’ Liverpool reach decision on accepting Bayern Munich bid",
         "link": "https://www.football365.com/news/rio-ngumoha-shocked-liverpool-reach-decision-accepting-bayern-munich-bid",
-        "last_score": 53,
-        "last_reason": "Speculative transfer report about a potential future bid without a confirmed offer or agreement."
+        "last_score": 63,
+        "last_reason": "The summary discusses speculative future interest and internal reactions without a confirmed bid, signed contract, or official club announcement."
       },
       "url:https://bulinews.com/felix-nmecha-reveals-secret-behind-his-improved-goalscoring-form-this-season": {
         "count": 2,
@@ -11321,18 +11321,32 @@
         "last_reason": "Routine player interview explaining recent form, lacking significant news value."
       },
       "url:https://www.101greatgoals.com/news/transfers/richarlison-to-snub-manchester-united-after-giving-green-light-to-trabzonspor-switch": {
-        "count": 1,
+        "count": 2,
         "title": "Richarlison to snub Manchester United after giving green light to Trabzonspor switch",
         "link": "https://www.101greatgoals.com/news/transfers/richarlison-to-snub-manchester-united-after-giving-green-light-to-trabzonspor-switch",
         "last_score": 48,
-        "last_reason": "Unsubstantiated transfer rumour about Richarlison moving to Trabzonspor."
+        "last_reason": "The claim regarding Richarlison moving to Trabzonspor and snubbing Manchester United lacks official confirmation or a high-credibility source report in the provided text."
       },
       "title:richarlison to snub manchester united after giving green light to trabzonspor switch": {
-        "count": 1,
+        "count": 2,
         "title": "Richarlison to snub Manchester United after giving green light to Trabzonspor switch",
         "link": "https://www.101greatgoals.com/news/transfers/richarlison-to-snub-manchester-united-after-giving-green-light-to-trabzonspor-switch",
         "last_score": 48,
-        "last_reason": "Unsubstantiated transfer rumour about Richarlison moving to Trabzonspor."
+        "last_reason": "The claim regarding Richarlison moving to Trabzonspor and snubbing Manchester United lacks official confirmation or a high-credibility source report in the provided text."
+      },
+      "url:https://as.com/futbol/primera/el-desolador-dato-del-depor-ante-los-tres-grandes-11-puntos-de-los-ultimos-141-f202612-n": {
+        "count": 1,
+        "title": "El desolador dato del Depor ante los tres grandes: 11 puntos de los últimos 141",
+        "link": "https://as.com/futbol/primera/el-desolador-dato-del-depor-ante-los-tres-grandes-11-puntos-de-los-ultimos-141-f202612-n",
+        "last_score": 35,
+        "last_reason": "The article discusses historical statistics and past match results rather than a major current news event."
+      },
+      "title:el desolador dato del depor ante los tres grandes 11 puntos de los últimos 141": {
+        "count": 1,
+        "title": "El desolador dato del Depor ante los tres grandes: 11 puntos de los últimos 141",
+        "link": "https://as.com/futbol/primera/el-desolador-dato-del-depor-ante-los-tres-grandes-11-puntos-de-los-ultimos-141-f202612-n",
+        "last_score": 35,
+        "last_reason": "The article discusses historical statistics and past match results rather than a major current news event."
       }
     },
     "blacklist": {
@@ -12547,6 +12561,30 @@
         "link": "https://bulinews.com/felix-nmecha-reveals-secret-behind-his-improved-goalscoring-form-this-season",
         "rejections": 2,
         "reason": "Routine player interview explaining recent form, lacking significant news value."
+      },
+      "url:https://www.football365.com/news/rio-ngumoha-shocked-liverpool-reach-decision-accepting-bayern-munich-bid": {
+        "title": "Rio Ngumoha: ‘Shocked’ Liverpool reach decision on accepting Bayern Munich bid",
+        "link": "https://www.football365.com/news/rio-ngumoha-shocked-liverpool-reach-decision-accepting-bayern-munich-bid",
+        "rejections": 2,
+        "reason": "The summary discusses speculative future interest and internal reactions without a confirmed bid, signed contract, or official club announcement."
+      },
+      "title:rio ngumoha shocked liverpool reach decision on accepting bayern munich bid": {
+        "title": "Rio Ngumoha: ‘Shocked’ Liverpool reach decision on accepting Bayern Munich bid",
+        "link": "https://www.football365.com/news/rio-ngumoha-shocked-liverpool-reach-decision-accepting-bayern-munich-bid",
+        "rejections": 2,
+        "reason": "The summary discusses speculative future interest and internal reactions without a confirmed bid, signed contract, or official club announcement."
+      },
+      "url:https://www.101greatgoals.com/news/transfers/richarlison-to-snub-manchester-united-after-giving-green-light-to-trabzonspor-switch": {
+        "title": "Richarlison to snub Manchester United after giving green light to Trabzonspor switch",
+        "link": "https://www.101greatgoals.com/news/transfers/richarlison-to-snub-manchester-united-after-giving-green-light-to-trabzonspor-switch",
+        "rejections": 2,
+        "reason": "The claim regarding Richarlison moving to Trabzonspor and snubbing Manchester United lacks official confirmation or a high-credibility source report in the provided text."
+      },
+      "title:richarlison to snub manchester united after giving green light to trabzonspor switch": {
+        "title": "Richarlison to snub Manchester United after giving green light to Trabzonspor switch",
+        "link": "https://www.101greatgoals.com/news/transfers/richarlison-to-snub-manchester-united-after-giving-green-light-to-trabzonspor-switch",
+        "rejections": 2,
+        "reason": "The claim regarding Richarlison moving to Trabzonspor and snubbing Manchester United lacks official confirmation or a high-credibility source report in the provided text."
       }
     }
   },
