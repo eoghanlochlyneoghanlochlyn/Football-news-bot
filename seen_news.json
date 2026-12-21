@@ -1,11 +1,4 @@
 {
-  "https://football-italia.net/kenan-yildiz-comeback-after-5-months-ruined": {
-    "title": "Kenan Yildiz comeback after 5 months ruined by Juventus defeat",
-    "normalized_title": "kenan yildiz comeback after 5 months ruined by juventus defeat",
-    "source": "Football Italia",
-    "published": "2026-12-14T22:02:20+00:00",
-    "sent_at": "2026-12-14T22:06:04.843108+00:00"
-  },
   "https://www.101greatgoals.com/football/premier-league/hull-tottenham-report-result-goals-mcburnie-goal": {
     "title": "Hull 2-0 Tottenham: Report, result, goals as City go sixth by beating ‘garbage’ Spurs",
     "normalized_title": "hull 2-0 tottenham report result goals as city go sixth by beating garbage spurs",
@@ -12259,32 +12252,46 @@
         "last_reason": "Routine scouting interest and monitoring of a young player without any formal bids or advanced negotiations."
       },
       "url:https://www.caughtoffside.com/2026/12/21/chelsea-and-liverpool-target-e50m-real-madrid-ace-ahead-of-summer-window": {
-        "count": 1,
+        "count": 2,
         "title": "Chelsea and Liverpool target €50m Real Madrid ace ahead of summer window",
         "link": "https://www.caughtoffside.com/2026/12/21/chelsea-and-liverpool-target-e50m-real-madrid-ace-ahead-of-summer-window",
-        "last_score": 48,
-        "last_reason": "Routine transfer speculation regarding general interest and price tags without any confirmed bids, agreements, or decisive negotiations."
+        "last_score": 63,
+        "last_reason": "Routine transfer speculation involving multiple clubs monitoring a player without concrete bids or official negotiations."
       },
       "title:chelsea and liverpool target €50m real madrid ace ahead of summer window": {
-        "count": 1,
+        "count": 2,
         "title": "Chelsea and Liverpool target €50m Real Madrid ace ahead of summer window",
         "link": "https://www.caughtoffside.com/2026/12/21/chelsea-and-liverpool-target-e50m-real-madrid-ace-ahead-of-summer-window",
-        "last_score": 48,
-        "last_reason": "Routine transfer speculation regarding general interest and price tags without any confirmed bids, agreements, or decisive negotiations."
+        "last_score": 63,
+        "last_reason": "Routine transfer speculation involving multiple clubs monitoring a player without concrete bids or official negotiations."
       },
       "url:https://www.101greatgoals.com/football/premier-league/chelsea-aston-villa-report-result-goals-alysson-red-card": {
-        "count": 1,
+        "count": 2,
         "title": "Chelsea 0-2 Aston Villa: Alysson shines but Neville says winger should have been sent off",
         "link": "https://www.101greatgoals.com/football/premier-league/chelsea-aston-villa-report-result-goals-alysson-red-card",
-        "last_score": 38,
-        "last_reason": "Match result summary and pundit opinion on a refereeing incident, which falls under routine match coverage rather than major news."
+        "last_score": 48,
+        "last_reason": "Routine match result and post-match pundit commentary, lacking significant overarching news value."
       },
       "title:chelsea 0-2 aston villa alysson shines but neville says winger should have been sent off": {
-        "count": 1,
+        "count": 2,
         "title": "Chelsea 0-2 Aston Villa: Alysson shines but Neville says winger should have been sent off",
         "link": "https://www.101greatgoals.com/football/premier-league/chelsea-aston-villa-report-result-goals-alysson-red-card",
-        "last_score": 38,
-        "last_reason": "Match result summary and pundit opinion on a refereeing incident, which falls under routine match coverage rather than major news."
+        "last_score": 48,
+        "last_reason": "Routine match result and post-match pundit commentary, lacking significant overarching news value."
+      },
+      "url:https://www.101greatgoals.com/football/premier-league/boxing-day-football-on-tv-games-live-sky-sports-tnt-fixtures-schedule-teams-matches-christmas": {
+        "count": 1,
+        "title": "Which Premier League matches are live on Sky Sports and TNT Sports on Boxing Day?",
+        "link": "https://www.101greatgoals.com/football/premier-league/boxing-day-football-on-tv-games-live-sky-sports-tnt-fixtures-schedule-teams-matches-christmas",
+        "last_score": 10,
+        "last_reason": "Routine television broadcast schedule and match-related preview guide."
+      },
+      "title:which premier league matches are live on sky sports and tnt sports on boxing day": {
+        "count": 1,
+        "title": "Which Premier League matches are live on Sky Sports and TNT Sports on Boxing Day?",
+        "link": "https://www.101greatgoals.com/football/premier-league/boxing-day-football-on-tv-games-live-sky-sports-tnt-fixtures-schedule-teams-matches-christmas",
+        "last_score": 10,
+        "last_reason": "Routine television broadcast schedule and match-related preview guide."
       }
     },
     "blacklist": {
@@ -14831,6 +14838,30 @@
         "link": "https://www.caughtoffside.com/2026/12/21/liverpool-scouts-identify-exciting-argentine-talent-who-has-already-made-club-history",
         "rejections": 2,
         "reason": "Routine scouting interest and monitoring of a young player without any formal bids or advanced negotiations."
+      },
+      "url:https://www.caughtoffside.com/2026/12/21/chelsea-and-liverpool-target-e50m-real-madrid-ace-ahead-of-summer-window": {
+        "title": "Chelsea and Liverpool target €50m Real Madrid ace ahead of summer window",
+        "link": "https://www.caughtoffside.com/2026/12/21/chelsea-and-liverpool-target-e50m-real-madrid-ace-ahead-of-summer-window",
+        "rejections": 2,
+        "reason": "Routine transfer speculation involving multiple clubs monitoring a player without concrete bids or official negotiations."
+      },
+      "title:chelsea and liverpool target €50m real madrid ace ahead of summer window": {
+        "title": "Chelsea and Liverpool target €50m Real Madrid ace ahead of summer window",
+        "link": "https://www.caughtoffside.com/2026/12/21/chelsea-and-liverpool-target-e50m-real-madrid-ace-ahead-of-summer-window",
+        "rejections": 2,
+        "reason": "Routine transfer speculation involving multiple clubs monitoring a player without concrete bids or official negotiations."
+      },
+      "url:https://www.101greatgoals.com/football/premier-league/chelsea-aston-villa-report-result-goals-alysson-red-card": {
+        "title": "Chelsea 0-2 Aston Villa: Alysson shines but Neville says winger should have been sent off",
+        "link": "https://www.101greatgoals.com/football/premier-league/chelsea-aston-villa-report-result-goals-alysson-red-card",
+        "rejections": 2,
+        "reason": "Routine match result and post-match pundit commentary, lacking significant overarching news value."
+      },
+      "title:chelsea 0-2 aston villa alysson shines but neville says winger should have been sent off": {
+        "title": "Chelsea 0-2 Aston Villa: Alysson shines but Neville says winger should have been sent off",
+        "link": "https://www.101greatgoals.com/football/premier-league/chelsea-aston-villa-report-result-goals-alysson-red-card",
+        "rejections": 2,
+        "reason": "Routine match result and post-match pundit commentary, lacking significant overarching news value."
       }
     }
   },
