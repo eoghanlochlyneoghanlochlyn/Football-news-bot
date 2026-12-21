@@ -1,18 +1,4 @@
 {
-  "https://www.bbc.co.uk/sport/football/articles/crjwj515151yo": {
-    "title": "Can Man Utd find an answer to their defensive mess?",
-    "normalized_title": "can man utd find an answer to their defensive mess",
-    "source": "BBC Sport",
-    "published": "2026-12-14T13:07:01+00:00",
-    "sent_at": "2026-12-14T13:10:54.276360+00:00"
-  },
-  "https://www.caughtoffside.com/2026/12/14/rio-ngumoha-bayern-munich-transfer-max-eberl-liverpool-trip": {
-    "title": "Euro giants’ director refuses to deny flying to Liverpool amid interest in ‘game-changer’ Reds star",
-    "normalized_title": "euro giants director refuses to deny flying to liverpool amid interest in game-changer reds star",
-    "source": "CaughtOffside",
-    "published": "2026-12-14T13:09:35+00:00",
-    "sent_at": "2026-12-14T13:11:07.846184+00:00"
-  },
   "https://www.101greatgoals.com/football/la-liga/barcelona-boss-flick-hoping-to-avoid-cup-shock-that-saw-lionel-messi-ronaldinho-humbled": {
     "title": "Barcelona boss Flick hoping to avoid repeat of Copa shock that saw Messi and Ronaldinho humbled",
     "normalized_title": "barcelona boss flick hoping to avoid repeat of copa shock that saw messi and ronaldinho humbled",
@@ -11202,18 +11188,18 @@
         "last_reason": "Consists of a pundit's warning and opinion regarding a potential transfer, lacking confirmed official action."
       },
       "url:https://bulinews.com/bayern-lean-towards-avoiding-january-striker-signing-kane-closes-return": {
-        "count": 1,
+        "count": 2,
         "title": "Bayern lean towards avoiding January striker signing as Kane closes in on return",
         "link": "https://bulinews.com/bayern-lean-towards-avoiding-january-striker-signing-kane-closes-return",
         "last_score": 58,
-        "last_reason": "Speculative report on Bayern Munich's general stance on January signings, lacking a definitive decision or formal bid."
+        "last_reason": "General squad planning and injury recovery update rather than a definitive club decision or major news."
       },
       "title:bayern lean towards avoiding january striker signing as kane closes in on return": {
-        "count": 1,
+        "count": 2,
         "title": "Bayern lean towards avoiding January striker signing as Kane closes in on return",
         "link": "https://bulinews.com/bayern-lean-towards-avoiding-january-striker-signing-kane-closes-return",
         "last_score": 58,
-        "last_reason": "Speculative report on Bayern Munich's general stance on January signings, lacking a definitive decision or formal bid."
+        "last_reason": "General squad planning and injury recovery update rather than a definitive club decision or major news."
       },
       "url:https://www.101greatgoals.com/football/premier-league/marcus-rashford-tops-list-of-five-players-manchester-united-need-to-dump-in-january": {
         "count": 2,
@@ -11230,18 +11216,18 @@
         "last_reason": "Routine opinion piece and speculation about players Manchester United should sell."
       },
       "url:https://www.fourfourtwo.com/person/player/i-honestly-dont-know-if-id-ever-have-recovered-if-newcastle-went-down-john-carver-on-living-the-job-24-7-his-mike-williamson-apology-and-the-banter-he-still-gives-alan-shearer": {
-        "count": 1,
+        "count": 2,
         "title": "“I honestly don’t know if I’d ever have recovered if Newcastle went down” John Carver on living the job 24/7, his Mike Williamson apology and the banter he still gives Alan Shearer",
         "link": "https://www.fourfourtwo.com/person/player/i-honestly-dont-know-if-id-ever-have-recovered-if-newcastle-went-down-john-carver-on-living-the-job-24-7-his-mike-williamson-apology-and-the-banter-he-still-gives-alan-shearer",
         "last_score": 20,
-        "last_reason": "Routine retrospective interview and biographical feature with a former coach containing no new breaking news."
+        "last_reason": "Retrospective interview and personal reflections about a past managerial spell rather than current news."
       },
       "title:i honestly dont know if id ever have recovered if newcastle went down john carver on living the job 24/7 his mike williamson apology and the banter he still gives alan shearer": {
-        "count": 1,
+        "count": 2,
         "title": "“I honestly don’t know if I’d ever have recovered if Newcastle went down” John Carver on living the job 24/7, his Mike Williamson apology and the banter he still gives Alan Shearer",
         "link": "https://www.fourfourtwo.com/person/player/i-honestly-dont-know-if-id-ever-have-recovered-if-newcastle-went-down-john-carver-on-living-the-job-24-7-his-mike-williamson-apology-and-the-banter-he-still-gives-alan-shearer",
         "last_score": 20,
-        "last_reason": "Routine retrospective interview and biographical feature with a former coach containing no new breaking news."
+        "last_reason": "Retrospective interview and personal reflections about a past managerial spell rather than current news."
       }
     },
     "blacklist": {
@@ -12324,6 +12310,30 @@
         "link": "https://www.101greatgoals.com/football/premier-league/marcus-rashford-tops-list-of-five-players-manchester-united-need-to-dump-in-january",
         "rejections": 2,
         "reason": "Routine opinion piece and speculation about players Manchester United should sell."
+      },
+      "url:https://bulinews.com/bayern-lean-towards-avoiding-january-striker-signing-kane-closes-return": {
+        "title": "Bayern lean towards avoiding January striker signing as Kane closes in on return",
+        "link": "https://bulinews.com/bayern-lean-towards-avoiding-january-striker-signing-kane-closes-return",
+        "rejections": 2,
+        "reason": "General squad planning and injury recovery update rather than a definitive club decision or major news."
+      },
+      "title:bayern lean towards avoiding january striker signing as kane closes in on return": {
+        "title": "Bayern lean towards avoiding January striker signing as Kane closes in on return",
+        "link": "https://bulinews.com/bayern-lean-towards-avoiding-january-striker-signing-kane-closes-return",
+        "rejections": 2,
+        "reason": "General squad planning and injury recovery update rather than a definitive club decision or major news."
+      },
+      "url:https://www.fourfourtwo.com/person/player/i-honestly-dont-know-if-id-ever-have-recovered-if-newcastle-went-down-john-carver-on-living-the-job-24-7-his-mike-williamson-apology-and-the-banter-he-still-gives-alan-shearer": {
+        "title": "“I honestly don’t know if I’d ever have recovered if Newcastle went down” John Carver on living the job 24/7, his Mike Williamson apology and the banter he still gives Alan Shearer",
+        "link": "https://www.fourfourtwo.com/person/player/i-honestly-dont-know-if-id-ever-have-recovered-if-newcastle-went-down-john-carver-on-living-the-job-24-7-his-mike-williamson-apology-and-the-banter-he-still-gives-alan-shearer",
+        "rejections": 2,
+        "reason": "Retrospective interview and personal reflections about a past managerial spell rather than current news."
+      },
+      "title:i honestly dont know if id ever have recovered if newcastle went down john carver on living the job 24/7 his mike williamson apology and the banter he still gives alan shearer": {
+        "title": "“I honestly don’t know if I’d ever have recovered if Newcastle went down” John Carver on living the job 24/7, his Mike Williamson apology and the banter he still gives Alan Shearer",
+        "link": "https://www.fourfourtwo.com/person/player/i-honestly-dont-know-if-id-ever-have-recovered-if-newcastle-went-down-john-carver-on-living-the-job-24-7-his-mike-williamson-apology-and-the-banter-he-still-gives-alan-shearer",
+        "rejections": 2,
+        "reason": "Retrospective interview and personal reflections about a past managerial spell rather than current news."
       }
     }
   },
