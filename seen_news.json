@@ -1,18 +1,4 @@
 {
-  "https://football-italia.net/athekame-says-no-to-january-milan-return": {
-    "title": "Athekame says no to January Milan return after shining on Lyon loan",
-    "normalized_title": "athekame says no to january milan return after shining on lyon loan",
-    "source": "Football Italia",
-    "published": "2026-12-14T10:45:00+00:00",
-    "sent_at": "2026-12-14T10:46:11.446713+00:00"
-  },
-  "https://bulinews.com/joey-veerman-delighted-prove-doubters-wrong-after-age-concerns-ahead-dortmund-move": {
-    "title": "Joey Veerman delighted to prove doubters wrong after age concerns ahead of Dortmund move",
-    "normalized_title": "joey veerman delighted to prove doubters wrong after age concerns ahead of dortmund move",
-    "source": "Bulinews",
-    "published": "2026-12-14T10:45:00+00:00",
-    "sent_at": "2026-12-14T10:50:59.916232+00:00"
-  },
   "https://www.football365.com/news/man-utd-flop-coventry-duo-feature-premier-league-worst-rated-xi": {
     "title": "Man Utd flop and Coventry trio feature in Premier League’s worst-rated XI",
     "normalized_title": "man utd flop and coventry trio feature in premier leagues worst-rated xi",
@@ -10943,32 +10929,32 @@
         "last_reason": "Routine transfer speculation linking various players as replacement targets for an injured player without concrete bids or finalized deals."
       },
       "url:https://www.football365.com/news/liverpool-alejandro-balde-man-utd-transfer-decision-offer-confirmed": {
-        "count": 1,
+        "count": 2,
         "title": "Alejandro Balde reaches Liverpool, Man Utd transfer decision after offer is confirmed",
         "link": "https://www.football365.com/news/liverpool-alejandro-balde-man-utd-transfer-decision-offer-confirmed",
-        "last_score": 58,
-        "last_reason": "Vague transfer reports about reported offers and interest without definitive agreements or official confirmation."
+        "last_score": 53,
+        "last_reason": "Vague transfer speculation regarding an offer for Alejandro Balde without official confirmation or decisive negotiation details."
       },
       "title:alejandro balde reaches liverpool man utd transfer decision after offer is confirmed": {
-        "count": 1,
+        "count": 2,
         "title": "Alejandro Balde reaches Liverpool, Man Utd transfer decision after offer is confirmed",
         "link": "https://www.football365.com/news/liverpool-alejandro-balde-man-utd-transfer-decision-offer-confirmed",
-        "last_score": 58,
-        "last_reason": "Vague transfer reports about reported offers and interest without definitive agreements or official confirmation."
+        "last_score": 53,
+        "last_reason": "Vague transfer speculation regarding an offer for Alejandro Balde without official confirmation or decisive negotiation details."
       },
       "url:https://www.football365.com/news/premier-league-team-of-the-season-so-far-2026-27": {
-        "count": 1,
+        "count": 2,
         "title": "Bruno Fernandes partners Wirtz but still no Arsenal players in Prem XI of the season so far",
         "link": "https://www.football365.com/news/premier-league-team-of-the-season-so-far-2026-27",
-        "last_score": 28,
-        "last_reason": "Generic team of the season ranking/list without any meaningful news event or official development."
+        "last_score": 38,
+        "last_reason": "Generic opinion piece and team of the season selection without any material news event."
       },
       "title:bruno fernandes partners wirtz but still no arsenal players in prem xi of the season so far": {
-        "count": 1,
+        "count": 2,
         "title": "Bruno Fernandes partners Wirtz but still no Arsenal players in Prem XI of the season so far",
         "link": "https://www.football365.com/news/premier-league-team-of-the-season-so-far-2026-27",
-        "last_score": 28,
-        "last_reason": "Generic team of the season ranking/list without any meaningful news event or official development."
+        "last_score": 38,
+        "last_reason": "Generic opinion piece and team of the season selection without any material news event."
       }
     },
     "blacklist": {
@@ -11679,6 +11665,30 @@
         "link": "https://football-italia.net/newspaper-milan-top-3-targets-replace-gila",
         "rejections": 2,
         "reason": "Routine transfer speculation linking various players as replacement targets for an injured player without concrete bids or finalized deals."
+      },
+      "url:https://www.football365.com/news/liverpool-alejandro-balde-man-utd-transfer-decision-offer-confirmed": {
+        "title": "Alejandro Balde reaches Liverpool, Man Utd transfer decision after offer is confirmed",
+        "link": "https://www.football365.com/news/liverpool-alejandro-balde-man-utd-transfer-decision-offer-confirmed",
+        "rejections": 2,
+        "reason": "Vague transfer speculation regarding an offer for Alejandro Balde without official confirmation or decisive negotiation details."
+      },
+      "title:alejandro balde reaches liverpool man utd transfer decision after offer is confirmed": {
+        "title": "Alejandro Balde reaches Liverpool, Man Utd transfer decision after offer is confirmed",
+        "link": "https://www.football365.com/news/liverpool-alejandro-balde-man-utd-transfer-decision-offer-confirmed",
+        "rejections": 2,
+        "reason": "Vague transfer speculation regarding an offer for Alejandro Balde without official confirmation or decisive negotiation details."
+      },
+      "url:https://www.football365.com/news/premier-league-team-of-the-season-so-far-2026-27": {
+        "title": "Bruno Fernandes partners Wirtz but still no Arsenal players in Prem XI of the season so far",
+        "link": "https://www.football365.com/news/premier-league-team-of-the-season-so-far-2026-27",
+        "rejections": 2,
+        "reason": "Generic opinion piece and team of the season selection without any material news event."
+      },
+      "title:bruno fernandes partners wirtz but still no arsenal players in prem xi of the season so far": {
+        "title": "Bruno Fernandes partners Wirtz but still no Arsenal players in Prem XI of the season so far",
+        "link": "https://www.football365.com/news/premier-league-team-of-the-season-so-far-2026-27",
+        "rejections": 2,
+        "reason": "Generic opinion piece and team of the season selection without any material news event."
       }
     }
   },
