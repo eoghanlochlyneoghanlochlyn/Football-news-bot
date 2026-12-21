@@ -1,18 +1,4 @@
 {
-  "https://www.footballfancast.com/nottingham-forest-keen-on-signing-alan-varela-january-transfer": {
-    "title": "Nottingham Forest keen on signing £38m Champions League midfielder in January",
-    "normalized_title": "nottingham forest keen on signing £38m champions league midfielder in january",
-    "source": "FootballFanCast",
-    "published": "2026-12-14T11:40:12+00:00",
-    "sent_at": "2026-12-14T11:40:58.796131+00:00"
-  },
-  "https://football-italia.net/report-milan-renew-interest-in-mateta": {
-    "title": "Report: Milan renew interest in Crystal Palace striker Mateta",
-    "normalized_title": "report milan renew interest in crystal palace striker mateta",
-    "source": "Football Italia",
-    "published": "2026-12-14T11:45:00+00:00",
-    "sent_at": "2026-12-14T11:45:58.300980+00:00"
-  },
   "https://www.football365.com/news/man-utd-abandon-transfer-sesko-yorke-answer": {
     "title": "Man Utd urged to abandon January transfer as current player ‘is the answer’",
     "normalized_title": "man utd urged to abandon january transfer as current player is the answer",
@@ -11020,18 +11006,18 @@
         "last_reason": "Involves a minor disciplinary fine dismissal of 602 euros regarding administrative complaints, which lacks major sporting or competitive significance."
       },
       "url:https://www.fourfourtwo.com/person/player/henry-winter-its-glaringly-obvious-what-manchester-united-must-do-with-marcus-rashford-in-2027": {
-        "count": 1,
+        "count": 2,
         "title": "HENRY WINTER: It's glaringly obvious what Manchester United must do with Marcus Rashford in 2027",
         "link": "https://www.fourfourtwo.com/person/player/henry-winter-its-glaringly-obvious-what-manchester-united-must-do-with-marcus-rashford-in-2027",
         "last_score": 48,
-        "last_reason": "Generic opinion piece discussing Marcus Rashford's role and form without any official club decision or hard news event."
+        "last_reason": "Opinion and tactical analysis piece discussing Marcus Rashford's role and performance at Manchester United, lacking concrete transfer news or official club decisions."
       },
       "title:henry winter its glaringly obvious what manchester united must do with marcus rashford in 2027": {
-        "count": 1,
+        "count": 2,
         "title": "HENRY WINTER: It's glaringly obvious what Manchester United must do with Marcus Rashford in 2027",
         "link": "https://www.fourfourtwo.com/person/player/henry-winter-its-glaringly-obvious-what-manchester-united-must-do-with-marcus-rashford-in-2027",
         "last_score": 48,
-        "last_reason": "Generic opinion piece discussing Marcus Rashford's role and form without any official club decision or hard news event."
+        "last_reason": "Opinion and tactical analysis piece discussing Marcus Rashford's role and performance at Manchester United, lacking concrete transfer news or official club decisions."
       }
     },
     "blacklist": {
@@ -11874,6 +11860,18 @@
         "link": "https://as.com/futbol/primera/apelacion-retira-la-multa-al-barca-por-julian-alvarez-f202612-n",
         "rejections": 2,
         "reason": "Involves a minor disciplinary fine dismissal of 602 euros regarding administrative complaints, which lacks major sporting or competitive significance."
+      },
+      "url:https://www.fourfourtwo.com/person/player/henry-winter-its-glaringly-obvious-what-manchester-united-must-do-with-marcus-rashford-in-2027": {
+        "title": "HENRY WINTER: It's glaringly obvious what Manchester United must do with Marcus Rashford in 2027",
+        "link": "https://www.fourfourtwo.com/person/player/henry-winter-its-glaringly-obvious-what-manchester-united-must-do-with-marcus-rashford-in-2027",
+        "rejections": 2,
+        "reason": "Opinion and tactical analysis piece discussing Marcus Rashford's role and performance at Manchester United, lacking concrete transfer news or official club decisions."
+      },
+      "title:henry winter its glaringly obvious what manchester united must do with marcus rashford in 2027": {
+        "title": "HENRY WINTER: It's glaringly obvious what Manchester United must do with Marcus Rashford in 2027",
+        "link": "https://www.fourfourtwo.com/person/player/henry-winter-its-glaringly-obvious-what-manchester-united-must-do-with-marcus-rashford-in-2027",
+        "rejections": 2,
+        "reason": "Opinion and tactical analysis piece discussing Marcus Rashford's role and performance at Manchester United, lacking concrete transfer news or official club decisions."
       }
     }
   },
