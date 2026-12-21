@@ -1,18 +1,4 @@
 {
-  "https://www.football365.com/news/man-utd-heaven-zirkzee-slammed-championship-standard-luckhurst": {
-    "title": "Man Utd duo slammed for being ‘Championship standard’ as one ‘should not be playing’",
-    "normalized_title": "man utd duo slammed for being championship standard as one should not be playing",
-    "source": "Football365",
-    "published": "2026-12-14T08:07:26+00:00",
-    "sent_at": "2026-12-14T09:05:40.811945+00:00"
-  },
-  "https://thehardtackle.com/transfer-news/2026/12/14/troyes-increasingly-likely-to-sell-kandet-diawara-for-cut-price-fee-in-january": {
-    "title": "Troyes increasingly likely to sell Kandet Diawara for cut-price fee in January",
-    "normalized_title": "troyes increasingly likely to sell kandet diawara for cut-price fee in january",
-    "source": "The Hard Tackle",
-    "published": "2026-12-14T08:09:21+00:00",
-    "sent_at": "2026-12-14T09:05:48.225694+00:00"
-  },
   "https://www.footballfancast.com/sunderland-robin-roefs-best-player-now-le-bris-biggest-concern": {
     "title": "£9m Sunderland star was their best player, now he's worse than Danso",
     "normalized_title": "£9m sunderland star was their best player now hes worse than danso",
@@ -10969,6 +10955,34 @@
         "link": "https://www.football365.com/news/liverpool-romano-working-on-camara-monaco-realistic-january-transfer",
         "last_score": 68,
         "last_reason": "The report discusses ongoing work on a potential transfer without a confirmed bid, signed contract, or decisive agreement."
+      },
+      "url:https://www.fourfourtwo.com/person/they-were-like-a-rolls-royce-duo-edwin-van-der-sar-on-rio-ferdinand-nemanja-vidic-and-manchester-uniteds-elite-dressing-room": {
+        "count": 1,
+        "title": "How the Manchester United dressing room made Cristiano Ronaldo a megastar",
+        "link": "https://www.fourfourtwo.com/person/they-were-like-a-rolls-royce-duo-edwin-van-der-sar-on-rio-ferdinand-nemanja-vidic-and-manchester-uniteds-elite-dressing-room",
+        "last_score": 56,
+        "last_reason": "Historical retrospective piece about Cristiano Ronaldo and Manchester United's past dressing room, containing no current news value."
+      },
+      "title:how the manchester united dressing room made cristiano ronaldo a megastar": {
+        "count": 1,
+        "title": "How the Manchester United dressing room made Cristiano Ronaldo a megastar",
+        "link": "https://www.fourfourtwo.com/person/they-were-like-a-rolls-royce-duo-edwin-van-der-sar-on-rio-ferdinand-nemanja-vidic-and-manchester-uniteds-elite-dressing-room",
+        "last_score": 56,
+        "last_reason": "Historical retrospective piece about Cristiano Ronaldo and Manchester United's past dressing room, containing no current news value."
+      },
+      "url:https://www.caughtoffside.com/2026/12/21/just-in-arsenal-man-city-intense-battle-attacking-full-back": {
+        "count": 1,
+        "title": "Just in: Arsenal and Man City face intense battle for attacking full-back worth €50m",
+        "link": "https://www.caughtoffside.com/2026/12/21/just-in-arsenal-man-city-intense-battle-attacking-full-back",
+        "last_score": 63,
+        "last_reason": "Routine transfer speculation regarding shortlist monitoring and future interest without any active bids or decisive negotiations."
+      },
+      "title:just in arsenal and man city face intense battle for attacking full-back worth €50m": {
+        "count": 1,
+        "title": "Just in: Arsenal and Man City face intense battle for attacking full-back worth €50m",
+        "link": "https://www.caughtoffside.com/2026/12/21/just-in-arsenal-man-city-intense-battle-attacking-full-back",
+        "last_score": 63,
+        "last_reason": "Routine transfer speculation regarding shortlist monitoring and future interest without any active bids or decisive negotiations."
       }
     },
     "blacklist": {
@@ -11511,5 +11525,12 @@
     "source": "Football365",
     "published": "2026-12-21T08:48:33+00:00",
     "sent_at": "2026-12-21T08:51:14.357057+00:00"
+  },
+  "https://football-italia.net/how-allegri-responded-de-laurentiis-phone-call": {
+    "title": "How Allegri responded to De Laurentiis’ phone call live on TV",
+    "normalized_title": "how allegri responded to de laurentiis phone call live on tv",
+    "source": "Football Italia",
+    "published": "2026-12-21T09:03:05+00:00",
+    "sent_at": "2026-12-21T09:06:02.823729+00:00"
   }
 }
