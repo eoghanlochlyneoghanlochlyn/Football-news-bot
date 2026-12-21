@@ -1,11 +1,4 @@
 {
-  "https://www.football365.com/news/man-utd-romano-reveals-chances-estupinan-transfer": {
-    "title": "Man Utd: Romano reveals chances of Estupinan move – ‘There is a serious possibility’",
-    "normalized_title": "man utd romano reveals chances of estupinan move – there is a serious possibility",
-    "source": "Football365",
-    "published": "2026-12-14T08:56:28+00:00",
-    "sent_at": "2026-12-14T09:26:16.356509+00:00"
-  },
   "https://www.caughtoffside.com/2026/12/14/arsenal-star-responds-to-jamie-carraghers-criticism": {
     "title": "“I won’t change”: Arsenal star responds to Jamie Carragher’s criticism",
     "normalized_title": "i wont change arsenal star responds to jamie carraghers criticism",
@@ -10922,18 +10915,18 @@
         "last_reason": "The summary is incomplete and too vague to clearly establish the specific record or milestone achieved by Kylian Mbappé."
       },
       "url:https://www.football365.com/news/real-madrid-mourinho-makes-vinicius-jr-arsenal-stance-clear-after-another-benching": {
-        "count": 1,
+        "count": 2,
         "title": "Real Madrid: Mourinho makes Vinicius Jr to Arsenal stance CLEAR after another benching",
         "link": "https://www.football365.com/news/real-madrid-mourinho-makes-vinicius-jr-arsenal-stance-clear-after-another-benching",
-        "last_score": 43,
-        "last_reason": "Speculative report regarding Vinicius Jr being benched and potential transfer interest from Arsenal, based on ongoing rumors."
+        "last_score": 53,
+        "last_reason": "Relies on routine transfer speculation regarding Vinicius Jr and a reported stance on an Arsenal move following a benching."
       },
       "title:real madrid mourinho makes vinicius jr to arsenal stance clear after another benching": {
-        "count": 1,
+        "count": 2,
         "title": "Real Madrid: Mourinho makes Vinicius Jr to Arsenal stance CLEAR after another benching",
         "link": "https://www.football365.com/news/real-madrid-mourinho-makes-vinicius-jr-arsenal-stance-clear-after-another-benching",
-        "last_score": 43,
-        "last_reason": "Speculative report regarding Vinicius Jr being benched and potential transfer interest from Arsenal, based on ongoing rumors."
+        "last_score": 53,
+        "last_reason": "Relies on routine transfer speculation regarding Vinicius Jr and a reported stance on an Arsenal move following a benching."
       }
     },
     "blacklist": {
@@ -11476,6 +11469,18 @@
         "link": "https://www.footballfancast.com/arsenal-ready-to-make-antonio-nusa-transfer-champions-league",
         "rejections": 2,
         "reason": "Routine transfer speculation regarding Arsenal's interest in Antonio Nusa and potential record fee, lacking a confirmed bid or official agreement."
+      },
+      "url:https://www.football365.com/news/real-madrid-mourinho-makes-vinicius-jr-arsenal-stance-clear-after-another-benching": {
+        "title": "Real Madrid: Mourinho makes Vinicius Jr to Arsenal stance CLEAR after another benching",
+        "link": "https://www.football365.com/news/real-madrid-mourinho-makes-vinicius-jr-arsenal-stance-clear-after-another-benching",
+        "rejections": 2,
+        "reason": "Relies on routine transfer speculation regarding Vinicius Jr and a reported stance on an Arsenal move following a benching."
+      },
+      "title:real madrid mourinho makes vinicius jr to arsenal stance clear after another benching": {
+        "title": "Real Madrid: Mourinho makes Vinicius Jr to Arsenal stance CLEAR after another benching",
+        "link": "https://www.football365.com/news/real-madrid-mourinho-makes-vinicius-jr-arsenal-stance-clear-after-another-benching",
+        "rejections": 2,
+        "reason": "Relies on routine transfer speculation regarding Vinicius Jr and a reported stance on an Arsenal move following a benching."
       }
     }
   },
