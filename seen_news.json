@@ -1,25 +1,4 @@
 {
-  "https://football-italia.net/serie-a-official-line-ups-juventus-vs-monza-15": {
-    "title": "Serie A official line-ups: Juventus vs. Monza",
-    "normalized_title": "serie a official line-ups juventus vs monza",
-    "source": "Football Italia",
-    "published": "2026-12-14T18:48:39+00:00",
-    "sent_at": "2026-12-14T18:51:02.018484+00:00"
-  },
-  "https://www.101greatgoals.com/football/premier-league/hull-vs-tottenham-live-teams-line-ups-team-news-where-to-watch-tv-channel-online-stream": {
-    "title": "Hull vs Tottenham live: Confirmed teams and full line ups",
-    "normalized_title": "hull vs tottenham live confirmed teams and full line ups",
-    "source": "101 Great Goals",
-    "published": "2026-12-14T18:48:43+00:00",
-    "sent_at": "2026-12-14T18:51:09.282857+00:00"
-  },
-  "https://bulinews.com/dortmund-courting-17-year-old-philadelphia-union-marksman-jakupovic": {
-    "title": "Dortmund courting 17-year-old Philadelphia Union marksman Jakupovic",
-    "normalized_title": "dortmund courting 17-year-old philadelphia union marksman jakupovic",
-    "source": "Bulinews",
-    "published": "2026-12-14T18:52:00+00:00",
-    "sent_at": "2026-12-14T18:55:46.330758+00:00"
-  },
   "https://www.caughtoffside.com/2026/12/14/arsenal-join-pl-rivals-in-the-race-for-e20m-rated-brazilian-defensive-sensation": {
     "title": "Arsenal join PL rivals in the race for €20m-rated Brazilian defensive sensation",
     "normalized_title": "arsenal join pl rivals in the race for €20m-rated brazilian defensive sensation",
@@ -12000,46 +11979,46 @@
         "last_reason": "Vague transfer interest report regarding Christian Kofane without concrete negotiations or bids."
       },
       "url:https://football-italia.net/football-italia-de-laurentiis-gila-supercoppa": {
-        "count": 1,
+        "count": 2,
         "title": "Football Italia Show: De Laurentiis unleashed, Gila controversy, Supercoppa preview",
         "link": "https://football-italia.net/football-italia-de-laurentiis-gila-supercoppa",
-        "last_score": 40,
-        "last_reason": "Generic podcast episode covering match reviews, previews, and discussions rather than a singular concrete news event."
+        "last_score": 30,
+        "last_reason": "Generic podcast/show preview discussing various topics and match results rather than a breaking standalone news development."
       },
       "title:football italia show de laurentiis unleashed gila controversy supercoppa preview": {
-        "count": 1,
+        "count": 2,
         "title": "Football Italia Show: De Laurentiis unleashed, Gila controversy, Supercoppa preview",
         "link": "https://football-italia.net/football-italia-de-laurentiis-gila-supercoppa",
-        "last_score": 40,
-        "last_reason": "Generic podcast episode covering match reviews, previews, and discussions rather than a singular concrete news event."
+        "last_score": 30,
+        "last_reason": "Generic podcast/show preview discussing various topics and match results rather than a breaking standalone news development."
       },
       "url:https://bulinews.com/find-outrageous-uli-hoeness-defends-kompany-against-critics": {
-        "count": 1,
+        "count": 2,
         "title": "“I find it outrageous\" – Uli Hoeneß defends Kompany against critics",
         "link": "https://bulinews.com/find-outrageous-uli-hoeness-defends-kompany-against-critics",
-        "last_score": 30,
-        "last_reason": "Routine press-conference quotes and defense of a coach by an official."
+        "last_score": 40,
+        "last_reason": "Routine defensive comments from an official about a manager's performance, lacking a major concrete club decision or news event."
       },
       "title:i find it outrageous – uli hoeneß defends kompany against critics": {
-        "count": 1,
+        "count": 2,
         "title": "“I find it outrageous\" – Uli Hoeneß defends Kompany against critics",
         "link": "https://bulinews.com/find-outrageous-uli-hoeness-defends-kompany-against-critics",
-        "last_score": 30,
-        "last_reason": "Routine press-conference quotes and defense of a coach by an official."
+        "last_score": 40,
+        "last_reason": "Routine defensive comments from an official about a manager's performance, lacking a major concrete club decision or news event."
       },
       "url:https://www.101greatgoals.com/football/premier-league/chelsea-vs-aston-villa-live-team-news-line-ups-where-to-watch-tv-channel-online-stream": {
-        "count": 1,
+        "count": 2,
         "title": "Chelsea vs Aston Villa live: Confirmed teams and line ups",
         "link": "https://www.101greatgoals.com/football/premier-league/chelsea-vs-aston-villa-live-team-news-line-ups-where-to-watch-tv-channel-online-stream",
         "last_score": 18,
-        "last_reason": "Routine match lineup and live coverage preview, explicitly excluded by editorial rules."
+        "last_reason": "Routine match lineup and live coverage preview which is explicitly excluded from publication."
       },
       "title:chelsea vs aston villa live confirmed teams and line ups": {
-        "count": 1,
+        "count": 2,
         "title": "Chelsea vs Aston Villa live: Confirmed teams and line ups",
         "link": "https://www.101greatgoals.com/football/premier-league/chelsea-vs-aston-villa-live-team-news-line-ups-where-to-watch-tv-channel-online-stream",
         "last_score": 18,
-        "last_reason": "Routine match lineup and live coverage preview, explicitly excluded by editorial rules."
+        "last_reason": "Routine match lineup and live coverage preview which is explicitly excluded from publication."
       }
     },
     "blacklist": {
@@ -14190,6 +14169,42 @@
         "link": "https://www.footballfancast.com/man-utd-burst-into-january-transfer-race-christian-kofane-everton",
         "rejections": 2,
         "reason": "Vague transfer interest report regarding Christian Kofane without concrete negotiations or bids."
+      },
+      "url:https://football-italia.net/football-italia-de-laurentiis-gila-supercoppa": {
+        "title": "Football Italia Show: De Laurentiis unleashed, Gila controversy, Supercoppa preview",
+        "link": "https://football-italia.net/football-italia-de-laurentiis-gila-supercoppa",
+        "rejections": 2,
+        "reason": "Generic podcast/show preview discussing various topics and match results rather than a breaking standalone news development."
+      },
+      "title:football italia show de laurentiis unleashed gila controversy supercoppa preview": {
+        "title": "Football Italia Show: De Laurentiis unleashed, Gila controversy, Supercoppa preview",
+        "link": "https://football-italia.net/football-italia-de-laurentiis-gila-supercoppa",
+        "rejections": 2,
+        "reason": "Generic podcast/show preview discussing various topics and match results rather than a breaking standalone news development."
+      },
+      "url:https://bulinews.com/find-outrageous-uli-hoeness-defends-kompany-against-critics": {
+        "title": "“I find it outrageous\" – Uli Hoeneß defends Kompany against critics",
+        "link": "https://bulinews.com/find-outrageous-uli-hoeness-defends-kompany-against-critics",
+        "rejections": 2,
+        "reason": "Routine defensive comments from an official about a manager's performance, lacking a major concrete club decision or news event."
+      },
+      "title:i find it outrageous – uli hoeneß defends kompany against critics": {
+        "title": "“I find it outrageous\" – Uli Hoeneß defends Kompany against critics",
+        "link": "https://bulinews.com/find-outrageous-uli-hoeness-defends-kompany-against-critics",
+        "rejections": 2,
+        "reason": "Routine defensive comments from an official about a manager's performance, lacking a major concrete club decision or news event."
+      },
+      "url:https://www.101greatgoals.com/football/premier-league/chelsea-vs-aston-villa-live-team-news-line-ups-where-to-watch-tv-channel-online-stream": {
+        "title": "Chelsea vs Aston Villa live: Confirmed teams and line ups",
+        "link": "https://www.101greatgoals.com/football/premier-league/chelsea-vs-aston-villa-live-team-news-line-ups-where-to-watch-tv-channel-online-stream",
+        "rejections": 2,
+        "reason": "Routine match lineup and live coverage preview which is explicitly excluded from publication."
+      },
+      "title:chelsea vs aston villa live confirmed teams and line ups": {
+        "title": "Chelsea vs Aston Villa live: Confirmed teams and line ups",
+        "link": "https://www.101greatgoals.com/football/premier-league/chelsea-vs-aston-villa-live-team-news-line-ups-where-to-watch-tv-channel-online-stream",
+        "rejections": 2,
+        "reason": "Routine match lineup and live coverage preview which is explicitly excluded from publication."
       }
     }
   },
