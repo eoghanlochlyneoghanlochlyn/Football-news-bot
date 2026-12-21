@@ -298,15 +298,27 @@ def _record_rejection(news: dict, decision: dict, state: dict) -> bool:
     if not identity:
         return False
     rejections = state["rejections"]
-    previous = rejections.get(identity, {})
-    count = int(previous.get("count", 0)) + 1
-    rejections[identity] = {
+    title_identity = "title:" + normalize_title(news.get("title", ""))
+    identities = [identity]
+    if title_identity != "title:" and title_identity != identity:
+        identities.append(title_identity)
+
+    # Count by URL and title so feed URL changes do not reset repeat rejections.
+    previous_counts = [
+        int(rejections.get(key, {}).get("count", 0))
+        for key in identities
+    ]
+    count = max(previous_counts, default=0) + 1
+    rejection_record = {
         "count": count,
         "title": _plain_text(news.get("title"))[:MAX_TITLE_LENGTH],
         "link": normalize_url(news.get("link", "")),
         "last_score": decision["score"],
         "last_reason": decision["reason"],
     }
+    for key in identities:
+        rejections[key] = rejection_record
+
     if count >= REJECTION_BLACKLIST_THRESHOLD:
         blacklist_record = {
             "title": _plain_text(news.get("title"))[:MAX_TITLE_LENGTH],
@@ -314,10 +326,8 @@ def _record_rejection(news: dict, decision: dict, state: dict) -> bool:
             "rejections": count,
             "reason": decision["reason"],
         }
-        state["blacklist"][identity] = blacklist_record
-        title_identity = "title:" + normalize_title(news.get("title", ""))
-        if title_identity != "title:":
-            state["blacklist"][title_identity] = blacklist_record
+        for key in identities:
+            state["blacklist"][key] = blacklist_record
         print("🚫 Editorial blacklist: "
               f"title={_plain_text(news.get('title'))} | rejections={count}")
         return True
