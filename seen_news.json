@@ -1,11 +1,4 @@
 {
-  "https://www.bbc.co.uk/sport/football/articles/cmkg5wwpe4z8o": {
-    "title": "A 'weird' and 'chaotic' Premier League - low quality or harder than ever?",
-    "normalized_title": "a weird and chaotic premier league - low quality or harder than ever",
-    "source": "BBC Sport",
-    "published": "2026-12-14T23:10:23+00:00",
-    "sent_at": "2026-12-14T23:15:50.316319+00:00"
-  },
   "https://frenchfootballweekly.com/2026/12/14/the-can-threatened-like-never-before": {
     "title": "The CAN threatened like never before",
     "normalized_title": "the can threatened like never before",
@@ -12278,6 +12271,20 @@
         "link": "https://www.football365.com/news/opinion-aston-villa-beat-feeble-chelsea-ego-driven-gary-neville-terrible-john-brooks",
         "last_score": 33,
         "last_reason": "Generic opinion and commentary piece rather than a factual news report about the match."
+      },
+      "url:https://www.bbc.co.uk/sport/football/videos/cmy00njgy3n5o": {
+        "count": 1,
+        "title": "'We could have done better' - Alonso on Chelsea defeat to Villa",
+        "link": "https://www.bbc.co.uk/sport/football/videos/cmy00njgy3n5o",
+        "last_score": 53,
+        "last_reason": "Contains routine post-match manager quotes and reactions rather than major news."
+      },
+      "title:we could have done better - alonso on chelsea defeat to villa": {
+        "count": 1,
+        "title": "'We could have done better' - Alonso on Chelsea defeat to Villa",
+        "link": "https://www.bbc.co.uk/sport/football/videos/cmy00njgy3n5o",
+        "last_score": 53,
+        "last_reason": "Contains routine post-match manager quotes and reactions rather than major news."
       }
     },
     "blacklist": {
