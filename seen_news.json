@@ -10761,18 +10761,60 @@
         "last_reason": "Generic team of the week selection lacking major news value."
       },
       "url:https://as.com/futbol/primera/flick-y-la-paradoja-del-barca-con-10-f202612-n": {
-        "count": 1,
+        "count": 2,
         "title": "Flick y la paradoja del Barça con ‘10′",
         "link": "https://as.com/futbol/primera/flick-y-la-paradoja-del-barca-con-10-f202612-n",
         "last_score": 33,
-        "last_reason": "Generic opinion and tactical analysis piece about team performance with numerical disadvantages."
+        "last_reason": "Generic opinion piece and tactical analysis discussing Barcelona's performance with ten men."
       },
       "title:flick y la paradoja del barça con 10′": {
-        "count": 1,
+        "count": 2,
         "title": "Flick y la paradoja del Barça con ‘10′",
         "link": "https://as.com/futbol/primera/flick-y-la-paradoja-del-barca-con-10-f202612-n",
         "last_score": 33,
-        "last_reason": "Generic opinion and tactical analysis piece about team performance with numerical disadvantages."
+        "last_reason": "Generic opinion piece and tactical analysis discussing Barcelona's performance with ten men."
+      },
+      "url:https://www.football365.com/news/moyes-sack-followed-by-rival-hijack-everton-minerals": {
+        "count": 1,
+        "title": "Moyes sack should be followed by rival hijack but Everton do not have the minerals",
+        "link": "https://www.football365.com/news/moyes-sack-followed-by-rival-hijack-everton-minerals",
+        "last_score": 20,
+        "last_reason": "Opinion piece about David Moyes and Everton without any official club decision announced."
+      },
+      "title:moyes sack should be followed by rival hijack but everton do not have the minerals": {
+        "count": 1,
+        "title": "Moyes sack should be followed by rival hijack but Everton do not have the minerals",
+        "link": "https://www.football365.com/news/moyes-sack-followed-by-rival-hijack-everton-minerals",
+        "last_score": 20,
+        "last_reason": "Opinion piece about David Moyes and Everton without any official club decision announced."
+      },
+      "url:https://www.footballfancast.com/west-ham-unearthed-bigger-talent-than-ajala-golambeckis": {
+        "count": 1,
+        "title": "West Ham have already unearthed a bigger talent than Ajala",
+        "link": "https://www.footballfancast.com/west-ham-unearthed-bigger-talent-than-ajala-golambeckis",
+        "last_score": 15,
+        "last_reason": "Generic opinion and academy comparison article."
+      },
+      "title:west ham have already unearthed a bigger talent than ajala": {
+        "count": 1,
+        "title": "West Ham have already unearthed a bigger talent than Ajala",
+        "link": "https://www.footballfancast.com/west-ham-unearthed-bigger-talent-than-ajala-golambeckis",
+        "last_score": 15,
+        "last_reason": "Generic opinion and academy comparison article."
+      },
+      "url:https://www.football365.com/news/man-utd-transfers-romano-update-veiga-simakan-mateta": {
+        "count": 1,
+        "title": "Man Utd transfers: Romano gives huge update on five targets and three potential exits",
+        "link": "https://www.football365.com/news/man-utd-transfers-romano-update-veiga-simakan-mateta",
+        "last_score": 48,
+        "last_reason": "General transfer speculation and routine updates on multiple targets without confirmed deals or bids."
+      },
+      "title:man utd transfers romano gives huge update on five targets and three potential exits": {
+        "count": 1,
+        "title": "Man Utd transfers: Romano gives huge update on five targets and three potential exits",
+        "link": "https://www.football365.com/news/man-utd-transfers-romano-update-veiga-simakan-mateta",
+        "last_score": 48,
+        "last_reason": "General transfer speculation and routine updates on multiple targets without confirmed deals or bids."
       }
     },
     "blacklist": {
@@ -11075,6 +11117,18 @@
         "link": "https://bulinews.com/bundesliga-team-the-week-matchday-14-2",
         "rejections": 2,
         "reason": "Generic team of the week selection lacking major news value."
+      },
+      "url:https://as.com/futbol/primera/flick-y-la-paradoja-del-barca-con-10-f202612-n": {
+        "title": "Flick y la paradoja del Barça con ‘10′",
+        "link": "https://as.com/futbol/primera/flick-y-la-paradoja-del-barca-con-10-f202612-n",
+        "rejections": 2,
+        "reason": "Generic opinion piece and tactical analysis discussing Barcelona's performance with ten men."
+      },
+      "title:flick y la paradoja del barça con 10′": {
+        "title": "Flick y la paradoja del Barça con ‘10′",
+        "link": "https://as.com/futbol/primera/flick-y-la-paradoja-del-barca-con-10-f202612-n",
+        "rejections": 2,
+        "reason": "Generic opinion piece and tactical analysis discussing Barcelona's performance with ten men."
       }
     }
   },
@@ -11112,5 +11166,12 @@
     "source": "Football España",
     "published": "2026-12-21T07:12:52+00:00",
     "sent_at": "2026-12-21T07:41:09.614866+00:00"
+  },
+  "https://www.caughtoffside.com/2026/12/21/man-united-defeat-at-arsenal-leaves-fresh-fitness-worry": {
+    "title": "Man United defeat at Arsenal leaves Mauricio Pochettino with a fresh fitness worry",
+    "normalized_title": "man united defeat at arsenal leaves mauricio pochettino with a fresh fitness worry",
+    "source": "CaughtOffside",
+    "published": "2026-12-21T08:09:30+00:00",
+    "sent_at": "2026-12-21T08:11:08.825823+00:00"
   }
 }
