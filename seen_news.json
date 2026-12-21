@@ -1,11 +1,4 @@
 {
-  "https://www.caughtoffside.com/2026/12/14/arsenal-star-responds-to-jamie-carraghers-criticism": {
-    "title": "“I won’t change”: Arsenal star responds to Jamie Carragher’s criticism",
-    "normalized_title": "i wont change arsenal star responds to jamie carraghers criticism",
-    "source": "CaughtOffside",
-    "published": "2026-12-14T09:29:13+00:00",
-    "sent_at": "2026-12-14T09:31:25.081246+00:00"
-  },
   "https://football-italia.net/arsenal-director-berta-contacted-by-serie-a": {
     "title": "Arsenal director Berta: ‘I was contacted by Serie A clubs but chose Premier League’",
     "normalized_title": "arsenal director berta i was contacted by serie a clubs but chose premier league",
@@ -10927,6 +10920,34 @@
         "link": "https://www.football365.com/news/real-madrid-mourinho-makes-vinicius-jr-arsenal-stance-clear-after-another-benching",
         "last_score": 53,
         "last_reason": "Relies on routine transfer speculation regarding Vinicius Jr and a reported stance on an Arsenal move following a benching."
+      },
+      "url:https://www.transfermarkt.co.uk/the-100-most-valuable-british-football-clubs-man-united-6th-rangers-24th-portsmouth-43rd/view/news/488863": {
+        "count": 1,
+        "title": "The 100 Most Valuable British Football Clubs: Man United 6th, Celtic 26th",
+        "link": "https://www.transfermarkt.co.uk/the-100-most-valuable-british-football-clubs-man-united-6th-rangers-24th-portsmouth-43rd/view/news/488863",
+        "last_score": 53,
+        "last_reason": "Generic valuation list of British clubs without a major breaking news event."
+      },
+      "title:the 100 most valuable british football clubs man united 6th celtic 26th": {
+        "count": 1,
+        "title": "The 100 Most Valuable British Football Clubs: Man United 6th, Celtic 26th",
+        "link": "https://www.transfermarkt.co.uk/the-100-most-valuable-british-football-clubs-man-united-6th-rangers-24th-portsmouth-43rd/view/news/488863",
+        "last_score": 53,
+        "last_reason": "Generic valuation list of British clubs without a major breaking news event."
+      },
+      "url:https://www.football365.com/news/watkins-to-man-utd-agreement-claim-made-as-he-could-become-highest-earner": {
+        "count": 1,
+        "title": "Watkins to Man Utd ‘agreement’ claim made as he could become ‘highest earner’",
+        "link": "https://www.football365.com/news/watkins-to-man-utd-agreement-claim-made-as-he-could-become-highest-earner",
+        "last_score": 48,
+        "last_reason": "Vague transfer speculation and unverified claims regarding Ollie Watkins and Manchester United."
+      },
+      "title:watkins to man utd agreement claim made as he could become highest earner": {
+        "count": 1,
+        "title": "Watkins to Man Utd ‘agreement’ claim made as he could become ‘highest earner’",
+        "link": "https://www.football365.com/news/watkins-to-man-utd-agreement-claim-made-as-he-could-become-highest-earner",
+        "last_score": 48,
+        "last_reason": "Vague transfer speculation and unverified claims regarding Ollie Watkins and Manchester United."
       }
     },
     "blacklist": {
