@@ -1,18 +1,4 @@
 {
-  "https://thehardtackle.com/round-up/2026/12/15/manchester-city-vs-bradford-city-preview-prediction-probable-lineups-team-news-key-stats": {
-    "title": "Manchester City vs Bradford City Preview: Prediction, Probable Lineups, Team News & Key Stats",
-    "normalized_title": "manchester city vs bradford city preview prediction probable lineups team news & key stats",
-    "source": "The Hard Tackle",
-    "published": "2026-12-14T18:30:20+00:00",
-    "sent_at": "2026-12-14T18:45:58.607656+00:00"
-  },
-  "https://www.football365.com/news/pochettino-slammed-swanning-around-mna-utd-merson-i-can-keep-this-team-up": {
-    "title": "Pochettino slammed for ‘swanning around’ at Man Utd as Merson insists ‘I can keep this team up’",
-    "normalized_title": "pochettino slammed for swanning around at man utd as merson insists i can keep this team up",
-    "source": "Football365",
-    "published": "2026-12-14T18:39:19+00:00",
-    "sent_at": "2026-12-14T18:46:05.048589+00:00"
-  },
   "https://football-italia.net/acerbi-announces-retirement-at-age-38": {
     "title": "Acerbi announces retirement at age 38: ‘Time has come to say goodbye’",
     "normalized_title": "acerbi announces retirement at age 38 time has come to say goodbye",
@@ -12007,18 +11993,18 @@
         "last_reason": "Routine future planning update regarding a loaned young player without an immediate official transfer or squad change."
       },
       "url:https://www.footballfancast.com/man-utd-burst-into-january-transfer-race-christian-kofane-everton": {
-        "count": 1,
+        "count": 2,
         "title": "Man Utd burst into January race for £87m striker who Everton are pushing hard to sign",
         "link": "https://www.footballfancast.com/man-utd-burst-into-january-transfer-race-christian-kofane-everton",
-        "last_score": 48,
-        "last_reason": "Vague transfer speculation linking a player to Manchester United without concrete bids or advanced negotiations."
+        "last_score": 58,
+        "last_reason": "Vague transfer interest report regarding Christian Kofane without concrete negotiations or bids."
       },
       "title:man utd burst into january race for £87m striker who everton are pushing hard to sign": {
-        "count": 1,
+        "count": 2,
         "title": "Man Utd burst into January race for £87m striker who Everton are pushing hard to sign",
         "link": "https://www.footballfancast.com/man-utd-burst-into-january-transfer-race-christian-kofane-everton",
-        "last_score": 48,
-        "last_reason": "Vague transfer speculation linking a player to Manchester United without concrete bids or advanced negotiations."
+        "last_score": 58,
+        "last_reason": "Vague transfer interest report regarding Christian Kofane without concrete negotiations or bids."
       }
     },
     "blacklist": {
@@ -14157,6 +14143,18 @@
         "link": "https://bulinews.com/leverkusen-plan-utilize-francis-onyeka-next-season",
         "rejections": 2,
         "reason": "Routine future planning update regarding a loaned young player without an immediate official transfer or squad change."
+      },
+      "url:https://www.footballfancast.com/man-utd-burst-into-january-transfer-race-christian-kofane-everton": {
+        "title": "Man Utd burst into January race for £87m striker who Everton are pushing hard to sign",
+        "link": "https://www.footballfancast.com/man-utd-burst-into-january-transfer-race-christian-kofane-everton",
+        "rejections": 2,
+        "reason": "Vague transfer interest report regarding Christian Kofane without concrete negotiations or bids."
+      },
+      "title:man utd burst into january race for £87m striker who everton are pushing hard to sign": {
+        "title": "Man Utd burst into January race for £87m striker who Everton are pushing hard to sign",
+        "link": "https://www.footballfancast.com/man-utd-burst-into-january-transfer-race-christian-kofane-everton",
+        "rejections": 2,
+        "reason": "Vague transfer interest report regarding Christian Kofane without concrete negotiations or bids."
       }
     }
   },
