@@ -11937,18 +11937,46 @@
         "last_reason": "Reports routine transfer interest and a competitive race involving multiple clubs for a young striker without any confirmed bids, official agreements, or decisive negotiations."
       },
       "url:https://www.fourfourtwo.com/person/player/how-pedro-neto-became-chelseas-most-important-player-under-xabi-alonso": {
-        "count": 1,
+        "count": 2,
         "title": "How Pedro Neto became Chelsea’s most important player under Xabi Alonso",
         "link": "https://www.fourfourtwo.com/person/player/how-pedro-neto-became-chelseas-most-important-player-under-xabi-alonso",
         "last_score": 45,
-        "last_reason": "This is an analytical feature article discussing a player's tactical development and form under the manager rather than a breaking news event."
+        "last_reason": "This is a tactical and performance-based profile article rather than a significant breaking news story, official transfer, or major club decision."
       },
       "title:how pedro neto became chelseas most important player under xabi alonso": {
-        "count": 1,
+        "count": 2,
         "title": "How Pedro Neto became Chelsea’s most important player under Xabi Alonso",
         "link": "https://www.fourfourtwo.com/person/player/how-pedro-neto-became-chelseas-most-important-player-under-xabi-alonso",
         "last_score": 45,
-        "last_reason": "This is an analytical feature article discussing a player's tactical development and form under the manager rather than a breaking news event."
+        "last_reason": "This is a tactical and performance-based profile article rather than a significant breaking news story, official transfer, or major club decision."
+      },
+      "url:https://football-italia.net/gattuso-lazio-must-enjoy-supercoppa-good-coach": {
+        "count": 1,
+        "title": "Gattuso: ‘Lazio must enjoy Supercoppa, I did some good things as a coach’",
+        "link": "https://football-italia.net/gattuso-lazio-must-enjoy-supercoppa-good-coach",
+        "last_score": 55,
+        "last_reason": "The item consists of routine pre-match press conference quotes and general comments ahead of a fixture, lacking major news value."
+      },
+      "title:gattuso lazio must enjoy supercoppa i did some good things as a coach": {
+        "count": 1,
+        "title": "Gattuso: ‘Lazio must enjoy Supercoppa, I did some good things as a coach’",
+        "link": "https://football-italia.net/gattuso-lazio-must-enjoy-supercoppa-good-coach",
+        "last_score": 55,
+        "last_reason": "The item consists of routine pre-match press conference quotes and general comments ahead of a fixture, lacking major news value."
+      },
+      "url:https://www.101greatgoals.com/football/conference-league/brighton-conference-league-fixtures-games-results-squad-standings-schedule": {
+        "count": 1,
+        "title": "Brighton Conference League fixtures, results, squad and schedule 2026/27",
+        "link": "https://www.101greatgoals.com/football/conference-league/brighton-conference-league-fixtures-games-results-squad-standings-schedule",
+        "last_score": 10,
+        "last_reason": "This is a routine fixtures and schedule guide, which is explicitly excluded from publication."
+      },
+      "title:brighton conference league fixtures results squad and schedule 2026/27": {
+        "count": 1,
+        "title": "Brighton Conference League fixtures, results, squad and schedule 2026/27",
+        "link": "https://www.101greatgoals.com/football/conference-league/brighton-conference-league-fixtures-games-results-squad-standings-schedule",
+        "last_score": 10,
+        "last_reason": "This is a routine fixtures and schedule guide, which is explicitly excluded from publication."
       }
     },
     "blacklist": {
@@ -13955,6 +13983,18 @@
         "link": "https://www.caughtoffside.com/2026/12/21/arsenal-chelsea-and-tottenham-join-e40m-plus-battle-for-one-of-europes-emerging-strikers",
         "rejections": 2,
         "reason": "Reports routine transfer interest and a competitive race involving multiple clubs for a young striker without any confirmed bids, official agreements, or decisive negotiations."
+      },
+      "url:https://www.fourfourtwo.com/person/player/how-pedro-neto-became-chelseas-most-important-player-under-xabi-alonso": {
+        "title": "How Pedro Neto became Chelsea’s most important player under Xabi Alonso",
+        "link": "https://www.fourfourtwo.com/person/player/how-pedro-neto-became-chelseas-most-important-player-under-xabi-alonso",
+        "rejections": 2,
+        "reason": "This is a tactical and performance-based profile article rather than a significant breaking news story, official transfer, or major club decision."
+      },
+      "title:how pedro neto became chelseas most important player under xabi alonso": {
+        "title": "How Pedro Neto became Chelsea’s most important player under Xabi Alonso",
+        "link": "https://www.fourfourtwo.com/person/player/how-pedro-neto-became-chelseas-most-important-player-under-xabi-alonso",
+        "rejections": 2,
+        "reason": "This is a tactical and performance-based profile article rather than a significant breaking news story, official transfer, or major club decision."
       }
     }
   },
