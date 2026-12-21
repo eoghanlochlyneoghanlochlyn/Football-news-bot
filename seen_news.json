@@ -10675,6 +10675,20 @@
         "link": "https://www.caughtoffside.com/2026/12/21/sky-pundit-pinpoints-man-united-improvement-at-arsenal",
         "last_score": 43,
         "last_reason": "Generic opinion and post-match pundit commentary without any decisive club action, injury news, or official development."
+      },
+      "url:https://www.caughtoffside.com/2026/12/21/report-chelsea-return-to-familiar-target-centre-back-experience": {
+        "count": 1,
+        "title": "Report: Chelsea return to familiar target in search for centre-back experience",
+        "link": "https://www.caughtoffside.com/2026/12/21/report-chelsea-return-to-familiar-target-centre-back-experience",
+        "last_score": 68,
+        "last_reason": "Routine transfer speculation regarding monitoring a player with no confirmed bid, agreement, or decisive negotiation."
+      },
+      "title:report chelsea return to familiar target in search for centre-back experience": {
+        "count": 1,
+        "title": "Report: Chelsea return to familiar target in search for centre-back experience",
+        "link": "https://www.caughtoffside.com/2026/12/21/report-chelsea-return-to-familiar-target-centre-back-experience",
+        "last_score": 68,
+        "last_reason": "Routine transfer speculation regarding monitoring a player with no confirmed bid, agreement, or decisive negotiation."
       }
     },
     "blacklist": {
@@ -10935,5 +10949,12 @@
     "source": "CaughtOffside",
     "published": "2026-12-21T07:02:34+00:00",
     "sent_at": "2026-12-21T07:06:16.801905+00:00"
+  },
+  "https://www.football-espana.net/2026/12/21/mbappe-double-and-bellingham-goal-give-real-madrid-a-3-0-win-at-deportivo": {
+    "title": "Mbappé scores twice and Courtois makes seven saves as Real Madrid win 3-0 at Deportivo",
+    "normalized_title": "mbappé scores twice and courtois makes seven saves as real madrid win 3-0 at deportivo",
+    "source": "Football España",
+    "published": "2026-12-21T07:12:52+00:00",
+    "sent_at": "2026-12-21T07:41:09.614866+00:00"
   }
 }
