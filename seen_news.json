@@ -11181,18 +11181,32 @@
         "last_reason": "Covers a friendly testimonial match for Carlos Tevez, which lacks competitive or strategic news significance."
       },
       "url:https://www.football365.com/news/vinicius-jr-sent-eight-word-warning-over-real-madrid-future-endrick-small-fish": {
-        "count": 1,
+        "count": 2,
         "title": "Vinicius Jr sent eight-word warning over Real Madrid future as Endrick labelled ‘a small fish’",
         "link": "https://www.football365.com/news/vinicius-jr-sent-eight-word-warning-over-real-madrid-future-endrick-small-fish",
-        "last_score": 58,
-        "last_reason": "Consists of general speculation and commentary regarding Vinicius Jr and Endrick's future without a confirmed transfer action."
+        "last_score": 48,
+        "last_reason": "Speculative rumours and generic commentary about Vinicius Jr's future without concrete club actions."
       },
       "title:vinicius jr sent eight-word warning over real madrid future as endrick labelled a small fish": {
-        "count": 1,
+        "count": 2,
         "title": "Vinicius Jr sent eight-word warning over Real Madrid future as Endrick labelled ‘a small fish’",
         "link": "https://www.football365.com/news/vinicius-jr-sent-eight-word-warning-over-real-madrid-future-endrick-small-fish",
-        "last_score": 58,
-        "last_reason": "Consists of general speculation and commentary regarding Vinicius Jr and Endrick's future without a confirmed transfer action."
+        "last_score": 48,
+        "last_reason": "Speculative rumours and generic commentary about Vinicius Jr's future without concrete club actions."
+      },
+      "url:https://football-italia.net/supercoppa-inter-and-lazio-team-news-as-chivu-gets-calhanoglu-boost": {
+        "count": 1,
+        "title": "Supercoppa: Inter and Lazio team news as Chivu gets Calhanoglu boost",
+        "link": "https://football-italia.net/supercoppa-inter-and-lazio-team-news-as-chivu-gets-calhanoglu-boost",
+        "last_score": 63,
+        "last_reason": "Routine pre-match team news and minor injury doubts for an upcoming cup match."
+      },
+      "title:supercoppa inter and lazio team news as chivu gets calhanoglu boost": {
+        "count": 1,
+        "title": "Supercoppa: Inter and Lazio team news as Chivu gets Calhanoglu boost",
+        "link": "https://football-italia.net/supercoppa-inter-and-lazio-team-news-as-chivu-gets-calhanoglu-boost",
+        "last_score": 63,
+        "last_reason": "Routine pre-match team news and minor injury doubts for an upcoming cup match."
       }
     },
     "blacklist": {
@@ -12227,6 +12241,18 @@
         "link": "https://football-italia.net/15-italians-serie-a-stars-tevez-testimonial",
         "rejections": 2,
         "reason": "Covers a friendly testimonial match for Carlos Tevez, which lacks competitive or strategic news significance."
+      },
+      "url:https://www.football365.com/news/vinicius-jr-sent-eight-word-warning-over-real-madrid-future-endrick-small-fish": {
+        "title": "Vinicius Jr sent eight-word warning over Real Madrid future as Endrick labelled ‘a small fish’",
+        "link": "https://www.football365.com/news/vinicius-jr-sent-eight-word-warning-over-real-madrid-future-endrick-small-fish",
+        "rejections": 2,
+        "reason": "Speculative rumours and generic commentary about Vinicius Jr's future without concrete club actions."
+      },
+      "title:vinicius jr sent eight-word warning over real madrid future as endrick labelled a small fish": {
+        "title": "Vinicius Jr sent eight-word warning over Real Madrid future as Endrick labelled ‘a small fish’",
+        "link": "https://www.football365.com/news/vinicius-jr-sent-eight-word-warning-over-real-madrid-future-endrick-small-fish",
+        "rejections": 2,
+        "reason": "Speculative rumours and generic commentary about Vinicius Jr's future without concrete club actions."
       }
     }
   },
