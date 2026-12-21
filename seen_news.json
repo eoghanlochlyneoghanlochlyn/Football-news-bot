@@ -11909,32 +11909,46 @@
         "last_reason": "Routine tournament fixture and schedule guide."
       },
       "url:https://football-italia.net/el-aynaoui-could-help-roma-leipzig-discount": {
-        "count": 1,
+        "count": 2,
         "title": "El Aynaoui sale could help Roma finances but RB Leipzig seeking discount",
         "link": "https://football-italia.net/el-aynaoui-could-help-roma-leipzig-discount",
-        "last_score": 65,
-        "last_reason": "The report discusses ongoing speculation and negotiations regarding a potential transfer and financial situation without a confirmed deal or formal agreement."
+        "last_score": 55,
+        "last_reason": "Describes general transfer speculation regarding a potential discount on a future sale and the club's financial fair play limitations, but no completed deal or decisive negotiation has been finalized."
       },
       "title:el aynaoui sale could help roma finances but rb leipzig seeking discount": {
-        "count": 1,
+        "count": 2,
         "title": "El Aynaoui sale could help Roma finances but RB Leipzig seeking discount",
         "link": "https://football-italia.net/el-aynaoui-could-help-roma-leipzig-discount",
-        "last_score": 65,
-        "last_reason": "The report discusses ongoing speculation and negotiations regarding a potential transfer and financial situation without a confirmed deal or formal agreement."
+        "last_score": 55,
+        "last_reason": "Describes general transfer speculation regarding a potential discount on a future sale and the club's financial fair play limitations, but no completed deal or decisive negotiation has been finalized."
       },
       "url:https://www.caughtoffside.com/2026/12/21/arsenal-chelsea-and-tottenham-join-e40m-plus-battle-for-one-of-europes-emerging-strikers": {
-        "count": 1,
+        "count": 2,
         "title": "Arsenal, Chelsea and Tottenham join €40m-plus battle for one of Europe’s emerging strikers",
         "link": "https://www.caughtoffside.com/2026/12/21/arsenal-chelsea-and-tottenham-join-e40m-plus-battle-for-one-of-europes-emerging-strikers",
         "last_score": 68,
-        "last_reason": "The article describes routine transfer interest and a multi-club race for a player without any confirmed bids, official negotiations, or completed transfer."
+        "last_reason": "Reports routine transfer interest and a competitive race involving multiple clubs for a young striker without any confirmed bids, official agreements, or decisive negotiations."
       },
       "title:arsenal chelsea and tottenham join €40m-plus battle for one of europes emerging strikers": {
-        "count": 1,
+        "count": 2,
         "title": "Arsenal, Chelsea and Tottenham join €40m-plus battle for one of Europe’s emerging strikers",
         "link": "https://www.caughtoffside.com/2026/12/21/arsenal-chelsea-and-tottenham-join-e40m-plus-battle-for-one-of-europes-emerging-strikers",
         "last_score": 68,
-        "last_reason": "The article describes routine transfer interest and a multi-club race for a player without any confirmed bids, official negotiations, or completed transfer."
+        "last_reason": "Reports routine transfer interest and a competitive race involving multiple clubs for a young striker without any confirmed bids, official agreements, or decisive negotiations."
+      },
+      "url:https://www.fourfourtwo.com/person/player/how-pedro-neto-became-chelseas-most-important-player-under-xabi-alonso": {
+        "count": 1,
+        "title": "How Pedro Neto became Chelsea’s most important player under Xabi Alonso",
+        "link": "https://www.fourfourtwo.com/person/player/how-pedro-neto-became-chelseas-most-important-player-under-xabi-alonso",
+        "last_score": 45,
+        "last_reason": "This is an analytical feature article discussing a player's tactical development and form under the manager rather than a breaking news event."
+      },
+      "title:how pedro neto became chelseas most important player under xabi alonso": {
+        "count": 1,
+        "title": "How Pedro Neto became Chelsea’s most important player under Xabi Alonso",
+        "link": "https://www.fourfourtwo.com/person/player/how-pedro-neto-became-chelseas-most-important-player-under-xabi-alonso",
+        "last_score": 45,
+        "last_reason": "This is an analytical feature article discussing a player's tactical development and form under the manager rather than a breaking news event."
       }
     },
     "blacklist": {
@@ -13917,6 +13931,30 @@
         "link": "https://www.caughtoffside.com/2026/12/21/man-united-consider-cashing-in-on-versatile-24-year-old-as-amorim-plans-reunion",
         "rejections": 2,
         "reason": "Routine transfer speculation regarding a potential departure and reported interest from multiple clubs without any official bid or confirmed agreement."
+      },
+      "url:https://football-italia.net/el-aynaoui-could-help-roma-leipzig-discount": {
+        "title": "El Aynaoui sale could help Roma finances but RB Leipzig seeking discount",
+        "link": "https://football-italia.net/el-aynaoui-could-help-roma-leipzig-discount",
+        "rejections": 2,
+        "reason": "Describes general transfer speculation regarding a potential discount on a future sale and the club's financial fair play limitations, but no completed deal or decisive negotiation has been finalized."
+      },
+      "title:el aynaoui sale could help roma finances but rb leipzig seeking discount": {
+        "title": "El Aynaoui sale could help Roma finances but RB Leipzig seeking discount",
+        "link": "https://football-italia.net/el-aynaoui-could-help-roma-leipzig-discount",
+        "rejections": 2,
+        "reason": "Describes general transfer speculation regarding a potential discount on a future sale and the club's financial fair play limitations, but no completed deal or decisive negotiation has been finalized."
+      },
+      "url:https://www.caughtoffside.com/2026/12/21/arsenal-chelsea-and-tottenham-join-e40m-plus-battle-for-one-of-europes-emerging-strikers": {
+        "title": "Arsenal, Chelsea and Tottenham join €40m-plus battle for one of Europe’s emerging strikers",
+        "link": "https://www.caughtoffside.com/2026/12/21/arsenal-chelsea-and-tottenham-join-e40m-plus-battle-for-one-of-europes-emerging-strikers",
+        "rejections": 2,
+        "reason": "Reports routine transfer interest and a competitive race involving multiple clubs for a young striker without any confirmed bids, official agreements, or decisive negotiations."
+      },
+      "title:arsenal chelsea and tottenham join €40m-plus battle for one of europes emerging strikers": {
+        "title": "Arsenal, Chelsea and Tottenham join €40m-plus battle for one of Europe’s emerging strikers",
+        "link": "https://www.caughtoffside.com/2026/12/21/arsenal-chelsea-and-tottenham-join-e40m-plus-battle-for-one-of-europes-emerging-strikers",
+        "rejections": 2,
+        "reason": "Reports routine transfer interest and a competitive race involving multiple clubs for a young striker without any confirmed bids, official agreements, or decisive negotiations."
       }
     }
   },
