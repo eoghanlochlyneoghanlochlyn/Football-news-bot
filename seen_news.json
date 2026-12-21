@@ -1,11 +1,4 @@
 {
-  "https://football-italia.net/agent-of-milan-star-jashari-evaluating-options": {
-    "title": "Agent of Milan star Jashari ‘evaluating options’ amid Man Utd interest",
-    "normalized_title": "agent of milan star jashari evaluating options amid man utd interest",
-    "source": "Football Italia",
-    "published": "2026-12-14T12:00:00+00:00",
-    "sent_at": "2026-12-14T12:01:20.291896+00:00"
-  },
   "https://thehardtackle.com/transfer-news/2026/12/14/manchester-city-not-in-panic-over-erling-haaland-future-amid-barcelona-links": {
     "title": "Manchester City not in panic over Erling Haaland future amid Barcelona links",
     "normalized_title": "manchester city not in panic over erling haaland future amid barcelona links",
@@ -11069,18 +11062,18 @@
         "last_reason": "Managerial speculation where the source states the deal is improbable."
       },
       "url:https://www.football365.com/news/man-utd-neville-spend-100m-budget-kane": {
-        "count": 1,
+        "count": 2,
         "title": "Man Utd transfers: Neville details how he would spend £100m budget on one 33-year-old",
         "link": "https://www.football365.com/news/man-utd-neville-spend-100m-budget-kane",
-        "last_score": 33,
-        "last_reason": "Generic pundit opinion and hypothetical squad planning."
+        "last_score": 38,
+        "last_reason": "Presents generic pundit opinion and speculative transfer wishes rather than concrete club news or negotiations."
       },
       "title:man utd transfers neville details how he would spend £100m budget on one 33-year-old": {
-        "count": 1,
+        "count": 2,
         "title": "Man Utd transfers: Neville details how he would spend £100m budget on one 33-year-old",
         "link": "https://www.football365.com/news/man-utd-neville-spend-100m-budget-kane",
-        "last_score": 33,
-        "last_reason": "Generic pundit opinion and hypothetical squad planning."
+        "last_score": 38,
+        "last_reason": "Presents generic pundit opinion and speculative transfer wishes rather than concrete club news or negotiations."
       }
     },
     "blacklist": {
@@ -11983,6 +11976,18 @@
         "link": "https://thehardtackle.com/transfer-news/2026/12/21/ipswich-town-view-liam-rosenior-as-gary-oneil-replacement-deal-improbable",
         "rejections": 2,
         "reason": "Managerial speculation where the source states the deal is improbable."
+      },
+      "url:https://www.football365.com/news/man-utd-neville-spend-100m-budget-kane": {
+        "title": "Man Utd transfers: Neville details how he would spend £100m budget on one 33-year-old",
+        "link": "https://www.football365.com/news/man-utd-neville-spend-100m-budget-kane",
+        "rejections": 2,
+        "reason": "Presents generic pundit opinion and speculative transfer wishes rather than concrete club news or negotiations."
+      },
+      "title:man utd transfers neville details how he would spend £100m budget on one 33-year-old": {
+        "title": "Man Utd transfers: Neville details how he would spend £100m budget on one 33-year-old",
+        "link": "https://www.football365.com/news/man-utd-neville-spend-100m-budget-kane",
+        "rejections": 2,
+        "reason": "Presents generic pundit opinion and speculative transfer wishes rather than concrete club news or negotiations."
       }
     }
   },
