@@ -10815,6 +10815,20 @@
         "link": "https://www.football365.com/news/man-utd-transfers-romano-update-veiga-simakan-mateta",
         "last_score": 48,
         "last_reason": "Recycled transfer speculation and general updates on multiple targets and exits without a confirmed bid or official agreement."
+      },
+      "url:https://as.com/futbol/primera/es-dificil-ser-vinicius-f202612-n": {
+        "count": 1,
+        "title": "Es difícil ser Vinicius",
+        "link": "https://as.com/futbol/primera/es-dificil-ser-vinicius-f202612-n",
+        "last_score": 50,
+        "last_reason": "The article is a general opinion piece and tactical commentary regarding a player's status, lacking a concrete club announcement or official decision."
+      },
+      "title:es difícil ser vinicius": {
+        "count": 1,
+        "title": "Es difícil ser Vinicius",
+        "link": "https://as.com/futbol/primera/es-dificil-ser-vinicius-f202612-n",
+        "last_score": 50,
+        "last_reason": "The article is a general opinion piece and tactical commentary regarding a player's status, lacking a concrete club announcement or official decision."
       }
     },
     "blacklist": {
@@ -11209,5 +11223,12 @@
     "source": "CaughtOffside",
     "published": "2026-12-21T08:09:30+00:00",
     "sent_at": "2026-12-21T08:11:08.825823+00:00"
+  },
+  "https://frenchfootballweekly.com/2026/12/21/psg-more-than-e800-million-in-turnover-for-the-fourth-season-in-a-row": {
+    "title": "PSG: more than €800 million in turnover for the fourth season in a row!",
+    "normalized_title": "psg more than €800 million in turnover for the fourth season in a row",
+    "source": "French Football Weekly",
+    "published": "2026-12-21T08:20:23+00:00",
+    "sent_at": "2026-12-21T08:21:11.913032+00:00"
   }
 }
