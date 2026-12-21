@@ -10530,18 +10530,32 @@
         "last_reason": "Opinion piece and speculation regarding relegation possibilities without definitive news."
       },
       "url:https://bulinews.com/schalke-ayhan-living-the-dream-after-dramatic-late-winner-against-gladbach": {
-        "count": 1,
+        "count": 2,
         "title": "Schalke’s Ayhan living the dream after dramatic late winner against Gladbach",
         "link": "https://bulinews.com/schalke-ayhan-living-the-dream-after-dramatic-late-winner-against-gladbach",
-        "last_score": 45,
-        "last_reason": "This is a routine match result summary without broader news significance."
+        "last_score": 65,
+        "last_reason": "Routine match report describing a late winner in a regular league fixture, lacking major broader news significance."
       },
       "title:schalkes ayhan living the dream after dramatic late winner against gladbach": {
-        "count": 1,
+        "count": 2,
         "title": "Schalke’s Ayhan living the dream after dramatic late winner against Gladbach",
         "link": "https://bulinews.com/schalke-ayhan-living-the-dream-after-dramatic-late-winner-against-gladbach",
-        "last_score": 45,
-        "last_reason": "This is a routine match result summary without broader news significance."
+        "last_score": 65,
+        "last_reason": "Routine match report describing a late winner in a regular league fixture, lacking major broader news significance."
+      },
+      "url:https://www.caughtoffside.com/2026/12/21/bruno-fernandes-big-man-united-claim-after-latest-defeat": {
+        "count": 1,
+        "title": "“It won’t happen” – Bruno Fernandes makes big Man United claim after latest defeat",
+        "link": "https://www.caughtoffside.com/2026/12/21/bruno-fernandes-big-man-united-claim-after-latest-defeat",
+        "last_score": 68,
+        "last_reason": "Post-match reaction and player quotes following a regular league match, representing routine commentary rather than major club news."
+      },
+      "title:it wont happen – bruno fernandes makes big man united claim after latest defeat": {
+        "count": 1,
+        "title": "“It won’t happen” – Bruno Fernandes makes big Man United claim after latest defeat",
+        "link": "https://www.caughtoffside.com/2026/12/21/bruno-fernandes-big-man-united-claim-after-latest-defeat",
+        "last_score": 68,
+        "last_reason": "Post-match reaction and player quotes following a regular league match, representing routine commentary rather than major club news."
       }
     },
     "blacklist": {
@@ -10640,6 +10654,18 @@
         "link": "https://frenchfootballweekly.com/2026/12/21/can-manchester-united-really-be-relegated-at-the-end-of-the-season",
         "rejections": 2,
         "reason": "Opinion piece and speculation regarding relegation possibilities without definitive news."
+      },
+      "url:https://bulinews.com/schalke-ayhan-living-the-dream-after-dramatic-late-winner-against-gladbach": {
+        "title": "Schalke’s Ayhan living the dream after dramatic late winner against Gladbach",
+        "link": "https://bulinews.com/schalke-ayhan-living-the-dream-after-dramatic-late-winner-against-gladbach",
+        "rejections": 2,
+        "reason": "Routine match report describing a late winner in a regular league fixture, lacking major broader news significance."
+      },
+      "title:schalkes ayhan living the dream after dramatic late winner against gladbach": {
+        "title": "Schalke’s Ayhan living the dream after dramatic late winner against Gladbach",
+        "link": "https://bulinews.com/schalke-ayhan-living-the-dream-after-dramatic-late-winner-against-gladbach",
+        "rejections": 2,
+        "reason": "Routine match report describing a late winner in a regular league fixture, lacking major broader news significance."
       }
     }
   },
