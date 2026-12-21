@@ -11580,32 +11580,46 @@
         "last_reason": "Speculative transfer report mixed with general fan discussion."
       },
       "url:https://www.football365.com/news/aston-villa-decision-signing-garnacho-chelsea": {
-        "count": 1,
+        "count": 2,
         "title": "Aston Villa reach final decision on signing Alejandro Garnacho from Chelsea",
         "link": "https://www.football365.com/news/aston-villa-decision-signing-garnacho-chelsea",
-        "last_score": 53,
-        "last_reason": "Unclear and confusing transfer rumor involving Aston Villa and Chelsea regarding Alejandro Garnacho."
+        "last_score": 48,
+        "last_reason": "Vague or speculative transfer reporting regarding Aston Villa and Alejandro Garnacho without definitive agreement details."
       },
       "title:aston villa reach final decision on signing alejandro garnacho from chelsea": {
-        "count": 1,
+        "count": 2,
         "title": "Aston Villa reach final decision on signing Alejandro Garnacho from Chelsea",
         "link": "https://www.football365.com/news/aston-villa-decision-signing-garnacho-chelsea",
-        "last_score": 53,
-        "last_reason": "Unclear and confusing transfer rumor involving Aston Villa and Chelsea regarding Alejandro Garnacho."
+        "last_score": 48,
+        "last_reason": "Vague or speculative transfer reporting regarding Aston Villa and Alejandro Garnacho without definitive agreement details."
       },
       "url:https://www.cbssports.com/soccer/news/roberto-martinezs-possession-based-approach-can-suit-usmnt-if-given-time": {
-        "count": 1,
+        "count": 2,
         "title": "Roberto Martinez's possession-based approach can suit USMNT if given time",
         "link": "https://www.cbssports.com/soccer/news/roberto-martinezs-possession-based-approach-can-suit-usmnt-if-given-time",
         "last_score": 30,
-        "last_reason": "Generic tactical analysis and opinion piece on a managerial appointment."
+        "last_reason": "Generic opinion and tactical analysis piece about the newly appointed USMNT coach."
       },
       "title:roberto martinezs possession-based approach can suit usmnt if given time": {
-        "count": 1,
+        "count": 2,
         "title": "Roberto Martinez's possession-based approach can suit USMNT if given time",
         "link": "https://www.cbssports.com/soccer/news/roberto-martinezs-possession-based-approach-can-suit-usmnt-if-given-time",
         "last_score": 30,
-        "last_reason": "Generic tactical analysis and opinion piece on a managerial appointment."
+        "last_reason": "Generic opinion and tactical analysis piece about the newly appointed USMNT coach."
+      },
+      "url:https://frenchfootballweekly.com/2026/12/21/thierry-henry-the-invitation-impossible-to-refuse": {
+        "count": 1,
+        "title": "Thierry Henry, the invitation impossible to refuse?",
+        "link": "https://frenchfootballweekly.com/2026/12/21/thierry-henry-the-invitation-impossible-to-refuse",
+        "last_score": 20,
+        "last_reason": "Vague promotional or low-significance feature article about Thierry Henry and a lower-league team."
+      },
+      "title:thierry henry the invitation impossible to refuse": {
+        "count": 1,
+        "title": "Thierry Henry, the invitation impossible to refuse?",
+        "link": "https://frenchfootballweekly.com/2026/12/21/thierry-henry-the-invitation-impossible-to-refuse",
+        "last_score": 20,
+        "last_reason": "Vague promotional or low-significance feature article about Thierry Henry and a lower-league team."
       }
     },
     "blacklist": {
@@ -13168,6 +13182,30 @@
         "link": "https://www.footballfancast.com/mateta-marcus-rashford-upgrade-now-wants-to-join-man-utd",
         "rejections": 2,
         "reason": "Speculative transfer report mixed with general fan discussion."
+      },
+      "url:https://www.football365.com/news/aston-villa-decision-signing-garnacho-chelsea": {
+        "title": "Aston Villa reach final decision on signing Alejandro Garnacho from Chelsea",
+        "link": "https://www.football365.com/news/aston-villa-decision-signing-garnacho-chelsea",
+        "rejections": 2,
+        "reason": "Vague or speculative transfer reporting regarding Aston Villa and Alejandro Garnacho without definitive agreement details."
+      },
+      "title:aston villa reach final decision on signing alejandro garnacho from chelsea": {
+        "title": "Aston Villa reach final decision on signing Alejandro Garnacho from Chelsea",
+        "link": "https://www.football365.com/news/aston-villa-decision-signing-garnacho-chelsea",
+        "rejections": 2,
+        "reason": "Vague or speculative transfer reporting regarding Aston Villa and Alejandro Garnacho without definitive agreement details."
+      },
+      "url:https://www.cbssports.com/soccer/news/roberto-martinezs-possession-based-approach-can-suit-usmnt-if-given-time": {
+        "title": "Roberto Martinez's possession-based approach can suit USMNT if given time",
+        "link": "https://www.cbssports.com/soccer/news/roberto-martinezs-possession-based-approach-can-suit-usmnt-if-given-time",
+        "rejections": 2,
+        "reason": "Generic opinion and tactical analysis piece about the newly appointed USMNT coach."
+      },
+      "title:roberto martinezs possession-based approach can suit usmnt if given time": {
+        "title": "Roberto Martinez's possession-based approach can suit USMNT if given time",
+        "link": "https://www.cbssports.com/soccer/news/roberto-martinezs-possession-based-approach-can-suit-usmnt-if-given-time",
+        "rejections": 2,
+        "reason": "Generic opinion and tactical analysis piece about the newly appointed USMNT coach."
       }
     }
   },
@@ -13457,5 +13495,12 @@
     "source": "CaughtOffside",
     "published": "2026-12-21T16:13:25+00:00",
     "sent_at": "2026-12-21T16:16:30.833372+00:00"
+  },
+  "https://football-italia.net/monzas-ideal-gustavo-varela-scenario-inter": {
+    "title": "Monza’s ideal Gustavo Varela scenario can put Inter in strong position",
+    "normalized_title": "monzas ideal gustavo varela scenario can put inter in strong position",
+    "source": "Football Italia",
+    "published": "2026-12-21T16:16:39+00:00",
+    "sent_at": "2026-12-21T16:21:22.105364+00:00"
   }
 }
