@@ -1,39 +1,4 @@
 {
-  "https://thehardtackle.com/transfer-news/2026/12/14/chelsea-step-up-interest-in-jacobo-ramon-with-latest-scouting-trip-as-real-madrid-ponder-move": {
-    "title": "Chelsea step up interest in Jacobo Ramon with latest scouting trip as Real Madrid ponder move",
-    "normalized_title": "chelsea step up interest in jacobo ramon with latest scouting trip as real madrid ponder move",
-    "source": "The Hard Tackle",
-    "published": "2026-12-14T05:52:49+00:00",
-    "sent_at": "2026-12-14T06:11:12.603792+00:00"
-  },
-  "https://thehardtackle.com/transfer-news/2026/12/14/bayern-munich-threaten-liverpool-move-for-ronald-araujo": {
-    "title": "Bayern Munich threaten Liverpool move for Ronald Araujo",
-    "normalized_title": "bayern munich threaten liverpool move for ronald araujo",
-    "source": "The Hard Tackle",
-    "published": "2026-12-14T05:52:53+00:00",
-    "sent_at": "2026-12-14T06:11:24.692100+00:00"
-  },
-  "https://www.footballfancast.com/how-declan-rice-arsenal-star-totally-destroyed-bournemouth": {
-    "title": "How 91-touch Arsenal star totally destroyed Bournemouth",
-    "normalized_title": "how 91-touch arsenal star totally destroyed bournemouth",
-    "source": "FootballFanCast",
-    "published": "2026-12-14T06:10:12+00:00",
-    "sent_at": "2026-12-14T06:11:32.293489+00:00"
-  },
-  "https://www.footballfancast.com/liverpool-launch-hijack-to-sign-antonio-nusa-even-better-than-isak": {
-    "title": "Liverpool start talks to sign an even better forward than Isak",
-    "normalized_title": "liverpool start talks to sign an even better forward than isak",
-    "source": "FootballFanCast",
-    "published": "2026-12-14T06:10:12+00:00",
-    "sent_at": "2026-12-14T06:11:40.131334+00:00"
-  },
-  "https://www.caughtoffside.com/2026/12/14/man-united-legend-rooney-singles-out-problem-palace-exposed": {
-    "title": "Man United legend Rooney singles out the problem Palace exposed at Selhurst Park",
-    "normalized_title": "man united legend rooney singles out the problem palace exposed at selhurst park",
-    "source": "CaughtOffside",
-    "published": "2026-12-14T06:10:15+00:00",
-    "sent_at": "2026-12-14T06:11:48.190359+00:00"
-  },
   "https://www.caughtoffside.com/2026/12/14/man-united-boss-pochettino-answers-relegation-question": {
     "title": "Man United boss Pochettino answers relegation question after damaging Palace defeat",
     "normalized_title": "man united boss pochettino answers relegation question after damaging palace defeat",
@@ -10467,34 +10432,73 @@
   "_editorial_state": {
     "rejections": {
       "url:https://www.fourfourtwo.com/quiz/quickfire-quiz-271": {
-        "count": 1,
+        "count": 2,
         "title": "Quickfire Quiz 271: Can you answer 10 questions in 90 seconds?",
         "link": "https://www.fourfourtwo.com/quiz/quickfire-quiz-271",
-        "last_score": 0,
-        "last_reason": "This is a routine trivia quiz and does not contain any football news."
+        "last_score": 10,
+        "last_reason": "Routine trivia quiz content, explicitly excluded by editorial rules."
       },
       "title:quickfire quiz 271 can you answer 10 questions in 90 seconds": {
-        "count": 1,
+        "count": 2,
         "title": "Quickfire Quiz 271: Can you answer 10 questions in 90 seconds?",
         "link": "https://www.fourfourtwo.com/quiz/quickfire-quiz-271",
-        "last_score": 0,
-        "last_reason": "This is a routine trivia quiz and does not contain any football news."
+        "last_score": 10,
+        "last_reason": "Routine trivia quiz content, explicitly excluded by editorial rules."
       },
       "url:https://www.footballfancast.com/worse-than-shaw-man-utd-mount-heading-for-bench-after-arsenal": {
-        "count": 1,
+        "count": 2,
         "title": "Worse than Shaw: 3/10 Man Utd star is set for the bench after Arsenal",
         "link": "https://www.footballfancast.com/worse-than-shaw-man-utd-mount-heading-for-bench-after-arsenal",
-        "last_score": 8,
-        "last_reason": "This is an opinion-based player rating and speculation article regarding Manchester United."
+        "last_score": 23,
+        "last_reason": "Opinion-based player ratings and speculative commentary following a match, which is excluded."
       },
       "title:worse than shaw 3/10 man utd star is set for the bench after arsenal": {
-        "count": 1,
+        "count": 2,
         "title": "Worse than Shaw: 3/10 Man Utd star is set for the bench after Arsenal",
         "link": "https://www.footballfancast.com/worse-than-shaw-man-utd-mount-heading-for-bench-after-arsenal",
-        "last_score": 8,
-        "last_reason": "This is an opinion-based player rating and speculation article regarding Manchester United."
+        "last_score": 23,
+        "last_reason": "Opinion-based player ratings and speculative commentary following a match, which is excluded."
+      },
+      "url:https://www.footballfancast.com/arsenal-madueke-was-even-worse-than-gabriel-vs-man-united": {
+        "count": 1,
+        "title": "3/10 Arsenal star was even worse than Gabriel vs Man Utd",
+        "link": "https://www.footballfancast.com/arsenal-madueke-was-even-worse-than-gabriel-vs-man-united",
+        "last_score": 23,
+        "last_reason": "Generic match critique and player performance opinion piece, lacking hard news value."
+      },
+      "title:3/10 arsenal star was even worse than gabriel vs man utd": {
+        "count": 1,
+        "title": "3/10 Arsenal star was even worse than Gabriel vs Man Utd",
+        "link": "https://www.footballfancast.com/arsenal-madueke-was-even-worse-than-gabriel-vs-man-united",
+        "last_score": 23,
+        "last_reason": "Generic match critique and player performance opinion piece, lacking hard news value."
       }
     },
-    "blacklist": {}
+    "blacklist": {
+      "url:https://www.fourfourtwo.com/quiz/quickfire-quiz-271": {
+        "title": "Quickfire Quiz 271: Can you answer 10 questions in 90 seconds?",
+        "link": "https://www.fourfourtwo.com/quiz/quickfire-quiz-271",
+        "rejections": 2,
+        "reason": "Routine trivia quiz content, explicitly excluded by editorial rules."
+      },
+      "title:quickfire quiz 271 can you answer 10 questions in 90 seconds": {
+        "title": "Quickfire Quiz 271: Can you answer 10 questions in 90 seconds?",
+        "link": "https://www.fourfourtwo.com/quiz/quickfire-quiz-271",
+        "rejections": 2,
+        "reason": "Routine trivia quiz content, explicitly excluded by editorial rules."
+      },
+      "url:https://www.footballfancast.com/worse-than-shaw-man-utd-mount-heading-for-bench-after-arsenal": {
+        "title": "Worse than Shaw: 3/10 Man Utd star is set for the bench after Arsenal",
+        "link": "https://www.footballfancast.com/worse-than-shaw-man-utd-mount-heading-for-bench-after-arsenal",
+        "rejections": 2,
+        "reason": "Opinion-based player ratings and speculative commentary following a match, which is excluded."
+      },
+      "title:worse than shaw 3/10 man utd star is set for the bench after arsenal": {
+        "title": "Worse than Shaw: 3/10 Man Utd star is set for the bench after Arsenal",
+        "link": "https://www.footballfancast.com/worse-than-shaw-man-utd-mount-heading-for-bench-after-arsenal",
+        "rejections": 2,
+        "reason": "Opinion-based player ratings and speculative commentary following a match, which is excluded."
+      }
+    }
   }
 }
