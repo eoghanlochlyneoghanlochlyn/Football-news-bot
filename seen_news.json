@@ -12161,18 +12161,32 @@
         "last_reason": "Routine match result reporting without extraordinary significance for top-tier clubs."
       },
       "url:https://football-italia.net/report-kovacic-offered-to-milan-free-agent": {
-        "count": 1,
+        "count": 2,
         "title": "Report Kovacic offered to Milan, but only interested in Manchester City veteran as free agent",
         "link": "https://football-italia.net/report-kovacic-offered-to-milan-free-agent",
         "last_score": 63,
-        "last_reason": "The report covers speculative transfer offers and potential future interest without any confirmed agreement, official bid, or decisive negotiation."
+        "last_reason": "Routine transfer speculation regarding a player being offered to a club, lacking a confirmed bid or agreement."
       },
       "title:report kovacic offered to milan but only interested in manchester city veteran as free agent": {
-        "count": 1,
+        "count": 2,
         "title": "Report Kovacic offered to Milan, but only interested in Manchester City veteran as free agent",
         "link": "https://football-italia.net/report-kovacic-offered-to-milan-free-agent",
         "last_score": 63,
-        "last_reason": "The report covers speculative transfer offers and potential future interest without any confirmed agreement, official bid, or decisive negotiation."
+        "last_reason": "Routine transfer speculation regarding a player being offered to a club, lacking a confirmed bid or agreement."
+      },
+      "url:https://www.caughtoffside.com/2026/12/21/arsenal-eye-e35m-swiss-sensation-as-arteta-considers-fresh-midfield-addition": {
+        "count": 1,
+        "title": "Arsenal eye €35m Swiss sensation as Arteta considers fresh midfield addition",
+        "link": "https://www.caughtoffside.com/2026/12/21/arsenal-eye-e35m-swiss-sensation-as-arteta-considers-fresh-midfield-addition",
+        "last_score": 58,
+        "last_reason": "Routine transfer interest and speculation linking a player to a club without any concrete negotiations or agreement."
+      },
+      "title:arsenal eye €35m swiss sensation as arteta considers fresh midfield addition": {
+        "count": 1,
+        "title": "Arsenal eye €35m Swiss sensation as Arteta considers fresh midfield addition",
+        "link": "https://www.caughtoffside.com/2026/12/21/arsenal-eye-e35m-swiss-sensation-as-arteta-considers-fresh-midfield-addition",
+        "last_score": 58,
+        "last_reason": "Routine transfer interest and speculation linking a player to a club without any concrete negotiations or agreement."
       }
     },
     "blacklist": {
@@ -14575,6 +14589,18 @@
         "link": "https://frenchfootballweekly.com/2026/12/21/pl-hull-city-knocks-down-tottenham-and-climbs-to-6th-place",
         "rejections": 2,
         "reason": "Routine match result reporting without extraordinary significance for top-tier clubs."
+      },
+      "url:https://football-italia.net/report-kovacic-offered-to-milan-free-agent": {
+        "title": "Report Kovacic offered to Milan, but only interested in Manchester City veteran as free agent",
+        "link": "https://football-italia.net/report-kovacic-offered-to-milan-free-agent",
+        "rejections": 2,
+        "reason": "Routine transfer speculation regarding a player being offered to a club, lacking a confirmed bid or agreement."
+      },
+      "title:report kovacic offered to milan but only interested in manchester city veteran as free agent": {
+        "title": "Report Kovacic offered to Milan, but only interested in Manchester City veteran as free agent",
+        "link": "https://football-italia.net/report-kovacic-offered-to-milan-free-agent",
+        "rejections": 2,
+        "reason": "Routine transfer speculation regarding a player being offered to a club, lacking a confirmed bid or agreement."
       }
     }
   },
