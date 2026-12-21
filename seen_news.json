@@ -1,11 +1,4 @@
 {
-  "https://football-italia.net/galliani-mancini-italy-coach-ranieri-resign": {
-    "title": "Galliani: ‘Mancini will remain Italy coach, Ranieri resignation accepted’",
-    "normalized_title": "galliani mancini will remain italy coach ranieri resignation accepted",
-    "source": "Football Italia",
-    "published": "2026-12-14T15:29:28+00:00",
-    "sent_at": "2026-12-14T15:31:44.279178+00:00"
-  },
   "https://football-italia.net/malago-italian-football-not-want-change-bugged": {
     "title": "Malagò: ‘Italian football did not want change, my office was bugged’",
     "normalized_title": "malagò italian football did not want change my office was bugged",
@@ -11482,18 +11475,32 @@
         "last_reason": "Vague rumor based on whispers and hearsay regarding a potential contract extension, lacking concrete club confirmation."
       },
       "url:https://www.football365.com/news/man-utd-form-comparison-relegated-premier-league-teams": {
-        "count": 1,
+        "count": 2,
         "title": "Rotten Man Utd leakier than 12 of last 15 relegated Premier League sides…",
         "link": "https://www.football365.com/news/man-utd-form-comparison-relegated-premier-league-teams",
-        "last_score": 38,
-        "last_reason": "Opinion and statistical comparison piece regarding Manchester United's defensive record rather than hard news."
+        "last_score": 48,
+        "last_reason": "Generic opinion piece and statistical commentary without formal club announcements or hard news."
       },
       "title:rotten man utd leakier than 12 of last 15 relegated premier league sides…": {
-        "count": 1,
+        "count": 2,
         "title": "Rotten Man Utd leakier than 12 of last 15 relegated Premier League sides…",
         "link": "https://www.football365.com/news/man-utd-form-comparison-relegated-premier-league-teams",
-        "last_score": 38,
-        "last_reason": "Opinion and statistical comparison piece regarding Manchester United's defensive record rather than hard news."
+        "last_score": 48,
+        "last_reason": "Generic opinion piece and statistical commentary without formal club announcements or hard news."
+      },
+      "url:https://www.football365.com/news/rooney-disagrees-bruno-fernandes-man-utd-relegation-verdict": {
+        "count": 1,
+        "title": "Rooney disagrees with Bruno Fernandes in Man Utd relegation verdict amid Glazers ‘nightmare’",
+        "link": "https://www.football365.com/news/rooney-disagrees-bruno-fernandes-man-utd-relegation-verdict",
+        "last_score": 48,
+        "last_reason": "Opinion commentary and quotes regarding a potential relegation without official club or factual news backing."
+      },
+      "title:rooney disagrees with bruno fernandes in man utd relegation verdict amid glazers nightmare": {
+        "count": 1,
+        "title": "Rooney disagrees with Bruno Fernandes in Man Utd relegation verdict amid Glazers ‘nightmare’",
+        "link": "https://www.football365.com/news/rooney-disagrees-bruno-fernandes-man-utd-relegation-verdict",
+        "last_score": 48,
+        "last_reason": "Opinion commentary and quotes regarding a potential relegation without official club or factual news backing."
       }
     },
     "blacklist": {
@@ -12948,6 +12955,18 @@
         "link": "https://www.football365.com/news/liverpool-game-over-winger-decided-leave-anfield-fabrizio-romano",
         "rejections": 2,
         "reason": "Vague summary referencing an exit-linked winger wanting to leave Liverpool, duplicating details covered more thoroughly in item 0."
+      },
+      "url:https://www.football365.com/news/man-utd-form-comparison-relegated-premier-league-teams": {
+        "title": "Rotten Man Utd leakier than 12 of last 15 relegated Premier League sides…",
+        "link": "https://www.football365.com/news/man-utd-form-comparison-relegated-premier-league-teams",
+        "rejections": 2,
+        "reason": "Generic opinion piece and statistical commentary without formal club announcements or hard news."
+      },
+      "title:rotten man utd leakier than 12 of last 15 relegated premier league sides…": {
+        "title": "Rotten Man Utd leakier than 12 of last 15 relegated Premier League sides…",
+        "link": "https://www.football365.com/news/man-utd-form-comparison-relegated-premier-league-teams",
+        "rejections": 2,
+        "reason": "Generic opinion piece and statistical commentary without formal club announcements or hard news."
       }
     }
   },
@@ -13202,5 +13221,19 @@
     "source": "Football Italia",
     "published": "2026-12-21T15:26:50+00:00",
     "sent_at": "2026-12-21T15:31:16.916383+00:00"
+  },
+  "https://bulinews.com/official-nguefack-pens-gladbach-extension-until-2030": {
+    "title": "Official: Mathieu Nguefack pens Gladbach extension until 2030",
+    "normalized_title": "official mathieu nguefack pens gladbach extension until 2030",
+    "source": "Bulinews",
+    "published": "2026-12-21T15:30:00+00:00",
+    "sent_at": "2026-12-21T15:36:49.262098+00:00"
+  },
+  "https://www.football365.com/news/liverpool-reach-decision-selling-federico-chiesa-league-leaders-come-knocking": {
+    "title": "Liverpool reach decision on selling Federico Chiesa after league leaders come knocking",
+    "normalized_title": "liverpool reach decision on selling federico chiesa after league leaders come knocking",
+    "source": "Football365",
+    "published": "2026-12-21T15:35:10+00:00",
+    "sent_at": "2026-12-21T15:37:07.189956+00:00"
   }
 }
