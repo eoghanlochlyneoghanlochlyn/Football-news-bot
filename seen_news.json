@@ -1,25 +1,4 @@
 {
-  "https://www.fourfourtwo.com/competition/what-is-unai-emerys-false-counter-inside-the-unnamed-tactical-trick-aston-villa-might-have-perfected-after-15-years": {
-    "title": "What is Unai Emery's 'false counter'? Inside the unnamed tactical trick Aston Villa might have perfected after 15 years",
-    "normalized_title": "what is unai emerys false counter inside the unnamed tactical trick aston villa might have perfected after 15 years",
-    "source": "FourFourTwo",
-    "published": "2026-12-14T13:51:03+00:00",
-    "sent_at": "2026-12-14T13:56:03.451014+00:00"
-  },
-  "https://www.football365.com/news/tottenham-hit-panic-mode-bayern-munich-target-mikey-moore-swoop-report": {
-    "title": "Tottenham hit panic mode as Bayern Munich line up spectacular swoop – report",
-    "normalized_title": "tottenham hit panic mode as bayern munich line up spectacular swoop – report",
-    "source": "Football365",
-    "published": "2026-12-14T13:53:47+00:00",
-    "sent_at": "2026-12-14T13:56:24.775254+00:00"
-  },
-  "https://football-italia.net/galliani-win-elections-figc-president": {
-    "title": "Galliani wins election to become FIGC President",
-    "normalized_title": "galliani wins election to become figc president",
-    "source": "Football Italia",
-    "published": "2026-12-14T13:56:36+00:00",
-    "sent_at": "2026-12-14T14:02:47.806577+00:00"
-  },
   "https://www.football365.com/news/man-utd-bottom-christmas-premier-league-table-likely": {
     "title": "Man Utd bottom at Christmas? How likely it is and why it could spell doom",
     "normalized_title": "man utd bottom at christmas how likely it is and why it could spell doom",
@@ -11356,18 +11335,60 @@
         "last_reason": "Generic tactical analysis and review of matchday fixtures without any significant news event."
       },
       "url:https://bulinews.com/injured-bayern-star-takes-next-step-forward-recovery": {
-        "count": 1,
+        "count": 2,
         "title": "Injured Bayern star takes next step forward in recovery",
         "link": "https://bulinews.com/injured-bayern-star-takes-next-step-forward-recovery",
-        "last_score": 53,
-        "last_reason": "Routine training and injury recovery update without significant news value."
+        "last_score": 58,
+        "last_reason": "Routine training and injury recovery update for a player."
       },
       "title:injured bayern star takes next step forward in recovery": {
-        "count": 1,
+        "count": 2,
         "title": "Injured Bayern star takes next step forward in recovery",
         "link": "https://bulinews.com/injured-bayern-star-takes-next-step-forward-recovery",
-        "last_score": 53,
-        "last_reason": "Routine training and injury recovery update without significant news value."
+        "last_score": 58,
+        "last_reason": "Routine training and injury recovery update for a player."
+      },
+      "url:https://thehardtackle.com/transfer-news/2026/12/21/newcastle-united-to-intensify-contract-talks-valentino-livramento": {
+        "count": 1,
+        "title": "Newcastle United to intensify contract talks Valentino Livramento",
+        "link": "https://thehardtackle.com/transfer-news/2026/12/21/newcastle-united-to-intensify-contract-talks-valentino-livramento",
+        "last_score": 45,
+        "last_reason": "Routine transfer speculation about intensifying contract talks without an official agreement."
+      },
+      "title:newcastle united to intensify contract talks valentino livramento": {
+        "count": 1,
+        "title": "Newcastle United to intensify contract talks Valentino Livramento",
+        "link": "https://thehardtackle.com/transfer-news/2026/12/21/newcastle-united-to-intensify-contract-talks-valentino-livramento",
+        "last_score": 45,
+        "last_reason": "Routine transfer speculation about intensifying contract talks without an official agreement."
+      },
+      "url:https://www.football365.com/news/premier-league-winners-losers-manchester-united-palace-everton-oneil-misery": {
+        "count": 1,
+        "title": "Manchester United, Palace, Everton and O’Neil share misery as Arsenal and Newcastle rejoice",
+        "link": "https://www.football365.com/news/premier-league-winners-losers-manchester-united-palace-everton-oneil-misery",
+        "last_score": 38,
+        "last_reason": "Generic opinion piece and round-up without a distinct news event."
+      },
+      "title:manchester united palace everton and oneil share misery as arsenal and newcastle rejoice": {
+        "count": 1,
+        "title": "Manchester United, Palace, Everton and O’Neil share misery as Arsenal and Newcastle rejoice",
+        "link": "https://www.football365.com/news/premier-league-winners-losers-manchester-united-palace-everton-oneil-misery",
+        "last_score": 38,
+        "last_reason": "Generic opinion piece and round-up without a distinct news event."
+      },
+      "url:https://www.fourfourtwo.com/competition/ranking-the-20-premier-league-clubs-by-who-would-have-the-best-christmas-night-out": {
+        "count": 1,
+        "title": "Ranking the 20 Premier League clubs by who would have the best Christmas night out",
+        "link": "https://www.fourfourtwo.com/competition/ranking-the-20-premier-league-clubs-by-who-would-have-the-best-christmas-night-out",
+        "last_score": 10,
+        "last_reason": "Ranking and fun listicle with no meaningful news value."
+      },
+      "title:ranking the 20 premier league clubs by who would have the best christmas night out": {
+        "count": 1,
+        "title": "Ranking the 20 Premier League clubs by who would have the best Christmas night out",
+        "link": "https://www.fourfourtwo.com/competition/ranking-the-20-premier-league-clubs-by-who-would-have-the-best-christmas-night-out",
+        "last_score": 10,
+        "last_reason": "Ranking and fun listicle with no meaningful news value."
       }
     },
     "blacklist": {
@@ -12642,6 +12663,18 @@
         "link": "https://bulinews.com/five-things-learned-2-bundesliga-matchday-16",
         "rejections": 2,
         "reason": "Generic tactical analysis and review of matchday fixtures without any significant news event."
+      },
+      "url:https://bulinews.com/injured-bayern-star-takes-next-step-forward-recovery": {
+        "title": "Injured Bayern star takes next step forward in recovery",
+        "link": "https://bulinews.com/injured-bayern-star-takes-next-step-forward-recovery",
+        "rejections": 2,
+        "reason": "Routine training and injury recovery update for a player."
+      },
+      "title:injured bayern star takes next step forward in recovery": {
+        "title": "Injured Bayern star takes next step forward in recovery",
+        "link": "https://bulinews.com/injured-bayern-star-takes-next-step-forward-recovery",
+        "rejections": 2,
+        "reason": "Routine training and injury recovery update for a player."
       }
     }
   },
@@ -12847,5 +12880,12 @@
     "source": "Football Italia",
     "published": "2026-12-21T13:46:50+00:00",
     "sent_at": "2026-12-21T13:56:08.626857+00:00"
+  },
+  "https://www.caughtoffside.com/2026/12/21/richarlison-tottenham-trabzonspor-transfer-agreement-fabrizio-romano": {
+    "title": "Richarlison verbally agrees Tottenham exit as three key transfer details emerge",
+    "normalized_title": "richarlison verbally agrees tottenham exit as three key transfer details emerge",
+    "source": "CaughtOffside",
+    "published": "2026-12-21T14:00:07+00:00",
+    "sent_at": "2026-12-21T14:06:04.105915+00:00"
   }
 }
