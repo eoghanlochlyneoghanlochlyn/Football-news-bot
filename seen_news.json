@@ -11951,32 +11951,74 @@
         "last_reason": "This is a tactical and performance-based profile article rather than a significant breaking news story, official transfer, or major club decision."
       },
       "url:https://football-italia.net/gattuso-lazio-must-enjoy-supercoppa-good-coach": {
-        "count": 1,
+        "count": 2,
         "title": "Gattuso: ‘Lazio must enjoy Supercoppa, I did some good things as a coach’",
         "link": "https://football-italia.net/gattuso-lazio-must-enjoy-supercoppa-good-coach",
-        "last_score": 55,
-        "last_reason": "The item consists of routine pre-match press conference quotes and general comments ahead of a fixture, lacking major news value."
+        "last_score": 50,
+        "last_reason": "Routine pre-match press conference quotes ahead of the Supercoppa Italiana."
       },
       "title:gattuso lazio must enjoy supercoppa i did some good things as a coach": {
-        "count": 1,
+        "count": 2,
         "title": "Gattuso: ‘Lazio must enjoy Supercoppa, I did some good things as a coach’",
         "link": "https://football-italia.net/gattuso-lazio-must-enjoy-supercoppa-good-coach",
-        "last_score": 55,
-        "last_reason": "The item consists of routine pre-match press conference quotes and general comments ahead of a fixture, lacking major news value."
+        "last_score": 50,
+        "last_reason": "Routine pre-match press conference quotes ahead of the Supercoppa Italiana."
       },
       "url:https://www.101greatgoals.com/football/conference-league/brighton-conference-league-fixtures-games-results-squad-standings-schedule": {
-        "count": 1,
+        "count": 2,
         "title": "Brighton Conference League fixtures, results, squad and schedule 2026/27",
         "link": "https://www.101greatgoals.com/football/conference-league/brighton-conference-league-fixtures-games-results-squad-standings-schedule",
         "last_score": 10,
-        "last_reason": "This is a routine fixtures and schedule guide, which is explicitly excluded from publication."
+        "last_reason": "Routine schedule and fixture overview."
       },
       "title:brighton conference league fixtures results squad and schedule 2026/27": {
-        "count": 1,
+        "count": 2,
         "title": "Brighton Conference League fixtures, results, squad and schedule 2026/27",
         "link": "https://www.101greatgoals.com/football/conference-league/brighton-conference-league-fixtures-games-results-squad-standings-schedule",
         "last_score": 10,
-        "last_reason": "This is a routine fixtures and schedule guide, which is explicitly excluded from publication."
+        "last_reason": "Routine schedule and fixture overview."
+      },
+      "url:https://as.com/futbol/videos/la-defensa-de-mbappe-a-vinicius-que-termino-en-trifulca-con-casado-al-descubierto-se-dijeron-de-todo-f202612-v": {
+        "count": 1,
+        "title": "La defensa de Mbappé a Vinicius que terminó en trifulca con Casadó, al descubierto: se dijeron de todo",
+        "link": "https://as.com/futbol/videos/la-defensa-de-mbappe-a-vinicius-que-termino-en-trifulca-con-casado-al-descubierto-se-dijeron-de-todo-f202612-v",
+        "last_score": 45,
+        "last_reason": "Routine report on an on-field altercation and verbal exchange during a match."
+      },
+      "title:la defensa de mbappé a vinicius que terminó en trifulca con casadó al descubierto se dijeron de todo": {
+        "count": 1,
+        "title": "La defensa de Mbappé a Vinicius que terminó en trifulca con Casadó, al descubierto: se dijeron de todo",
+        "link": "https://as.com/futbol/videos/la-defensa-de-mbappe-a-vinicius-que-termino-en-trifulca-con-casado-al-descubierto-se-dijeron-de-todo-f202612-v",
+        "last_score": 45,
+        "last_reason": "Routine report on an on-field altercation and verbal exchange during a match."
+      },
+      "url:https://football-italia.net/zaccagni-lazio-feel-no-pressure-against-inter": {
+        "count": 1,
+        "title": "Zaccagni: ‘Lazio feel no pressure against Inter, courage to take anyone on’",
+        "link": "https://football-italia.net/zaccagni-lazio-feel-no-pressure-against-inter",
+        "last_score": 58,
+        "last_reason": "Routine pre-match player interview ahead of the Supercoppa Italiana."
+      },
+      "title:zaccagni lazio feel no pressure against inter courage to take anyone on": {
+        "count": 1,
+        "title": "Zaccagni: ‘Lazio feel no pressure against Inter, courage to take anyone on’",
+        "link": "https://football-italia.net/zaccagni-lazio-feel-no-pressure-against-inter",
+        "last_score": 58,
+        "last_reason": "Routine pre-match player interview ahead of the Supercoppa Italiana."
+      },
+      "url:https://www.football365.com/news/gary-neville-calls-out-rooney-four-man-utd-pundits-carrick-attack": {
+        "count": 1,
+        "title": "Gary Neville calls out ‘I’m a Celeb’ star Rooney among four Man Utd pundits over Carrick-leaning Red Devils attack",
+        "link": "https://www.football365.com/news/gary-neville-calls-out-rooney-four-man-utd-pundits-carrick-attack",
+        "last_score": 48,
+        "last_reason": "Media commentary and pundit remarks regarding past club decisions and sacking."
+      },
+      "title:gary neville calls out im a celeb star rooney among four man utd pundits over carrick-leaning red devils attack": {
+        "count": 1,
+        "title": "Gary Neville calls out ‘I’m a Celeb’ star Rooney among four Man Utd pundits over Carrick-leaning Red Devils attack",
+        "link": "https://www.football365.com/news/gary-neville-calls-out-rooney-four-man-utd-pundits-carrick-attack",
+        "last_score": 48,
+        "last_reason": "Media commentary and pundit remarks regarding past club decisions and sacking."
       }
     },
     "blacklist": {
@@ -13995,6 +14037,30 @@
         "link": "https://www.fourfourtwo.com/person/player/how-pedro-neto-became-chelseas-most-important-player-under-xabi-alonso",
         "rejections": 2,
         "reason": "This is a tactical and performance-based profile article rather than a significant breaking news story, official transfer, or major club decision."
+      },
+      "url:https://football-italia.net/gattuso-lazio-must-enjoy-supercoppa-good-coach": {
+        "title": "Gattuso: ‘Lazio must enjoy Supercoppa, I did some good things as a coach’",
+        "link": "https://football-italia.net/gattuso-lazio-must-enjoy-supercoppa-good-coach",
+        "rejections": 2,
+        "reason": "Routine pre-match press conference quotes ahead of the Supercoppa Italiana."
+      },
+      "title:gattuso lazio must enjoy supercoppa i did some good things as a coach": {
+        "title": "Gattuso: ‘Lazio must enjoy Supercoppa, I did some good things as a coach’",
+        "link": "https://football-italia.net/gattuso-lazio-must-enjoy-supercoppa-good-coach",
+        "rejections": 2,
+        "reason": "Routine pre-match press conference quotes ahead of the Supercoppa Italiana."
+      },
+      "url:https://www.101greatgoals.com/football/conference-league/brighton-conference-league-fixtures-games-results-squad-standings-schedule": {
+        "title": "Brighton Conference League fixtures, results, squad and schedule 2026/27",
+        "link": "https://www.101greatgoals.com/football/conference-league/brighton-conference-league-fixtures-games-results-squad-standings-schedule",
+        "rejections": 2,
+        "reason": "Routine schedule and fixture overview."
+      },
+      "title:brighton conference league fixtures results squad and schedule 2026/27": {
+        "title": "Brighton Conference League fixtures, results, squad and schedule 2026/27",
+        "link": "https://www.101greatgoals.com/football/conference-league/brighton-conference-league-fixtures-games-results-squad-standings-schedule",
+        "rejections": 2,
+        "reason": "Routine schedule and fixture overview."
       }
     }
   },
