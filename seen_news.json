@@ -11349,32 +11349,32 @@
         "last_reason": "Statistical historical data and match recaps do not meet the major news threshold."
       },
       "url:https://bulinews.com/they-talking-bayern-barcelona-atletico-milan-tresoldi-opens-transfer-speculation": {
-        "count": 1,
+        "count": 2,
         "title": "\"They're talking about Bayern, Barcelona, Atletico, Milan...\" – Tresoldi opens up on growing transfer speculation",
         "link": "https://bulinews.com/they-talking-bayern-barcelona-atletico-milan-tresoldi-opens-transfer-speculation",
-        "last_score": 48,
-        "last_reason": "Routine transfer speculation and player comments on rumors without concrete bids or agreements."
+        "last_score": 33,
+        "last_reason": "Routine transfer speculation and player comments on ongoing rumours without any official bids, negotiations, or completed deals."
       },
       "title:theyre talking about bayern barcelona atletico milan – tresoldi opens up on growing transfer speculation": {
-        "count": 1,
+        "count": 2,
         "title": "\"They're talking about Bayern, Barcelona, Atletico, Milan...\" – Tresoldi opens up on growing transfer speculation",
         "link": "https://bulinews.com/they-talking-bayern-barcelona-atletico-milan-tresoldi-opens-transfer-speculation",
-        "last_score": 48,
-        "last_reason": "Routine transfer speculation and player comments on rumors without concrete bids or agreements."
+        "last_score": 33,
+        "last_reason": "Routine transfer speculation and player comments on ongoing rumours without any official bids, negotiations, or completed deals."
       },
       "url:https://bulinews.com/five-things-learned-2-bundesliga-matchday-16": {
-        "count": 1,
-        "title": "Five things we learned from 2. Bundesliga matchday 16",
+        "count": 2,
+        "title": "Five things we learned from 2. Bundesliga Matchday 16",
         "link": "https://bulinews.com/five-things-learned-2-bundesliga-matchday-16",
-        "last_score": 30,
-        "last_reason": "Generic review of matchday fixtures and general learnings, not significant news."
+        "last_score": 15,
+        "last_reason": "Generic tactical analysis and review of matchday fixtures without any significant news event."
       },
       "title:five things we learned from 2 bundesliga matchday 16": {
-        "count": 1,
-        "title": "Five things we learned from 2. Bundesliga matchday 16",
+        "count": 2,
+        "title": "Five things we learned from 2. Bundesliga Matchday 16",
         "link": "https://bulinews.com/five-things-learned-2-bundesliga-matchday-16",
-        "last_score": 30,
-        "last_reason": "Generic review of matchday fixtures and general learnings, not significant news."
+        "last_score": 15,
+        "last_reason": "Generic tactical analysis and review of matchday fixtures without any significant news event."
       }
     },
     "blacklist": {
@@ -12625,6 +12625,30 @@
         "link": "https://as.com/futbol/primera/el-desolador-dato-del-depor-ante-los-tres-grandes-11-puntos-de-los-ultimos-141-f202612-n",
         "rejections": 2,
         "reason": "Statistical historical data and match recaps do not meet the major news threshold."
+      },
+      "url:https://bulinews.com/they-talking-bayern-barcelona-atletico-milan-tresoldi-opens-transfer-speculation": {
+        "title": "\"They're talking about Bayern, Barcelona, Atletico, Milan...\" – Tresoldi opens up on growing transfer speculation",
+        "link": "https://bulinews.com/they-talking-bayern-barcelona-atletico-milan-tresoldi-opens-transfer-speculation",
+        "rejections": 2,
+        "reason": "Routine transfer speculation and player comments on ongoing rumours without any official bids, negotiations, or completed deals."
+      },
+      "title:theyre talking about bayern barcelona atletico milan – tresoldi opens up on growing transfer speculation": {
+        "title": "\"They're talking about Bayern, Barcelona, Atletico, Milan...\" – Tresoldi opens up on growing transfer speculation",
+        "link": "https://bulinews.com/they-talking-bayern-barcelona-atletico-milan-tresoldi-opens-transfer-speculation",
+        "rejections": 2,
+        "reason": "Routine transfer speculation and player comments on ongoing rumours without any official bids, negotiations, or completed deals."
+      },
+      "url:https://bulinews.com/five-things-learned-2-bundesliga-matchday-16": {
+        "title": "Five things we learned from 2. Bundesliga Matchday 16",
+        "link": "https://bulinews.com/five-things-learned-2-bundesliga-matchday-16",
+        "rejections": 2,
+        "reason": "Generic tactical analysis and review of matchday fixtures without any significant news event."
+      },
+      "title:five things we learned from 2 bundesliga matchday 16": {
+        "title": "Five things we learned from 2. Bundesliga Matchday 16",
+        "link": "https://bulinews.com/five-things-learned-2-bundesliga-matchday-16",
+        "rejections": 2,
+        "reason": "Generic tactical analysis and review of matchday fixtures without any significant news event."
       }
     }
   },
