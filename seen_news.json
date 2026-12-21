@@ -10733,32 +10733,46 @@
         "last_reason": "Routine transfer speculation regarding a contract extension talk and vague interest without any official agreement or bid."
       },
       "url:https://www.fourfourtwo.com/quiz/quiz-can-you-name-every-premier-league-manager-sacked-before-christmas-since-2020": {
-        "count": 1,
+        "count": 2,
         "title": "Quiz! Can you name Every Premier League manager sacked before Christmas since 2020?",
         "link": "https://www.fourfourtwo.com/quiz/quiz-can-you-name-every-premier-league-manager-sacked-before-christmas-since-2020",
         "last_score": 10,
-        "last_reason": "The item is a trivia quiz, which is explicitly excluded from publication."
+        "last_reason": "Routine trivia quiz about Premier League managerial dismissals."
       },
       "title:quiz can you name every premier league manager sacked before christmas since 2020": {
-        "count": 1,
+        "count": 2,
         "title": "Quiz! Can you name Every Premier League manager sacked before Christmas since 2020?",
         "link": "https://www.fourfourtwo.com/quiz/quiz-can-you-name-every-premier-league-manager-sacked-before-christmas-since-2020",
         "last_score": 10,
-        "last_reason": "The item is a trivia quiz, which is explicitly excluded from publication."
+        "last_reason": "Routine trivia quiz about Premier League managerial dismissals."
       },
       "url:https://bulinews.com/bundesliga-team-the-week-matchday-14-2": {
-        "count": 1,
+        "count": 2,
         "title": "Bundesliga Team of the Week – Matchday 14",
         "link": "https://bulinews.com/bundesliga-team-the-week-matchday-14-2",
         "last_score": 15,
-        "last_reason": "The item is a generic team of the week ranking, which is excluded from publication."
+        "last_reason": "Generic team of the week selection lacking major news value."
       },
       "title:bundesliga team of the week – matchday 14": {
-        "count": 1,
+        "count": 2,
         "title": "Bundesliga Team of the Week – Matchday 14",
         "link": "https://bulinews.com/bundesliga-team-the-week-matchday-14-2",
         "last_score": 15,
-        "last_reason": "The item is a generic team of the week ranking, which is excluded from publication."
+        "last_reason": "Generic team of the week selection lacking major news value."
+      },
+      "url:https://as.com/futbol/primera/flick-y-la-paradoja-del-barca-con-10-f202612-n": {
+        "count": 1,
+        "title": "Flick y la paradoja del Barça con ‘10′",
+        "link": "https://as.com/futbol/primera/flick-y-la-paradoja-del-barca-con-10-f202612-n",
+        "last_score": 33,
+        "last_reason": "Generic opinion and tactical analysis piece about team performance with numerical disadvantages."
+      },
+      "title:flick y la paradoja del barça con 10′": {
+        "count": 1,
+        "title": "Flick y la paradoja del Barça con ‘10′",
+        "link": "https://as.com/futbol/primera/flick-y-la-paradoja-del-barca-con-10-f202612-n",
+        "last_score": 33,
+        "last_reason": "Generic opinion and tactical analysis piece about team performance with numerical disadvantages."
       }
     },
     "blacklist": {
@@ -11037,6 +11051,30 @@
         "link": "https://www.caughtoffside.com/2026/12/21/just-in-arsenal-receive-major-update-full-back-premier-league",
         "rejections": 2,
         "reason": "Routine transfer speculation regarding a contract extension talk and vague interest without any official agreement or bid."
+      },
+      "url:https://www.fourfourtwo.com/quiz/quiz-can-you-name-every-premier-league-manager-sacked-before-christmas-since-2020": {
+        "title": "Quiz! Can you name Every Premier League manager sacked before Christmas since 2020?",
+        "link": "https://www.fourfourtwo.com/quiz/quiz-can-you-name-every-premier-league-manager-sacked-before-christmas-since-2020",
+        "rejections": 2,
+        "reason": "Routine trivia quiz about Premier League managerial dismissals."
+      },
+      "title:quiz can you name every premier league manager sacked before christmas since 2020": {
+        "title": "Quiz! Can you name Every Premier League manager sacked before Christmas since 2020?",
+        "link": "https://www.fourfourtwo.com/quiz/quiz-can-you-name-every-premier-league-manager-sacked-before-christmas-since-2020",
+        "rejections": 2,
+        "reason": "Routine trivia quiz about Premier League managerial dismissals."
+      },
+      "url:https://bulinews.com/bundesliga-team-the-week-matchday-14-2": {
+        "title": "Bundesliga Team of the Week – Matchday 14",
+        "link": "https://bulinews.com/bundesliga-team-the-week-matchday-14-2",
+        "rejections": 2,
+        "reason": "Generic team of the week selection lacking major news value."
+      },
+      "title:bundesliga team of the week – matchday 14": {
+        "title": "Bundesliga Team of the Week – Matchday 14",
+        "link": "https://bulinews.com/bundesliga-team-the-week-matchday-14-2",
+        "rejections": 2,
+        "reason": "Generic team of the week selection lacking major news value."
       }
     }
   },
