@@ -10551,18 +10551,18 @@
         "last_reason": "Post-match reaction and player quotes following a regular league match, representing routine commentary rather than major club news."
       },
       "url:https://www.footballfancast.com/ipswich-considering-move-for-oneil-replacement-kim-hellberg-manager": {
-        "count": 1,
+        "count": 2,
         "title": "Ipswich considering move for O'Neil replacement who's averaging over two points a game",
         "link": "https://www.footballfancast.com/ipswich-considering-move-for-oneil-replacement-kim-hellberg-manager",
         "last_score": 65,
-        "last_reason": "Routine managerial speculation and vague links without advanced negotiations or official confirmation."
+        "last_reason": "Vague speculation about Ipswich considering a managerial replacement, lacking official confirmation or advanced decisive negotiations."
       },
       "title:ipswich considering move for oneil replacement whos averaging over two points a game": {
-        "count": 1,
+        "count": 2,
         "title": "Ipswich considering move for O'Neil replacement who's averaging over two points a game",
         "link": "https://www.footballfancast.com/ipswich-considering-move-for-oneil-replacement-kim-hellberg-manager",
         "last_score": 65,
-        "last_reason": "Routine managerial speculation and vague links without advanced negotiations or official confirmation."
+        "last_reason": "Vague speculation about Ipswich considering a managerial replacement, lacking official confirmation or advanced decisive negotiations."
       }
     },
     "blacklist": {
@@ -10673,6 +10673,18 @@
         "link": "https://bulinews.com/schalke-ayhan-living-the-dream-after-dramatic-late-winner-against-gladbach",
         "rejections": 2,
         "reason": "Routine match report describing a late winner in a regular league fixture, lacking major broader news significance."
+      },
+      "url:https://www.footballfancast.com/ipswich-considering-move-for-oneil-replacement-kim-hellberg-manager": {
+        "title": "Ipswich considering move for O'Neil replacement who's averaging over two points a game",
+        "link": "https://www.footballfancast.com/ipswich-considering-move-for-oneil-replacement-kim-hellberg-manager",
+        "rejections": 2,
+        "reason": "Vague speculation about Ipswich considering a managerial replacement, lacking official confirmation or advanced decisive negotiations."
+      },
+      "title:ipswich considering move for oneil replacement whos averaging over two points a game": {
+        "title": "Ipswich considering move for O'Neil replacement who's averaging over two points a game",
+        "link": "https://www.footballfancast.com/ipswich-considering-move-for-oneil-replacement-kim-hellberg-manager",
+        "rejections": 2,
+        "reason": "Vague speculation about Ipswich considering a managerial replacement, lacking official confirmation or advanced decisive negotiations."
       }
     }
   },
