@@ -12266,18 +12266,18 @@
         "last_reason": "Generic opinion and commentary piece rather than a factual news report about the match."
       },
       "url:https://www.bbc.co.uk/sport/football/videos/cmy00njgy3n5o": {
-        "count": 1,
+        "count": 2,
         "title": "'We could have done better' - Alonso on Chelsea defeat to Villa",
         "link": "https://www.bbc.co.uk/sport/football/videos/cmy00njgy3n5o",
         "last_score": 53,
-        "last_reason": "Contains routine post-match manager quotes and reactions rather than major news."
+        "last_reason": "Consists primarily of routine post-match manager quotes and reactions rather than major news."
       },
       "title:we could have done better - alonso on chelsea defeat to villa": {
-        "count": 1,
+        "count": 2,
         "title": "'We could have done better' - Alonso on Chelsea defeat to Villa",
         "link": "https://www.bbc.co.uk/sport/football/videos/cmy00njgy3n5o",
         "last_score": 53,
-        "last_reason": "Contains routine post-match manager quotes and reactions rather than major news."
+        "last_reason": "Consists primarily of routine post-match manager quotes and reactions rather than major news."
       },
       "url:https://as.com/futbol/balde-misterio-por-navidad-f202612-n": {
         "count": 2,
@@ -14960,6 +14960,18 @@
         "link": "https://frenchfootballweekly.com/2026/12/21/2030-world-cup-the-threat-to-morocco",
         "rejections": 2,
         "reason": "Vague opinion piece regarding the 2030 World Cup without specific official governance or legal decisions."
+      },
+      "url:https://www.bbc.co.uk/sport/football/videos/cmy00njgy3n5o": {
+        "title": "'We could have done better' - Alonso on Chelsea defeat to Villa",
+        "link": "https://www.bbc.co.uk/sport/football/videos/cmy00njgy3n5o",
+        "rejections": 2,
+        "reason": "Consists primarily of routine post-match manager quotes and reactions rather than major news."
+      },
+      "title:we could have done better - alonso on chelsea defeat to villa": {
+        "title": "'We could have done better' - Alonso on Chelsea defeat to Villa",
+        "link": "https://www.bbc.co.uk/sport/football/videos/cmy00njgy3n5o",
+        "rejections": 2,
+        "reason": "Consists primarily of routine post-match manager quotes and reactions rather than major news."
       }
     }
   },
