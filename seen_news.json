@@ -10957,18 +10957,18 @@
         "last_reason": "Speculative transfer interest and reported player keenness without confirmed bids or decisive negotiations."
       },
       "url:https://www.football365.com/news/liverpool-romano-working-on-camara-monaco-realistic-january-transfer": {
-        "count": 1,
+        "count": 2,
         "title": "Romano reveals Liverpool are ‘working on’ £58m signing in ‘realistic’ January transfer",
         "link": "https://www.football365.com/news/liverpool-romano-working-on-camara-monaco-realistic-january-transfer",
-        "last_score": 63,
-        "last_reason": "Routine transfer speculation regarding a working-on deal without an official bid, agreement, or completed contract."
+        "last_score": 68,
+        "last_reason": "The report discusses ongoing work on a potential transfer without a confirmed bid, signed contract, or decisive agreement."
       },
       "title:romano reveals liverpool are working on £58m signing in realistic january transfer": {
-        "count": 1,
+        "count": 2,
         "title": "Romano reveals Liverpool are ‘working on’ £58m signing in ‘realistic’ January transfer",
         "link": "https://www.football365.com/news/liverpool-romano-working-on-camara-monaco-realistic-january-transfer",
-        "last_score": 63,
-        "last_reason": "Routine transfer speculation regarding a working-on deal without an official bid, agreement, or completed contract."
+        "last_score": 68,
+        "last_reason": "The report discusses ongoing work on a potential transfer without a confirmed bid, signed contract, or decisive agreement."
       }
     },
     "blacklist": {
@@ -11427,6 +11427,18 @@
         "link": "https://www.footballfancast.com/manchester-united-considering-move-for-premier-league-veteran-centre-back",
         "rejections": 2,
         "reason": "Speculative transfer interest and reported player keenness without confirmed bids or decisive negotiations."
+      },
+      "url:https://www.football365.com/news/liverpool-romano-working-on-camara-monaco-realistic-january-transfer": {
+        "title": "Romano reveals Liverpool are ‘working on’ £58m signing in ‘realistic’ January transfer",
+        "link": "https://www.football365.com/news/liverpool-romano-working-on-camara-monaco-realistic-january-transfer",
+        "rejections": 2,
+        "reason": "The report discusses ongoing work on a potential transfer without a confirmed bid, signed contract, or decisive agreement."
+      },
+      "title:romano reveals liverpool are working on £58m signing in realistic january transfer": {
+        "title": "Romano reveals Liverpool are ‘working on’ £58m signing in ‘realistic’ January transfer",
+        "link": "https://www.football365.com/news/liverpool-romano-working-on-camara-monaco-realistic-january-transfer",
+        "rejections": 2,
+        "reason": "The report discusses ongoing work on a potential transfer without a confirmed bid, signed contract, or decisive agreement."
       }
     }
   },
