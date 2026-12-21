@@ -1,11 +1,4 @@
 {
-  "https://football-italia.net/report-oosterwolde-juventus-failed-roma-move": {
-    "title": "Report Oosterwolde targeted by Juventus after failed Roma move",
-    "normalized_title": "report oosterwolde targeted by juventus after failed roma move",
-    "source": "Football Italia",
-    "published": "2026-12-14T22:51:17+00:00",
-    "sent_at": "2026-12-14T22:55:53.490584+00:00"
-  },
   "https://www.bbc.co.uk/sport/football/articles/c64gnvvz0j12o": {
     "title": "Who has made Troy's Premier League team of the week?",
     "normalized_title": "who has made troys premier league team of the week",
@@ -12271,6 +12264,20 @@
         "link": "https://as.com/opinion/mou-endrick-y-el-plan-contra-incendios-f202612-n",
         "last_score": 30,
         "last_reason": "Generic opinion and tactical commentary without a major club decision or official news event."
+      },
+      "url:https://bulinews.com/premier-league-international-cup-holders-borussia-dortmund-eliminated-group-stage": {
+        "count": 1,
+        "title": "Premier League International Cup: Holders Borussia Dortmund II eliminated from group stage",
+        "link": "https://bulinews.com/premier-league-international-cup-holders-borussia-dortmund-eliminated-group-stage",
+        "last_score": 48,
+        "last_reason": "Routine tournament group stage elimination for a reserve team does not meet the high-importance threshold."
+      },
+      "title:premier league international cup holders borussia dortmund ii eliminated from group stage": {
+        "count": 1,
+        "title": "Premier League International Cup: Holders Borussia Dortmund II eliminated from group stage",
+        "link": "https://bulinews.com/premier-league-international-cup-holders-borussia-dortmund-eliminated-group-stage",
+        "last_score": 48,
+        "last_reason": "Routine tournament group stage elimination for a reserve team does not meet the high-importance threshold."
       }
     },
     "blacklist": {
@@ -15299,5 +15306,12 @@
     "source": "Bulinews",
     "published": "2026-12-21T22:44:00+00:00",
     "sent_at": "2026-12-21T22:46:10.744798+00:00"
+  },
+  "https://www.bbc.co.uk/sport/football/videos/cxj05vve9lr1o": {
+    "title": "Alysson double helps ten-man Villa beat Chelsea to extend unbeaten run",
+    "normalized_title": "alysson double helps ten-man villa beat chelsea to extend unbeaten run",
+    "source": "BBC Sport",
+    "published": "2026-12-21T22:52:40+00:00",
+    "sent_at": "2026-12-21T22:56:20.804567+00:00"
   }
 }
