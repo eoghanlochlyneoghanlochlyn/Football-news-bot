@@ -1,25 +1,4 @@
 {
-  "https://www.cbssports.com/soccer/news/usmnt-youth-movement-cavan-sullivan-julian-hall-2026-jamaica": {
-    "title": "USMNT's future is in good hands with its youth movement, regardless of who becomes head coach",
-    "normalized_title": "usmnts future is in good hands with its youth movement regardless of who becomes head coach",
-    "source": "CBS Sports",
-    "published": "2026-12-14T13:11:30+00:00",
-    "sent_at": "2026-12-14T13:16:21.532619+00:00"
-  },
-  "https://football-italia.net/stones-offered-premier-league-inter-january": {
-    "title": "Stones offered to Premier League clubs as Inter seek January exit",
-    "normalized_title": "stones offered to premier league clubs as inter seek january exit",
-    "source": "Football Italia",
-    "published": "2026-12-14T13:14:23+00:00",
-    "sent_at": "2026-12-14T13:16:42.734122+00:00"
-  },
-  "https://thehardtackle.com/transfer-news/2026/12/14/getafe-well-placed-to-sign-alejandro-garnacho-as-la-liga-move-likely": {
-    "title": "Getafe well-placed to sign Alejandro Garnacho as La Liga move likely",
-    "normalized_title": "getafe well-placed to sign alejandro garnacho as la liga move likely",
-    "source": "The Hard Tackle",
-    "published": "2026-12-14T13:06:26+00:00",
-    "sent_at": "2026-12-14T13:20:56.303861+00:00"
-  },
   "https://frenchfootballweekly.com/2026/12/14/manchester-city-chelsea-the-official-line-ups-3": {
     "title": "Manchester City – Chelsea: the official line-ups",
     "normalized_title": "manchester city – chelsea the official line-ups",
@@ -11216,18 +11195,88 @@
         "last_reason": "Retrospective interview and personal reflections about a past managerial spell rather than current news."
       },
       "url:https://bulinews.com/borussia-dortmund-star-recalls-four-goal-display-that-helped-put-him-manchester-city-radar": {
-        "count": 1,
+        "count": 2,
         "title": "Borussia Dortmund star recalls four-goal display that helped put him on Manchester City's radar",
         "link": "https://bulinews.com/borussia-dortmund-star-recalls-four-goal-display-that-helped-put-him-manchester-city-radar",
         "last_score": 48,
-        "last_reason": "A player reminiscing about a childhood match and past events does not meet the threshold for important current football news."
+        "last_reason": "Childhood reminiscence and retrospective background story rather than current hard news."
       },
       "title:borussia dortmund star recalls four-goal display that helped put him on manchester citys radar": {
-        "count": 1,
+        "count": 2,
         "title": "Borussia Dortmund star recalls four-goal display that helped put him on Manchester City's radar",
         "link": "https://bulinews.com/borussia-dortmund-star-recalls-four-goal-display-that-helped-put-him-manchester-city-radar",
         "last_score": 48,
-        "last_reason": "A player reminiscing about a childhood match and past events does not meet the threshold for important current football news."
+        "last_reason": "Childhood reminiscence and retrospective background story rather than current hard news."
+      },
+      "url:https://thehardtackle.com/transfer-news/2026/12/21/evanilson-future-in-doubt-after-marco-rose-bust-up-as-manchester-united-arsenal-chase-deal": {
+        "count": 1,
+        "title": "Evanilson future in doubt after Marco Rose bust-up as Manchester United, Arsenal chase deal",
+        "link": "https://thehardtackle.com/transfer-news/2026/12/21/evanilson-future-in-doubt-after-marco-rose-bust-up-as-manchester-united-arsenal-chase-deal",
+        "last_score": 68,
+        "last_reason": "Speculative transfer interest driven by an alleged manager bust-up rather than a concrete club decision or bid."
+      },
+      "title:evanilson future in doubt after marco rose bust-up as manchester united arsenal chase deal": {
+        "count": 1,
+        "title": "Evanilson future in doubt after Marco Rose bust-up as Manchester United, Arsenal chase deal",
+        "link": "https://thehardtackle.com/transfer-news/2026/12/21/evanilson-future-in-doubt-after-marco-rose-bust-up-as-manchester-united-arsenal-chase-deal",
+        "last_score": 68,
+        "last_reason": "Speculative transfer interest driven by an alleged manager bust-up rather than a concrete club decision or bid."
+      },
+      "url:https://as.com/futbol/videos/los-8-de-diomande-que-lo-explican-todo-la-mejor-accion-defensiva-en-anos-de-un-atacante-del-madrid-f202612-v": {
+        "count": 1,
+        "title": "Los 8″ de Diomande que lo explican todo: la mejor acción defensiva en años de un atacante del Madrid",
+        "link": "https://as.com/futbol/videos/los-8-de-diomande-que-lo-explican-todo-la-mejor-accion-defensiva-en-anos-de-un-atacante-del-madrid-f202612-v",
+        "last_score": 30,
+        "last_reason": "Social media praise and tactical appreciation piece for a defensive play, not significant hard news."
+      },
+      "title:los 8″ de diomande que lo explican todo la mejor acción defensiva en años de un atacante del madrid": {
+        "count": 1,
+        "title": "Los 8″ de Diomande que lo explican todo: la mejor acción defensiva en años de un atacante del Madrid",
+        "link": "https://as.com/futbol/videos/los-8-de-diomande-que-lo-explican-todo-la-mejor-accion-defensiva-en-anos-de-un-atacante-del-madrid-f202612-v",
+        "last_score": 30,
+        "last_reason": "Social media praise and tactical appreciation piece for a defensive play, not significant hard news."
+      },
+      "url:https://www.football365.com/news/tottenham-romano-here-we-go-richarlison-reaches-verdict": {
+        "count": 1,
+        "title": "Tottenham: Romano gives ‘here we go’ to transfer as club reaches verdict on £38m striker sale",
+        "link": "https://www.football365.com/news/tottenham-romano-here-we-go-richarlison-reaches-verdict",
+        "last_score": 62,
+        "last_reason": "Speculative report mentioning openness to selling a player; lacks a confirmed official transfer agreement despite a generic mention."
+      },
+      "title:tottenham romano gives here we go to transfer as club reaches verdict on £38m striker sale": {
+        "count": 1,
+        "title": "Tottenham: Romano gives ‘here we go’ to transfer as club reaches verdict on £38m striker sale",
+        "link": "https://www.football365.com/news/tottenham-romano-here-we-go-richarlison-reaches-verdict",
+        "last_score": 62,
+        "last_reason": "Speculative report mentioning openness to selling a player; lacks a confirmed official transfer agreement despite a generic mention."
+      },
+      "url:https://bulinews.com/matthaus-praises-klopp-for-restoring-excitement-around-the-german-national-team": {
+        "count": 1,
+        "title": "Matthäus praises Klopp for restoring excitement around the German national team",
+        "link": "https://bulinews.com/matthaus-praises-klopp-for-restoring-excitement-around-the-german-national-team",
+        "last_score": 35,
+        "last_reason": "Generic pundit praise and opinion regarding a national team manager."
+      },
+      "title:matthäus praises klopp for restoring excitement around the german national team": {
+        "count": 1,
+        "title": "Matthäus praises Klopp for restoring excitement around the German national team",
+        "link": "https://bulinews.com/matthaus-praises-klopp-for-restoring-excitement-around-the-german-national-team",
+        "last_score": 35,
+        "last_reason": "Generic pundit praise and opinion regarding a national team manager."
+      },
+      "url:https://frenchfootballweekly.com/2026/12/21/a-company-sold-nearly-33-million-pizzas-in-a-sad-mu-record": {
+        "count": 1,
+        "title": "A company sold nearly 33 million pizzas in a sad MU record",
+        "link": "https://frenchfootballweekly.com/2026/12/21/a-company-sold-nearly-33-million-pizzas-in-a-sad-mu-record",
+        "last_score": 25,
+        "last_reason": "Sensationalized headline and trivial statistics about pizza sales rather than actual football news."
+      },
+      "title:a company sold nearly 33 million pizzas in a sad mu record": {
+        "count": 1,
+        "title": "A company sold nearly 33 million pizzas in a sad MU record",
+        "link": "https://frenchfootballweekly.com/2026/12/21/a-company-sold-nearly-33-million-pizzas-in-a-sad-mu-record",
+        "last_score": 25,
+        "last_reason": "Sensationalized headline and trivial statistics about pizza sales rather than actual football news."
       }
     },
     "blacklist": {
@@ -12334,6 +12383,18 @@
         "link": "https://www.fourfourtwo.com/person/player/i-honestly-dont-know-if-id-ever-have-recovered-if-newcastle-went-down-john-carver-on-living-the-job-24-7-his-mike-williamson-apology-and-the-banter-he-still-gives-alan-shearer",
         "rejections": 2,
         "reason": "Retrospective interview and personal reflections about a past managerial spell rather than current news."
+      },
+      "url:https://bulinews.com/borussia-dortmund-star-recalls-four-goal-display-that-helped-put-him-manchester-city-radar": {
+        "title": "Borussia Dortmund star recalls four-goal display that helped put him on Manchester City's radar",
+        "link": "https://bulinews.com/borussia-dortmund-star-recalls-four-goal-display-that-helped-put-him-manchester-city-radar",
+        "rejections": 2,
+        "reason": "Childhood reminiscence and retrospective background story rather than current hard news."
+      },
+      "title:borussia dortmund star recalls four-goal display that helped put him on manchester citys radar": {
+        "title": "Borussia Dortmund star recalls four-goal display that helped put him on Manchester City's radar",
+        "link": "https://bulinews.com/borussia-dortmund-star-recalls-four-goal-display-that-helped-put-him-manchester-city-radar",
+        "rejections": 2,
+        "reason": "Childhood reminiscence and retrospective background story rather than current hard news."
       }
     }
   },
@@ -12504,5 +12565,12 @@
     "source": "FootballFanCast",
     "published": "2026-12-21T12:40:12+00:00",
     "sent_at": "2026-12-21T12:41:10.665869+00:00"
+  },
+  "https://football-italia.net/supercoppa-italiana-inter-lazio-san-siro-rules": {
+    "title": "Supercoppa Italiana: Why Inter vs Lazio is at San Siro, extra time and penalty rules",
+    "normalized_title": "supercoppa italiana why inter vs lazio is at san siro extra time and penalty rules",
+    "source": "Football Italia",
+    "published": "2026-12-21T13:16:08+00:00",
+    "sent_at": "2026-12-21T13:21:31.219316+00:00"
   }
 }
