@@ -1,25 +1,4 @@
 {
-  "https://www.caughtoffside.com/2026/12/14/man-united-target-e45m-rated-argentine-midfielder-as-january-transfer-battle-intensifies": {
-    "title": "Man United target €45m-rated Argentine midfielder as January transfer battle intensifies",
-    "normalized_title": "man united target €45m-rated argentine midfielder as january transfer battle intensifies",
-    "source": "CaughtOffside",
-    "published": "2026-12-14T20:00:00+00:00",
-    "sent_at": "2026-12-14T20:01:21.535608+00:00"
-  },
-  "https://www.transfermarkt.co.uk/who-could-man-utd-sign-in-january-ten-latest-transfer-rumours-surrounding-the-red-devils/view/news/492370": {
-    "title": "Who could Man Utd sign in January? Ten latest transfer rumours surrounding the Red Devils",
-    "normalized_title": "who could man utd sign in january ten latest transfer rumours surrounding the red devils",
-    "source": "Transfermarkt",
-    "published": "2026-12-14T20:00:17+00:00",
-    "sent_at": "2026-12-14T20:05:42.847029+00:00"
-  },
-  "https://football-italia.net/why-italy-international-tonali-out-tottenham": {
-    "title": "Why Italy international Tonali is out of Tottenham’s Premier League match tonight",
-    "normalized_title": "why italy international tonali is out of tottenhams premier league match tonight",
-    "source": "Football Italia",
-    "published": "2026-12-14T20:01:23+00:00",
-    "sent_at": "2026-12-14T20:05:54.956169+00:00"
-  },
   "https://www.football365.com/news/man-utd-trio-furious-maguire-one-of-worst-things-football-carragher": {
     "title": "Carragher slams Maguire for doing ‘one of the worst things in football’ – Man Utd trio right to be ‘furious’",
     "normalized_title": "carragher slams maguire for doing one of the worst things in football – man utd trio right to be furious",
@@ -12126,18 +12105,18 @@
         "last_reason": "Jamie Carragher offering tactical advice and opinions regarding Marcus Rashford does not meet news value thresholds."
       },
       "url:https://www.caughtoffside.com/2026/12/21/liverpool-lead-race-for-premier-league-sensation-as-80m-asking-price-emerges": {
-        "count": 1,
+        "count": 2,
         "title": "Liverpool lead race for Premier League sensation as £80m asking price emerges",
         "link": "https://www.caughtoffside.com/2026/12/21/liverpool-lead-race-for-premier-league-sensation-as-80m-asking-price-emerges",
         "last_score": 53,
-        "last_reason": "Recycled speculation regarding Adam Wharton's valuation and general interest from various clubs ahead of next summer without a concrete bid or official negotiation."
+        "last_reason": "Routine transfer speculation regarding Adam Wharton's potential price tag and general interest from multiple clubs without confirmed bids or decisive negotiations."
       },
       "title:liverpool lead race for premier league sensation as £80m asking price emerges": {
-        "count": 1,
+        "count": 2,
         "title": "Liverpool lead race for Premier League sensation as £80m asking price emerges",
         "link": "https://www.caughtoffside.com/2026/12/21/liverpool-lead-race-for-premier-league-sensation-as-80m-asking-price-emerges",
         "last_score": 53,
-        "last_reason": "Recycled speculation regarding Adam Wharton's valuation and general interest from various clubs ahead of next summer without a concrete bid or official negotiation."
+        "last_reason": "Routine transfer speculation regarding Adam Wharton's potential price tag and general interest from multiple clubs without confirmed bids or decisive negotiations."
       }
     },
     "blacklist": {
@@ -14480,6 +14459,18 @@
         "link": "https://www.football365.com/news/carragher-pochettino-rashford-unbelievable-man-utd",
         "rejections": 2,
         "reason": "Jamie Carragher offering tactical advice and opinions regarding Marcus Rashford does not meet news value thresholds."
+      },
+      "url:https://www.caughtoffside.com/2026/12/21/liverpool-lead-race-for-premier-league-sensation-as-80m-asking-price-emerges": {
+        "title": "Liverpool lead race for Premier League sensation as £80m asking price emerges",
+        "link": "https://www.caughtoffside.com/2026/12/21/liverpool-lead-race-for-premier-league-sensation-as-80m-asking-price-emerges",
+        "rejections": 2,
+        "reason": "Routine transfer speculation regarding Adam Wharton's potential price tag and general interest from multiple clubs without confirmed bids or decisive negotiations."
+      },
+      "title:liverpool lead race for premier league sensation as £80m asking price emerges": {
+        "title": "Liverpool lead race for Premier League sensation as £80m asking price emerges",
+        "link": "https://www.caughtoffside.com/2026/12/21/liverpool-lead-race-for-premier-league-sensation-as-80m-asking-price-emerges",
+        "rejections": 2,
+        "reason": "Routine transfer speculation regarding Adam Wharton's potential price tag and general interest from multiple clubs without confirmed bids or decisive negotiations."
       }
     }
   },
