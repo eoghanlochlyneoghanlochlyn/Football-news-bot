@@ -1,25 +1,4 @@
 {
-  "https://bulinews.com/long-term-absentee-justin-lerma-returns-for-borussia-dortmund": {
-    "title": "Long-term absentee Justin Lerma returns for Borussia Dortmund",
-    "normalized_title": "long-term absentee justin lerma returns for borussia dortmund",
-    "source": "Bulinews",
-    "published": "2026-12-14T18:37:00+00:00",
-    "sent_at": "2026-12-14T18:40:50.264218+00:00"
-  },
-  "https://football-italia.net/football-italia-show-italy-u17-players-next": {
-    "title": "Football Italia Show – Italy win U17 World Cup: Best players and what’s next?",
-    "normalized_title": "football italia show – italy win u17 world cup best players and whats next",
-    "source": "Football Italia",
-    "published": "2026-12-14T18:37:59+00:00",
-    "sent_at": "2026-12-14T18:40:57.380834+00:00"
-  },
-  "https://www.footballfancast.com/alan-varela-champions-league-named-january-transfer-target-for-newcastle": {
-    "title": "£38m Champions League midfielder named as January target for Newcastle",
-    "normalized_title": "£38m champions league midfielder named as january target for newcastle",
-    "source": "FootballFanCast",
-    "published": "2026-12-14T18:40:12+00:00",
-    "sent_at": "2026-12-14T18:41:05.491975+00:00"
-  },
   "https://thehardtackle.com/round-up/2026/12/15/manchester-city-vs-bradford-city-preview-prediction-probable-lineups-team-news-key-stats": {
     "title": "Manchester City vs Bradford City Preview: Prediction, Probable Lineups, Team News & Key Stats",
     "normalized_title": "manchester city vs bradford city preview prediction probable lineups team news & key stats",
@@ -12014,18 +11993,32 @@
         "last_reason": "Routine transfer speculation regarding vague interest and potential moves without any confirmed bids or decisive negotiations."
       },
       "url:https://bulinews.com/leverkusen-plan-utilize-francis-onyeka-next-season": {
-        "count": 1,
+        "count": 2,
         "title": "Leverkusen plan to utilize Francis Onyeka next season after Elversberg displays",
         "link": "https://bulinews.com/leverkusen-plan-utilize-francis-onyeka-next-season",
         "last_score": 45,
-        "last_reason": "Routine player loan and future planning update without a concrete transfer or official major decision."
+        "last_reason": "Routine future planning update regarding a loaned young player without an immediate official transfer or squad change."
       },
       "title:leverkusen plan to utilize francis onyeka next season after elversberg displays": {
-        "count": 1,
+        "count": 2,
         "title": "Leverkusen plan to utilize Francis Onyeka next season after Elversberg displays",
         "link": "https://bulinews.com/leverkusen-plan-utilize-francis-onyeka-next-season",
         "last_score": 45,
-        "last_reason": "Routine player loan and future planning update without a concrete transfer or official major decision."
+        "last_reason": "Routine future planning update regarding a loaned young player without an immediate official transfer or squad change."
+      },
+      "url:https://www.footballfancast.com/man-utd-burst-into-january-transfer-race-christian-kofane-everton": {
+        "count": 1,
+        "title": "Man Utd burst into January race for £87m striker who Everton are pushing hard to sign",
+        "link": "https://www.footballfancast.com/man-utd-burst-into-january-transfer-race-christian-kofane-everton",
+        "last_score": 48,
+        "last_reason": "Vague transfer speculation linking a player to Manchester United without concrete bids or advanced negotiations."
+      },
+      "title:man utd burst into january race for £87m striker who everton are pushing hard to sign": {
+        "count": 1,
+        "title": "Man Utd burst into January race for £87m striker who Everton are pushing hard to sign",
+        "link": "https://www.footballfancast.com/man-utd-burst-into-january-transfer-race-christian-kofane-everton",
+        "last_score": 48,
+        "last_reason": "Vague transfer speculation linking a player to Manchester United without concrete bids or advanced negotiations."
       }
     },
     "blacklist": {
@@ -14152,6 +14145,18 @@
         "link": "https://frenchfootballweekly.com/2026/12/21/serie-a-milan-and-como-part-in-a-draw",
         "rejections": 2,
         "reason": "Routine match result reporting a 1-1 draw between Milan and Como, which is covered under separate match-result coverage."
+      },
+      "url:https://bulinews.com/leverkusen-plan-utilize-francis-onyeka-next-season": {
+        "title": "Leverkusen plan to utilize Francis Onyeka next season after Elversberg displays",
+        "link": "https://bulinews.com/leverkusen-plan-utilize-francis-onyeka-next-season",
+        "rejections": 2,
+        "reason": "Routine future planning update regarding a loaned young player without an immediate official transfer or squad change."
+      },
+      "title:leverkusen plan to utilize francis onyeka next season after elversberg displays": {
+        "title": "Leverkusen plan to utilize Francis Onyeka next season after Elversberg displays",
+        "link": "https://bulinews.com/leverkusen-plan-utilize-francis-onyeka-next-season",
+        "rejections": 2,
+        "reason": "Routine future planning update regarding a loaned young player without an immediate official transfer or squad change."
       }
     }
   },
