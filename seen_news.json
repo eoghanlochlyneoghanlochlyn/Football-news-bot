@@ -1,25 +1,4 @@
 {
-  "https://www.football365.com/news/man-utd-flop-coventry-duo-feature-premier-league-worst-rated-xi": {
-    "title": "Man Utd flop and Coventry trio feature in Premier League’s worst-rated XI",
-    "normalized_title": "man utd flop and coventry trio feature in premier leagues worst-rated xi",
-    "source": "Football365",
-    "published": "2026-12-14T10:46:42+00:00",
-    "sent_at": "2026-12-14T10:51:07.025977+00:00"
-  },
-  "https://www.football365.com/news/man-utd-make-move-jashari-milan-step-up-transfer-january": {
-    "title": "Man Utd make their move to sign another midfielder as INEOS ‘step up’ efforts",
-    "normalized_title": "man utd make their move to sign another midfielder as ineos step up efforts",
-    "source": "Football365",
-    "published": "2026-12-14T10:47:09+00:00",
-    "sent_at": "2026-12-14T10:51:19.755601+00:00"
-  },
-  "https://www.caughtoffside.com/2026/12/14/iraola-wants-midfield-reinforcements-liverpool-plan-player": {
-    "title": "Iraola wants midfield reinforcements but Liverpool plan to keep 24-year-old player",
-    "normalized_title": "iraola wants midfield reinforcements but liverpool plan to keep 24-year-old player",
-    "source": "CaughtOffside",
-    "published": "2026-12-14T10:51:13+00:00",
-    "sent_at": "2026-12-14T10:55:48.598053+00:00"
-  },
   "https://football-italia.net/adani-slams-napoli-coach-allegri": {
     "title": "Adani slams Napoli coach Allegri: ‘His football is finished’",
     "normalized_title": "adani slams napoli coach allegri his football is finished",
@@ -10955,6 +10934,48 @@
         "link": "https://www.football365.com/news/premier-league-team-of-the-season-so-far-2026-27",
         "last_score": 38,
         "last_reason": "Generic opinion piece and team of the season selection without any material news event."
+      },
+      "url:https://www.101greatgoals.com/football/bring-a-little-fun-to-your-sporting-fix-over-christmas-with-bet365s-festive-12": {
+        "count": 1,
+        "title": "Bring a little fun to your sporting fix over Christmas with bet365’s Festive 12!",
+        "link": "https://www.101greatgoals.com/football/bring-a-little-fun-to-your-sporting-fix-over-christmas-with-bet365s-festive-12",
+        "last_score": 10,
+        "last_reason": "Promotional betting content with no news value."
+      },
+      "title:bring a little fun to your sporting fix over christmas with bet365s festive 12": {
+        "count": 1,
+        "title": "Bring a little fun to your sporting fix over Christmas with bet365’s Festive 12!",
+        "link": "https://www.101greatgoals.com/football/bring-a-little-fun-to-your-sporting-fix-over-christmas-with-bet365s-festive-12",
+        "last_score": 10,
+        "last_reason": "Promotional betting content with no news value."
+      },
+      "url:https://as.com/futbol/videos/la-prediccion-de-edu-aguirre-que-dejo-helado-al-plato-de-el-chiringuito-al-completo-el-cule-no-va-a-dar-credito-f202612-v": {
+        "count": 1,
+        "title": "La predicción de Edu Aguirre que dejó ‘helado’ al plató de El Chiringuito al completo: el culé no va a dar crédito",
+        "link": "https://as.com/futbol/videos/la-prediccion-de-edu-aguirre-que-dejo-helado-al-plato-de-el-chiringuito-al-completo-el-cule-no-va-a-dar-credito-f202612-v",
+        "last_score": 15,
+        "last_reason": "Generic media prediction and panel discussion talk show content."
+      },
+      "title:la predicción de edu aguirre que dejó helado al plató de el chiringuito al completo el culé no va a dar crédito": {
+        "count": 1,
+        "title": "La predicción de Edu Aguirre que dejó ‘helado’ al plató de El Chiringuito al completo: el culé no va a dar crédito",
+        "link": "https://as.com/futbol/videos/la-prediccion-de-edu-aguirre-que-dejo-helado-al-plato-de-el-chiringuito-al-completo-el-cule-no-va-a-dar-credito-f202612-v",
+        "last_score": 15,
+        "last_reason": "Generic media prediction and panel discussion talk show content."
+      },
+      "url:https://football-italia.net/materazzi-pio-esposito-1-thing-ballon-d-or": {
+        "count": 1,
+        "title": "Materazzi: Pio Esposito must improve one thing to become ‘Ballon d’Or material’",
+        "link": "https://football-italia.net/materazzi-pio-esposito-1-thing-ballon-d-or",
+        "last_score": 30,
+        "last_reason": "Routine former player interview containing opinions and personal assessments."
+      },
+      "title:materazzi pio esposito must improve one thing to become ballon dor material": {
+        "count": 1,
+        "title": "Materazzi: Pio Esposito must improve one thing to become ‘Ballon d’Or material’",
+        "link": "https://football-italia.net/materazzi-pio-esposito-1-thing-ballon-d-or",
+        "last_score": 30,
+        "last_reason": "Routine former player interview containing opinions and personal assessments."
       }
     },
     "blacklist": {
@@ -11803,5 +11824,12 @@
     "source": "Football365",
     "published": "2026-12-21T10:36:57+00:00",
     "sent_at": "2026-12-21T10:41:25.510919+00:00"
+  },
+  "https://as.com/futbol/primera/apelacion-retira-la-multa-al-barca-por-julian-alvarez-f202612-n": {
+    "title": "Apelación retira la multa al Barça por Julián Álvarez",
+    "normalized_title": "apelación retira la multa al barça por julián álvarez",
+    "source": "AS - Barcelona",
+    "published": "2026-12-21T10:50:50+00:00",
+    "sent_at": "2026-12-21T10:56:20.179924+00:00"
   }
 }
