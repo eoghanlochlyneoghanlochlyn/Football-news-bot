@@ -12112,46 +12112,46 @@
         "last_reason": "Routine transfer speculation regarding Adam Wharton's potential price tag and general interest from multiple clubs without confirmed bids or decisive negotiations."
       },
       "url:https://www.cbssports.com/soccer/news/supercoppa-italiana-preview-lazio-favored-despite-inters-dominance-in-italy": {
-        "count": 1,
+        "count": 2,
         "title": "Supercoppa Italiana preview: Lazio favored despite Inter's dominance in Italy",
         "link": "https://www.cbssports.com/soccer/news/supercoppa-italiana-preview-lazio-favored-despite-inters-dominance-in-italy",
-        "last_score": 40,
-        "last_reason": "Routine match preview and fixture information for the Supercoppa Italiana."
+        "last_score": 30,
+        "last_reason": "This is a routine match preview for the Supercoppa Italiana, which is excluded from publication."
       },
       "title:supercoppa italiana preview lazio favored despite inters dominance in italy": {
-        "count": 1,
+        "count": 2,
         "title": "Supercoppa Italiana preview: Lazio favored despite Inter's dominance in Italy",
         "link": "https://www.cbssports.com/soccer/news/supercoppa-italiana-preview-lazio-favored-despite-inters-dominance-in-italy",
-        "last_score": 40,
-        "last_reason": "Routine match preview and fixture information for the Supercoppa Italiana."
+        "last_score": 30,
+        "last_reason": "This is a routine match preview for the Supercoppa Italiana, which is excluded from publication."
       },
       "url:https://football-italia.net/lotito-not-the-first-time-lazio-team-to-beat": {
-        "count": 1,
+        "count": 2,
         "title": "Lotito: ‘Not the first time Lazio have been the team to beat’",
         "link": "https://football-italia.net/lotito-not-the-first-time-lazio-team-to-beat",
-        "last_score": 45,
-        "last_reason": "Routine pre-match press comments and general team standing discussion ahead of a cup match."
+        "last_score": 35,
+        "last_reason": "Routine pre-match comments and club president interviews ahead of a final do not meet the news threshold."
       },
       "title:lotito not the first time lazio have been the team to beat": {
-        "count": 1,
+        "count": 2,
         "title": "Lotito: ‘Not the first time Lazio have been the team to beat’",
         "link": "https://football-italia.net/lotito-not-the-first-time-lazio-team-to-beat",
-        "last_score": 45,
-        "last_reason": "Routine pre-match press comments and general team standing discussion ahead of a cup match."
+        "last_score": 35,
+        "last_reason": "Routine pre-match comments and club president interviews ahead of a final do not meet the news threshold."
       },
       "url:https://www.footballfancast.com/newcastle-preparing-january-transfer-bid-anis-hadj-moussa": {
-        "count": 1,
+        "count": 2,
         "title": "Newcastle preparing January bid for \"dangerous\" forward with 9 goals this season",
         "link": "https://www.footballfancast.com/newcastle-preparing-january-transfer-bid-anis-hadj-moussa",
-        "last_score": 35,
-        "last_reason": "Speculative transfer report regarding a planned future bid without concrete negotiations or official confirmation."
+        "last_score": 40,
+        "last_reason": "Routine transfer speculation regarding a potential upcoming bid does not constitute a confirmed negotiation or signed contract."
       },
       "title:newcastle preparing january bid for dangerous forward with 9 goals this season": {
-        "count": 1,
+        "count": 2,
         "title": "Newcastle preparing January bid for \"dangerous\" forward with 9 goals this season",
         "link": "https://www.footballfancast.com/newcastle-preparing-january-transfer-bid-anis-hadj-moussa",
-        "last_score": 35,
-        "last_reason": "Speculative transfer report regarding a planned future bid without concrete negotiations or official confirmation."
+        "last_score": 40,
+        "last_reason": "Routine transfer speculation regarding a potential upcoming bid does not constitute a confirmed negotiation or signed contract."
       }
     },
     "blacklist": {
@@ -14506,6 +14506,42 @@
         "link": "https://www.caughtoffside.com/2026/12/21/liverpool-lead-race-for-premier-league-sensation-as-80m-asking-price-emerges",
         "rejections": 2,
         "reason": "Routine transfer speculation regarding Adam Wharton's potential price tag and general interest from multiple clubs without confirmed bids or decisive negotiations."
+      },
+      "url:https://www.cbssports.com/soccer/news/supercoppa-italiana-preview-lazio-favored-despite-inters-dominance-in-italy": {
+        "title": "Supercoppa Italiana preview: Lazio favored despite Inter's dominance in Italy",
+        "link": "https://www.cbssports.com/soccer/news/supercoppa-italiana-preview-lazio-favored-despite-inters-dominance-in-italy",
+        "rejections": 2,
+        "reason": "This is a routine match preview for the Supercoppa Italiana, which is excluded from publication."
+      },
+      "title:supercoppa italiana preview lazio favored despite inters dominance in italy": {
+        "title": "Supercoppa Italiana preview: Lazio favored despite Inter's dominance in Italy",
+        "link": "https://www.cbssports.com/soccer/news/supercoppa-italiana-preview-lazio-favored-despite-inters-dominance-in-italy",
+        "rejections": 2,
+        "reason": "This is a routine match preview for the Supercoppa Italiana, which is excluded from publication."
+      },
+      "url:https://football-italia.net/lotito-not-the-first-time-lazio-team-to-beat": {
+        "title": "Lotito: ‘Not the first time Lazio have been the team to beat’",
+        "link": "https://football-italia.net/lotito-not-the-first-time-lazio-team-to-beat",
+        "rejections": 2,
+        "reason": "Routine pre-match comments and club president interviews ahead of a final do not meet the news threshold."
+      },
+      "title:lotito not the first time lazio have been the team to beat": {
+        "title": "Lotito: ‘Not the first time Lazio have been the team to beat’",
+        "link": "https://football-italia.net/lotito-not-the-first-time-lazio-team-to-beat",
+        "rejections": 2,
+        "reason": "Routine pre-match comments and club president interviews ahead of a final do not meet the news threshold."
+      },
+      "url:https://www.footballfancast.com/newcastle-preparing-january-transfer-bid-anis-hadj-moussa": {
+        "title": "Newcastle preparing January bid for \"dangerous\" forward with 9 goals this season",
+        "link": "https://www.footballfancast.com/newcastle-preparing-january-transfer-bid-anis-hadj-moussa",
+        "rejections": 2,
+        "reason": "Routine transfer speculation regarding a potential upcoming bid does not constitute a confirmed negotiation or signed contract."
+      },
+      "title:newcastle preparing january bid for dangerous forward with 9 goals this season": {
+        "title": "Newcastle preparing January bid for \"dangerous\" forward with 9 goals this season",
+        "link": "https://www.footballfancast.com/newcastle-preparing-january-transfer-bid-anis-hadj-moussa",
+        "rejections": 2,
+        "reason": "Routine transfer speculation regarding a potential upcoming bid does not constitute a confirmed negotiation or signed contract."
       }
     }
   },
