@@ -11265,18 +11265,18 @@
         "last_reason": "Vague, clickbait-style headline and summary lacking serious news value."
       },
       "url:https://www.footballfancast.com/mateta-alternative-man-utd-hold-transfer-talks-vangelis-pavlidis": {
-        "count": 1,
+        "count": 2,
         "title": "Mateta alternative: Man Utd hold talks to sign \"one of the best strikers in Europe\"",
         "link": "https://www.footballfancast.com/mateta-alternative-man-utd-hold-transfer-talks-vangelis-pavlidis",
-        "last_score": 53,
-        "last_reason": "Routine transfer rumors and speculative talks regarding multiple strikers."
+        "last_score": 63,
+        "last_reason": "Routine transfer speculation regarding talks without a confirmed bid or signed contract."
       },
       "title:mateta alternative man utd hold talks to sign one of the best strikers in europe": {
-        "count": 1,
+        "count": 2,
         "title": "Mateta alternative: Man Utd hold talks to sign \"one of the best strikers in Europe\"",
         "link": "https://www.footballfancast.com/mateta-alternative-man-utd-hold-transfer-talks-vangelis-pavlidis",
-        "last_score": 53,
-        "last_reason": "Routine transfer rumors and speculative talks regarding multiple strikers."
+        "last_score": 63,
+        "last_reason": "Routine transfer speculation regarding talks without a confirmed bid or signed contract."
       },
       "url:https://football-italia.net/supercoppa-italiana-inter-lazio-san-siro-rules": {
         "count": 2,
@@ -11307,18 +11307,32 @@
         "last_reason": "Speculative transfer report about a potential future bid without a confirmed offer or agreement."
       },
       "url:https://bulinews.com/felix-nmecha-reveals-secret-behind-his-improved-goalscoring-form-this-season": {
-        "count": 1,
+        "count": 2,
         "title": "Felix Nmecha reveals secret behind his improved goalscoring form this season",
         "link": "https://bulinews.com/felix-nmecha-reveals-secret-behind-his-improved-goalscoring-form-this-season",
-        "last_score": 40,
-        "last_reason": "Routine player interview explaining goalscoring form, which is excluded under editorial rules."
+        "last_score": 20,
+        "last_reason": "Routine player interview explaining recent form, lacking significant news value."
       },
       "title:felix nmecha reveals secret behind his improved goalscoring form this season": {
-        "count": 1,
+        "count": 2,
         "title": "Felix Nmecha reveals secret behind his improved goalscoring form this season",
         "link": "https://bulinews.com/felix-nmecha-reveals-secret-behind-his-improved-goalscoring-form-this-season",
-        "last_score": 40,
-        "last_reason": "Routine player interview explaining goalscoring form, which is excluded under editorial rules."
+        "last_score": 20,
+        "last_reason": "Routine player interview explaining recent form, lacking significant news value."
+      },
+      "url:https://www.101greatgoals.com/news/transfers/richarlison-to-snub-manchester-united-after-giving-green-light-to-trabzonspor-switch": {
+        "count": 1,
+        "title": "Richarlison to snub Manchester United after giving green light to Trabzonspor switch",
+        "link": "https://www.101greatgoals.com/news/transfers/richarlison-to-snub-manchester-united-after-giving-green-light-to-trabzonspor-switch",
+        "last_score": 48,
+        "last_reason": "Unsubstantiated transfer rumour about Richarlison moving to Trabzonspor."
+      },
+      "title:richarlison to snub manchester united after giving green light to trabzonspor switch": {
+        "count": 1,
+        "title": "Richarlison to snub Manchester United after giving green light to Trabzonspor switch",
+        "link": "https://www.101greatgoals.com/news/transfers/richarlison-to-snub-manchester-united-after-giving-green-light-to-trabzonspor-switch",
+        "last_score": 48,
+        "last_reason": "Unsubstantiated transfer rumour about Richarlison moving to Trabzonspor."
       }
     },
     "blacklist": {
@@ -12509,6 +12523,30 @@
         "link": "https://football-italia.net/supercoppa-italiana-inter-lazio-san-siro-rules",
         "rejections": 2,
         "reason": "Routine match preview and tournament rules explanation, lacking distinct breaking news."
+      },
+      "url:https://www.footballfancast.com/mateta-alternative-man-utd-hold-transfer-talks-vangelis-pavlidis": {
+        "title": "Mateta alternative: Man Utd hold talks to sign \"one of the best strikers in Europe\"",
+        "link": "https://www.footballfancast.com/mateta-alternative-man-utd-hold-transfer-talks-vangelis-pavlidis",
+        "rejections": 2,
+        "reason": "Routine transfer speculation regarding talks without a confirmed bid or signed contract."
+      },
+      "title:mateta alternative man utd hold talks to sign one of the best strikers in europe": {
+        "title": "Mateta alternative: Man Utd hold talks to sign \"one of the best strikers in Europe\"",
+        "link": "https://www.footballfancast.com/mateta-alternative-man-utd-hold-transfer-talks-vangelis-pavlidis",
+        "rejections": 2,
+        "reason": "Routine transfer speculation regarding talks without a confirmed bid or signed contract."
+      },
+      "url:https://bulinews.com/felix-nmecha-reveals-secret-behind-his-improved-goalscoring-form-this-season": {
+        "title": "Felix Nmecha reveals secret behind his improved goalscoring form this season",
+        "link": "https://bulinews.com/felix-nmecha-reveals-secret-behind-his-improved-goalscoring-form-this-season",
+        "rejections": 2,
+        "reason": "Routine player interview explaining recent form, lacking significant news value."
+      },
+      "title:felix nmecha reveals secret behind his improved goalscoring form this season": {
+        "title": "Felix Nmecha reveals secret behind his improved goalscoring form this season",
+        "link": "https://bulinews.com/felix-nmecha-reveals-secret-behind-his-improved-goalscoring-form-this-season",
+        "rejections": 2,
+        "reason": "Routine player interview explaining recent form, lacking significant news value."
       }
     }
   },
