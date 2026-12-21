@@ -10565,32 +10565,32 @@
         "last_reason": "Vague speculation about Ipswich considering a managerial replacement, lacking official confirmation or advanced decisive negotiations."
       },
       "url:https://thehardtackle.com/transfer-news/2026/12/21/manchester-united-increasingly-unlikely-to-sign-donyell-malen-in-january": {
-        "count": 1,
+        "count": 2,
         "title": "Manchester United increasingly unlikely to sign Donyell Malen in January",
         "link": "https://thehardtackle.com/transfer-news/2026/12/21/manchester-united-increasingly-unlikely-to-sign-donyell-malen-in-january",
         "last_score": 63,
-        "last_reason": "Routine transfer speculation regarding a potential January move that is deemed unlikely."
+        "last_reason": "This is speculative transfer reporting regarding a player not moving in January, lacking a confirmed bid or agreement."
       },
       "title:manchester united increasingly unlikely to sign donyell malen in january": {
-        "count": 1,
+        "count": 2,
         "title": "Manchester United increasingly unlikely to sign Donyell Malen in January",
         "link": "https://thehardtackle.com/transfer-news/2026/12/21/manchester-united-increasingly-unlikely-to-sign-donyell-malen-in-january",
         "last_score": 63,
-        "last_reason": "Routine transfer speculation regarding a potential January move that is deemed unlikely."
+        "last_reason": "This is speculative transfer reporting regarding a player not moving in January, lacking a confirmed bid or agreement."
       },
       "url:https://as.com/futbol/primera/crees-que-ha-habido-una-mano-negra-contra-el-madrid-f202612-n": {
-        "count": 1,
+        "count": 2,
         "title": "¿Crees que ha habido una mano negra contra el Madrid?",
         "link": "https://as.com/futbol/primera/crees-que-ha-habido-una-mano-negra-contra-el-madrid-f202612-n",
         "last_score": 40,
-        "last_reason": "Poll and generic opinion piece regarding historical press conference quotes, which does not meet the publication criteria."
+        "last_reason": "This is a fan poll about Mourinho's press conference quotes rather than a major club decision or official news."
       },
       "title:¿crees que ha habido una mano negra contra el madrid": {
-        "count": 1,
+        "count": 2,
         "title": "¿Crees que ha habido una mano negra contra el Madrid?",
         "link": "https://as.com/futbol/primera/crees-que-ha-habido-una-mano-negra-contra-el-madrid-f202612-n",
         "last_score": 40,
-        "last_reason": "Poll and generic opinion piece regarding historical press conference quotes, which does not meet the publication criteria."
+        "last_reason": "This is a fan poll about Mourinho's press conference quotes rather than a major club decision or official news."
       }
     },
     "blacklist": {
@@ -10725,6 +10725,30 @@
         "link": "https://www.caughtoffside.com/2026/12/21/bruno-fernandes-big-man-united-claim-after-latest-defeat",
         "rejections": 2,
         "reason": "Contains routine post-match quotes and reaction from a player following a match result rather than a major club decision, official transfer, or significant news event."
+      },
+      "url:https://thehardtackle.com/transfer-news/2026/12/21/manchester-united-increasingly-unlikely-to-sign-donyell-malen-in-january": {
+        "title": "Manchester United increasingly unlikely to sign Donyell Malen in January",
+        "link": "https://thehardtackle.com/transfer-news/2026/12/21/manchester-united-increasingly-unlikely-to-sign-donyell-malen-in-january",
+        "rejections": 2,
+        "reason": "This is speculative transfer reporting regarding a player not moving in January, lacking a confirmed bid or agreement."
+      },
+      "title:manchester united increasingly unlikely to sign donyell malen in january": {
+        "title": "Manchester United increasingly unlikely to sign Donyell Malen in January",
+        "link": "https://thehardtackle.com/transfer-news/2026/12/21/manchester-united-increasingly-unlikely-to-sign-donyell-malen-in-january",
+        "rejections": 2,
+        "reason": "This is speculative transfer reporting regarding a player not moving in January, lacking a confirmed bid or agreement."
+      },
+      "url:https://as.com/futbol/primera/crees-que-ha-habido-una-mano-negra-contra-el-madrid-f202612-n": {
+        "title": "¿Crees que ha habido una mano negra contra el Madrid?",
+        "link": "https://as.com/futbol/primera/crees-que-ha-habido-una-mano-negra-contra-el-madrid-f202612-n",
+        "rejections": 2,
+        "reason": "This is a fan poll about Mourinho's press conference quotes rather than a major club decision or official news."
+      },
+      "title:¿crees que ha habido una mano negra contra el madrid": {
+        "title": "¿Crees que ha habido una mano negra contra el Madrid?",
+        "link": "https://as.com/futbol/primera/crees-que-ha-habido-una-mano-negra-contra-el-madrid-f202612-n",
+        "rejections": 2,
+        "reason": "This is a fan poll about Mourinho's press conference quotes rather than a major club decision or official news."
       }
     }
   },
@@ -10748,5 +10772,12 @@
     "source": "The Hard Tackle",
     "published": "2026-12-21T06:54:13+00:00",
     "sent_at": "2026-12-21T06:56:03.050385+00:00"
+  },
+  "https://www.caughtoffside.com/2026/12/21/bayern-munich-signing-liverpool-attacker-possibility-soon": {
+    "title": "Bayern Munich feel signing Liverpool attacker could become a possibility soon",
+    "normalized_title": "bayern munich feel signing liverpool attacker could become a possibility soon",
+    "source": "CaughtOffside",
+    "published": "2026-12-21T07:02:34+00:00",
+    "sent_at": "2026-12-21T07:06:16.801905+00:00"
   }
 }
