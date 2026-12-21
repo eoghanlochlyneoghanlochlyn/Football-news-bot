@@ -10663,18 +10663,18 @@
         "last_reason": "This is generic pundit opinion and tactical criticism rather than significant club news."
       },
       "url:https://www.caughtoffside.com/2026/12/21/sky-pundit-pinpoints-man-united-improvement-at-arsenal": {
-        "count": 1,
+        "count": 2,
         "title": "Sky pundit pinpoints why Man United’s improvement wasn’t enough at Arsenal",
         "link": "https://www.caughtoffside.com/2026/12/21/sky-pundit-pinpoints-man-united-improvement-at-arsenal",
-        "last_score": 48,
-        "last_reason": "This item primarily contains post-match pundit analysis and commentary on a completed match rather than a major new club development."
+        "last_score": 43,
+        "last_reason": "Generic opinion and post-match pundit commentary without any decisive club action, injury news, or official development."
       },
       "title:sky pundit pinpoints why man uniteds improvement wasnt enough at arsenal": {
-        "count": 1,
+        "count": 2,
         "title": "Sky pundit pinpoints why Man United’s improvement wasn’t enough at Arsenal",
         "link": "https://www.caughtoffside.com/2026/12/21/sky-pundit-pinpoints-man-united-improvement-at-arsenal",
-        "last_score": 48,
-        "last_reason": "This item primarily contains post-match pundit analysis and commentary on a completed match rather than a major new club development."
+        "last_score": 43,
+        "last_reason": "Generic opinion and post-match pundit commentary without any decisive club action, injury news, or official development."
       }
     },
     "blacklist": {
@@ -10893,6 +10893,18 @@
         "link": "https://www.football365.com/news/man-utd-owen-worried-pochettino-arsenal",
         "rejections": 2,
         "reason": "This is generic pundit opinion and tactical criticism rather than significant club news."
+      },
+      "url:https://www.caughtoffside.com/2026/12/21/sky-pundit-pinpoints-man-united-improvement-at-arsenal": {
+        "title": "Sky pundit pinpoints why Man United’s improvement wasn’t enough at Arsenal",
+        "link": "https://www.caughtoffside.com/2026/12/21/sky-pundit-pinpoints-man-united-improvement-at-arsenal",
+        "rejections": 2,
+        "reason": "Generic opinion and post-match pundit commentary without any decisive club action, injury news, or official development."
+      },
+      "title:sky pundit pinpoints why man uniteds improvement wasnt enough at arsenal": {
+        "title": "Sky pundit pinpoints why Man United’s improvement wasn’t enough at Arsenal",
+        "link": "https://www.caughtoffside.com/2026/12/21/sky-pundit-pinpoints-man-united-improvement-at-arsenal",
+        "rejections": 2,
+        "reason": "Generic opinion and post-match pundit commentary without any decisive club action, injury news, or official development."
       }
     }
   },
