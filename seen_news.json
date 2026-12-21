@@ -1,11 +1,4 @@
 {
-  "https://www.caughtoffside.com/2026/12/14/chelsea-send-transfer-chief-to-portugal-again-amid-growing-interest-in-22-year-old-talent": {
-    "title": "Chelsea send transfer chief to Portugal again amid growing interest in 22-year-old talent",
-    "normalized_title": "chelsea send transfer chief to portugal again amid growing interest in 22-year-old talent",
-    "source": "CaughtOffside",
-    "published": "2026-12-14T19:30:00+00:00",
-    "sent_at": "2026-12-14T19:35:56.097133+00:00"
-  },
   "https://football-italia.net/spalletti-a-pleasure-see-kenan-yildiz-juventus": {
     "title": "Spalletti: ‘A pleasure to see Kenan Yildiz, Juventus attacking potential not normal’",
     "normalized_title": "spalletti a pleasure to see kenan yildiz juventus attacking potential not normal",
@@ -12063,18 +12056,18 @@
         "last_reason": "Generic opinion and league standings overview without significant new club decisions or official news."
       },
       "url:https://www.101greatgoals.com/football/cristiano-ronaldo-al-nassr-fixtures-2026-27-saudi-pro-league-match-schedule": {
-        "count": 1,
+        "count": 2,
         "title": "Cristiano Ronaldo: Al Nassr full Saudi Pro League fixtures 2026/27, confirmed match schedule, kick off times, TV channel and online live streams",
         "link": "https://www.101greatgoals.com/football/cristiano-ronaldo-al-nassr-fixtures-2026-27-saudi-pro-league-match-schedule",
-        "last_score": 28,
-        "last_reason": "Routine match schedule and fixture list guide which does not meet publication thresholds."
+        "last_score": 18,
+        "last_reason": "This is a routine fixture and broadcast schedule guide, which falls under explicitly excluded content types."
       },
       "title:cristiano ronaldo al nassr full saudi pro league fixtures 2026/27 confirmed match schedule kick off times tv channel and online live streams": {
-        "count": 1,
+        "count": 2,
         "title": "Cristiano Ronaldo: Al Nassr full Saudi Pro League fixtures 2026/27, confirmed match schedule, kick off times, TV channel and online live streams",
         "link": "https://www.101greatgoals.com/football/cristiano-ronaldo-al-nassr-fixtures-2026-27-saudi-pro-league-match-schedule",
-        "last_score": 28,
-        "last_reason": "Routine match schedule and fixture list guide which does not meet publication thresholds."
+        "last_score": 18,
+        "last_reason": "This is a routine fixture and broadcast schedule guide, which falls under explicitly excluded content types."
       }
     },
     "blacklist": {
@@ -14345,6 +14338,18 @@
         "link": "https://as.com/futbol/un-barca-lanzado-f202612-n",
         "rejections": 2,
         "reason": "Generic opinion and league standings overview without significant new club decisions or official news."
+      },
+      "url:https://www.101greatgoals.com/football/cristiano-ronaldo-al-nassr-fixtures-2026-27-saudi-pro-league-match-schedule": {
+        "title": "Cristiano Ronaldo: Al Nassr full Saudi Pro League fixtures 2026/27, confirmed match schedule, kick off times, TV channel and online live streams",
+        "link": "https://www.101greatgoals.com/football/cristiano-ronaldo-al-nassr-fixtures-2026-27-saudi-pro-league-match-schedule",
+        "rejections": 2,
+        "reason": "This is a routine fixture and broadcast schedule guide, which falls under explicitly excluded content types."
+      },
+      "title:cristiano ronaldo al nassr full saudi pro league fixtures 2026/27 confirmed match schedule kick off times tv channel and online live streams": {
+        "title": "Cristiano Ronaldo: Al Nassr full Saudi Pro League fixtures 2026/27, confirmed match schedule, kick off times, TV channel and online live streams",
+        "link": "https://www.101greatgoals.com/football/cristiano-ronaldo-al-nassr-fixtures-2026-27-saudi-pro-league-match-schedule",
+        "rejections": 2,
+        "reason": "This is a routine fixture and broadcast schedule guide, which falls under explicitly excluded content types."
       }
     }
   },
