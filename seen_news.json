@@ -11979,46 +11979,46 @@
         "last_reason": "Fantasy football tips and guides are explicitly excluded from publication."
       },
       "url:https://frenchfootballweekly.com/2026/12/21/serie-a-milan-and-como-part-in-a-draw": {
-        "count": 1,
+        "count": 2,
         "title": "Serie A: Milan and Como part in a draw",
         "link": "https://frenchfootballweekly.com/2026/12/21/serie-a-milan-and-como-part-in-a-draw",
-        "last_score": 68,
-        "last_reason": "Routine match result reporting for a league draw."
+        "last_score": 48,
+        "last_reason": "Routine match result reporting a 1-1 draw between Milan and Como, which is covered under separate match-result coverage."
       },
       "title:serie a milan and como part in a draw": {
-        "count": 1,
+        "count": 2,
         "title": "Serie A: Milan and Como part in a draw",
         "link": "https://frenchfootballweekly.com/2026/12/21/serie-a-milan-and-como-part-in-a-draw",
-        "last_score": 68,
-        "last_reason": "Routine match result reporting for a league draw."
+        "last_score": 48,
+        "last_reason": "Routine match result reporting a 1-1 draw between Milan and Como, which is covered under separate match-result coverage."
       },
       "url:https://www.cbssports.com/soccer/news/how-to-watch-inter-vs-lazio-supercoppa-italiana-prediction-odds-kickoff-time-lineups": {
-        "count": 1,
+        "count": 2,
         "title": "How to watch Inter vs. Lazio: Supercoppa Italiana prediction, odds, kickoff time, lineups",
         "link": "https://www.cbssports.com/soccer/news/how-to-watch-inter-vs-lazio-supercoppa-italiana-prediction-odds-kickoff-time-lineups",
-        "last_score": 18,
-        "last_reason": "Match previews, predictions, lineups, and watch guides are explicitly excluded from publication."
+        "last_score": 23,
+        "last_reason": "Routine match preview containing kickoff time, odds, predictions, and lineups which are explicitly excluded from publication."
       },
       "title:how to watch inter vs lazio supercoppa italiana prediction odds kickoff time lineups": {
-        "count": 1,
+        "count": 2,
         "title": "How to watch Inter vs. Lazio: Supercoppa Italiana prediction, odds, kickoff time, lineups",
         "link": "https://www.cbssports.com/soccer/news/how-to-watch-inter-vs-lazio-supercoppa-italiana-prediction-odds-kickoff-time-lineups",
-        "last_score": 18,
-        "last_reason": "Match previews, predictions, lineups, and watch guides are explicitly excluded from publication."
+        "last_score": 23,
+        "last_reason": "Routine match preview containing kickoff time, odds, predictions, and lineups which are explicitly excluded from publication."
       },
       "url:https://bulinews.com/dortmund-show-desire-for-psv-dest-salzburg-look-hijack-regula-interest": {
-        "count": 1,
+        "count": 2,
         "title": "Dortmund show desire for PSV's Dest as Salzburg look to hijack Regula interest",
         "link": "https://bulinews.com/dortmund-show-desire-for-psv-dest-salzburg-look-hijack-regula-interest",
-        "last_score": 33,
-        "last_reason": "The summary contains routine transfer speculation and vague interest without concrete negotiations or bids."
+        "last_score": 43,
+        "last_reason": "Routine transfer speculation regarding vague interest and potential moves without any confirmed bids or decisive negotiations."
       },
       "title:dortmund show desire for psvs dest as salzburg look to hijack regula interest": {
-        "count": 1,
+        "count": 2,
         "title": "Dortmund show desire for PSV's Dest as Salzburg look to hijack Regula interest",
         "link": "https://bulinews.com/dortmund-show-desire-for-psv-dest-salzburg-look-hijack-regula-interest",
-        "last_score": 33,
-        "last_reason": "The summary contains routine transfer speculation and vague interest without concrete negotiations or bids."
+        "last_score": 43,
+        "last_reason": "Routine transfer speculation regarding vague interest and potential moves without any confirmed bids or decisive negotiations."
       }
     },
     "blacklist": {
@@ -14109,6 +14109,42 @@
         "link": "https://thehardtackle.com/opinion/bruno-fernandes-and-more-tht-fpl-top-transfer-tips-gameweek-17",
         "rejections": 2,
         "reason": "Fantasy football tips and guides are explicitly excluded from publication."
+      },
+      "url:https://www.cbssports.com/soccer/news/how-to-watch-inter-vs-lazio-supercoppa-italiana-prediction-odds-kickoff-time-lineups": {
+        "title": "How to watch Inter vs. Lazio: Supercoppa Italiana prediction, odds, kickoff time, lineups",
+        "link": "https://www.cbssports.com/soccer/news/how-to-watch-inter-vs-lazio-supercoppa-italiana-prediction-odds-kickoff-time-lineups",
+        "rejections": 2,
+        "reason": "Routine match preview containing kickoff time, odds, predictions, and lineups which are explicitly excluded from publication."
+      },
+      "title:how to watch inter vs lazio supercoppa italiana prediction odds kickoff time lineups": {
+        "title": "How to watch Inter vs. Lazio: Supercoppa Italiana prediction, odds, kickoff time, lineups",
+        "link": "https://www.cbssports.com/soccer/news/how-to-watch-inter-vs-lazio-supercoppa-italiana-prediction-odds-kickoff-time-lineups",
+        "rejections": 2,
+        "reason": "Routine match preview containing kickoff time, odds, predictions, and lineups which are explicitly excluded from publication."
+      },
+      "url:https://bulinews.com/dortmund-show-desire-for-psv-dest-salzburg-look-hijack-regula-interest": {
+        "title": "Dortmund show desire for PSV's Dest as Salzburg look to hijack Regula interest",
+        "link": "https://bulinews.com/dortmund-show-desire-for-psv-dest-salzburg-look-hijack-regula-interest",
+        "rejections": 2,
+        "reason": "Routine transfer speculation regarding vague interest and potential moves without any confirmed bids or decisive negotiations."
+      },
+      "title:dortmund show desire for psvs dest as salzburg look to hijack regula interest": {
+        "title": "Dortmund show desire for PSV's Dest as Salzburg look to hijack Regula interest",
+        "link": "https://bulinews.com/dortmund-show-desire-for-psv-dest-salzburg-look-hijack-regula-interest",
+        "rejections": 2,
+        "reason": "Routine transfer speculation regarding vague interest and potential moves without any confirmed bids or decisive negotiations."
+      },
+      "url:https://frenchfootballweekly.com/2026/12/21/serie-a-milan-and-como-part-in-a-draw": {
+        "title": "Serie A: Milan and Como part in a draw",
+        "link": "https://frenchfootballweekly.com/2026/12/21/serie-a-milan-and-como-part-in-a-draw",
+        "rejections": 2,
+        "reason": "Routine match result reporting a 1-1 draw between Milan and Como, which is covered under separate match-result coverage."
+      },
+      "title:serie a milan and como part in a draw": {
+        "title": "Serie A: Milan and Como part in a draw",
+        "link": "https://frenchfootballweekly.com/2026/12/21/serie-a-milan-and-como-part-in-a-draw",
+        "rejections": 2,
+        "reason": "Routine match result reporting a 1-1 draw between Milan and Como, which is covered under separate match-result coverage."
       }
     }
   },
@@ -14447,5 +14483,12 @@
     "source": "French Football Weekly",
     "published": "2026-12-21T18:20:21+00:00",
     "sent_at": "2026-12-21T18:26:32.491509+00:00"
+  },
+  "https://football-italia.net/milan-abandon-tomori-sale-plans-june-2027": {
+    "title": "Milan abandon Tomori sale plans, but contract expires in June 2027",
+    "normalized_title": "milan abandon tomori sale plans but contract expires in june 2027",
+    "source": "Football Italia",
+    "published": "2026-12-21T18:30:32+00:00",
+    "sent_at": "2026-12-21T18:31:36.142115+00:00"
   }
 }
