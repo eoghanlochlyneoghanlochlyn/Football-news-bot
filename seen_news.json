@@ -1,11 +1,4 @@
 {
-  "https://frenchfootballweekly.com/2026/12/14/premier-league-liverpool-stalls-again-against-leeds-newcastle-and-brentford-ensure": {
-    "title": "Premier League: Liverpool stalls again against Leeds, Newcastle and Brentford ensure",
-    "normalized_title": "premier league liverpool stalls again against leeds newcastle and brentford ensure",
-    "source": "French Football Weekly",
-    "published": "2026-12-14T20:20:21+00:00",
-    "sent_at": "2026-12-14T20:21:01.586600+00:00"
-  },
   "https://football-italia.net/sarri-can-finally-feel-atalanta-are-my-team": {
     "title": "Sarri ‘can finally feel Atalanta are my team’ after 3-0 victory",
     "normalized_title": "sarri can finally feel atalanta are my team after 3-0 victory",
@@ -12154,18 +12147,18 @@
         "last_reason": "Routine transfer speculation regarding a potential upcoming bid does not constitute a confirmed negotiation or signed contract."
       },
       "url:https://frenchfootballweekly.com/2026/12/21/pl-hull-city-knocks-down-tottenham-and-climbs-to-6th-place": {
-        "count": 1,
+        "count": 2,
         "title": "PL: Hull City knocks down Tottenham and climbs to 6th place",
         "link": "https://frenchfootballweekly.com/2026/12/21/pl-hull-city-knocks-down-tottenham-and-climbs-to-6th-place",
         "last_score": 65,
-        "last_reason": "Routine match result reporting without significant broader consequences or milestones."
+        "last_reason": "Routine match result reporting without extraordinary significance for top-tier clubs."
       },
       "title:pl hull city knocks down tottenham and climbs to 6th place": {
-        "count": 1,
+        "count": 2,
         "title": "PL: Hull City knocks down Tottenham and climbs to 6th place",
         "link": "https://frenchfootballweekly.com/2026/12/21/pl-hull-city-knocks-down-tottenham-and-climbs-to-6th-place",
         "last_score": 65,
-        "last_reason": "Routine match result reporting without significant broader consequences or milestones."
+        "last_reason": "Routine match result reporting without extraordinary significance for top-tier clubs."
       }
     },
     "blacklist": {
@@ -14556,6 +14549,18 @@
         "link": "https://www.footballfancast.com/newcastle-preparing-january-transfer-bid-anis-hadj-moussa",
         "rejections": 2,
         "reason": "Routine transfer speculation regarding a potential upcoming bid does not constitute a confirmed negotiation or signed contract."
+      },
+      "url:https://frenchfootballweekly.com/2026/12/21/pl-hull-city-knocks-down-tottenham-and-climbs-to-6th-place": {
+        "title": "PL: Hull City knocks down Tottenham and climbs to 6th place",
+        "link": "https://frenchfootballweekly.com/2026/12/21/pl-hull-city-knocks-down-tottenham-and-climbs-to-6th-place",
+        "rejections": 2,
+        "reason": "Routine match result reporting without extraordinary significance for top-tier clubs."
+      },
+      "title:pl hull city knocks down tottenham and climbs to 6th place": {
+        "title": "PL: Hull City knocks down Tottenham and climbs to 6th place",
+        "link": "https://frenchfootballweekly.com/2026/12/21/pl-hull-city-knocks-down-tottenham-and-climbs-to-6th-place",
+        "rejections": 2,
+        "reason": "Routine match result reporting without extraordinary significance for top-tier clubs."
       }
     }
   },
@@ -14929,5 +14934,12 @@
     "source": "AS - Real Madrid",
     "published": "2026-12-21T19:16:45+00:00",
     "sent_at": "2026-12-21T19:22:04.543912+00:00"
+  },
+  "https://football-italia.net/report-kovacic-offered-to-milan-free-agent": {
+    "title": "Report Kovacic offered to Milan, but only interested in Manchester City veteran as free agent",
+    "normalized_title": "report kovacic offered to milan but only interested in manchester city veteran as free agent",
+    "source": "Football Italia",
+    "published": "2026-12-21T20:23:49+00:00",
+    "sent_at": "2026-12-21T20:25:59.503895+00:00"
   }
 }
