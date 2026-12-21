@@ -1,18 +1,4 @@
 {
-  "https://football-italia.net/serie-a-atalanta-3-0-genoa-krstovic-cant-stop": {
-    "title": "Serie A | Atalanta 3-0 Genoa: Krstovic can’t stop and Dea leapfrog Napoli",
-    "normalized_title": "serie a | atalanta 3-0 genoa krstovic cant stop and dea leapfrog napoli",
-    "source": "Football Italia",
-    "published": "2026-12-14T19:22:54+00:00",
-    "sent_at": "2026-12-14T19:25:59.123322+00:00"
-  },
-  "https://www.football365.com/news/gerrard-arne-slot-keep-mouth-shut-ex-liverpool-boss-moaned-reds-sacking": {
-    "title": "Gerrard tells Arne Slot to keep his mouth shut after ex-Liverpool boss moans about Reds sacking",
-    "normalized_title": "gerrard tells arne slot to keep his mouth shut after ex-liverpool boss moans about reds sacking",
-    "source": "Football365",
-    "published": "2026-12-14T19:30:06+00:00",
-    "sent_at": "2026-12-14T19:31:02.272419+00:00"
-  },
   "https://www.caughtoffside.com/2026/12/14/chelsea-send-transfer-chief-to-portugal-again-amid-growing-interest-in-22-year-old-talent": {
     "title": "Chelsea send transfer chief to Portugal again amid growing interest in 22-year-old talent",
     "normalized_title": "chelsea send transfer chief to portugal again amid growing interest in 22-year-old talent",
@@ -12063,18 +12049,32 @@
         "last_reason": "Speculative transfer commentary regarding a player's stance without a formal club bid or confirmed agreement."
       },
       "url:https://as.com/futbol/un-barca-lanzado-f202612-n": {
-        "count": 1,
+        "count": 2,
         "title": "Un Barça lanzado",
         "link": "https://as.com/futbol/un-barca-lanzado-f202612-n",
         "last_score": 53,
-        "last_reason": "General league standings overview and managerial praise constitute routine journalistic commentary rather than distinct breaking news."
+        "last_reason": "Generic opinion and league standings overview without significant new club decisions or official news."
       },
       "title:un barça lanzado": {
-        "count": 1,
+        "count": 2,
         "title": "Un Barça lanzado",
         "link": "https://as.com/futbol/un-barca-lanzado-f202612-n",
         "last_score": 53,
-        "last_reason": "General league standings overview and managerial praise constitute routine journalistic commentary rather than distinct breaking news."
+        "last_reason": "Generic opinion and league standings overview without significant new club decisions or official news."
+      },
+      "url:https://www.101greatgoals.com/football/cristiano-ronaldo-al-nassr-fixtures-2026-27-saudi-pro-league-match-schedule": {
+        "count": 1,
+        "title": "Cristiano Ronaldo: Al Nassr full Saudi Pro League fixtures 2026/27, confirmed match schedule, kick off times, TV channel and online live streams",
+        "link": "https://www.101greatgoals.com/football/cristiano-ronaldo-al-nassr-fixtures-2026-27-saudi-pro-league-match-schedule",
+        "last_score": 28,
+        "last_reason": "Routine match schedule and fixture list guide which does not meet publication thresholds."
+      },
+      "title:cristiano ronaldo al nassr full saudi pro league fixtures 2026/27 confirmed match schedule kick off times tv channel and online live streams": {
+        "count": 1,
+        "title": "Cristiano Ronaldo: Al Nassr full Saudi Pro League fixtures 2026/27, confirmed match schedule, kick off times, TV channel and online live streams",
+        "link": "https://www.101greatgoals.com/football/cristiano-ronaldo-al-nassr-fixtures-2026-27-saudi-pro-league-match-schedule",
+        "last_score": 28,
+        "last_reason": "Routine match schedule and fixture list guide which does not meet publication thresholds."
       }
     },
     "blacklist": {
@@ -14333,6 +14333,18 @@
         "link": "https://www.football365.com/news/ollie-watkins-manchester-united-al-hilal-january-2027-transfer-decision-reached",
         "rejections": 2,
         "reason": "Speculative transfer commentary regarding a player's stance without a formal club bid or confirmed agreement."
+      },
+      "url:https://as.com/futbol/un-barca-lanzado-f202612-n": {
+        "title": "Un Barça lanzado",
+        "link": "https://as.com/futbol/un-barca-lanzado-f202612-n",
+        "rejections": 2,
+        "reason": "Generic opinion and league standings overview without significant new club decisions or official news."
+      },
+      "title:un barça lanzado": {
+        "title": "Un Barça lanzado",
+        "link": "https://as.com/futbol/un-barca-lanzado-f202612-n",
+        "rejections": 2,
+        "reason": "Generic opinion and league standings overview without significant new club decisions or official news."
       }
     }
   },
