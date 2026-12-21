@@ -10677,18 +10677,46 @@
         "last_reason": "Generic opinion and post-match pundit commentary without any decisive club action, injury news, or official development."
       },
       "url:https://www.caughtoffside.com/2026/12/21/report-chelsea-return-to-familiar-target-centre-back-experience": {
-        "count": 1,
+        "count": 2,
         "title": "Report: Chelsea return to familiar target in search for centre-back experience",
         "link": "https://www.caughtoffside.com/2026/12/21/report-chelsea-return-to-familiar-target-centre-back-experience",
-        "last_score": 68,
-        "last_reason": "Routine transfer speculation regarding monitoring a player with no confirmed bid, agreement, or decisive negotiation."
+        "last_score": 53,
+        "last_reason": "This is routine transfer speculation and monitoring without any confirmed bid or decisive negotiation."
       },
       "title:report chelsea return to familiar target in search for centre-back experience": {
-        "count": 1,
+        "count": 2,
         "title": "Report: Chelsea return to familiar target in search for centre-back experience",
         "link": "https://www.caughtoffside.com/2026/12/21/report-chelsea-return-to-familiar-target-centre-back-experience",
-        "last_score": 68,
-        "last_reason": "Routine transfer speculation regarding monitoring a player with no confirmed bid, agreement, or decisive negotiation."
+        "last_score": 53,
+        "last_reason": "This is routine transfer speculation and monitoring without any confirmed bid or decisive negotiation."
+      },
+      "url:https://www.football-espana.net/2026/12/21/mbappe-double-and-bellingham-goal-give-real-madrid-a-3-0-win-at-deportivo": {
+        "count": 1,
+        "title": "Mbappé scores twice and Courtois makes seven saves as Real Madrid win 3-0 at Deportivo",
+        "link": "https://www.football-espana.net/2026/12/21/mbappe-double-and-bellingham-goal-give-real-madrid-a-3-0-win-at-deportivo",
+        "last_score": 48,
+        "last_reason": "This is a routine match report of a league game, which is excluded by the editorial guidelines."
+      },
+      "title:mbappé scores twice and courtois makes seven saves as real madrid win 3-0 at deportivo": {
+        "count": 1,
+        "title": "Mbappé scores twice and Courtois makes seven saves as Real Madrid win 3-0 at Deportivo",
+        "link": "https://www.football-espana.net/2026/12/21/mbappe-double-and-bellingham-goal-give-real-madrid-a-3-0-win-at-deportivo",
+        "last_score": 48,
+        "last_reason": "This is a routine match report of a league game, which is excluded by the editorial guidelines."
+      },
+      "url:https://www.football365.com/news/man-utd-neville-three-signings-january-arsenal-sleepwalk": {
+        "count": 1,
+        "title": "Neville chooses three signings Man Utd ‘need’ in January after Arsenal loss: ‘They sleepwalk in matches’",
+        "link": "https://www.football365.com/news/man-utd-neville-three-signings-january-arsenal-sleepwalk",
+        "last_score": 28,
+        "last_reason": "This is generic pundit opinion and transfer recommendations, which are explicitly excluded."
+      },
+      "title:neville chooses three signings man utd need in january after arsenal loss they sleepwalk in matches": {
+        "count": 1,
+        "title": "Neville chooses three signings Man Utd ‘need’ in January after Arsenal loss: ‘They sleepwalk in matches’",
+        "link": "https://www.football365.com/news/man-utd-neville-three-signings-january-arsenal-sleepwalk",
+        "last_score": 28,
+        "last_reason": "This is generic pundit opinion and transfer recommendations, which are explicitly excluded."
       }
     },
     "blacklist": {
@@ -10919,6 +10947,18 @@
         "link": "https://www.caughtoffside.com/2026/12/21/sky-pundit-pinpoints-man-united-improvement-at-arsenal",
         "rejections": 2,
         "reason": "Generic opinion and post-match pundit commentary without any decisive club action, injury news, or official development."
+      },
+      "url:https://www.caughtoffside.com/2026/12/21/report-chelsea-return-to-familiar-target-centre-back-experience": {
+        "title": "Report: Chelsea return to familiar target in search for centre-back experience",
+        "link": "https://www.caughtoffside.com/2026/12/21/report-chelsea-return-to-familiar-target-centre-back-experience",
+        "rejections": 2,
+        "reason": "This is routine transfer speculation and monitoring without any confirmed bid or decisive negotiation."
+      },
+      "title:report chelsea return to familiar target in search for centre-back experience": {
+        "title": "Report: Chelsea return to familiar target in search for centre-back experience",
+        "link": "https://www.caughtoffside.com/2026/12/21/report-chelsea-return-to-familiar-target-centre-back-experience",
+        "rejections": 2,
+        "reason": "This is routine transfer speculation and monitoring without any confirmed bid or decisive negotiation."
       }
     }
   },
