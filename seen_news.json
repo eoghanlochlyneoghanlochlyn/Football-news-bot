@@ -12280,18 +12280,18 @@
         "last_reason": "Routine group stage tournament elimination for a reserve team, lacking significant news impact."
       },
       "url:https://www.football365.com/news/opinion-aston-villa-beat-feeble-chelsea-ego-driven-gary-neville-terrible-john-brooks": {
-        "count": 1,
+        "count": 2,
         "title": "Gary Neville’s ego exposed as Aston Villa triumph over feeble Chelsea and John Brooks",
         "link": "https://www.football365.com/news/opinion-aston-villa-beat-feeble-chelsea-ego-driven-gary-neville-terrible-john-brooks",
-        "last_score": 38,
-        "last_reason": "Opinion-based punditry and commentary rather than objective news reporting of match events."
+        "last_score": 33,
+        "last_reason": "Generic opinion and commentary piece rather than a factual news report about the match."
       },
       "title:gary nevilles ego exposed as aston villa triumph over feeble chelsea and john brooks": {
-        "count": 1,
+        "count": 2,
         "title": "Gary Neville’s ego exposed as Aston Villa triumph over feeble Chelsea and John Brooks",
         "link": "https://www.football365.com/news/opinion-aston-villa-beat-feeble-chelsea-ego-driven-gary-neville-terrible-john-brooks",
-        "last_score": 38,
-        "last_reason": "Opinion-based punditry and commentary rather than objective news reporting of match events."
+        "last_score": 33,
+        "last_reason": "Generic opinion and commentary piece rather than a factual news report about the match."
       }
     },
     "blacklist": {
@@ -14910,6 +14910,18 @@
         "link": "https://bulinews.com/premier-league-international-cup-holders-borussia-dortmund-eliminated-group-stage",
         "rejections": 2,
         "reason": "Routine group stage tournament elimination for a reserve team, lacking significant news impact."
+      },
+      "url:https://www.football365.com/news/opinion-aston-villa-beat-feeble-chelsea-ego-driven-gary-neville-terrible-john-brooks": {
+        "title": "Gary Neville’s ego exposed as Aston Villa triumph over feeble Chelsea and John Brooks",
+        "link": "https://www.football365.com/news/opinion-aston-villa-beat-feeble-chelsea-ego-driven-gary-neville-terrible-john-brooks",
+        "rejections": 2,
+        "reason": "Generic opinion and commentary piece rather than a factual news report about the match."
+      },
+      "title:gary nevilles ego exposed as aston villa triumph over feeble chelsea and john brooks": {
+        "title": "Gary Neville’s ego exposed as Aston Villa triumph over feeble Chelsea and John Brooks",
+        "link": "https://www.football365.com/news/opinion-aston-villa-beat-feeble-chelsea-ego-driven-gary-neville-terrible-john-brooks",
+        "rejections": 2,
+        "reason": "Generic opinion and commentary piece rather than a factual news report about the match."
       }
     }
   },
