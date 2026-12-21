@@ -1,11 +1,4 @@
 {
-  "https://football-italia.net/inters-diouf-suffers-muscle-problem": {
-    "title": "Inter’s Diouf suffers muscle problem in Torino draw",
-    "normalized_title": "inters diouf suffers muscle problem in torino draw",
-    "source": "Football Italia",
-    "published": "2026-12-14T11:30:00+00:00",
-    "sent_at": "2026-12-14T11:31:02.628122+00:00"
-  },
   "https://www.fourfourtwo.com/quiz/five-man-wall": {
     "title": "Five Man Wall: Can you match legendary players from the same squad?",
     "normalized_title": "five man wall can you match legendary players from the same squad",
@@ -11020,11 +11013,11 @@
         "last_reason": "Vague transfer rumor about an alleged agreement lacking official confirmation or solid details."
       },
       "url:https://as.com/futbol/primera/apelacion-retira-la-multa-al-barca-por-julian-alvarez-f202612-n": {
-        "count": 1,
-        "title": "Apelación retira la multa al Barça por Julián Alvarez",
+        "count": 2,
+        "title": "Apelación retira la multa al Barça por Julián Álvarez",
         "link": "https://as.com/futbol/primera/apelacion-retira-la-multa-al-barca-por-julian-alvarez-f202612-n",
-        "last_score": 58,
-        "last_reason": "Minor disciplinary fine cancellation regarding a player inquiry does not meet the major governance or legal development threshold."
+        "last_score": 63,
+        "last_reason": "Involves a minor disciplinary fine dismissal of 602 euros regarding administrative complaints, which lacks major sporting or competitive significance."
       },
       "title:apelación retira la multa al barça por julián alvarez": {
         "count": 1,
@@ -11032,6 +11025,13 @@
         "link": "https://as.com/futbol/primera/apelacion-retira-la-multa-al-barca-por-julian-alvarez-f202612-n",
         "last_score": 58,
         "last_reason": "Minor disciplinary fine cancellation regarding a player inquiry does not meet the major governance or legal development threshold."
+      },
+      "title:apelación retira la multa al barça por julián álvarez": {
+        "count": 2,
+        "title": "Apelación retira la multa al Barça por Julián Álvarez",
+        "link": "https://as.com/futbol/primera/apelacion-retira-la-multa-al-barca-por-julian-alvarez-f202612-n",
+        "last_score": 63,
+        "last_reason": "Involves a minor disciplinary fine dismissal of 602 euros regarding administrative complaints, which lacks major sporting or competitive significance."
       }
     },
     "blacklist": {
@@ -11862,6 +11862,18 @@
         "link": "https://frenchfootballweekly.com/2026/12/21/real-madrid-endrick-has-agreed-with-ac-milan",
         "rejections": 2,
         "reason": "Vague transfer rumor about an alleged agreement lacking official confirmation or solid details."
+      },
+      "url:https://as.com/futbol/primera/apelacion-retira-la-multa-al-barca-por-julian-alvarez-f202612-n": {
+        "title": "Apelación retira la multa al Barça por Julián Álvarez",
+        "link": "https://as.com/futbol/primera/apelacion-retira-la-multa-al-barca-por-julian-alvarez-f202612-n",
+        "rejections": 2,
+        "reason": "Involves a minor disciplinary fine dismissal of 602 euros regarding administrative complaints, which lacks major sporting or competitive significance."
+      },
+      "title:apelación retira la multa al barça por julián álvarez": {
+        "title": "Apelación retira la multa al Barça por Julián Álvarez",
+        "link": "https://as.com/futbol/primera/apelacion-retira-la-multa-al-barca-por-julian-alvarez-f202612-n",
+        "rejections": 2,
+        "reason": "Involves a minor disciplinary fine dismissal of 602 euros regarding administrative complaints, which lacks major sporting or competitive significance."
       }
     }
   },
