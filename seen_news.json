@@ -1,18 +1,4 @@
 {
-  "https://www.football365.com/news/man-city-ffp-lord-pannish-bullish-three-word-appeal-message-man-utd-relegation-fears": {
-    "title": "Man City FFP: Lord Pannick delivers bullish three-word appeal message as PL told to fear relegation",
-    "normalized_title": "man city ffp lord pannick delivers bullish three-word appeal message as pl told to fear relegation",
-    "source": "Football365",
-    "published": "2026-12-14T16:46:16+00:00",
-    "sent_at": "2026-12-14T16:51:07.344081+00:00"
-  },
-  "https://bulinews.com/dortmund-see-off-augsburg-hoffe-add-bayern-misery-elvs-win-clash-newcomers-five-things-learned-bundesliga-matchday-13": {
-    "title": "Dortmund see off Augsburg, Hoffe add to Bayern's misery, Elvs win clash of newcomers – Five things we learned from Bundesliga matchday 13",
-    "normalized_title": "dortmund see off augsburg hoffe add to bayerns misery elvs win clash of newcomers – five things we learned from bundesliga matchday 13",
-    "source": "Bulinews",
-    "published": "2026-12-14T16:53:00+00:00",
-    "sent_at": "2026-12-14T16:56:02.357542+00:00"
-  },
   "https://bulinews.com/dortmund-and-arsenal-vying-for-milan-prodigy-yanis-messaoudi": {
     "title": "Dortmund and Arsenal vying for AC Milan prodigy Yanis Messaoudi",
     "normalized_title": "dortmund and arsenal vying for ac milan prodigy yanis messaoudi",
@@ -11585,6 +11571,34 @@
         "link": "https://bulinews.com/3-liga-viktoria-koln-top-the-pile-heading-into-2027-fortuna-duesseldorf-end-difficult-year-derby-win-front-49-044-fans",
         "last_score": 40,
         "last_reason": "Routine lower-division league status update heading into the winter break, lacking major international news value."
+      },
+      "url:https://thehardtackle.com/transfer-news/2026/12/21/villarreal-set-to-demand-e60-65-million-to-sell-renato-veiga": {
+        "count": 1,
+        "title": "Villarreal set to demand €60-65 million to sell Renato Veiga",
+        "link": "https://thehardtackle.com/transfer-news/2026/12/21/villarreal-set-to-demand-e60-65-million-to-sell-renato-veiga",
+        "last_score": 70,
+        "last_reason": "Speculation regarding Villarreal's asking price for Renato Veiga amid Manchester United's interest lacks a confirmed bid or decisive agreement."
+      },
+      "title:villarreal set to demand €60-65 million to sell renato veiga": {
+        "count": 1,
+        "title": "Villarreal set to demand €60-65 million to sell Renato Veiga",
+        "link": "https://thehardtackle.com/transfer-news/2026/12/21/villarreal-set-to-demand-e60-65-million-to-sell-renato-veiga",
+        "last_score": 70,
+        "last_reason": "Speculation regarding Villarreal's asking price for Renato Veiga amid Manchester United's interest lacks a confirmed bid or decisive agreement."
+      },
+      "url:https://www.caughtoffside.com/2026/12/21/romeo-lavia-liverpool-fans-comments-moises-caicedo-chelsea": {
+        "count": 1,
+        "title": "Romeo Lavia takes swipe at Liverpool fans with bold claim involving Moises Caicedo",
+        "link": "https://www.caughtoffside.com/2026/12/21/romeo-lavia-liverpool-fans-comments-moises-caicedo-chelsea",
+        "last_score": 48,
+        "last_reason": "Routine interview comments and player opinions do not meet the threshold for significant news."
+      },
+      "title:romeo lavia takes swipe at liverpool fans with bold claim involving moises caicedo": {
+        "count": 1,
+        "title": "Romeo Lavia takes swipe at Liverpool fans with bold claim involving Moises Caicedo",
+        "link": "https://www.caughtoffside.com/2026/12/21/romeo-lavia-liverpool-fans-comments-moises-caicedo-chelsea",
+        "last_score": 48,
+        "last_reason": "Routine interview comments and player opinions do not meet the threshold for significant news."
       }
     },
     "blacklist": {
@@ -13515,5 +13529,12 @@
     "source": "Football Italia",
     "published": "2026-12-21T16:16:39+00:00",
     "sent_at": "2026-12-21T16:21:22.105364+00:00"
+  },
+  "https://thehardtackle.com/transfer-news/2026/12/21/trabzonspor-set-to-sign-richarlison-as-deal-agreed": {
+    "title": "Trabzonspor set to sign Richarlison as deal agreed",
+    "normalized_title": "trabzonspor set to sign richarlison as deal agreed",
+    "source": "The Hard Tackle",
+    "published": "2026-12-21T16:30:46+00:00",
+    "sent_at": "2026-12-21T16:56:16.328027+00:00"
   }
 }
