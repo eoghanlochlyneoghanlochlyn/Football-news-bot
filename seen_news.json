@@ -11335,18 +11335,46 @@
         "last_reason": "The claim regarding Richarlison moving to Trabzonspor and snubbing Manchester United lacks official confirmation or a high-credibility source report in the provided text."
       },
       "url:https://as.com/futbol/primera/el-desolador-dato-del-depor-ante-los-tres-grandes-11-puntos-de-los-ultimos-141-f202612-n": {
-        "count": 1,
+        "count": 2,
         "title": "El desolador dato del Depor ante los tres grandes: 11 puntos de los últimos 141",
         "link": "https://as.com/futbol/primera/el-desolador-dato-del-depor-ante-los-tres-grandes-11-puntos-de-los-ultimos-141-f202612-n",
-        "last_score": 35,
-        "last_reason": "The article discusses historical statistics and past match results rather than a major current news event."
+        "last_score": 55,
+        "last_reason": "Statistical historical data and match recaps do not meet the major news threshold."
       },
       "title:el desolador dato del depor ante los tres grandes 11 puntos de los últimos 141": {
-        "count": 1,
+        "count": 2,
         "title": "El desolador dato del Depor ante los tres grandes: 11 puntos de los últimos 141",
         "link": "https://as.com/futbol/primera/el-desolador-dato-del-depor-ante-los-tres-grandes-11-puntos-de-los-ultimos-141-f202612-n",
-        "last_score": 35,
-        "last_reason": "The article discusses historical statistics and past match results rather than a major current news event."
+        "last_score": 55,
+        "last_reason": "Statistical historical data and match recaps do not meet the major news threshold."
+      },
+      "url:https://bulinews.com/they-talking-bayern-barcelona-atletico-milan-tresoldi-opens-transfer-speculation": {
+        "count": 1,
+        "title": "\"They're talking about Bayern, Barcelona, Atletico, Milan...\" – Tresoldi opens up on growing transfer speculation",
+        "link": "https://bulinews.com/they-talking-bayern-barcelona-atletico-milan-tresoldi-opens-transfer-speculation",
+        "last_score": 48,
+        "last_reason": "Routine transfer speculation and player comments on rumors without concrete bids or agreements."
+      },
+      "title:theyre talking about bayern barcelona atletico milan – tresoldi opens up on growing transfer speculation": {
+        "count": 1,
+        "title": "\"They're talking about Bayern, Barcelona, Atletico, Milan...\" – Tresoldi opens up on growing transfer speculation",
+        "link": "https://bulinews.com/they-talking-bayern-barcelona-atletico-milan-tresoldi-opens-transfer-speculation",
+        "last_score": 48,
+        "last_reason": "Routine transfer speculation and player comments on rumors without concrete bids or agreements."
+      },
+      "url:https://bulinews.com/five-things-learned-2-bundesliga-matchday-16": {
+        "count": 1,
+        "title": "Five things we learned from 2. Bundesliga matchday 16",
+        "link": "https://bulinews.com/five-things-learned-2-bundesliga-matchday-16",
+        "last_score": 30,
+        "last_reason": "Generic review of matchday fixtures and general learnings, not significant news."
+      },
+      "title:five things we learned from 2 bundesliga matchday 16": {
+        "count": 1,
+        "title": "Five things we learned from 2. Bundesliga matchday 16",
+        "link": "https://bulinews.com/five-things-learned-2-bundesliga-matchday-16",
+        "last_score": 30,
+        "last_reason": "Generic review of matchday fixtures and general learnings, not significant news."
       }
     },
     "blacklist": {
@@ -12585,6 +12613,18 @@
         "link": "https://www.101greatgoals.com/news/transfers/richarlison-to-snub-manchester-united-after-giving-green-light-to-trabzonspor-switch",
         "rejections": 2,
         "reason": "The claim regarding Richarlison moving to Trabzonspor and snubbing Manchester United lacks official confirmation or a high-credibility source report in the provided text."
+      },
+      "url:https://as.com/futbol/primera/el-desolador-dato-del-depor-ante-los-tres-grandes-11-puntos-de-los-ultimos-141-f202612-n": {
+        "title": "El desolador dato del Depor ante los tres grandes: 11 puntos de los últimos 141",
+        "link": "https://as.com/futbol/primera/el-desolador-dato-del-depor-ante-los-tres-grandes-11-puntos-de-los-ultimos-141-f202612-n",
+        "rejections": 2,
+        "reason": "Statistical historical data and match recaps do not meet the major news threshold."
+      },
+      "title:el desolador dato del depor ante los tres grandes 11 puntos de los últimos 141": {
+        "title": "El desolador dato del Depor ante los tres grandes: 11 puntos de los últimos 141",
+        "link": "https://as.com/futbol/primera/el-desolador-dato-del-depor-ante-los-tres-grandes-11-puntos-de-los-ultimos-141-f202612-n",
+        "rejections": 2,
+        "reason": "Statistical historical data and match recaps do not meet the major news threshold."
       }
     }
   },
