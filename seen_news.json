@@ -12266,18 +12266,32 @@
         "last_reason": "Generic opinion and tactical commentary without a major club decision or official news event."
       },
       "url:https://bulinews.com/premier-league-international-cup-holders-borussia-dortmund-eliminated-group-stage": {
-        "count": 1,
+        "count": 2,
         "title": "Premier League International Cup: Holders Borussia Dortmund II eliminated from group stage",
         "link": "https://bulinews.com/premier-league-international-cup-holders-borussia-dortmund-eliminated-group-stage",
-        "last_score": 48,
-        "last_reason": "Routine tournament group stage elimination for a reserve team does not meet the high-importance threshold."
+        "last_score": 68,
+        "last_reason": "Routine group stage tournament elimination for a reserve team, lacking significant news impact."
       },
       "title:premier league international cup holders borussia dortmund ii eliminated from group stage": {
-        "count": 1,
+        "count": 2,
         "title": "Premier League International Cup: Holders Borussia Dortmund II eliminated from group stage",
         "link": "https://bulinews.com/premier-league-international-cup-holders-borussia-dortmund-eliminated-group-stage",
-        "last_score": 48,
-        "last_reason": "Routine tournament group stage elimination for a reserve team does not meet the high-importance threshold."
+        "last_score": 68,
+        "last_reason": "Routine group stage tournament elimination for a reserve team, lacking significant news impact."
+      },
+      "url:https://www.football365.com/news/opinion-aston-villa-beat-feeble-chelsea-ego-driven-gary-neville-terrible-john-brooks": {
+        "count": 1,
+        "title": "Gary Neville’s ego exposed as Aston Villa triumph over feeble Chelsea and John Brooks",
+        "link": "https://www.football365.com/news/opinion-aston-villa-beat-feeble-chelsea-ego-driven-gary-neville-terrible-john-brooks",
+        "last_score": 38,
+        "last_reason": "Opinion-based punditry and commentary rather than objective news reporting of match events."
+      },
+      "title:gary nevilles ego exposed as aston villa triumph over feeble chelsea and john brooks": {
+        "count": 1,
+        "title": "Gary Neville’s ego exposed as Aston Villa triumph over feeble Chelsea and John Brooks",
+        "link": "https://www.football365.com/news/opinion-aston-villa-beat-feeble-chelsea-ego-driven-gary-neville-terrible-john-brooks",
+        "last_score": 38,
+        "last_reason": "Opinion-based punditry and commentary rather than objective news reporting of match events."
       }
     },
     "blacklist": {
@@ -14884,6 +14898,18 @@
         "link": "https://as.com/opinion/mou-endrick-y-el-plan-contra-incendios-f202612-n",
         "rejections": 2,
         "reason": "Generic opinion and tactical commentary without a major club decision or official news event."
+      },
+      "url:https://bulinews.com/premier-league-international-cup-holders-borussia-dortmund-eliminated-group-stage": {
+        "title": "Premier League International Cup: Holders Borussia Dortmund II eliminated from group stage",
+        "link": "https://bulinews.com/premier-league-international-cup-holders-borussia-dortmund-eliminated-group-stage",
+        "rejections": 2,
+        "reason": "Routine group stage tournament elimination for a reserve team, lacking significant news impact."
+      },
+      "title:premier league international cup holders borussia dortmund ii eliminated from group stage": {
+        "title": "Premier League International Cup: Holders Borussia Dortmund II eliminated from group stage",
+        "link": "https://bulinews.com/premier-league-international-cup-holders-borussia-dortmund-eliminated-group-stage",
+        "rejections": 2,
+        "reason": "Routine group stage tournament elimination for a reserve team, lacking significant news impact."
       }
     }
   },
