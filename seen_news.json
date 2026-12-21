@@ -10929,46 +10929,46 @@
         "last_reason": "This is a general talk show discussion and review, containing no hard news."
       },
       "url:https://www.fourfourtwo.com/competition/football-tv-shows-films-and-documentaries-the-complete-list-of-what-to-watch-where": {
-        "count": 1,
+        "count": 2,
         "title": "Football TV shows, films and documentaries: The complete list of what to watch where",
         "link": "https://www.fourfourtwo.com/competition/football-tv-shows-films-and-documentaries-the-complete-list-of-what-to-watch-where",
         "last_score": 10,
-        "last_reason": "This is an evergreen watchlist and promotional guide for TV shows and films."
+        "last_reason": "This is an evergreen guide/watch list for football TV shows and films, which does not constitute a news event."
       },
       "title:football tv shows films and documentaries the complete list of what to watch where": {
-        "count": 1,
+        "count": 2,
         "title": "Football TV shows, films and documentaries: The complete list of what to watch where",
         "link": "https://www.fourfourtwo.com/competition/football-tv-shows-films-and-documentaries-the-complete-list-of-what-to-watch-where",
         "last_score": 10,
-        "last_reason": "This is an evergreen watchlist and promotional guide for TV shows and films."
+        "last_reason": "This is an evergreen guide/watch list for football TV shows and films, which does not constitute a news event."
       },
       "url:https://www.football365.com/news/premier-league-worst-xi-matchday-16-man-utd-arsenal-hull-covntry-brentford-fulham-everton": {
-        "count": 1,
+        "count": 2,
         "title": "Arsenal defender joined by anonymous £50m Man Utd star in Prem weekend’s worst XI",
         "link": "https://www.football365.com/news/premier-league-worst-xi-matchday-16-man-utd-arsenal-hull-covntry-brentford-fulham-everton",
-        "last_score": 28,
-        "last_reason": "This is a subjective team-of-the-week opinion piece rather than hard news."
+        "last_score": 23,
+        "last_reason": "This is a subjective team-of-the-week performance ranking, which is editorial opinion rather than news."
       },
       "title:arsenal defender joined by anonymous £50m man utd star in prem weekends worst xi": {
-        "count": 1,
+        "count": 2,
         "title": "Arsenal defender joined by anonymous £50m Man Utd star in Prem weekend’s worst XI",
         "link": "https://www.football365.com/news/premier-league-worst-xi-matchday-16-man-utd-arsenal-hull-covntry-brentford-fulham-everton",
-        "last_score": 28,
-        "last_reason": "This is a subjective team-of-the-week opinion piece rather than hard news."
+        "last_score": 23,
+        "last_reason": "This is a subjective team-of-the-week performance ranking, which is editorial opinion rather than news."
       },
       "url:https://www.football365.com/news/man-utd-transfer-ian-wright-mateteta-premier-league-survival": {
-        "count": 1,
+        "count": 2,
         "title": "Ian Wright pinpoints Man Utd transfer that can secure Premier League survival",
         "link": "https://www.football365.com/news/man-utd-transfer-ian-wright-mateteta-premier-league-survival",
-        "last_score": 53,
-        "last_reason": "This is a pundit opinion and routine transfer speculation about a hypothetical signing."
+        "last_score": 38,
+        "last_reason": "This is routine pundit speculation and opinion regarding a potential transfer, not a confirmed deal or bid."
       },
       "title:ian wright pinpoints man utd transfer that can secure premier league survival": {
-        "count": 1,
+        "count": 2,
         "title": "Ian Wright pinpoints Man Utd transfer that can secure Premier League survival",
         "link": "https://www.football365.com/news/man-utd-transfer-ian-wright-mateteta-premier-league-survival",
-        "last_score": 53,
-        "last_reason": "This is a pundit opinion and routine transfer speculation about a hypothetical signing."
+        "last_score": 38,
+        "last_reason": "This is routine pundit speculation and opinion regarding a potential transfer, not a confirmed deal or bid."
       }
     },
     "blacklist": {
@@ -11595,6 +11595,42 @@
         "link": "https://as.com/futbol/videos/en-directo-el-bar-llega-el-paron-de-navidad-con-el-barca-imparable-y-con-vinicius-suplente-en-el-madrid-f202612-v",
         "rejections": 2,
         "reason": "This is a general talk show discussion and review, containing no hard news."
+      },
+      "url:https://www.fourfourtwo.com/competition/football-tv-shows-films-and-documentaries-the-complete-list-of-what-to-watch-where": {
+        "title": "Football TV shows, films and documentaries: The complete list of what to watch where",
+        "link": "https://www.fourfourtwo.com/competition/football-tv-shows-films-and-documentaries-the-complete-list-of-what-to-watch-where",
+        "rejections": 2,
+        "reason": "This is an evergreen guide/watch list for football TV shows and films, which does not constitute a news event."
+      },
+      "title:football tv shows films and documentaries the complete list of what to watch where": {
+        "title": "Football TV shows, films and documentaries: The complete list of what to watch where",
+        "link": "https://www.fourfourtwo.com/competition/football-tv-shows-films-and-documentaries-the-complete-list-of-what-to-watch-where",
+        "rejections": 2,
+        "reason": "This is an evergreen guide/watch list for football TV shows and films, which does not constitute a news event."
+      },
+      "url:https://www.football365.com/news/premier-league-worst-xi-matchday-16-man-utd-arsenal-hull-covntry-brentford-fulham-everton": {
+        "title": "Arsenal defender joined by anonymous £50m Man Utd star in Prem weekend’s worst XI",
+        "link": "https://www.football365.com/news/premier-league-worst-xi-matchday-16-man-utd-arsenal-hull-covntry-brentford-fulham-everton",
+        "rejections": 2,
+        "reason": "This is a subjective team-of-the-week performance ranking, which is editorial opinion rather than news."
+      },
+      "title:arsenal defender joined by anonymous £50m man utd star in prem weekends worst xi": {
+        "title": "Arsenal defender joined by anonymous £50m Man Utd star in Prem weekend’s worst XI",
+        "link": "https://www.football365.com/news/premier-league-worst-xi-matchday-16-man-utd-arsenal-hull-covntry-brentford-fulham-everton",
+        "rejections": 2,
+        "reason": "This is a subjective team-of-the-week performance ranking, which is editorial opinion rather than news."
+      },
+      "url:https://www.football365.com/news/man-utd-transfer-ian-wright-mateteta-premier-league-survival": {
+        "title": "Ian Wright pinpoints Man Utd transfer that can secure Premier League survival",
+        "link": "https://www.football365.com/news/man-utd-transfer-ian-wright-mateteta-premier-league-survival",
+        "rejections": 2,
+        "reason": "This is routine pundit speculation and opinion regarding a potential transfer, not a confirmed deal or bid."
+      },
+      "title:ian wright pinpoints man utd transfer that can secure premier league survival": {
+        "title": "Ian Wright pinpoints Man Utd transfer that can secure Premier League survival",
+        "link": "https://www.football365.com/news/man-utd-transfer-ian-wright-mateteta-premier-league-survival",
+        "rejections": 2,
+        "reason": "This is routine pundit speculation and opinion regarding a potential transfer, not a confirmed deal or bid."
       }
     }
   },
