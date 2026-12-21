@@ -105,13 +105,66 @@ class EditorialValidationTests(unittest.TestCase):
                 "reason": "Routine training update.",
             },
         ]
-        with patch.object(editorial, "_classify_batch", return_value=decisions):
+        with patch.object(editorial, "load_seen", return_value={}), \
+             patch.object(editorial, "save_seen", return_value=True), \
+             patch.object(editorial, "_classify_batch", return_value=decisions):
             selected = editorial.select_important_news(news)
 
         self.assertEqual(
             [item["title"] for item in selected],
             ["Major club confirms new manager"],
         )
+
+
+    def test_second_rejection_blacklists_story_and_skips_gemini(self):
+        state = {}
+        news = {
+            "title": "Routine Manchester United training update",
+            "link": "https://example.test/man-utd-training",
+        }
+        rejected = [{
+            "id": 0,
+            "score": 50,
+            "category": "other_important",
+            "approved": False,
+            "reason": "Routine update without material news.",
+        }]
+        with patch.object(editorial, "load_seen", side_effect=lambda: state), \
+             patch.object(editorial, "save_seen", side_effect=lambda value: state.update(value) or True), \
+             patch.object(editorial, "_classify_batch", return_value=rejected) as classify:
+            self.assertEqual(editorial.select_important_news([news]), [])
+            self.assertIn("_editorial_state", state)
+            self.assertEqual(editorial.select_important_news([news]), [])
+
+        self.assertEqual(classify.call_count, 1)
+        blacklist = state["_editorial_state"]["blacklist"]
+        self.assertIn("url:https://example.test/man-utd-training", blacklist)
+        self.assertIn("title:routine manchester united training update", blacklist)
+
+    def test_priority_club_bonus_can_rescue_borderline_story(self):
+        news = {
+            "title": "Real Madrid receive important injury boost",
+            "link": "https://example.test/real-madrid-injury",
+        }
+        decision = [{
+            "id": 0,
+            "score": 66,
+            "category": "injury_suspension",
+            "approved": False,
+            "reason": "A relevant but borderline injury update.",
+        }]
+        with patch.object(editorial, "load_seen", return_value={}), \
+             patch.object(editorial, "_classify_batch", return_value=decision):
+            selected = editorial.select_important_news([news])
+
+        self.assertEqual(len(selected), 1)
+        self.assertEqual(selected[0]["editorial_score"], 74)
+        self.assertEqual(selected[0]["editorial_club_bonus"], 8)
+        self.assertIn("Real Madrid", selected[0]["editorial_priority_clubs"])
+
+    def test_priority_club_does_not_match_unrelated_substring(self):
+        news = {"title": "Interview with a football coach"}
+        self.assertEqual(editorial._priority_club_matches(news), [])
 
     def test_missing_summary_is_not_invented(self):
         prepared = editorial._prepare_batch(
