@@ -12,6 +12,9 @@ from typing import Any
 
 import requests
 
+from seen import load_seen, save_seen
+from utils import normalize_url, normalize_title
+
 from translator import (
     GEMINI_API_KEYS,
     GEMINI_API_URL,
@@ -25,6 +28,25 @@ BATCH_SIZE = 30
 MIN_PUBLISH_SCORE = 72
 MAX_SUMMARY_LENGTH = 1800
 MAX_TITLE_LENGTH = 350
+EDITORIAL_STATE_KEY = "_editorial_state"
+REJECTION_BLACKLIST_THRESHOLD = 2
+PRIORITY_CLUB_BONUS = 8
+
+PRIORITY_CLUB_ALIASES = {
+    "Real Madrid": ("real madrid", "real madrid cf"),
+    "Barcelona": ("fc barcelona", "barcelona", "barça", "barca"),
+    "Manchester United": ("manchester united", "man united", "man utd", "man u"),
+    "Manchester City": ("manchester city", "man city"),
+    "Chelsea": ("chelsea fc", "chelsea"),
+    "Arsenal": ("arsenal fc", "arsenal"),
+    "Liverpool": ("liverpool fc", "liverpool"),
+    "Bayern Munich": ("bayern munich", "fc bayern", "bayern"),
+    "Borussia Dortmund": ("borussia dortmund", "dortmund", "bvb"),
+    "Paris Saint-Germain": ("paris saint-germain", "paris saint germain", "psg"),
+    "Juventus": ("juventus", "juve"),
+    "AC Milan": ("ac milan", "a.c. milan", "milan"),
+    "Inter Milan": ("inter milan", "internazionale", "inter"),
+}
 
 EDITORIAL_PROMPT = """You are the senior editor of a high-quality Persian football news channel.
 Your job is to select ONLY stories that are genuinely important OR unusually distinctive.
@@ -227,49 +249,133 @@ def _classify_batch(batch: list[dict]) -> list[dict]:
     raise RuntimeError("Editorial classification failed: " + " | ".join(errors))
 
 
-def select_important_news(news_list: list[dict]) -> list[dict]:
-    """Return editorially approved news and log every rejected RSS item.
+def _editorial_state(seen: dict) -> dict:
+    state = seen.get(EDITORIAL_STATE_KEY, {})
+    if not isinstance(state, dict):
+        state = {}
+    state.setdefault("rejections", {})
+    state.setdefault("blacklist", {})
+    return state
 
-    A failed or malformed batch is rejected rather than silently publishing
-    unreviewed stories. The caller can then log the failure and publish none
-    of the unclassified batch.
-    """
+
+def _news_identity(news: dict) -> str:
+    link = normalize_url(news.get("link", ""))
+    if link:
+        return "url:" + link
+    title = normalize_title(news.get("title", ""))
+    return "title:" + title if title else ""
+
+
+def _is_blacklisted(news: dict, blacklist: dict) -> bool:
+    identity = _news_identity(news)
+    if identity and identity in blacklist:
+        return True
+    title_identity = "title:" + normalize_title(news.get("title", ""))
+    return bool(title_identity != "title:" and title_identity in blacklist)
+
+
+def _priority_club_matches(news: dict) -> list[str]:
+    text = normalize_title(" ".join(
+        _plain_text(news.get(key))
+        for key in ("title", "summary", "description", "content", "text")
+    ))
+    matches = []
+    for club, aliases in PRIORITY_CLUB_ALIASES.items():
+        for alias in aliases:
+            alias_normalized = normalize_title(alias)
+            if re.search(r"(?<![a-z0-9])" + re.escape(alias_normalized) + r"(?![a-z0-9])", text):
+                matches.append(club)
+                break
+    return matches
+
+
+def _record_rejection(news: dict, decision: dict, state: dict) -> bool:
+    identity = _news_identity(news)
+    if not identity:
+        return False
+    rejections = state["rejections"]
+    previous = rejections.get(identity, {})
+    count = int(previous.get("count", 0)) + 1
+    rejections[identity] = {
+        "count": count,
+        "title": _plain_text(news.get("title"))[:MAX_TITLE_LENGTH],
+        "link": normalize_url(news.get("link", "")),
+        "last_score": decision["score"],
+        "last_reason": decision["reason"],
+    }
+    if count >= REJECTION_BLACKLIST_THRESHOLD:
+        state["blacklist"][identity] = {
+            "title": _plain_text(news.get("title"))[:MAX_TITLE_LENGTH],
+            "link": normalize_url(news.get("link", "")),
+            "rejections": count,
+            "reason": decision["reason"],
+        }
+        print("🚫 Editorial blacklist: "
+              f"title={_plain_text(news.get('title'))} | rejections={count}")
+        return True
+    return False
+
+
+def select_important_news(news_list: list[dict]) -> list[dict]:
+    """Select high-value stories and persist repeated editorial rejections."""
     if not isinstance(news_list, list) or not news_list:
         return []
 
-    selected_ids = set()
-    decisions_by_id = {}
-
-    for start in range(0, len(news_list), BATCH_SIZE):
-        batch = news_list[start:start + BATCH_SIZE]
-        decisions = _classify_batch(batch)
-        for decision in decisions:
-            original_index = start + decision["id"]
-            if 0 <= original_index < len(news_list):
-                decisions_by_id[original_index] = decision
-                if decision["approved"]:
-                    selected_ids.add(original_index)
-                else:
-                    title = _plain_text(news_list[original_index].get("title")) or "(بدون عنوان)"
-                    print(
-                        "🧠 Editorial rejected: "
-                        f"title={title} | score={decision['score']} | "
-                        f"category={decision['category']} | reason={decision['reason']}"
-                    )
+    seen = load_seen()
+    state = _editorial_state(seen)
+    blacklist = state["blacklist"]
+    eligible_news = []
+    skipped_blacklist = 0
+    for news in news_list:
+        if isinstance(news, dict) and _is_blacklisted(news, blacklist):
+            skipped_blacklist += 1
+            print(f"⏭ Editorial blacklist skip: {_plain_text(news.get('title'))}")
+            continue
+        eligible_news.append(news)
+    if skipped_blacklist:
+        print(f"🚫 {skipped_blacklist} blacklisted stories skipped before Gemini.")
+    if not eligible_news:
+        return []
 
     selected = []
-    for index, news in enumerate(news_list):
-        if index not in selected_ids:
-            continue
-        decision = decisions_by_id[index]
-        approved = dict(news)
-        approved["editorial_score"] = decision["score"]
-        approved["editorial_category"] = decision["category"]
-        approved["editorial_reason"] = decision["reason"]
-        selected.append(approved)
+    for start in range(0, len(eligible_news), BATCH_SIZE):
+        batch = eligible_news[start:start + BATCH_SIZE]
+        decisions = _classify_batch(batch)
+        state_changed = False
+        for decision in decisions:
+            item_id = decision["id"]
+            if item_id < 0 or item_id >= len(batch):
+                continue
+            news = batch[item_id]
+            if not isinstance(news, dict):
+                continue
+            clubs = _priority_club_matches(news)
+            bonus = PRIORITY_CLUB_BONUS if clubs else 0
+            final_score = min(100, decision["score"] + bonus)
+            if bonus:
+                print("⭐ Priority club boost: "
+                      f"title={_plain_text(news.get('title'))} | clubs={', '.join(clubs)} | "
+                      f"+{bonus} | score={decision['score']}->{final_score}")
+            if final_score >= MIN_PUBLISH_SCORE:
+                approved_news = dict(news)
+                approved_news["editorial_score"] = final_score
+                approved_news["editorial_base_score"] = decision["score"]
+                approved_news["editorial_club_bonus"] = bonus
+                approved_news["editorial_priority_clubs"] = clubs
+                approved_news["editorial_category"] = decision["category"]
+                approved_news["editorial_reason"] = decision["reason"]
+                selected.append(approved_news)
+            else:
+                print("🧠 Editorial rejected: "
+                      f"title={_plain_text(news.get('title'))} | score={final_score} | "
+                      f"category={decision['category']} | reason={decision['reason']}")
+                _record_rejection(news, {**decision, "score": final_score}, state)
+                state_changed = True
+        if state_changed:
+            seen[EDITORIAL_STATE_KEY] = state
+            if not save_seen(seen):
+                raise RuntimeError("Could not persist editorial rejection history.")
 
-    print(
-        f"🧠 Editorial selection: {len(selected)} of "
-        f"{len(news_list)} stories approved (minimum score {MIN_PUBLISH_SCORE})."
-    )
+    print(f"🧠 Editorial selection: {len(selected)} of {len(eligible_news)} stories approved "
+          f"(minimum score {MIN_PUBLISH_SCORE}; priority club bonus +{PRIORITY_CLUB_BONUS}).")
     return selected
