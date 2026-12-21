@@ -1,18 +1,4 @@
 {
-  "https://www.football365.com/news/premier-league-sack-race-next-manager-leave": {
-    "title": "Premier League sack race: New favourite hits the front as relegation fears grow",
-    "normalized_title": "premier league sack race new favourite hits the front as relegation fears grow",
-    "source": "Football365",
-    "published": "2026-12-14T09:58:15+00:00",
-    "sent_at": "2026-12-14T10:20:53.989885+00:00"
-  },
-  "https://football-italia.net/former-referee-chief-rocchi-disallow-soule": {
-    "title": "Former referee chief Rocchi: ‘Right to disallow Soulé goal’ in Lazio 2-1 Roma",
-    "normalized_title": "former referee chief rocchi right to disallow soulé goal in lazio 2-1 roma",
-    "source": "Football Italia",
-    "published": "2026-12-14T10:20:00+00:00",
-    "sent_at": "2026-12-14T10:21:02.764817+00:00"
-  },
   "https://www.fourfourtwo.com/person/player/football-still-has-a-head-injury-problem-after-latest-manchester-united-incident-bring-in-independent-specialists-now": {
     "title": "Football still has a head injury problem after latest Manchester United incident - bring in independent specialists now",
     "normalized_title": "football still has a head injury problem after latest manchester united incident - bring in independent specialists now",
@@ -10941,6 +10927,34 @@
         "link": "https://www.football365.com/news/man-utd-transfer-ian-wright-mateteta-premier-league-survival",
         "last_score": 38,
         "last_reason": "This is routine pundit speculation and opinion regarding a potential transfer, not a confirmed deal or bid."
+      },
+      "url:https://www.caughtoffside.com/2026/12/21/man-united-star-on-bayerns-radar-ahead-january-window": {
+        "count": 1,
+        "title": "Not Bruno Fernandes: Man United star on Bayern’s radar ahead of January window",
+        "link": "https://www.caughtoffside.com/2026/12/21/man-united-star-on-bayerns-radar-ahead-january-window",
+        "last_score": 53,
+        "last_reason": "Routine transfer speculation regarding a player being on a club's radar with no offer or concrete negotiations reported."
+      },
+      "title:not bruno fernandes man united star on bayerns radar ahead of january window": {
+        "count": 1,
+        "title": "Not Bruno Fernandes: Man United star on Bayern’s radar ahead of January window",
+        "link": "https://www.caughtoffside.com/2026/12/21/man-united-star-on-bayerns-radar-ahead-january-window",
+        "last_score": 53,
+        "last_reason": "Routine transfer speculation regarding a player being on a club's radar with no offer or concrete negotiations reported."
+      },
+      "url:https://frenchfootballweekly.com/2026/12/21/bundesliga-bayern-munich-concludes-2026-by-dominating-werder-bremen": {
+        "count": 1,
+        "title": "Bundesliga: Bayern Munich concludes 2026 by dominating Werder Bremen",
+        "link": "https://frenchfootballweekly.com/2026/12/21/bundesliga-bayern-munich-concludes-2026-by-dominating-werder-bremen",
+        "last_score": 38,
+        "last_reason": "Routine match report summarizing the conclusion of a fixture, lacking distinctive news value."
+      },
+      "title:bundesliga bayern munich concludes 2026 by dominating werder bremen": {
+        "count": 1,
+        "title": "Bundesliga: Bayern Munich concludes 2026 by dominating Werder Bremen",
+        "link": "https://frenchfootballweekly.com/2026/12/21/bundesliga-bayern-munich-concludes-2026-by-dominating-werder-bremen",
+        "last_score": 38,
+        "last_reason": "Routine match report summarizing the conclusion of a fixture, lacking distinctive news value."
       }
     },
     "blacklist": {
