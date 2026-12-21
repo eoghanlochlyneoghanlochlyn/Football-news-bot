@@ -1,18 +1,4 @@
 {
-  "https://www.101greatgoals.com/football/la-liga/barcelona-boss-flick-hoping-to-avoid-cup-shock-that-saw-lionel-messi-ronaldinho-humbled": {
-    "title": "Barcelona boss Flick hoping to avoid repeat of Copa shock that saw Messi and Ronaldinho humbled",
-    "normalized_title": "barcelona boss flick hoping to avoid repeat of copa shock that saw messi and ronaldinho humbled",
-    "source": "101 Great Goals",
-    "published": "2026-12-14T13:09:53+00:00",
-    "sent_at": "2026-12-14T13:11:28.399126+00:00"
-  },
-  "https://www.footballfancast.com/leeds-high-alert-sign-kandet-diawara-january-transfer-nottingham-forest": {
-    "title": "Leeds on high alert to sign new forward with Nottingham Forest also keen",
-    "normalized_title": "leeds on high alert to sign new forward with nottingham forest also keen",
-    "source": "FootballFanCast",
-    "published": "2026-12-14T13:10:12+00:00",
-    "sent_at": "2026-12-14T13:11:53.162467+00:00"
-  },
   "https://www.cbssports.com/soccer/news/usmnt-youth-movement-cavan-sullivan-julian-hall-2026-jamaica": {
     "title": "USMNT's future is in good hands with its youth movement, regardless of who becomes head coach",
     "normalized_title": "usmnts future is in good hands with its youth movement regardless of who becomes head coach",
@@ -11228,6 +11214,20 @@
         "link": "https://www.fourfourtwo.com/person/player/i-honestly-dont-know-if-id-ever-have-recovered-if-newcastle-went-down-john-carver-on-living-the-job-24-7-his-mike-williamson-apology-and-the-banter-he-still-gives-alan-shearer",
         "last_score": 20,
         "last_reason": "Retrospective interview and personal reflections about a past managerial spell rather than current news."
+      },
+      "url:https://bulinews.com/borussia-dortmund-star-recalls-four-goal-display-that-helped-put-him-manchester-city-radar": {
+        "count": 1,
+        "title": "Borussia Dortmund star recalls four-goal display that helped put him on Manchester City's radar",
+        "link": "https://bulinews.com/borussia-dortmund-star-recalls-four-goal-display-that-helped-put-him-manchester-city-radar",
+        "last_score": 48,
+        "last_reason": "A player reminiscing about a childhood match and past events does not meet the threshold for important current football news."
+      },
+      "title:borussia dortmund star recalls four-goal display that helped put him on manchester citys radar": {
+        "count": 1,
+        "title": "Borussia Dortmund star recalls four-goal display that helped put him on Manchester City's radar",
+        "link": "https://bulinews.com/borussia-dortmund-star-recalls-four-goal-display-that-helped-put-him-manchester-city-radar",
+        "last_score": 48,
+        "last_reason": "A player reminiscing about a childhood match and past events does not meet the threshold for important current football news."
       }
     },
     "blacklist": {
