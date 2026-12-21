@@ -10915,46 +10915,46 @@
         "last_reason": "Routine post-match manager praise and tactical comments following a match."
       },
       "url:https://bulinews.com/gladbach-make-decision-blessin-future-after-schalke-defeat": {
-        "count": 1,
+        "count": 2,
         "title": "Gladbach make decision on Blessin's future after Schalke defeat",
         "link": "https://bulinews.com/gladbach-make-decision-blessin-future-after-schalke-defeat",
-        "last_score": 68,
-        "last_reason": "Borussia Mönchengladbach have no plans to change their manager, which is a non-event regarding a departure."
+        "last_score": 60,
+        "last_reason": "A routine management decision confirming that the club has no immediate plans to dismiss its manager following a defeat."
       },
       "title:gladbach make decision on blessins future after schalke defeat": {
-        "count": 1,
+        "count": 2,
         "title": "Gladbach make decision on Blessin's future after Schalke defeat",
         "link": "https://bulinews.com/gladbach-make-decision-blessin-future-after-schalke-defeat",
-        "last_score": 68,
-        "last_reason": "Borussia Mönchengladbach have no plans to change their manager, which is a non-event regarding a departure."
+        "last_score": 60,
+        "last_reason": "A routine management decision confirming that the club has no immediate plans to dismiss its manager following a defeat."
       },
       "url:https://football-italia.net/todays-papers-fury-de-laurentiis-gila-milan": {
-        "count": 1,
+        "count": 2,
         "title": "Today’s Papers – De Laurentiis’ fury, Milan ready to sign Gila’s replacement",
         "link": "https://football-italia.net/todays-papers-fury-de-laurentiis-gila-milan",
-        "last_score": 48,
-        "last_reason": "Routine press review roundup compiling various Italian sports newspapers with scattered headlines and no single confirmed major development."
+        "last_score": 53,
+        "last_reason": "A routine press review summary compiling multiple speculative and general newspaper headlines without specific official developments."
       },
       "title:todays papers – de laurentiis fury milan ready to sign gilas replacement": {
-        "count": 1,
+        "count": 2,
         "title": "Today’s Papers – De Laurentiis’ fury, Milan ready to sign Gila’s replacement",
         "link": "https://football-italia.net/todays-papers-fury-de-laurentiis-gila-milan",
-        "last_score": 48,
-        "last_reason": "Routine press review roundup compiling various Italian sports newspapers with scattered headlines and no single confirmed major development."
+        "last_score": 53,
+        "last_reason": "A routine press review summary compiling multiple speculative and general newspaper headlines without specific official developments."
       },
       "url:https://www.footballfancast.com/manchester-united-considering-move-for-premier-league-veteran-centre-back": {
-        "count": 1,
+        "count": 2,
         "title": "Sources: Manchester United considering move for Premier League stalwart centre-back",
         "link": "https://www.footballfancast.com/manchester-united-considering-move-for-premier-league-veteran-centre-back",
-        "last_score": 63,
-        "last_reason": "Vague transfer speculation and interest regarding a potential move for Nathan Collins without a confirmed bid or decisive negotiation."
+        "last_score": 58,
+        "last_reason": "Speculative transfer interest and reported player keenness without confirmed bids or decisive negotiations."
       },
       "title:sources manchester united considering move for premier league stalwart centre-back": {
-        "count": 1,
+        "count": 2,
         "title": "Sources: Manchester United considering move for Premier League stalwart centre-back",
         "link": "https://www.footballfancast.com/manchester-united-considering-move-for-premier-league-veteran-centre-back",
-        "last_score": 63,
-        "last_reason": "Vague transfer speculation and interest regarding a potential move for Nathan Collins without a confirmed bid or decisive negotiation."
+        "last_score": 58,
+        "last_reason": "Speculative transfer interest and reported player keenness without confirmed bids or decisive negotiations."
       }
     },
     "blacklist": {
@@ -11377,6 +11377,42 @@
         "link": "https://www.caughtoffside.com/2026/12/21/arteta-reserved-special-praise-for-arsenal-star-man-united-win",
         "rejections": 2,
         "reason": "Routine post-match manager praise and tactical comments following a match."
+      },
+      "url:https://bulinews.com/gladbach-make-decision-blessin-future-after-schalke-defeat": {
+        "title": "Gladbach make decision on Blessin's future after Schalke defeat",
+        "link": "https://bulinews.com/gladbach-make-decision-blessin-future-after-schalke-defeat",
+        "rejections": 2,
+        "reason": "A routine management decision confirming that the club has no immediate plans to dismiss its manager following a defeat."
+      },
+      "title:gladbach make decision on blessins future after schalke defeat": {
+        "title": "Gladbach make decision on Blessin's future after Schalke defeat",
+        "link": "https://bulinews.com/gladbach-make-decision-blessin-future-after-schalke-defeat",
+        "rejections": 2,
+        "reason": "A routine management decision confirming that the club has no immediate plans to dismiss its manager following a defeat."
+      },
+      "url:https://football-italia.net/todays-papers-fury-de-laurentiis-gila-milan": {
+        "title": "Today’s Papers – De Laurentiis’ fury, Milan ready to sign Gila’s replacement",
+        "link": "https://football-italia.net/todays-papers-fury-de-laurentiis-gila-milan",
+        "rejections": 2,
+        "reason": "A routine press review summary compiling multiple speculative and general newspaper headlines without specific official developments."
+      },
+      "title:todays papers – de laurentiis fury milan ready to sign gilas replacement": {
+        "title": "Today’s Papers – De Laurentiis’ fury, Milan ready to sign Gila’s replacement",
+        "link": "https://football-italia.net/todays-papers-fury-de-laurentiis-gila-milan",
+        "rejections": 2,
+        "reason": "A routine press review summary compiling multiple speculative and general newspaper headlines without specific official developments."
+      },
+      "url:https://www.footballfancast.com/manchester-united-considering-move-for-premier-league-veteran-centre-back": {
+        "title": "Sources: Manchester United considering move for Premier League stalwart centre-back",
+        "link": "https://www.footballfancast.com/manchester-united-considering-move-for-premier-league-veteran-centre-back",
+        "rejections": 2,
+        "reason": "Speculative transfer interest and reported player keenness without confirmed bids or decisive negotiations."
+      },
+      "title:sources manchester united considering move for premier league stalwart centre-back": {
+        "title": "Sources: Manchester United considering move for Premier League stalwart centre-back",
+        "link": "https://www.footballfancast.com/manchester-united-considering-move-for-premier-league-veteran-centre-back",
+        "rejections": 2,
+        "reason": "Speculative transfer interest and reported player keenness without confirmed bids or decisive negotiations."
       }
     }
   },
@@ -11442,5 +11478,12 @@
     "source": "Football Italia",
     "published": "2026-12-21T08:39:15+00:00",
     "sent_at": "2026-12-21T08:41:16.310277+00:00"
+  },
+  "https://www.football365.com/news/liverpool-romano-working-on-camara-monaco-realistic-january-transfer": {
+    "title": "Romano reveals Liverpool are ‘working on’ £58m signing in ‘realistic’ January transfer",
+    "normalized_title": "romano reveals liverpool are working on £58m signing in realistic january transfer",
+    "source": "Football365",
+    "published": "2026-12-21T08:48:33+00:00",
+    "sent_at": "2026-12-21T08:51:14.357057+00:00"
   }
 }
