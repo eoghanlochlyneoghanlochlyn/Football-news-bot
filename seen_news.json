@@ -1,11 +1,4 @@
 {
-  "https://frenchfootballweekly.com/2026/12/14/the-can-threatened-like-never-before": {
-    "title": "The CAN threatened like never before",
-    "normalized_title": "the can threatened like never before",
-    "source": "French Football Weekly",
-    "published": "2026-12-14T23:20:20+00:00",
-    "sent_at": "2026-12-14T23:20:56.635798+00:00"
-  },
   "https://bulinews.com/european-roundup-gross-havertz-end-winless-premier-league-runs-adeyemi-back-among-the-goals-laliga": {
     "title": "European Roundup: Groß & Havertz end winless Premier League runs, Adeyemi back among the goals in LaLiga",
     "normalized_title": "european roundup groß & havertz end winless premier league runs adeyemi back among the goals in laliga",
@@ -12285,6 +12278,34 @@
         "link": "https://www.bbc.co.uk/sport/football/videos/cmy00njgy3n5o",
         "last_score": 53,
         "last_reason": "Contains routine post-match manager quotes and reactions rather than major news."
+      },
+      "url:https://as.com/futbol/balde-misterio-por-navidad-f202612-n": {
+        "count": 1,
+        "title": "Balde: misterio por Navidad",
+        "link": "https://as.com/futbol/balde-misterio-por-navidad-f202612-n",
+        "last_score": 40,
+        "last_reason": "Routine transfer speculation and rumors about Alejandro Balde without any official bid, confirmed negotiation, or completed deal."
+      },
+      "title:balde misterio por navidad": {
+        "count": 1,
+        "title": "Balde: misterio por Navidad",
+        "link": "https://as.com/futbol/balde-misterio-por-navidad-f202612-n",
+        "last_score": 40,
+        "last_reason": "Routine transfer speculation and rumors about Alejandro Balde without any official bid, confirmed negotiation, or completed deal."
+      },
+      "url:https://frenchfootballweekly.com/2026/12/21/2030-world-cup-the-threat-to-morocco": {
+        "count": 1,
+        "title": "2030 World Cup, the threat to Morocco",
+        "link": "https://frenchfootballweekly.com/2026/12/21/2030-world-cup-the-threat-to-morocco",
+        "last_score": 45,
+        "last_reason": "Vague speculation and reporting regarding tensions over the 2030 World Cup organization without a concrete official governance decision."
+      },
+      "title:2030 world cup the threat to morocco": {
+        "count": 1,
+        "title": "2030 World Cup, the threat to Morocco",
+        "link": "https://frenchfootballweekly.com/2026/12/21/2030-world-cup-the-threat-to-morocco",
+        "last_score": 45,
+        "last_reason": "Vague speculation and reporting regarding tensions over the 2030 World Cup organization without a concrete official governance decision."
       }
     },
     "blacklist": {
@@ -15344,5 +15365,12 @@
     "source": "BBC Sport",
     "published": "2026-12-21T22:52:40+00:00",
     "sent_at": "2026-12-21T22:56:20.804567+00:00"
+  },
+  "https://www.bbc.co.uk/sport/football/videos/cmy00njgy3n5o": {
+    "title": "'We could have done better' - Alonso on Chelsea defeat to Villa",
+    "normalized_title": "we could have done better - alonso on chelsea defeat to villa",
+    "source": "BBC Sport",
+    "published": "2026-12-21T23:11:28+00:00",
+    "sent_at": "2026-12-21T23:21:15.515317+00:00"
   }
 }
