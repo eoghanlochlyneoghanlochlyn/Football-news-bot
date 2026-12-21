@@ -11650,32 +11650,60 @@
         "last_reason": "Routine match preview and expected lineups."
       },
       "url:https://football-italia.net/chivu-inter-need-courage-with-lazio-supercoppa": {
-        "count": 1,
+        "count": 2,
         "title": "Chivu: ‘Inter need courage with Lazio, but Supercoppa won’t affect rest of season’",
         "link": "https://football-italia.net/chivu-inter-need-courage-with-lazio-supercoppa",
-        "last_score": 38,
-        "last_reason": "Routine pre-match press conference quotes and manager statements."
+        "last_score": 53,
+        "last_reason": "Routine pre-match press conference quotes and manager comments ahead of the Supercoppa Italiana."
       },
       "title:chivu inter need courage with lazio but supercoppa wont affect rest of season": {
-        "count": 1,
+        "count": 2,
         "title": "Chivu: ‘Inter need courage with Lazio, but Supercoppa won’t affect rest of season’",
         "link": "https://football-italia.net/chivu-inter-need-courage-with-lazio-supercoppa",
-        "last_score": 38,
-        "last_reason": "Routine pre-match press conference quotes and manager statements."
+        "last_score": 53,
+        "last_reason": "Routine pre-match press conference quotes and manager comments ahead of the Supercoppa Italiana."
       },
       "url:https://www.footballfancast.com/arsenal-and-man-city-locked-in-givairo-read-transfer-race": {
-        "count": 1,
+        "count": 2,
         "title": "Arsenal and Man City locked in race to sign £42m playmaker with seven assists this season",
         "link": "https://www.footballfancast.com/arsenal-and-man-city-locked-in-givairo-read-transfer-race",
         "last_score": 48,
-        "last_reason": "Vague transfer speculation linking Arsenal and Manchester City with a Feyenoord player."
+        "last_reason": "Vague transfer speculation linking Arsenal and Manchester City with a player."
       },
       "title:arsenal and man city locked in race to sign £42m playmaker with seven assists this season": {
-        "count": 1,
+        "count": 2,
         "title": "Arsenal and Man City locked in race to sign £42m playmaker with seven assists this season",
         "link": "https://www.footballfancast.com/arsenal-and-man-city-locked-in-givairo-read-transfer-race",
         "last_score": 48,
-        "last_reason": "Vague transfer speculation linking Arsenal and Manchester City with a Feyenoord player."
+        "last_reason": "Vague transfer speculation linking Arsenal and Manchester City with a player."
+      },
+      "url:https://www.footballfancast.com/ipswich-should-forget-pereira-and-hire-carlos-corberan": {
+        "count": 1,
+        "title": "Forget Pereira: Ipswich could hire \"one of the best coaches in the world\"",
+        "link": "https://www.footballfancast.com/ipswich-should-forget-pereira-and-hire-carlos-corberan",
+        "last_score": 50,
+        "last_reason": "Speculative opinion piece discussing potential managerial options following a sacking without a confirmed appointment."
+      },
+      "title:forget pereira ipswich could hire one of the best coaches in the world": {
+        "count": 1,
+        "title": "Forget Pereira: Ipswich could hire \"one of the best coaches in the world\"",
+        "link": "https://www.footballfancast.com/ipswich-should-forget-pereira-and-hire-carlos-corberan",
+        "last_score": 50,
+        "last_reason": "Speculative opinion piece discussing potential managerial options following a sacking without a confirmed appointment."
+      },
+      "url:https://www.footballfancast.com/talks-held-leeds-can-sign-longstaff-upgrade-el-khannouss": {
+        "count": 1,
+        "title": "Talks held: Leeds can sign a big Longstaff upgrade for £33m",
+        "link": "https://www.footballfancast.com/talks-held-leeds-can-sign-longstaff-upgrade-el-khannouss",
+        "last_score": 35,
+        "last_reason": "Speculative transfer link and opinion piece regarding Leeds United."
+      },
+      "title:talks held leeds can sign a big longstaff upgrade for £33m": {
+        "count": 1,
+        "title": "Talks held: Leeds can sign a big Longstaff upgrade for £33m",
+        "link": "https://www.footballfancast.com/talks-held-leeds-can-sign-longstaff-upgrade-el-khannouss",
+        "last_score": 35,
+        "last_reason": "Speculative transfer link and opinion piece regarding Leeds United."
       }
     },
     "blacklist": {
@@ -13382,6 +13410,30 @@
         "link": "https://www.101greatgoals.com/football/serie-a/inter-v-lazio-preview-expected-line-ups-stream-where-to-watch-serie-a-leaders-take-on-champions",
         "rejections": 2,
         "reason": "Routine match preview and expected lineups."
+      },
+      "url:https://football-italia.net/chivu-inter-need-courage-with-lazio-supercoppa": {
+        "title": "Chivu: ‘Inter need courage with Lazio, but Supercoppa won’t affect rest of season’",
+        "link": "https://football-italia.net/chivu-inter-need-courage-with-lazio-supercoppa",
+        "rejections": 2,
+        "reason": "Routine pre-match press conference quotes and manager comments ahead of the Supercoppa Italiana."
+      },
+      "title:chivu inter need courage with lazio but supercoppa wont affect rest of season": {
+        "title": "Chivu: ‘Inter need courage with Lazio, but Supercoppa won’t affect rest of season’",
+        "link": "https://football-italia.net/chivu-inter-need-courage-with-lazio-supercoppa",
+        "rejections": 2,
+        "reason": "Routine pre-match press conference quotes and manager comments ahead of the Supercoppa Italiana."
+      },
+      "url:https://www.footballfancast.com/arsenal-and-man-city-locked-in-givairo-read-transfer-race": {
+        "title": "Arsenal and Man City locked in race to sign £42m playmaker with seven assists this season",
+        "link": "https://www.footballfancast.com/arsenal-and-man-city-locked-in-givairo-read-transfer-race",
+        "rejections": 2,
+        "reason": "Vague transfer speculation linking Arsenal and Manchester City with a player."
+      },
+      "title:arsenal and man city locked in race to sign £42m playmaker with seven assists this season": {
+        "title": "Arsenal and Man City locked in race to sign £42m playmaker with seven assists this season",
+        "link": "https://www.footballfancast.com/arsenal-and-man-city-locked-in-givairo-read-transfer-race",
+        "rejections": 2,
+        "reason": "Vague transfer speculation linking Arsenal and Manchester City with a player."
       }
     }
   },
