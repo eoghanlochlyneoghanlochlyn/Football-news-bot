@@ -1,11 +1,4 @@
 {
-  "https://football-italia.net/francisco-conceicao-very-happy-at-juventus-but": {
-    "title": "Francisco Conceicao ‘very happy at Juventus, but they need to decide’ warns agent",
-    "normalized_title": "francisco conceicao very happy at juventus but they need to decide warns agent",
-    "source": "Football Italia",
-    "published": "2026-12-14T21:08:44+00:00",
-    "sent_at": "2026-12-14T21:10:51.706745+00:00"
-  },
   "https://www.caughtoffside.com/2026/12/14/chelsea-lead-race-for-e60m-rated-psg-sensation-on-arsenal-and-tottenham-radar": {
     "title": "Chelsea lead race for €60m-rated PSG sensation on Arsenal and Tottenham radar",
     "normalized_title": "chelsea lead race for €60m-rated psg sensation on arsenal and tottenham radar",
@@ -12231,18 +12224,18 @@
         "last_reason": "Vague transfer interest and speculative reports following an alleged disagreement."
       },
       "url:https://bulinews.com/frauen-bundesliga-bayern-end-hinrunde-perfect-record-hsv-and-mainz-occupy-relegation-spots": {
-        "count": 1,
+        "count": 2,
         "title": "Frauen-Bundesliga: Bayern end Hinrunde with perfect record, HSV and Mainz occupy relegation spots",
         "link": "https://bulinews.com/frauen-bundesliga-bayern-end-hinrunde-perfect-record-hsv-and-mainz-occupy-relegation-spots",
-        "last_score": 58,
-        "last_reason": "Routine summary of league standings at the half-season mark without major distinctive news."
+        "last_score": 48,
+        "last_reason": "Routine round-up and summary of league standings at the half-way stage of the Frauen-Bundesliga."
       },
       "title:frauen-bundesliga bayern end hinrunde with perfect record hsv and mainz occupy relegation spots": {
-        "count": 1,
+        "count": 2,
         "title": "Frauen-Bundesliga: Bayern end Hinrunde with perfect record, HSV and Mainz occupy relegation spots",
         "link": "https://bulinews.com/frauen-bundesliga-bayern-end-hinrunde-perfect-record-hsv-and-mainz-occupy-relegation-spots",
-        "last_score": 58,
-        "last_reason": "Routine summary of league standings at the half-season mark without major distinctive news."
+        "last_score": 48,
+        "last_reason": "Routine round-up and summary of league standings at the half-way stage of the Frauen-Bundesliga."
       }
     },
     "blacklist": {
@@ -14741,6 +14734,18 @@
         "link": "https://www.caughtoffside.com/2026/12/21/arsenal-and-man-utd-handed-boost-in-pursuit-of-60m-brazilian-after-fallout-with-manager",
         "rejections": 2,
         "reason": "Vague transfer interest and speculative reports following an alleged disagreement."
+      },
+      "url:https://bulinews.com/frauen-bundesliga-bayern-end-hinrunde-perfect-record-hsv-and-mainz-occupy-relegation-spots": {
+        "title": "Frauen-Bundesliga: Bayern end Hinrunde with perfect record, HSV and Mainz occupy relegation spots",
+        "link": "https://bulinews.com/frauen-bundesliga-bayern-end-hinrunde-perfect-record-hsv-and-mainz-occupy-relegation-spots",
+        "rejections": 2,
+        "reason": "Routine round-up and summary of league standings at the half-way stage of the Frauen-Bundesliga."
+      },
+      "title:frauen-bundesliga bayern end hinrunde with perfect record hsv and mainz occupy relegation spots": {
+        "title": "Frauen-Bundesliga: Bayern end Hinrunde with perfect record, HSV and Mainz occupy relegation spots",
+        "link": "https://bulinews.com/frauen-bundesliga-bayern-end-hinrunde-perfect-record-hsv-and-mainz-occupy-relegation-spots",
+        "rejections": 2,
+        "reason": "Routine round-up and summary of league standings at the half-way stage of the Frauen-Bundesliga."
       }
     }
   },
