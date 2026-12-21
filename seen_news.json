@@ -11195,18 +11195,46 @@
         "last_reason": "Routine match preview and team news focusing on pre-match injury doubts and training updates."
       },
       "url:https://bulinews.com/matthaus-warns-bayern-against-january-move-for-havertz-backs-injured-squad-recover": {
-        "count": 1,
+        "count": 2,
         "title": "Matthäus warns Bayern against January move for Havertz as he backs injured stars to recover",
         "link": "https://bulinews.com/matthaus-warns-bayern-against-january-move-for-havertz-backs-injured-squad-recover",
-        "last_score": 43,
-        "last_reason": "Consists of pundit opinion and warning regarding a potential transfer."
+        "last_score": 53,
+        "last_reason": "Consists of a pundit's warning and opinion regarding a potential transfer, lacking confirmed official action."
       },
       "title:matthäus warns bayern against january move for havertz as he backs injured stars to recover": {
-        "count": 1,
+        "count": 2,
         "title": "Matthäus warns Bayern against January move for Havertz as he backs injured stars to recover",
         "link": "https://bulinews.com/matthaus-warns-bayern-against-january-move-for-havertz-backs-injured-squad-recover",
-        "last_score": 43,
-        "last_reason": "Consists of pundit opinion and warning regarding a potential transfer."
+        "last_score": 53,
+        "last_reason": "Consists of a pundit's warning and opinion regarding a potential transfer, lacking confirmed official action."
+      },
+      "url:https://bulinews.com/bayern-lean-towards-avoiding-january-striker-signing-kane-closes-return": {
+        "count": 1,
+        "title": "Bayern lean towards avoiding January striker signing as Kane closes in on return",
+        "link": "https://bulinews.com/bayern-lean-towards-avoiding-january-striker-signing-kane-closes-return",
+        "last_score": 58,
+        "last_reason": "Speculative report on Bayern Munich's general stance on January signings, lacking a definitive decision or formal bid."
+      },
+      "title:bayern lean towards avoiding january striker signing as kane closes in on return": {
+        "count": 1,
+        "title": "Bayern lean towards avoiding January striker signing as Kane closes in on return",
+        "link": "https://bulinews.com/bayern-lean-towards-avoiding-january-striker-signing-kane-closes-return",
+        "last_score": 58,
+        "last_reason": "Speculative report on Bayern Munich's general stance on January signings, lacking a definitive decision or formal bid."
+      },
+      "url:https://www.101greatgoals.com/football/premier-league/marcus-rashford-tops-list-of-five-players-manchester-united-need-to-dump-in-january": {
+        "count": 1,
+        "title": "Rashford tops list of five players Manchester United need to dump in January",
+        "link": "https://www.101greatgoals.com/football/premier-league/marcus-rashford-tops-list-of-five-players-manchester-united-need-to-dump-in-january",
+        "last_score": 28,
+        "last_reason": "Generic opinion piece and listicle regarding players a club should sell, lacking substantive news value."
+      },
+      "title:rashford tops list of five players manchester united need to dump in january": {
+        "count": 1,
+        "title": "Rashford tops list of five players Manchester United need to dump in January",
+        "link": "https://www.101greatgoals.com/football/premier-league/marcus-rashford-tops-list-of-five-players-manchester-united-need-to-dump-in-january",
+        "last_score": 28,
+        "last_reason": "Generic opinion piece and listicle regarding players a club should sell, lacking substantive news value."
       }
     },
     "blacklist": {
@@ -12265,6 +12293,18 @@
         "link": "https://football-italia.net/supercoppa-inter-and-lazio-team-news-as-chivu-gets-calhanoglu-boost",
         "rejections": 2,
         "reason": "Routine match preview and team news focusing on pre-match injury doubts and training updates."
+      },
+      "url:https://bulinews.com/matthaus-warns-bayern-against-january-move-for-havertz-backs-injured-squad-recover": {
+        "title": "Matthäus warns Bayern against January move for Havertz as he backs injured stars to recover",
+        "link": "https://bulinews.com/matthaus-warns-bayern-against-january-move-for-havertz-backs-injured-squad-recover",
+        "rejections": 2,
+        "reason": "Consists of a pundit's warning and opinion regarding a potential transfer, lacking confirmed official action."
+      },
+      "title:matthäus warns bayern against january move for havertz as he backs injured stars to recover": {
+        "title": "Matthäus warns Bayern against January move for Havertz as he backs injured stars to recover",
+        "link": "https://bulinews.com/matthaus-warns-bayern-against-january-move-for-havertz-backs-injured-squad-recover",
+        "rejections": 2,
+        "reason": "Consists of a pundit's warning and opinion regarding a potential transfer, lacking confirmed official action."
       }
     }
   },
