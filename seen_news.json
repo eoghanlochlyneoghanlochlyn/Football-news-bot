@@ -12070,18 +12070,32 @@
         "last_reason": "This is a routine fixture and broadcast schedule guide, which falls under explicitly excluded content types."
       },
       "url:https://bulinews.com/real-madrid-psg-and-manchester-united-named-among-suitors-for-dortmund-shot-stopper-kobel": {
-        "count": 1,
+        "count": 2,
         "title": "Real Madrid, PSG and Manchester United named among suitors for Dortmund shot-stopper Kobel",
         "link": "https://bulinews.com/real-madrid-psg-and-manchester-united-named-among-suitors-for-dortmund-shot-stopper-kobel",
         "last_score": 48,
-        "last_reason": "Routine transfer speculation mentioning general interest from multiple clubs without any concrete bid, negotiation, or official stance."
+        "last_reason": "Vague transfer speculation regarding general European interest in goalkeeper Gregor Kobel without concrete bids or advanced negotiations."
       },
       "title:real madrid psg and manchester united named among suitors for dortmund shot-stopper kobel": {
-        "count": 1,
+        "count": 2,
         "title": "Real Madrid, PSG and Manchester United named among suitors for Dortmund shot-stopper Kobel",
         "link": "https://bulinews.com/real-madrid-psg-and-manchester-united-named-among-suitors-for-dortmund-shot-stopper-kobel",
         "last_score": 48,
-        "last_reason": "Routine transfer speculation mentioning general interest from multiple clubs without any concrete bid, negotiation, or official stance."
+        "last_reason": "Vague transfer speculation regarding general European interest in goalkeeper Gregor Kobel without concrete bids or advanced negotiations."
+      },
+      "url:https://football-italia.net/supercoppa-italiana-inter-vs-lazio-probable": {
+        "count": 1,
+        "title": "Supercoppa Italiana: Inter vs. Lazio probable line-ups",
+        "link": "https://football-italia.net/supercoppa-italiana-inter-vs-lazio-probable",
+        "last_score": 28,
+        "last_reason": "Routine match preview and probable line-ups for the Supercoppa Italiana, which are explicitly excluded from publication."
+      },
+      "title:supercoppa italiana inter vs lazio probable line-ups": {
+        "count": 1,
+        "title": "Supercoppa Italiana: Inter vs. Lazio probable line-ups",
+        "link": "https://football-italia.net/supercoppa-italiana-inter-vs-lazio-probable",
+        "last_score": 28,
+        "last_reason": "Routine match preview and probable line-ups for the Supercoppa Italiana, which are explicitly excluded from publication."
       }
     },
     "blacklist": {
@@ -14364,6 +14378,18 @@
         "link": "https://www.101greatgoals.com/football/cristiano-ronaldo-al-nassr-fixtures-2026-27-saudi-pro-league-match-schedule",
         "rejections": 2,
         "reason": "This is a routine fixture and broadcast schedule guide, which falls under explicitly excluded content types."
+      },
+      "url:https://bulinews.com/real-madrid-psg-and-manchester-united-named-among-suitors-for-dortmund-shot-stopper-kobel": {
+        "title": "Real Madrid, PSG and Manchester United named among suitors for Dortmund shot-stopper Kobel",
+        "link": "https://bulinews.com/real-madrid-psg-and-manchester-united-named-among-suitors-for-dortmund-shot-stopper-kobel",
+        "rejections": 2,
+        "reason": "Vague transfer speculation regarding general European interest in goalkeeper Gregor Kobel without concrete bids or advanced negotiations."
+      },
+      "title:real madrid psg and manchester united named among suitors for dortmund shot-stopper kobel": {
+        "title": "Real Madrid, PSG and Manchester United named among suitors for Dortmund shot-stopper Kobel",
+        "link": "https://bulinews.com/real-madrid-psg-and-manchester-united-named-among-suitors-for-dortmund-shot-stopper-kobel",
+        "rejections": 2,
+        "reason": "Vague transfer speculation regarding general European interest in goalkeeper Gregor Kobel without concrete bids or advanced negotiations."
       }
     }
   },
