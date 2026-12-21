@@ -1,11 +1,4 @@
 {
-  "https://www.101greatgoals.com/football/premier-league/manchester-city-appeal-underway-enzo-maresca-waste-of-energy": {
-    "title": "Manchester City appeal gets underway but Maresca says for him it is a ‘waste of energy’",
-    "normalized_title": "manchester city appeal gets underway but maresca says for him it is a waste of energy",
-    "source": "101 Great Goals",
-    "published": "2026-12-14T11:12:17+00:00",
-    "sent_at": "2026-12-14T11:15:53.099286+00:00"
-  },
   "https://www.football365.com/news/liverpool-planning-shock-january-signing-if-injury-update-worse-than-first-feared": {
     "title": "Liverpool planning shock January signing if injury update worse than first feared",
     "normalized_title": "liverpool planning shock january signing if injury update worse than first feared",
@@ -10999,32 +10992,32 @@
         "last_reason": "Generic talent scouting overview and opinion piece on Swiss league players."
       },
       "url:https://www.football365.com/news/man-utd-put-six-stars-signed-193m-up-for-sale-january-top-sources": {
-        "count": 1,
+        "count": 2,
         "title": "Man Utd put SIX stars signed for £193m up for sale in January – top sources",
         "link": "https://www.football365.com/news/man-utd-put-six-stars-signed-193m-up-for-sale-january-top-sources",
         "last_score": 68,
-        "last_reason": "Vague report about Manchester United putting six unnamed players up for sale without specific official bids or confirmed actions."
+        "last_reason": "Vague transfer speculation about unnamed players being put up for sale."
       },
       "title:man utd put six stars signed for £193m up for sale in january – top sources": {
-        "count": 1,
+        "count": 2,
         "title": "Man Utd put SIX stars signed for £193m up for sale in January – top sources",
         "link": "https://www.football365.com/news/man-utd-put-six-stars-signed-193m-up-for-sale-january-top-sources",
         "last_score": 68,
-        "last_reason": "Vague report about Manchester United putting six unnamed players up for sale without specific official bids or confirmed actions."
+        "last_reason": "Vague transfer speculation about unnamed players being put up for sale."
       },
       "url:https://www.football365.com/news/first-tottenham-transfer-of-the-january-transfer-window-has-been-struck-with-fee-revealed": {
-        "count": 1,
+        "count": 2,
         "title": "First Tottenham transfer of the January transfer window ‘has been struck’ with fee revealed",
         "link": "https://www.football365.com/news/first-tottenham-transfer-of-the-january-transfer-window-has-been-struck-with-fee-revealed",
-        "last_score": 55,
-        "last_reason": "Vague report stating a Tottenham transfer has been struck with a fee revealed, but lacks concrete official naming or confirmation."
+        "last_score": 62,
+        "last_reason": "Vague transfer reports about an impending departure without official confirmation or concrete details."
       },
       "title:first tottenham transfer of the january transfer window has been struck with fee revealed": {
-        "count": 1,
+        "count": 2,
         "title": "First Tottenham transfer of the January transfer window ‘has been struck’ with fee revealed",
         "link": "https://www.football365.com/news/first-tottenham-transfer-of-the-january-transfer-window-has-been-struck-with-fee-revealed",
-        "last_score": 55,
-        "last_reason": "Vague report stating a Tottenham transfer has been struck with a fee revealed, but lacks concrete official naming or confirmation."
+        "last_score": 62,
+        "last_reason": "Vague transfer reports about an impending departure without official confirmation or concrete details."
       }
     },
     "blacklist": {
@@ -11819,6 +11812,30 @@
         "link": "https://football-italia.net/3-swiss-super-league-talents-serie-a-radar",
         "rejections": 2,
         "reason": "Generic talent scouting overview and opinion piece on Swiss league players."
+      },
+      "url:https://www.football365.com/news/man-utd-put-six-stars-signed-193m-up-for-sale-january-top-sources": {
+        "title": "Man Utd put SIX stars signed for £193m up for sale in January – top sources",
+        "link": "https://www.football365.com/news/man-utd-put-six-stars-signed-193m-up-for-sale-january-top-sources",
+        "rejections": 2,
+        "reason": "Vague transfer speculation about unnamed players being put up for sale."
+      },
+      "title:man utd put six stars signed for £193m up for sale in january – top sources": {
+        "title": "Man Utd put SIX stars signed for £193m up for sale in January – top sources",
+        "link": "https://www.football365.com/news/man-utd-put-six-stars-signed-193m-up-for-sale-january-top-sources",
+        "rejections": 2,
+        "reason": "Vague transfer speculation about unnamed players being put up for sale."
+      },
+      "url:https://www.football365.com/news/first-tottenham-transfer-of-the-january-transfer-window-has-been-struck-with-fee-revealed": {
+        "title": "First Tottenham transfer of the January transfer window ‘has been struck’ with fee revealed",
+        "link": "https://www.football365.com/news/first-tottenham-transfer-of-the-january-transfer-window-has-been-struck-with-fee-revealed",
+        "rejections": 2,
+        "reason": "Vague transfer reports about an impending departure without official confirmation or concrete details."
+      },
+      "title:first tottenham transfer of the january transfer window has been struck with fee revealed": {
+        "title": "First Tottenham transfer of the January transfer window ‘has been struck’ with fee revealed",
+        "link": "https://www.football365.com/news/first-tottenham-transfer-of-the-january-transfer-window-has-been-struck-with-fee-revealed",
+        "rejections": 2,
+        "reason": "Vague transfer reports about an impending departure without official confirmation or concrete details."
       }
     }
   },
