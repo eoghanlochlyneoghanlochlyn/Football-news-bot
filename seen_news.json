@@ -10817,18 +10817,32 @@
         "last_reason": "Recycled transfer speculation and general updates on multiple targets and exits without a confirmed bid or official agreement."
       },
       "url:https://as.com/futbol/primera/es-dificil-ser-vinicius-f202612-n": {
-        "count": 1,
+        "count": 2,
         "title": "Es difícil ser Vinicius",
         "link": "https://as.com/futbol/primera/es-dificil-ser-vinicius-f202612-n",
-        "last_score": 50,
-        "last_reason": "The article is a general opinion piece and tactical commentary regarding a player's status, lacking a concrete club announcement or official decision."
+        "last_score": 40,
+        "last_reason": "The article discusses tactical choices and a player's role within the squad as generic opinion and analysis without a definitive club decision."
       },
       "title:es difícil ser vinicius": {
-        "count": 1,
+        "count": 2,
         "title": "Es difícil ser Vinicius",
         "link": "https://as.com/futbol/primera/es-dificil-ser-vinicius-f202612-n",
-        "last_score": 50,
-        "last_reason": "The article is a general opinion piece and tactical commentary regarding a player's status, lacking a concrete club announcement or official decision."
+        "last_score": 40,
+        "last_reason": "The article discusses tactical choices and a player's role within the squad as generic opinion and analysis without a definitive club decision."
+      },
+      "url:https://www.caughtoffside.com/2026/12/21/man-united-defeat-at-arsenal-leaves-fresh-fitness-worry": {
+        "count": 1,
+        "title": "Man United defeat at Arsenal leaves Mauricio Pochettino with a fresh fitness worry",
+        "link": "https://www.caughtoffside.com/2026/12/21/man-united-defeat-at-arsenal-leaves-fresh-fitness-worry",
+        "last_score": 63,
+        "last_reason": "The report mentions a potential fitness concern based on a player limping after a match, but the club has not confirmed any injury or missed games."
+      },
+      "title:man united defeat at arsenal leaves mauricio pochettino with a fresh fitness worry": {
+        "count": 1,
+        "title": "Man United defeat at Arsenal leaves Mauricio Pochettino with a fresh fitness worry",
+        "link": "https://www.caughtoffside.com/2026/12/21/man-united-defeat-at-arsenal-leaves-fresh-fitness-worry",
+        "last_score": 63,
+        "last_reason": "The report mentions a potential fitness concern based on a player limping after a match, but the club has not confirmed any injury or missed games."
       }
     },
     "blacklist": {
@@ -11179,6 +11193,18 @@
         "link": "https://www.football365.com/news/man-utd-transfers-romano-update-veiga-simakan-mateta",
         "rejections": 2,
         "reason": "Recycled transfer speculation and general updates on multiple targets and exits without a confirmed bid or official agreement."
+      },
+      "url:https://as.com/futbol/primera/es-dificil-ser-vinicius-f202612-n": {
+        "title": "Es difícil ser Vinicius",
+        "link": "https://as.com/futbol/primera/es-dificil-ser-vinicius-f202612-n",
+        "rejections": 2,
+        "reason": "The article discusses tactical choices and a player's role within the squad as generic opinion and analysis without a definitive club decision."
+      },
+      "title:es difícil ser vinicius": {
+        "title": "Es difícil ser Vinicius",
+        "link": "https://as.com/futbol/primera/es-dificil-ser-vinicius-f202612-n",
+        "rejections": 2,
+        "reason": "The article discusses tactical choices and a player's role within the squad as generic opinion and analysis without a definitive club decision."
       }
     }
   },
