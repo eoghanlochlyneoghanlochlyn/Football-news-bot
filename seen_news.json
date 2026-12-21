@@ -1,11 +1,4 @@
 {
-  "https://www.bbc.co.uk/sport/football/videos/c98r7440xzgyo": {
-    "title": "Hull punish Spurs' early errors to extend unbeaten run",
-    "normalized_title": "hull punish spurs early errors to extend unbeaten run",
-    "source": "BBC Sport",
-    "published": "2026-12-14T22:32:57+00:00",
-    "sent_at": "2026-12-14T22:35:48.942204+00:00"
-  },
   "https://football-italia.net/mckennie-juventus-must-take-responsibility": {
     "title": "McKennie: ‘Juventus must take responsibility and match Monza intensity’",
     "normalized_title": "mckennie juventus must take responsibility and match monza intensity",
@@ -12278,6 +12271,20 @@
         "link": "https://bulinews.com/barcelona-join-chelsea-and-bayern-race-for-khvicha-kvaratskhelia-younger-brother",
         "last_score": 53,
         "last_reason": "Routine transfer speculation and vague interest without a confirmed bid, signed contract, or decisive negotiation."
+      },
+      "url:https://as.com/opinion/mou-endrick-y-el-plan-contra-incendios-f202612-n": {
+        "count": 1,
+        "title": "Mou, Endrick y el plan contra incendios",
+        "link": "https://as.com/opinion/mou-endrick-y-el-plan-contra-incendios-f202612-n",
+        "last_score": 20,
+        "last_reason": "Generic opinion and tactical analysis piece about dressing room management and coaching pressures."
+      },
+      "title:mou endrick y el plan contra incendios": {
+        "count": 1,
+        "title": "Mou, Endrick y el plan contra incendios",
+        "link": "https://as.com/opinion/mou-endrick-y-el-plan-contra-incendios-f202612-n",
+        "last_score": 20,
+        "last_reason": "Generic opinion and tactical analysis piece about dressing room management and coaching pressures."
       }
     },
     "blacklist": {
