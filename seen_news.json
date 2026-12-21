@@ -1,11 +1,4 @@
 {
-  "https://www.caughtoffside.com/2026/12/14/arsenal-join-manchester-united-in-race-for-highly-rated-21-year-old-la-liga-wide-man": {
-    "title": "Arsenal join Manchester United in race for highly-rated 21-year-old La Liga wide man",
-    "normalized_title": "arsenal join manchester united in race for highly-rated 21-year-old la liga wide man",
-    "source": "CaughtOffside",
-    "published": "2026-12-14T16:30:34+00:00",
-    "sent_at": "2026-12-14T16:36:04.698489+00:00"
-  },
   "https://football-italia.net/serie-a-liveblog-juventus-monza-atalanta-genoa": {
     "title": "Serie A Week 15 Liveblog: Juventus vs. Monza and Atalanta vs. Genoa",
     "normalized_title": "serie a week 15 liveblog juventus vs monza and atalanta vs genoa",
@@ -11573,18 +11566,46 @@
         "last_reason": "The summary is too vague and lacks a concrete news event regarding Thierry Henry."
       },
       "url:https://as.com/futbol/primera/xavi-espart-vuelve-a-empezar-f202612-n": {
-        "count": 1,
+        "count": 2,
         "title": "Xavi Espart vuelve a empezar",
         "link": "https://as.com/futbol/primera/xavi-espart-vuelve-a-empezar-f202612-n",
-        "last_score": 40,
-        "last_reason": "Routine player return and performance analysis following a minor injury, lacking major transfer or structural news."
+        "last_score": 50,
+        "last_reason": "Routine return of a player from injury after months out, lacking major structural importance for top-tier breaking news."
       },
       "title:xavi espart vuelve a empezar": {
-        "count": 1,
+        "count": 2,
         "title": "Xavi Espart vuelve a empezar",
         "link": "https://as.com/futbol/primera/xavi-espart-vuelve-a-empezar-f202612-n",
-        "last_score": 40,
-        "last_reason": "Routine player return and performance analysis following a minor injury, lacking major transfer or structural news."
+        "last_score": 50,
+        "last_reason": "Routine return of a player from injury after months out, lacking major structural importance for top-tier breaking news."
+      },
+      "url:https://www.caughtoffside.com/2026/12/21/tottenham-make-contact-for-e45m-rated-emerging-talent-from-germany": {
+        "count": 1,
+        "title": "Tottenham make contact for €45m-rated emerging talent from Germany",
+        "link": "https://www.caughtoffside.com/2026/12/21/tottenham-make-contact-for-e45m-rated-emerging-talent-from-germany",
+        "last_score": 68,
+        "last_reason": "Initial contact and monitoring report regarding Tottenham and Eintracht Frankfurt's Younes Ebnoutalib, which remains in the speculative transfer rumor stage."
+      },
+      "title:tottenham make contact for €45m-rated emerging talent from germany": {
+        "count": 1,
+        "title": "Tottenham make contact for €45m-rated emerging talent from Germany",
+        "link": "https://www.caughtoffside.com/2026/12/21/tottenham-make-contact-for-e45m-rated-emerging-talent-from-germany",
+        "last_score": 68,
+        "last_reason": "Initial contact and monitoring report regarding Tottenham and Eintracht Frankfurt's Younes Ebnoutalib, which remains in the speculative transfer rumor stage."
+      },
+      "url:https://bulinews.com/3-liga-viktoria-koln-top-the-pile-heading-into-2027-fortuna-duesseldorf-end-difficult-year-derby-win-front-49-044-fans": {
+        "count": 1,
+        "title": "3. Liga: Viktoria Köln top of the pile heading into 2027, Fortuna Düesseldorf end difficult year with derby win in front of 49,044 fans",
+        "link": "https://bulinews.com/3-liga-viktoria-koln-top-the-pile-heading-into-2027-fortuna-duesseldorf-end-difficult-year-derby-win-front-49-044-fans",
+        "last_score": 45,
+        "last_reason": "Routine league winter break standings update for lower-tier 3. Liga."
+      },
+      "title:3 liga viktoria köln top of the pile heading into 2027 fortuna düesseldorf end difficult year with derby win in front of 49044 fans": {
+        "count": 1,
+        "title": "3. Liga: Viktoria Köln top of the pile heading into 2027, Fortuna Düesseldorf end difficult year with derby win in front of 49,044 fans",
+        "link": "https://bulinews.com/3-liga-viktoria-koln-top-the-pile-heading-into-2027-fortuna-duesseldorf-end-difficult-year-derby-win-front-49-044-fans",
+        "last_score": 45,
+        "last_reason": "Routine league winter break standings update for lower-tier 3. Liga."
       }
     },
     "blacklist": {
@@ -13183,6 +13204,18 @@
         "link": "https://frenchfootballweekly.com/2026/12/21/thierry-henry-the-invitation-impossible-to-refuse",
         "rejections": 2,
         "reason": "The summary is too vague and lacks a concrete news event regarding Thierry Henry."
+      },
+      "url:https://as.com/futbol/primera/xavi-espart-vuelve-a-empezar-f202612-n": {
+        "title": "Xavi Espart vuelve a empezar",
+        "link": "https://as.com/futbol/primera/xavi-espart-vuelve-a-empezar-f202612-n",
+        "rejections": 2,
+        "reason": "Routine return of a player from injury after months out, lacking major structural importance for top-tier breaking news."
+      },
+      "title:xavi espart vuelve a empezar": {
+        "title": "Xavi Espart vuelve a empezar",
+        "link": "https://as.com/futbol/primera/xavi-espart-vuelve-a-empezar-f202612-n",
+        "rejections": 2,
+        "reason": "Routine return of a player from injury after months out, lacking major structural importance for top-tier breaking news."
       }
     }
   },
