@@ -1,18 +1,4 @@
 {
-  "https://football-italia.net/serie-a-liveblog-juventus-monza-atalanta-genoa": {
-    "title": "Serie A Week 15 Liveblog: Juventus vs. Monza and Atalanta vs. Genoa",
-    "normalized_title": "serie a week 15 liveblog juventus vs monza and atalanta vs genoa",
-    "source": "Football Italia",
-    "published": "2026-12-14T16:36:27+00:00",
-    "sent_at": "2026-12-14T16:41:00.115970+00:00"
-  },
-  "https://www.caughtoffside.com/2026/12/14/paul-merson-mauricio-pochettino-manchester-united-relegation-criticism": {
-    "title": "‘I can keep this team up’: Paul Merson launches scathing attack on Mauricio Pochettino after Man United defeat",
-    "normalized_title": "i can keep this team up paul merson launches scathing attack on mauricio pochettino after man united defeat",
-    "source": "CaughtOffside",
-    "published": "2026-12-14T16:37:57+00:00",
-    "sent_at": "2026-12-14T16:41:14.681270+00:00"
-  },
   "https://football-italia.net/roma-lose-molina-for-juventus-clash-ghilardi": {
     "title": "Roma lose Molina for Juventus clash, could give Ghilardi new role",
     "normalized_title": "roma lose molina for juventus clash could give ghilardi new role",
@@ -11580,32 +11566,32 @@
         "last_reason": "Routine return of a player from injury after months out, lacking major structural importance for top-tier breaking news."
       },
       "url:https://www.caughtoffside.com/2026/12/21/tottenham-make-contact-for-e45m-rated-emerging-talent-from-germany": {
-        "count": 1,
+        "count": 2,
         "title": "Tottenham make contact for €45m-rated emerging talent from Germany",
         "link": "https://www.caughtoffside.com/2026/12/21/tottenham-make-contact-for-e45m-rated-emerging-talent-from-germany",
         "last_score": 68,
-        "last_reason": "Initial contact and monitoring report regarding Tottenham and Eintracht Frankfurt's Younes Ebnoutalib, which remains in the speculative transfer rumor stage."
+        "last_reason": "Routine transfer speculation regarding initial contact and monitoring of a player without a confirmed bid or agreement."
       },
       "title:tottenham make contact for €45m-rated emerging talent from germany": {
-        "count": 1,
+        "count": 2,
         "title": "Tottenham make contact for €45m-rated emerging talent from Germany",
         "link": "https://www.caughtoffside.com/2026/12/21/tottenham-make-contact-for-e45m-rated-emerging-talent-from-germany",
         "last_score": 68,
-        "last_reason": "Initial contact and monitoring report regarding Tottenham and Eintracht Frankfurt's Younes Ebnoutalib, which remains in the speculative transfer rumor stage."
+        "last_reason": "Routine transfer speculation regarding initial contact and monitoring of a player without a confirmed bid or agreement."
       },
       "url:https://bulinews.com/3-liga-viktoria-koln-top-the-pile-heading-into-2027-fortuna-duesseldorf-end-difficult-year-derby-win-front-49-044-fans": {
-        "count": 1,
+        "count": 2,
         "title": "3. Liga: Viktoria Köln top of the pile heading into 2027, Fortuna Düesseldorf end difficult year with derby win in front of 49,044 fans",
         "link": "https://bulinews.com/3-liga-viktoria-koln-top-the-pile-heading-into-2027-fortuna-duesseldorf-end-difficult-year-derby-win-front-49-044-fans",
-        "last_score": 45,
-        "last_reason": "Routine league winter break standings update for lower-tier 3. Liga."
+        "last_score": 40,
+        "last_reason": "Routine lower-division league status update heading into the winter break, lacking major international news value."
       },
       "title:3 liga viktoria köln top of the pile heading into 2027 fortuna düesseldorf end difficult year with derby win in front of 49044 fans": {
-        "count": 1,
+        "count": 2,
         "title": "3. Liga: Viktoria Köln top of the pile heading into 2027, Fortuna Düesseldorf end difficult year with derby win in front of 49,044 fans",
         "link": "https://bulinews.com/3-liga-viktoria-koln-top-the-pile-heading-into-2027-fortuna-duesseldorf-end-difficult-year-derby-win-front-49-044-fans",
-        "last_score": 45,
-        "last_reason": "Routine league winter break standings update for lower-tier 3. Liga."
+        "last_score": 40,
+        "last_reason": "Routine lower-division league status update heading into the winter break, lacking major international news value."
       }
     },
     "blacklist": {
@@ -13216,6 +13202,30 @@
         "link": "https://as.com/futbol/primera/xavi-espart-vuelve-a-empezar-f202612-n",
         "rejections": 2,
         "reason": "Routine return of a player from injury after months out, lacking major structural importance for top-tier breaking news."
+      },
+      "url:https://www.caughtoffside.com/2026/12/21/tottenham-make-contact-for-e45m-rated-emerging-talent-from-germany": {
+        "title": "Tottenham make contact for €45m-rated emerging talent from Germany",
+        "link": "https://www.caughtoffside.com/2026/12/21/tottenham-make-contact-for-e45m-rated-emerging-talent-from-germany",
+        "rejections": 2,
+        "reason": "Routine transfer speculation regarding initial contact and monitoring of a player without a confirmed bid or agreement."
+      },
+      "title:tottenham make contact for €45m-rated emerging talent from germany": {
+        "title": "Tottenham make contact for €45m-rated emerging talent from Germany",
+        "link": "https://www.caughtoffside.com/2026/12/21/tottenham-make-contact-for-e45m-rated-emerging-talent-from-germany",
+        "rejections": 2,
+        "reason": "Routine transfer speculation regarding initial contact and monitoring of a player without a confirmed bid or agreement."
+      },
+      "url:https://bulinews.com/3-liga-viktoria-koln-top-the-pile-heading-into-2027-fortuna-duesseldorf-end-difficult-year-derby-win-front-49-044-fans": {
+        "title": "3. Liga: Viktoria Köln top of the pile heading into 2027, Fortuna Düesseldorf end difficult year with derby win in front of 49,044 fans",
+        "link": "https://bulinews.com/3-liga-viktoria-koln-top-the-pile-heading-into-2027-fortuna-duesseldorf-end-difficult-year-derby-win-front-49-044-fans",
+        "rejections": 2,
+        "reason": "Routine lower-division league status update heading into the winter break, lacking major international news value."
+      },
+      "title:3 liga viktoria köln top of the pile heading into 2027 fortuna düesseldorf end difficult year with derby win in front of 49044 fans": {
+        "title": "3. Liga: Viktoria Köln top of the pile heading into 2027, Fortuna Düesseldorf end difficult year with derby win in front of 49,044 fans",
+        "link": "https://bulinews.com/3-liga-viktoria-koln-top-the-pile-heading-into-2027-fortuna-duesseldorf-end-difficult-year-derby-win-front-49-044-fans",
+        "rejections": 2,
+        "reason": "Routine lower-division league status update heading into the winter break, lacking major international news value."
       }
     }
   },
