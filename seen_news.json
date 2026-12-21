@@ -10719,18 +10719,46 @@
         "last_reason": "This is routine punditry opinion and transfer speculation from a former player, which is excluded under the editorial guidelines."
       },
       "url:https://www.caughtoffside.com/2026/12/21/just-in-arsenal-receive-major-update-full-back-premier-league": {
-        "count": 1,
+        "count": 2,
         "title": "Just in: Arsenal receive major update over long term full-back at Premier League club",
         "link": "https://www.caughtoffside.com/2026/12/21/just-in-arsenal-receive-major-update-full-back-premier-league",
-        "last_score": 63,
-        "last_reason": "Routine transfer speculation about reported interest and early contract talks without a signed deal or concrete bid."
+        "last_score": 58,
+        "last_reason": "Routine transfer speculation regarding a contract extension talk and vague interest without any official agreement or bid."
       },
       "title:just in arsenal receive major update over long term full-back at premier league club": {
-        "count": 1,
+        "count": 2,
         "title": "Just in: Arsenal receive major update over long term full-back at Premier League club",
         "link": "https://www.caughtoffside.com/2026/12/21/just-in-arsenal-receive-major-update-full-back-premier-league",
-        "last_score": 63,
-        "last_reason": "Routine transfer speculation about reported interest and early contract talks without a signed deal or concrete bid."
+        "last_score": 58,
+        "last_reason": "Routine transfer speculation regarding a contract extension talk and vague interest without any official agreement or bid."
+      },
+      "url:https://www.fourfourtwo.com/quiz/quiz-can-you-name-every-premier-league-manager-sacked-before-christmas-since-2020": {
+        "count": 1,
+        "title": "Quiz! Can you name Every Premier League manager sacked before Christmas since 2020?",
+        "link": "https://www.fourfourtwo.com/quiz/quiz-can-you-name-every-premier-league-manager-sacked-before-christmas-since-2020",
+        "last_score": 10,
+        "last_reason": "The item is a trivia quiz, which is explicitly excluded from publication."
+      },
+      "title:quiz can you name every premier league manager sacked before christmas since 2020": {
+        "count": 1,
+        "title": "Quiz! Can you name Every Premier League manager sacked before Christmas since 2020?",
+        "link": "https://www.fourfourtwo.com/quiz/quiz-can-you-name-every-premier-league-manager-sacked-before-christmas-since-2020",
+        "last_score": 10,
+        "last_reason": "The item is a trivia quiz, which is explicitly excluded from publication."
+      },
+      "url:https://bulinews.com/bundesliga-team-the-week-matchday-14-2": {
+        "count": 1,
+        "title": "Bundesliga Team of the Week – Matchday 14",
+        "link": "https://bulinews.com/bundesliga-team-the-week-matchday-14-2",
+        "last_score": 15,
+        "last_reason": "The item is a generic team of the week ranking, which is excluded from publication."
+      },
+      "title:bundesliga team of the week – matchday 14": {
+        "count": 1,
+        "title": "Bundesliga Team of the Week – Matchday 14",
+        "link": "https://bulinews.com/bundesliga-team-the-week-matchday-14-2",
+        "last_score": 15,
+        "last_reason": "The item is a generic team of the week ranking, which is excluded from publication."
       }
     },
     "blacklist": {
@@ -10997,6 +11025,18 @@
         "link": "https://www.football365.com/news/man-utd-neville-three-signings-january-arsenal-sleepwalk",
         "rejections": 2,
         "reason": "This is routine punditry opinion and transfer speculation from a former player, which is excluded under the editorial guidelines."
+      },
+      "url:https://www.caughtoffside.com/2026/12/21/just-in-arsenal-receive-major-update-full-back-premier-league": {
+        "title": "Just in: Arsenal receive major update over long term full-back at Premier League club",
+        "link": "https://www.caughtoffside.com/2026/12/21/just-in-arsenal-receive-major-update-full-back-premier-league",
+        "rejections": 2,
+        "reason": "Routine transfer speculation regarding a contract extension talk and vague interest without any official agreement or bid."
+      },
+      "title:just in arsenal receive major update over long term full-back at premier league club": {
+        "title": "Just in: Arsenal receive major update over long term full-back at Premier League club",
+        "link": "https://www.caughtoffside.com/2026/12/21/just-in-arsenal-receive-major-update-full-back-premier-league",
+        "rejections": 2,
+        "reason": "Routine transfer speculation regarding a contract extension talk and vague interest without any official agreement or bid."
       }
     }
   },
