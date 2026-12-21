@@ -1,11 +1,4 @@
 {
-  "https://football-italia.net/malago-italian-football-not-want-change-bugged": {
-    "title": "Malagò: ‘Italian football did not want change, my office was bugged’",
-    "normalized_title": "malagò italian football did not want change my office was bugged",
-    "source": "Football Italia",
-    "published": "2026-12-14T15:46:48+00:00",
-    "sent_at": "2026-12-14T15:51:06.265970+00:00"
-  },
   "https://football-italia.net/new-figc-federal-council-adds-lotito-sticchi": {
     "title": "New FIGC federal council adds Lotito and Sticchi Damiani, loses Marotta and Chiellini",
     "normalized_title": "new figc federal council adds lotito and sticchi damiani loses marotta and chiellini",
@@ -11503,32 +11496,32 @@
         "last_reason": "The item is based on opinions and commentary by Wayne Rooney regarding Manchester United's league status rather than a concrete club decision or event."
       },
       "url:https://www.football365.com/news/liverpool-reach-decision-selling-federico-chiesa-league-leaders-come-knocking": {
-        "count": 1,
+        "count": 2,
         "title": "Liverpool reach decision on selling Federico Chiesa after league leaders come knocking",
         "link": "https://www.football365.com/news/liverpool-reach-decision-selling-federico-chiesa-league-leaders-come-knocking",
-        "last_score": 58,
-        "last_reason": "The summary is vague and speculative regarding Liverpool's decision on Federico Chiesa without confirming an actual finalized move or definitive agreement."
+        "last_score": 68,
+        "last_reason": "The summary is incomplete and vague about Liverpool's actual decision regarding Federico Chiesa's potential exit."
       },
       "title:liverpool reach decision on selling federico chiesa after league leaders come knocking": {
-        "count": 1,
+        "count": 2,
         "title": "Liverpool reach decision on selling Federico Chiesa after league leaders come knocking",
         "link": "https://www.football365.com/news/liverpool-reach-decision-selling-federico-chiesa-league-leaders-come-knocking",
-        "last_score": 58,
-        "last_reason": "The summary is vague and speculative regarding Liverpool's decision on Federico Chiesa without confirming an actual finalized move or definitive agreement."
+        "last_score": 68,
+        "last_reason": "The summary is incomplete and vague about Liverpool's actual decision regarding Federico Chiesa's potential exit."
       },
       "url:https://bulinews.com/eberl-and-freund-set-out-winter-plans-for-trio-bayern-campus-talents": {
-        "count": 1,
+        "count": 2,
         "title": "Eberl and Freund set out winter plans for trio of FC Bayern Campus talents",
         "link": "https://bulinews.com/eberl-and-freund-set-out-winter-plans-for-trio-bayern-campus-talents",
         "last_score": 48,
-        "last_reason": "Routine planning and developmental updates regarding youth campus players do not meet the major news threshold."
+        "last_reason": "Routine report discussing general winter development plans for youth academy players without a specific major transfer or squad decision."
       },
       "title:eberl and freund set out winter plans for trio of fc bayern campus talents": {
-        "count": 1,
+        "count": 2,
         "title": "Eberl and Freund set out winter plans for trio of FC Bayern Campus talents",
         "link": "https://bulinews.com/eberl-and-freund-set-out-winter-plans-for-trio-bayern-campus-talents",
         "last_score": 48,
-        "last_reason": "Routine planning and developmental updates regarding youth campus players do not meet the major news threshold."
+        "last_reason": "Routine report discussing general winter development plans for youth academy players without a specific major transfer or squad decision."
       }
     },
     "blacklist": {
@@ -13007,6 +13000,30 @@
         "link": "https://www.football365.com/news/rooney-disagrees-bruno-fernandes-man-utd-relegation-verdict",
         "rejections": 2,
         "reason": "The item is based on opinions and commentary by Wayne Rooney regarding Manchester United's league status rather than a concrete club decision or event."
+      },
+      "url:https://www.football365.com/news/liverpool-reach-decision-selling-federico-chiesa-league-leaders-come-knocking": {
+        "title": "Liverpool reach decision on selling Federico Chiesa after league leaders come knocking",
+        "link": "https://www.football365.com/news/liverpool-reach-decision-selling-federico-chiesa-league-leaders-come-knocking",
+        "rejections": 2,
+        "reason": "The summary is incomplete and vague about Liverpool's actual decision regarding Federico Chiesa's potential exit."
+      },
+      "title:liverpool reach decision on selling federico chiesa after league leaders come knocking": {
+        "title": "Liverpool reach decision on selling Federico Chiesa after league leaders come knocking",
+        "link": "https://www.football365.com/news/liverpool-reach-decision-selling-federico-chiesa-league-leaders-come-knocking",
+        "rejections": 2,
+        "reason": "The summary is incomplete and vague about Liverpool's actual decision regarding Federico Chiesa's potential exit."
+      },
+      "url:https://bulinews.com/eberl-and-freund-set-out-winter-plans-for-trio-bayern-campus-talents": {
+        "title": "Eberl and Freund set out winter plans for trio of FC Bayern Campus talents",
+        "link": "https://bulinews.com/eberl-and-freund-set-out-winter-plans-for-trio-bayern-campus-talents",
+        "rejections": 2,
+        "reason": "Routine report discussing general winter development plans for youth academy players without a specific major transfer or squad decision."
+      },
+      "title:eberl and freund set out winter plans for trio of fc bayern campus talents": {
+        "title": "Eberl and Freund set out winter plans for trio of FC Bayern Campus talents",
+        "link": "https://bulinews.com/eberl-and-freund-set-out-winter-plans-for-trio-bayern-campus-talents",
+        "rejections": 2,
+        "reason": "Routine report discussing general winter development plans for youth academy players without a specific major transfer or squad decision."
       }
     }
   },
@@ -13282,5 +13299,12 @@
     "source": "AS - Barcelona",
     "published": "2026-12-21T15:27:49+00:00",
     "sent_at": "2026-12-21T15:41:23.264056+00:00"
+  },
+  "https://football-italia.net/tresoldi-targeted-bayern-munich-germany-italy": {
+    "title": "Tresoldi targeted by Bayern Munich, as Germany try to shield 22-year-old from Italy temptation",
+    "normalized_title": "tresoldi targeted by bayern munich as germany try to shield 22-year-old from italy temptation",
+    "source": "Football Italia",
+    "published": "2026-12-21T15:46:45+00:00",
+    "sent_at": "2026-12-21T15:51:31.215724+00:00"
   }
 }
