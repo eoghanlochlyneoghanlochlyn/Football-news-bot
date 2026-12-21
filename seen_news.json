@@ -1,25 +1,4 @@
 {
-  "https://www.football365.com/news/man-utd-bottom-christmas-premier-league-table-likely": {
-    "title": "Man Utd bottom at Christmas? How likely it is and why it could spell doom",
-    "normalized_title": "man utd bottom at christmas how likely it is and why it could spell doom",
-    "source": "Football365",
-    "published": "2026-12-14T13:59:13+00:00",
-    "sent_at": "2026-12-14T14:06:24.822138+00:00"
-  },
-  "https://www.fourfourtwo.com/person/player/i-was-pretty-good-back-then-in-2001-fourfourtwo-named-djibril-cisse-the-best-young-player-in-the-world-ahead-of-fernando-torres-andres-iniesta-zlatan-ibrahimovic-kaka-and-many-others-25-years-on-we-asked-him-about-it": {
-    "title": "\"I was pretty good back then!\" In 2001 FourFourTwo named Djibril Cisse the best young player in the world ahead of Fernando Torres, Andrés Iniesta, Zlatan Ibrahimović, Kaká and many others – 25 years on we asked him about it",
-    "normalized_title": "i was pretty good back then in 2001 fourfourtwo named djibril cisse the best young player in the world ahead of fernando torres andrés iniesta zlatan ibrahimović kaká and many others – 25 years on we asked him about it",
-    "source": "FourFourTwo",
-    "published": "2026-12-14T14:00:00+00:00",
-    "sent_at": "2026-12-14T14:06:53.957134+00:00"
-  },
-  "https://www.footballfancast.com/spurs-open-talks-to-sign-nusa-more-exciting-than-williams-barnett": {
-    "title": "Spurs open talks to sign a more exciting winger than Williams-Barnett",
-    "normalized_title": "spurs open talks to sign a more exciting winger than williams-barnett",
-    "source": "FootballFanCast",
-    "published": "2026-12-14T14:10:12+00:00",
-    "sent_at": "2026-12-14T14:10:54.028818+00:00"
-  },
   "https://www.football365.com/news/premier-league-winners-losers-manchester-united-manager-rejected": {
     "title": "Manchester United – and manager who rejected them – ridiculed as Premier League losers",
     "normalized_title": "manchester united – and manager who rejected them – ridiculed as premier league losers",
@@ -11363,32 +11342,32 @@
         "last_reason": "Routine transfer speculation about intensifying contract talks without an official agreement."
       },
       "url:https://www.football365.com/news/premier-league-winners-losers-manchester-united-palace-everton-oneil-misery": {
-        "count": 1,
+        "count": 2,
         "title": "Manchester United, Palace, Everton and O’Neil share misery as Arsenal and Newcastle rejoice",
         "link": "https://www.football365.com/news/premier-league-winners-losers-manchester-united-palace-everton-oneil-misery",
         "last_score": 38,
-        "last_reason": "Generic opinion piece and round-up without a distinct news event."
+        "last_reason": "The summary is a vague opinion piece without substantive news or specific event details."
       },
       "title:manchester united palace everton and oneil share misery as arsenal and newcastle rejoice": {
-        "count": 1,
+        "count": 2,
         "title": "Manchester United, Palace, Everton and O’Neil share misery as Arsenal and Newcastle rejoice",
         "link": "https://www.football365.com/news/premier-league-winners-losers-manchester-united-palace-everton-oneil-misery",
         "last_score": 38,
-        "last_reason": "Generic opinion piece and round-up without a distinct news event."
+        "last_reason": "The summary is a vague opinion piece without substantive news or specific event details."
       },
       "url:https://www.fourfourtwo.com/competition/ranking-the-20-premier-league-clubs-by-who-would-have-the-best-christmas-night-out": {
-        "count": 1,
+        "count": 2,
         "title": "Ranking the 20 Premier League clubs by who would have the best Christmas night out",
         "link": "https://www.fourfourtwo.com/competition/ranking-the-20-premier-league-clubs-by-who-would-have-the-best-christmas-night-out",
         "last_score": 10,
-        "last_reason": "Ranking and fun listicle with no meaningful news value."
+        "last_reason": "This is a generic opinion ranking list of Premier League clubs, which does not meet news value criteria."
       },
       "title:ranking the 20 premier league clubs by who would have the best christmas night out": {
-        "count": 1,
+        "count": 2,
         "title": "Ranking the 20 Premier League clubs by who would have the best Christmas night out",
         "link": "https://www.fourfourtwo.com/competition/ranking-the-20-premier-league-clubs-by-who-would-have-the-best-christmas-night-out",
         "last_score": 10,
-        "last_reason": "Ranking and fun listicle with no meaningful news value."
+        "last_reason": "This is a generic opinion ranking list of Premier League clubs, which does not meet news value criteria."
       }
     },
     "blacklist": {
@@ -12675,6 +12654,30 @@
         "link": "https://bulinews.com/injured-bayern-star-takes-next-step-forward-recovery",
         "rejections": 2,
         "reason": "Routine training and injury recovery update for a player."
+      },
+      "url:https://www.football365.com/news/premier-league-winners-losers-manchester-united-palace-everton-oneil-misery": {
+        "title": "Manchester United, Palace, Everton and O’Neil share misery as Arsenal and Newcastle rejoice",
+        "link": "https://www.football365.com/news/premier-league-winners-losers-manchester-united-palace-everton-oneil-misery",
+        "rejections": 2,
+        "reason": "The summary is a vague opinion piece without substantive news or specific event details."
+      },
+      "title:manchester united palace everton and oneil share misery as arsenal and newcastle rejoice": {
+        "title": "Manchester United, Palace, Everton and O’Neil share misery as Arsenal and Newcastle rejoice",
+        "link": "https://www.football365.com/news/premier-league-winners-losers-manchester-united-palace-everton-oneil-misery",
+        "rejections": 2,
+        "reason": "The summary is a vague opinion piece without substantive news or specific event details."
+      },
+      "url:https://www.fourfourtwo.com/competition/ranking-the-20-premier-league-clubs-by-who-would-have-the-best-christmas-night-out": {
+        "title": "Ranking the 20 Premier League clubs by who would have the best Christmas night out",
+        "link": "https://www.fourfourtwo.com/competition/ranking-the-20-premier-league-clubs-by-who-would-have-the-best-christmas-night-out",
+        "rejections": 2,
+        "reason": "This is a generic opinion ranking list of Premier League clubs, which does not meet news value criteria."
+      },
+      "title:ranking the 20 premier league clubs by who would have the best christmas night out": {
+        "title": "Ranking the 20 Premier League clubs by who would have the best Christmas night out",
+        "link": "https://www.fourfourtwo.com/competition/ranking-the-20-premier-league-clubs-by-who-would-have-the-best-christmas-night-out",
+        "rejections": 2,
+        "reason": "This is a generic opinion ranking list of Premier League clubs, which does not meet news value criteria."
       }
     }
   },
@@ -12887,5 +12890,12 @@
     "source": "CaughtOffside",
     "published": "2026-12-21T14:00:07+00:00",
     "sent_at": "2026-12-21T14:06:04.105915+00:00"
+  },
+  "https://www.101greatgoals.com/football/internationals/breaking-united-states-name-martinez-as-boss-to-replace-pochettino": {
+    "title": "BREAKING: United States name Martinez as boss to replace Pochettino",
+    "normalized_title": "breaking united states name martinez as boss to replace pochettino",
+    "source": "101 Great Goals",
+    "published": "2026-12-21T14:10:02+00:00",
+    "sent_at": "2026-12-21T14:11:03.575835+00:00"
   }
 }
