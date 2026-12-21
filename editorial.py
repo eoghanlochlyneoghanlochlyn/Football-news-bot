@@ -31,6 +31,11 @@ MAX_TITLE_LENGTH = 350
 EDITORIAL_STATE_KEY = "_editorial_state"
 REJECTION_BLACKLIST_THRESHOLD = 2
 PRIORITY_CLUB_BONUS = 8
+PRIORITY_PLAYER_BONUS = 8
+PRIORITY_PLAYER_ALIASES = {
+    "Lionel Messi": ("lionel messi", "messi"),
+    "Cristiano Ronaldo": ("cristiano ronaldo", "ronaldo"),
+}
 
 PRIORITY_CLUB_ALIASES = {
     "Real Madrid": ("real madrid", "real madrid cf"),
@@ -72,6 +77,7 @@ Editorial rules:
    Stories genuinely concerning Real Madrid, Barcelona, Manchester United, Manchester City,
    Chelsea, Arsenal, Liverpool, Bayern Munich, Borussia Dortmund, Paris Saint-Germain,
    Juventus, AC Milan or Inter Milan receive a modest priority bonus in the bot's scoring.
+   A headline mentioning Lionel Messi or Cristiano Ronaldo also receives a separate modest bonus.
    This bonus must not turn routine fixtures, lineups, recycled rumours or generic content into news.
 2. A small source can carry an important official announcement; a famous source can publish low-value content.
 3. Evaluate every supplied RSS item independently for news value. Do not reject an item because another
@@ -293,6 +299,19 @@ def _priority_club_matches(news: dict) -> list[str]:
     return matches
 
 
+def _priority_player_matches(news: dict) -> list[str]:
+    """Match Messi/Ronaldo only in the headline, not the RSS summary."""
+    title = normalize_title(_plain_text(news.get("title")))
+    matches = []
+    for player, aliases in PRIORITY_PLAYER_ALIASES.items():
+        for alias in aliases:
+            alias_normalized = normalize_title(alias)
+            if re.search(r"(?<![a-z0-9])" + re.escape(alias_normalized) + r"(?![a-z0-9])", title):
+                matches.append(player)
+                break
+    return matches
+
+
 def _record_rejection(news: dict, decision: dict, state: dict) -> bool:
     identity = _news_identity(news)
     if not identity:
@@ -368,18 +387,25 @@ def select_important_news(news_list: list[dict]) -> list[dict]:
             if not isinstance(news, dict):
                 continue
             clubs = _priority_club_matches(news)
-            bonus = PRIORITY_CLUB_BONUS if clubs else 0
+            players = _priority_player_matches(news)
+            club_bonus = PRIORITY_CLUB_BONUS if clubs else 0
+            player_bonus = PRIORITY_PLAYER_BONUS if players else 0
+            bonus = club_bonus + player_bonus
             final_score = min(100, decision["score"] + bonus)
             if bonus:
-                print("⭐ Priority club boost: "
-                      f"title={_plain_text(news.get('title'))} | clubs={', '.join(clubs)} | "
-                      f"+{bonus} | score={decision['score']}->{final_score}")
+                print("⭐ Editorial priority boost: "
+                      f"title={_plain_text(news.get('title'))} | "
+                      f"clubs={', '.join(clubs) or '-'} | players={', '.join(players) or '-'} | "
+                      f"club_bonus=+{club_bonus} | player_bonus=+{player_bonus} | "
+                      f"score={decision['score']}->{final_score}")
             if final_score >= MIN_PUBLISH_SCORE:
                 approved_news = dict(news)
                 approved_news["editorial_score"] = final_score
                 approved_news["editorial_base_score"] = decision["score"]
-                approved_news["editorial_club_bonus"] = bonus
+                approved_news["editorial_club_bonus"] = club_bonus
                 approved_news["editorial_priority_clubs"] = clubs
+                approved_news["editorial_player_bonus"] = player_bonus
+                approved_news["editorial_priority_players"] = players
                 approved_news["editorial_category"] = decision["category"]
                 approved_news["editorial_reason"] = decision["reason"]
                 selected.append(approved_news)
@@ -395,5 +421,5 @@ def select_important_news(news_list: list[dict]) -> list[dict]:
                 raise RuntimeError("Could not persist editorial rejection history.")
 
     print(f"🧠 Editorial selection: {len(selected)} of {len(eligible_news)} stories approved "
-          f"(minimum score {MIN_PUBLISH_SCORE}; priority club bonus +{PRIORITY_CLUB_BONUS}).")
+          f"(minimum score {MIN_PUBLISH_SCORE}; club/player bonuses +{PRIORITY_CLUB_BONUS}/+{PRIORITY_PLAYER_BONUS}).")
     return selected
