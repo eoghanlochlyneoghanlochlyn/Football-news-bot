@@ -1,11 +1,4 @@
 {
-  "https://www.football365.com/news/liverpool-make-attempt-to-sign-newcastle-star-to-help-alexander-isak-development": {
-    "title": "Liverpool make attempt to sign Newcastle star to help Alexander Isak development",
-    "normalized_title": "liverpool make attempt to sign newcastle star to help alexander isak development",
-    "source": "Football365",
-    "published": "2026-12-14T15:13:26+00:00",
-    "sent_at": "2026-12-14T15:16:19.367562+00:00"
-  },
   "https://www.fourfourtwo.com/transfer/arsenal-report-ostracised-star-set-to-be-first-january-transfer": {
     "title": "Arsenal report: 'Ostracised' star set to be first January transfer",
     "normalized_title": "arsenal report ostracised star set to be first january transfer",
@@ -11480,6 +11473,20 @@
         "link": "https://www.football365.com/news/man-utd-merson-must-swallow-avoid-relegation-delusional-fernandes-slammed",
         "last_score": 28,
         "last_reason": "Generic pundit opinion and commentary lacking a definitive news event."
+      },
+      "url:https://bulinews.com/being-whispered-bayern-rumored-offer-neuer-contract-extension": {
+        "count": 1,
+        "title": "\"It's being whispered\" – Bayern rumored to offer Neuer a contract extension",
+        "link": "https://bulinews.com/being-whispered-bayern-rumored-offer-neuer-contract-extension",
+        "last_score": 48,
+        "last_reason": "Vague rumor based on whispered sources regarding a potential contract extension for Manuel Neuer."
+      },
+      "title:its being whispered – bayern rumored to offer neuer a contract extension": {
+        "count": 1,
+        "title": "\"It's being whispered\" – Bayern rumored to offer Neuer a contract extension",
+        "link": "https://bulinews.com/being-whispered-bayern-rumored-offer-neuer-contract-extension",
+        "last_score": 48,
+        "last_reason": "Vague rumor based on whispered sources regarding a potential contract extension for Manuel Neuer."
       }
     },
     "blacklist": {
