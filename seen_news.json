@@ -12308,18 +12308,18 @@
         "last_reason": "Vague opinion piece regarding the 2030 World Cup without specific official governance or legal decisions."
       },
       "url:https://www.bbc.co.uk/sport/football/videos/c8n55r5nv70zo": {
-        "count": 1,
+        "count": 2,
         "title": "'Resilient' and 'cool' - Emery praises Villa spirit after Chelsea win",
         "link": "https://www.bbc.co.uk/sport/football/videos/c8n55r5nv70zo",
-        "last_score": 53,
-        "last_reason": "Contains routine post-match manager interview quotes which do not meet the high-value news threshold."
+        "last_score": 43,
+        "last_reason": "Routine post-match manager interview and quotes without significant standalone news value."
       },
       "title:resilient and cool - emery praises villa spirit after chelsea win": {
-        "count": 1,
+        "count": 2,
         "title": "'Resilient' and 'cool' - Emery praises Villa spirit after Chelsea win",
         "link": "https://www.bbc.co.uk/sport/football/videos/c8n55r5nv70zo",
-        "last_score": 53,
-        "last_reason": "Contains routine post-match manager interview quotes which do not meet the high-value news threshold."
+        "last_score": 43,
+        "last_reason": "Routine post-match manager interview and quotes without significant standalone news value."
       }
     },
     "blacklist": {
@@ -14986,6 +14986,18 @@
         "link": "https://www.bbc.co.uk/sport/football/videos/cmy00njgy3n5o",
         "rejections": 2,
         "reason": "Consists primarily of routine post-match manager quotes and reactions rather than major news."
+      },
+      "url:https://www.bbc.co.uk/sport/football/videos/c8n55r5nv70zo": {
+        "title": "'Resilient' and 'cool' - Emery praises Villa spirit after Chelsea win",
+        "link": "https://www.bbc.co.uk/sport/football/videos/c8n55r5nv70zo",
+        "rejections": 2,
+        "reason": "Routine post-match manager interview and quotes without significant standalone news value."
+      },
+      "title:resilient and cool - emery praises villa spirit after chelsea win": {
+        "title": "'Resilient' and 'cool' - Emery praises Villa spirit after Chelsea win",
+        "link": "https://www.bbc.co.uk/sport/football/videos/c8n55r5nv70zo",
+        "rejections": 2,
+        "reason": "Routine post-match manager interview and quotes without significant standalone news value."
       }
     }
   },
