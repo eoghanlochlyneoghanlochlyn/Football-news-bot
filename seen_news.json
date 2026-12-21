@@ -12280,18 +12280,32 @@
         "last_reason": "Routine match result and post-match pundit commentary, lacking significant overarching news value."
       },
       "url:https://www.101greatgoals.com/football/premier-league/boxing-day-football-on-tv-games-live-sky-sports-tnt-fixtures-schedule-teams-matches-christmas": {
-        "count": 1,
+        "count": 2,
         "title": "Which Premier League matches are live on Sky Sports and TNT Sports on Boxing Day?",
         "link": "https://www.101greatgoals.com/football/premier-league/boxing-day-football-on-tv-games-live-sky-sports-tnt-fixtures-schedule-teams-matches-christmas",
-        "last_score": 10,
-        "last_reason": "Routine television broadcast schedule and match-related preview guide."
+        "last_score": 0,
+        "last_reason": "This is a routine where-to-watch guide and TV schedule, which is explicitly excluded from publication."
       },
       "title:which premier league matches are live on sky sports and tnt sports on boxing day": {
-        "count": 1,
+        "count": 2,
         "title": "Which Premier League matches are live on Sky Sports and TNT Sports on Boxing Day?",
         "link": "https://www.101greatgoals.com/football/premier-league/boxing-day-football-on-tv-games-live-sky-sports-tnt-fixtures-schedule-teams-matches-christmas",
-        "last_score": 10,
-        "last_reason": "Routine television broadcast schedule and match-related preview guide."
+        "last_score": 0,
+        "last_reason": "This is a routine where-to-watch guide and TV schedule, which is explicitly excluded from publication."
+      },
+      "url:https://bulinews.com/barcelona-join-chelsea-and-bayern-race-for-khvicha-kvaratskhelia-younger-brother": {
+        "count": 1,
+        "title": "Barcelona join Chelsea and Bayern in race for PSG star's younger brother",
+        "link": "https://bulinews.com/barcelona-join-chelsea-and-bayern-race-for-khvicha-kvaratskhelia-younger-brother",
+        "last_score": 53,
+        "last_reason": "This is routine transfer speculation and vague interest involving multiple clubs without a confirmed bid or decisive negotiation."
+      },
+      "title:barcelona join chelsea and bayern in race for psg stars younger brother": {
+        "count": 1,
+        "title": "Barcelona join Chelsea and Bayern in race for PSG star's younger brother",
+        "link": "https://bulinews.com/barcelona-join-chelsea-and-bayern-race-for-khvicha-kvaratskhelia-younger-brother",
+        "last_score": 53,
+        "last_reason": "This is routine transfer speculation and vague interest involving multiple clubs without a confirmed bid or decisive negotiation."
       }
     },
     "blacklist": {
@@ -14862,6 +14876,18 @@
         "link": "https://www.101greatgoals.com/football/premier-league/chelsea-aston-villa-report-result-goals-alysson-red-card",
         "rejections": 2,
         "reason": "Routine match result and post-match pundit commentary, lacking significant overarching news value."
+      },
+      "url:https://www.101greatgoals.com/football/premier-league/boxing-day-football-on-tv-games-live-sky-sports-tnt-fixtures-schedule-teams-matches-christmas": {
+        "title": "Which Premier League matches are live on Sky Sports and TNT Sports on Boxing Day?",
+        "link": "https://www.101greatgoals.com/football/premier-league/boxing-day-football-on-tv-games-live-sky-sports-tnt-fixtures-schedule-teams-matches-christmas",
+        "rejections": 2,
+        "reason": "This is a routine where-to-watch guide and TV schedule, which is explicitly excluded from publication."
+      },
+      "title:which premier league matches are live on sky sports and tnt sports on boxing day": {
+        "title": "Which Premier League matches are live on Sky Sports and TNT Sports on Boxing Day?",
+        "link": "https://www.101greatgoals.com/football/premier-league/boxing-day-football-on-tv-games-live-sky-sports-tnt-fixtures-schedule-teams-matches-christmas",
+        "rejections": 2,
+        "reason": "This is a routine where-to-watch guide and TV schedule, which is explicitly excluded from publication."
       }
     }
   },
