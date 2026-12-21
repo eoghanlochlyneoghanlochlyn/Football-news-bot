@@ -166,6 +166,66 @@ class EditorialValidationTests(unittest.TestCase):
         news = {"title": "Interview with a football coach"}
         self.assertEqual(editorial._priority_club_matches(news), [])
 
+    def test_messi_or_ronaldo_in_title_gets_separate_bonus(self):
+        for player, title in (
+            ("Lionel Messi", "Lionel Messi scores in major comeback"),
+            ("Cristiano Ronaldo", "Ronaldo confirms important career decision"),
+        ):
+            news = {"title": title, "link": "https://example.test/" + player.split()[0].lower()}
+            decision = [{
+                "id": 0,
+                "score": 66,
+                "category": "record_milestone",
+                "approved": False,
+                "reason": "A borderline but relevant development.",
+            }]
+            with self.subTest(player=player), \
+                 patch.object(editorial, "load_seen", return_value={}), \
+                 patch.object(editorial, "_classify_batch", return_value=decision):
+                selected = editorial.select_important_news([news])
+            self.assertEqual(len(selected), 1)
+            self.assertEqual(selected[0]["editorial_player_bonus"], 8)
+            self.assertIn(player, selected[0]["editorial_priority_players"])
+
+    def test_messi_or_ronaldo_in_summary_does_not_get_bonus(self):
+        news = {
+            "title": "Club announces a new manager",
+            "summary": "The story briefly mentions Lionel Messi.",
+            "link": "https://example.test/manager",
+        }
+        decision = [{
+            "id": 0,
+            "score": 66,
+            "category": "club_decision",
+            "approved": False,
+            "reason": "A borderline managerial update.",
+        }]
+        with patch.object(editorial, "load_seen", return_value={}), \
+             patch.object(editorial, "_classify_batch", return_value=decision):
+            selected = editorial.select_important_news([news])
+        self.assertEqual(selected, [])
+        self.assertEqual(editorial._priority_player_matches(news), [])
+
+    def test_club_and_player_bonuses_stack(self):
+        news = {
+            "title": "Real Madrid consider signing Lionel Messi",
+            "link": "https://example.test/combined-priority",
+        }
+        decision = [{
+            "id": 0,
+            "score": 60,
+            "category": "transfer_development",
+            "approved": False,
+            "reason": "A borderline transfer development.",
+        }]
+        with patch.object(editorial, "load_seen", return_value={}), \
+             patch.object(editorial, "_classify_batch", return_value=decision):
+            selected = editorial.select_important_news([news])
+        self.assertEqual(len(selected), 1)
+        self.assertEqual(selected[0]["editorial_club_bonus"], 8)
+        self.assertEqual(selected[0]["editorial_player_bonus"], 8)
+        self.assertEqual(selected[0]["editorial_score"], 76)
+
     def test_missing_summary_is_not_invented(self):
         prepared = editorial._prepare_batch(
             [{"title": "A headline", "source": "Test"}]
