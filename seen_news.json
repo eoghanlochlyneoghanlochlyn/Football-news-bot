@@ -10593,46 +10593,46 @@
         "last_reason": "This is a fan poll about Mourinho's press conference quotes rather than a major club decision or official news."
       },
       "url:https://www.caughtoffside.com/2026/12/21/bayern-munich-signing-liverpool-attacker-possibility-soon": {
-        "count": 1,
+        "count": 2,
         "title": "Bayern Munich feel signing Liverpool attacker could become a possibility soon",
         "link": "https://www.caughtoffside.com/2026/12/21/bayern-munich-signing-liverpool-attacker-possibility-soon",
-        "last_score": 53,
-        "last_reason": "Routine transfer speculation based on belief and external reports without a bid or concrete negotiation."
+        "last_score": 43,
+        "last_reason": "Routine transfer speculation regarding a potential future move with no bid submitted and the player under contract until 2028."
       },
       "title:bayern munich feel signing liverpool attacker could become a possibility soon": {
-        "count": 1,
+        "count": 2,
         "title": "Bayern Munich feel signing Liverpool attacker could become a possibility soon",
         "link": "https://www.caughtoffside.com/2026/12/21/bayern-munich-signing-liverpool-attacker-possibility-soon",
-        "last_score": 53,
-        "last_reason": "Routine transfer speculation based on belief and external reports without a bid or concrete negotiation."
+        "last_score": 43,
+        "last_reason": "Routine transfer speculation regarding a potential future move with no bid submitted and the player under contract until 2028."
       },
       "url:https://www.footballfancast.com/liverpool-can-sign-bigger-talent-than-trey-nyoni-froholdt": {
-        "count": 1,
+        "count": 2,
         "title": "Liverpool can sign an even bigger talent than Trey Nyoni in January",
         "link": "https://www.footballfancast.com/liverpool-can-sign-bigger-talent-than-trey-nyoni-froholdt",
         "last_score": 28,
-        "last_reason": "Speculative opinion piece about potential transfer targets without concrete news or official developments."
+        "last_reason": "Vague transfer speculation and opinion piece about a potential young signing."
       },
       "title:liverpool can sign an even bigger talent than trey nyoni in january": {
-        "count": 1,
+        "count": 2,
         "title": "Liverpool can sign an even bigger talent than Trey Nyoni in January",
         "link": "https://www.footballfancast.com/liverpool-can-sign-bigger-talent-than-trey-nyoni-froholdt",
         "last_score": 28,
-        "last_reason": "Speculative opinion piece about potential transfer targets without concrete news or official developments."
+        "last_reason": "Vague transfer speculation and opinion piece about a potential young signing."
       },
       "url:https://www.footballfancast.com/spurs-can-bench-solanke-with-deal-to-sign-pavlidis": {
-        "count": 1,
+        "count": 2,
         "title": "Spurs can officially bench Solanke with deal to sign £84m star",
         "link": "https://www.footballfancast.com/spurs-can-bench-solanke-with-deal-to-sign-pavlidis",
-        "last_score": 25,
-        "last_reason": "Vague transfer interest and speculative roster impact without any formal bid or club decision."
+        "last_score": 20,
+        "last_reason": "Speculative transfer interest without concrete negotiations, bids, or official developments."
       },
       "title:spurs can officially bench solanke with deal to sign £84m star": {
-        "count": 1,
+        "count": 2,
         "title": "Spurs can officially bench Solanke with deal to sign £84m star",
         "link": "https://www.footballfancast.com/spurs-can-bench-solanke-with-deal-to-sign-pavlidis",
-        "last_score": 25,
-        "last_reason": "Vague transfer interest and speculative roster impact without any formal bid or club decision."
+        "last_score": 20,
+        "last_reason": "Speculative transfer interest without concrete negotiations, bids, or official developments."
       }
     },
     "blacklist": {
@@ -10791,6 +10791,42 @@
         "link": "https://as.com/futbol/primera/crees-que-ha-habido-una-mano-negra-contra-el-madrid-f202612-n",
         "rejections": 2,
         "reason": "This is a fan poll about Mourinho's press conference quotes rather than a major club decision or official news."
+      },
+      "url:https://www.caughtoffside.com/2026/12/21/bayern-munich-signing-liverpool-attacker-possibility-soon": {
+        "title": "Bayern Munich feel signing Liverpool attacker could become a possibility soon",
+        "link": "https://www.caughtoffside.com/2026/12/21/bayern-munich-signing-liverpool-attacker-possibility-soon",
+        "rejections": 2,
+        "reason": "Routine transfer speculation regarding a potential future move with no bid submitted and the player under contract until 2028."
+      },
+      "title:bayern munich feel signing liverpool attacker could become a possibility soon": {
+        "title": "Bayern Munich feel signing Liverpool attacker could become a possibility soon",
+        "link": "https://www.caughtoffside.com/2026/12/21/bayern-munich-signing-liverpool-attacker-possibility-soon",
+        "rejections": 2,
+        "reason": "Routine transfer speculation regarding a potential future move with no bid submitted and the player under contract until 2028."
+      },
+      "url:https://www.footballfancast.com/liverpool-can-sign-bigger-talent-than-trey-nyoni-froholdt": {
+        "title": "Liverpool can sign an even bigger talent than Trey Nyoni in January",
+        "link": "https://www.footballfancast.com/liverpool-can-sign-bigger-talent-than-trey-nyoni-froholdt",
+        "rejections": 2,
+        "reason": "Vague transfer speculation and opinion piece about a potential young signing."
+      },
+      "title:liverpool can sign an even bigger talent than trey nyoni in january": {
+        "title": "Liverpool can sign an even bigger talent than Trey Nyoni in January",
+        "link": "https://www.footballfancast.com/liverpool-can-sign-bigger-talent-than-trey-nyoni-froholdt",
+        "rejections": 2,
+        "reason": "Vague transfer speculation and opinion piece about a potential young signing."
+      },
+      "url:https://www.footballfancast.com/spurs-can-bench-solanke-with-deal-to-sign-pavlidis": {
+        "title": "Spurs can officially bench Solanke with deal to sign £84m star",
+        "link": "https://www.footballfancast.com/spurs-can-bench-solanke-with-deal-to-sign-pavlidis",
+        "rejections": 2,
+        "reason": "Speculative transfer interest without concrete negotiations, bids, or official developments."
+      },
+      "title:spurs can officially bench solanke with deal to sign £84m star": {
+        "title": "Spurs can officially bench Solanke with deal to sign £84m star",
+        "link": "https://www.footballfancast.com/spurs-can-bench-solanke-with-deal-to-sign-pavlidis",
+        "rejections": 2,
+        "reason": "Speculative transfer interest without concrete negotiations, bids, or official developments."
       }
     }
   },
