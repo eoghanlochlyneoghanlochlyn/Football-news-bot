@@ -1,25 +1,4 @@
 {
-  "https://bulinews.com/santiago-castaneda-opens-decision-extend-paderborn-contract-amid-reported-premier-league-interest": {
-    "title": "Santiago Castañeda opens up on decision to extend Paderborn contract amid Premier League links",
-    "normalized_title": "santiago castañeda opens up on decision to extend paderborn contract amid premier league links",
-    "source": "Bulinews",
-    "published": "2026-12-14T13:31:00+00:00",
-    "sent_at": "2026-12-14T13:36:05.476378+00:00"
-  },
-  "https://football-italia.net/ranieri-resign-if-galliani-wins-figc-elections": {
-    "title": "Ranieri: ‘I will resign if Galliani wins’ FIGC elections",
-    "normalized_title": "ranieri i will resign if galliani wins figc elections",
-    "source": "Football Italia",
-    "published": "2026-12-14T13:33:42+00:00",
-    "sent_at": "2026-12-14T13:36:34.447136+00:00"
-  },
-  "https://www.football365.com/news/erling-haaland-transfer-guardiola-barcelona-accepts-man-city-relegation": {
-    "title": "Erling Haaland transfer: Guardiola ensures Barcelona move after he ‘accepts Man City relegation’",
-    "normalized_title": "erling haaland transfer guardiola ensures barcelona move after he accepts man city relegation",
-    "source": "Football365",
-    "published": "2026-12-14T13:43:34+00:00",
-    "sent_at": "2026-12-14T13:46:10.019333+00:00"
-  },
   "https://www.fourfourtwo.com/competition/what-is-unai-emerys-false-counter-inside-the-unnamed-tactical-trick-aston-villa-might-have-perfected-after-15-years": {
     "title": "What is Unai Emery's 'false counter'? Inside the unnamed tactical trick Aston Villa might have perfected after 15 years",
     "normalized_title": "what is unai emerys false counter inside the unnamed tactical trick aston villa might have perfected after 15 years",
@@ -11375,6 +11354,20 @@
         "link": "https://bulinews.com/five-things-learned-2-bundesliga-matchday-16",
         "last_score": 15,
         "last_reason": "Generic tactical analysis and review of matchday fixtures without any significant news event."
+      },
+      "url:https://bulinews.com/injured-bayern-star-takes-next-step-forward-recovery": {
+        "count": 1,
+        "title": "Injured Bayern star takes next step forward in recovery",
+        "link": "https://bulinews.com/injured-bayern-star-takes-next-step-forward-recovery",
+        "last_score": 53,
+        "last_reason": "Routine training and injury recovery update without significant news value."
+      },
+      "title:injured bayern star takes next step forward in recovery": {
+        "count": 1,
+        "title": "Injured Bayern star takes next step forward in recovery",
+        "link": "https://bulinews.com/injured-bayern-star-takes-next-step-forward-recovery",
+        "last_score": 53,
+        "last_reason": "Routine training and injury recovery update without significant news value."
       }
     },
     "blacklist": {
@@ -12847,5 +12840,12 @@
     "source": "101 Great Goals",
     "published": "2026-12-21T13:27:31+00:00",
     "sent_at": "2026-12-21T13:31:33.737714+00:00"
+  },
+  "https://football-italia.net/commission-lazio-and-monza-unable-to-spend-jan": {
+    "title": "Commission decides Lazio and Monza unable to spend in January transfer window",
+    "normalized_title": "commission decides lazio and monza unable to spend in january transfer window",
+    "source": "Football Italia",
+    "published": "2026-12-21T13:46:50+00:00",
+    "sent_at": "2026-12-21T13:56:08.626857+00:00"
   }
 }
