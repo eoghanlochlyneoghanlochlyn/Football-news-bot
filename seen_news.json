@@ -12084,32 +12084,46 @@
         "last_reason": "Probable line-ups and match preview for the Supercoppa Italiana, which are explicitly excluded from publication."
       },
       "url:https://www.caughtoffside.com/2026/12/21/man-utd-urged-to-sign-29-year-old-premier-league-star-to-rescue-their-season": {
-        "count": 1,
+        "count": 2,
         "title": "Man Utd urged to sign 29-year-old Premier League star to rescue their season",
         "link": "https://www.caughtoffside.com/2026/12/21/man-utd-urged-to-sign-29-year-old-premier-league-star-to-rescue-their-season",
         "last_score": 48,
-        "last_reason": "Routine pundit opinion and urging by Ian Wright regarding potential transfer targets, not an official club move or advanced negotiation."
+        "last_reason": "The report is based on pundit opinion (Ian Wright urging a transfer) rather than a concrete bid or official negotiation."
       },
       "title:man utd urged to sign 29-year-old premier league star to rescue their season": {
-        "count": 1,
+        "count": 2,
         "title": "Man Utd urged to sign 29-year-old Premier League star to rescue their season",
         "link": "https://www.caughtoffside.com/2026/12/21/man-utd-urged-to-sign-29-year-old-premier-league-star-to-rescue-their-season",
         "last_score": 48,
-        "last_reason": "Routine pundit opinion and urging by Ian Wright regarding potential transfer targets, not an official club move or advanced negotiation."
+        "last_reason": "The report is based on pundit opinion (Ian Wright urging a transfer) rather than a concrete bid or official negotiation."
       },
       "url:https://www.101greatgoals.com/football/premier-league/boxing-day-fixtures-schedule-kick-off-times-where-to-watch-matches-live-tv-online-streams": {
-        "count": 1,
+        "count": 2,
         "title": "Full list of Boxing Day Premier League fixtures, where to watch and start times",
         "link": "https://www.101greatgoals.com/football/premier-league/boxing-day-fixtures-schedule-kick-off-times-where-to-watch-matches-live-tv-online-streams",
-        "last_score": 20,
-        "last_reason": "Routine fixture list, schedule, and where-to-watch guide for Boxing Day matches, which are explicitly excluded."
+        "last_score": 10,
+        "last_reason": "Routine fixture list and where-to-watch guide, which is explicitly excluded from publication."
       },
       "title:full list of boxing day premier league fixtures where to watch and start times": {
-        "count": 1,
+        "count": 2,
         "title": "Full list of Boxing Day Premier League fixtures, where to watch and start times",
         "link": "https://www.101greatgoals.com/football/premier-league/boxing-day-fixtures-schedule-kick-off-times-where-to-watch-matches-live-tv-online-streams",
-        "last_score": 20,
-        "last_reason": "Routine fixture list, schedule, and where-to-watch guide for Boxing Day matches, which are explicitly excluded."
+        "last_score": 10,
+        "last_reason": "Routine fixture list and where-to-watch guide, which is explicitly excluded from publication."
+      },
+      "url:https://www.football365.com/news/carragher-pochettino-rashford-unbelievable-man-utd": {
+        "count": 1,
+        "title": "Carragher tells Pochettino what to do with Marcus Rashford after ‘unbelievable’ Man Utd moment",
+        "link": "https://www.football365.com/news/carragher-pochettino-rashford-unbelievable-man-utd",
+        "last_score": 23,
+        "last_reason": "Pundit commentary and tactical opinions regarding a player's performance, lacking news value."
+      },
+      "title:carragher tells pochettino what to do with marcus rashford after unbelievable man utd moment": {
+        "count": 1,
+        "title": "Carragher tells Pochettino what to do with Marcus Rashford after ‘unbelievable’ Man Utd moment",
+        "link": "https://www.football365.com/news/carragher-pochettino-rashford-unbelievable-man-utd",
+        "last_score": 23,
+        "last_reason": "Pundit commentary and tactical opinions regarding a player's performance, lacking news value."
       }
     },
     "blacklist": {
@@ -14416,6 +14430,30 @@
         "link": "https://football-italia.net/supercoppa-italiana-inter-vs-lazio-probable",
         "rejections": 2,
         "reason": "Probable line-ups and match preview for the Supercoppa Italiana, which are explicitly excluded from publication."
+      },
+      "url:https://www.caughtoffside.com/2026/12/21/man-utd-urged-to-sign-29-year-old-premier-league-star-to-rescue-their-season": {
+        "title": "Man Utd urged to sign 29-year-old Premier League star to rescue their season",
+        "link": "https://www.caughtoffside.com/2026/12/21/man-utd-urged-to-sign-29-year-old-premier-league-star-to-rescue-their-season",
+        "rejections": 2,
+        "reason": "The report is based on pundit opinion (Ian Wright urging a transfer) rather than a concrete bid or official negotiation."
+      },
+      "title:man utd urged to sign 29-year-old premier league star to rescue their season": {
+        "title": "Man Utd urged to sign 29-year-old Premier League star to rescue their season",
+        "link": "https://www.caughtoffside.com/2026/12/21/man-utd-urged-to-sign-29-year-old-premier-league-star-to-rescue-their-season",
+        "rejections": 2,
+        "reason": "The report is based on pundit opinion (Ian Wright urging a transfer) rather than a concrete bid or official negotiation."
+      },
+      "url:https://www.101greatgoals.com/football/premier-league/boxing-day-fixtures-schedule-kick-off-times-where-to-watch-matches-live-tv-online-streams": {
+        "title": "Full list of Boxing Day Premier League fixtures, where to watch and start times",
+        "link": "https://www.101greatgoals.com/football/premier-league/boxing-day-fixtures-schedule-kick-off-times-where-to-watch-matches-live-tv-online-streams",
+        "rejections": 2,
+        "reason": "Routine fixture list and where-to-watch guide, which is explicitly excluded from publication."
+      },
+      "title:full list of boxing day premier league fixtures where to watch and start times": {
+        "title": "Full list of Boxing Day Premier League fixtures, where to watch and start times",
+        "link": "https://www.101greatgoals.com/football/premier-league/boxing-day-fixtures-schedule-kick-off-times-where-to-watch-matches-live-tv-online-streams",
+        "rejections": 2,
+        "reason": "Routine fixture list and where-to-watch guide, which is explicitly excluded from publication."
       }
     }
   },
