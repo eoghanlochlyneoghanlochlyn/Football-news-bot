@@ -1,11 +1,4 @@
 {
-  "https://frenchfootballweekly.com/2026/12/14/he-had-his-tongue-hanging-out-terrible-revelations-about-the-morocco-senegal-final": {
-    "title": "“He had his tongue hanging out”: terrible revelations about the Morocco-Senegal final",
-    "normalized_title": "he had his tongue hanging out terrible revelations about the morocco-senegal final",
-    "source": "French Football Weekly",
-    "published": "2026-12-14T09:20:23+00:00",
-    "sent_at": "2026-12-14T09:21:37.083325+00:00"
-  },
   "https://www.football365.com/news/man-utd-romano-reveals-chances-estupinan-transfer": {
     "title": "Man Utd: Romano reveals chances of Estupinan move – ‘There is a serious possibility’",
     "normalized_title": "man utd romano reveals chances of estupinan move – there is a serious possibility",
@@ -10873,18 +10866,18 @@
         "last_reason": "Routine player performance review and match reaction without major news value."
       },
       "url:https://www.footballfancast.com/arsenal-ready-to-make-antonio-nusa-transfer-champions-league": {
-        "count": 1,
+        "count": 2,
         "title": "Arsenal ready to make Champions League star their most expensive signing in history",
         "link": "https://www.footballfancast.com/arsenal-ready-to-make-antonio-nusa-transfer-champions-league",
-        "last_score": 53,
-        "last_reason": "Vague transfer speculation regarding a potential record signing without concrete bids or finalized agreement details."
+        "last_score": 48,
+        "last_reason": "Routine transfer speculation regarding Arsenal's interest in Antonio Nusa and potential record fee, lacking a confirmed bid or official agreement."
       },
       "title:arsenal ready to make champions league star their most expensive signing in history": {
-        "count": 1,
+        "count": 2,
         "title": "Arsenal ready to make Champions League star their most expensive signing in history",
         "link": "https://www.footballfancast.com/arsenal-ready-to-make-antonio-nusa-transfer-champions-league",
-        "last_score": 53,
-        "last_reason": "Vague transfer speculation regarding a potential record signing without concrete bids or finalized agreement details."
+        "last_score": 48,
+        "last_reason": "Routine transfer speculation regarding Arsenal's interest in Antonio Nusa and potential record fee, lacking a confirmed bid or official agreement."
       },
       "url:https://www.footballfancast.com/farke-has-another-muharemovic-warming-bench-stach-at-leeds": {
         "count": 2,
@@ -10913,6 +10906,34 @@
         "link": "https://as.com/futbol/videos/sale-a-la-luz-lo-que-dijo-lamine-en-la-expulsion-de-gerard-martin-no-le-hizo-gracia-f202612-v",
         "last_score": 40,
         "last_reason": "Generic report on player reactions to a match incident without significant disciplinary or legal consequences."
+      },
+      "url:https://frenchfootballweekly.com/2026/12/21/its-done-for-kylian-mbappe": {
+        "count": 1,
+        "title": "It’s done for Kylian Mbappé",
+        "link": "https://frenchfootballweekly.com/2026/12/21/its-done-for-kylian-mbappe",
+        "last_score": 45,
+        "last_reason": "The summary is incomplete and too vague to clearly establish the specific record or milestone achieved by Kylian Mbappé."
+      },
+      "title:its done for kylian mbappé": {
+        "count": 1,
+        "title": "It’s done for Kylian Mbappé",
+        "link": "https://frenchfootballweekly.com/2026/12/21/its-done-for-kylian-mbappe",
+        "last_score": 45,
+        "last_reason": "The summary is incomplete and too vague to clearly establish the specific record or milestone achieved by Kylian Mbappé."
+      },
+      "url:https://www.football365.com/news/real-madrid-mourinho-makes-vinicius-jr-arsenal-stance-clear-after-another-benching": {
+        "count": 1,
+        "title": "Real Madrid: Mourinho makes Vinicius Jr to Arsenal stance CLEAR after another benching",
+        "link": "https://www.football365.com/news/real-madrid-mourinho-makes-vinicius-jr-arsenal-stance-clear-after-another-benching",
+        "last_score": 43,
+        "last_reason": "Speculative report regarding Vinicius Jr being benched and potential transfer interest from Arsenal, based on ongoing rumors."
+      },
+      "title:real madrid mourinho makes vinicius jr to arsenal stance clear after another benching": {
+        "count": 1,
+        "title": "Real Madrid: Mourinho makes Vinicius Jr to Arsenal stance CLEAR after another benching",
+        "link": "https://www.football365.com/news/real-madrid-mourinho-makes-vinicius-jr-arsenal-stance-clear-after-another-benching",
+        "last_score": 43,
+        "last_reason": "Speculative report regarding Vinicius Jr being benched and potential transfer interest from Arsenal, based on ongoing rumors."
       }
     },
     "blacklist": {
@@ -11443,6 +11464,18 @@
         "link": "https://as.com/futbol/videos/sale-a-la-luz-lo-que-dijo-lamine-en-la-expulsion-de-gerard-martin-no-le-hizo-gracia-f202612-v",
         "rejections": 2,
         "reason": "Generic report on player reactions to a match incident without significant disciplinary or legal consequences."
+      },
+      "url:https://www.footballfancast.com/arsenal-ready-to-make-antonio-nusa-transfer-champions-league": {
+        "title": "Arsenal ready to make Champions League star their most expensive signing in history",
+        "link": "https://www.footballfancast.com/arsenal-ready-to-make-antonio-nusa-transfer-champions-league",
+        "rejections": 2,
+        "reason": "Routine transfer speculation regarding Arsenal's interest in Antonio Nusa and potential record fee, lacking a confirmed bid or official agreement."
+      },
+      "title:arsenal ready to make champions league star their most expensive signing in history": {
+        "title": "Arsenal ready to make Champions League star their most expensive signing in history",
+        "link": "https://www.footballfancast.com/arsenal-ready-to-make-antonio-nusa-transfer-champions-league",
+        "rejections": 2,
+        "reason": "Routine transfer speculation regarding Arsenal's interest in Antonio Nusa and potential record fee, lacking a confirmed bid or official agreement."
       }
     }
   },
