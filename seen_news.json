@@ -12294,18 +12294,18 @@
         "last_reason": "This is a routine where-to-watch guide and TV schedule, which is explicitly excluded from publication."
       },
       "url:https://bulinews.com/barcelona-join-chelsea-and-bayern-race-for-khvicha-kvaratskhelia-younger-brother": {
-        "count": 1,
+        "count": 2,
         "title": "Barcelona join Chelsea and Bayern in race for PSG star's younger brother",
         "link": "https://bulinews.com/barcelona-join-chelsea-and-bayern-race-for-khvicha-kvaratskhelia-younger-brother",
         "last_score": 53,
-        "last_reason": "This is routine transfer speculation and vague interest involving multiple clubs without a confirmed bid or decisive negotiation."
+        "last_reason": "Routine transfer speculation and vague interest without a confirmed bid, signed contract, or decisive negotiation."
       },
       "title:barcelona join chelsea and bayern in race for psg stars younger brother": {
-        "count": 1,
+        "count": 2,
         "title": "Barcelona join Chelsea and Bayern in race for PSG star's younger brother",
         "link": "https://bulinews.com/barcelona-join-chelsea-and-bayern-race-for-khvicha-kvaratskhelia-younger-brother",
         "last_score": 53,
-        "last_reason": "This is routine transfer speculation and vague interest involving multiple clubs without a confirmed bid or decisive negotiation."
+        "last_reason": "Routine transfer speculation and vague interest without a confirmed bid, signed contract, or decisive negotiation."
       }
     },
     "blacklist": {
@@ -14888,6 +14888,18 @@
         "link": "https://www.101greatgoals.com/football/premier-league/boxing-day-football-on-tv-games-live-sky-sports-tnt-fixtures-schedule-teams-matches-christmas",
         "rejections": 2,
         "reason": "This is a routine where-to-watch guide and TV schedule, which is explicitly excluded from publication."
+      },
+      "url:https://bulinews.com/barcelona-join-chelsea-and-bayern-race-for-khvicha-kvaratskhelia-younger-brother": {
+        "title": "Barcelona join Chelsea and Bayern in race for PSG star's younger brother",
+        "link": "https://bulinews.com/barcelona-join-chelsea-and-bayern-race-for-khvicha-kvaratskhelia-younger-brother",
+        "rejections": 2,
+        "reason": "Routine transfer speculation and vague interest without a confirmed bid, signed contract, or decisive negotiation."
+      },
+      "title:barcelona join chelsea and bayern in race for psg stars younger brother": {
+        "title": "Barcelona join Chelsea and Bayern in race for PSG star's younger brother",
+        "link": "https://bulinews.com/barcelona-join-chelsea-and-bayern-race-for-khvicha-kvaratskhelia-younger-brother",
+        "rejections": 2,
+        "reason": "Routine transfer speculation and vague interest without a confirmed bid, signed contract, or decisive negotiation."
       }
     }
   },
