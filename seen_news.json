@@ -12280,32 +12280,32 @@
         "last_reason": "Contains routine post-match manager quotes and reactions rather than major news."
       },
       "url:https://as.com/futbol/balde-misterio-por-navidad-f202612-n": {
-        "count": 1,
+        "count": 2,
         "title": "Balde: misterio por Navidad",
         "link": "https://as.com/futbol/balde-misterio-por-navidad-f202612-n",
-        "last_score": 40,
-        "last_reason": "Routine transfer speculation and rumors about Alejandro Balde without any official bid, confirmed negotiation, or completed deal."
+        "last_score": 30,
+        "last_reason": "Routine transfer speculation about Alejandro Balde without a concrete deal or official development."
       },
       "title:balde misterio por navidad": {
-        "count": 1,
+        "count": 2,
         "title": "Balde: misterio por Navidad",
         "link": "https://as.com/futbol/balde-misterio-por-navidad-f202612-n",
-        "last_score": 40,
-        "last_reason": "Routine transfer speculation and rumors about Alejandro Balde without any official bid, confirmed negotiation, or completed deal."
+        "last_score": 30,
+        "last_reason": "Routine transfer speculation about Alejandro Balde without a concrete deal or official development."
       },
       "url:https://frenchfootballweekly.com/2026/12/21/2030-world-cup-the-threat-to-morocco": {
-        "count": 1,
+        "count": 2,
         "title": "2030 World Cup, the threat to Morocco",
         "link": "https://frenchfootballweekly.com/2026/12/21/2030-world-cup-the-threat-to-morocco",
-        "last_score": 45,
-        "last_reason": "Vague speculation and reporting regarding tensions over the 2030 World Cup organization without a concrete official governance decision."
+        "last_score": 40,
+        "last_reason": "Vague opinion piece regarding the 2030 World Cup without specific official governance or legal decisions."
       },
       "title:2030 world cup the threat to morocco": {
-        "count": 1,
+        "count": 2,
         "title": "2030 World Cup, the threat to Morocco",
         "link": "https://frenchfootballweekly.com/2026/12/21/2030-world-cup-the-threat-to-morocco",
-        "last_score": 45,
-        "last_reason": "Vague speculation and reporting regarding tensions over the 2030 World Cup organization without a concrete official governance decision."
+        "last_score": 40,
+        "last_reason": "Vague opinion piece regarding the 2030 World Cup without specific official governance or legal decisions."
       }
     },
     "blacklist": {
@@ -14936,6 +14936,30 @@
         "link": "https://www.football365.com/news/opinion-aston-villa-beat-feeble-chelsea-ego-driven-gary-neville-terrible-john-brooks",
         "rejections": 2,
         "reason": "Generic opinion and commentary piece rather than a factual news report about the match."
+      },
+      "url:https://as.com/futbol/balde-misterio-por-navidad-f202612-n": {
+        "title": "Balde: misterio por Navidad",
+        "link": "https://as.com/futbol/balde-misterio-por-navidad-f202612-n",
+        "rejections": 2,
+        "reason": "Routine transfer speculation about Alejandro Balde without a concrete deal or official development."
+      },
+      "title:balde misterio por navidad": {
+        "title": "Balde: misterio por Navidad",
+        "link": "https://as.com/futbol/balde-misterio-por-navidad-f202612-n",
+        "rejections": 2,
+        "reason": "Routine transfer speculation about Alejandro Balde without a concrete deal or official development."
+      },
+      "url:https://frenchfootballweekly.com/2026/12/21/2030-world-cup-the-threat-to-morocco": {
+        "title": "2030 World Cup, the threat to Morocco",
+        "link": "https://frenchfootballweekly.com/2026/12/21/2030-world-cup-the-threat-to-morocco",
+        "rejections": 2,
+        "reason": "Vague opinion piece regarding the 2030 World Cup without specific official governance or legal decisions."
+      },
+      "title:2030 world cup the threat to morocco": {
+        "title": "2030 World Cup, the threat to Morocco",
+        "link": "https://frenchfootballweekly.com/2026/12/21/2030-world-cup-the-threat-to-morocco",
+        "rejections": 2,
+        "reason": "Vague opinion piece regarding the 2030 World Cup without specific official governance or legal decisions."
       }
     }
   },
