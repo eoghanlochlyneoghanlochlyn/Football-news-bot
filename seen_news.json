@@ -1,18 +1,4 @@
 {
-  "https://www.fourfourtwo.com/person/player/henry-winter-unai-emery-still-doesnt-get-the-respect-he-deserves-even-after-turning-summer-transfer-profit-into-11-game-unbeaten-run": {
-    "title": "HENRY WINTER: Unai Emery still doesn't get the respect he deserves even after turning summer transfer profit into 11-game unbeaten run",
-    "normalized_title": "henry winter unai emery still doesnt get the respect he deserves even after turning summer transfer profit into 11-game unbeaten run",
-    "source": "FourFourTwo",
-    "published": "2026-12-14T10:36:55+00:00",
-    "sent_at": "2026-12-14T10:45:54.879556+00:00"
-  },
-  "https://www.caughtoffside.com/2026/12/14/arsenal-weigh-january-move-for-forward-serie-a": {
-    "title": "Arsenal weigh January move for forward averaging a goal every 108 league minutes",
-    "normalized_title": "arsenal weigh january move for forward averaging a goal every 108 league minutes",
-    "source": "CaughtOffside",
-    "published": "2026-12-14T10:41:14+00:00",
-    "sent_at": "2026-12-14T10:46:03.028967+00:00"
-  },
   "https://football-italia.net/athekame-says-no-to-january-milan-return": {
     "title": "Athekame says no to January Milan return after shining on Lyon loan",
     "normalized_title": "athekame says no to january milan return after shining on lyon loan",
@@ -10943,18 +10929,46 @@
         "last_reason": "Routine transfer speculation regarding Amad Diallo with no bids or concrete negotiations reported."
       },
       "url:https://football-italia.net/newspaper-milan-top-3-targets-replace-gila": {
-        "count": 1,
+        "count": 2,
         "title": "Newspaper names Milan’s three top targets to replace Gila",
         "link": "https://football-italia.net/newspaper-milan-top-3-targets-replace-gila",
-        "last_score": 65,
-        "last_reason": "Speculative newspaper reporting on potential replacement targets for an injured player without confirmed bids or agreements."
+        "last_score": 60,
+        "last_reason": "Routine transfer speculation linking various players as replacement targets for an injured player without concrete bids or finalized deals."
       },
       "title:newspaper names milans three top targets to replace gila": {
-        "count": 1,
+        "count": 2,
         "title": "Newspaper names Milan’s three top targets to replace Gila",
         "link": "https://football-italia.net/newspaper-milan-top-3-targets-replace-gila",
-        "last_score": 65,
-        "last_reason": "Speculative newspaper reporting on potential replacement targets for an injured player without confirmed bids or agreements."
+        "last_score": 60,
+        "last_reason": "Routine transfer speculation linking various players as replacement targets for an injured player without concrete bids or finalized deals."
+      },
+      "url:https://www.football365.com/news/liverpool-alejandro-balde-man-utd-transfer-decision-offer-confirmed": {
+        "count": 1,
+        "title": "Alejandro Balde reaches Liverpool, Man Utd transfer decision after offer is confirmed",
+        "link": "https://www.football365.com/news/liverpool-alejandro-balde-man-utd-transfer-decision-offer-confirmed",
+        "last_score": 58,
+        "last_reason": "Vague transfer reports about reported offers and interest without definitive agreements or official confirmation."
+      },
+      "title:alejandro balde reaches liverpool man utd transfer decision after offer is confirmed": {
+        "count": 1,
+        "title": "Alejandro Balde reaches Liverpool, Man Utd transfer decision after offer is confirmed",
+        "link": "https://www.football365.com/news/liverpool-alejandro-balde-man-utd-transfer-decision-offer-confirmed",
+        "last_score": 58,
+        "last_reason": "Vague transfer reports about reported offers and interest without definitive agreements or official confirmation."
+      },
+      "url:https://www.football365.com/news/premier-league-team-of-the-season-so-far-2026-27": {
+        "count": 1,
+        "title": "Bruno Fernandes partners Wirtz but still no Arsenal players in Prem XI of the season so far",
+        "link": "https://www.football365.com/news/premier-league-team-of-the-season-so-far-2026-27",
+        "last_score": 28,
+        "last_reason": "Generic team of the season ranking/list without any meaningful news event or official development."
+      },
+      "title:bruno fernandes partners wirtz but still no arsenal players in prem xi of the season so far": {
+        "count": 1,
+        "title": "Bruno Fernandes partners Wirtz but still no Arsenal players in Prem XI of the season so far",
+        "link": "https://www.football365.com/news/premier-league-team-of-the-season-so-far-2026-27",
+        "last_score": 28,
+        "last_reason": "Generic team of the season ranking/list without any meaningful news event or official development."
       }
     },
     "blacklist": {
@@ -11653,6 +11667,18 @@
         "link": "https://www.caughtoffside.com/2026/12/21/from-spain-struggling-man-united-winger-draws-interest",
         "rejections": 2,
         "reason": "Routine transfer speculation regarding Amad Diallo with no bids or concrete negotiations reported."
+      },
+      "url:https://football-italia.net/newspaper-milan-top-3-targets-replace-gila": {
+        "title": "Newspaper names Milan’s three top targets to replace Gila",
+        "link": "https://football-italia.net/newspaper-milan-top-3-targets-replace-gila",
+        "rejections": 2,
+        "reason": "Routine transfer speculation linking various players as replacement targets for an injured player without concrete bids or finalized deals."
+      },
+      "title:newspaper names milans three top targets to replace gila": {
+        "title": "Newspaper names Milan’s three top targets to replace Gila",
+        "link": "https://football-italia.net/newspaper-milan-top-3-targets-replace-gila",
+        "rejections": 2,
+        "reason": "Routine transfer speculation linking various players as replacement targets for an injured player without concrete bids or finalized deals."
       }
     }
   },
