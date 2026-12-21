@@ -1,18 +1,4 @@
 {
-  "https://www.football365.com/match-preview/hull-vs-tottenham-prediction-the-tigers-to-maintain-their-unbeaten-home-record": {
-    "title": "Hull vs Tottenham prediction: The Tigers to maintain their unbeaten home record",
-    "normalized_title": "hull vs tottenham prediction the tigers to maintain their unbeaten home record",
-    "source": "Football365",
-    "published": "2026-12-14T10:30:42+00:00",
-    "sent_at": "2026-12-14T10:31:14.882985+00:00"
-  },
-  "https://www.football365.com/news/man-utd-teen-shea-lacey-must-start-peter-schmeichel-praise": {
-    "title": "Man Utd teen ‘has to start’ every game as analyst gives three big reasons amid Schmeichel praise",
-    "normalized_title": "man utd teen has to start every game as analyst gives three big reasons amid schmeichel praise",
-    "source": "Football365",
-    "published": "2026-12-14T10:34:05+00:00",
-    "sent_at": "2026-12-14T10:35:44.477442+00:00"
-  },
   "https://www.fourfourtwo.com/person/player/henry-winter-unai-emery-still-doesnt-get-the-respect-he-deserves-even-after-turning-summer-transfer-profit-into-11-game-unbeaten-run": {
     "title": "HENRY WINTER: Unai Emery still doesn't get the respect he deserves even after turning summer transfer profit into 11-game unbeaten run",
     "normalized_title": "henry winter unai emery still doesnt get the respect he deserves even after turning summer transfer profit into 11-game unbeaten run",
@@ -10943,18 +10929,32 @@
         "last_reason": "Routine match report summarizing a Bundesliga game without significant distinctive news value."
       },
       "url:https://www.caughtoffside.com/2026/12/21/from-spain-struggling-man-united-winger-draws-interest": {
-        "count": 1,
+        "count": 2,
         "title": "From Spain: Struggling Man United winger draws interest from La Liga & Serie A",
         "link": "https://www.caughtoffside.com/2026/12/21/from-spain-struggling-man-united-winger-draws-interest",
         "last_score": 58,
-        "last_reason": "Routine transfer speculation involving vague interest and monitoring without any confirmed bids, agreements, or decisive negotiations."
+        "last_reason": "Routine transfer speculation regarding Amad Diallo with no bids or concrete negotiations reported."
       },
       "title:from spain struggling man united winger draws interest from la liga & serie a": {
-        "count": 1,
+        "count": 2,
         "title": "From Spain: Struggling Man United winger draws interest from La Liga & Serie A",
         "link": "https://www.caughtoffside.com/2026/12/21/from-spain-struggling-man-united-winger-draws-interest",
         "last_score": 58,
-        "last_reason": "Routine transfer speculation involving vague interest and monitoring without any confirmed bids, agreements, or decisive negotiations."
+        "last_reason": "Routine transfer speculation regarding Amad Diallo with no bids or concrete negotiations reported."
+      },
+      "url:https://football-italia.net/newspaper-milan-top-3-targets-replace-gila": {
+        "count": 1,
+        "title": "Newspaper names Milan’s three top targets to replace Gila",
+        "link": "https://football-italia.net/newspaper-milan-top-3-targets-replace-gila",
+        "last_score": 65,
+        "last_reason": "Speculative newspaper reporting on potential replacement targets for an injured player without confirmed bids or agreements."
+      },
+      "title:newspaper names milans three top targets to replace gila": {
+        "count": 1,
+        "title": "Newspaper names Milan’s three top targets to replace Gila",
+        "link": "https://football-italia.net/newspaper-milan-top-3-targets-replace-gila",
+        "last_score": 65,
+        "last_reason": "Speculative newspaper reporting on potential replacement targets for an injured player without confirmed bids or agreements."
       }
     },
     "blacklist": {
@@ -11641,6 +11641,18 @@
         "link": "https://frenchfootballweekly.com/2026/12/21/bundesliga-bayern-munich-concludes-2026-by-dominating-werder-bremen",
         "rejections": 2,
         "reason": "Routine match report summarizing a Bundesliga game without significant distinctive news value."
+      },
+      "url:https://www.caughtoffside.com/2026/12/21/from-spain-struggling-man-united-winger-draws-interest": {
+        "title": "From Spain: Struggling Man United winger draws interest from La Liga & Serie A",
+        "link": "https://www.caughtoffside.com/2026/12/21/from-spain-struggling-man-united-winger-draws-interest",
+        "rejections": 2,
+        "reason": "Routine transfer speculation regarding Amad Diallo with no bids or concrete negotiations reported."
+      },
+      "title:from spain struggling man united winger draws interest from la liga & serie a": {
+        "title": "From Spain: Struggling Man United winger draws interest from La Liga & Serie A",
+        "link": "https://www.caughtoffside.com/2026/12/21/from-spain-struggling-man-united-winger-draws-interest",
+        "rejections": 2,
+        "reason": "Routine transfer speculation regarding Amad Diallo with no bids or concrete negotiations reported."
       }
     }
   },
