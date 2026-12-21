@@ -1,11 +1,4 @@
 {
-  "https://bulinews.com/every-day-helps-bayern-boss-offers-hope-over-olise-and-urbig-returns-ahead-werder-bremen-clash": {
-    "title": "\"Every day helps\" – Bayern boss offers hope over Olise and Urbig returns ahead of Werder Bremen clash",
-    "normalized_title": "every day helps – bayern boss offers hope over olise and urbig returns ahead of werder bremen clash",
-    "source": "Bulinews",
-    "published": "2026-12-14T12:58:00+00:00",
-    "sent_at": "2026-12-14T13:05:51.586480+00:00"
-  },
   "https://www.bbc.co.uk/sport/football/articles/crjwj515151yo": {
     "title": "Can Man Utd find an answer to their defensive mess?",
     "normalized_title": "can man utd find an answer to their defensive mess",
@@ -11223,18 +11216,32 @@
         "last_reason": "Speculative report on Bayern Munich's general stance on January signings, lacking a definitive decision or formal bid."
       },
       "url:https://www.101greatgoals.com/football/premier-league/marcus-rashford-tops-list-of-five-players-manchester-united-need-to-dump-in-january": {
-        "count": 1,
+        "count": 2,
         "title": "Rashford tops list of five players Manchester United need to dump in January",
         "link": "https://www.101greatgoals.com/football/premier-league/marcus-rashford-tops-list-of-five-players-manchester-united-need-to-dump-in-january",
-        "last_score": 28,
-        "last_reason": "Generic opinion piece and listicle regarding players a club should sell, lacking substantive news value."
+        "last_score": 38,
+        "last_reason": "Routine opinion piece and speculation about players Manchester United should sell."
       },
       "title:rashford tops list of five players manchester united need to dump in january": {
-        "count": 1,
+        "count": 2,
         "title": "Rashford tops list of five players Manchester United need to dump in January",
         "link": "https://www.101greatgoals.com/football/premier-league/marcus-rashford-tops-list-of-five-players-manchester-united-need-to-dump-in-january",
-        "last_score": 28,
-        "last_reason": "Generic opinion piece and listicle regarding players a club should sell, lacking substantive news value."
+        "last_score": 38,
+        "last_reason": "Routine opinion piece and speculation about players Manchester United should sell."
+      },
+      "url:https://www.fourfourtwo.com/person/player/i-honestly-dont-know-if-id-ever-have-recovered-if-newcastle-went-down-john-carver-on-living-the-job-24-7-his-mike-williamson-apology-and-the-banter-he-still-gives-alan-shearer": {
+        "count": 1,
+        "title": "“I honestly don’t know if I’d ever have recovered if Newcastle went down” John Carver on living the job 24/7, his Mike Williamson apology and the banter he still gives Alan Shearer",
+        "link": "https://www.fourfourtwo.com/person/player/i-honestly-dont-know-if-id-ever-have-recovered-if-newcastle-went-down-john-carver-on-living-the-job-24-7-his-mike-williamson-apology-and-the-banter-he-still-gives-alan-shearer",
+        "last_score": 20,
+        "last_reason": "Routine retrospective interview and biographical feature with a former coach containing no new breaking news."
+      },
+      "title:i honestly dont know if id ever have recovered if newcastle went down john carver on living the job 24/7 his mike williamson apology and the banter he still gives alan shearer": {
+        "count": 1,
+        "title": "“I honestly don’t know if I’d ever have recovered if Newcastle went down” John Carver on living the job 24/7, his Mike Williamson apology and the banter he still gives Alan Shearer",
+        "link": "https://www.fourfourtwo.com/person/player/i-honestly-dont-know-if-id-ever-have-recovered-if-newcastle-went-down-john-carver-on-living-the-job-24-7-his-mike-williamson-apology-and-the-banter-he-still-gives-alan-shearer",
+        "last_score": 20,
+        "last_reason": "Routine retrospective interview and biographical feature with a former coach containing no new breaking news."
       }
     },
     "blacklist": {
@@ -12305,6 +12312,18 @@
         "link": "https://bulinews.com/matthaus-warns-bayern-against-january-move-for-havertz-backs-injured-squad-recover",
         "rejections": 2,
         "reason": "Consists of a pundit's warning and opinion regarding a potential transfer, lacking confirmed official action."
+      },
+      "url:https://www.101greatgoals.com/football/premier-league/marcus-rashford-tops-list-of-five-players-manchester-united-need-to-dump-in-january": {
+        "title": "Rashford tops list of five players Manchester United need to dump in January",
+        "link": "https://www.101greatgoals.com/football/premier-league/marcus-rashford-tops-list-of-five-players-manchester-united-need-to-dump-in-january",
+        "rejections": 2,
+        "reason": "Routine opinion piece and speculation about players Manchester United should sell."
+      },
+      "title:rashford tops list of five players manchester united need to dump in january": {
+        "title": "Rashford tops list of five players Manchester United need to dump in January",
+        "link": "https://www.101greatgoals.com/football/premier-league/marcus-rashford-tops-list-of-five-players-manchester-united-need-to-dump-in-january",
+        "rejections": 2,
+        "reason": "Routine opinion piece and speculation about players Manchester United should sell."
       }
     }
   },
