@@ -11566,18 +11566,46 @@
         "last_reason": "Vague comments from a club chief about wanting to optimize the squad in winter without specific deals or actions."
       },
       "url:https://www.footballfancast.com/mateta-marcus-rashford-upgrade-now-wants-to-join-man-utd": {
-        "count": 1,
+        "count": 2,
         "title": "Fabrizio Romano: £25m Marcus Rashford upgrade now wants to join Man Utd",
         "link": "https://www.footballfancast.com/mateta-marcus-rashford-upgrade-now-wants-to-join-man-utd",
-        "last_score": 53,
-        "last_reason": "Recycled transfer speculation and opinion regarding a player linked with Manchester United."
+        "last_score": 48,
+        "last_reason": "Speculative transfer report mixed with general fan discussion."
       },
       "title:fabrizio romano £25m marcus rashford upgrade now wants to join man utd": {
-        "count": 1,
+        "count": 2,
         "title": "Fabrizio Romano: £25m Marcus Rashford upgrade now wants to join Man Utd",
         "link": "https://www.footballfancast.com/mateta-marcus-rashford-upgrade-now-wants-to-join-man-utd",
+        "last_score": 48,
+        "last_reason": "Speculative transfer report mixed with general fan discussion."
+      },
+      "url:https://www.football365.com/news/aston-villa-decision-signing-garnacho-chelsea": {
+        "count": 1,
+        "title": "Aston Villa reach final decision on signing Alejandro Garnacho from Chelsea",
+        "link": "https://www.football365.com/news/aston-villa-decision-signing-garnacho-chelsea",
         "last_score": 53,
-        "last_reason": "Recycled transfer speculation and opinion regarding a player linked with Manchester United."
+        "last_reason": "Unclear and confusing transfer rumor involving Aston Villa and Chelsea regarding Alejandro Garnacho."
+      },
+      "title:aston villa reach final decision on signing alejandro garnacho from chelsea": {
+        "count": 1,
+        "title": "Aston Villa reach final decision on signing Alejandro Garnacho from Chelsea",
+        "link": "https://www.football365.com/news/aston-villa-decision-signing-garnacho-chelsea",
+        "last_score": 53,
+        "last_reason": "Unclear and confusing transfer rumor involving Aston Villa and Chelsea regarding Alejandro Garnacho."
+      },
+      "url:https://www.cbssports.com/soccer/news/roberto-martinezs-possession-based-approach-can-suit-usmnt-if-given-time": {
+        "count": 1,
+        "title": "Roberto Martinez's possession-based approach can suit USMNT if given time",
+        "link": "https://www.cbssports.com/soccer/news/roberto-martinezs-possession-based-approach-can-suit-usmnt-if-given-time",
+        "last_score": 30,
+        "last_reason": "Generic tactical analysis and opinion piece on a managerial appointment."
+      },
+      "title:roberto martinezs possession-based approach can suit usmnt if given time": {
+        "count": 1,
+        "title": "Roberto Martinez's possession-based approach can suit USMNT if given time",
+        "link": "https://www.cbssports.com/soccer/news/roberto-martinezs-possession-based-approach-can-suit-usmnt-if-given-time",
+        "last_score": 30,
+        "last_reason": "Generic tactical analysis and opinion piece on a managerial appointment."
       }
     },
     "blacklist": {
@@ -13128,6 +13156,18 @@
         "link": "https://bulinews.com/schalke-chief-hoping-optimize-the-squad-winter-new-signing",
         "rejections": 2,
         "reason": "Vague comments from a club chief about wanting to optimize the squad in winter without specific deals or actions."
+      },
+      "url:https://www.footballfancast.com/mateta-marcus-rashford-upgrade-now-wants-to-join-man-utd": {
+        "title": "Fabrizio Romano: £25m Marcus Rashford upgrade now wants to join Man Utd",
+        "link": "https://www.footballfancast.com/mateta-marcus-rashford-upgrade-now-wants-to-join-man-utd",
+        "rejections": 2,
+        "reason": "Speculative transfer report mixed with general fan discussion."
+      },
+      "title:fabrizio romano £25m marcus rashford upgrade now wants to join man utd": {
+        "title": "Fabrizio Romano: £25m Marcus Rashford upgrade now wants to join Man Utd",
+        "link": "https://www.footballfancast.com/mateta-marcus-rashford-upgrade-now-wants-to-join-man-utd",
+        "rejections": 2,
+        "reason": "Speculative transfer report mixed with general fan discussion."
       }
     }
   },
@@ -13410,5 +13450,12 @@
     "source": "Football Italia",
     "published": "2026-12-21T15:46:45+00:00",
     "sent_at": "2026-12-21T15:51:31.215724+00:00"
+  },
+  "https://www.caughtoffside.com/2026/12/21/federico-chiesa-liverpool-january-exit-fabrizio-romano-serie-a": {
+    "title": "‘Ready to leave the club’: Fabrizio Romano confirms Liverpool fan favourite has made January transfer decision",
+    "normalized_title": "ready to leave the club fabrizio romano confirms liverpool fan favourite has made january transfer decision",
+    "source": "CaughtOffside",
+    "published": "2026-12-21T16:13:25+00:00",
+    "sent_at": "2026-12-21T16:16:30.833372+00:00"
   }
 }
