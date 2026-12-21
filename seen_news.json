@@ -1,11 +1,4 @@
 {
-  "https://www.caughtoffside.com/2026/12/14/man-united-offered-chance-to-bring-prolific-51m-star-back-to-the-premier-league": {
-    "title": "Man United offered chance to bring prolific £51m star back to the Premier League",
-    "normalized_title": "man united offered chance to bring prolific £51m star back to the premier league",
-    "source": "CaughtOffside",
-    "published": "2026-12-14T18:30:00+00:00",
-    "sent_at": "2026-12-14T18:35:51.993600+00:00"
-  },
   "https://bulinews.com/long-term-absentee-justin-lerma-returns-for-borussia-dortmund": {
     "title": "Long-term absentee Justin Lerma returns for Borussia Dortmund",
     "normalized_title": "long-term absentee justin lerma returns for borussia dortmund",
@@ -12019,6 +12012,20 @@
         "link": "https://bulinews.com/dortmund-show-desire-for-psv-dest-salzburg-look-hijack-regula-interest",
         "last_score": 43,
         "last_reason": "Routine transfer speculation regarding vague interest and potential moves without any confirmed bids or decisive negotiations."
+      },
+      "url:https://bulinews.com/leverkusen-plan-utilize-francis-onyeka-next-season": {
+        "count": 1,
+        "title": "Leverkusen plan to utilize Francis Onyeka next season after Elversberg displays",
+        "link": "https://bulinews.com/leverkusen-plan-utilize-francis-onyeka-next-season",
+        "last_score": 45,
+        "last_reason": "Routine player loan and future planning update without a concrete transfer or official major decision."
+      },
+      "title:leverkusen plan to utilize francis onyeka next season after elversberg displays": {
+        "count": 1,
+        "title": "Leverkusen plan to utilize Francis Onyeka next season after Elversberg displays",
+        "link": "https://bulinews.com/leverkusen-plan-utilize-francis-onyeka-next-season",
+        "last_score": 45,
+        "last_reason": "Routine player loan and future planning update without a concrete transfer or official major decision."
       }
     },
     "blacklist": {
@@ -14490,5 +14497,12 @@
     "source": "Football Italia",
     "published": "2026-12-21T18:30:32+00:00",
     "sent_at": "2026-12-21T18:31:36.142115+00:00"
+  },
+  "https://www.caughtoffside.com/2026/12/21/man-united-hold-direct-discussions-over-january-move-for-45m-rated-frenchman": {
+    "title": "Man United hold direct discussions over January move for £45m-rated Frenchman",
+    "normalized_title": "man united hold direct discussions over january move for £45m-rated frenchman",
+    "source": "CaughtOffside",
+    "published": "2026-12-21T18:30:00+00:00",
+    "sent_at": "2026-12-21T18:36:09.770495+00:00"
   }
 }
