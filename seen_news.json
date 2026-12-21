@@ -1,11 +1,4 @@
 {
-  "https://www.caughtoffside.com/2026/12/14/pochettino-pinpoints-where-man-united-went-wrong-palace": {
-    "title": "“We were punished” – Pochettino pinpoints where Man United went wrong at Palace",
-    "normalized_title": "we were punished – pochettino pinpoints where man united went wrong at palace",
-    "source": "CaughtOffside",
-    "published": "2026-12-14T06:22:55+00:00",
-    "sent_at": "2026-12-14T06:31:27.032587+00:00"
-  },
   "https://www.football365.com/news/man-utd-heaven-zirkzee-slammed-championship-standard-luckhurst": {
     "title": "Man Utd duo slammed for being ‘Championship standard’ as one ‘should not be playing’",
     "normalized_title": "man utd duo slammed for being championship standard as one should not be playing",
@@ -10556,6 +10549,20 @@
         "link": "https://www.caughtoffside.com/2026/12/21/bruno-fernandes-big-man-united-claim-after-latest-defeat",
         "last_score": 68,
         "last_reason": "Post-match reaction and player quotes following a regular league match, representing routine commentary rather than major club news."
+      },
+      "url:https://www.footballfancast.com/ipswich-considering-move-for-oneil-replacement-kim-hellberg-manager": {
+        "count": 1,
+        "title": "Ipswich considering move for O'Neil replacement who's averaging over two points a game",
+        "link": "https://www.footballfancast.com/ipswich-considering-move-for-oneil-replacement-kim-hellberg-manager",
+        "last_score": 65,
+        "last_reason": "Routine managerial speculation and vague links without advanced negotiations or official confirmation."
+      },
+      "title:ipswich considering move for oneil replacement whos averaging over two points a game": {
+        "count": 1,
+        "title": "Ipswich considering move for O'Neil replacement who's averaging over two points a game",
+        "link": "https://www.footballfancast.com/ipswich-considering-move-for-oneil-replacement-kim-hellberg-manager",
+        "last_score": 65,
+        "last_reason": "Routine managerial speculation and vague links without advanced negotiations or official confirmation."
       }
     },
     "blacklist": {
@@ -10675,5 +10682,12 @@
     "source": "Bulinews",
     "published": "2026-12-21T06:15:00+00:00",
     "sent_at": "2026-12-21T06:21:05.367879+00:00"
+  },
+  "https://www.caughtoffside.com/2026/12/21/bruno-fernandes-big-man-united-claim-after-latest-defeat": {
+    "title": "“It won’t happen” – Bruno Fernandes makes big Man United claim after latest defeat",
+    "normalized_title": "it wont happen – bruno fernandes makes big man united claim after latest defeat",
+    "source": "CaughtOffside",
+    "published": "2026-12-21T06:34:17+00:00",
+    "sent_at": "2026-12-21T06:41:18.146015+00:00"
   }
 }
