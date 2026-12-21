@@ -1,11 +1,4 @@
 {
-  "https://football-italia.net/serie-a-juventus-1-2-monza-unexpected-collapse": {
-    "title": "Serie A | Juventus 1-2 Monza: Unexpected collapse for Old Lady",
-    "normalized_title": "serie a | juventus 1-2 monza unexpected collapse for old lady",
-    "source": "Football Italia",
-    "published": "2026-12-14T21:38:45+00:00",
-    "sent_at": "2026-12-14T21:41:00.170804+00:00"
-  },
   "https://www.caughtoffside.com/2026/12/14/chelsea-and-arsenal-battle-for-e50m-rated-la-liga-defender": {
     "title": "Chelsea and Arsenal battle for €50m-rated La Liga defender",
     "normalized_title": "chelsea and arsenal battle for €50m-rated la liga defender",
@@ -12259,18 +12252,18 @@
         "last_reason": "Speculation regarding candidates for a sporting director role without a concrete appointment or advanced negotiation."
       },
       "url:https://www.caughtoffside.com/2026/12/21/liverpool-scouts-identify-exciting-argentine-talent-who-has-already-made-club-history": {
-        "count": 1,
+        "count": 2,
         "title": "Liverpool scouts identify exciting Argentine talent who has already made club history",
         "link": "https://www.caughtoffside.com/2026/12/21/liverpool-scouts-identify-exciting-argentine-talent-who-has-already-made-club-history",
         "last_score": 58,
-        "last_reason": "Routine scouting interest and monitoring of a young player without a formal bid or advanced transfer development."
+        "last_reason": "Routine scouting interest and monitoring of a young player without any formal bids or advanced negotiations."
       },
       "title:liverpool scouts identify exciting argentine talent who has already made club history": {
-        "count": 1,
+        "count": 2,
         "title": "Liverpool scouts identify exciting Argentine talent who has already made club history",
         "link": "https://www.caughtoffside.com/2026/12/21/liverpool-scouts-identify-exciting-argentine-talent-who-has-already-made-club-history",
         "last_score": 58,
-        "last_reason": "Routine scouting interest and monitoring of a young player without a formal bid or advanced transfer development."
+        "last_reason": "Routine scouting interest and monitoring of a young player without any formal bids or advanced negotiations."
       }
     },
     "blacklist": {
@@ -14805,6 +14798,18 @@
         "link": "https://bulinews.com/former-borussia-dortmund-boss-among-contenders-replace-wilcox-manchester-united",
         "rejections": 2,
         "reason": "Speculation regarding candidates for a sporting director role without a concrete appointment or advanced negotiation."
+      },
+      "url:https://www.caughtoffside.com/2026/12/21/liverpool-scouts-identify-exciting-argentine-talent-who-has-already-made-club-history": {
+        "title": "Liverpool scouts identify exciting Argentine talent who has already made club history",
+        "link": "https://www.caughtoffside.com/2026/12/21/liverpool-scouts-identify-exciting-argentine-talent-who-has-already-made-club-history",
+        "rejections": 2,
+        "reason": "Routine scouting interest and monitoring of a young player without any formal bids or advanced negotiations."
+      },
+      "title:liverpool scouts identify exciting argentine talent who has already made club history": {
+        "title": "Liverpool scouts identify exciting Argentine talent who has already made club history",
+        "link": "https://www.caughtoffside.com/2026/12/21/liverpool-scouts-identify-exciting-argentine-talent-who-has-already-made-club-history",
+        "rejections": 2,
+        "reason": "Routine scouting interest and monitoring of a young player without any formal bids or advanced negotiations."
       }
     }
   },
