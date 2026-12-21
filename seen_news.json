@@ -12245,18 +12245,32 @@
         "last_reason": "Routine transfer speculation regarding a meeting and potential January target."
       },
       "url:https://bulinews.com/former-borussia-dortmund-boss-among-contenders-replace-wilcox-manchester-united": {
-        "count": 1,
+        "count": 2,
         "title": "Former Borussia Dortmund boss among contenders to replace Wilcox at Manchester United",
         "link": "https://bulinews.com/former-borussia-dortmund-boss-among-contenders-replace-wilcox-manchester-united",
         "last_score": 68,
-        "last_reason": "Vague speculation linking a former Borussia Dortmund figure to a vacant role at Manchester United."
+        "last_reason": "Speculation regarding candidates for a sporting director role without a concrete appointment or advanced negotiation."
       },
       "title:former borussia dortmund boss among contenders to replace wilcox at manchester united": {
-        "count": 1,
+        "count": 2,
         "title": "Former Borussia Dortmund boss among contenders to replace Wilcox at Manchester United",
         "link": "https://bulinews.com/former-borussia-dortmund-boss-among-contenders-replace-wilcox-manchester-united",
         "last_score": 68,
-        "last_reason": "Vague speculation linking a former Borussia Dortmund figure to a vacant role at Manchester United."
+        "last_reason": "Speculation regarding candidates for a sporting director role without a concrete appointment or advanced negotiation."
+      },
+      "url:https://www.caughtoffside.com/2026/12/21/liverpool-scouts-identify-exciting-argentine-talent-who-has-already-made-club-history": {
+        "count": 1,
+        "title": "Liverpool scouts identify exciting Argentine talent who has already made club history",
+        "link": "https://www.caughtoffside.com/2026/12/21/liverpool-scouts-identify-exciting-argentine-talent-who-has-already-made-club-history",
+        "last_score": 58,
+        "last_reason": "Routine scouting interest and monitoring of a young player without a formal bid or advanced transfer development."
+      },
+      "title:liverpool scouts identify exciting argentine talent who has already made club history": {
+        "count": 1,
+        "title": "Liverpool scouts identify exciting Argentine talent who has already made club history",
+        "link": "https://www.caughtoffside.com/2026/12/21/liverpool-scouts-identify-exciting-argentine-talent-who-has-already-made-club-history",
+        "last_score": 58,
+        "last_reason": "Routine scouting interest and monitoring of a young player without a formal bid or advanced transfer development."
       }
     },
     "blacklist": {
@@ -14779,6 +14793,18 @@
         "link": "https://football-italia.net/report-emerson-palmieri-agent-met-juventus",
         "rejections": 2,
         "reason": "Routine transfer speculation regarding a meeting and potential January target."
+      },
+      "url:https://bulinews.com/former-borussia-dortmund-boss-among-contenders-replace-wilcox-manchester-united": {
+        "title": "Former Borussia Dortmund boss among contenders to replace Wilcox at Manchester United",
+        "link": "https://bulinews.com/former-borussia-dortmund-boss-among-contenders-replace-wilcox-manchester-united",
+        "rejections": 2,
+        "reason": "Speculation regarding candidates for a sporting director role without a concrete appointment or advanced negotiation."
+      },
+      "title:former borussia dortmund boss among contenders to replace wilcox at manchester united": {
+        "title": "Former Borussia Dortmund boss among contenders to replace Wilcox at Manchester United",
+        "link": "https://bulinews.com/former-borussia-dortmund-boss-among-contenders-replace-wilcox-manchester-united",
+        "rejections": 2,
+        "reason": "Speculation regarding candidates for a sporting director role without a concrete appointment or advanced negotiation."
       }
     }
   },
