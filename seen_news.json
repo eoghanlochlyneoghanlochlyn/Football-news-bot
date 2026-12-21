@@ -11489,18 +11489,18 @@
         "last_reason": "Generic opinion piece and statistical commentary without formal club announcements or hard news."
       },
       "url:https://www.football365.com/news/rooney-disagrees-bruno-fernandes-man-utd-relegation-verdict": {
-        "count": 1,
+        "count": 2,
         "title": "Rooney disagrees with Bruno Fernandes in Man Utd relegation verdict amid Glazers ‘nightmare’",
         "link": "https://www.football365.com/news/rooney-disagrees-bruno-fernandes-man-utd-relegation-verdict",
         "last_score": 48,
-        "last_reason": "Opinion commentary and quotes regarding a potential relegation without official club or factual news backing."
+        "last_reason": "The item is based on opinions and commentary by Wayne Rooney regarding Manchester United's league status rather than a concrete club decision or event."
       },
       "title:rooney disagrees with bruno fernandes in man utd relegation verdict amid glazers nightmare": {
-        "count": 1,
+        "count": 2,
         "title": "Rooney disagrees with Bruno Fernandes in Man Utd relegation verdict amid Glazers ‘nightmare’",
         "link": "https://www.football365.com/news/rooney-disagrees-bruno-fernandes-man-utd-relegation-verdict",
         "last_score": 48,
-        "last_reason": "Opinion commentary and quotes regarding a potential relegation without official club or factual news backing."
+        "last_reason": "The item is based on opinions and commentary by Wayne Rooney regarding Manchester United's league status rather than a concrete club decision or event."
       }
     },
     "blacklist": {
@@ -12967,6 +12967,18 @@
         "link": "https://www.football365.com/news/man-utd-form-comparison-relegated-premier-league-teams",
         "rejections": 2,
         "reason": "Generic opinion piece and statistical commentary without formal club announcements or hard news."
+      },
+      "url:https://www.football365.com/news/rooney-disagrees-bruno-fernandes-man-utd-relegation-verdict": {
+        "title": "Rooney disagrees with Bruno Fernandes in Man Utd relegation verdict amid Glazers ‘nightmare’",
+        "link": "https://www.football365.com/news/rooney-disagrees-bruno-fernandes-man-utd-relegation-verdict",
+        "rejections": 2,
+        "reason": "The item is based on opinions and commentary by Wayne Rooney regarding Manchester United's league status rather than a concrete club decision or event."
+      },
+      "title:rooney disagrees with bruno fernandes in man utd relegation verdict amid glazers nightmare": {
+        "title": "Rooney disagrees with Bruno Fernandes in Man Utd relegation verdict amid Glazers ‘nightmare’",
+        "link": "https://www.football365.com/news/rooney-disagrees-bruno-fernandes-man-utd-relegation-verdict",
+        "rejections": 2,
+        "reason": "The item is based on opinions and commentary by Wayne Rooney regarding Manchester United's league status rather than a concrete club decision or event."
       }
     }
   },
@@ -13235,5 +13247,12 @@
     "source": "Football365",
     "published": "2026-12-21T15:35:10+00:00",
     "sent_at": "2026-12-21T15:37:07.189956+00:00"
+  },
+  "https://as.com/futbol/bartomeu-y-un-hermano-de-messi-imputados-por-un-delito-fiscal-f202612-n": {
+    "title": "El Barça, Bartomeu y un hermano de Messi, imputados por un delito fiscal",
+    "normalized_title": "el barça bartomeu y un hermano de messi imputados por un delito fiscal",
+    "source": "AS - Barcelona",
+    "published": "2026-12-21T15:27:49+00:00",
+    "sent_at": "2026-12-21T15:41:23.264056+00:00"
   }
 }
