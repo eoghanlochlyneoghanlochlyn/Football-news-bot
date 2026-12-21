@@ -11172,6 +11172,20 @@
         "link": "https://frenchfootballweekly.com/2026/12/21/real-madrid-jose-mourinho-puts-a-huge-stop-to-the-departure-rumors-around-thiago-pitarch",
         "last_score": 68,
         "last_reason": "Speculative report regarding departure rumors and managerial comments on a young player."
+      },
+      "url:https://football-italia.net/15-italians-serie-a-stars-tevez-testimonial": {
+        "count": 1,
+        "title": "15 former Italy internationals and Serie A stars involved in Tevez testimonial",
+        "link": "https://football-italia.net/15-italians-serie-a-stars-tevez-testimonial",
+        "last_score": 40,
+        "last_reason": "Covers an exhibition testimonial match for Carlos Tevez, which lacks competitive news value."
+      },
+      "title:15 former italy internationals and serie a stars involved in tevez testimonial": {
+        "count": 1,
+        "title": "15 former Italy internationals and Serie A stars involved in Tevez testimonial",
+        "link": "https://football-italia.net/15-italians-serie-a-stars-tevez-testimonial",
+        "last_score": 40,
+        "last_reason": "Covers an exhibition testimonial match for Carlos Tevez, which lacks competitive news value."
       }
     },
     "blacklist": {
@@ -12357,5 +12371,12 @@
     "source": "Football365",
     "published": "2026-12-21T12:31:14+00:00",
     "sent_at": "2026-12-21T12:36:00.927713+00:00"
+  },
+  "https://www.footballfancast.com/mateta-alternative-man-utd-hold-transfer-talks-vangelis-pavlidis": {
+    "title": "Mateta alternative: Man Utd hold talks to sign \"one of the best strikers in Europe\"",
+    "normalized_title": "mateta alternative man utd hold talks to sign one of the best strikers in europe",
+    "source": "FootballFanCast",
+    "published": "2026-12-21T12:40:12+00:00",
+    "sent_at": "2026-12-21T12:41:10.665869+00:00"
   }
 }
