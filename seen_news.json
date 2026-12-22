@@ -12483,18 +12483,18 @@
         "last_reason": "Deals with routine contract stalling and speculation regarding a young player without a definitive transfer outcome."
       },
       "url:https://www.fourfourtwo.com/competition/the-four-premier-league-teams-that-beat-the-bottom-at-christmas-curse": {
-        "count": 1,
+        "count": 2,
         "title": "The four Premier League teams that beat the bottom-at-Christmas curse",
         "link": "https://www.fourfourtwo.com/competition/the-four-premier-league-teams-that-beat-the-bottom-at-christmas-curse",
-        "last_score": 40,
-        "last_reason": "An evergreen statistical listicle and historical trivia piece rather than breaking or urgent news."
+        "last_score": 45,
+        "last_reason": "This is an evergreen statistical feature article and historical trivia piece rather than a breaking news event."
       },
       "title:the four premier league teams that beat the bottom-at-christmas curse": {
-        "count": 1,
+        "count": 2,
         "title": "The four Premier League teams that beat the bottom-at-Christmas curse",
         "link": "https://www.fourfourtwo.com/competition/the-four-premier-league-teams-that-beat-the-bottom-at-christmas-curse",
-        "last_score": 40,
-        "last_reason": "An evergreen statistical listicle and historical trivia piece rather than breaking or urgent news."
+        "last_score": 45,
+        "last_reason": "This is an evergreen statistical feature article and historical trivia piece rather than a breaking news event."
       }
     },
     "blacklist": {
@@ -15389,6 +15389,18 @@
         "link": "https://thehardtackle.com/transfer-news/2026/12/22/rio-ngumoha-stalling-liverpool-renewal-but-bayern-munich-move-ruled-out",
         "rejections": 2,
         "reason": "Deals with routine contract stalling and speculation regarding a young player without a definitive transfer outcome."
+      },
+      "url:https://www.fourfourtwo.com/competition/the-four-premier-league-teams-that-beat-the-bottom-at-christmas-curse": {
+        "title": "The four Premier League teams that beat the bottom-at-Christmas curse",
+        "link": "https://www.fourfourtwo.com/competition/the-four-premier-league-teams-that-beat-the-bottom-at-christmas-curse",
+        "rejections": 2,
+        "reason": "This is an evergreen statistical feature article and historical trivia piece rather than a breaking news event."
+      },
+      "title:the four premier league teams that beat the bottom-at-christmas curse": {
+        "title": "The four Premier League teams that beat the bottom-at-Christmas curse",
+        "link": "https://www.fourfourtwo.com/competition/the-four-premier-league-teams-that-beat-the-bottom-at-christmas-curse",
+        "rejections": 2,
+        "reason": "This is an evergreen statistical feature article and historical trivia piece rather than a breaking news event."
       }
     }
   },
