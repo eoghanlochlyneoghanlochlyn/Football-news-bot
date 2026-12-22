@@ -13092,18 +13092,32 @@
         "last_reason": "Generic opinion piece and tactical commentary lacking hard news value."
       },
       "url:https://bulinews.com/german-gives-verdict-leroy-sane-hull-rumours": {
-        "count": 1,
+        "count": 2,
         "title": "German report gives verdict on Leroy Sané to Hull rumours",
         "link": "https://bulinews.com/german-gives-verdict-leroy-sane-hull-rumours",
-        "last_score": 25,
-        "last_reason": "Denial of a routine or unlikely transfer rumour without material new official club action."
+        "last_score": 40,
+        "last_reason": "Refutes routine transfer speculation/rumours without introducing a confirmed deal or major development."
       },
       "title:german report gives verdict on leroy sané to hull rumours": {
-        "count": 1,
+        "count": 2,
         "title": "German report gives verdict on Leroy Sané to Hull rumours",
         "link": "https://bulinews.com/german-gives-verdict-leroy-sane-hull-rumours",
-        "last_score": 25,
-        "last_reason": "Denial of a routine or unlikely transfer rumour without material new official club action."
+        "last_score": 40,
+        "last_reason": "Refutes routine transfer speculation/rumours without introducing a confirmed deal or major development."
+      },
+      "url:https://www.football365.com/news/ronald-araujo-hint-liverpool-transfer-barcelona": {
+        "count": 1,
+        "title": "Ronald Araujo drops latest hint on Liverpool transfer in ‘what we needed’ claim",
+        "link": "https://www.football365.com/news/ronald-araujo-hint-liverpool-transfer-barcelona",
+        "last_score": 43,
+        "last_reason": "Based on vague transfer hints and speculation regarding a player move between top clubs without a concrete official development."
+      },
+      "title:ronald araujo drops latest hint on liverpool transfer in what we needed claim": {
+        "count": 1,
+        "title": "Ronald Araujo drops latest hint on Liverpool transfer in ‘what we needed’ claim",
+        "link": "https://www.football365.com/news/ronald-araujo-hint-liverpool-transfer-barcelona",
+        "last_score": 43,
+        "last_reason": "Based on vague transfer hints and speculation regarding a player move between top clubs without a concrete official development."
       }
     },
     "blacklist": {
@@ -17138,6 +17152,18 @@
         "link": "https://www.101greatgoals.com/football/la-liga/jose-mourinho-real-madrid-failure-shot-at-redemption",
         "rejections": 2,
         "reason": "Generic opinion piece and tactical commentary lacking hard news value."
+      },
+      "url:https://bulinews.com/german-gives-verdict-leroy-sane-hull-rumours": {
+        "title": "German report gives verdict on Leroy Sané to Hull rumours",
+        "link": "https://bulinews.com/german-gives-verdict-leroy-sane-hull-rumours",
+        "rejections": 2,
+        "reason": "Refutes routine transfer speculation/rumours without introducing a confirmed deal or major development."
+      },
+      "title:german report gives verdict on leroy sané to hull rumours": {
+        "title": "German report gives verdict on Leroy Sané to Hull rumours",
+        "link": "https://bulinews.com/german-gives-verdict-leroy-sane-hull-rumours",
+        "rejections": 2,
+        "reason": "Refutes routine transfer speculation/rumours without introducing a confirmed deal or major development."
       }
     }
   },
