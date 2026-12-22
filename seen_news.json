@@ -13617,32 +13617,32 @@
         "last_reason": "Vague exploratory interest in a player without a confirmed bid, negotiation or signed contract falls under routine transfer speculation."
       },
       "url:https://www.caughtoffside.com/2026/12/22/13-goals-in-17-games-prolific-attacker-opens-up-on-liverpool-and-man-united-links": {
-        "count": 1,
+        "count": 2,
         "title": "13 goals in 17 games: Prolific attacker opens up on Liverpool and Man United links",
         "link": "https://www.caughtoffside.com/2026/12/22/13-goals-in-17-games-prolific-attacker-opens-up-on-liverpool-and-man-united-links",
-        "last_score": 43,
-        "last_reason": "Routine transfer speculation and generic player interest without concrete bids or agreements."
+        "last_score": 53,
+        "last_reason": "Routine transfer speculation linking a player to Liverpool and Manchester United without any official bids or advanced negotiations."
       },
       "title:13 goals in 17 games prolific attacker opens up on liverpool and man united links": {
-        "count": 1,
+        "count": 2,
         "title": "13 goals in 17 games: Prolific attacker opens up on Liverpool and Man United links",
         "link": "https://www.caughtoffside.com/2026/12/22/13-goals-in-17-games-prolific-attacker-opens-up-on-liverpool-and-man-united-links",
-        "last_score": 43,
-        "last_reason": "Routine transfer speculation and generic player interest without concrete bids or agreements."
+        "last_score": 53,
+        "last_reason": "Routine transfer speculation linking a player to Liverpool and Manchester United without any official bids or advanced negotiations."
       },
       "url:https://football-italia.net/simonelli-even-more-exciting-supercoppa-italy": {
-        "count": 1,
+        "count": 2,
         "title": "Simonelli: ‘Even more exciting Supercoppa with top two in Serie A’",
         "link": "https://football-italia.net/simonelli-even-more-exciting-supercoppa-italy",
-        "last_score": 45,
-        "last_reason": "Pre-match interview and routine statements about the format and venue of the Supercoppa Italiana."
+        "last_score": 68,
+        "last_reason": "Pre-match comments and routine tournament format background from a league official ahead of the Supercoppa Italiana, lacking a major independent news event."
       },
       "title:simonelli even more exciting supercoppa with top two in serie a": {
-        "count": 1,
+        "count": 2,
         "title": "Simonelli: ‘Even more exciting Supercoppa with top two in Serie A’",
         "link": "https://football-italia.net/simonelli-even-more-exciting-supercoppa-italy",
-        "last_score": 45,
-        "last_reason": "Pre-match interview and routine statements about the format and venue of the Supercoppa Italiana."
+        "last_score": 68,
+        "last_reason": "Pre-match comments and routine tournament format background from a league official ahead of the Supercoppa Italiana, lacking a major independent news event."
       }
     },
     "blacklist": {
@@ -18529,6 +18529,30 @@
         "link": "https://www.bbc.co.uk/sport/football/articles/cmx2240r5p43o",
         "rejections": 2,
         "reason": "Vague exploratory interest in a player without a confirmed bid, negotiation or signed contract falls under routine transfer speculation."
+      },
+      "url:https://www.caughtoffside.com/2026/12/22/13-goals-in-17-games-prolific-attacker-opens-up-on-liverpool-and-man-united-links": {
+        "title": "13 goals in 17 games: Prolific attacker opens up on Liverpool and Man United links",
+        "link": "https://www.caughtoffside.com/2026/12/22/13-goals-in-17-games-prolific-attacker-opens-up-on-liverpool-and-man-united-links",
+        "rejections": 2,
+        "reason": "Routine transfer speculation linking a player to Liverpool and Manchester United without any official bids or advanced negotiations."
+      },
+      "title:13 goals in 17 games prolific attacker opens up on liverpool and man united links": {
+        "title": "13 goals in 17 games: Prolific attacker opens up on Liverpool and Man United links",
+        "link": "https://www.caughtoffside.com/2026/12/22/13-goals-in-17-games-prolific-attacker-opens-up-on-liverpool-and-man-united-links",
+        "rejections": 2,
+        "reason": "Routine transfer speculation linking a player to Liverpool and Manchester United without any official bids or advanced negotiations."
+      },
+      "url:https://football-italia.net/simonelli-even-more-exciting-supercoppa-italy": {
+        "title": "Simonelli: ‘Even more exciting Supercoppa with top two in Serie A’",
+        "link": "https://football-italia.net/simonelli-even-more-exciting-supercoppa-italy",
+        "rejections": 2,
+        "reason": "Pre-match comments and routine tournament format background from a league official ahead of the Supercoppa Italiana, lacking a major independent news event."
+      },
+      "title:simonelli even more exciting supercoppa with top two in serie a": {
+        "title": "Simonelli: ‘Even more exciting Supercoppa with top two in Serie A’",
+        "link": "https://football-italia.net/simonelli-even-more-exciting-supercoppa-italy",
+        "rejections": 2,
+        "reason": "Pre-match comments and routine tournament format background from a league official ahead of the Supercoppa Italiana, lacking a major independent news event."
       }
     }
   },
