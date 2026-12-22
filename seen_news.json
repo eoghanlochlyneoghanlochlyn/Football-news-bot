@@ -1,11 +1,4 @@
 {
-  "https://www.transfermarkt.co.uk/premier-league-transfer-latest-osimhen-wants-man-utd-battle-for-wonderkid-missanga/view/news/488436": {
-    "title": "Premier League transfer LATEST: Victor Osimhen wants Man United, battle for wonderkid Mo Missanga",
-    "normalized_title": "premier league transfer latest victor osimhen wants man united battle for wonderkid mo missanga",
-    "source": "Transfermarkt",
-    "published": "2026-12-15T09:22:54+00:00",
-    "sent_at": "2026-12-15T09:36:05.053375+00:00"
-  },
   "https://football-italia.net/galliani-stance-maldini-clear-figc-election": {
     "title": "Galliani has already made his stance on Maldini clear after FIGC election victory",
     "normalized_title": "galliani has already made his stance on maldini clear after figc election victory",
@@ -12735,18 +12728,60 @@
         "last_reason": "The summary is too brief and vague to establish a concrete transfer development or official decision regarding Mohamed Simakan."
       },
       "url:https://www.caughtoffside.com/2026/12/22/gary-neville-sets-out-his-january-plan-man-united-trouble": {
-        "count": 1,
+        "count": 2,
         "title": "Gary Neville sets out his January plan to pull Man United away from trouble",
         "link": "https://www.caughtoffside.com/2026/12/22/gary-neville-sets-out-his-january-plan-man-united-trouble",
-        "last_score": 48,
-        "last_reason": "This is generic punditry and opinion from a former player regarding January transfer needs, which does not constitute a news event."
+        "last_score": 38,
+        "last_reason": "Routine pundit opinion and commentary by Gary Neville about what Manchester United should do in the transfer window."
       },
       "title:gary neville sets out his january plan to pull man united away from trouble": {
-        "count": 1,
+        "count": 2,
         "title": "Gary Neville sets out his January plan to pull Man United away from trouble",
         "link": "https://www.caughtoffside.com/2026/12/22/gary-neville-sets-out-his-january-plan-man-united-trouble",
-        "last_score": 48,
-        "last_reason": "This is generic punditry and opinion from a former player regarding January transfer needs, which does not constitute a news event."
+        "last_score": 38,
+        "last_reason": "Routine pundit opinion and commentary by Gary Neville about what Manchester United should do in the transfer window."
+      },
+      "url:https://as.com/opinion/el-dolor-de-mourinho-f202612-n": {
+        "count": 1,
+        "title": "El dolor de Mourinho",
+        "link": "https://as.com/opinion/el-dolor-de-mourinho-f202612-n",
+        "last_score": 40,
+        "last_reason": "Generic opinion and tactical analysis piece discussing managerial choices and squad dynamics regarding Vinicius and Mourinho at Real Madrid."
+      },
+      "title:el dolor de mourinho": {
+        "count": 1,
+        "title": "El dolor de Mourinho",
+        "link": "https://as.com/opinion/el-dolor-de-mourinho-f202612-n",
+        "last_score": 40,
+        "last_reason": "Generic opinion and tactical analysis piece discussing managerial choices and squad dynamics regarding Vinicius and Mourinho at Real Madrid."
+      },
+      "url:https://www.football365.com/news/mailbox-arsenal-mikel-arteta-psh-ronaldinho-okocha-moyes-man-utd": {
+        "count": 1,
+        "title": "Who broke Mikel Arteta? Ronaldinho, Jay-Jay Okocha or David Moyes…",
+        "link": "https://www.football365.com/news/mailbox-arsenal-mikel-arteta-psh-ronaldinho-okocha-moyes-man-utd",
+        "last_score": 10,
+        "last_reason": "Generic fan mailbox and opinion content without factual news value."
+      },
+      "title:who broke mikel arteta ronaldinho jay-jay okocha or david moyes…": {
+        "count": 1,
+        "title": "Who broke Mikel Arteta? Ronaldinho, Jay-Jay Okocha or David Moyes…",
+        "link": "https://www.football365.com/news/mailbox-arsenal-mikel-arteta-psh-ronaldinho-okocha-moyes-man-utd",
+        "last_score": 10,
+        "last_reason": "Generic fan mailbox and opinion content without factual news value."
+      },
+      "url:https://www.football365.com/news/man-utd-reach-decision-sacking-mauricio-pochettino-board-unhappy-successor-chosen": {
+        "count": 1,
+        "title": "Man Utd reach decision on SACKING Mauricio Pochettino with board ‘unhappy’ and successor chosen – reports",
+        "link": "https://www.football365.com/news/man-utd-reach-decision-sacking-mauricio-pochettino-board-unhappy-successor-chosen",
+        "last_score": 58,
+        "last_reason": "Vague speculative report about a potential managerial sacking without concrete official announcements or confirmed decisions."
+      },
+      "title:man utd reach decision on sacking mauricio pochettino with board unhappy and successor chosen – reports": {
+        "count": 1,
+        "title": "Man Utd reach decision on SACKING Mauricio Pochettino with board ‘unhappy’ and successor chosen – reports",
+        "link": "https://www.football365.com/news/man-utd-reach-decision-sacking-mauricio-pochettino-board-unhappy-successor-chosen",
+        "last_score": 58,
+        "last_reason": "Vague speculative report about a potential managerial sacking without concrete official announcements or confirmed decisions."
       }
     },
     "blacklist": {
@@ -16097,6 +16132,18 @@
         "link": "https://www.football365.com/news/man-utd-romano-reveals-decision-simakan-joining-red-devils-striker-solution",
         "rejections": 2,
         "reason": "The summary is too brief and vague to establish a concrete transfer development or official decision regarding Mohamed Simakan."
+      },
+      "url:https://www.caughtoffside.com/2026/12/22/gary-neville-sets-out-his-january-plan-man-united-trouble": {
+        "title": "Gary Neville sets out his January plan to pull Man United away from trouble",
+        "link": "https://www.caughtoffside.com/2026/12/22/gary-neville-sets-out-his-january-plan-man-united-trouble",
+        "rejections": 2,
+        "reason": "Routine pundit opinion and commentary by Gary Neville about what Manchester United should do in the transfer window."
+      },
+      "title:gary neville sets out his january plan to pull man united away from trouble": {
+        "title": "Gary Neville sets out his January plan to pull Man United away from trouble",
+        "link": "https://www.caughtoffside.com/2026/12/22/gary-neville-sets-out-his-january-plan-man-united-trouble",
+        "rejections": 2,
+        "reason": "Routine pundit opinion and commentary by Gary Neville about what Manchester United should do in the transfer window."
       }
     }
   },
@@ -16617,5 +16664,12 @@
     "source": "Football365",
     "published": "2026-12-22T09:24:20+00:00",
     "sent_at": "2026-12-22T09:26:23.331362+00:00"
+  },
+  "https://www.caughtoffside.com/2026/12/22/approach-made-man-united-step-up-chase-of-25-goal-attacker": {
+    "title": "Approach made: Man United step up chase of 25-goal attacker to solve goal scoring issues",
+    "normalized_title": "approach made man united step up chase of 25-goal attacker to solve goal scoring issues",
+    "source": "CaughtOffside",
+    "published": "2026-12-22T09:38:28+00:00",
+    "sent_at": "2026-12-22T09:41:07.476189+00:00"
   }
 }
