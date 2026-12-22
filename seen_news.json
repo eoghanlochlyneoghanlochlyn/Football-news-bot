@@ -1,18 +1,4 @@
 {
-  "https://bulinews.com/european-roundup-gross-havertz-end-winless-premier-league-runs-adeyemi-back-among-the-goals-laliga": {
-    "title": "European Roundup: Groß & Havertz end winless Premier League runs, Adeyemi back among the goals in LaLiga",
-    "normalized_title": "european roundup groß & havertz end winless premier league runs adeyemi back among the goals in laliga",
-    "source": "Bulinews",
-    "published": "2026-12-14T23:59:00+00:00",
-    "sent_at": "2026-12-15T00:01:26.597867+00:00"
-  },
-  "https://frenchfootballweekly.com/2026/12/14/bayern-munich-is-completely-collapsing": {
-    "title": "Bayern Munich is completely collapsing!",
-    "normalized_title": "bayern munich is completely collapsing",
-    "source": "French Football Weekly",
-    "published": "2026-12-15T00:20:21+00:00",
-    "sent_at": "2026-12-15T00:20:50.305388+00:00"
-  },
   "https://bulinews.com/uefa-women-champions-league-preview-bayern-frauen-barcelona-femeni-1": {
     "title": "UEFA Women's Champions League Preview: FC Bayern Frauen vs. FC Barcelona Femení",
     "normalized_title": "uefa womens champions league preview fc bayern frauen vs fc barcelona femení",
@@ -12350,11 +12336,11 @@
         "last_reason": "Routine match analysis and refereeing discussion regarding red cards."
       },
       "url:https://www.bbc.co.uk/sport/football/articles/ck0jjpj3d238o": {
-        "count": 1,
-        "title": "Alysson outshines Estevao as Villa's Brazilian forward impresses again",
+        "count": 2,
+        "title": "Alysson outshines Estevao as Villa's £10m Brazilian find impresses again",
         "link": "https://www.bbc.co.uk/sport/football/articles/ck0jjpj3d238o",
-        "last_score": 45,
-        "last_reason": "Routine player performance summary from a completed match."
+        "last_score": 35,
+        "last_reason": "The article is a general performance evaluation and match summary rather than a major transfer, official decision, or critical injury news."
       },
       "title:alysson outshines estevao as villas brazilian forward impresses again": {
         "count": 1,
@@ -12362,6 +12348,13 @@
         "link": "https://www.bbc.co.uk/sport/football/articles/ck0jjpj3d238o",
         "last_score": 45,
         "last_reason": "Routine player performance summary from a completed match."
+      },
+      "title:alysson outshines estevao as villas £10m brazilian find impresses again": {
+        "count": 2,
+        "title": "Alysson outshines Estevao as Villa's £10m Brazilian find impresses again",
+        "link": "https://www.bbc.co.uk/sport/football/articles/ck0jjpj3d238o",
+        "last_score": 35,
+        "last_reason": "The article is a general performance evaluation and match summary rather than a major transfer, official decision, or critical injury news."
       }
     },
     "blacklist": {
@@ -15064,6 +15057,18 @@
         "link": "https://www.bbc.co.uk/sport/football/articles/cx7vv5vzr7reo",
         "rejections": 2,
         "reason": "Routine match analysis and refereeing discussion regarding red cards."
+      },
+      "url:https://www.bbc.co.uk/sport/football/articles/ck0jjpj3d238o": {
+        "title": "Alysson outshines Estevao as Villa's £10m Brazilian find impresses again",
+        "link": "https://www.bbc.co.uk/sport/football/articles/ck0jjpj3d238o",
+        "rejections": 2,
+        "reason": "The article is a general performance evaluation and match summary rather than a major transfer, official decision, or critical injury news."
+      },
+      "title:alysson outshines estevao as villas £10m brazilian find impresses again": {
+        "title": "Alysson outshines Estevao as Villa's £10m Brazilian find impresses again",
+        "link": "https://www.bbc.co.uk/sport/football/articles/ck0jjpj3d238o",
+        "rejections": 2,
+        "reason": "The article is a general performance evaluation and match summary rather than a major transfer, official decision, or critical injury news."
       }
     }
   },
@@ -15500,5 +15505,12 @@
     "source": "BBC Sport",
     "published": "2026-12-21T23:11:28+00:00",
     "sent_at": "2026-12-21T23:21:15.515317+00:00"
+  },
+  "https://frenchfootballweekly.com/2026/12/21/bundesliga-leipzig-brings-down-dortmund-who-lets-1st-place-slip-away": {
+    "title": "Bundesliga: Leipzig brings down Dortmund, who lets 1st place slip away",
+    "normalized_title": "bundesliga leipzig brings down dortmund who lets 1st place slip away",
+    "source": "French Football Weekly",
+    "published": "2026-12-22T00:20:21+00:00",
+    "sent_at": "2026-12-22T00:21:15.469337+00:00"
   }
 }
