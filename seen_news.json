@@ -1,32 +1,4 @@
 {
-  "https://thehardtackle.com/transfer-news/2026/12/15/tottenham-view-esteban-lepaul-as-younes-ebnoutalib-alternative": {
-    "title": "Tottenham view Esteban Lepaul as Younes Ebnoutalib alternative",
-    "normalized_title": "tottenham view esteban lepaul as younes ebnoutalib alternative",
-    "source": "The Hard Tackle",
-    "published": "2026-12-15T07:06:03+00:00",
-    "sent_at": "2026-12-15T07:41:09.386190+00:00"
-  },
-  "https://www.caughtoffside.com/2026/12/15/just-in-arsenal-face-fresh-january-interest-in-defender": {
-    "title": "Just in: Arsenal face fresh January interest in defender they would prefer to keep",
-    "normalized_title": "just in arsenal face fresh january interest in defender they would prefer to keep",
-    "source": "CaughtOffside",
-    "published": "2026-12-15T07:37:04+00:00",
-    "sent_at": "2026-12-15T07:41:21.967830+00:00"
-  },
-  "https://www.football365.com/news/arsenal-reach-decision-selling-havertz-bayern-munich-harry-kane-injury": {
-    "title": "Arsenal reach decision on selling Kai Havertz to Bayern Munich amid Harry Kane injury",
-    "normalized_title": "arsenal reach decision on selling kai havertz to bayern munich amid harry kane injury",
-    "source": "Football365",
-    "published": "2026-12-15T07:38:40+00:00",
-    "sent_at": "2026-12-15T07:41:31.293243+00:00"
-  },
-  "https://www.caughtoffside.com/2026/12/15/man-united-spurs-track-chelsea-winger-reports-emerge": {
-    "title": "Man United and Spurs track Chelsea winger as reports of €60 million offer emerge",
-    "normalized_title": "man united and spurs track chelsea winger as reports of €60 million offer emerge",
-    "source": "CaughtOffside",
-    "published": "2026-12-15T07:44:42+00:00",
-    "sent_at": "2026-12-15T07:46:00.110924+00:00"
-  },
   "https://www.football365.com/news/man-utd-survival-top-10-relegation-beating-january-transfers": {
     "title": "Man Utd survival hope abounds in top 10 relegation-dodging January transfers",
     "normalized_title": "man utd survival hope abounds in top 10 relegation-dodging january transfers",
@@ -12579,6 +12551,20 @@
         "link": "https://www.caughtoffside.com/2026/12/22/no-interest-man-united-attacking-target-move-premier-league",
         "last_score": 63,
         "last_reason": "Player rejecting a potential move is a routine transfer development and does not constitute a completed transfer or club decision."
+      },
+      "url:https://www.caughtoffside.com/2026/12/22/report-italian-club-explore-january-loan-option-chelsea-winger": {
+        "count": 1,
+        "title": "Report: Italian club explore January loan with option to buy Chelsea winger Gittens",
+        "link": "https://www.caughtoffside.com/2026/12/22/report-italian-club-explore-january-loan-option-chelsea-winger",
+        "last_score": 63,
+        "last_reason": "Routine transfer speculation regarding ongoing talks with no agreement reached."
+      },
+      "title:report italian club explore january loan with option to buy chelsea winger gittens": {
+        "count": 1,
+        "title": "Report: Italian club explore January loan with option to buy Chelsea winger Gittens",
+        "link": "https://www.caughtoffside.com/2026/12/22/report-italian-club-explore-january-loan-option-chelsea-winger",
+        "last_score": 63,
+        "last_reason": "Routine transfer speculation regarding ongoing talks with no agreement reached."
       }
     },
     "blacklist": {
