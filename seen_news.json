@@ -13106,18 +13106,32 @@
         "last_reason": "Refutes routine transfer speculation/rumours without introducing a confirmed deal or major development."
       },
       "url:https://www.football365.com/news/ronald-araujo-hint-liverpool-transfer-barcelona": {
-        "count": 1,
+        "count": 2,
         "title": "Ronald Araujo drops latest hint on Liverpool transfer in ‘what we needed’ claim",
         "link": "https://www.football365.com/news/ronald-araujo-hint-liverpool-transfer-barcelona",
-        "last_score": 43,
-        "last_reason": "Based on vague transfer hints and speculation regarding a player move between top clubs without a concrete official development."
+        "last_score": 48,
+        "last_reason": "Vague transfer speculation and comments without a confirmed deal or official negotiation."
       },
       "title:ronald araujo drops latest hint on liverpool transfer in what we needed claim": {
-        "count": 1,
+        "count": 2,
         "title": "Ronald Araujo drops latest hint on Liverpool transfer in ‘what we needed’ claim",
         "link": "https://www.football365.com/news/ronald-araujo-hint-liverpool-transfer-barcelona",
-        "last_score": 43,
-        "last_reason": "Based on vague transfer hints and speculation regarding a player move between top clubs without a concrete official development."
+        "last_score": 48,
+        "last_reason": "Vague transfer speculation and comments without a confirmed deal or official negotiation."
+      },
+      "url:https://as.com/futbol/videos/bellingham-profeta-en-su-tierra-y-al-borde-las-lagrimas-f202612-v": {
+        "count": 1,
+        "title": "Bellingham, profeta en su tierra y al borde las lágrimas",
+        "link": "https://as.com/futbol/videos/bellingham-profeta-en-su-tierra-y-al-borde-las-lagrimas-f202612-v",
+        "last_score": 60,
+        "last_reason": "Routine player award ceremony and personal speech lacking major sporting or competitive news significance."
+      },
+      "title:bellingham profeta en su tierra y al borde las lágrimas": {
+        "count": 1,
+        "title": "Bellingham, profeta en su tierra y al borde las lágrimas",
+        "link": "https://as.com/futbol/videos/bellingham-profeta-en-su-tierra-y-al-borde-las-lagrimas-f202612-v",
+        "last_score": 60,
+        "last_reason": "Routine player award ceremony and personal speech lacking major sporting or competitive news significance."
       }
     },
     "blacklist": {
@@ -17164,6 +17178,18 @@
         "link": "https://bulinews.com/german-gives-verdict-leroy-sane-hull-rumours",
         "rejections": 2,
         "reason": "Refutes routine transfer speculation/rumours without introducing a confirmed deal or major development."
+      },
+      "url:https://www.football365.com/news/ronald-araujo-hint-liverpool-transfer-barcelona": {
+        "title": "Ronald Araujo drops latest hint on Liverpool transfer in ‘what we needed’ claim",
+        "link": "https://www.football365.com/news/ronald-araujo-hint-liverpool-transfer-barcelona",
+        "rejections": 2,
+        "reason": "Vague transfer speculation and comments without a confirmed deal or official negotiation."
+      },
+      "title:ronald araujo drops latest hint on liverpool transfer in what we needed claim": {
+        "title": "Ronald Araujo drops latest hint on Liverpool transfer in ‘what we needed’ claim",
+        "link": "https://www.football365.com/news/ronald-araujo-hint-liverpool-transfer-barcelona",
+        "rejections": 2,
+        "reason": "Vague transfer speculation and comments without a confirmed deal or official negotiation."
       }
     }
   },
@@ -17803,5 +17829,12 @@
     "source": "The Hard Tackle",
     "published": "2026-12-22T14:30:09+00:00",
     "sent_at": "2026-12-22T14:36:10.149539+00:00"
+  },
+  "https://www.caughtoffside.com/2026/12/22/23-year-old-wide-player-waiting-for-liverpool-move-with-la-liga-future-increasingly-uncertain": {
+    "title": "23-year-old wide player waiting for Liverpool move with La Liga future increasingly uncertain",
+    "normalized_title": "23-year-old wide player waiting for liverpool move with la liga future increasingly uncertain",
+    "source": "CaughtOffside",
+    "published": "2026-12-22T14:35:40+00:00",
+    "sent_at": "2026-12-22T14:51:29.684411+00:00"
   }
 }
