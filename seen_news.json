@@ -1,39 +1,4 @@
 {
-  "https://football-italia.net/serie-a-linked-hojbjerg-leave-marseille-1m": {
-    "title": "Serie A clubs on alert as Hojbjerg release clause revealed",
-    "normalized_title": "serie a clubs on alert as hojbjerg release clause revealed",
-    "source": "Football Italia",
-    "published": "2026-12-15T11:23:51+00:00",
-    "sent_at": "2026-12-15T11:25:57.192220+00:00"
-  },
-  "https://www.football365.com/news/manchester-united-transfer-ban-eric-dier-pact-made-up-whatsapp": {
-    "title": "Manchester United transfer ban, Eric Dier pact and worst made-up WhatsApp chat ever exposes sad truth",
-    "normalized_title": "manchester united transfer ban eric dier pact and worst made-up whatsapp chat ever exposes sad truth",
-    "source": "Football365",
-    "published": "2026-12-15T11:24:11+00:00",
-    "sent_at": "2026-12-15T11:26:04.275583+00:00"
-  },
-  "https://www.football365.com/news/best-premier-league-signings-2026-27-season": {
-    "title": "Best Premier League transfers of the season XI sees Spurs laugh and cry while Jackson soars",
-    "normalized_title": "best premier league transfers of the season xi sees spurs laugh and cry while jackson soars",
-    "source": "Football365",
-    "published": "2026-12-15T11:20:34+00:00",
-    "sent_at": "2026-12-15T11:31:01.018906+00:00"
-  },
-  "https://www.football365.com/news/premier-league-prize-money-table-2026-27": {
-    "title": "Premier League 2026/27 prize money calculated as Manchester United escape bottom three",
-    "normalized_title": "premier league 2026/27 prize money calculated as manchester united escape bottom three",
-    "source": "Football365",
-    "published": "2026-12-15T11:27:26+00:00",
-    "sent_at": "2026-12-15T11:31:07.712676+00:00"
-  },
-  "https://www.football365.com/news/man-utd-pochettino-carrick-exposed-negligent-fraudulent-mailbox": {
-    "title": "Man Utd: Two guilty managers exposed as negligent and fraudulent",
-    "normalized_title": "man utd two guilty managers exposed as negligent and fraudulent",
-    "source": "Football365",
-    "published": "2026-12-15T11:29:25+00:00",
-    "sent_at": "2026-12-15T11:31:14.656280+00:00"
-  },
   "https://www.football365.com/news/arsenal-transfer-berta-direct-talks-seven-january-targets": {
     "title": "Arsenal transfer: Berta facilitates direct talks for £67m star as Gunners eye SEVEN January names",
     "normalized_title": "arsenal transfer berta facilitates direct talks for £67m star as gunners eye seven january names",
@@ -12859,6 +12824,48 @@
         "link": "https://www.footballfancast.com/artetas-a-big-fan-arsenal-hold-genuine-transfer-interest-christian-kofane",
         "last_score": 53,
         "last_reason": "Routine transfer speculation and reported interest without a confirmed bid, agreement, or decisive negotiation."
+      },
+      "url:https://thehardtackle.com/transfer-news/2026/12/22/liverpool-in-transfer-tussle-to-sign-jeronimo-gomez-mattar": {
+        "count": 1,
+        "title": "Liverpool in transfer tussle to sign Jeronimo Gomez Mattar",
+        "link": "https://thehardtackle.com/transfer-news/2026/12/22/liverpool-in-transfer-tussle-to-sign-jeronimo-gomez-mattar",
+        "last_score": 53,
+        "last_reason": "Routine transfer speculation regarding vague interest without a confirmed bid or negotiation."
+      },
+      "title:liverpool in transfer tussle to sign jeronimo gomez mattar": {
+        "count": 1,
+        "title": "Liverpool in transfer tussle to sign Jeronimo Gomez Mattar",
+        "link": "https://thehardtackle.com/transfer-news/2026/12/22/liverpool-in-transfer-tussle-to-sign-jeronimo-gomez-mattar",
+        "last_score": 53,
+        "last_reason": "Routine transfer speculation regarding vague interest without a confirmed bid or negotiation."
+      },
+      "url:https://www.football365.com/news/liverpool-fabrizio-romano-dream-394-word-update-lamine-camara-transfer": {
+        "count": 1,
+        "title": "Liverpool: Fabrizio Romano drops dream 394-word update on Lamine Camara transfer",
+        "link": "https://www.football365.com/news/liverpool-fabrizio-romano-dream-394-word-update-lamine-camara-transfer",
+        "last_score": 68,
+        "last_reason": "Transfer rumour update citing willingness to sell, but lacks a confirmed official agreement or completed deal."
+      },
+      "title:liverpool fabrizio romano drops dream 394-word update on lamine camara transfer": {
+        "count": 1,
+        "title": "Liverpool: Fabrizio Romano drops dream 394-word update on Lamine Camara transfer",
+        "link": "https://www.football365.com/news/liverpool-fabrizio-romano-dream-394-word-update-lamine-camara-transfer",
+        "last_score": 68,
+        "last_reason": "Transfer rumour update citing willingness to sell, but lacks a confirmed official agreement or completed deal."
+      },
+      "url:https://as.com/opinion/la-seriedad-puede-bastar-f202612-n": {
+        "count": 1,
+        "title": "La seriedad puede bastar",
+        "link": "https://as.com/opinion/la-seriedad-puede-bastar-f202612-n",
+        "last_score": 20,
+        "last_reason": "Generic tactical opinion piece and match commentary regarding Real Madrid."
+      },
+      "title:la seriedad puede bastar": {
+        "count": 1,
+        "title": "La seriedad puede bastar",
+        "link": "https://as.com/opinion/la-seriedad-puede-bastar-f202612-n",
+        "last_score": 20,
+        "last_reason": "Generic tactical opinion piece and match commentary regarding Real Madrid."
       }
     },
     "blacklist": {
@@ -17042,5 +17049,12 @@
     "source": "Football Italia",
     "published": "2026-12-22T11:03:43+00:00",
     "sent_at": "2026-12-22T11:11:12.982741+00:00"
+  },
+  "https://football-italia.net/ausilio-snubs-man-united-and-ready-tottenham": {
+    "title": "Report Ausilio snubs Man United and is ready for Tottenham",
+    "normalized_title": "report ausilio snubs man united and is ready for tottenham",
+    "source": "Football Italia",
+    "published": "2026-12-22T11:28:41+00:00",
+    "sent_at": "2026-12-22T11:31:33.787264+00:00"
   }
 }
