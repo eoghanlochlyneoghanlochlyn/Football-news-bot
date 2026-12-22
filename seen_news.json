@@ -1,11 +1,4 @@
 {
-  "https://www.football365.com/news/carabao-cup-quarter-finalists-ranked-how-much-should-go-for-it": {
-    "title": "Carabao Cup quarter-finalists ranked by how much they should care",
-    "normalized_title": "carabao cup quarter-finalists ranked by how much they should care",
-    "source": "Football365",
-    "published": "2026-12-15T07:29:43+00:00",
-    "sent_at": "2026-12-15T07:31:15.431083+00:00"
-  },
   "https://www.caughtoffside.com/2026/12/15/why-chelsea-could-move-for-lamine-camara-in-january": {
     "title": "Why Chelsea could move for Lamine Camara in January without signing him until summer",
     "normalized_title": "why chelsea could move for lamine camara in january without signing him until summer",
@@ -12525,32 +12518,46 @@
         "last_reason": "Generic player evaluation and opinion piece lacking hard news or official developments."
       },
       "url:https://bulinews.com/bundesliga-trio-weigh-january-move-for-danish-international": {
-        "count": 1,
+        "count": 2,
         "title": "Bundesliga trio target Danish international ahead of January window",
         "link": "https://bulinews.com/bundesliga-trio-weigh-january-move-for-danish-international",
         "last_score": 40,
-        "last_reason": "Vague reported interest from multiple clubs ahead of the window without a formal bid or advanced negotiation."
+        "last_reason": "This is routine transfer interest involving multiple clubs without any concrete bids or negotiations."
       },
       "title:bundesliga trio target danish international ahead of january window": {
-        "count": 1,
+        "count": 2,
         "title": "Bundesliga trio target Danish international ahead of January window",
         "link": "https://bulinews.com/bundesliga-trio-weigh-january-move-for-danish-international",
         "last_score": 40,
-        "last_reason": "Vague reported interest from multiple clubs ahead of the window without a formal bid or advanced negotiation."
+        "last_reason": "This is routine transfer interest involving multiple clubs without any concrete bids or negotiations."
       },
       "url:https://www.caughtoffside.com/2026/12/22/psg-cool-interest-in-promising-young-attacker-arsenal": {
-        "count": 1,
+        "count": 2,
         "title": "PSG cool interest in promising young attacker giving Arsenal major boost to sign him",
         "link": "https://www.caughtoffside.com/2026/12/22/psg-cool-interest-in-promising-young-attacker-arsenal",
         "last_score": 63,
-        "last_reason": "Speculative report regarding one club cooling interest and potential remaining suitors, lacking a firm bid or decisive negotiation."
+        "last_reason": "This is speculative reporting on clubs monitoring a player with no active bids or advanced negotiations."
       },
       "title:psg cool interest in promising young attacker giving arsenal major boost to sign him": {
-        "count": 1,
+        "count": 2,
         "title": "PSG cool interest in promising young attacker giving Arsenal major boost to sign him",
         "link": "https://www.caughtoffside.com/2026/12/22/psg-cool-interest-in-promising-young-attacker-arsenal",
         "last_score": 63,
-        "last_reason": "Speculative report regarding one club cooling interest and potential remaining suitors, lacking a firm bid or decisive negotiation."
+        "last_reason": "This is speculative reporting on clubs monitoring a player with no active bids or advanced negotiations."
+      },
+      "url:https://www.football365.com/news/carragher-claims-man-utd-relegation-on-one-huge-reason-two-pronged-formula-survival": {
+        "count": 1,
+        "title": "Carragher claims Man Utd relegation ON for one huge reason amid two-pronged ‘formula’ for survival",
+        "link": "https://www.football365.com/news/carragher-claims-man-utd-relegation-on-one-huge-reason-two-pronged-formula-survival",
+        "last_score": 38,
+        "last_reason": "This is generic pundit opinion and commentary rather than a factual news event."
+      },
+      "title:carragher claims man utd relegation on for one huge reason amid two-pronged formula for survival": {
+        "count": 1,
+        "title": "Carragher claims Man Utd relegation ON for one huge reason amid two-pronged ‘formula’ for survival",
+        "link": "https://www.football365.com/news/carragher-claims-man-utd-relegation-on-one-huge-reason-two-pronged-formula-survival",
+        "last_score": 38,
+        "last_reason": "This is generic pundit opinion and commentary rather than a factual news event."
       }
     },
     "blacklist": {
@@ -15517,6 +15524,30 @@
         "link": "https://frenchfootballweekly.com/2026/12/22/bayer-leverkusen-afonso-moreira-finally-silences-the-critics",
         "rejections": 2,
         "reason": "Generic player evaluation and opinion piece lacking hard news or official developments."
+      },
+      "url:https://bulinews.com/bundesliga-trio-weigh-january-move-for-danish-international": {
+        "title": "Bundesliga trio target Danish international ahead of January window",
+        "link": "https://bulinews.com/bundesliga-trio-weigh-january-move-for-danish-international",
+        "rejections": 2,
+        "reason": "This is routine transfer interest involving multiple clubs without any concrete bids or negotiations."
+      },
+      "title:bundesliga trio target danish international ahead of january window": {
+        "title": "Bundesliga trio target Danish international ahead of January window",
+        "link": "https://bulinews.com/bundesliga-trio-weigh-january-move-for-danish-international",
+        "rejections": 2,
+        "reason": "This is routine transfer interest involving multiple clubs without any concrete bids or negotiations."
+      },
+      "url:https://www.caughtoffside.com/2026/12/22/psg-cool-interest-in-promising-young-attacker-arsenal": {
+        "title": "PSG cool interest in promising young attacker giving Arsenal major boost to sign him",
+        "link": "https://www.caughtoffside.com/2026/12/22/psg-cool-interest-in-promising-young-attacker-arsenal",
+        "rejections": 2,
+        "reason": "This is speculative reporting on clubs monitoring a player with no active bids or advanced negotiations."
+      },
+      "title:psg cool interest in promising young attacker giving arsenal major boost to sign him": {
+        "title": "PSG cool interest in promising young attacker giving Arsenal major boost to sign him",
+        "link": "https://www.caughtoffside.com/2026/12/22/psg-cool-interest-in-promising-young-attacker-arsenal",
+        "rejections": 2,
+        "reason": "This is speculative reporting on clubs monitoring a player with no active bids or advanced negotiations."
       }
     }
   },
