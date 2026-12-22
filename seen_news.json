@@ -1,25 +1,4 @@
 {
-  "https://www.football365.com/news/alexander-isak-liverpool-125m-striker-shadow-newcastle": {
-    "title": "What has happened to Alexander Isak? Liverpool’s £125m striker looks a shadow of his Newcastle self",
-    "normalized_title": "what has happened to alexander isak liverpools £125m striker looks a shadow of his newcastle self",
-    "source": "Football365",
-    "published": "2026-12-15T07:14:12+00:00",
-    "sent_at": "2026-12-15T07:16:04.628587+00:00"
-  },
-  "https://www.footballfancast.com/everton-enter-talks-to-secure-their-best-signing-since-romelu-lukaku": {
-    "title": "Everton enter talks to secure their best signing since Romelu Lukaku",
-    "normalized_title": "everton enter talks to secure their best signing since romelu lukaku",
-    "source": "FootballFanCast",
-    "published": "2026-12-15T07:15:12+00:00",
-    "sent_at": "2026-12-15T07:16:16.583999+00:00"
-  },
-  "https://www.footballfancast.com/man-utd-must-regret-selling-carreras-better-defender-than-heaven": {
-    "title": "Sold for £5m: Man Utd will regret selling a better defender than Heaven",
-    "normalized_title": "sold for £5m man utd will regret selling a better defender than heaven",
-    "source": "FootballFanCast",
-    "published": "2026-12-15T07:15:12+00:00",
-    "sent_at": "2026-12-15T07:16:23.975931+00:00"
-  },
   "https://frenchfootballweekly.com/2026/12/15/manchester-united-seriously-worries-england-bayern-sinks-into-crisis": {
     "title": "Manchester United seriously worries England, Bayern sinks into crisis",
     "normalized_title": "manchester united seriously worries england bayern sinks into crisis",
@@ -12511,32 +12490,46 @@
         "last_reason": "Speculative transfer interest and opinion piece regarding potential Everton striker targets."
       },
       "url:https://www.footballfancast.com/chelsea-star-gusto-as-ineffective-as-welbeck-vs-aston-villa": {
-        "count": 1,
+        "count": 2,
         "title": "3/10 Chelsea star was as ineffective as Welbeck vs Aston Villa",
         "link": "https://www.footballfancast.com/chelsea-star-gusto-as-ineffective-as-welbeck-vs-aston-villa",
-        "last_score": 28,
-        "last_reason": "Generic player ratings and tactical commentary following a match."
+        "last_score": 38,
+        "last_reason": "Generic player performance critique and opinion piece without significant news value."
       },
       "title:3/10 chelsea star was as ineffective as welbeck vs aston villa": {
-        "count": 1,
+        "count": 2,
         "title": "3/10 Chelsea star was as ineffective as Welbeck vs Aston Villa",
         "link": "https://www.footballfancast.com/chelsea-star-gusto-as-ineffective-as-welbeck-vs-aston-villa",
-        "last_score": 28,
-        "last_reason": "Generic player ratings and tactical commentary following a match."
+        "last_score": 38,
+        "last_reason": "Generic player performance critique and opinion piece without significant news value."
       },
       "url:https://www.footballfancast.com/spurs-new-will-lankshear-ready-to-replace-dominic-solanke-oliver-boast": {
-        "count": 1,
+        "count": 2,
         "title": "Spurs' new Will Lankshear is ready to replace Dominic Solanke",
         "link": "https://www.footballfancast.com/spurs-new-will-lankshear-ready-to-replace-dominic-solanke-oliver-boast",
-        "last_score": 25,
-        "last_reason": "Speculative opinion piece regarding academy players and team struggles in front of goal."
+        "last_score": 35,
+        "last_reason": "Speculative opinion article regarding academy players and team struggles rather than a concrete development."
       },
       "title:spurs new will lankshear is ready to replace dominic solanke": {
-        "count": 1,
+        "count": 2,
         "title": "Spurs' new Will Lankshear is ready to replace Dominic Solanke",
         "link": "https://www.footballfancast.com/spurs-new-will-lankshear-ready-to-replace-dominic-solanke-oliver-boast",
+        "last_score": 35,
+        "last_reason": "Speculative opinion article regarding academy players and team struggles rather than a concrete development."
+      },
+      "url:https://frenchfootballweekly.com/2026/12/22/bayer-leverkusen-afonso-moreira-finally-silences-the-critics": {
+        "count": 1,
+        "title": "Bayer Leverkusen: Afonso Moreira finally silences the critics",
+        "link": "https://frenchfootballweekly.com/2026/12/22/bayer-leverkusen-afonso-moreira-finally-silences-the-critics",
         "last_score": 25,
-        "last_reason": "Speculative opinion piece regarding academy players and team struggles in front of goal."
+        "last_reason": "Generic opinion piece about a player's performance without concrete news or official announcements."
+      },
+      "title:bayer leverkusen afonso moreira finally silences the critics": {
+        "count": 1,
+        "title": "Bayer Leverkusen: Afonso Moreira finally silences the critics",
+        "link": "https://frenchfootballweekly.com/2026/12/22/bayer-leverkusen-afonso-moreira-finally-silences-the-critics",
+        "last_score": 25,
+        "last_reason": "Generic opinion piece about a player's performance without concrete news or official announcements."
       }
     },
     "blacklist": {
@@ -15467,6 +15460,30 @@
         "link": "https://www.footballfancast.com/everton-can-sign-better-striker-than-barry-with-roque-bid",
         "rejections": 2,
         "reason": "Speculative transfer interest and opinion piece regarding potential Everton striker targets."
+      },
+      "url:https://www.footballfancast.com/chelsea-star-gusto-as-ineffective-as-welbeck-vs-aston-villa": {
+        "title": "3/10 Chelsea star was as ineffective as Welbeck vs Aston Villa",
+        "link": "https://www.footballfancast.com/chelsea-star-gusto-as-ineffective-as-welbeck-vs-aston-villa",
+        "rejections": 2,
+        "reason": "Generic player performance critique and opinion piece without significant news value."
+      },
+      "title:3/10 chelsea star was as ineffective as welbeck vs aston villa": {
+        "title": "3/10 Chelsea star was as ineffective as Welbeck vs Aston Villa",
+        "link": "https://www.footballfancast.com/chelsea-star-gusto-as-ineffective-as-welbeck-vs-aston-villa",
+        "rejections": 2,
+        "reason": "Generic player performance critique and opinion piece without significant news value."
+      },
+      "url:https://www.footballfancast.com/spurs-new-will-lankshear-ready-to-replace-dominic-solanke-oliver-boast": {
+        "title": "Spurs' new Will Lankshear is ready to replace Dominic Solanke",
+        "link": "https://www.footballfancast.com/spurs-new-will-lankshear-ready-to-replace-dominic-solanke-oliver-boast",
+        "rejections": 2,
+        "reason": "Speculative opinion article regarding academy players and team struggles rather than a concrete development."
+      },
+      "title:spurs new will lankshear is ready to replace dominic solanke": {
+        "title": "Spurs' new Will Lankshear is ready to replace Dominic Solanke",
+        "link": "https://www.footballfancast.com/spurs-new-will-lankshear-ready-to-replace-dominic-solanke-oliver-boast",
+        "rejections": 2,
+        "reason": "Speculative opinion article regarding academy players and team struggles rather than a concrete development."
       }
     }
   },
@@ -15931,5 +15948,12 @@
     "source": "CaughtOffside",
     "published": "2026-12-22T06:29:12+00:00",
     "sent_at": "2026-12-22T06:31:38.510249+00:00"
+  },
+  "https://www.caughtoffside.com/2026/12/22/report-italian-club-explore-january-loan-option-chelsea-winger": {
+    "title": "Report: Italian club explore January loan with option to buy Chelsea winger Gittens",
+    "normalized_title": "report italian club explore january loan with option to buy chelsea winger gittens",
+    "source": "CaughtOffside",
+    "published": "2026-12-22T07:19:02+00:00",
+    "sent_at": "2026-12-22T07:20:59.817712+00:00"
   }
 }
