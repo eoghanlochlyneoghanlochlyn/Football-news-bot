@@ -12602,32 +12602,74 @@
         "last_reason": "Routine transfer speculation based on unnamed sources and uncertain future events without a confirmed bid or agreement."
       },
       "url:https://www.fourfourtwo.com/quiz/quiz-can-you-name-every-world-cup-golden-boot-winner-who-didnt-reach-the-semi-finals": {
-        "count": 1,
+        "count": 2,
         "title": "Quiz! Can you name every World Cup Golden Boot winner who didn’t reach the semi-finals?",
         "link": "https://www.fourfourtwo.com/quiz/quiz-can-you-name-every-world-cup-golden-boot-winner-who-didnt-reach-the-semi-finals",
         "last_score": 10,
-        "last_reason": "This is a trivia quiz, which is explicitly excluded from publication."
+        "last_reason": "Interactive quiz article which is explicitly excluded from publication."
       },
       "title:quiz can you name every world cup golden boot winner who didnt reach the semi-finals": {
-        "count": 1,
+        "count": 2,
         "title": "Quiz! Can you name every World Cup Golden Boot winner who didn’t reach the semi-finals?",
         "link": "https://www.fourfourtwo.com/quiz/quiz-can-you-name-every-world-cup-golden-boot-winner-who-didnt-reach-the-semi-finals",
         "last_score": 10,
-        "last_reason": "This is a trivia quiz, which is explicitly excluded from publication."
+        "last_reason": "Interactive quiz article which is explicitly excluded from publication."
       },
       "url:https://www.football365.com/news/neville-brutally-blasts-chelsea-carragher-reveals-top-transfer-priority-starter-real-worry": {
-        "count": 1,
+        "count": 2,
         "title": "Neville brutally blasts Chelsea as Carragher reveals top transfer priority with starter now a ‘real worry’",
         "link": "https://www.football365.com/news/neville-brutally-blasts-chelsea-carragher-reveals-top-transfer-priority-starter-real-worry",
-        "last_score": 53,
-        "last_reason": "This is a routine pundit reaction and opinion piece following a match, which is excluded from publication."
+        "last_score": 38,
+        "last_reason": "Pundit opinions and critical commentary on a team's performance, lacking concrete news value."
       },
       "title:neville brutally blasts chelsea as carragher reveals top transfer priority with starter now a real worry": {
-        "count": 1,
+        "count": 2,
         "title": "Neville brutally blasts Chelsea as Carragher reveals top transfer priority with starter now a ‘real worry’",
         "link": "https://www.football365.com/news/neville-brutally-blasts-chelsea-carragher-reveals-top-transfer-priority-starter-real-worry",
+        "last_score": 38,
+        "last_reason": "Pundit opinions and critical commentary on a team's performance, lacking concrete news value."
+      },
+      "url:https://thehardtackle.com/transfer-news/2026/12/22/arsenal-competing-with-ac-milan-in-fabian-rieder-chase": {
+        "count": 1,
+        "title": "Arsenal competing with AC Milan in Fabian Rieder chase",
+        "link": "https://thehardtackle.com/transfer-news/2026/12/22/arsenal-competing-with-ac-milan-in-fabian-rieder-chase",
         "last_score": 53,
-        "last_reason": "This is a routine pundit reaction and opinion piece following a match, which is excluded from publication."
+        "last_reason": "Routine transfer speculation regarding general interest without a confirmed bid, signed contract, or decisive negotiation."
+      },
+      "title:arsenal competing with ac milan in fabian rieder chase": {
+        "count": 1,
+        "title": "Arsenal competing with AC Milan in Fabian Rieder chase",
+        "link": "https://thehardtackle.com/transfer-news/2026/12/22/arsenal-competing-with-ac-milan-in-fabian-rieder-chase",
+        "last_score": 53,
+        "last_reason": "Routine transfer speculation regarding general interest without a confirmed bid, signed contract, or decisive negotiation."
+      },
+      "url:https://www.footballfancast.com/parker-has-discovered-west-ham-jarrod-bowen-successor-ajala": {
+        "count": 1,
+        "title": "He's electric: Parker has finally discovered West Ham's real Bowen successor",
+        "link": "https://www.footballfancast.com/parker-has-discovered-west-ham-jarrod-bowen-successor-ajala",
+        "last_score": 35,
+        "last_reason": "Opinion and tactical assessment piece regarding player development and team form."
+      },
+      "title:hes electric parker has finally discovered west hams real bowen successor": {
+        "count": 1,
+        "title": "He's electric: Parker has finally discovered West Ham's real Bowen successor",
+        "link": "https://www.footballfancast.com/parker-has-discovered-west-ham-jarrod-bowen-successor-ajala",
+        "last_score": 35,
+        "last_reason": "Opinion and tactical assessment piece regarding player development and team form."
+      },
+      "url:https://www.footballfancast.com/fernandez-pardo-has-finished-osula-newcastle-career": {
+        "count": 1,
+        "title": "Fernandez-Pardo looks to have finished £15m star's Newcastle career",
+        "link": "https://www.footballfancast.com/fernandez-pardo-has-finished-osula-newcastle-career",
+        "last_score": 40,
+        "last_reason": "Speculative opinion piece about a player's future based on current form rather than an official transfer action."
+      },
+      "title:fernandez-pardo looks to have finished £15m stars newcastle career": {
+        "count": 1,
+        "title": "Fernandez-Pardo looks to have finished £15m star's Newcastle career",
+        "link": "https://www.footballfancast.com/fernandez-pardo-has-finished-osula-newcastle-career",
+        "last_score": 40,
+        "last_reason": "Speculative opinion piece about a player's future based on current form rather than an official transfer action."
       }
     },
     "blacklist": {
@@ -15702,6 +15744,30 @@
         "link": "https://www.caughtoffside.com/2026/12/22/latest-haaland-tells-his-agents-the-club-he-prefers-man-city",
         "rejections": 2,
         "reason": "Routine transfer speculation based on unnamed sources and uncertain future events without a confirmed bid or agreement."
+      },
+      "url:https://www.fourfourtwo.com/quiz/quiz-can-you-name-every-world-cup-golden-boot-winner-who-didnt-reach-the-semi-finals": {
+        "title": "Quiz! Can you name every World Cup Golden Boot winner who didn’t reach the semi-finals?",
+        "link": "https://www.fourfourtwo.com/quiz/quiz-can-you-name-every-world-cup-golden-boot-winner-who-didnt-reach-the-semi-finals",
+        "rejections": 2,
+        "reason": "Interactive quiz article which is explicitly excluded from publication."
+      },
+      "title:quiz can you name every world cup golden boot winner who didnt reach the semi-finals": {
+        "title": "Quiz! Can you name every World Cup Golden Boot winner who didn’t reach the semi-finals?",
+        "link": "https://www.fourfourtwo.com/quiz/quiz-can-you-name-every-world-cup-golden-boot-winner-who-didnt-reach-the-semi-finals",
+        "rejections": 2,
+        "reason": "Interactive quiz article which is explicitly excluded from publication."
+      },
+      "url:https://www.football365.com/news/neville-brutally-blasts-chelsea-carragher-reveals-top-transfer-priority-starter-real-worry": {
+        "title": "Neville brutally blasts Chelsea as Carragher reveals top transfer priority with starter now a ‘real worry’",
+        "link": "https://www.football365.com/news/neville-brutally-blasts-chelsea-carragher-reveals-top-transfer-priority-starter-real-worry",
+        "rejections": 2,
+        "reason": "Pundit opinions and critical commentary on a team's performance, lacking concrete news value."
+      },
+      "title:neville brutally blasts chelsea as carragher reveals top transfer priority with starter now a real worry": {
+        "title": "Neville brutally blasts Chelsea as Carragher reveals top transfer priority with starter now a ‘real worry’",
+        "link": "https://www.football365.com/news/neville-brutally-blasts-chelsea-carragher-reveals-top-transfer-priority-starter-real-worry",
+        "rejections": 2,
+        "reason": "Pundit opinions and critical commentary on a team's performance, lacking concrete news value."
       }
     }
   },
