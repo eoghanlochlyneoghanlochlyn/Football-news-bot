@@ -1,11 +1,4 @@
 {
-  "https://www.footballfancast.com/west-ham-manor-solomon-set-course-to-become-new-payet": {
-    "title": "The new Dimitri Payet has announced himself to West Ham fans this week",
-    "normalized_title": "the new dimitri payet has announced himself to west ham fans this week",
-    "source": "FootballFanCast",
-    "published": "2026-12-15T19:10:12+00:00",
-    "sent_at": "2026-12-15T19:11:26.487896+00:00"
-  },
   "https://frenchfootballweekly.com/2026/12/15/ol-matthieu-louis-jean-confident-in-the-adil-hamdani-file-despite-psg": {
     "title": "OL: Matthieu Louis-Jean confident in the Adil Hamdani file despite PSG",
     "normalized_title": "ol matthieu louis-jean confident in the adil hamdani file despite psg",
@@ -13491,18 +13484,32 @@
         "last_reason": "Routine one-match suspension for a young full-back lacks sufficient overall importance for top-tier editorial selection."
       },
       "url:https://football-italia.net/cannavaro-i-am-italian-working-serie-a-return": {
-        "count": 1,
+        "count": 2,
         "title": "Cannavaro: ‘I am Italian and working for Serie A return’ after Lecce talks",
         "link": "https://football-italia.net/cannavaro-i-am-italian-working-serie-a-return",
-        "last_score": 45,
-        "last_reason": "Managerial talks that remain inconclusive and speculative while the coach is still under contract do not meet the threshold for a finalized club decision."
+        "last_score": 68,
+        "last_reason": "Interviews and discussions involving Fabio Cannavaro confirming talks and contract status with Uzbekistan, but no official managerial appointment has been finalised."
       },
       "title:cannavaro i am italian and working for serie a return after lecce talks": {
-        "count": 1,
+        "count": 2,
         "title": "Cannavaro: ‘I am Italian and working for Serie A return’ after Lecce talks",
         "link": "https://football-italia.net/cannavaro-i-am-italian-working-serie-a-return",
-        "last_score": 45,
-        "last_reason": "Managerial talks that remain inconclusive and speculative while the coach is still under contract do not meet the threshold for a finalized club decision."
+        "last_score": 68,
+        "last_reason": "Interviews and discussions involving Fabio Cannavaro confirming talks and contract status with Uzbekistan, but no official managerial appointment has been finalised."
+      },
+      "url:https://as.com/futbol/videos/la-refcam-muestra-como-vio-el-arbitro-la-patada-en-la-cara-de-gerard-martin-incendio-en-redes-f202612-v": {
+        "count": 1,
+        "title": "La RefCam muestra cómo vio el árbitro la patada en la cara de Gerard Martín: incendio en redes",
+        "link": "https://as.com/futbol/videos/la-refcam-muestra-como-vio-el-arbitro-la-patada-en-la-cara-de-gerard-martin-incendio-en-redes-f202612-v",
+        "last_score": 40,
+        "last_reason": "Routine match incident review using RefCam and social media reaction, lacking major substantive news value."
+      },
+      "title:la refcam muestra cómo vio el árbitro la patada en la cara de gerard martín incendio en redes": {
+        "count": 1,
+        "title": "La RefCam muestra cómo vio el árbitro la patada en la cara de Gerard Martín: incendio en redes",
+        "link": "https://as.com/futbol/videos/la-refcam-muestra-como-vio-el-arbitro-la-patada-en-la-cara-de-gerard-martin-incendio-en-redes-f202612-v",
+        "last_score": 40,
+        "last_reason": "Routine match incident review using RefCam and social media reaction, lacking major substantive news value."
       }
     },
     "blacklist": {
@@ -18245,6 +18252,18 @@
         "link": "https://www.caughtoffside.com/2026/12/22/arteta-sends-scouts-to-monitor-e30m-defender-as-man-united-and-tottenham-join-race",
         "rejections": 2,
         "reason": "Routine scouting links and early transfer speculation without an official bid or advanced negotiation."
+      },
+      "url:https://football-italia.net/cannavaro-i-am-italian-working-serie-a-return": {
+        "title": "Cannavaro: ‘I am Italian and working for Serie A return’ after Lecce talks",
+        "link": "https://football-italia.net/cannavaro-i-am-italian-working-serie-a-return",
+        "rejections": 2,
+        "reason": "Interviews and discussions involving Fabio Cannavaro confirming talks and contract status with Uzbekistan, but no official managerial appointment has been finalised."
+      },
+      "title:cannavaro i am italian and working for serie a return after lecce talks": {
+        "title": "Cannavaro: ‘I am Italian and working for Serie A return’ after Lecce talks",
+        "link": "https://football-italia.net/cannavaro-i-am-italian-working-serie-a-return",
+        "rejections": 2,
+        "reason": "Interviews and discussions involving Fabio Cannavaro confirming talks and contract status with Uzbekistan, but no official managerial appointment has been finalised."
       }
     }
   },
