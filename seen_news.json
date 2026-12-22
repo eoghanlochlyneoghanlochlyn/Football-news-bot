@@ -1,18 +1,4 @@
 {
-  "https://bulinews.com/manchester-united-reportedly-interested-leipzig-midfielder": {
-    "title": "Manchester United reportedly interested in RB Leipzig midfielder",
-    "normalized_title": "manchester united reportedly interested in rb leipzig midfielder",
-    "source": "Bulinews",
-    "published": "2026-12-15T10:31:00+00:00",
-    "sent_at": "2026-12-15T10:35:58.773369+00:00"
-  },
-  "https://www.football365.com/news/roberto-de-zerbi-message-mateus-fernandes-85m-jamie-carragher": {
-    "title": "De Zerbi has ‘sent message’ to Fernandes with £85m signing begged to do ‘more’",
-    "normalized_title": "de zerbi has sent message to fernandes with £85m signing begged to do more",
-    "source": "Football365",
-    "published": "2026-12-15T10:32:06+00:00",
-    "sent_at": "2026-12-15T10:36:10.806005+00:00"
-  },
   "https://thehardtackle.com/transfer-news/2026/12/15/arsenal-considering-january-move-for-ollie-watkins": {
     "title": "Arsenal considering January move for Ollie Watkins",
     "normalized_title": "arsenal considering january move for ollie watkins",
@@ -12845,6 +12831,20 @@
         "link": "https://www.football365.com/news/man-utd-reach-final-decision-signing-victor-osimhen-january-dream",
         "last_score": 53,
         "last_reason": "The summary lacks specific details regarding Manchester United's final decision on Victor Osimhen, relying on speculative claims."
+      },
+      "url:https://football-italia.net/video-juventus-mckennie-surprise-streamer": {
+        "count": 1,
+        "title": "Juventus star McKennie surprises random streamer: ‘I want to feel normal’",
+        "link": "https://football-italia.net/video-juventus-mckennie-surprise-streamer",
+        "last_score": 48,
+        "last_reason": "Trivial social media anecdote involving a player talking to a random streamer, lacks significant news value."
+      },
+      "title:juventus star mckennie surprises random streamer i want to feel normal": {
+        "count": 1,
+        "title": "Juventus star McKennie surprises random streamer: ‘I want to feel normal’",
+        "link": "https://football-italia.net/video-juventus-mckennie-surprise-streamer",
+        "last_score": 48,
+        "last_reason": "Trivial social media anecdote involving a player talking to a random streamer, lacks significant news value."
       }
     },
     "blacklist": {
