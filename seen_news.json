@@ -13407,18 +13407,18 @@
         "last_reason": "The summary lacks a confirmed bid, signed contract, or decisive negotiation, and instead consists of vague speculation regarding a player recruitment intention."
       },
       "url:https://football-italia.net/why-inter-and-lazio-supercup-minutes-silence": {
-        "count": 1,
+        "count": 2,
         "title": "Why Inter and Lazio will observe a minute’s silence before Supercoppa Italiana clash",
         "link": "https://football-italia.net/why-inter-and-lazio-supercup-minutes-silence",
         "last_score": 58,
-        "last_reason": "A routine pre-match tribute (minute of silence) is not considered a major competitive, governance, or disciplinary development."
+        "last_reason": "A minute of silence before a match is a standard ceremonial protocol and does not constitute major competitive or governance news."
       },
       "title:why inter and lazio will observe a minutes silence before supercoppa italiana clash": {
-        "count": 1,
+        "count": 2,
         "title": "Why Inter and Lazio will observe a minute’s silence before Supercoppa Italiana clash",
         "link": "https://football-italia.net/why-inter-and-lazio-supercup-minutes-silence",
         "last_score": 58,
-        "last_reason": "A routine pre-match tribute (minute of silence) is not considered a major competitive, governance, or disciplinary development."
+        "last_reason": "A minute of silence before a match is a standard ceremonial protocol and does not constitute major competitive or governance news."
       }
     },
     "blacklist": {
@@ -17957,6 +17957,18 @@
         "link": "https://frenchfootballweekly.com/2026/12/22/fc-barcelona-has-announced-its-intention-to-recruit-erling-haaland",
         "rejections": 2,
         "reason": "The summary lacks a confirmed bid, signed contract, or decisive negotiation, and instead consists of vague speculation regarding a player recruitment intention."
+      },
+      "url:https://football-italia.net/why-inter-and-lazio-supercup-minutes-silence": {
+        "title": "Why Inter and Lazio will observe a minute’s silence before Supercoppa Italiana clash",
+        "link": "https://football-italia.net/why-inter-and-lazio-supercup-minutes-silence",
+        "rejections": 2,
+        "reason": "A minute of silence before a match is a standard ceremonial protocol and does not constitute major competitive or governance news."
+      },
+      "title:why inter and lazio will observe a minutes silence before supercoppa italiana clash": {
+        "title": "Why Inter and Lazio will observe a minute’s silence before Supercoppa Italiana clash",
+        "link": "https://football-italia.net/why-inter-and-lazio-supercup-minutes-silence",
+        "rejections": 2,
+        "reason": "A minute of silence before a match is a standard ceremonial protocol and does not constitute major competitive or governance news."
       }
     }
   },
