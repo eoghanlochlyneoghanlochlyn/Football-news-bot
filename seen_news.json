@@ -12714,46 +12714,60 @@
         "last_reason": "Routine transfer speculation linking a player to a club without a formal bid or decisive negotiation, and with Fulham reluctant to sell."
       },
       "url:https://www.footballfancast.com/cameron-finished-at-rangers-because-of-min-su-kim": {
-        "count": 1,
+        "count": 2,
         "title": "In-form star is officially finished at Rangers because of Min-su Kim",
         "link": "https://www.footballfancast.com/cameron-finished-at-rangers-because-of-min-su-kim",
         "last_score": 30,
-        "last_reason": "Opinionated speculation and commentary on a player's career status rather than a verified club announcement or official decision."
+        "last_reason": "Speculative opinion piece regarding a player's career status."
       },
       "title:in-form star is officially finished at rangers because of min-su kim": {
-        "count": 1,
+        "count": 2,
         "title": "In-form star is officially finished at Rangers because of Min-su Kim",
         "link": "https://www.footballfancast.com/cameron-finished-at-rangers-because-of-min-su-kim",
         "last_score": 30,
-        "last_reason": "Opinionated speculation and commentary on a player's career status rather than a verified club announcement or official decision."
+        "last_reason": "Speculative opinion piece regarding a player's career status."
       },
       "url:https://www.footballfancast.com/calvert-lewin-will-love-leeds-interest-in-deal-for-duran": {
-        "count": 1,
+        "count": 2,
         "title": "Calvert-Lewin will love him: Leeds lining up deal to sign £30m star",
         "link": "https://www.footballfancast.com/calvert-lewin-will-love-leeds-interest-in-deal-for-duran",
         "last_score": 35,
-        "last_reason": "Vague transfer speculation and rumor regarding potential targets without concrete negotiations or official bids."
+        "last_reason": "Vague transfer speculation and unconfirmed links."
       },
       "title:calvert-lewin will love him leeds lining up deal to sign £30m star": {
-        "count": 1,
+        "count": 2,
         "title": "Calvert-Lewin will love him: Leeds lining up deal to sign £30m star",
         "link": "https://www.footballfancast.com/calvert-lewin-will-love-leeds-interest-in-deal-for-duran",
         "last_score": 35,
-        "last_reason": "Vague transfer speculation and rumor regarding potential targets without concrete negotiations or official bids."
+        "last_reason": "Vague transfer speculation and unconfirmed links."
       },
       "url:https://www.footballfancast.com/already-bid-celtic-can-replace-mcgregor-by-signing-gineitis": {
-        "count": 1,
+        "count": 2,
         "title": "Celtic can finally replace McGregor by signing £8.3m star",
         "link": "https://www.footballfancast.com/already-bid-celtic-can-replace-mcgregor-by-signing-gineitis",
-        "last_score": 35,
-        "last_reason": "Hypothetical transfer speculation suggesting a replacement signing, lacking any official club action or active negotiation."
+        "last_score": 30,
+        "last_reason": "Speculative transfer rumour regarding a potential replacement."
       },
       "title:celtic can finally replace mcgregor by signing £83m star": {
-        "count": 1,
+        "count": 2,
         "title": "Celtic can finally replace McGregor by signing £8.3m star",
         "link": "https://www.footballfancast.com/already-bid-celtic-can-replace-mcgregor-by-signing-gineitis",
-        "last_score": 35,
-        "last_reason": "Hypothetical transfer speculation suggesting a replacement signing, lacking any official club action or active negotiation."
+        "last_score": 30,
+        "last_reason": "Speculative transfer rumour regarding a potential replacement."
+      },
+      "url:https://www.caughtoffside.com/2026/12/22/not-for-sale-liverpool-stand-firm-winger-continue-drag-on": {
+        "count": 1,
+        "title": "Not for sale: Liverpool stand firm as new contract talks with winger continue to drag on",
+        "link": "https://www.caughtoffside.com/2026/12/22/not-for-sale-liverpool-stand-firm-winger-continue-drag-on",
+        "last_score": 63,
+        "last_reason": "Routine transfer speculation and contract talks without a completed deal."
+      },
+      "title:not for sale liverpool stand firm as new contract talks with winger continue to drag on": {
+        "count": 1,
+        "title": "Not for sale: Liverpool stand firm as new contract talks with winger continue to drag on",
+        "link": "https://www.caughtoffside.com/2026/12/22/not-for-sale-liverpool-stand-firm-winger-continue-drag-on",
+        "last_score": 63,
+        "last_reason": "Routine transfer speculation and contract talks without a completed deal."
       }
     },
     "blacklist": {
@@ -16032,6 +16046,42 @@
         "link": "https://www.caughtoffside.com/2026/12/22/full-back-past-pochettino-connection-target-for-man-united",
         "rejections": 2,
         "reason": "Routine transfer speculation linking a player to a club without a formal bid or decisive negotiation, and with Fulham reluctant to sell."
+      },
+      "url:https://www.footballfancast.com/cameron-finished-at-rangers-because-of-min-su-kim": {
+        "title": "In-form star is officially finished at Rangers because of Min-su Kim",
+        "link": "https://www.footballfancast.com/cameron-finished-at-rangers-because-of-min-su-kim",
+        "rejections": 2,
+        "reason": "Speculative opinion piece regarding a player's career status."
+      },
+      "title:in-form star is officially finished at rangers because of min-su kim": {
+        "title": "In-form star is officially finished at Rangers because of Min-su Kim",
+        "link": "https://www.footballfancast.com/cameron-finished-at-rangers-because-of-min-su-kim",
+        "rejections": 2,
+        "reason": "Speculative opinion piece regarding a player's career status."
+      },
+      "url:https://www.footballfancast.com/calvert-lewin-will-love-leeds-interest-in-deal-for-duran": {
+        "title": "Calvert-Lewin will love him: Leeds lining up deal to sign £30m star",
+        "link": "https://www.footballfancast.com/calvert-lewin-will-love-leeds-interest-in-deal-for-duran",
+        "rejections": 2,
+        "reason": "Vague transfer speculation and unconfirmed links."
+      },
+      "title:calvert-lewin will love him leeds lining up deal to sign £30m star": {
+        "title": "Calvert-Lewin will love him: Leeds lining up deal to sign £30m star",
+        "link": "https://www.footballfancast.com/calvert-lewin-will-love-leeds-interest-in-deal-for-duran",
+        "rejections": 2,
+        "reason": "Vague transfer speculation and unconfirmed links."
+      },
+      "url:https://www.footballfancast.com/already-bid-celtic-can-replace-mcgregor-by-signing-gineitis": {
+        "title": "Celtic can finally replace McGregor by signing £8.3m star",
+        "link": "https://www.footballfancast.com/already-bid-celtic-can-replace-mcgregor-by-signing-gineitis",
+        "rejections": 2,
+        "reason": "Speculative transfer rumour regarding a potential replacement."
+      },
+      "title:celtic can finally replace mcgregor by signing £83m star": {
+        "title": "Celtic can finally replace McGregor by signing £8.3m star",
+        "link": "https://www.footballfancast.com/already-bid-celtic-can-replace-mcgregor-by-signing-gineitis",
+        "rejections": 2,
+        "reason": "Speculative transfer rumour regarding a potential replacement."
       }
     }
   },
