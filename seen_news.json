@@ -1,18 +1,4 @@
 {
-  "https://www.football365.com/news/man-utd-alerted-guirassy-dortmund-opportunity-available": {
-    "title": "Man Utd alerted to stunning £30m striker opportunity as Guirassy could be available",
-    "normalized_title": "man utd alerted to stunning £30m striker opportunity as guirassy could be available",
-    "source": "Football365",
-    "published": "2026-12-15T13:53:02+00:00",
-    "sent_at": "2026-12-15T13:55:48.949547+00:00"
-  },
-  "https://www.fourfourtwo.com/person/player/elliot-andersons-gbp116m-quality-shines-through-as-manchester-city-star-tops-new-premier-league-decision-of-the-week-metric": {
-    "title": "Elliot Anderson’s £116m quality shines through as Manchester City star tops new Premier League ‘Decision of the Week’ metric",
-    "normalized_title": "elliot andersons £116m quality shines through as manchester city star tops new premier league decision of the week metric",
-    "source": "FourFourTwo",
-    "published": "2026-12-15T14:00:00+00:00",
-    "sent_at": "2026-12-15T14:05:58.287390+00:00"
-  },
   "https://bulinews.com/hannover-96-inform-pichler-desire-offload-striker-january": {
     "title": "Hannover 96 inform Pichler of desire to offload striker in January",
     "normalized_title": "hannover 96 inform pichler of desire to offload striker in january",
@@ -13111,6 +13097,20 @@
         "link": "https://www.football365.com/news/man-utd-receive-instant-enquiry-sunderland-amad-diallo-transfer-listed",
         "last_score": 63,
         "last_reason": "Speculative report regarding an inquiry following a reported exit decision, lacking official confirmation."
+      },
+      "url:https://bulinews.com/bayern-defender-hails-tuchel-impact-his-career": {
+        "count": 1,
+        "title": "Ex-Bayern defender hails Tuchel's impact on his career",
+        "link": "https://bulinews.com/bayern-defender-hails-tuchel-impact-his-career",
+        "last_score": 48,
+        "last_reason": "Generic opinion and retrospective praise for a former manager, lacking significant current news value."
+      },
+      "title:ex-bayern defender hails tuchels impact on his career": {
+        "count": 1,
+        "title": "Ex-Bayern defender hails Tuchel's impact on his career",
+        "link": "https://bulinews.com/bayern-defender-hails-tuchel-impact-his-career",
+        "last_score": 48,
+        "last_reason": "Generic opinion and retrospective praise for a former manager, lacking significant current news value."
       }
     },
     "blacklist": {
@@ -17684,5 +17684,19 @@
     "source": "Football365",
     "published": "2026-12-22T12:54:46+00:00",
     "sent_at": "2026-12-22T12:56:08.917562+00:00"
+  },
+  "https://thehardtackle.com/transfer-news/2026/12/22/federico-chiesa-working-on-liverpool-exit-amid-serie-a-links": {
+    "title": "Federico Chiesa working on Liverpool exit amid Serie A links",
+    "normalized_title": "federico chiesa working on liverpool exit amid serie a links",
+    "source": "The Hard Tackle",
+    "published": "2026-12-22T13:18:24+00:00",
+    "sent_at": "2026-12-22T14:06:04.936473+00:00"
+  },
+  "https://www.football365.com/news/man-utd-receive-instant-enquiry-sunderland-amad-diallo-transfer-listed": {
+    "title": "Man Utd: Prem rival make instant move for Amad Diallo after exit decision made",
+    "normalized_title": "man utd prem rival make instant move for amad diallo after exit decision made",
+    "source": "Football365",
+    "published": "2026-12-22T13:55:58+00:00",
+    "sent_at": "2026-12-22T14:06:19.115161+00:00"
   }
 }
