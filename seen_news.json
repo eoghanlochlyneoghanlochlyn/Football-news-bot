@@ -12546,46 +12546,60 @@
         "last_reason": "Routine transfer rumor and player comments regarding Ollie Watkins ruling out a move to Manchester United."
       },
       "url:https://www.caughtoffside.com/2026/12/22/report-italian-club-explore-january-loan-option-chelsea-winger": {
-        "count": 1,
+        "count": 2,
         "title": "Report: Italian club explore January loan with option to buy Chelsea winger Gittens",
         "link": "https://www.caughtoffside.com/2026/12/22/report-italian-club-explore-january-loan-option-chelsea-winger",
         "last_score": 63,
-        "last_reason": "Routine transfer speculation regarding ongoing talks with no agreement reached."
+        "last_reason": "Ongoing loan talks and exploratory discussions without any agreement or official decision from Chelsea."
       },
       "title:report italian club explore january loan with option to buy chelsea winger gittens": {
-        "count": 1,
+        "count": 2,
         "title": "Report: Italian club explore January loan with option to buy Chelsea winger Gittens",
         "link": "https://www.caughtoffside.com/2026/12/22/report-italian-club-explore-january-loan-option-chelsea-winger",
         "last_score": 63,
-        "last_reason": "Routine transfer speculation regarding ongoing talks with no agreement reached."
+        "last_reason": "Ongoing loan talks and exploratory discussions without any agreement or official decision from Chelsea."
       },
       "url:https://thehardtackle.com/transfer-news/2026/12/22/chelsea-liverpool-in-transfer-tussle-to-sign-alvaro-carreras": {
-        "count": 1,
+        "count": 2,
         "title": "Chelsea, Liverpool in transfer tussle to sign Alvaro Carreras",
         "link": "https://thehardtackle.com/transfer-news/2026/12/22/chelsea-liverpool-in-transfer-tussle-to-sign-alvaro-carreras",
-        "last_score": 58,
-        "last_reason": "Routine transfer speculation about vague interest from Chelsea and Liverpool in Alvaro Carreras."
+        "last_score": 53,
+        "last_reason": "Routine transfer speculation regarding interest from multiple clubs without any confirmed bid or decisive negotiation."
       },
       "title:chelsea liverpool in transfer tussle to sign alvaro carreras": {
-        "count": 1,
+        "count": 2,
         "title": "Chelsea, Liverpool in transfer tussle to sign Alvaro Carreras",
         "link": "https://thehardtackle.com/transfer-news/2026/12/22/chelsea-liverpool-in-transfer-tussle-to-sign-alvaro-carreras",
-        "last_score": 58,
-        "last_reason": "Routine transfer speculation about vague interest from Chelsea and Liverpool in Alvaro Carreras."
+        "last_score": 53,
+        "last_reason": "Routine transfer speculation regarding interest from multiple clubs without any confirmed bid or decisive negotiation."
       },
       "url:https://bulinews.com/luis-diaz-forecasts-incredible-year-for-bayern-2027": {
-        "count": 1,
+        "count": 2,
         "title": "Luis Díaz forecasts \"incredible year\" for Bayern Munich in 2027",
         "link": "https://bulinews.com/luis-diaz-forecasts-incredible-year-for-bayern-2027",
-        "last_score": 48,
-        "last_reason": "Routine player quotes and general optimism about the future rather than a significant news event."
+        "last_score": 38,
+        "last_reason": "Generic player interview and routine optimistic quote about a future year."
       },
       "title:luis díaz forecasts incredible year for bayern munich in 2027": {
-        "count": 1,
+        "count": 2,
         "title": "Luis Díaz forecasts \"incredible year\" for Bayern Munich in 2027",
         "link": "https://bulinews.com/luis-diaz-forecasts-incredible-year-for-bayern-2027",
-        "last_score": 48,
-        "last_reason": "Routine player quotes and general optimism about the future rather than a significant news event."
+        "last_score": 38,
+        "last_reason": "Generic player interview and routine optimistic quote about a future year."
+      },
+      "url:https://www.caughtoffside.com/2026/12/22/latest-haaland-tells-his-agents-the-club-he-prefers-man-city": {
+        "count": 1,
+        "title": "Latest: Haaland tells his agents the club he prefers to join if he leaves Man City",
+        "link": "https://www.caughtoffside.com/2026/12/22/latest-haaland-tells-his-agents-the-club-he-prefers-man-city",
+        "last_score": 68,
+        "last_reason": "Speculative report on player preferences and potential future exit plans contingent on unproven legal outcomes."
+      },
+      "title:latest haaland tells his agents the club he prefers to join if he leaves man city": {
+        "count": 1,
+        "title": "Latest: Haaland tells his agents the club he prefers to join if he leaves Man City",
+        "link": "https://www.caughtoffside.com/2026/12/22/latest-haaland-tells-his-agents-the-club-he-prefers-man-city",
+        "last_score": 68,
+        "last_reason": "Speculative report on player preferences and potential future exit plans contingent on unproven legal outcomes."
       }
     },
     "blacklist": {
@@ -15612,6 +15626,42 @@
         "link": "https://www.caughtoffside.com/2026/12/22/no-interest-man-united-attacking-target-move-premier-league",
         "rejections": 2,
         "reason": "Routine transfer rumor and player comments regarding Ollie Watkins ruling out a move to Manchester United."
+      },
+      "url:https://thehardtackle.com/transfer-news/2026/12/22/chelsea-liverpool-in-transfer-tussle-to-sign-alvaro-carreras": {
+        "title": "Chelsea, Liverpool in transfer tussle to sign Alvaro Carreras",
+        "link": "https://thehardtackle.com/transfer-news/2026/12/22/chelsea-liverpool-in-transfer-tussle-to-sign-alvaro-carreras",
+        "rejections": 2,
+        "reason": "Routine transfer speculation regarding interest from multiple clubs without any confirmed bid or decisive negotiation."
+      },
+      "title:chelsea liverpool in transfer tussle to sign alvaro carreras": {
+        "title": "Chelsea, Liverpool in transfer tussle to sign Alvaro Carreras",
+        "link": "https://thehardtackle.com/transfer-news/2026/12/22/chelsea-liverpool-in-transfer-tussle-to-sign-alvaro-carreras",
+        "rejections": 2,
+        "reason": "Routine transfer speculation regarding interest from multiple clubs without any confirmed bid or decisive negotiation."
+      },
+      "url:https://www.caughtoffside.com/2026/12/22/report-italian-club-explore-january-loan-option-chelsea-winger": {
+        "title": "Report: Italian club explore January loan with option to buy Chelsea winger Gittens",
+        "link": "https://www.caughtoffside.com/2026/12/22/report-italian-club-explore-january-loan-option-chelsea-winger",
+        "rejections": 2,
+        "reason": "Ongoing loan talks and exploratory discussions without any agreement or official decision from Chelsea."
+      },
+      "title:report italian club explore january loan with option to buy chelsea winger gittens": {
+        "title": "Report: Italian club explore January loan with option to buy Chelsea winger Gittens",
+        "link": "https://www.caughtoffside.com/2026/12/22/report-italian-club-explore-january-loan-option-chelsea-winger",
+        "rejections": 2,
+        "reason": "Ongoing loan talks and exploratory discussions without any agreement or official decision from Chelsea."
+      },
+      "url:https://bulinews.com/luis-diaz-forecasts-incredible-year-for-bayern-2027": {
+        "title": "Luis Díaz forecasts \"incredible year\" for Bayern Munich in 2027",
+        "link": "https://bulinews.com/luis-diaz-forecasts-incredible-year-for-bayern-2027",
+        "rejections": 2,
+        "reason": "Generic player interview and routine optimistic quote about a future year."
+      },
+      "title:luis díaz forecasts incredible year for bayern munich in 2027": {
+        "title": "Luis Díaz forecasts \"incredible year\" for Bayern Munich in 2027",
+        "link": "https://bulinews.com/luis-diaz-forecasts-incredible-year-for-bayern-2027",
+        "rejections": 2,
+        "reason": "Generic player interview and routine optimistic quote about a future year."
       }
     }
   },
