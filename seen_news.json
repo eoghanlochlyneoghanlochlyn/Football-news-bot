@@ -1,18 +1,4 @@
 {
-  "https://bulinews.com/bayern-and-juventus-battling-for-16-year-old-defender": {
-    "title": "Bayern and Juventus battling for 16-year-old defender",
-    "normalized_title": "bayern and juventus battling for 16-year-old defender",
-    "source": "Bulinews",
-    "published": "2026-12-15T10:57:00+00:00",
-    "sent_at": "2026-12-15T11:01:36.394216+00:00"
-  },
-  "https://football-italia.net/what-furious-allegri-shouted-amorim-post-match": {
-    "title": "What furious Allegri shouted during Amorim’s post-match interview",
-    "normalized_title": "what furious allegri shouted during amorims post-match interview",
-    "source": "Football Italia",
-    "published": "2026-12-15T11:05:33+00:00",
-    "sent_at": "2026-12-15T11:06:07.016616+00:00"
-  },
   "https://www.footballfancast.com/chelsea-planning-opening-bid-kike-salas-transfer-news-alonso": {
     "title": "Chelsea planning opening bid to sign £42m star with Alonso personally keen",
     "normalized_title": "chelsea planning opening bid to sign £42m star with alonso personally keen",
@@ -12812,18 +12798,46 @@
         "last_reason": "An off-pitch anecdote about a player talking to a random streamer, lacking significant news or sporting value."
       },
       "url:https://www.bbc.co.uk/sport/football/articles/cjr4gy66nn0eo": {
-        "count": 1,
+        "count": 2,
         "title": "Man City appeal hearing concludes - this is what happens now",
         "link": "https://www.bbc.co.uk/sport/football/articles/cjr4gy66nn0eo",
-        "last_score": 68,
-        "last_reason": "Speculative or procedural update regarding an ongoing appeal hearing without a definitive resolution or final verdict."
+        "last_score": 48,
+        "last_reason": "Speculative and routine commentary on the aftermath of a hearing without delivering a final verdict or new ruling."
       },
       "title:man city appeal hearing concludes - this is what happens now": {
-        "count": 1,
+        "count": 2,
         "title": "Man City appeal hearing concludes - this is what happens now",
         "link": "https://www.bbc.co.uk/sport/football/articles/cjr4gy66nn0eo",
+        "last_score": 48,
+        "last_reason": "Speculative and routine commentary on the aftermath of a hearing without delivering a final verdict or new ruling."
+      },
+      "url:https://www.fourfourtwo.com/products-kit/novelty-is-often-a-motivating-factor-when-it-comes-to-buying-the-shirt-of-another-team-with-whom-we-may-not-have-an-allegiance-loch-ness-fc-home-2020-21-the-shirts-a-bit-special-4": {
+        "count": 1,
+        "title": "\"Novelty is often a motivating factor when it comes to buying the shirt of another team with whom we may not have an allegiance\" Loch Ness FC Home 2020-21 – The Shirt's A Bit Special #4",
+        "link": "https://www.fourfourtwo.com/products-kit/novelty-is-often-a-motivating-factor-when-it-comes-to-buying-the-shirt-of-another-team-with-whom-we-may-not-have-an-allegiance-loch-ness-fc-home-2020-21-the-shirts-a-bit-special-4",
+        "last_score": 10,
+        "last_reason": "An opinion piece/feature about football shirt collecting and lower-league club merchandise, lacking news value."
+      },
+      "title:novelty is often a motivating factor when it comes to buying the shirt of another team with whom we may not have an allegiance loch ness fc home 2020-21 – the shirts a bit special #4": {
+        "count": 1,
+        "title": "\"Novelty is often a motivating factor when it comes to buying the shirt of another team with whom we may not have an allegiance\" Loch Ness FC Home 2020-21 – The Shirt's A Bit Special #4",
+        "link": "https://www.fourfourtwo.com/products-kit/novelty-is-often-a-motivating-factor-when-it-comes-to-buying-the-shirt-of-another-team-with-whom-we-may-not-have-an-allegiance-loch-ness-fc-home-2020-21-the-shirts-a-bit-special-4",
+        "last_score": 10,
+        "last_reason": "An opinion piece/feature about football shirt collecting and lower-league club merchandise, lacking news value."
+      },
+      "url:https://football-italia.net/juventus-zhegrova-january-exit-2-futures-uncer": {
+        "count": 1,
+        "title": "Juventus: Zhegrova seeks January exit, two more players face uncertain futures",
+        "link": "https://football-italia.net/juventus-zhegrova-january-exit-2-futures-uncer",
         "last_score": 68,
-        "last_reason": "Speculative or procedural update regarding an ongoing appeal hearing without a definitive resolution or final verdict."
+        "last_reason": "Recycled transfer speculation and uncertain squad futures rather than concrete bids or completed agreements."
+      },
+      "title:juventus zhegrova seeks january exit two more players face uncertain futures": {
+        "count": 1,
+        "title": "Juventus: Zhegrova seeks January exit, two more players face uncertain futures",
+        "link": "https://football-italia.net/juventus-zhegrova-january-exit-2-futures-uncer",
+        "last_score": 68,
+        "last_reason": "Recycled transfer speculation and uncertain squad futures rather than concrete bids or completed agreements."
       }
     },
     "blacklist": {
@@ -16366,6 +16380,18 @@
         "link": "https://football-italia.net/video-juventus-mckennie-surprise-streamer",
         "rejections": 2,
         "reason": "An off-pitch anecdote about a player talking to a random streamer, lacking significant news or sporting value."
+      },
+      "url:https://www.bbc.co.uk/sport/football/articles/cjr4gy66nn0eo": {
+        "title": "Man City appeal hearing concludes - this is what happens now",
+        "link": "https://www.bbc.co.uk/sport/football/articles/cjr4gy66nn0eo",
+        "rejections": 2,
+        "reason": "Speculative and routine commentary on the aftermath of a hearing without delivering a final verdict or new ruling."
+      },
+      "title:man city appeal hearing concludes - this is what happens now": {
+        "title": "Man City appeal hearing concludes - this is what happens now",
+        "link": "https://www.bbc.co.uk/sport/football/articles/cjr4gy66nn0eo",
+        "rejections": 2,
+        "reason": "Speculative and routine commentary on the aftermath of a hearing without delivering a final verdict or new ruling."
       }
     }
   },
