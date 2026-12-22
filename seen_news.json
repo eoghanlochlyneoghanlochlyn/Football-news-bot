@@ -1,11 +1,4 @@
 {
-  "https://www.caughtoffside.com/2026/12/15/arsenal-and-newcastle-track-e20m-rated-teenager-after-impressive-breakthrough-in-brazil": {
-    "title": "Arsenal and Newcastle track €20m-rated teenager after impressive breakthrough in Brazil",
-    "normalized_title": "arsenal and newcastle track €20m-rated teenager after impressive breakthrough in brazil",
-    "source": "CaughtOffside",
-    "published": "2026-12-15T18:30:00+00:00",
-    "sent_at": "2026-12-15T18:35:53.466221+00:00"
-  },
   "https://thehardtackle.com/round-up/2026/12/16/crystal-palace-vs-sunderland-preview-prediction-probable-lineups-tactics-team-news-key-stats": {
     "title": "Crystal Palace vs Sunderland Preview: Prediction, Probable Lineups, Tactics, Team News & Key Stats",
     "normalized_title": "crystal palace vs sunderland preview prediction probable lineups tactics team news & key stats",
@@ -13447,6 +13440,20 @@
         "link": "https://bulinews.com/teuchert-set-follow-hartel-2-bundesliga-return-louis-city",
         "last_score": 65,
         "last_reason": "The report only states that the player is set to join, lacking final official confirmation."
+      },
+      "url:https://www.caughtoffside.com/2026/12/22/arsenal-and-chelsea-battle-for-93m-rated-south-american-midfield-sensation": {
+        "count": 1,
+        "title": "Arsenal and Chelsea battle for £93m-rated South American midfield sensation",
+        "link": "https://www.caughtoffside.com/2026/12/22/arsenal-and-chelsea-battle-for-93m-rated-south-american-midfield-sensation",
+        "last_score": 48,
+        "last_reason": "Routine transfer speculation regarding general interest from Chelsea and Arsenal without any concrete bids or negotiations."
+      },
+      "title:arsenal and chelsea battle for £93m-rated south american midfield sensation": {
+        "count": 1,
+        "title": "Arsenal and Chelsea battle for £93m-rated South American midfield sensation",
+        "link": "https://www.caughtoffside.com/2026/12/22/arsenal-and-chelsea-battle-for-93m-rated-south-american-midfield-sensation",
+        "last_score": 48,
+        "last_reason": "Routine transfer speculation regarding general interest from Chelsea and Arsenal without any concrete bids or negotiations."
       }
     },
     "blacklist": {
@@ -18861,5 +18868,12 @@
     "source": "Football Italia",
     "published": "2026-12-22T18:11:10+00:00",
     "sent_at": "2026-12-22T18:16:15.664805+00:00"
+  },
+  "https://football-italia.net/serie-a-chief-simonelli-figc-vice-president": {
+    "title": "Serie A chief Simonelli running for FIGC vice president",
+    "normalized_title": "serie a chief simonelli running for figc vice president",
+    "source": "Football Italia",
+    "published": "2026-12-22T18:35:22+00:00",
+    "sent_at": "2026-12-22T18:36:17.645387+00:00"
   }
 }
