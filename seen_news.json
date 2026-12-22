@@ -12756,32 +12756,46 @@
         "last_reason": "Vague speculative report regarding a potential managerial sacking without a definitive club announcement."
       },
       "url:https://www.bbc.co.uk/sport/football/articles/c64gnnegex0lo": {
-        "count": 1,
+        "count": 2,
         "title": "The Arsenal youngster stepping out of his comfort zone to make a name for himself",
         "link": "https://www.bbc.co.uk/sport/football/articles/c64gnnegex0lo",
-        "last_score": 48,
-        "last_reason": "Feature interview with a young academy player, lacking major news significance."
+        "last_score": 28,
+        "last_reason": "Generic academy player interview and feature article, lacking significant news value."
       },
       "title:the arsenal youngster stepping out of his comfort zone to make a name for himself": {
-        "count": 1,
+        "count": 2,
         "title": "The Arsenal youngster stepping out of his comfort zone to make a name for himself",
         "link": "https://www.bbc.co.uk/sport/football/articles/c64gnnegex0lo",
-        "last_score": 48,
-        "last_reason": "Feature interview with a young academy player, lacking major news significance."
+        "last_score": 28,
+        "last_reason": "Generic academy player interview and feature article, lacking significant news value."
       },
       "url:https://www.transfermarkt.co.uk/premier-league-transfer-latest-man-united-want-fernandez-as-arsenal-eye-froholdt/view/news/488436": {
-        "count": 1,
+        "count": 2,
         "title": "Premier League transfer LATEST:",
         "link": "https://www.transfermarkt.co.uk/premier-league-transfer-latest-man-united-want-fernandez-as-arsenal-eye-froholdt/view/news/488436",
-        "last_score": 45,
-        "last_reason": "General summary of historical summer transfer spending figures without a breaking news event."
+        "last_score": 30,
+        "last_reason": "Recap of past summer transfer window spending records rather than breaking transfer news."
       },
       "title:premier league transfer latest": {
-        "count": 1,
+        "count": 2,
         "title": "Premier League transfer LATEST:",
         "link": "https://www.transfermarkt.co.uk/premier-league-transfer-latest-man-united-want-fernandez-as-arsenal-eye-froholdt/view/news/488436",
-        "last_score": 45,
-        "last_reason": "General summary of historical summer transfer spending figures without a breaking news event."
+        "last_score": 30,
+        "last_reason": "Recap of past summer transfer window spending records rather than breaking transfer news."
+      },
+      "url:https://www.101greatgoals.com/darts/tip-of-the-day-smith-anderson-to-produce-classic": {
+        "count": 1,
+        "title": "Tip of the Day: Smith and Anderson to produce classic",
+        "link": "https://www.101greatgoals.com/darts/tip-of-the-day-smith-anderson-to-produce-classic",
+        "last_score": 0,
+        "last_reason": "Darts championship betting tip and preview, irrelevant to football news."
+      },
+      "title:tip of the day smith and anderson to produce classic": {
+        "count": 1,
+        "title": "Tip of the Day: Smith and Anderson to produce classic",
+        "link": "https://www.101greatgoals.com/darts/tip-of-the-day-smith-anderson-to-produce-classic",
+        "last_score": 0,
+        "last_reason": "Darts championship betting tip and preview, irrelevant to football news."
       }
     },
     "blacklist": {
@@ -16180,6 +16194,30 @@
         "link": "https://www.football365.com/news/man-utd-reach-decision-sacking-mauricio-pochettino-board-unhappy-successor-chosen",
         "rejections": 2,
         "reason": "Vague speculative report regarding a potential managerial sacking without a definitive club announcement."
+      },
+      "url:https://www.bbc.co.uk/sport/football/articles/c64gnnegex0lo": {
+        "title": "The Arsenal youngster stepping out of his comfort zone to make a name for himself",
+        "link": "https://www.bbc.co.uk/sport/football/articles/c64gnnegex0lo",
+        "rejections": 2,
+        "reason": "Generic academy player interview and feature article, lacking significant news value."
+      },
+      "title:the arsenal youngster stepping out of his comfort zone to make a name for himself": {
+        "title": "The Arsenal youngster stepping out of his comfort zone to make a name for himself",
+        "link": "https://www.bbc.co.uk/sport/football/articles/c64gnnegex0lo",
+        "rejections": 2,
+        "reason": "Generic academy player interview and feature article, lacking significant news value."
+      },
+      "url:https://www.transfermarkt.co.uk/premier-league-transfer-latest-man-united-want-fernandez-as-arsenal-eye-froholdt/view/news/488436": {
+        "title": "Premier League transfer LATEST:",
+        "link": "https://www.transfermarkt.co.uk/premier-league-transfer-latest-man-united-want-fernandez-as-arsenal-eye-froholdt/view/news/488436",
+        "rejections": 2,
+        "reason": "Recap of past summer transfer window spending records rather than breaking transfer news."
+      },
+      "title:premier league transfer latest": {
+        "title": "Premier League transfer LATEST:",
+        "link": "https://www.transfermarkt.co.uk/premier-league-transfer-latest-man-united-want-fernandez-as-arsenal-eye-froholdt/view/news/488436",
+        "rejections": 2,
+        "reason": "Recap of past summer transfer window spending records rather than breaking transfer news."
       }
     }
   },
