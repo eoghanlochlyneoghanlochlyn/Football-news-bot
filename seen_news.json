@@ -1,11 +1,4 @@
 {
-  "https://www.caughtoffside.com/2026/12/15/chelsea-could-use-strasbourg-connection-to-gain-advantage-in-race-for-e40m-star": {
-    "title": "Chelsea could use Strasbourg connection to gain advantage in race for €40m star",
-    "normalized_title": "chelsea could use strasbourg connection to gain advantage in race for €40m star",
-    "source": "CaughtOffside",
-    "published": "2026-12-15T21:00:00+00:00",
-    "sent_at": "2026-12-15T21:01:14.018111+00:00"
-  },
   "https://bulinews.com/kane-sends-positive-injury-update-after-walking-crutches": {
     "title": "Kane sends positive injury update after walking without crutches",
     "normalized_title": "kane sends positive injury update after walking without crutches",
@@ -13657,6 +13650,20 @@
         "link": "https://www.footballfancast.com/van-dijk-successor-ronald-araujo-already-arrived-at-liverpool",
         "last_score": 28,
         "last_reason": "Opinion piece speculating on squad succession rather than reporting confirmed contract updates or news."
+      },
+      "url:https://www.bbc.co.uk/sport/football/articles/cm0qqzp8yjvdo": {
+        "count": 1,
+        "title": "Ipswich close to appointing England assistant Barry",
+        "link": "https://www.bbc.co.uk/sport/football/articles/cm0qqzp8yjvdo",
+        "last_score": 65,
+        "last_reason": "The report states Ipswich are close to appointing Barry, but it is not yet a confirmed official appointment."
+      },
+      "title:ipswich close to appointing england assistant barry": {
+        "count": 1,
+        "title": "Ipswich close to appointing England assistant Barry",
+        "link": "https://www.bbc.co.uk/sport/football/articles/cm0qqzp8yjvdo",
+        "last_score": 65,
+        "last_reason": "The report states Ipswich are close to appointing Barry, but it is not yet a confirmed official appointment."
       }
     },
     "blacklist": {
@@ -19444,5 +19451,12 @@
     "source": "Football Italia",
     "published": "2026-12-22T20:21:16+00:00",
     "sent_at": "2026-12-22T20:36:01.506735+00:00"
+  },
+  "https://football-italia.net/watch-isaksen-gives-lazio-supercoppa-lead": {
+    "title": "Watch: Isaksen chip gives Lazio Supercoppa lead against Inter",
+    "normalized_title": "watch isaksen chip gives lazio supercoppa lead against inter",
+    "source": "Football Italia",
+    "published": "2026-12-22T20:57:41+00:00",
+    "sent_at": "2026-12-22T21:01:29.884134+00:00"
   }
 }
