@@ -1,18 +1,4 @@
 {
-  "https://football-italia.net/malago-difficult-better-none-matters-people": {
-    "title": "Malagò: ‘Difficult to do better, none of this matters to some people’",
-    "normalized_title": "malagò difficult to do better none of this matters to some people",
-    "source": "Football Italia",
-    "published": "2026-12-15T13:08:47+00:00",
-    "sent_at": "2026-12-15T13:11:17.629756+00:00"
-  },
-  "https://www.footballfancast.com/spurs-solanke-was-as-bad-as-kinsky-vs-hull-city": {
-    "title": "He wouldn't get in the Hull side: 3/10 Spurs star was as bad as Kinsky",
-    "normalized_title": "he wouldnt get in the hull side 3/10 spurs star was as bad as kinsky",
-    "source": "FootballFanCast",
-    "published": "2026-12-15T13:10:12+00:00",
-    "sent_at": "2026-12-15T13:11:31.074915+00:00"
-  },
   "https://frenchfootballweekly.com/2026/12/15/algeria-a-17-year-old-crack-panics-europe": {
     "title": "Algeria, a 17-year-old crack panics Europe!",
     "normalized_title": "algeria a 17-year-old crack panics europe",
@@ -12966,32 +12952,46 @@
         "last_reason": "Social media banter and quote exchange between players regarding a past match, lacking material news value."
       },
       "url:https://as.com/futbol/videos/la-confesion-de-bernardo-silva-sobre-vinicius-que-no-va-a-dejar-indiferente-a-nadie-f202612-v": {
-        "count": 1,
+        "count": 2,
         "title": "La confesión de Bernardo Silva sobre Vinicius que no va a dejar indiferente a nadie",
         "link": "https://as.com/futbol/videos/la-confesion-de-bernardo-silva-sobre-vinicius-que-no-va-a-dejar-indiferente-a-nadie-f202612-v",
         "last_score": 20,
-        "last_reason": "Routine player interview and praise, lacking any significant news value."
+        "last_reason": "Routine player interview and praise without hard news value."
       },
       "title:la confesión de bernardo silva sobre vinicius que no va a dejar indiferente a nadie": {
-        "count": 1,
+        "count": 2,
         "title": "La confesión de Bernardo Silva sobre Vinicius que no va a dejar indiferente a nadie",
         "link": "https://as.com/futbol/videos/la-confesion-de-bernardo-silva-sobre-vinicius-que-no-va-a-dejar-indiferente-a-nadie-f202612-v",
         "last_score": 20,
-        "last_reason": "Routine player interview and praise, lacking any significant news value."
+        "last_reason": "Routine player interview and praise without hard news value."
       },
       "url:https://as.com/meristation/ocio/lamine-yamal-ya-tiene-su-propio-set-lego-me-lo-he-pasado-muy-bien-formando-parte-del-proceso-creativo-f202612-n": {
-        "count": 1,
+        "count": 2,
         "title": "Lamine Yamal ya tiene su propio set LEGO: “Me lo he pasado muy bien formando parte del proceso creativo”",
         "link": "https://as.com/meristation/ocio/lamine-yamal-ya-tiene-su-propio-set-lego-me-lo-he-pasado-muy-bien-formando-parte-del-proceso-creativo-f202612-n",
-        "last_score": 30,
-        "last_reason": "Commercial merchandise announcement (LEGO set release far in the future) rather than substantive football news."
+        "last_score": 10,
+        "last_reason": "Commercial merchandise news about a LEGO set release, which is not a core football news event."
       },
       "title:lamine yamal ya tiene su propio set lego me lo he pasado muy bien formando parte del proceso creativo": {
-        "count": 1,
+        "count": 2,
         "title": "Lamine Yamal ya tiene su propio set LEGO: “Me lo he pasado muy bien formando parte del proceso creativo”",
         "link": "https://as.com/meristation/ocio/lamine-yamal-ya-tiene-su-propio-set-lego-me-lo-he-pasado-muy-bien-formando-parte-del-proceso-creativo-f202612-n",
-        "last_score": 30,
-        "last_reason": "Commercial merchandise announcement (LEGO set release far in the future) rather than substantive football news."
+        "last_score": 10,
+        "last_reason": "Commercial merchandise news about a LEGO set release, which is not a core football news event."
+      },
+      "url:https://www.football365.com/news/man-city-gianluigi-donnarumma-ready-jump-ship-man-city-wife": {
+        "count": 1,
+        "title": "Man City: Donnarumma ready to jump ship with his wife choosing next move",
+        "link": "https://www.football365.com/news/man-city-gianluigi-donnarumma-ready-jump-ship-man-city-wife",
+        "last_score": 48,
+        "last_reason": "Speculative transfer report regarding a player's potential exit and personal preferences without official confirmation or concrete bids."
+      },
+      "title:man city donnarumma ready to jump ship with his wife choosing next move": {
+        "count": 1,
+        "title": "Man City: Donnarumma ready to jump ship with his wife choosing next move",
+        "link": "https://www.football365.com/news/man-city-gianluigi-donnarumma-ready-jump-ship-man-city-wife",
+        "last_score": 48,
+        "last_reason": "Speculative transfer report regarding a player's potential exit and personal preferences without official confirmation or concrete bids."
       }
     },
     "blacklist": {
@@ -16810,6 +16810,30 @@
         "link": "https://football-italia.net/dzeko-taunts-locatelli-italy-bosnia-heartbreak",
         "rejections": 2,
         "reason": "Social media banter and quote exchange between players regarding a past match, lacking material news value."
+      },
+      "url:https://as.com/futbol/videos/la-confesion-de-bernardo-silva-sobre-vinicius-que-no-va-a-dejar-indiferente-a-nadie-f202612-v": {
+        "title": "La confesión de Bernardo Silva sobre Vinicius que no va a dejar indiferente a nadie",
+        "link": "https://as.com/futbol/videos/la-confesion-de-bernardo-silva-sobre-vinicius-que-no-va-a-dejar-indiferente-a-nadie-f202612-v",
+        "rejections": 2,
+        "reason": "Routine player interview and praise without hard news value."
+      },
+      "title:la confesión de bernardo silva sobre vinicius que no va a dejar indiferente a nadie": {
+        "title": "La confesión de Bernardo Silva sobre Vinicius que no va a dejar indiferente a nadie",
+        "link": "https://as.com/futbol/videos/la-confesion-de-bernardo-silva-sobre-vinicius-que-no-va-a-dejar-indiferente-a-nadie-f202612-v",
+        "rejections": 2,
+        "reason": "Routine player interview and praise without hard news value."
+      },
+      "url:https://as.com/meristation/ocio/lamine-yamal-ya-tiene-su-propio-set-lego-me-lo-he-pasado-muy-bien-formando-parte-del-proceso-creativo-f202612-n": {
+        "title": "Lamine Yamal ya tiene su propio set LEGO: “Me lo he pasado muy bien formando parte del proceso creativo”",
+        "link": "https://as.com/meristation/ocio/lamine-yamal-ya-tiene-su-propio-set-lego-me-lo-he-pasado-muy-bien-formando-parte-del-proceso-creativo-f202612-n",
+        "rejections": 2,
+        "reason": "Commercial merchandise news about a LEGO set release, which is not a core football news event."
+      },
+      "title:lamine yamal ya tiene su propio set lego me lo he pasado muy bien formando parte del proceso creativo": {
+        "title": "Lamine Yamal ya tiene su propio set LEGO: “Me lo he pasado muy bien formando parte del proceso creativo”",
+        "link": "https://as.com/meristation/ocio/lamine-yamal-ya-tiene-su-propio-set-lego-me-lo-he-pasado-muy-bien-formando-parte-del-proceso-creativo-f202612-n",
+        "rejections": 2,
+        "reason": "Commercial merchandise news about a LEGO set release, which is not a core football news event."
       }
     }
   },
