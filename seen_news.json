@@ -12553,18 +12553,32 @@
         "last_reason": "Generic pundit opinion and commentary about potential relegation rather than a concrete club news event."
       },
       "url:https://thehardtackle.com/transfer-news/2026/12/22/manchester-united-rival-liverpool-leeds-united-in-miguel-marulanda-race": {
-        "count": 1,
+        "count": 2,
         "title": "Manchester United rival Liverpool, Leeds United in Miguel Marulanda race",
         "link": "https://thehardtackle.com/transfer-news/2026/12/22/manchester-united-rival-liverpool-leeds-united-in-miguel-marulanda-race",
         "last_score": 53,
-        "last_reason": "Routine long-term transfer speculation involving a young prospect without any confirmed bid or advanced agreement."
+        "last_reason": "Routine transfer speculation regarding a young player without a confirmed bid or agreement."
       },
       "title:manchester united rival liverpool leeds united in miguel marulanda race": {
-        "count": 1,
+        "count": 2,
         "title": "Manchester United rival Liverpool, Leeds United in Miguel Marulanda race",
         "link": "https://thehardtackle.com/transfer-news/2026/12/22/manchester-united-rival-liverpool-leeds-united-in-miguel-marulanda-race",
         "last_score": 53,
-        "last_reason": "Routine long-term transfer speculation involving a young prospect without any confirmed bid or advanced agreement."
+        "last_reason": "Routine transfer speculation regarding a young player without a confirmed bid or agreement."
+      },
+      "url:https://www.caughtoffside.com/2026/12/22/no-interest-man-united-attacking-target-move-premier-league": {
+        "count": 1,
+        "title": "“No interest” – Man United attacking target rules out move to Premier League",
+        "link": "https://www.caughtoffside.com/2026/12/22/no-interest-man-united-attacking-target-move-premier-league",
+        "last_score": 63,
+        "last_reason": "Player rejecting a potential move is a routine transfer development and does not constitute a completed transfer or club decision."
+      },
+      "title:no interest – man united attacking target rules out move to premier league": {
+        "count": 1,
+        "title": "“No interest” – Man United attacking target rules out move to Premier League",
+        "link": "https://www.caughtoffside.com/2026/12/22/no-interest-man-united-attacking-target-move-premier-league",
+        "last_score": 63,
+        "last_reason": "Player rejecting a potential move is a routine transfer development and does not constitute a completed transfer or club decision."
       }
     },
     "blacklist": {
@@ -15567,6 +15581,18 @@
         "link": "https://www.football365.com/news/carragher-claims-man-utd-relegation-on-one-huge-reason-two-pronged-formula-survival",
         "rejections": 2,
         "reason": "Generic pundit opinion and commentary about potential relegation rather than a concrete club news event."
+      },
+      "url:https://thehardtackle.com/transfer-news/2026/12/22/manchester-united-rival-liverpool-leeds-united-in-miguel-marulanda-race": {
+        "title": "Manchester United rival Liverpool, Leeds United in Miguel Marulanda race",
+        "link": "https://thehardtackle.com/transfer-news/2026/12/22/manchester-united-rival-liverpool-leeds-united-in-miguel-marulanda-race",
+        "rejections": 2,
+        "reason": "Routine transfer speculation regarding a young player without a confirmed bid or agreement."
+      },
+      "title:manchester united rival liverpool leeds united in miguel marulanda race": {
+        "title": "Manchester United rival Liverpool, Leeds United in Miguel Marulanda race",
+        "link": "https://thehardtackle.com/transfer-news/2026/12/22/manchester-united-rival-liverpool-leeds-united-in-miguel-marulanda-race",
+        "rejections": 2,
+        "reason": "Routine transfer speculation regarding a young player without a confirmed bid or agreement."
       }
     }
   },
