@@ -13680,32 +13680,32 @@
         "last_reason": "Routine match result reporting without significant broader news value."
       },
       "url:https://football-italia.net/gattuso-lazio-time-to-earn-career-as-coach": {
-        "count": 1,
+        "count": 2,
         "title": "Gattuso: ‘Lazio give me joy and hopefully I have time to earn career as coach’",
         "link": "https://football-italia.net/gattuso-lazio-time-to-earn-career-as-coach",
         "last_score": 65,
-        "last_reason": "Post-match reaction and quotes from the winning manager after a cup final, lacking standalone hard news value."
+        "last_reason": "Contains routine post-match quotes and reflections from the manager rather than hard news."
       },
       "title:gattuso lazio give me joy and hopefully i have time to earn career as coach": {
-        "count": 1,
+        "count": 2,
         "title": "Gattuso: ‘Lazio give me joy and hopefully I have time to earn career as coach’",
         "link": "https://football-italia.net/gattuso-lazio-time-to-earn-career-as-coach",
         "last_score": 65,
-        "last_reason": "Post-match reaction and quotes from the winning manager after a cup final, lacking standalone hard news value."
+        "last_reason": "Contains routine post-match quotes and reflections from the manager rather than hard news."
       },
       "url:https://football-italia.net/isaksen-lazio-play-with-joy-supercoppa-win": {
-        "count": 1,
+        "count": 2,
         "title": "Isaksen: Lazio ‘play with joy’ and ‘don’t set objectives’ after Supercoppa win",
         "link": "https://football-italia.net/isaksen-lazio-play-with-joy-supercoppa-win",
-        "last_score": 65,
-        "last_reason": "Post-match player reactions and quotes following a cup final victory, routine post-match interview content."
+        "last_score": 60,
+        "last_reason": "Consists mainly of post-match player reactions and quotes following a final."
       },
       "title:isaksen lazio play with joy and dont set objectives after supercoppa win": {
-        "count": 1,
+        "count": 2,
         "title": "Isaksen: Lazio ‘play with joy’ and ‘don’t set objectives’ after Supercoppa win",
         "link": "https://football-italia.net/isaksen-lazio-play-with-joy-supercoppa-win",
-        "last_score": 65,
-        "last_reason": "Post-match player reactions and quotes following a cup final victory, routine post-match interview content."
+        "last_score": 60,
+        "last_reason": "Consists mainly of post-match player reactions and quotes following a final."
       }
     },
     "blacklist": {
@@ -18784,6 +18784,30 @@
         "link": "https://frenchfootballweekly.com/2026/12/22/serie-a-juventus-wins-in-style-against-as-roma",
         "rejections": 2,
         "reason": "Routine match result reporting without significant broader news value."
+      },
+      "url:https://football-italia.net/gattuso-lazio-time-to-earn-career-as-coach": {
+        "title": "Gattuso: ‘Lazio give me joy and hopefully I have time to earn career as coach’",
+        "link": "https://football-italia.net/gattuso-lazio-time-to-earn-career-as-coach",
+        "rejections": 2,
+        "reason": "Contains routine post-match quotes and reflections from the manager rather than hard news."
+      },
+      "title:gattuso lazio give me joy and hopefully i have time to earn career as coach": {
+        "title": "Gattuso: ‘Lazio give me joy and hopefully I have time to earn career as coach’",
+        "link": "https://football-italia.net/gattuso-lazio-time-to-earn-career-as-coach",
+        "rejections": 2,
+        "reason": "Contains routine post-match quotes and reflections from the manager rather than hard news."
+      },
+      "url:https://football-italia.net/isaksen-lazio-play-with-joy-supercoppa-win": {
+        "title": "Isaksen: Lazio ‘play with joy’ and ‘don’t set objectives’ after Supercoppa win",
+        "link": "https://football-italia.net/isaksen-lazio-play-with-joy-supercoppa-win",
+        "rejections": 2,
+        "reason": "Consists mainly of post-match player reactions and quotes following a final."
+      },
+      "title:isaksen lazio play with joy and dont set objectives after supercoppa win": {
+        "title": "Isaksen: Lazio ‘play with joy’ and ‘don’t set objectives’ after Supercoppa win",
+        "link": "https://football-italia.net/isaksen-lazio-play-with-joy-supercoppa-win",
+        "rejections": 2,
+        "reason": "Consists mainly of post-match player reactions and quotes following a final."
       }
     }
   },
