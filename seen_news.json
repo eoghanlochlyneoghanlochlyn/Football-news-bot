@@ -12721,18 +12721,32 @@
         "last_reason": "The summary is too vague and brief to establish a concrete transfer development or official negotiation."
       },
       "url:https://www.football365.com/news/man-utd-romano-reveals-decision-simakan-joining-red-devils-striker-solution": {
-        "count": 1,
+        "count": 2,
         "title": "Man Utd: Romano reveals decision on Simakan joining Red Devils on loan in January and striker ‘solution’",
         "link": "https://www.football365.com/news/man-utd-romano-reveals-decision-simakan-joining-red-devils-striker-solution",
-        "last_score": 58,
-        "last_reason": "Vague transfer speculation regarding a potential loan move for Mohamed Simakan to Manchester United, lacking concrete details or a confirmed agreement."
+        "last_score": 63,
+        "last_reason": "The summary is too brief and vague to establish a concrete transfer development or official decision regarding Mohamed Simakan."
       },
       "title:man utd romano reveals decision on simakan joining red devils on loan in january and striker solution": {
-        "count": 1,
+        "count": 2,
         "title": "Man Utd: Romano reveals decision on Simakan joining Red Devils on loan in January and striker ‘solution’",
         "link": "https://www.football365.com/news/man-utd-romano-reveals-decision-simakan-joining-red-devils-striker-solution",
-        "last_score": 58,
-        "last_reason": "Vague transfer speculation regarding a potential loan move for Mohamed Simakan to Manchester United, lacking concrete details or a confirmed agreement."
+        "last_score": 63,
+        "last_reason": "The summary is too brief and vague to establish a concrete transfer development or official decision regarding Mohamed Simakan."
+      },
+      "url:https://www.caughtoffside.com/2026/12/22/gary-neville-sets-out-his-january-plan-man-united-trouble": {
+        "count": 1,
+        "title": "Gary Neville sets out his January plan to pull Man United away from trouble",
+        "link": "https://www.caughtoffside.com/2026/12/22/gary-neville-sets-out-his-january-plan-man-united-trouble",
+        "last_score": 48,
+        "last_reason": "This is generic punditry and opinion from a former player regarding January transfer needs, which does not constitute a news event."
+      },
+      "title:gary neville sets out his january plan to pull man united away from trouble": {
+        "count": 1,
+        "title": "Gary Neville sets out his January plan to pull Man United away from trouble",
+        "link": "https://www.caughtoffside.com/2026/12/22/gary-neville-sets-out-his-january-plan-man-united-trouble",
+        "last_score": 48,
+        "last_reason": "This is generic punditry and opinion from a former player regarding January transfer needs, which does not constitute a news event."
       }
     },
     "blacklist": {
@@ -16071,6 +16085,18 @@
         "link": "https://frenchfootballweekly.com/2026/12/22/olympique-lyonnais-is-heading-towards-barca-nugget-hamza-abdelkarim",
         "rejections": 2,
         "reason": "The summary is too vague and brief to establish a concrete transfer development or official negotiation."
+      },
+      "url:https://www.football365.com/news/man-utd-romano-reveals-decision-simakan-joining-red-devils-striker-solution": {
+        "title": "Man Utd: Romano reveals decision on Simakan joining Red Devils on loan in January and striker ‘solution’",
+        "link": "https://www.football365.com/news/man-utd-romano-reveals-decision-simakan-joining-red-devils-striker-solution",
+        "rejections": 2,
+        "reason": "The summary is too brief and vague to establish a concrete transfer development or official decision regarding Mohamed Simakan."
+      },
+      "title:man utd romano reveals decision on simakan joining red devils on loan in january and striker solution": {
+        "title": "Man Utd: Romano reveals decision on Simakan joining Red Devils on loan in January and striker ‘solution’",
+        "link": "https://www.football365.com/news/man-utd-romano-reveals-decision-simakan-joining-red-devils-striker-solution",
+        "rejections": 2,
+        "reason": "The summary is too brief and vague to establish a concrete transfer development or official decision regarding Mohamed Simakan."
       }
     }
   },
