@@ -13071,46 +13071,46 @@
         "last_reason": "An initial inquiry from a club regarding a player's availability does not constitute a major transfer development."
       },
       "url:https://thehardtackle.com/transfer-news/2026/12/22/federico-chiesa-working-on-liverpool-exit-amid-serie-a-links": {
-        "count": 1,
+        "count": 2,
         "title": "Federico Chiesa working on Liverpool exit amid Serie A links",
         "link": "https://thehardtackle.com/transfer-news/2026/12/22/federico-chiesa-working-on-liverpool-exit-amid-serie-a-links",
-        "last_score": 58,
-        "last_reason": "Routine transfer speculation about a player wanting to leave without a confirmed bid or agreement."
+        "last_score": 53,
+        "last_reason": "The report discusses routine transfer speculation regarding a potential exit without a confirmed deal or official bid."
       },
       "title:federico chiesa working on liverpool exit amid serie a links": {
-        "count": 1,
+        "count": 2,
         "title": "Federico Chiesa working on Liverpool exit amid Serie A links",
         "link": "https://thehardtackle.com/transfer-news/2026/12/22/federico-chiesa-working-on-liverpool-exit-amid-serie-a-links",
-        "last_score": 58,
-        "last_reason": "Routine transfer speculation about a player wanting to leave without a confirmed bid or agreement."
+        "last_score": 53,
+        "last_reason": "The report discusses routine transfer speculation regarding a potential exit without a confirmed deal or official bid."
       },
       "url:https://www.football365.com/news/man-utd-receive-instant-enquiry-sunderland-amad-diallo-transfer-listed": {
-        "count": 1,
+        "count": 2,
         "title": "Man Utd: Prem rival make instant move for Amad Diallo after exit decision made",
         "link": "https://www.football365.com/news/man-utd-receive-instant-enquiry-sunderland-amad-diallo-transfer-listed",
-        "last_score": 63,
-        "last_reason": "Speculative report regarding an inquiry following a reported exit decision, lacking official confirmation."
+        "last_score": 68,
+        "last_reason": "Mentions an exit decision and an enquiry, but lacks official confirmation of a completed transfer or advanced decisive negotiations."
       },
       "title:man utd prem rival make instant move for amad diallo after exit decision made": {
-        "count": 1,
+        "count": 2,
         "title": "Man Utd: Prem rival make instant move for Amad Diallo after exit decision made",
         "link": "https://www.football365.com/news/man-utd-receive-instant-enquiry-sunderland-amad-diallo-transfer-listed",
-        "last_score": 63,
-        "last_reason": "Speculative report regarding an inquiry following a reported exit decision, lacking official confirmation."
+        "last_score": 68,
+        "last_reason": "Mentions an exit decision and an enquiry, but lacks official confirmation of a completed transfer or advanced decisive negotiations."
       },
       "url:https://bulinews.com/bayern-defender-hails-tuchel-impact-his-career": {
-        "count": 1,
+        "count": 2,
         "title": "Ex-Bayern defender hails Tuchel's impact on his career",
         "link": "https://bulinews.com/bayern-defender-hails-tuchel-impact-his-career",
-        "last_score": 48,
-        "last_reason": "Generic opinion and retrospective praise for a former manager, lacking significant current news value."
+        "last_score": 28,
+        "last_reason": "Consists of generic opinion and a player expressing gratitude to a former manager, containing no actionable news value."
       },
       "title:ex-bayern defender hails tuchels impact on his career": {
-        "count": 1,
+        "count": 2,
         "title": "Ex-Bayern defender hails Tuchel's impact on his career",
         "link": "https://bulinews.com/bayern-defender-hails-tuchel-impact-his-career",
-        "last_score": 48,
-        "last_reason": "Generic opinion and retrospective praise for a former manager, lacking significant current news value."
+        "last_score": 28,
+        "last_reason": "Consists of generic opinion and a player expressing gratitude to a former manager, containing no actionable news value."
       }
     },
     "blacklist": {
@@ -17073,6 +17073,42 @@
         "link": "https://football-italia.net/parma-lodge-enquiry-for-leicesters-okoli",
         "rejections": 2,
         "reason": "An initial inquiry from a club regarding a player's availability does not constitute a major transfer development."
+      },
+      "url:https://thehardtackle.com/transfer-news/2026/12/22/federico-chiesa-working-on-liverpool-exit-amid-serie-a-links": {
+        "title": "Federico Chiesa working on Liverpool exit amid Serie A links",
+        "link": "https://thehardtackle.com/transfer-news/2026/12/22/federico-chiesa-working-on-liverpool-exit-amid-serie-a-links",
+        "rejections": 2,
+        "reason": "The report discusses routine transfer speculation regarding a potential exit without a confirmed deal or official bid."
+      },
+      "title:federico chiesa working on liverpool exit amid serie a links": {
+        "title": "Federico Chiesa working on Liverpool exit amid Serie A links",
+        "link": "https://thehardtackle.com/transfer-news/2026/12/22/federico-chiesa-working-on-liverpool-exit-amid-serie-a-links",
+        "rejections": 2,
+        "reason": "The report discusses routine transfer speculation regarding a potential exit without a confirmed deal or official bid."
+      },
+      "url:https://www.football365.com/news/man-utd-receive-instant-enquiry-sunderland-amad-diallo-transfer-listed": {
+        "title": "Man Utd: Prem rival make instant move for Amad Diallo after exit decision made",
+        "link": "https://www.football365.com/news/man-utd-receive-instant-enquiry-sunderland-amad-diallo-transfer-listed",
+        "rejections": 2,
+        "reason": "Mentions an exit decision and an enquiry, but lacks official confirmation of a completed transfer or advanced decisive negotiations."
+      },
+      "title:man utd prem rival make instant move for amad diallo after exit decision made": {
+        "title": "Man Utd: Prem rival make instant move for Amad Diallo after exit decision made",
+        "link": "https://www.football365.com/news/man-utd-receive-instant-enquiry-sunderland-amad-diallo-transfer-listed",
+        "rejections": 2,
+        "reason": "Mentions an exit decision and an enquiry, but lacks official confirmation of a completed transfer or advanced decisive negotiations."
+      },
+      "url:https://bulinews.com/bayern-defender-hails-tuchel-impact-his-career": {
+        "title": "Ex-Bayern defender hails Tuchel's impact on his career",
+        "link": "https://bulinews.com/bayern-defender-hails-tuchel-impact-his-career",
+        "rejections": 2,
+        "reason": "Consists of generic opinion and a player expressing gratitude to a former manager, containing no actionable news value."
+      },
+      "title:ex-bayern defender hails tuchels impact on his career": {
+        "title": "Ex-Bayern defender hails Tuchel's impact on his career",
+        "link": "https://bulinews.com/bayern-defender-hails-tuchel-impact-his-career",
+        "rejections": 2,
+        "reason": "Consists of generic opinion and a player expressing gratitude to a former manager, containing no actionable news value."
       }
     }
   },
