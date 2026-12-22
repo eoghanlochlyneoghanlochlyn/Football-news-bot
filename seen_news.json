@@ -13071,18 +13071,46 @@
         "last_reason": "Vague transfer speculation about Hertha BSC eyeing moves for players, lacking concrete bids or negotiations."
       },
       "url:https://football-italia.net/parma-lodge-enquiry-for-leicesters-okoli": {
-        "count": 1,
+        "count": 2,
         "title": "Parma lodge enquiry for Leicester City defender Okoli",
         "link": "https://football-italia.net/parma-lodge-enquiry-for-leicesters-okoli",
-        "last_score": 55,
-        "last_reason": "The report only mentions a routine transfer enquiry and expressed interest, which does not constitute a confirmed bid, decisive negotiation, or completed transfer."
+        "last_score": 60,
+        "last_reason": "An initial inquiry from a club regarding a player's availability does not constitute a major transfer development."
       },
       "title:parma lodge enquiry for leicester city defender okoli": {
-        "count": 1,
+        "count": 2,
         "title": "Parma lodge enquiry for Leicester City defender Okoli",
         "link": "https://football-italia.net/parma-lodge-enquiry-for-leicesters-okoli",
-        "last_score": 55,
-        "last_reason": "The report only mentions a routine transfer enquiry and expressed interest, which does not constitute a confirmed bid, decisive negotiation, or completed transfer."
+        "last_score": 60,
+        "last_reason": "An initial inquiry from a club regarding a player's availability does not constitute a major transfer development."
+      },
+      "url:https://thehardtackle.com/transfer-news/2026/12/22/federico-chiesa-working-on-liverpool-exit-amid-serie-a-links": {
+        "count": 1,
+        "title": "Federico Chiesa working on Liverpool exit amid Serie A links",
+        "link": "https://thehardtackle.com/transfer-news/2026/12/22/federico-chiesa-working-on-liverpool-exit-amid-serie-a-links",
+        "last_score": 58,
+        "last_reason": "Routine transfer speculation about a player wanting to leave without a confirmed bid or agreement."
+      },
+      "title:federico chiesa working on liverpool exit amid serie a links": {
+        "count": 1,
+        "title": "Federico Chiesa working on Liverpool exit amid Serie A links",
+        "link": "https://thehardtackle.com/transfer-news/2026/12/22/federico-chiesa-working-on-liverpool-exit-amid-serie-a-links",
+        "last_score": 58,
+        "last_reason": "Routine transfer speculation about a player wanting to leave without a confirmed bid or agreement."
+      },
+      "url:https://www.football365.com/news/man-utd-receive-instant-enquiry-sunderland-amad-diallo-transfer-listed": {
+        "count": 1,
+        "title": "Man Utd: Prem rival make instant move for Amad Diallo after exit decision made",
+        "link": "https://www.football365.com/news/man-utd-receive-instant-enquiry-sunderland-amad-diallo-transfer-listed",
+        "last_score": 63,
+        "last_reason": "Speculative report regarding an inquiry following a reported exit decision, lacking official confirmation."
+      },
+      "title:man utd prem rival make instant move for amad diallo after exit decision made": {
+        "count": 1,
+        "title": "Man Utd: Prem rival make instant move for Amad Diallo after exit decision made",
+        "link": "https://www.football365.com/news/man-utd-receive-instant-enquiry-sunderland-amad-diallo-transfer-listed",
+        "last_score": 63,
+        "last_reason": "Speculative report regarding an inquiry following a reported exit decision, lacking official confirmation."
       }
     },
     "blacklist": {
@@ -17033,6 +17061,18 @@
         "link": "https://bulinews.com/hertha-turn-hoffenheim-and-stuttgart-for-attacking-reinforcements",
         "rejections": 2,
         "reason": "Vague transfer speculation about Hertha BSC eyeing moves for players, lacking concrete bids or negotiations."
+      },
+      "url:https://football-italia.net/parma-lodge-enquiry-for-leicesters-okoli": {
+        "title": "Parma lodge enquiry for Leicester City defender Okoli",
+        "link": "https://football-italia.net/parma-lodge-enquiry-for-leicesters-okoli",
+        "rejections": 2,
+        "reason": "An initial inquiry from a club regarding a player's availability does not constitute a major transfer development."
+      },
+      "title:parma lodge enquiry for leicester city defender okoli": {
+        "title": "Parma lodge enquiry for Leicester City defender Okoli",
+        "link": "https://football-italia.net/parma-lodge-enquiry-for-leicesters-okoli",
+        "rejections": 2,
+        "reason": "An initial inquiry from a club regarding a player's availability does not constitute a major transfer development."
       }
     }
   },
