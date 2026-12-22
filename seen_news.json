@@ -1,25 +1,4 @@
 {
-  "https://thehardtackle.com/transfer-news/2026/12/15/aston-villa-will-sanction-tammy-abraham-sale-if-they-sign-a-replacement-ollie-watkins-move-considered": {
-    "title": "Aston Villa will sanction Tammy Abraham sale if they sign a replacement, Ollie Watkins move considered",
-    "normalized_title": "aston villa will sanction tammy abraham sale if they sign a replacement ollie watkins move considered",
-    "source": "The Hard Tackle",
-    "published": "2026-12-15T11:47:40+00:00",
-    "sent_at": "2026-12-15T12:20:53.738569+00:00"
-  },
-  "https://thehardtackle.com/transfer-news/2026/12/15/arsenal-stepping-up-interest-in-antonio-nusa-for-january-move": {
-    "title": "Arsenal stepping up interest in Antonio Nusa for January move",
-    "normalized_title": "arsenal stepping up interest in antonio nusa for january move",
-    "source": "The Hard Tackle",
-    "published": "2026-12-15T11:47:41+00:00",
-    "sent_at": "2026-12-15T12:21:00.870448+00:00"
-  },
-  "https://frenchfootballweekly.com/2026/12/15/psg-the-group-for-the-reception-of-paris-fc-with-two-new-absentees": {
-    "title": "PSG: the group for the reception of Paris FC with two new absentees",
-    "normalized_title": "psg the group for the reception of paris fc with two new absentees",
-    "source": "French Football Weekly",
-    "published": "2026-12-15T12:20:22+00:00",
-    "sent_at": "2026-12-15T12:21:09.002355+00:00"
-  },
   "https://bulinews.com/leroy-sane-leave-galatasaray-january-hull-city-emerge-potential-destination": {
     "title": "Leroy Sané could leave Galatasaray in January as Hull City emerge as potential destination",
     "normalized_title": "leroy sané could leave galatasaray in january as hull city emerge as potential destination",
@@ -12896,18 +12875,32 @@
         "last_reason": "Routine punditry and public back-and-forth between Ciro Ferrara and Aurelio De Laurentiis, lacking material competitive or structural news."
       },
       "url:https://www.football365.com/news/manchester-united-miracle-impossible-escape-crushing-fresh-blow": {
-        "count": 1,
+        "count": 2,
         "title": "Manchester United need ‘miracle’ for ‘impossible’ escape after crushing ‘fresh blow’",
         "link": "https://www.football365.com/news/manchester-united-miracle-impossible-escape-crushing-fresh-blow",
         "last_score": 48,
-        "last_reason": "Vague opinion and commentary piece on Manchester United's struggles without specific new factual developments."
+        "last_reason": "Generic opinion and commentary piece on Manchester United's league position without material new factual developments."
       },
       "title:manchester united need miracle for impossible escape after crushing fresh blow": {
-        "count": 1,
+        "count": 2,
         "title": "Manchester United need ‘miracle’ for ‘impossible’ escape after crushing ‘fresh blow’",
         "link": "https://www.football365.com/news/manchester-united-miracle-impossible-escape-crushing-fresh-blow",
         "last_score": 48,
-        "last_reason": "Vague opinion and commentary piece on Manchester United's struggles without specific new factual developments."
+        "last_reason": "Generic opinion and commentary piece on Manchester United's league position without material new factual developments."
+      },
+      "url:https://frenchfootballweekly.com/2026/12/22/luis-enrique-adores-the-player-jerome-rothen-begs-psg-to-go-for-vinicius-jr": {
+        "count": 1,
+        "title": "“Luis Enrique adores the player”: Jérôme Rothen begs PSG to go for Vinicius Jr",
+        "link": "https://frenchfootballweekly.com/2026/12/22/luis-enrique-adores-the-player-jerome-rothen-begs-psg-to-go-for-vinicius-jr",
+        "last_score": 43,
+        "last_reason": "Pundit opinion and speculation urging PSG to sign Vinicius Jr, lacking concrete transfer news."
+      },
+      "title:luis enrique adores the player jérôme rothen begs psg to go for vinicius jr": {
+        "count": 1,
+        "title": "“Luis Enrique adores the player”: Jérôme Rothen begs PSG to go for Vinicius Jr",
+        "link": "https://frenchfootballweekly.com/2026/12/22/luis-enrique-adores-the-player-jerome-rothen-begs-psg-to-go-for-vinicius-jr",
+        "last_score": 43,
+        "last_reason": "Pundit opinion and speculation urging PSG to sign Vinicius Jr, lacking concrete transfer news."
       }
     },
     "blacklist": {
@@ -16606,6 +16599,18 @@
         "link": "https://football-italia.net/ferrara-hits-back-de-laurentiis-not-naples",
         "rejections": 2,
         "reason": "Routine punditry and public back-and-forth between Ciro Ferrara and Aurelio De Laurentiis, lacking material competitive or structural news."
+      },
+      "url:https://www.football365.com/news/manchester-united-miracle-impossible-escape-crushing-fresh-blow": {
+        "title": "Manchester United need ‘miracle’ for ‘impossible’ escape after crushing ‘fresh blow’",
+        "link": "https://www.football365.com/news/manchester-united-miracle-impossible-escape-crushing-fresh-blow",
+        "rejections": 2,
+        "reason": "Generic opinion and commentary piece on Manchester United's league position without material new factual developments."
+      },
+      "title:manchester united need miracle for impossible escape after crushing fresh blow": {
+        "title": "Manchester United need ‘miracle’ for ‘impossible’ escape after crushing ‘fresh blow’",
+        "link": "https://www.football365.com/news/manchester-united-miracle-impossible-escape-crushing-fresh-blow",
+        "rejections": 2,
+        "reason": "Generic opinion and commentary piece on Manchester United's league position without material new factual developments."
       }
     }
   },
