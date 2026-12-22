@@ -1,11 +1,4 @@
 {
-  "https://www.101greatgoals.com/football/premier-league/wayne-rooney-rips-into-the-big-babies-at-manchester-united-and-singles-out-four-players-that-need-to-go": {
-    "title": "Rooney rips into the ‘big babies’ at Manchester United and singles out four players that need to go",
-    "normalized_title": "rooney rips into the big babies at manchester united and singles out four players that need to go",
-    "source": "101 Great Goals",
-    "published": "2026-12-15T13:42:28+00:00",
-    "sent_at": "2026-12-15T13:46:01.887923+00:00"
-  },
   "https://www.footballfancast.com/man-utd-transfer-igor-matanovic-better-than-sesko": {
     "title": "Man Utd chasing a much better version of Sesko who's scoring every 74 minutes",
     "normalized_title": "man utd chasing a much better version of sesko whos scoring every 74 minutes",
@@ -13062,6 +13055,34 @@
         "link": "https://bulinews.com/klopp-defends-musiala-and-criticises-bayern-chiefs-over-public-handling-health-concerns",
         "last_score": 60,
         "last_reason": "Consists of routine press comments and opinions from Jürgen Klopp regarding Bayern Munich's handling of Jamal Musiala's health issues."
+      },
+      "url:https://www.football365.com/news/best-premier-league-signings-2026-27-season": {
+        "count": 1,
+        "title": "Best Premier League transfers of the season XI sees Spurs laugh and cry while Villa duo soar",
+        "link": "https://www.football365.com/news/best-premier-league-signings-2026-27-season",
+        "last_score": 20,
+        "last_reason": "This is a generic opinion piece/listicle reviewing transfers of the season, which lacks hard news value."
+      },
+      "title:best premier league transfers of the season xi sees spurs laugh and cry while villa duo soar": {
+        "count": 1,
+        "title": "Best Premier League transfers of the season XI sees Spurs laugh and cry while Villa duo soar",
+        "link": "https://www.football365.com/news/best-premier-league-signings-2026-27-season",
+        "last_score": 20,
+        "last_reason": "This is a generic opinion piece/listicle reviewing transfers of the season, which lacks hard news value."
+      },
+      "url:https://bulinews.com/hertha-turn-hoffenheim-and-stuttgart-for-attacking-reinforcements": {
+        "count": 1,
+        "title": "Hertha turn to Hoffenheim and Stuttgart for attacking reinforcements",
+        "link": "https://bulinews.com/hertha-turn-hoffenheim-and-stuttgart-for-attacking-reinforcements",
+        "last_score": 35,
+        "last_reason": "Vague transfer speculation regarding Hertha BSC eyeing moves for players, failing to meet the threshold for concrete transfer developments."
+      },
+      "title:hertha turn to hoffenheim and stuttgart for attacking reinforcements": {
+        "count": 1,
+        "title": "Hertha turn to Hoffenheim and Stuttgart for attacking reinforcements",
+        "link": "https://bulinews.com/hertha-turn-hoffenheim-and-stuttgart-for-attacking-reinforcements",
+        "last_score": 35,
+        "last_reason": "Vague transfer speculation regarding Hertha BSC eyeing moves for players, failing to meet the threshold for concrete transfer developments."
       }
     },
     "blacklist": {
