@@ -1,11 +1,4 @@
 {
-  "https://football-italia.net/adani-allegri-cannot-stay-at-napoli": {
-    "title": "Adani: ‘Allegri cannot stay at Napoli, where people bleed for football’",
-    "normalized_title": "adani allegri cannot stay at napoli where people bleed for football",
-    "source": "Football Italia",
-    "published": "2026-12-15T18:30:00+00:00",
-    "sent_at": "2026-12-15T18:31:03.916863+00:00"
-  },
   "https://www.caughtoffside.com/2026/12/15/arsenal-and-newcastle-track-e20m-rated-teenager-after-impressive-breakthrough-in-brazil": {
     "title": "Arsenal and Newcastle track €20m-rated teenager after impressive breakthrough in Brazil",
     "normalized_title": "arsenal and newcastle track €20m-rated teenager after impressive breakthrough in brazil",
@@ -13442,18 +13435,18 @@
         "last_reason": "Vague speculation about a player closing in on a move without confirmed contract details."
       },
       "url:https://bulinews.com/teuchert-set-follow-hartel-2-bundesliga-return-louis-city": {
-        "count": 1,
+        "count": 2,
         "title": "Teuchert set to follow Hartel with 2. Bundesliga return from St. Louis City",
         "link": "https://bulinews.com/teuchert-set-follow-hartel-2-bundesliga-return-louis-city",
-        "last_score": 58,
-        "last_reason": "Routine transfer speculation about a free agent move without official club confirmation."
+        "last_score": 65,
+        "last_reason": "The report only states that the player is set to join, lacking final official confirmation."
       },
       "title:teuchert set to follow hartel with 2 bundesliga return from st louis city": {
-        "count": 1,
+        "count": 2,
         "title": "Teuchert set to follow Hartel with 2. Bundesliga return from St. Louis City",
         "link": "https://bulinews.com/teuchert-set-follow-hartel-2-bundesliga-return-louis-city",
-        "last_score": 58,
-        "last_reason": "Routine transfer speculation about a free agent move without official club confirmation."
+        "last_score": 65,
+        "last_reason": "The report only states that the player is set to join, lacking final official confirmation."
       }
     },
     "blacklist": {
@@ -18112,6 +18105,18 @@
         "link": "https://football-italia.net/supercoppa-italiana-liveblog-inter-vs-lazio",
         "rejections": 2,
         "reason": "Liveblog coverage of an ongoing match, which falls under excluded live-event reporting."
+      },
+      "url:https://bulinews.com/teuchert-set-follow-hartel-2-bundesliga-return-louis-city": {
+        "title": "Teuchert set to follow Hartel with 2. Bundesliga return from St. Louis City",
+        "link": "https://bulinews.com/teuchert-set-follow-hartel-2-bundesliga-return-louis-city",
+        "rejections": 2,
+        "reason": "The report only states that the player is set to join, lacking final official confirmation."
+      },
+      "title:teuchert set to follow hartel with 2 bundesliga return from st louis city": {
+        "title": "Teuchert set to follow Hartel with 2. Bundesliga return from St. Louis City",
+        "link": "https://bulinews.com/teuchert-set-follow-hartel-2-bundesliga-return-louis-city",
+        "rejections": 2,
+        "reason": "The report only states that the player is set to join, lacking final official confirmation."
       }
     }
   },
