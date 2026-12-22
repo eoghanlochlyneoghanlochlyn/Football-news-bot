@@ -12651,32 +12651,46 @@
         "last_reason": "Tactical analysis of a match rather than a major news event."
       },
       "url:https://frenchfootballweekly.com/2026/12/22/ac-milan-nothing-is-going-well-for-goncalo-ramos-released-under-a-bronca": {
-        "count": 1,
+        "count": 2,
         "title": "AC Milan: nothing is going well for Gonçalo Ramos, released under a bronca",
         "link": "https://frenchfootballweekly.com/2026/12/22/ac-milan-nothing-is-going-well-for-goncalo-ramos-released-under-a-bronca",
         "last_score": 48,
-        "last_reason": "Match reaction and player reception, lacking significant official club or disciplinary news."
+        "last_reason": "Match reaction and fan whistling during a game do not constitute major club decisions or official news."
       },
       "title:ac milan nothing is going well for gonçalo ramos released under a bronca": {
-        "count": 1,
+        "count": 2,
         "title": "AC Milan: nothing is going well for Gonçalo Ramos, released under a bronca",
         "link": "https://frenchfootballweekly.com/2026/12/22/ac-milan-nothing-is-going-well-for-goncalo-ramos-released-under-a-bronca",
         "last_score": 48,
-        "last_reason": "Match reaction and player reception, lacking significant official club or disciplinary news."
+        "last_reason": "Match reaction and fan whistling during a game do not constitute major club decisions or official news."
       },
       "url:https://www.football365.com/news/barcelona-alejandro-balde-picks-liverpool-over-man-utd-january-likely-agreed": {
-        "count": 1,
+        "count": 2,
         "title": "Barcelona star picks Liverpool over Man Utd with January deal likely to be agreed",
         "link": "https://www.football365.com/news/barcelona-alejandro-balde-picks-liverpool-over-man-utd-january-likely-agreed",
-        "last_score": 68,
-        "last_reason": "Unconfirmed transfer speculation regarding discussions and player preference without an official deal."
+        "last_score": 58,
+        "last_reason": "Vague transfer speculation regarding an unnamed Barcelona player favoring a move, lacking concrete details or official confirmation."
       },
       "title:barcelona star picks liverpool over man utd with january deal likely to be agreed": {
-        "count": 1,
+        "count": 2,
         "title": "Barcelona star picks Liverpool over Man Utd with January deal likely to be agreed",
         "link": "https://www.football365.com/news/barcelona-alejandro-balde-picks-liverpool-over-man-utd-january-likely-agreed",
-        "last_score": 68,
-        "last_reason": "Unconfirmed transfer speculation regarding discussions and player preference without an official deal."
+        "last_score": 58,
+        "last_reason": "Vague transfer speculation regarding an unnamed Barcelona player favoring a move, lacking concrete details or official confirmation."
+      },
+      "url:https://www.caughtoffside.com/2026/12/22/lifeline-from-la-liga-struggling-man-united-new-forward": {
+        "count": 1,
+        "title": "Lifeline from La Liga: Struggling Man United look for a new forward in January window",
+        "link": "https://www.caughtoffside.com/2026/12/22/lifeline-from-la-liga-struggling-man-united-new-forward",
+        "last_score": 63,
+        "last_reason": "Routine transfer speculation and recycled interest in a forward without any confirmed bid or advanced negotiation."
+      },
+      "title:lifeline from la liga struggling man united look for a new forward in january window": {
+        "count": 1,
+        "title": "Lifeline from La Liga: Struggling Man United look for a new forward in January window",
+        "link": "https://www.caughtoffside.com/2026/12/22/lifeline-from-la-liga-struggling-man-united-new-forward",
+        "last_score": 63,
+        "last_reason": "Routine transfer speculation and recycled interest in a forward without any confirmed bid or advanced negotiation."
       }
     },
     "blacklist": {
@@ -15835,6 +15849,30 @@
         "link": "https://www.football365.com/news/man-utd-turned-tables-against-arsenal-tactic-pochettino-hope",
         "rejections": 2,
         "reason": "Tactical analysis of a match rather than a major news event."
+      },
+      "url:https://frenchfootballweekly.com/2026/12/22/ac-milan-nothing-is-going-well-for-goncalo-ramos-released-under-a-bronca": {
+        "title": "AC Milan: nothing is going well for Gonçalo Ramos, released under a bronca",
+        "link": "https://frenchfootballweekly.com/2026/12/22/ac-milan-nothing-is-going-well-for-goncalo-ramos-released-under-a-bronca",
+        "rejections": 2,
+        "reason": "Match reaction and fan whistling during a game do not constitute major club decisions or official news."
+      },
+      "title:ac milan nothing is going well for gonçalo ramos released under a bronca": {
+        "title": "AC Milan: nothing is going well for Gonçalo Ramos, released under a bronca",
+        "link": "https://frenchfootballweekly.com/2026/12/22/ac-milan-nothing-is-going-well-for-goncalo-ramos-released-under-a-bronca",
+        "rejections": 2,
+        "reason": "Match reaction and fan whistling during a game do not constitute major club decisions or official news."
+      },
+      "url:https://www.football365.com/news/barcelona-alejandro-balde-picks-liverpool-over-man-utd-january-likely-agreed": {
+        "title": "Barcelona star picks Liverpool over Man Utd with January deal likely to be agreed",
+        "link": "https://www.football365.com/news/barcelona-alejandro-balde-picks-liverpool-over-man-utd-january-likely-agreed",
+        "rejections": 2,
+        "reason": "Vague transfer speculation regarding an unnamed Barcelona player favoring a move, lacking concrete details or official confirmation."
+      },
+      "title:barcelona star picks liverpool over man utd with january deal likely to be agreed": {
+        "title": "Barcelona star picks Liverpool over Man Utd with January deal likely to be agreed",
+        "link": "https://www.football365.com/news/barcelona-alejandro-balde-picks-liverpool-over-man-utd-january-likely-agreed",
+        "rejections": 2,
+        "reason": "Vague transfer speculation regarding an unnamed Barcelona player favoring a move, lacking concrete details or official confirmation."
       }
     }
   },
