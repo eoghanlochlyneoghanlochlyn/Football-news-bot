@@ -1,11 +1,4 @@
 {
-  "https://www.footballfancast.com/chelsea-have-agreed-to-sign-a-bigger-talent-than-palmer-rogers": {
-    "title": "Chelsea have already agreed to sign a bigger talent than Palmer & Rogers",
-    "normalized_title": "chelsea have already agreed to sign a bigger talent than palmer & rogers",
-    "source": "FootballFanCast",
-    "published": "2026-12-15T07:10:12+00:00",
-    "sent_at": "2026-12-15T07:11:23.977263+00:00"
-  },
   "https://www.football365.com/news/alexander-isak-liverpool-125m-striker-shadow-newcastle": {
     "title": "What has happened to Alexander Isak? Liverpool’s £125m striker looks a shadow of his Newcastle self",
     "normalized_title": "what has happened to alexander isak liverpools £125m striker looks a shadow of his newcastle self",
@@ -12490,32 +12483,60 @@
         "last_reason": "This is an evergreen statistical feature article and historical trivia piece rather than a breaking news event."
       },
       "url:https://www.footballfancast.com/liverpool-enter-race-to-sign-isak-replacement-tresoldi": {
-        "count": 1,
+        "count": 2,
         "title": "Liverpool enter race to sign Isak replacement who's a \"Luis Suarez regen\"",
         "link": "https://www.footballfancast.com/liverpool-enter-race-to-sign-isak-replacement-tresoldi",
-        "last_score": 53,
-        "last_reason": "Vague transfer speculation and routine recruitment rumors without official bids or confirmed negotiations."
+        "last_score": 43,
+        "last_reason": "Routine transfer speculation about Liverpool monitoring attacking reinforcements."
       },
       "title:liverpool enter race to sign isak replacement whos a luis suarez regen": {
-        "count": 1,
+        "count": 2,
         "title": "Liverpool enter race to sign Isak replacement who's a \"Luis Suarez regen\"",
         "link": "https://www.footballfancast.com/liverpool-enter-race-to-sign-isak-replacement-tresoldi",
-        "last_score": 53,
-        "last_reason": "Vague transfer speculation and routine recruitment rumors without official bids or confirmed negotiations."
+        "last_score": 43,
+        "last_reason": "Routine transfer speculation about Liverpool monitoring attacking reinforcements."
       },
       "url:https://www.footballfancast.com/everton-can-sign-better-striker-than-barry-with-roque-bid": {
-        "count": 1,
+        "count": 2,
         "title": "Everton can sign an even better striker than Barry with £37.5m transfer bid",
         "link": "https://www.footballfancast.com/everton-can-sign-better-striker-than-barry-with-roque-bid",
-        "last_score": 40,
-        "last_reason": "Speculative transfer interest and opinion piece regarding potential January signings."
+        "last_score": 30,
+        "last_reason": "Speculative transfer interest and opinion piece regarding potential Everton striker targets."
       },
       "title:everton can sign an even better striker than barry with £375m transfer bid": {
-        "count": 1,
+        "count": 2,
         "title": "Everton can sign an even better striker than Barry with £37.5m transfer bid",
         "link": "https://www.footballfancast.com/everton-can-sign-better-striker-than-barry-with-roque-bid",
-        "last_score": 40,
-        "last_reason": "Speculative transfer interest and opinion piece regarding potential January signings."
+        "last_score": 30,
+        "last_reason": "Speculative transfer interest and opinion piece regarding potential Everton striker targets."
+      },
+      "url:https://www.footballfancast.com/chelsea-star-gusto-as-ineffective-as-welbeck-vs-aston-villa": {
+        "count": 1,
+        "title": "3/10 Chelsea star was as ineffective as Welbeck vs Aston Villa",
+        "link": "https://www.footballfancast.com/chelsea-star-gusto-as-ineffective-as-welbeck-vs-aston-villa",
+        "last_score": 28,
+        "last_reason": "Generic player ratings and tactical commentary following a match."
+      },
+      "title:3/10 chelsea star was as ineffective as welbeck vs aston villa": {
+        "count": 1,
+        "title": "3/10 Chelsea star was as ineffective as Welbeck vs Aston Villa",
+        "link": "https://www.footballfancast.com/chelsea-star-gusto-as-ineffective-as-welbeck-vs-aston-villa",
+        "last_score": 28,
+        "last_reason": "Generic player ratings and tactical commentary following a match."
+      },
+      "url:https://www.footballfancast.com/spurs-new-will-lankshear-ready-to-replace-dominic-solanke-oliver-boast": {
+        "count": 1,
+        "title": "Spurs' new Will Lankshear is ready to replace Dominic Solanke",
+        "link": "https://www.footballfancast.com/spurs-new-will-lankshear-ready-to-replace-dominic-solanke-oliver-boast",
+        "last_score": 25,
+        "last_reason": "Speculative opinion piece regarding academy players and team struggles in front of goal."
+      },
+      "title:spurs new will lankshear is ready to replace dominic solanke": {
+        "count": 1,
+        "title": "Spurs' new Will Lankshear is ready to replace Dominic Solanke",
+        "link": "https://www.footballfancast.com/spurs-new-will-lankshear-ready-to-replace-dominic-solanke-oliver-boast",
+        "last_score": 25,
+        "last_reason": "Speculative opinion piece regarding academy players and team struggles in front of goal."
       }
     },
     "blacklist": {
@@ -15422,6 +15443,30 @@
         "link": "https://www.fourfourtwo.com/competition/the-four-premier-league-teams-that-beat-the-bottom-at-christmas-curse",
         "rejections": 2,
         "reason": "This is an evergreen statistical feature article and historical trivia piece rather than a breaking news event."
+      },
+      "url:https://www.footballfancast.com/liverpool-enter-race-to-sign-isak-replacement-tresoldi": {
+        "title": "Liverpool enter race to sign Isak replacement who's a \"Luis Suarez regen\"",
+        "link": "https://www.footballfancast.com/liverpool-enter-race-to-sign-isak-replacement-tresoldi",
+        "rejections": 2,
+        "reason": "Routine transfer speculation about Liverpool monitoring attacking reinforcements."
+      },
+      "title:liverpool enter race to sign isak replacement whos a luis suarez regen": {
+        "title": "Liverpool enter race to sign Isak replacement who's a \"Luis Suarez regen\"",
+        "link": "https://www.footballfancast.com/liverpool-enter-race-to-sign-isak-replacement-tresoldi",
+        "rejections": 2,
+        "reason": "Routine transfer speculation about Liverpool monitoring attacking reinforcements."
+      },
+      "url:https://www.footballfancast.com/everton-can-sign-better-striker-than-barry-with-roque-bid": {
+        "title": "Everton can sign an even better striker than Barry with £37.5m transfer bid",
+        "link": "https://www.footballfancast.com/everton-can-sign-better-striker-than-barry-with-roque-bid",
+        "rejections": 2,
+        "reason": "Speculative transfer interest and opinion piece regarding potential Everton striker targets."
+      },
+      "title:everton can sign an even better striker than barry with £375m transfer bid": {
+        "title": "Everton can sign an even better striker than Barry with £37.5m transfer bid",
+        "link": "https://www.footballfancast.com/everton-can-sign-better-striker-than-barry-with-roque-bid",
+        "rejections": 2,
+        "reason": "Speculative transfer interest and opinion piece regarding potential Everton striker targets."
       }
     }
   },
