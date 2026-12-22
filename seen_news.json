@@ -1,11 +1,4 @@
 {
-  "https://football-italia.net/de-bruyne-held-talks-psv-coach-bosz-normal": {
-    "title": "De Bruyne already held talks with PSV coach Bosz: ‘Perfectly normal’",
-    "normalized_title": "de bruyne already held talks with psv coach bosz perfectly normal",
-    "source": "Football Italia",
-    "published": "2026-12-15T12:40:01+00:00",
-    "sent_at": "2026-12-15T12:41:15.861476+00:00"
-  },
   "https://www.football365.com/news/man-utd-star-asks-to-leave-in-january-for-one-reason-amid-atletico-madrid-interest": {
     "title": "Man Utd star asks to leave in January for one reason amid Atletico Madrid interest",
     "normalized_title": "man utd star asks to leave in january for one reason amid atletico madrid interest",
@@ -12882,46 +12875,60 @@
         "last_reason": "General listicle regarding players out of contract in 2027, lacking specific imminent transfer news."
       },
       "url:https://as.com/futbol/primera/un-muro-llamado-courtois-f202612-n": {
-        "count": 1,
+        "count": 2,
         "title": "Un muro llamado Courtois",
         "link": "https://as.com/futbol/primera/un-muro-llamado-courtois-f202612-n",
-        "last_score": 55,
-        "last_reason": "Generic match report and performance praise for Thibaut Courtois, lacking significant distinctiveness beyond routine match coverage."
+        "last_score": 30,
+        "last_reason": "Routine match performance review and praise of a goalkeeper rather than a distinct hard news event."
       },
       "title:un muro llamado courtois": {
-        "count": 1,
+        "count": 2,
         "title": "Un muro llamado Courtois",
         "link": "https://as.com/futbol/primera/un-muro-llamado-courtois-f202612-n",
-        "last_score": 55,
-        "last_reason": "Generic match report and performance praise for Thibaut Courtois, lacking significant distinctiveness beyond routine match coverage."
+        "last_score": 30,
+        "last_reason": "Routine match performance review and praise of a goalkeeper rather than a distinct hard news event."
       },
       "url:https://as.com/opinion/courtois-es-el-pichichi-de-las-porterias-f202612-n": {
-        "count": 1,
+        "count": 2,
         "title": "Courtois es el pichichi de las porterías",
         "link": "https://as.com/opinion/courtois-es-el-pichichi-de-las-porterias-f202612-n",
-        "last_score": 40,
-        "last_reason": "Generic opinion piece and praise regarding Thibaut Courtois without a specific newsworthy event."
+        "last_score": 20,
+        "last_reason": "Generic opinion piece and commentary about goalkeeping rather than a concrete news story."
       },
       "title:courtois es el pichichi de las porterías": {
-        "count": 1,
+        "count": 2,
         "title": "Courtois es el pichichi de las porterías",
         "link": "https://as.com/opinion/courtois-es-el-pichichi-de-las-porterias-f202612-n",
-        "last_score": 40,
-        "last_reason": "Generic opinion piece and praise regarding Thibaut Courtois without a specific newsworthy event."
+        "last_score": 20,
+        "last_reason": "Generic opinion piece and commentary about goalkeeping rather than a concrete news story."
       },
       "url:https://www.101greatgoals.com/football/premier-league/former-england-boss-says-he-would-save-man-united-from-relegation-and-accuses-carragher-of-ignorance": {
-        "count": 1,
+        "count": 2,
         "title": "Former England boss says he would save Man United from relegation and accuses Carragher of ‘ignorance’",
         "link": "https://www.101greatgoals.com/football/premier-league/former-england-boss-says-he-would-save-man-united-from-relegation-and-accuses-carragher-of-ignorance",
-        "last_score": 38,
-        "last_reason": "Routine punditry argument and quotes from a former manager, constituting generic opinion."
+        "last_score": 33,
+        "last_reason": "Routine punditry comments and verbal back-and-forth without concrete club news."
       },
       "title:former england boss says he would save man united from relegation and accuses carragher of ignorance": {
-        "count": 1,
+        "count": 2,
         "title": "Former England boss says he would save Man United from relegation and accuses Carragher of ‘ignorance’",
         "link": "https://www.101greatgoals.com/football/premier-league/former-england-boss-says-he-would-save-man-united-from-relegation-and-accuses-carragher-of-ignorance",
-        "last_score": 38,
-        "last_reason": "Routine punditry argument and quotes from a former manager, constituting generic opinion."
+        "last_score": 33,
+        "last_reason": "Routine punditry comments and verbal back-and-forth without concrete club news."
+      },
+      "url:https://football-italia.net/roma-tottenham-man-utd-chelsea-top-target": {
+        "count": 1,
+        "title": "Roma eye Tottenham and Man Utd defenders as Chelsea attacker remains top target",
+        "link": "https://football-italia.net/roma-tottenham-man-utd-chelsea-top-target",
+        "last_score": 68,
+        "last_reason": "Speculative transfer interest and ongoing discussions for the January window rather than a confirmed deal or decisive bid."
+      },
+      "title:roma eye tottenham and man utd defenders as chelsea attacker remains top target": {
+        "count": 1,
+        "title": "Roma eye Tottenham and Man Utd defenders as Chelsea attacker remains top target",
+        "link": "https://football-italia.net/roma-tottenham-man-utd-chelsea-top-target",
+        "last_score": 68,
+        "last_reason": "Speculative transfer interest and ongoing discussions for the January window rather than a confirmed deal or decisive bid."
       }
     },
     "blacklist": {
@@ -16656,6 +16663,42 @@
         "link": "https://www.transfermarkt.co.uk/most-valuable-premier-league-players-out-of-contract-in-2027-ayari-martinez-van-dijk-amp-co-/view/news/492534",
         "rejections": 2,
         "reason": "General listicle regarding players out of contract in 2027, lacking specific imminent transfer news."
+      },
+      "url:https://as.com/futbol/primera/un-muro-llamado-courtois-f202612-n": {
+        "title": "Un muro llamado Courtois",
+        "link": "https://as.com/futbol/primera/un-muro-llamado-courtois-f202612-n",
+        "rejections": 2,
+        "reason": "Routine match performance review and praise of a goalkeeper rather than a distinct hard news event."
+      },
+      "title:un muro llamado courtois": {
+        "title": "Un muro llamado Courtois",
+        "link": "https://as.com/futbol/primera/un-muro-llamado-courtois-f202612-n",
+        "rejections": 2,
+        "reason": "Routine match performance review and praise of a goalkeeper rather than a distinct hard news event."
+      },
+      "url:https://as.com/opinion/courtois-es-el-pichichi-de-las-porterias-f202612-n": {
+        "title": "Courtois es el pichichi de las porterías",
+        "link": "https://as.com/opinion/courtois-es-el-pichichi-de-las-porterias-f202612-n",
+        "rejections": 2,
+        "reason": "Generic opinion piece and commentary about goalkeeping rather than a concrete news story."
+      },
+      "title:courtois es el pichichi de las porterías": {
+        "title": "Courtois es el pichichi de las porterías",
+        "link": "https://as.com/opinion/courtois-es-el-pichichi-de-las-porterias-f202612-n",
+        "rejections": 2,
+        "reason": "Generic opinion piece and commentary about goalkeeping rather than a concrete news story."
+      },
+      "url:https://www.101greatgoals.com/football/premier-league/former-england-boss-says-he-would-save-man-united-from-relegation-and-accuses-carragher-of-ignorance": {
+        "title": "Former England boss says he would save Man United from relegation and accuses Carragher of ‘ignorance’",
+        "link": "https://www.101greatgoals.com/football/premier-league/former-england-boss-says-he-would-save-man-united-from-relegation-and-accuses-carragher-of-ignorance",
+        "rejections": 2,
+        "reason": "Routine punditry comments and verbal back-and-forth without concrete club news."
+      },
+      "title:former england boss says he would save man united from relegation and accuses carragher of ignorance": {
+        "title": "Former England boss says he would save Man United from relegation and accuses Carragher of ‘ignorance’",
+        "link": "https://www.101greatgoals.com/football/premier-league/former-england-boss-says-he-would-save-man-united-from-relegation-and-accuses-carragher-of-ignorance",
+        "rejections": 2,
+        "reason": "Routine punditry comments and verbal back-and-forth without concrete club news."
       }
     }
   },
