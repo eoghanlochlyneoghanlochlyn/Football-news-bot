@@ -1,18 +1,4 @@
 {
-  "https://www.football365.com/news/liverpool-real-madrid-fabrizio-romano-trent-alexander-arnold-update": {
-    "title": "Trent Alexander-Arnold: Romano reveals Liverpool decision on Anfield ‘comeback’ after exit call",
-    "normalized_title": "trent alexander-arnold romano reveals liverpool decision on anfield comeback after exit call",
-    "source": "Football365",
-    "published": "2026-12-15T09:45:33+00:00",
-    "sent_at": "2026-12-15T09:50:58.386559+00:00"
-  },
-  "https://www.caughtoffside.com/2026/12/15/stop-being-nice-man-united-star-issues-blunt-warning": {
-    "title": "“Stop being nice”: Man United star issues blunt warning after Palace defeat",
-    "normalized_title": "stop being nice man united star issues blunt warning after palace defeat",
-    "source": "CaughtOffside",
-    "published": "2026-12-15T09:50:35+00:00",
-    "sent_at": "2026-12-15T09:51:41.372399+00:00"
-  },
   "https://www.101greatgoals.com/football/tip-of-the-day-oxford-port-vale-to-maintain-promotion-pushes": {
     "title": "Tip of the Day: Oxford and Port Vale to maintain promotion pushes",
     "normalized_title": "tip of the day oxford and port vale to maintain promotion pushes",
@@ -12784,18 +12770,46 @@
         "last_reason": "Recap of past summer transfer window spending records rather than breaking transfer news."
       },
       "url:https://www.101greatgoals.com/darts/tip-of-the-day-smith-anderson-to-produce-classic": {
-        "count": 1,
+        "count": 2,
         "title": "Tip of the Day: Smith and Anderson to produce classic",
         "link": "https://www.101greatgoals.com/darts/tip-of-the-day-smith-anderson-to-produce-classic",
-        "last_score": 0,
-        "last_reason": "Darts championship betting tip and preview, irrelevant to football news."
+        "last_score": 10,
+        "last_reason": "Dart match tip and preview, not football news."
       },
       "title:tip of the day smith and anderson to produce classic": {
-        "count": 1,
+        "count": 2,
         "title": "Tip of the Day: Smith and Anderson to produce classic",
         "link": "https://www.101greatgoals.com/darts/tip-of-the-day-smith-anderson-to-produce-classic",
-        "last_score": 0,
-        "last_reason": "Darts championship betting tip and preview, irrelevant to football news."
+        "last_score": 10,
+        "last_reason": "Dart match tip and preview, not football news."
+      },
+      "url:https://football-italia.net/video-milan-endrick-off-pitch-real-madrid-exit": {
+        "count": 1,
+        "title": "Video: Milan target Endrick storms off pitch, fuelling Real Madrid exit speculation",
+        "link": "https://football-italia.net/video-milan-endrick-off-pitch-real-madrid-exit",
+        "last_score": 68,
+        "last_reason": "Speculation and player reaction regarding Endrick's frustration and potential Real Madrid exit, lacking a formal transfer development."
+      },
+      "title:video milan target endrick storms off pitch fuelling real madrid exit speculation": {
+        "count": 1,
+        "title": "Video: Milan target Endrick storms off pitch, fuelling Real Madrid exit speculation",
+        "link": "https://football-italia.net/video-milan-endrick-off-pitch-real-madrid-exit",
+        "last_score": 68,
+        "last_reason": "Speculation and player reaction regarding Endrick's frustration and potential Real Madrid exit, lacking a formal transfer development."
+      },
+      "url:https://bulinews.com/love-playing-joey-felix-nmecha-opens-partnership-veerman": {
+        "count": 1,
+        "title": "\"I love playing with Joey\" – Felix Nmecha opens up on partnership with Veerman",
+        "link": "https://bulinews.com/love-playing-joey-felix-nmecha-opens-partnership-veerman",
+        "last_score": 20,
+        "last_reason": "Routine player interview and quotes about midfield partnership."
+      },
+      "title:i love playing with joey – felix nmecha opens up on partnership with veerman": {
+        "count": 1,
+        "title": "\"I love playing with Joey\" – Felix Nmecha opens up on partnership with Veerman",
+        "link": "https://bulinews.com/love-playing-joey-felix-nmecha-opens-partnership-veerman",
+        "last_score": 20,
+        "last_reason": "Routine player interview and quotes about midfield partnership."
       }
     },
     "blacklist": {
@@ -16218,6 +16232,18 @@
         "link": "https://www.transfermarkt.co.uk/premier-league-transfer-latest-man-united-want-fernandez-as-arsenal-eye-froholdt/view/news/488436",
         "rejections": 2,
         "reason": "Recap of past summer transfer window spending records rather than breaking transfer news."
+      },
+      "url:https://www.101greatgoals.com/darts/tip-of-the-day-smith-anderson-to-produce-classic": {
+        "title": "Tip of the Day: Smith and Anderson to produce classic",
+        "link": "https://www.101greatgoals.com/darts/tip-of-the-day-smith-anderson-to-produce-classic",
+        "rejections": 2,
+        "reason": "Dart match tip and preview, not football news."
+      },
+      "title:tip of the day smith and anderson to produce classic": {
+        "title": "Tip of the Day: Smith and Anderson to produce classic",
+        "link": "https://www.101greatgoals.com/darts/tip-of-the-day-smith-anderson-to-produce-classic",
+        "rejections": 2,
+        "reason": "Dart match tip and preview, not football news."
       }
     }
   },
@@ -16752,5 +16778,12 @@
     "source": "Football Italia",
     "published": "2026-12-22T09:42:21+00:00",
     "sent_at": "2026-12-22T09:46:21.661701+00:00"
+  },
+  "https://www.football365.com/news/tottenham-on-brink-closing-deal-man-utd-target-real-reason-choosing-spurs": {
+    "title": "Tottenham now on brink of ‘closing deal’ for Man Utd target as real reason for choosing Spurs revealed",
+    "normalized_title": "tottenham now on brink of closing deal for man utd target as real reason for choosing spurs revealed",
+    "source": "Football365",
+    "published": "2026-12-22T09:52:05+00:00",
+    "sent_at": "2026-12-22T09:56:08.815692+00:00"
   }
 }
