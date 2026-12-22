@@ -13533,18 +13533,32 @@
         "last_reason": "Pre-match manager comments ahead of the Supercoppa Italiana final constitute routine pre-match press conference quotes rather than major news."
       },
       "url:https://as.com/futbol/primera/vinicius-no-van-a-conseguir-hundirme-voy-a-seguir-jugando-y-bailando-f202612-n": {
-        "count": 1,
+        "count": 2,
         "title": "Vinicius: “No van a conseguir hundirme, voy a seguir jugando y bailando”",
         "link": "https://as.com/futbol/primera/vinicius-no-van-a-conseguir-hundirme-voy-a-seguir-jugando-y-bailando-f202612-n",
-        "last_score": 40,
-        "last_reason": "A generic player interview discussing personal life and background does not meet the publication criteria."
+        "last_score": 30,
+        "last_reason": "Routine interview covering personal background and general topics without major club or transfer news."
       },
       "title:vinicius no van a conseguir hundirme voy a seguir jugando y bailando": {
-        "count": 1,
+        "count": 2,
         "title": "Vinicius: “No van a conseguir hundirme, voy a seguir jugando y bailando”",
         "link": "https://as.com/futbol/primera/vinicius-no-van-a-conseguir-hundirme-voy-a-seguir-jugando-y-bailando-f202612-n",
-        "last_score": 40,
-        "last_reason": "A generic player interview discussing personal life and background does not meet the publication criteria."
+        "last_score": 30,
+        "last_reason": "Routine interview covering personal background and general topics without major club or transfer news."
+      },
+      "url:https://www.caughtoffside.com/2026/12/22/arsenal-join-aston-villa-and-newcastle-in-race-for-23-g-a-argentine-sensation": {
+        "count": 1,
+        "title": "Arsenal join Aston Villa and Newcastle in race for 23-G/A Argentine sensation",
+        "link": "https://www.caughtoffside.com/2026/12/22/arsenal-join-aston-villa-and-newcastle-in-race-for-23-g-a-argentine-sensation",
+        "last_score": 48,
+        "last_reason": "Routine transfer speculation regarding general interest and monitoring of a player without a confirmed bid or decisive negotiation."
+      },
+      "title:arsenal join aston villa and newcastle in race for 23-g/a argentine sensation": {
+        "count": 1,
+        "title": "Arsenal join Aston Villa and Newcastle in race for 23-G/A Argentine sensation",
+        "link": "https://www.caughtoffside.com/2026/12/22/arsenal-join-aston-villa-and-newcastle-in-race-for-23-g-a-argentine-sensation",
+        "last_score": 48,
+        "last_reason": "Routine transfer speculation regarding general interest and monitoring of a player without a confirmed bid or decisive negotiation."
       }
     },
     "blacklist": {
@@ -18347,6 +18361,18 @@
         "link": "https://football-italia.net/gattuso-lazio-will-make-inter-run-back-suffer",
         "rejections": 2,
         "reason": "Pre-match manager comments ahead of the Supercoppa Italiana final constitute routine pre-match press conference quotes rather than major news."
+      },
+      "url:https://as.com/futbol/primera/vinicius-no-van-a-conseguir-hundirme-voy-a-seguir-jugando-y-bailando-f202612-n": {
+        "title": "Vinicius: “No van a conseguir hundirme, voy a seguir jugando y bailando”",
+        "link": "https://as.com/futbol/primera/vinicius-no-van-a-conseguir-hundirme-voy-a-seguir-jugando-y-bailando-f202612-n",
+        "rejections": 2,
+        "reason": "Routine interview covering personal background and general topics without major club or transfer news."
+      },
+      "title:vinicius no van a conseguir hundirme voy a seguir jugando y bailando": {
+        "title": "Vinicius: “No van a conseguir hundirme, voy a seguir jugando y bailando”",
+        "link": "https://as.com/futbol/primera/vinicius-no-van-a-conseguir-hundirme-voy-a-seguir-jugando-y-bailando-f202612-n",
+        "rejections": 2,
+        "reason": "Routine interview covering personal background and general topics without major club or transfer news."
       }
     }
   },
