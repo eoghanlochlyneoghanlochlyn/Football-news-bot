@@ -13615,6 +13615,34 @@
         "link": "https://www.bbc.co.uk/sport/football/articles/cmx2240r5p43o",
         "last_score": 53,
         "last_reason": "Vague exploratory interest in a player without a confirmed bid, negotiation or signed contract falls under routine transfer speculation."
+      },
+      "url:https://www.caughtoffside.com/2026/12/22/13-goals-in-17-games-prolific-attacker-opens-up-on-liverpool-and-man-united-links": {
+        "count": 1,
+        "title": "13 goals in 17 games: Prolific attacker opens up on Liverpool and Man United links",
+        "link": "https://www.caughtoffside.com/2026/12/22/13-goals-in-17-games-prolific-attacker-opens-up-on-liverpool-and-man-united-links",
+        "last_score": 43,
+        "last_reason": "Routine transfer speculation and generic player interest without concrete bids or agreements."
+      },
+      "title:13 goals in 17 games prolific attacker opens up on liverpool and man united links": {
+        "count": 1,
+        "title": "13 goals in 17 games: Prolific attacker opens up on Liverpool and Man United links",
+        "link": "https://www.caughtoffside.com/2026/12/22/13-goals-in-17-games-prolific-attacker-opens-up-on-liverpool-and-man-united-links",
+        "last_score": 43,
+        "last_reason": "Routine transfer speculation and generic player interest without concrete bids or agreements."
+      },
+      "url:https://football-italia.net/simonelli-even-more-exciting-supercoppa-italy": {
+        "count": 1,
+        "title": "Simonelli: ‘Even more exciting Supercoppa with top two in Serie A’",
+        "link": "https://football-italia.net/simonelli-even-more-exciting-supercoppa-italy",
+        "last_score": 45,
+        "last_reason": "Pre-match interview and routine statements about the format and venue of the Supercoppa Italiana."
+      },
+      "title:simonelli even more exciting supercoppa with top two in serie a": {
+        "count": 1,
+        "title": "Simonelli: ‘Even more exciting Supercoppa with top two in Serie A’",
+        "link": "https://football-italia.net/simonelli-even-more-exciting-supercoppa-italy",
+        "last_score": 45,
+        "last_reason": "Pre-match interview and routine statements about the format and venue of the Supercoppa Italiana."
       }
     },
     "blacklist": {
@@ -19273,5 +19301,12 @@
     "source": "Football Italia",
     "published": "2026-12-22T19:40:05+00:00",
     "sent_at": "2026-12-22T19:46:16.735373+00:00"
+  },
+  "https://www.cbssports.com/soccer/news/six-medical-professionals-convicted-over-diego-maradona-death-trial-verdict": {
+    "title": "Six medical professionals convicted over Diego Maradona's death",
+    "normalized_title": "six medical professionals convicted over diego maradonas death",
+    "source": "CBS Sports",
+    "published": "2026-12-22T19:23:48+00:00",
+    "sent_at": "2026-12-22T20:01:29.971243+00:00"
   }
 }
