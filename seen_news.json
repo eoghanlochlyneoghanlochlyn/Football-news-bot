@@ -12826,32 +12826,32 @@
         "last_reason": "Generic opinion and pundit commentary regarding a player's future and attitude."
       },
       "url:https://as.com/futbol/primera/cancelo-el-defensa-con-alma-de-delantero-f202612-n": {
-        "count": 1,
+        "count": 2,
         "title": "Cancelo: el defensa con alma de delantero",
         "link": "https://as.com/futbol/primera/cancelo-el-defensa-con-alma-de-delantero-f202612-n",
         "last_score": 40,
-        "last_reason": "Player profile and performance opinion piece lacking any major news development."
+        "last_reason": "Generic opinion and tactical commentary about Joao Cancelo's attacking mindset without major news value."
       },
       "title:cancelo el defensa con alma de delantero": {
-        "count": 1,
+        "count": 2,
         "title": "Cancelo: el defensa con alma de delantero",
         "link": "https://as.com/futbol/primera/cancelo-el-defensa-con-alma-de-delantero-f202612-n",
         "last_score": 40,
-        "last_reason": "Player profile and performance opinion piece lacking any major news development."
+        "last_reason": "Generic opinion and tactical commentary about Joao Cancelo's attacking mindset without major news value."
       },
       "url:https://frenchfootballweekly.com/2026/12/22/patrice-evra-makes-a-heavy-accusation-against-manchester-city-and-qpr": {
-        "count": 1,
+        "count": 2,
         "title": "Patrice Evra makes a heavy accusation against Manchester City and QPR!",
         "link": "https://frenchfootballweekly.com/2026/12/22/patrice-evra-makes-a-heavy-accusation-against-manchester-city-and-qpr",
-        "last_score": 28,
-        "last_reason": "Retrospective interview remarks and accusations by a former player, lacking current club-related news value."
+        "last_score": 38,
+        "last_reason": "Vague accusations made in an interview by a former player, lacking verifiable official news substance."
       },
       "title:patrice evra makes a heavy accusation against manchester city and qpr": {
-        "count": 1,
+        "count": 2,
         "title": "Patrice Evra makes a heavy accusation against Manchester City and QPR!",
         "link": "https://frenchfootballweekly.com/2026/12/22/patrice-evra-makes-a-heavy-accusation-against-manchester-city-and-qpr",
-        "last_score": 28,
-        "last_reason": "Retrospective interview remarks and accusations by a former player, lacking current club-related news value."
+        "last_score": 38,
+        "last_reason": "Vague accusations made in an interview by a former player, lacking verifiable official news substance."
       }
     },
     "blacklist": {
@@ -16346,6 +16346,30 @@
         "link": "https://www.101greatgoals.com/football/premier-league/former-manchester-united-star-demands-bruno-fernandes-sold",
         "rejections": 2,
         "reason": "Generic opinion and pundit commentary regarding a player's future and attitude."
+      },
+      "url:https://as.com/futbol/primera/cancelo-el-defensa-con-alma-de-delantero-f202612-n": {
+        "title": "Cancelo: el defensa con alma de delantero",
+        "link": "https://as.com/futbol/primera/cancelo-el-defensa-con-alma-de-delantero-f202612-n",
+        "rejections": 2,
+        "reason": "Generic opinion and tactical commentary about Joao Cancelo's attacking mindset without major news value."
+      },
+      "title:cancelo el defensa con alma de delantero": {
+        "title": "Cancelo: el defensa con alma de delantero",
+        "link": "https://as.com/futbol/primera/cancelo-el-defensa-con-alma-de-delantero-f202612-n",
+        "rejections": 2,
+        "reason": "Generic opinion and tactical commentary about Joao Cancelo's attacking mindset without major news value."
+      },
+      "url:https://frenchfootballweekly.com/2026/12/22/patrice-evra-makes-a-heavy-accusation-against-manchester-city-and-qpr": {
+        "title": "Patrice Evra makes a heavy accusation against Manchester City and QPR!",
+        "link": "https://frenchfootballweekly.com/2026/12/22/patrice-evra-makes-a-heavy-accusation-against-manchester-city-and-qpr",
+        "rejections": 2,
+        "reason": "Vague accusations made in an interview by a former player, lacking verifiable official news substance."
+      },
+      "title:patrice evra makes a heavy accusation against manchester city and qpr": {
+        "title": "Patrice Evra makes a heavy accusation against Manchester City and QPR!",
+        "link": "https://frenchfootballweekly.com/2026/12/22/patrice-evra-makes-a-heavy-accusation-against-manchester-city-and-qpr",
+        "rejections": 2,
+        "reason": "Vague accusations made in an interview by a former player, lacking verifiable official news substance."
       }
     }
   },
