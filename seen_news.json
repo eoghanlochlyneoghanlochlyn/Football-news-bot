@@ -1,25 +1,4 @@
 {
-  "https://thehardtackle.com/transfer-news/2026/12/15/liverpool-hold-fresh-talks-with-jorge-mendes-for-alejandro-balde-move": {
-    "title": "Liverpool hold fresh talks with Jorge Mendes for Alejandro Balde move",
-    "normalized_title": "liverpool hold fresh talks with jorge mendes for alejandro balde move",
-    "source": "The Hard Tackle",
-    "published": "2026-12-15T15:51:51+00:00",
-    "sent_at": "2026-12-15T16:16:10.674821+00:00"
-  },
-  "https://www.caughtoffside.com/2026/12/15/chelsea-and-man-united-battle-for-e70m-rated-defender-but-liverpool-hold-key-advantage": {
-    "title": "Chelsea and Man United battle for €70m-rated defender but Liverpool hold key advantage",
-    "normalized_title": "chelsea and man united battle for €70m-rated defender but liverpool hold key advantage",
-    "source": "CaughtOffside",
-    "published": "2026-12-15T16:09:36+00:00",
-    "sent_at": "2026-12-15T16:16:57.481480+00:00"
-  },
-  "https://www.football365.com/news/liverpool-reach-verdict-selling-van-dijk-in-january-signing-araujo-permanently": {
-    "title": "Liverpool reach verdict on selling Virgil van Dijk in January and signing Ronald Araujo permanently",
-    "normalized_title": "liverpool reach verdict on selling virgil van dijk in january and signing ronald araujo permanently",
-    "source": "Football365",
-    "published": "2026-12-15T16:14:20+00:00",
-    "sent_at": "2026-12-15T16:17:22.589887+00:00"
-  },
   "https://www.caughtoffside.com/2026/12/15/man-united-eye-prolific-16-goal-striker-as-sesko-injury-creates-attacking-concern": {
     "title": "Man United eye prolific 16-goal striker as Sesko injury creates attacking concern",
     "normalized_title": "man united eye prolific 16-goal striker as sesko injury creates attacking concern",
@@ -13309,18 +13288,32 @@
         "last_reason": "Routine transfer speculation regarding general scouting interest and a likely summer departure without concrete bids or negotiations."
       },
       "url:https://www.footballfancast.com/man-utd-transfers-talks-a-better-signing-than-ollie-watkins-igor-thiago": {
-        "count": 1,
+        "count": 2,
         "title": "Man Utd open talks to seal a better striker signing than Ollie Watkins",
         "link": "https://www.footballfancast.com/man-utd-transfers-talks-a-better-signing-than-ollie-watkins-igor-thiago",
-        "last_score": 43,
-        "last_reason": "Vague transfer speculation about opening talks for an unnamed striker without specific named targets or advanced negotiations."
+        "last_score": 58,
+        "last_reason": "The report discusses vague striker talks for Manchester United without naming a specific concrete target or advanced negotiation."
       },
       "title:man utd open talks to seal a better striker signing than ollie watkins": {
-        "count": 1,
+        "count": 2,
         "title": "Man Utd open talks to seal a better striker signing than Ollie Watkins",
         "link": "https://www.footballfancast.com/man-utd-transfers-talks-a-better-signing-than-ollie-watkins-igor-thiago",
-        "last_score": 43,
-        "last_reason": "Vague transfer speculation about opening talks for an unnamed striker without specific named targets or advanced negotiations."
+        "last_score": 58,
+        "last_reason": "The report discusses vague striker talks for Manchester United without naming a specific concrete target or advanced negotiation."
+      },
+      "url:https://www.101greatgoals.com/football/internationals/breaking-six-members-of-maradonas-medical-team-face-prison-after-being-found-guilty-of-malpractice": {
+        "count": 1,
+        "title": "Six members of Maradona’s medical team face prison after being found guilty of malpractice",
+        "link": "https://www.101greatgoals.com/football/internationals/breaking-six-members-of-maradonas-medical-team-face-prison-after-being-found-guilty-of-malpractice",
+        "last_score": 65,
+        "last_reason": "The summary is too vague and lacks sufficient details about the legal verdict regarding Diego Maradona's medical team."
+      },
+      "title:six members of maradonas medical team face prison after being found guilty of malpractice": {
+        "count": 1,
+        "title": "Six members of Maradona’s medical team face prison after being found guilty of malpractice",
+        "link": "https://www.101greatgoals.com/football/internationals/breaking-six-members-of-maradonas-medical-team-face-prison-after-being-found-guilty-of-malpractice",
+        "last_score": 65,
+        "last_reason": "The summary is too vague and lacks sufficient details about the legal verdict regarding Diego Maradona's medical team."
       }
     },
     "blacklist": {
@@ -17655,6 +17648,18 @@
         "link": "https://www.caughtoffside.com/2026/12/22/arsenal-are-watching-him-romano-delivers-update-on-one-of-europes-most-exciting-young-forwards",
         "rejections": 2,
         "reason": "Routine transfer speculation regarding general scouting interest and a likely summer departure without concrete bids or negotiations."
+      },
+      "url:https://www.footballfancast.com/man-utd-transfers-talks-a-better-signing-than-ollie-watkins-igor-thiago": {
+        "title": "Man Utd open talks to seal a better striker signing than Ollie Watkins",
+        "link": "https://www.footballfancast.com/man-utd-transfers-talks-a-better-signing-than-ollie-watkins-igor-thiago",
+        "rejections": 2,
+        "reason": "The report discusses vague striker talks for Manchester United without naming a specific concrete target or advanced negotiation."
+      },
+      "title:man utd open talks to seal a better striker signing than ollie watkins": {
+        "title": "Man Utd open talks to seal a better striker signing than Ollie Watkins",
+        "link": "https://www.footballfancast.com/man-utd-transfers-talks-a-better-signing-than-ollie-watkins-igor-thiago",
+        "rejections": 2,
+        "reason": "The report discusses vague striker talks for Manchester United without naming a specific concrete target or advanced negotiation."
       }
     }
   },
@@ -18350,5 +18355,19 @@
     "source": "101 Great Goals",
     "published": "2026-12-22T15:59:19+00:00",
     "sent_at": "2026-12-22T16:01:53.420427+00:00"
+  },
+  "https://football-italia.net/dortmund-interest-italy-u17-world-cup-croci": {
+    "title": "Croci: Italy’s U17 World Cup golden ball winner attracting interest from Dortmund",
+    "normalized_title": "croci italys u17 world cup golden ball winner attracting interest from dortmund",
+    "source": "Football Italia",
+    "published": "2026-12-22T16:17:21+00:00",
+    "sent_at": "2026-12-22T16:21:34.126534+00:00"
+  },
+  "https://frenchfootballweekly.com/2026/12/22/celta-vigo-ionut-radu-tied-up-and-kidnapped-during-a-burglary": {
+    "title": "Celta Vigo: Ionut Radu tied up and kidnapped during a burglary",
+    "normalized_title": "celta vigo ionut radu tied up and kidnapped during a burglary",
+    "source": "French Football Weekly",
+    "published": "2026-12-22T16:20:21+00:00",
+    "sent_at": "2026-12-22T16:21:46.436175+00:00"
   }
 }
