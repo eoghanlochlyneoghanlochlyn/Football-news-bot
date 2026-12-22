@@ -13722,18 +13722,18 @@
         "last_reason": "Celebration details and anecdotes following the Supercoppa match do not represent major independent news."
       },
       "url:https://football-italia.net/chivu-inter-suffer-lazio-intensity-impressive": {
-        "count": 1,
+        "count": 2,
         "title": "Chivu: ‘Inter suffered Lazio intensity, they’ve been impressive for 4 months’",
         "link": "https://football-italia.net/chivu-inter-suffer-lazio-intensity-impressive",
-        "last_score": 48,
-        "last_reason": "Post-match manager quotes and analysis following the Supercoppa final are routine."
+        "last_score": 53,
+        "last_reason": "Contains post-match manager quotes and mentions player ratings, which falls under routine post-match coverage rather than a major standalone news event."
       },
       "title:chivu inter suffered lazio intensity theyve been impressive for 4 months": {
-        "count": 1,
+        "count": 2,
         "title": "Chivu: ‘Inter suffered Lazio intensity, they’ve been impressive for 4 months’",
         "link": "https://football-italia.net/chivu-inter-suffer-lazio-intensity-impressive",
-        "last_score": 48,
-        "last_reason": "Post-match manager quotes and analysis following the Supercoppa final are routine."
+        "last_score": 53,
+        "last_reason": "Contains post-match manager quotes and mentions player ratings, which falls under routine post-match coverage rather than a major standalone news event."
       }
     },
     "blacklist": {
@@ -18860,6 +18860,18 @@
         "link": "https://football-italia.net/watch-lazio-celebrate-supercoppa-win",
         "rejections": 2,
         "reason": "Celebration details and anecdotes following the Supercoppa match do not represent major independent news."
+      },
+      "url:https://football-italia.net/chivu-inter-suffer-lazio-intensity-impressive": {
+        "title": "Chivu: ‘Inter suffered Lazio intensity, they’ve been impressive for 4 months’",
+        "link": "https://football-italia.net/chivu-inter-suffer-lazio-intensity-impressive",
+        "rejections": 2,
+        "reason": "Contains post-match manager quotes and mentions player ratings, which falls under routine post-match coverage rather than a major standalone news event."
+      },
+      "title:chivu inter suffered lazio intensity theyve been impressive for 4 months": {
+        "title": "Chivu: ‘Inter suffered Lazio intensity, they’ve been impressive for 4 months’",
+        "link": "https://football-italia.net/chivu-inter-suffer-lazio-intensity-impressive",
+        "rejections": 2,
+        "reason": "Contains post-match manager quotes and mentions player ratings, which falls under routine post-match coverage rather than a major standalone news event."
       }
     }
   },
