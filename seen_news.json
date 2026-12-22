@@ -1,11 +1,4 @@
 {
-  "https://frenchfootballweekly.com/2026/12/15/liverpool-arne-slots-brutal-mea-culpa-on-the-departure-of-luis-diaz-to-bayern": {
-    "title": "Liverpool: Arne Slot’s brutal mea culpa on the departure of Luis Díaz to Bayern",
-    "normalized_title": "liverpool arne slots brutal mea culpa on the departure of luis díaz to bayern",
-    "source": "French Football Weekly",
-    "published": "2026-12-15T10:20:22+00:00",
-    "sent_at": "2026-12-15T10:20:56.254455+00:00"
-  },
   "https://thehardtackle.com/transfer-news/2026/12/15/manchester-united-stepping-up-interest-in-igor-matanovic-as-january-move-sought": {
     "title": "Manchester United stepping up interest in Igor Matanovic as January move sought",
     "normalized_title": "manchester united stepping up interest in igor matanovic as january move sought",
@@ -12819,18 +12812,46 @@
         "last_reason": "Generic analytical article and historical review rather than breaking news."
       },
       "url:https://www.101greatgoals.com/football/premier-league/former-manchester-united-star-demands-bruno-fernandes-sold": {
-        "count": 1,
+        "count": 2,
         "title": "Former Manchester United star demands Bruno Fernandes is sold and says he ‘doesn’t like his energy’",
         "link": "https://www.101greatgoals.com/football/premier-league/former-manchester-united-star-demands-bruno-fernandes-sold",
-        "last_score": 28,
-        "last_reason": "Generic opinion and commentary from a former player regarding Bruno Fernandes."
+        "last_score": 38,
+        "last_reason": "Generic opinion and pundit commentary regarding a player's future and attitude."
       },
       "title:former manchester united star demands bruno fernandes is sold and says he doesnt like his energy": {
-        "count": 1,
+        "count": 2,
         "title": "Former Manchester United star demands Bruno Fernandes is sold and says he ‘doesn’t like his energy’",
         "link": "https://www.101greatgoals.com/football/premier-league/former-manchester-united-star-demands-bruno-fernandes-sold",
+        "last_score": 38,
+        "last_reason": "Generic opinion and pundit commentary regarding a player's future and attitude."
+      },
+      "url:https://as.com/futbol/primera/cancelo-el-defensa-con-alma-de-delantero-f202612-n": {
+        "count": 1,
+        "title": "Cancelo: el defensa con alma de delantero",
+        "link": "https://as.com/futbol/primera/cancelo-el-defensa-con-alma-de-delantero-f202612-n",
+        "last_score": 40,
+        "last_reason": "Player profile and performance opinion piece lacking any major news development."
+      },
+      "title:cancelo el defensa con alma de delantero": {
+        "count": 1,
+        "title": "Cancelo: el defensa con alma de delantero",
+        "link": "https://as.com/futbol/primera/cancelo-el-defensa-con-alma-de-delantero-f202612-n",
+        "last_score": 40,
+        "last_reason": "Player profile and performance opinion piece lacking any major news development."
+      },
+      "url:https://frenchfootballweekly.com/2026/12/22/patrice-evra-makes-a-heavy-accusation-against-manchester-city-and-qpr": {
+        "count": 1,
+        "title": "Patrice Evra makes a heavy accusation against Manchester City and QPR!",
+        "link": "https://frenchfootballweekly.com/2026/12/22/patrice-evra-makes-a-heavy-accusation-against-manchester-city-and-qpr",
         "last_score": 28,
-        "last_reason": "Generic opinion and commentary from a former player regarding Bruno Fernandes."
+        "last_reason": "Retrospective interview remarks and accusations by a former player, lacking current club-related news value."
+      },
+      "title:patrice evra makes a heavy accusation against manchester city and qpr": {
+        "count": 1,
+        "title": "Patrice Evra makes a heavy accusation against Manchester City and QPR!",
+        "link": "https://frenchfootballweekly.com/2026/12/22/patrice-evra-makes-a-heavy-accusation-against-manchester-city-and-qpr",
+        "last_score": 28,
+        "last_reason": "Retrospective interview remarks and accusations by a former player, lacking current club-related news value."
       }
     },
     "blacklist": {
@@ -16313,6 +16334,18 @@
         "link": "https://www.football365.com/news/man-utd-survival-guide-10-lessons-bottom-christmas-relegation-avoid",
         "rejections": 2,
         "reason": "Generic analytical article and historical review rather than breaking news."
+      },
+      "url:https://www.101greatgoals.com/football/premier-league/former-manchester-united-star-demands-bruno-fernandes-sold": {
+        "title": "Former Manchester United star demands Bruno Fernandes is sold and says he ‘doesn’t like his energy’",
+        "link": "https://www.101greatgoals.com/football/premier-league/former-manchester-united-star-demands-bruno-fernandes-sold",
+        "rejections": 2,
+        "reason": "Generic opinion and pundit commentary regarding a player's future and attitude."
+      },
+      "title:former manchester united star demands bruno fernandes is sold and says he doesnt like his energy": {
+        "title": "Former Manchester United star demands Bruno Fernandes is sold and says he ‘doesn’t like his energy’",
+        "link": "https://www.101greatgoals.com/football/premier-league/former-manchester-united-star-demands-bruno-fernandes-sold",
+        "rejections": 2,
+        "reason": "Generic opinion and pundit commentary regarding a player's future and attitude."
       }
     }
   },
@@ -16861,5 +16894,12 @@
     "source": "Football Italia",
     "published": "2026-12-22T10:12:28+00:00",
     "sent_at": "2026-12-22T10:16:20.399925+00:00"
+  },
+  "https://as.com/futbol/mas_futbol/el-madrid-renueva-a-beltran-capote-es-una-bestia-f202612-n": {
+    "title": "El Madrid renueva a Beltrán Capote: “Es una bestia”",
+    "normalized_title": "el madrid renueva a beltrán capote es una bestia",
+    "source": "AS - Real Madrid",
+    "published": "2026-12-22T10:13:16+00:00",
+    "sent_at": "2026-12-22T10:21:07.403797+00:00"
   }
 }
