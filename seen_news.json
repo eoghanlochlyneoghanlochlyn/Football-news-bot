@@ -1,11 +1,4 @@
 {
-  "https://frenchfootballweekly.com/2026/12/15/algeria-a-17-year-old-crack-panics-europe": {
-    "title": "Algeria, a 17-year-old crack panics Europe!",
-    "normalized_title": "algeria a 17-year-old crack panics europe",
-    "source": "French Football Weekly",
-    "published": "2026-12-15T13:20:23+00:00",
-    "sent_at": "2026-12-15T13:20:53.403325+00:00"
-  },
   "https://bulinews.com/german-reveal-bayern-position-osimhen-1": {
     "title": "German reports reveal Bayern's position on Osimhen",
     "normalized_title": "german reports reveal bayerns position on osimhen",
@@ -12980,18 +12973,60 @@
         "last_reason": "Commercial merchandise news about a LEGO set release, which is not a core football news event."
       },
       "url:https://www.football365.com/news/man-city-gianluigi-donnarumma-ready-jump-ship-man-city-wife": {
-        "count": 1,
+        "count": 2,
         "title": "Man City: Donnarumma ready to jump ship with his wife choosing next move",
         "link": "https://www.football365.com/news/man-city-gianluigi-donnarumma-ready-jump-ship-man-city-wife",
-        "last_score": 48,
-        "last_reason": "Speculative transfer report regarding a player's potential exit and personal preferences without official confirmation or concrete bids."
+        "last_score": 68,
+        "last_reason": "Speculative transfer report regarding Gianluigi Donnarumma considering an exit from Manchester City."
       },
       "title:man city donnarumma ready to jump ship with his wife choosing next move": {
-        "count": 1,
+        "count": 2,
         "title": "Man City: Donnarumma ready to jump ship with his wife choosing next move",
         "link": "https://www.football365.com/news/man-city-gianluigi-donnarumma-ready-jump-ship-man-city-wife",
-        "last_score": 48,
-        "last_reason": "Speculative transfer report regarding a player's potential exit and personal preferences without official confirmation or concrete bids."
+        "last_score": 68,
+        "last_reason": "Speculative transfer report regarding Gianluigi Donnarumma considering an exit from Manchester City."
+      },
+      "url:https://thehardtackle.com/transfer-news/2026/12/22/al-hilal-unwilling-to-sell-ollie-watkins-amid-manchester-united-links": {
+        "count": 1,
+        "title": "Al-Hilal unwilling to sell Ollie Watkins amid Manchester United links",
+        "link": "https://thehardtackle.com/transfer-news/2026/12/22/al-hilal-unwilling-to-sell-ollie-watkins-amid-manchester-united-links",
+        "last_score": 63,
+        "last_reason": "Routine transfer speculation linking Ollie Watkins to Manchester United with an unwillingness from Al-Hilal to sell."
+      },
+      "title:al-hilal unwilling to sell ollie watkins amid manchester united links": {
+        "count": 1,
+        "title": "Al-Hilal unwilling to sell Ollie Watkins amid Manchester United links",
+        "link": "https://thehardtackle.com/transfer-news/2026/12/22/al-hilal-unwilling-to-sell-ollie-watkins-amid-manchester-united-links",
+        "last_score": 63,
+        "last_reason": "Routine transfer speculation linking Ollie Watkins to Manchester United with an unwillingness from Al-Hilal to sell."
+      },
+      "url:https://thehardtackle.com/transfer-news/2026/12/22/arsenal-run-rule-over-alex-freeman-price-revealed": {
+        "count": 1,
+        "title": "Arsenal run rule over Alex Freeman, price revealed",
+        "link": "https://thehardtackle.com/transfer-news/2026/12/22/arsenal-run-rule-over-alex-freeman-price-revealed",
+        "last_score": 58,
+        "last_reason": "Routine scouting report and speculation regarding Arsenal monitoring Alex Freeman."
+      },
+      "title:arsenal run rule over alex freeman price revealed": {
+        "count": 1,
+        "title": "Arsenal run rule over Alex Freeman, price revealed",
+        "link": "https://thehardtackle.com/transfer-news/2026/12/22/arsenal-run-rule-over-alex-freeman-price-revealed",
+        "last_score": 58,
+        "last_reason": "Routine scouting report and speculation regarding Arsenal monitoring Alex Freeman."
+      },
+      "url:https://frenchfootballweekly.com/2026/12/22/mercato-jackpot-in-sight-for-asse": {
+        "count": 1,
+        "title": "Mercato: Jackpot in sight for ASSE",
+        "link": "https://frenchfootballweekly.com/2026/12/22/mercato-jackpot-in-sight-for-asse",
+        "last_score": 45,
+        "last_reason": "Vague speculation about a potential transfer budget for AS Saint-Étienne."
+      },
+      "title:mercato jackpot in sight for asse": {
+        "count": 1,
+        "title": "Mercato: Jackpot in sight for ASSE",
+        "link": "https://frenchfootballweekly.com/2026/12/22/mercato-jackpot-in-sight-for-asse",
+        "last_score": 45,
+        "last_reason": "Vague speculation about a potential transfer budget for AS Saint-Étienne."
       }
     },
     "blacklist": {
@@ -16834,6 +16869,18 @@
         "link": "https://as.com/meristation/ocio/lamine-yamal-ya-tiene-su-propio-set-lego-me-lo-he-pasado-muy-bien-formando-parte-del-proceso-creativo-f202612-n",
         "rejections": 2,
         "reason": "Commercial merchandise news about a LEGO set release, which is not a core football news event."
+      },
+      "url:https://www.football365.com/news/man-city-gianluigi-donnarumma-ready-jump-ship-man-city-wife": {
+        "title": "Man City: Donnarumma ready to jump ship with his wife choosing next move",
+        "link": "https://www.football365.com/news/man-city-gianluigi-donnarumma-ready-jump-ship-man-city-wife",
+        "rejections": 2,
+        "reason": "Speculative transfer report regarding Gianluigi Donnarumma considering an exit from Manchester City."
+      },
+      "title:man city donnarumma ready to jump ship with his wife choosing next move": {
+        "title": "Man City: Donnarumma ready to jump ship with his wife choosing next move",
+        "link": "https://www.football365.com/news/man-city-gianluigi-donnarumma-ready-jump-ship-man-city-wife",
+        "rejections": 2,
+        "reason": "Speculative transfer report regarding Gianluigi Donnarumma considering an exit from Manchester City."
       }
     }
   },
