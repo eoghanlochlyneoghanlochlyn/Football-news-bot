@@ -1,11 +1,4 @@
 {
-  "https://football-italia.net/balde-agent-mendes-it-all-depends-on-barcelona": {
-    "title": "Balde agent Mendes on Barcelona exit as Milan, Juventus and Roma circle",
-    "normalized_title": "balde agent mendes on barcelona exit as milan juventus and roma circle",
-    "source": "Football Italia",
-    "published": "2026-12-15T19:30:00+00:00",
-    "sent_at": "2026-12-15T19:36:04.909629+00:00"
-  },
   "https://www.caughtoffside.com/2026/12/15/liverpool-target-23-year-old-la-liga-star-after-renewed-talks-with-influential-agent": {
     "title": "Liverpool target 23-year-old La Liga star after renewed talks with influential agent",
     "normalized_title": "liverpool target 23-year-old la liga star after renewed talks with influential agent",
@@ -13547,18 +13540,60 @@
         "last_reason": "Routine interview covering personal background and general topics without major club or transfer news."
       },
       "url:https://www.caughtoffside.com/2026/12/22/arsenal-join-aston-villa-and-newcastle-in-race-for-23-g-a-argentine-sensation": {
-        "count": 1,
+        "count": 2,
         "title": "Arsenal join Aston Villa and Newcastle in race for 23-G/A Argentine sensation",
         "link": "https://www.caughtoffside.com/2026/12/22/arsenal-join-aston-villa-and-newcastle-in-race-for-23-g-a-argentine-sensation",
-        "last_score": 48,
-        "last_reason": "Routine transfer speculation regarding general interest and monitoring of a player without a confirmed bid or decisive negotiation."
+        "last_score": 58,
+        "last_reason": "Routine transfer speculation and monitoring without a formal bid or advanced decisive negotiation."
       },
       "title:arsenal join aston villa and newcastle in race for 23-g/a argentine sensation": {
-        "count": 1,
+        "count": 2,
         "title": "Arsenal join Aston Villa and Newcastle in race for 23-G/A Argentine sensation",
         "link": "https://www.caughtoffside.com/2026/12/22/arsenal-join-aston-villa-and-newcastle-in-race-for-23-g-a-argentine-sensation",
-        "last_score": 48,
-        "last_reason": "Routine transfer speculation regarding general interest and monitoring of a player without a confirmed bid or decisive negotiation."
+        "last_score": 58,
+        "last_reason": "Routine transfer speculation and monitoring without a formal bid or advanced decisive negotiation."
+      },
+      "url:https://as.com/futbol/videos/sale-a-la-luz-como-vivio-marquez-los-pitos-en-el-camp-nou-f202612-v": {
+        "count": 1,
+        "title": "Sale a la luz como vivió Márquez los pitos en el Camp Nou",
+        "link": "https://as.com/futbol/videos/sale-a-la-luz-como-vivio-marquez-los-pitos-en-el-camp-nou-f202612-v",
+        "last_score": 30,
+        "last_reason": "Vague summary focusing on fan whistles and promotional content without significant club news value."
+      },
+      "title:sale a la luz como vivió márquez los pitos en el camp nou": {
+        "count": 1,
+        "title": "Sale a la luz como vivió Márquez los pitos en el Camp Nou",
+        "link": "https://as.com/futbol/videos/sale-a-la-luz-como-vivio-marquez-los-pitos-en-el-camp-nou-f202612-v",
+        "last_score": 30,
+        "last_reason": "Vague summary focusing on fan whistles and promotional content without significant club news value."
+      },
+      "url:https://bulinews.com/trezeguet-shares-thoughts-olise-bayern-future-amid-psg-and-real-madrid-interest": {
+        "count": 1,
+        "title": "Trezeguet shares thoughts on Olise's Bayern future amid PSG and Real Madrid interest",
+        "link": "https://bulinews.com/trezeguet-shares-thoughts-olise-bayern-future-amid-psg-and-real-madrid-interest",
+        "last_score": 33,
+        "last_reason": "Consists of generic opinion and commentary from a former player rather than hard news."
+      },
+      "title:trezeguet shares thoughts on olises bayern future amid psg and real madrid interest": {
+        "count": 1,
+        "title": "Trezeguet shares thoughts on Olise's Bayern future amid PSG and Real Madrid interest",
+        "link": "https://bulinews.com/trezeguet-shares-thoughts-olise-bayern-future-amid-psg-and-real-madrid-interest",
+        "last_score": 33,
+        "last_reason": "Consists of generic opinion and commentary from a former player rather than hard news."
+      },
+      "url:https://football-italia.net/marotta-inter-want-italian-core-supercoppa": {
+        "count": 1,
+        "title": "Marotta: ‘Inter want Italian core, wonderful Supercoppa Italiana with Lazio’",
+        "link": "https://football-italia.net/marotta-inter-want-italian-core-supercoppa",
+        "last_score": 63,
+        "last_reason": "Pre-match routine executive quotes and general club philosophy comments ahead of the Supercoppa."
+      },
+      "title:marotta inter want italian core wonderful supercoppa italiana with lazio": {
+        "count": 1,
+        "title": "Marotta: ‘Inter want Italian core, wonderful Supercoppa Italiana with Lazio’",
+        "link": "https://football-italia.net/marotta-inter-want-italian-core-supercoppa",
+        "last_score": 63,
+        "last_reason": "Pre-match routine executive quotes and general club philosophy comments ahead of the Supercoppa."
       }
     },
     "blacklist": {
@@ -18373,6 +18408,18 @@
         "link": "https://as.com/futbol/primera/vinicius-no-van-a-conseguir-hundirme-voy-a-seguir-jugando-y-bailando-f202612-n",
         "rejections": 2,
         "reason": "Routine interview covering personal background and general topics without major club or transfer news."
+      },
+      "url:https://www.caughtoffside.com/2026/12/22/arsenal-join-aston-villa-and-newcastle-in-race-for-23-g-a-argentine-sensation": {
+        "title": "Arsenal join Aston Villa and Newcastle in race for 23-G/A Argentine sensation",
+        "link": "https://www.caughtoffside.com/2026/12/22/arsenal-join-aston-villa-and-newcastle-in-race-for-23-g-a-argentine-sensation",
+        "rejections": 2,
+        "reason": "Routine transfer speculation and monitoring without a formal bid or advanced decisive negotiation."
+      },
+      "title:arsenal join aston villa and newcastle in race for 23-g/a argentine sensation": {
+        "title": "Arsenal join Aston Villa and Newcastle in race for 23-G/A Argentine sensation",
+        "link": "https://www.caughtoffside.com/2026/12/22/arsenal-join-aston-villa-and-newcastle-in-race-for-23-g-a-argentine-sensation",
+        "rejections": 2,
+        "reason": "Routine transfer speculation and monitoring without a formal bid or advanced decisive negotiation."
       }
     }
   },
