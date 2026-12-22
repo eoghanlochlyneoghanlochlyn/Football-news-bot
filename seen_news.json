@@ -1,11 +1,4 @@
 {
-  "https://bulinews.com/bayern-chief-salihamidzic-failed-move-for-fantastic-erling-haaland": {
-    "title": "Ex-Bayern chief Salihamidžić on failed move for \"fantastic\" Erling Haaland",
-    "normalized_title": "ex-bayern chief salihamidžić on failed move for fantastic erling haaland",
-    "source": "Bulinews",
-    "published": "2026-12-15T15:12:00+00:00",
-    "sent_at": "2026-12-15T15:16:49.639859+00:00"
-  },
   "https://www.football365.com/news/man-utd-transfer-news-will-lankshear-middlesbrough-january-striker-deal": {
     "title": "Man Utd target stunning £70m deal for on-fire striker with 18 goals this season",
     "normalized_title": "man utd target stunning £70m deal for on-fire striker with 18 goals this season",
@@ -13202,6 +13195,48 @@
         "link": "https://www.football365.com/news/man-utd-bruno-fernandes-patrice-evra-ferdinand-january-transfer",
         "last_score": 28,
         "last_reason": "Generic opinion piece and punditry commentary without news value."
+      },
+      "url:https://thehardtackle.com/transfer-news/2026/12/22/arsenal-aston-villa-newcastle-united-in-transfer-tussle-to-sign-gianluca-prestianni": {
+        "count": 1,
+        "title": "Arsenal, Aston Villa, Newcastle United in transfer tussle to sign Gianluca Prestianni",
+        "link": "https://thehardtackle.com/transfer-news/2026/12/22/arsenal-aston-villa-newcastle-united-in-transfer-tussle-to-sign-gianluca-prestianni",
+        "last_score": 58,
+        "last_reason": "Routine transfer speculation regarding general interest from multiple clubs without any confirmed bids or advanced negotiations."
+      },
+      "title:arsenal aston villa newcastle united in transfer tussle to sign gianluca prestianni": {
+        "count": 1,
+        "title": "Arsenal, Aston Villa, Newcastle United in transfer tussle to sign Gianluca Prestianni",
+        "link": "https://thehardtackle.com/transfer-news/2026/12/22/arsenal-aston-villa-newcastle-united-in-transfer-tussle-to-sign-gianluca-prestianni",
+        "last_score": 58,
+        "last_reason": "Routine transfer speculation regarding general interest from multiple clubs without any confirmed bids or advanced negotiations."
+      },
+      "url:https://www.football365.com/news/liverpool-top-scorers-games-premier-league-big-six-salah-firmino": {
+        "count": 1,
+        "title": "Liverpool top scorers against Big Six: Gakpo goes fourth all time",
+        "link": "https://www.football365.com/news/liverpool-top-scorers-games-premier-league-big-six-salah-firmino",
+        "last_score": 53,
+        "last_reason": "Statistical milestone regarding a player's scoring record against top teams, lacking major transformative news value."
+      },
+      "title:liverpool top scorers against big six gakpo goes fourth all time": {
+        "count": 1,
+        "title": "Liverpool top scorers against Big Six: Gakpo goes fourth all time",
+        "link": "https://www.football365.com/news/liverpool-top-scorers-games-premier-league-big-six-salah-firmino",
+        "last_score": 53,
+        "last_reason": "Statistical milestone regarding a player's scoring record against top teams, lacking major transformative news value."
+      },
+      "url:https://frenchfootballweekly.com/2026/12/22/balerdi-on-the-ground-and-clinical-finish-kolo-muanis-great-goal-against-roma": {
+        "count": 1,
+        "title": "Balerdi on the ground and clinical finish… Kolo Muani’s great goal against Roma",
+        "link": "https://frenchfootballweekly.com/2026/12/22/balerdi-on-the-ground-and-clinical-finish-kolo-muanis-great-goal-against-roma",
+        "last_score": 40,
+        "last_reason": "Descriptive match highlight and goal description rather than major strategic or official club news."
+      },
+      "title:balerdi on the ground and clinical finish… kolo muanis great goal against roma": {
+        "count": 1,
+        "title": "Balerdi on the ground and clinical finish… Kolo Muani’s great goal against Roma",
+        "link": "https://frenchfootballweekly.com/2026/12/22/balerdi-on-the-ground-and-clinical-finish-kolo-muanis-great-goal-against-roma",
+        "last_score": 40,
+        "last_reason": "Descriptive match highlight and goal description rather than major strategic or official club news."
       }
     },
     "blacklist": {
@@ -18016,5 +18051,19 @@
     "source": "Football Italia",
     "published": "2026-12-22T14:43:54+00:00",
     "sent_at": "2026-12-22T15:11:32.273677+00:00"
+  },
+  "https://football-italia.net/report-juventus-set-for-another-gk-overhaul": {
+    "title": "Report: Juventus set for another goalkeeping overhaul with Vicario and Palmisani",
+    "normalized_title": "report juventus set for another goalkeeping overhaul with vicario and palmisani",
+    "source": "Football Italia",
+    "published": "2026-12-22T15:14:40+00:00",
+    "sent_at": "2026-12-22T15:21:11.190611+00:00"
+  },
+  "https://www.football365.com/news/sky-sports-confirm-decision-man-utd-just-made-hijacking-richarlison-transfer": {
+    "title": "Sky Sports confirm decision Man Utd just made on hijacking Richarlison transfer",
+    "normalized_title": "sky sports confirm decision man utd just made on hijacking richarlison transfer",
+    "source": "Football365",
+    "published": "2026-12-22T15:19:02+00:00",
+    "sent_at": "2026-12-22T15:21:19.280357+00:00"
   }
 }
