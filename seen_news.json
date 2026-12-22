@@ -12448,46 +12448,74 @@
         "last_reason": "Routine quiz and trivia content, which is explicitly excluded from publication."
       },
       "url:https://thehardtackle.com/transfer-news/2026/12/22/besiktas-strongly-pursuing-federico-chiesa-move": {
-        "count": 1,
+        "count": 2,
         "title": "Besiktas strongly pursuing Federico Chiesa move",
         "link": "https://thehardtackle.com/transfer-news/2026/12/22/besiktas-strongly-pursuing-federico-chiesa-move",
-        "last_score": 50,
-        "last_reason": "Routine transfer speculation regarding vague interest in a player without confirmed bids or agreements."
+        "last_score": 35,
+        "last_reason": "Routine transfer speculation about interest in a player without confirmed bids or decisive negotiations."
       },
       "title:besiktas strongly pursuing federico chiesa move": {
-        "count": 1,
+        "count": 2,
         "title": "Besiktas strongly pursuing Federico Chiesa move",
         "link": "https://thehardtackle.com/transfer-news/2026/12/22/besiktas-strongly-pursuing-federico-chiesa-move",
-        "last_score": 50,
-        "last_reason": "Routine transfer speculation regarding vague interest in a player without confirmed bids or agreements."
+        "last_score": 35,
+        "last_reason": "Routine transfer speculation about interest in a player without confirmed bids or decisive negotiations."
       },
       "url:https://as.com/futbol/primera/superman-diomande-f202612-n": {
-        "count": 1,
+        "count": 2,
         "title": "Supermán Diomande",
         "link": "https://as.com/futbol/primera/superman-diomande-f202612-n",
-        "last_score": 45,
-        "last_reason": "Match analysis and player performance commentary, which is explicitly excluded."
+        "last_score": 30,
+        "last_reason": "Match performance praise and tactical commentary rather than breaking or definitive news."
       },
       "title:supermán diomande": {
-        "count": 1,
+        "count": 2,
         "title": "Supermán Diomande",
         "link": "https://as.com/futbol/primera/superman-diomande-f202612-n",
-        "last_score": 45,
-        "last_reason": "Match analysis and player performance commentary, which is explicitly excluded."
+        "last_score": 30,
+        "last_reason": "Match performance praise and tactical commentary rather than breaking or definitive news."
       },
       "url:https://www.footballfancast.com/worse-than-dalot-man-utd-mount-flop-has-burnt-them": {
-        "count": 1,
+        "count": 2,
         "title": "Worse than Dalot: Man Utd flop has burnt them of £91m",
         "link": "https://www.footballfancast.com/worse-than-dalot-man-utd-mount-flop-has-burnt-them",
-        "last_score": 38,
-        "last_reason": "Generic opinion and retrospective financial criticism regarding past transfers, lacking concrete news value."
+        "last_score": 28,
+        "last_reason": "Opinion piece criticizing past club transfers with no new official development."
       },
       "title:worse than dalot man utd flop has burnt them of £91m": {
-        "count": 1,
+        "count": 2,
         "title": "Worse than Dalot: Man Utd flop has burnt them of £91m",
         "link": "https://www.footballfancast.com/worse-than-dalot-man-utd-mount-flop-has-burnt-them",
+        "last_score": 28,
+        "last_reason": "Opinion piece criticizing past club transfers with no new official development."
+      },
+      "url:https://thehardtackle.com/transfer-news/2026/12/22/juventus-in-talks-with-newcastle-united-over-fresh-nick-woltemade-deal-player-stance-revealed": {
+        "count": 1,
+        "title": "Juventus in talks with Newcastle United over fresh Nick Woltemade deal, player stance revealed",
+        "link": "https://thehardtackle.com/transfer-news/2026/12/22/juventus-in-talks-with-newcastle-united-over-fresh-nick-woltemade-deal-player-stance-revealed",
+        "last_score": 48,
+        "last_reason": "General transfer talks report lacking concrete agreement or official confirmation."
+      },
+      "title:juventus in talks with newcastle united over fresh nick woltemade deal player stance revealed": {
+        "count": 1,
+        "title": "Juventus in talks with Newcastle United over fresh Nick Woltemade deal, player stance revealed",
+        "link": "https://thehardtackle.com/transfer-news/2026/12/22/juventus-in-talks-with-newcastle-united-over-fresh-nick-woltemade-deal-player-stance-revealed",
+        "last_score": 48,
+        "last_reason": "General transfer talks report lacking concrete agreement or official confirmation."
+      },
+      "url:https://www.footballfancast.com/arsenal-hold-talks-to-sign-tresoldi-help-tzolis-explode": {
+        "count": 1,
+        "title": "Arsenal hold talks to sign £33.5m striker who can help Tzolis explode",
+        "link": "https://www.footballfancast.com/arsenal-hold-talks-to-sign-tresoldi-help-tzolis-explode",
         "last_score": 38,
-        "last_reason": "Generic opinion and retrospective financial criticism regarding past transfers, lacking concrete news value."
+        "last_reason": "Speculative transfer report about holding talks without an official bid or agreement."
+      },
+      "title:arsenal hold talks to sign £335m striker who can help tzolis explode": {
+        "count": 1,
+        "title": "Arsenal hold talks to sign £33.5m striker who can help Tzolis explode",
+        "link": "https://www.footballfancast.com/arsenal-hold-talks-to-sign-tresoldi-help-tzolis-explode",
+        "last_score": 38,
+        "last_reason": "Speculative transfer report about holding talks without an official bid or agreement."
       }
     },
     "blacklist": {
@@ -15274,6 +15302,42 @@
         "link": "https://www.fourfourtwo.com/quiz/quickfire-quiz-272",
         "rejections": 2,
         "reason": "Routine quiz and trivia content, which is explicitly excluded from publication."
+      },
+      "url:https://thehardtackle.com/transfer-news/2026/12/22/besiktas-strongly-pursuing-federico-chiesa-move": {
+        "title": "Besiktas strongly pursuing Federico Chiesa move",
+        "link": "https://thehardtackle.com/transfer-news/2026/12/22/besiktas-strongly-pursuing-federico-chiesa-move",
+        "rejections": 2,
+        "reason": "Routine transfer speculation about interest in a player without confirmed bids or decisive negotiations."
+      },
+      "title:besiktas strongly pursuing federico chiesa move": {
+        "title": "Besiktas strongly pursuing Federico Chiesa move",
+        "link": "https://thehardtackle.com/transfer-news/2026/12/22/besiktas-strongly-pursuing-federico-chiesa-move",
+        "rejections": 2,
+        "reason": "Routine transfer speculation about interest in a player without confirmed bids or decisive negotiations."
+      },
+      "url:https://as.com/futbol/primera/superman-diomande-f202612-n": {
+        "title": "Supermán Diomande",
+        "link": "https://as.com/futbol/primera/superman-diomande-f202612-n",
+        "rejections": 2,
+        "reason": "Match performance praise and tactical commentary rather than breaking or definitive news."
+      },
+      "title:supermán diomande": {
+        "title": "Supermán Diomande",
+        "link": "https://as.com/futbol/primera/superman-diomande-f202612-n",
+        "rejections": 2,
+        "reason": "Match performance praise and tactical commentary rather than breaking or definitive news."
+      },
+      "url:https://www.footballfancast.com/worse-than-dalot-man-utd-mount-flop-has-burnt-them": {
+        "title": "Worse than Dalot: Man Utd flop has burnt them of £91m",
+        "link": "https://www.footballfancast.com/worse-than-dalot-man-utd-mount-flop-has-burnt-them",
+        "rejections": 2,
+        "reason": "Opinion piece criticizing past club transfers with no new official development."
+      },
+      "title:worse than dalot man utd flop has burnt them of £91m": {
+        "title": "Worse than Dalot: Man Utd flop has burnt them of £91m",
+        "link": "https://www.footballfancast.com/worse-than-dalot-man-utd-mount-flop-has-burnt-them",
+        "rejections": 2,
+        "reason": "Opinion piece criticizing past club transfers with no new official development."
       }
     }
   },
