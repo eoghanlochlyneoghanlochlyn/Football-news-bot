@@ -12882,18 +12882,46 @@
         "last_reason": "Generic press-conference quotes and opinion from a manager about national team ambitions."
       },
       "url:https://www.football365.com/news/arsenal-romano-reveals-leading-transfer-target-will-leave-pl-rivals": {
-        "count": 1,
+        "count": 2,
         "title": "Arsenal: Romano reveals top priority Gunners transfer target will leave PL rivals – ‘I expect him to go’",
         "link": "https://www.football365.com/news/arsenal-romano-reveals-leading-transfer-target-will-leave-pl-rivals",
-        "last_score": 53,
-        "last_reason": "Speculative transfer update regarding a potential future move without a formal offer or agreement."
+        "last_score": 58,
+        "last_reason": "Vague transfer speculation and speculation about future movement without a confirmed bid or agreement."
       },
       "title:arsenal romano reveals top priority gunners transfer target will leave pl rivals – i expect him to go": {
-        "count": 1,
+        "count": 2,
         "title": "Arsenal: Romano reveals top priority Gunners transfer target will leave PL rivals – ‘I expect him to go’",
         "link": "https://www.football365.com/news/arsenal-romano-reveals-leading-transfer-target-will-leave-pl-rivals",
-        "last_score": 53,
-        "last_reason": "Speculative transfer update regarding a potential future move without a formal offer or agreement."
+        "last_score": 58,
+        "last_reason": "Vague transfer speculation and speculation about future movement without a confirmed bid or agreement."
+      },
+      "url:https://football-italia.net/how-much-supercoppa-italiana-victory-is-worth": {
+        "count": 1,
+        "title": "How much victory in the Supercoppa Italiana is worth for Inter and Lazio",
+        "link": "https://football-italia.net/how-much-supercoppa-italiana-victory-is-worth",
+        "last_score": 68,
+        "last_reason": "Details about the prize money for a domestic super cup match are routine competition financial facts rather than major structural news."
+      },
+      "title:how much victory in the supercoppa italiana is worth for inter and lazio": {
+        "count": 1,
+        "title": "How much victory in the Supercoppa Italiana is worth for Inter and Lazio",
+        "link": "https://football-italia.net/how-much-supercoppa-italiana-victory-is-worth",
+        "last_score": 68,
+        "last_reason": "Details about the prize money for a domestic super cup match are routine competition financial facts rather than major structural news."
+      },
+      "url:https://as.com/actualidad/sorteos/titulos-para-real-madrid-y-atletico-lo-que-pasa-cuando-el-gordo-de-la-loteria-de-navidad-acaba-en-6-f202612-n": {
+        "count": 1,
+        "title": "Títulos para Real Madrid y Atlético: lo que pasa cuando El Gordo de la Lotería de Navidad acaba en 6",
+        "link": "https://as.com/actualidad/sorteos/titulos-para-real-madrid-y-atletico-lo-que-pasa-cuando-el-gordo-de-la-loteria-de-navidad-acaba-en-6-f202612-n",
+        "last_score": 28,
+        "last_reason": "Lighthearted trivia connecting a national lottery number to past football titles, lacking actual news value."
+      },
+      "title:títulos para real madrid y atlético lo que pasa cuando el gordo de la lotería de navidad acaba en 6": {
+        "count": 1,
+        "title": "Títulos para Real Madrid y Atlético: lo que pasa cuando El Gordo de la Lotería de Navidad acaba en 6",
+        "link": "https://as.com/actualidad/sorteos/titulos-para-real-madrid-y-atletico-lo-que-pasa-cuando-el-gordo-de-la-loteria-de-navidad-acaba-en-6-f202612-n",
+        "last_score": 28,
+        "last_reason": "Lighthearted trivia connecting a national lottery number to past football titles, lacking actual news value."
       }
     },
     "blacklist": {
@@ -16556,6 +16584,18 @@
         "link": "https://bulinews.com/they-are-our-reach-klopp-confident-germany-can-close-gap-spain-france-and-england",
         "rejections": 2,
         "reason": "Generic press-conference quotes and opinion from a manager about national team ambitions."
+      },
+      "url:https://www.football365.com/news/arsenal-romano-reveals-leading-transfer-target-will-leave-pl-rivals": {
+        "title": "Arsenal: Romano reveals top priority Gunners transfer target will leave PL rivals – ‘I expect him to go’",
+        "link": "https://www.football365.com/news/arsenal-romano-reveals-leading-transfer-target-will-leave-pl-rivals",
+        "rejections": 2,
+        "reason": "Vague transfer speculation and speculation about future movement without a confirmed bid or agreement."
+      },
+      "title:arsenal romano reveals top priority gunners transfer target will leave pl rivals – i expect him to go": {
+        "title": "Arsenal: Romano reveals top priority Gunners transfer target will leave PL rivals – ‘I expect him to go’",
+        "link": "https://www.football365.com/news/arsenal-romano-reveals-leading-transfer-target-will-leave-pl-rivals",
+        "rejections": 2,
+        "reason": "Vague transfer speculation and speculation about future movement without a confirmed bid or agreement."
       }
     }
   },
