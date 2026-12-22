@@ -13624,18 +13624,18 @@
         "last_reason": "Live match updates and in-game scoring details are excluded per guidelines against live coverage and match-related live developments."
       },
       "url:https://bulinews.com/dortmund-prepare-for-potential-ryerson-departure-amid-contract-stand-off": {
-        "count": 1,
+        "count": 2,
         "title": "Dortmund prepare for potential Ryerson departure amid contract uncertainty",
         "link": "https://bulinews.com/dortmund-prepare-for-potential-ryerson-departure-amid-contract-stand-off",
-        "last_score": 48,
-        "last_reason": "Speculative report about a potential summer transfer and contract uncertainty without a confirmed bid or decisive negotiation."
+        "last_score": 58,
+        "last_reason": "Speculative report about a potential summer transfer and contract uncertainty without concrete bids or finalized agreements."
       },
       "title:dortmund prepare for potential ryerson departure amid contract uncertainty": {
-        "count": 1,
+        "count": 2,
         "title": "Dortmund prepare for potential Ryerson departure amid contract uncertainty",
         "link": "https://bulinews.com/dortmund-prepare-for-potential-ryerson-departure-amid-contract-stand-off",
-        "last_score": 48,
-        "last_reason": "Speculative report about a potential summer transfer and contract uncertainty without a confirmed bid or decisive negotiation."
+        "last_score": 58,
+        "last_reason": "Speculative report about a potential summer transfer and contract uncertainty without concrete bids or finalized agreements."
       }
     },
     "blacklist": {
@@ -18642,6 +18642,18 @@
         "link": "https://football-italia.net/watch-isaksen-gives-lazio-supercoppa-lead",
         "rejections": 2,
         "reason": "Live match updates and in-game scoring details are excluded per guidelines against live coverage and match-related live developments."
+      },
+      "url:https://bulinews.com/dortmund-prepare-for-potential-ryerson-departure-amid-contract-stand-off": {
+        "title": "Dortmund prepare for potential Ryerson departure amid contract uncertainty",
+        "link": "https://bulinews.com/dortmund-prepare-for-potential-ryerson-departure-amid-contract-stand-off",
+        "rejections": 2,
+        "reason": "Speculative report about a potential summer transfer and contract uncertainty without concrete bids or finalized agreements."
+      },
+      "title:dortmund prepare for potential ryerson departure amid contract uncertainty": {
+        "title": "Dortmund prepare for potential Ryerson departure amid contract uncertainty",
+        "link": "https://bulinews.com/dortmund-prepare-for-potential-ryerson-departure-amid-contract-stand-off",
+        "rejections": 2,
+        "reason": "Speculative report about a potential summer transfer and contract uncertainty without concrete bids or finalized agreements."
       }
     }
   },
