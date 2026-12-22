@@ -1,11 +1,4 @@
 {
-  "https://football-italia.net/investigation-open-bugging-malago-office": {
-    "title": "Investigation opened into alleged bugging of Malagò’s office",
-    "normalized_title": "investigation opened into alleged bugging of malagòs office",
-    "source": "Football Italia",
-    "published": "2026-12-15T15:52:00+00:00",
-    "sent_at": "2026-12-15T15:57:17.253677+00:00"
-  },
   "https://www.fourfourtwo.com/products-kit/not-ordered-your-football-themed-christmas-gifts-yet-fourfourtwo-have-some-recommendations-for-what-to-buy-family-and-friends-this-year": {
     "title": "Not ordered your football-themed Christmas gifts yet? FourFourTwo have some recommendations for what to buy family and friends this year",
     "normalized_title": "not ordered your football-themed christmas gifts yet fourfourtwo have some recommendations for what to buy family and friends this year",
@@ -13253,32 +13246,46 @@
         "last_reason": "Routine pre-match manager press conference quotes praising a player."
       },
       "url:https://football-italia.net/liverpool-close-door-on-leoni-serie-a-return": {
-        "count": 1,
+        "count": 2,
         "title": "Liverpool close door on immediate Serie A return for Italy talent Leoni",
         "link": "https://football-italia.net/liverpool-close-door-on-leoni-serie-a-return",
         "last_score": 68,
-        "last_reason": "Speculation regarding a potential future loan move that is being dismissed by the club, lacking concrete official action."
+        "last_reason": "Speculation regarding a potential loan move being blocked, lacking a concrete finalized transfer agreement."
       },
       "title:liverpool close door on immediate serie a return for italy talent leoni": {
-        "count": 1,
+        "count": 2,
         "title": "Liverpool close door on immediate Serie A return for Italy talent Leoni",
         "link": "https://football-italia.net/liverpool-close-door-on-leoni-serie-a-return",
         "last_score": 68,
-        "last_reason": "Speculation regarding a potential future loan move that is being dismissed by the club, lacking concrete official action."
+        "last_reason": "Speculation regarding a potential loan move being blocked, lacking a concrete finalized transfer agreement."
       },
       "url:https://football-italia.net/klinsmann-has-bold-prediction-inter-esposito": {
-        "count": 1,
+        "count": 2,
         "title": "Klinsmann has bold prediction for Inter and Esposito ahead of Supercoppa Italiana",
         "link": "https://football-italia.net/klinsmann-has-bold-prediction-inter-esposito",
-        "last_score": 38,
-        "last_reason": "The item consists of routine pre-match predictions and opinions from a former player rather than a definitive club decision or hard news."
+        "last_score": 48,
+        "last_reason": "Generic pre-match punditry, opinions, and predictions for an upcoming cup fixture."
       },
       "title:klinsmann has bold prediction for inter and esposito ahead of supercoppa italiana": {
-        "count": 1,
+        "count": 2,
         "title": "Klinsmann has bold prediction for Inter and Esposito ahead of Supercoppa Italiana",
         "link": "https://football-italia.net/klinsmann-has-bold-prediction-inter-esposito",
-        "last_score": 38,
-        "last_reason": "The item consists of routine pre-match predictions and opinions from a former player rather than a definitive club decision or hard news."
+        "last_score": 48,
+        "last_reason": "Generic pre-match punditry, opinions, and predictions for an upcoming cup fixture."
+      },
+      "url:https://www.football365.com/news/man-utd-ryan-giggs-surprised-shea-lacey-call-bryan-mbuemo-matheus-cunha": {
+        "count": 1,
+        "title": "Man Utd: Ryan Giggs ‘surprised’ by Shea Lacey call in Mbeumo, Cunha comparison",
+        "link": "https://www.football365.com/news/man-utd-ryan-giggs-surprised-shea-lacey-call-bryan-mbuemo-matheus-cunha",
+        "last_score": 53,
+        "last_reason": "Pundit opinion and commentary on a manager's decision regarding a young player."
+      },
+      "title:man utd ryan giggs surprised by shea lacey call in mbeumo cunha comparison": {
+        "count": 1,
+        "title": "Man Utd: Ryan Giggs ‘surprised’ by Shea Lacey call in Mbeumo, Cunha comparison",
+        "link": "https://www.football365.com/news/man-utd-ryan-giggs-surprised-shea-lacey-call-bryan-mbuemo-matheus-cunha",
+        "last_score": 53,
+        "last_reason": "Pundit opinion and commentary on a manager's decision regarding a young player."
       }
     },
     "blacklist": {
@@ -17541,6 +17548,30 @@
         "link": "https://www.101greatgoals.com/football/ange-postecoglou-hails-extraordinary-cristiano-ronaldo-ahead-of-super-cup-final",
         "rejections": 2,
         "reason": "Routine pre-match manager press conference quotes praising a player."
+      },
+      "url:https://football-italia.net/liverpool-close-door-on-leoni-serie-a-return": {
+        "title": "Liverpool close door on immediate Serie A return for Italy talent Leoni",
+        "link": "https://football-italia.net/liverpool-close-door-on-leoni-serie-a-return",
+        "rejections": 2,
+        "reason": "Speculation regarding a potential loan move being blocked, lacking a concrete finalized transfer agreement."
+      },
+      "title:liverpool close door on immediate serie a return for italy talent leoni": {
+        "title": "Liverpool close door on immediate Serie A return for Italy talent Leoni",
+        "link": "https://football-italia.net/liverpool-close-door-on-leoni-serie-a-return",
+        "rejections": 2,
+        "reason": "Speculation regarding a potential loan move being blocked, lacking a concrete finalized transfer agreement."
+      },
+      "url:https://football-italia.net/klinsmann-has-bold-prediction-inter-esposito": {
+        "title": "Klinsmann has bold prediction for Inter and Esposito ahead of Supercoppa Italiana",
+        "link": "https://football-italia.net/klinsmann-has-bold-prediction-inter-esposito",
+        "rejections": 2,
+        "reason": "Generic pre-match punditry, opinions, and predictions for an upcoming cup fixture."
+      },
+      "title:klinsmann has bold prediction for inter and esposito ahead of supercoppa italiana": {
+        "title": "Klinsmann has bold prediction for Inter and Esposito ahead of Supercoppa Italiana",
+        "link": "https://football-italia.net/klinsmann-has-bold-prediction-inter-esposito",
+        "rejections": 2,
+        "reason": "Generic pre-match punditry, opinions, and predictions for an upcoming cup fixture."
       }
     }
   },
@@ -18222,5 +18253,19 @@
     "source": "Football Italia",
     "published": "2026-12-22T15:28:45+00:00",
     "sent_at": "2026-12-22T15:31:26.156835+00:00"
+  },
+  "https://www.caughtoffside.com/2026/12/22/liverpool-accelerate-plans-to-sign-player-they-really-like-as-iraola-identifies-59m-target": {
+    "title": "Liverpool accelerate plans to sign player “they really like” as Iraola identifies £59m target",
+    "normalized_title": "liverpool accelerate plans to sign player they really like as iraola identifies £59m target",
+    "source": "CaughtOffside",
+    "published": "2026-12-22T15:30:00+00:00",
+    "sent_at": "2026-12-22T16:01:45.791248+00:00"
+  },
+  "https://www.101greatgoals.com/football/internationals/breaking-six-members-of-maradonas-medical-team-face-prison-after-being-found-guilty-of-malpractice": {
+    "title": "BREAKING: Six members of Maradona’s medical team face prison after being found guilty of malpractice",
+    "normalized_title": "breaking six members of maradonas medical team face prison after being found guilty of malpractice",
+    "source": "101 Great Goals",
+    "published": "2026-12-22T15:59:19+00:00",
+    "sent_at": "2026-12-22T16:01:53.420427+00:00"
   }
 }
