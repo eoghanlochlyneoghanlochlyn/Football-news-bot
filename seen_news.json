@@ -12679,18 +12679,18 @@
         "last_reason": "Vague transfer speculation regarding an unnamed Barcelona player favoring a move, lacking concrete details or official confirmation."
       },
       "url:https://www.caughtoffside.com/2026/12/22/lifeline-from-la-liga-struggling-man-united-new-forward": {
-        "count": 1,
+        "count": 2,
         "title": "Lifeline from La Liga: Struggling Man United look for a new forward in January window",
         "link": "https://www.caughtoffside.com/2026/12/22/lifeline-from-la-liga-struggling-man-united-new-forward",
         "last_score": 63,
-        "last_reason": "Routine transfer speculation and recycled interest in a forward without any confirmed bid or advanced negotiation."
+        "last_reason": "The article discusses routine transfer speculation and interest regarding a potential January target, lacking a confirmed bid, agreement, or official transfer."
       },
       "title:lifeline from la liga struggling man united look for a new forward in january window": {
-        "count": 1,
+        "count": 2,
         "title": "Lifeline from La Liga: Struggling Man United look for a new forward in January window",
         "link": "https://www.caughtoffside.com/2026/12/22/lifeline-from-la-liga-struggling-man-united-new-forward",
         "last_score": 63,
-        "last_reason": "Routine transfer speculation and recycled interest in a forward without any confirmed bid or advanced negotiation."
+        "last_reason": "The article discusses routine transfer speculation and interest regarding a potential January target, lacking a confirmed bid, agreement, or official transfer."
       }
     },
     "blacklist": {
@@ -15873,6 +15873,18 @@
         "link": "https://www.football365.com/news/barcelona-alejandro-balde-picks-liverpool-over-man-utd-january-likely-agreed",
         "rejections": 2,
         "reason": "Vague transfer speculation regarding an unnamed Barcelona player favoring a move, lacking concrete details or official confirmation."
+      },
+      "url:https://www.caughtoffside.com/2026/12/22/lifeline-from-la-liga-struggling-man-united-new-forward": {
+        "title": "Lifeline from La Liga: Struggling Man United look for a new forward in January window",
+        "link": "https://www.caughtoffside.com/2026/12/22/lifeline-from-la-liga-struggling-man-united-new-forward",
+        "rejections": 2,
+        "reason": "The article discusses routine transfer speculation and interest regarding a potential January target, lacking a confirmed bid, agreement, or official transfer."
+      },
+      "title:lifeline from la liga struggling man united look for a new forward in january window": {
+        "title": "Lifeline from La Liga: Struggling Man United look for a new forward in January window",
+        "link": "https://www.caughtoffside.com/2026/12/22/lifeline-from-la-liga-struggling-man-united-new-forward",
+        "rejections": 2,
+        "reason": "The article discusses routine transfer speculation and interest regarding a potential January target, lacking a confirmed bid, agreement, or official transfer."
       }
     }
   },
