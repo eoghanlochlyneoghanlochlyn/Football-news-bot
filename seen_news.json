@@ -13113,18 +13113,32 @@
         "last_reason": "Consists of generic opinion and a player expressing gratitude to a former manager, containing no actionable news value."
       },
       "url:https://frenchfootballweekly.com/2026/12/22/paris-fc-is-heading-towards-abdoul-kone-for-this-winter": {
-        "count": 1,
+        "count": 2,
         "title": "Paris FC is heading towards Abdoul Koné for this winter",
         "link": "https://frenchfootballweekly.com/2026/12/22/paris-fc-is-heading-towards-abdoul-kone-for-this-winter",
-        "last_score": 50,
-        "last_reason": "The text describes vague transfer speculation regarding Abdoul Kone without any confirmed bids, signed contracts, or decisive negotiations."
+        "last_score": 35,
+        "last_reason": "The report only mentions vague interest in a winter move without a confirmed bid, agreement, or signed contract."
       },
       "title:paris fc is heading towards abdoul koné for this winter": {
-        "count": 1,
+        "count": 2,
         "title": "Paris FC is heading towards Abdoul Koné for this winter",
         "link": "https://frenchfootballweekly.com/2026/12/22/paris-fc-is-heading-towards-abdoul-kone-for-this-winter",
-        "last_score": 50,
-        "last_reason": "The text describes vague transfer speculation regarding Abdoul Kone without any confirmed bids, signed contracts, or decisive negotiations."
+        "last_score": 35,
+        "last_reason": "The report only mentions vague interest in a winter move without a confirmed bid, agreement, or signed contract."
+      },
+      "url:https://www.football365.com/news/man-utd-choose-three-top-priority-striker-targets-romano-reveals-two-say-yes-signing": {
+        "count": 1,
+        "title": "Man Utd choose THREE top priority striker targets as Romano reveals TWO will say yes to signing",
+        "link": "https://www.football365.com/news/man-utd-choose-three-top-priority-striker-targets-romano-reveals-two-say-yes-signing",
+        "last_score": 53,
+        "last_reason": "The report discusses general target identification and speculative interest rather than a confirmed transfer or decisive negotiation."
+      },
+      "title:man utd choose three top priority striker targets as romano reveals two will say yes to signing": {
+        "count": 1,
+        "title": "Man Utd choose THREE top priority striker targets as Romano reveals TWO will say yes to signing",
+        "link": "https://www.football365.com/news/man-utd-choose-three-top-priority-striker-targets-romano-reveals-two-say-yes-signing",
+        "last_score": 53,
+        "last_reason": "The report discusses general target identification and speculative interest rather than a confirmed transfer or decisive negotiation."
       }
     },
     "blacklist": {
@@ -17123,6 +17137,18 @@
         "link": "https://bulinews.com/bayern-defender-hails-tuchel-impact-his-career",
         "rejections": 2,
         "reason": "Consists of generic opinion and a player expressing gratitude to a former manager, containing no actionable news value."
+      },
+      "url:https://frenchfootballweekly.com/2026/12/22/paris-fc-is-heading-towards-abdoul-kone-for-this-winter": {
+        "title": "Paris FC is heading towards Abdoul Koné for this winter",
+        "link": "https://frenchfootballweekly.com/2026/12/22/paris-fc-is-heading-towards-abdoul-kone-for-this-winter",
+        "rejections": 2,
+        "reason": "The report only mentions vague interest in a winter move without a confirmed bid, agreement, or signed contract."
+      },
+      "title:paris fc is heading towards abdoul koné for this winter": {
+        "title": "Paris FC is heading towards Abdoul Koné for this winter",
+        "link": "https://frenchfootballweekly.com/2026/12/22/paris-fc-is-heading-towards-abdoul-kone-for-this-winter",
+        "rejections": 2,
+        "reason": "The report only mentions vague interest in a winter move without a confirmed bid, agreement, or signed contract."
       }
     }
   },
