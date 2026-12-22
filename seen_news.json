@@ -1,18 +1,4 @@
 {
-  "https://www.fourfourtwo.com/products-kit/not-ordered-your-football-themed-christmas-gifts-yet-fourfourtwo-have-some-recommendations-for-what-to-buy-family-and-friends-this-year": {
-    "title": "Not ordered your football-themed Christmas gifts yet? FourFourTwo have some recommendations for what to buy family and friends this year",
-    "normalized_title": "not ordered your football-themed christmas gifts yet fourfourtwo have some recommendations for what to buy family and friends this year",
-    "source": "FourFourTwo",
-    "published": "2026-12-15T15:49:11+00:00",
-    "sent_at": "2026-12-15T16:07:25.496211+00:00"
-  },
-  "https://www.fourfourtwo.com/transfer/manchester-united-announce-first-signing-of-the-mauricio-pochettino-era-report": {
-    "title": "Manchester United announce first signing of the Mauricio Pochettino era: report",
-    "normalized_title": "manchester united announce first signing of the mauricio pochettino era report",
-    "source": "FourFourTwo",
-    "published": "2026-12-15T15:51:17+00:00",
-    "sent_at": "2026-12-15T16:08:03.027592+00:00"
-  },
   "https://www.footballfancast.com/ineos-transfer-talks-to-sign-sega-mbodji-end-amad-man-utd-career": {
     "title": "INEOS open talks to sign a player who can end Amad's Man Utd career",
     "normalized_title": "ineos open talks to sign a player who can end amads man utd career",
@@ -13288,32 +13274,46 @@
         "last_reason": "Generic opinion and pundit commentary about a player."
       },
       "url:https://football-italia.net/report-juventus-set-for-another-gk-overhaul": {
-        "count": 1,
+        "count": 2,
         "title": "Report: Juventus set for another goalkeeping overhaul with Vicario and Palmisani",
         "link": "https://football-italia.net/report-juventus-set-for-another-gk-overhaul",
         "last_score": 63,
-        "last_reason": "Routine transfer speculation and summer planning reports without a confirmed agreement."
+        "last_reason": "The report discusses prospective summer transfer plans and options, lacking a confirmed deal or decisive negotiation."
       },
       "title:report juventus set for another goalkeeping overhaul with vicario and palmisani": {
-        "count": 1,
+        "count": 2,
         "title": "Report: Juventus set for another goalkeeping overhaul with Vicario and Palmisani",
         "link": "https://football-italia.net/report-juventus-set-for-another-gk-overhaul",
         "last_score": 63,
-        "last_reason": "Routine transfer speculation and summer planning reports without a confirmed agreement."
+        "last_reason": "The report discusses prospective summer transfer plans and options, lacking a confirmed deal or decisive negotiation."
       },
       "url:https://bulinews.com/bayern-youngster-set-leave-loan-january": {
-        "count": 1,
+        "count": 2,
         "title": "Bayern youngster set to leave on loan in January",
         "link": "https://bulinews.com/bayern-youngster-set-leave-loan-january",
         "last_score": 58,
-        "last_reason": "Routine loan speculation regarding a youth player without an official club announcement."
+        "last_reason": "Vague report regarding a young player being allowed to leave on loan without a confirmed agreement or destination."
       },
       "title:bayern youngster set to leave on loan in january": {
-        "count": 1,
+        "count": 2,
         "title": "Bayern youngster set to leave on loan in January",
         "link": "https://bulinews.com/bayern-youngster-set-leave-loan-january",
         "last_score": 58,
-        "last_reason": "Routine loan speculation regarding a youth player without an official club announcement."
+        "last_reason": "Vague report regarding a young player being allowed to leave on loan without a confirmed agreement or destination."
+      },
+      "url:https://www.caughtoffside.com/2026/12/22/arsenal-are-watching-him-romano-delivers-update-on-one-of-europes-most-exciting-young-forwards": {
+        "count": 1,
+        "title": "“Arsenal are watching him”: Romano delivers update on one of Europe’s most exciting young forwards",
+        "link": "https://www.caughtoffside.com/2026/12/22/arsenal-are-watching-him-romano-delivers-update-on-one-of-europes-most-exciting-young-forwards",
+        "last_score": 53,
+        "last_reason": "Consists of general monitoring and speculation about a potential summer transfer rather than an active official bid."
+      },
+      "title:arsenal are watching him romano delivers update on one of europes most exciting young forwards": {
+        "count": 1,
+        "title": "“Arsenal are watching him”: Romano delivers update on one of Europe’s most exciting young forwards",
+        "link": "https://www.caughtoffside.com/2026/12/22/arsenal-are-watching-him-romano-delivers-update-on-one-of-europes-most-exciting-young-forwards",
+        "last_score": 53,
+        "last_reason": "Consists of general monitoring and speculation about a potential summer transfer rather than an active official bid."
       }
     },
     "blacklist": {
@@ -17612,6 +17612,30 @@
         "link": "https://www.football365.com/news/man-utd-ryan-giggs-surprised-shea-lacey-call-bryan-mbuemo-matheus-cunha",
         "rejections": 2,
         "reason": "Generic opinion and pundit commentary about a player."
+      },
+      "url:https://football-italia.net/report-juventus-set-for-another-gk-overhaul": {
+        "title": "Report: Juventus set for another goalkeeping overhaul with Vicario and Palmisani",
+        "link": "https://football-italia.net/report-juventus-set-for-another-gk-overhaul",
+        "rejections": 2,
+        "reason": "The report discusses prospective summer transfer plans and options, lacking a confirmed deal or decisive negotiation."
+      },
+      "title:report juventus set for another goalkeeping overhaul with vicario and palmisani": {
+        "title": "Report: Juventus set for another goalkeeping overhaul with Vicario and Palmisani",
+        "link": "https://football-italia.net/report-juventus-set-for-another-gk-overhaul",
+        "rejections": 2,
+        "reason": "The report discusses prospective summer transfer plans and options, lacking a confirmed deal or decisive negotiation."
+      },
+      "url:https://bulinews.com/bayern-youngster-set-leave-loan-january": {
+        "title": "Bayern youngster set to leave on loan in January",
+        "link": "https://bulinews.com/bayern-youngster-set-leave-loan-january",
+        "rejections": 2,
+        "reason": "Vague report regarding a young player being allowed to leave on loan without a confirmed agreement or destination."
+      },
+      "title:bayern youngster set to leave on loan in january": {
+        "title": "Bayern youngster set to leave on loan in January",
+        "link": "https://bulinews.com/bayern-youngster-set-leave-loan-january",
+        "rejections": 2,
+        "reason": "Vague report regarding a young player being allowed to leave on loan without a confirmed agreement or destination."
       }
     }
   },
