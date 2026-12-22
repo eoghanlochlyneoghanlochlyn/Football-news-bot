@@ -1,18 +1,4 @@
 {
-  "https://www.101greatgoals.com/football/mls/lionel-messi-lands-historic-third-successive-mls-mvp-award-after-landslide-vote": {
-    "title": "Lionel Messi lands historic third successive MLS MVP award after landslide vote",
-    "normalized_title": "lionel messi lands historic third successive mls mvp award after landslide vote",
-    "source": "101 Great Goals",
-    "published": "2026-12-15T15:41:35+00:00",
-    "sent_at": "2026-12-15T15:48:09.925351+00:00"
-  },
-  "https://bulinews.com/koln-sweat-over-tottenham-talent-moore-after-injury-suffered-training": {
-    "title": "Köln sweat over Tottenham talent Moore after injury suffered in training",
-    "normalized_title": "köln sweat over tottenham talent moore after injury suffered in training",
-    "source": "Bulinews",
-    "published": "2026-12-15T15:42:00+00:00",
-    "sent_at": "2026-12-15T15:48:39.184942+00:00"
-  },
   "https://football-italia.net/investigation-open-bugging-malago-office": {
     "title": "Investigation opened into alleged bugging of Malagò’s office",
     "normalized_title": "investigation opened into alleged bugging of malagòs office",
@@ -13265,6 +13251,20 @@
         "link": "https://www.101greatgoals.com/football/ange-postecoglou-hails-extraordinary-cristiano-ronaldo-ahead-of-super-cup-final",
         "last_score": 53,
         "last_reason": "Routine pre-match manager press conference quotes praising a player."
+      },
+      "url:https://football-italia.net/liverpool-close-door-on-leoni-serie-a-return": {
+        "count": 1,
+        "title": "Liverpool close door on immediate Serie A return for Italy talent Leoni",
+        "link": "https://football-italia.net/liverpool-close-door-on-leoni-serie-a-return",
+        "last_score": 68,
+        "last_reason": "Speculation regarding a potential future loan move that is being dismissed by the club, lacking concrete official action."
+      },
+      "title:liverpool close door on immediate serie a return for italy talent leoni": {
+        "count": 1,
+        "title": "Liverpool close door on immediate Serie A return for Italy talent Leoni",
+        "link": "https://football-italia.net/liverpool-close-door-on-leoni-serie-a-return",
+        "last_score": 68,
+        "last_reason": "Speculation regarding a potential future loan move that is being dismissed by the club, lacking concrete official action."
       }
     },
     "blacklist": {
