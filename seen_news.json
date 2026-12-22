@@ -1,25 +1,4 @@
 {
-  "https://www.footballfancast.com/chelsea-planning-opening-bid-kike-salas-transfer-news-alonso": {
-    "title": "Chelsea planning opening bid to sign £42m star with Alonso personally keen",
-    "normalized_title": "chelsea planning opening bid to sign £42m star with alonso personally keen",
-    "source": "FootballFanCast",
-    "published": "2026-12-15T11:10:12+00:00",
-    "sent_at": "2026-12-15T11:11:25.628794+00:00"
-  },
-  "https://www.football365.com/news/chelsea-top-scorers-premier-league-big-six-games-hazard-alonso": {
-    "title": "Chelsea top scorers against the Big Six: Palmer catching up to clear leader",
-    "normalized_title": "chelsea top scorers against the big six palmer catching up to clear leader",
-    "source": "Football365",
-    "published": "2026-12-15T11:14:20+00:00",
-    "sent_at": "2026-12-15T11:15:45.253089+00:00"
-  },
-  "https://www.football365.com/news/manchester-city-top-scorers-games-premier-league-big-six-aguero-haaland": {
-    "title": "Which Manchester City players have scored the most goals against the Big Six?",
-    "normalized_title": "which manchester city players have scored the most goals against the big six",
-    "source": "Football365",
-    "published": "2026-12-15T11:15:25+00:00",
-    "sent_at": "2026-12-15T11:15:51.584382+00:00"
-  },
   "https://football-italia.net/serie-a-linked-hojbjerg-leave-marseille-1m": {
     "title": "Serie A clubs on alert as Hojbjerg release clause revealed",
     "normalized_title": "serie a clubs on alert as hojbjerg release clause revealed",
@@ -12840,18 +12819,46 @@
         "last_reason": "Recycled transfer speculation and uncertain squad futures rather than concrete bids or completed agreements."
       },
       "url:https://www.football365.com/news/paul-scholes-tells-man-utd-sign-38-year-old-striker-united-relegated-one-condition": {
-        "count": 1,
+        "count": 2,
         "title": "Paul Scholes tells Man Utd to sign 38-year-old striker as United tipped to get relegated on one condition",
         "link": "https://www.football365.com/news/paul-scholes-tells-man-utd-sign-38-year-old-striker-united-relegated-one-condition",
-        "last_score": 48,
-        "last_reason": "Pundit opinion and speculation regarding Paul Scholes' transfer suggestions and generic relegation banter."
+        "last_score": 38,
+        "last_reason": "Pundit opinion and speculation, including a former player's suggestion to sign a specific player and a relegation prediction."
       },
       "title:paul scholes tells man utd to sign 38-year-old striker as united tipped to get relegated on one condition": {
-        "count": 1,
+        "count": 2,
         "title": "Paul Scholes tells Man Utd to sign 38-year-old striker as United tipped to get relegated on one condition",
         "link": "https://www.football365.com/news/paul-scholes-tells-man-utd-sign-38-year-old-striker-united-relegated-one-condition",
-        "last_score": 48,
-        "last_reason": "Pundit opinion and speculation regarding Paul Scholes' transfer suggestions and generic relegation banter."
+        "last_score": 38,
+        "last_reason": "Pundit opinion and speculation, including a former player's suggestion to sign a specific player and a relegation prediction."
+      },
+      "url:https://www.101greatgoals.com/match-previews/al-ahli-v-al-nassr-preview-expected-line-ups-stream-where-to-watch-as-ronaldo-seeks-super-cup-revenge": {
+        "count": 1,
+        "title": "Al-Ahli v Al-Nassr: Preview, expected line-ups and where to watch as Ronaldo seeks Super Cup revenge",
+        "link": "https://www.101greatgoals.com/match-previews/al-ahli-v-al-nassr-preview-expected-line-ups-stream-where-to-watch-as-ronaldo-seeks-super-cup-revenge",
+        "last_score": 28,
+        "last_reason": "Routine match preview, expected line-ups, and broadcast details for a upcoming game."
+      },
+      "title:al-ahli v al-nassr preview expected line-ups and where to watch as ronaldo seeks super cup revenge": {
+        "count": 1,
+        "title": "Al-Ahli v Al-Nassr: Preview, expected line-ups and where to watch as Ronaldo seeks Super Cup revenge",
+        "link": "https://www.101greatgoals.com/match-previews/al-ahli-v-al-nassr-preview-expected-line-ups-stream-where-to-watch-as-ronaldo-seeks-super-cup-revenge",
+        "last_score": 28,
+        "last_reason": "Routine match preview, expected line-ups, and broadcast details for a upcoming game."
+      },
+      "url:https://www.footballfancast.com/artetas-a-big-fan-arsenal-hold-genuine-transfer-interest-christian-kofane": {
+        "count": 1,
+        "title": "Arteta's a big fan: Arsenal hold genuine interest in signing £87m Alvarez alternative",
+        "link": "https://www.footballfancast.com/artetas-a-big-fan-arsenal-hold-genuine-transfer-interest-christian-kofane",
+        "last_score": 53,
+        "last_reason": "Routine transfer interest and speculation regarding a potential future signing without a confirmed bid or negotiation."
+      },
+      "title:artetas a big fan arsenal hold genuine interest in signing £87m alvarez alternative": {
+        "count": 1,
+        "title": "Arteta's a big fan: Arsenal hold genuine interest in signing £87m Alvarez alternative",
+        "link": "https://www.footballfancast.com/artetas-a-big-fan-arsenal-hold-genuine-transfer-interest-christian-kofane",
+        "last_score": 53,
+        "last_reason": "Routine transfer interest and speculation regarding a potential future signing without a confirmed bid or negotiation."
       }
     },
     "blacklist": {
@@ -16418,6 +16425,18 @@
         "link": "https://www.fourfourtwo.com/products-kit/novelty-is-often-a-motivating-factor-when-it-comes-to-buying-the-shirt-of-another-team-with-whom-we-may-not-have-an-allegiance-loch-ness-fc-home-2020-21-the-shirts-a-bit-special-4",
         "rejections": 2,
         "reason": "Feature article on football shirt collecting and historical club jerseys, lacking any significant news value."
+      },
+      "url:https://www.football365.com/news/paul-scholes-tells-man-utd-sign-38-year-old-striker-united-relegated-one-condition": {
+        "title": "Paul Scholes tells Man Utd to sign 38-year-old striker as United tipped to get relegated on one condition",
+        "link": "https://www.football365.com/news/paul-scholes-tells-man-utd-sign-38-year-old-striker-united-relegated-one-condition",
+        "rejections": 2,
+        "reason": "Pundit opinion and speculation, including a former player's suggestion to sign a specific player and a relegation prediction."
+      },
+      "title:paul scholes tells man utd to sign 38-year-old striker as united tipped to get relegated on one condition": {
+        "title": "Paul Scholes tells Man Utd to sign 38-year-old striker as United tipped to get relegated on one condition",
+        "link": "https://www.football365.com/news/paul-scholes-tells-man-utd-sign-38-year-old-striker-united-relegated-one-condition",
+        "rejections": 2,
+        "reason": "Pundit opinion and speculation, including a former player's suggestion to sign a specific player and a relegation prediction."
       }
     }
   },
