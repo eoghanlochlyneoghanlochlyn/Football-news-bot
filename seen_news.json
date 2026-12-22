@@ -1,11 +1,4 @@
 {
-  "https://frenchfootballweekly.com/2026/12/15/om-the-inside-story-of-the-biggest-contract-in-the-clubs-history": {
-    "title": "OM, the inside story of the biggest contract in the club’s history",
-    "normalized_title": "om the inside story of the biggest contract in the clubs history",
-    "source": "French Football Weekly",
-    "published": "2026-12-15T20:20:23+00:00",
-    "sent_at": "2026-12-15T20:21:08.653821+00:00"
-  },
   "https://www.caughtoffside.com/2026/12/15/arsenal-step-up-transfer-planning-after-direct-discussions-with-euro-giants-for-67m-star": {
     "title": "Arsenal step up transfer planning after direct discussions with Euro giants for £67m star",
     "normalized_title": "arsenal step up transfer planning after direct discussions with euro giants for £67m star",
@@ -13631,18 +13624,18 @@
         "last_reason": "Pre-match comments and routine tournament format background from a league official ahead of the Supercoppa Italiana, lacking a major independent news event."
       },
       "url:https://frenchfootballweekly.com/2026/12/22/mercato-om-much-more-active-than-expected": {
-        "count": 1,
+        "count": 2,
         "title": "Mercato, OM much more active than expected?",
         "link": "https://frenchfootballweekly.com/2026/12/22/mercato-om-much-more-active-than-expected",
-        "last_score": 65,
-        "last_reason": "Speculative report regarding potential transfer activity rather than a confirmed deal or bid."
+        "last_score": 45,
+        "last_reason": "Vague speculation regarding potential transfer activity following financial adjustments."
       },
       "title:mercato om much more active than expected": {
-        "count": 1,
+        "count": 2,
         "title": "Mercato, OM much more active than expected?",
         "link": "https://frenchfootballweekly.com/2026/12/22/mercato-om-much-more-active-than-expected",
-        "last_score": 65,
-        "last_reason": "Speculative report regarding potential transfer activity rather than a confirmed deal or bid."
+        "last_score": 45,
+        "last_reason": "Vague speculation regarding potential transfer activity following financial adjustments."
       }
     },
     "blacklist": {
@@ -18553,6 +18546,18 @@
         "link": "https://football-italia.net/simonelli-even-more-exciting-supercoppa-italy",
         "rejections": 2,
         "reason": "Pre-match comments and routine tournament format background from a league official ahead of the Supercoppa Italiana, lacking a major independent news event."
+      },
+      "url:https://frenchfootballweekly.com/2026/12/22/mercato-om-much-more-active-than-expected": {
+        "title": "Mercato, OM much more active than expected?",
+        "link": "https://frenchfootballweekly.com/2026/12/22/mercato-om-much-more-active-than-expected",
+        "rejections": 2,
+        "reason": "Vague speculation regarding potential transfer activity following financial adjustments."
+      },
+      "title:mercato om much more active than expected": {
+        "title": "Mercato, OM much more active than expected?",
+        "link": "https://frenchfootballweekly.com/2026/12/22/mercato-om-much-more-active-than-expected",
+        "rejections": 2,
+        "reason": "Vague speculation regarding potential transfer activity following financial adjustments."
       }
     }
   },
@@ -19332,5 +19337,12 @@
     "source": "CBS Sports",
     "published": "2026-12-22T19:23:48+00:00",
     "sent_at": "2026-12-22T20:01:29.971243+00:00"
+  },
+  "https://www.bbc.co.uk/sport/football/articles/cm0qqzp8yjvdo": {
+    "title": "Ipswich close to appointing England assistant Barry",
+    "normalized_title": "ipswich close to appointing england assistant barry",
+    "source": "BBC Sport",
+    "published": "2026-12-22T20:19:51+00:00",
+    "sent_at": "2026-12-22T20:26:13.518228+00:00"
   }
 }
