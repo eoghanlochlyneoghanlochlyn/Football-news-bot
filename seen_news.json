@@ -12700,32 +12700,60 @@
         "last_reason": "The summary contains routine comments about an emotional return rather than a significant official club or managerial decision."
       },
       "url:https://www.football365.com/news/liverpool-clearly-pushing-59m-star-realistic-january-signing-chelsea-hijack-off": {
-        "count": 1,
+        "count": 2,
         "title": "Liverpool now ‘clearly pushing’ for £59m star as ‘more realistic’ January signing with Chelsea hijack off",
         "link": "https://www.football365.com/news/liverpool-clearly-pushing-59m-star-realistic-january-signing-chelsea-hijack-off",
-        "last_score": 63,
-        "last_reason": "The report is based on vague transfer speculation regarding interest and pushing for a player without a confirmed bid or signed contract."
+        "last_score": 53,
+        "last_reason": "Routine transfer speculation regarding Liverpool pushing for a player without a completed deal or formal bid."
       },
       "title:liverpool now clearly pushing for £59m star as more realistic january signing with chelsea hijack off": {
-        "count": 1,
+        "count": 2,
         "title": "Liverpool now ‘clearly pushing’ for £59m star as ‘more realistic’ January signing with Chelsea hijack off",
         "link": "https://www.football365.com/news/liverpool-clearly-pushing-59m-star-realistic-january-signing-chelsea-hijack-off",
-        "last_score": 63,
-        "last_reason": "The report is based on vague transfer speculation regarding interest and pushing for a player without a confirmed bid or signed contract."
+        "last_score": 53,
+        "last_reason": "Routine transfer speculation regarding Liverpool pushing for a player without a completed deal or formal bid."
       },
       "url:https://as.com/futbol/primera/roberto-alternativa-del-milan-a-endrick-f202612-n": {
-        "count": 1,
+        "count": 2,
         "title": "Roberto, alternativa del Milan a Endrick",
         "link": "https://as.com/futbol/primera/roberto-alternativa-del-milan-a-endrick-f202612-n",
-        "last_score": 53,
-        "last_reason": "The text describes routine transfer interest and speculation linking a player to multiple clubs without any official bid, agreement, or completed transfer."
+        "last_score": 48,
+        "last_reason": "Speculative transfer interest from AC Milan based on press reports without concrete bids or agreements."
       },
       "title:roberto alternativa del milan a endrick": {
-        "count": 1,
+        "count": 2,
         "title": "Roberto, alternativa del Milan a Endrick",
         "link": "https://as.com/futbol/primera/roberto-alternativa-del-milan-a-endrick-f202612-n",
-        "last_score": 53,
-        "last_reason": "The text describes routine transfer interest and speculation linking a player to multiple clubs without any official bid, agreement, or completed transfer."
+        "last_score": 48,
+        "last_reason": "Speculative transfer interest from AC Milan based on press reports without concrete bids or agreements."
+      },
+      "url:https://www.fourfourtwo.com/person/why-did-we-believe-we-could-beat-them-anyway-were-we-stupid-trevor-sinclair-explains-why-england-could-not-live-with-brazils-2002-world-cup-stars": {
+        "count": 1,
+        "title": "“Why did we believe we could beat them? Were we stupid?\" - Trevor Sinclair on Brazil's brilliant 2002 squad",
+        "link": "https://www.fourfourtwo.com/person/why-did-we-believe-we-could-beat-them-anyway-were-we-stupid-trevor-sinclair-explains-why-england-could-not-live-with-brazils-2002-world-cup-stars",
+        "last_score": 20,
+        "last_reason": "Generic retrospective opinion piece and player reminiscence about a past World Cup match."
+      },
+      "title:why did we believe we could beat them were we stupid - trevor sinclair on brazils brilliant 2002 squad": {
+        "count": 1,
+        "title": "“Why did we believe we could beat them? Were we stupid?\" - Trevor Sinclair on Brazil's brilliant 2002 squad",
+        "link": "https://www.fourfourtwo.com/person/why-did-we-believe-we-could-beat-them-anyway-were-we-stupid-trevor-sinclair-explains-why-england-could-not-live-with-brazils-2002-world-cup-stars",
+        "last_score": 20,
+        "last_reason": "Generic retrospective opinion piece and player reminiscence about a past World Cup match."
+      },
+      "url:https://www.caughtoffside.com/2026/12/22/full-back-past-pochettino-connection-target-for-man-united": {
+        "count": 1,
+        "title": "Full-back with past Pochettino connection emerges as top defensive target for Man United",
+        "link": "https://www.caughtoffside.com/2026/12/22/full-back-past-pochettino-connection-target-for-man-united",
+        "last_score": 48,
+        "last_reason": "Recycled transfer speculation linking a player to Manchester United with acknowledgement that the club will not sell in January."
+      },
+      "title:full-back with past pochettino connection emerges as top defensive target for man united": {
+        "count": 1,
+        "title": "Full-back with past Pochettino connection emerges as top defensive target for Man United",
+        "link": "https://www.caughtoffside.com/2026/12/22/full-back-past-pochettino-connection-target-for-man-united",
+        "last_score": 48,
+        "last_reason": "Recycled transfer speculation linking a player to Manchester United with acknowledgement that the club will not sell in January."
       }
     },
     "blacklist": {
@@ -15956,6 +15984,30 @@
         "link": "https://bulinews.com/klopp-excited-emotional-return-dortmund",
         "rejections": 2,
         "reason": "The summary contains routine comments about an emotional return rather than a significant official club or managerial decision."
+      },
+      "url:https://www.football365.com/news/liverpool-clearly-pushing-59m-star-realistic-january-signing-chelsea-hijack-off": {
+        "title": "Liverpool now ‘clearly pushing’ for £59m star as ‘more realistic’ January signing with Chelsea hijack off",
+        "link": "https://www.football365.com/news/liverpool-clearly-pushing-59m-star-realistic-january-signing-chelsea-hijack-off",
+        "rejections": 2,
+        "reason": "Routine transfer speculation regarding Liverpool pushing for a player without a completed deal or formal bid."
+      },
+      "title:liverpool now clearly pushing for £59m star as more realistic january signing with chelsea hijack off": {
+        "title": "Liverpool now ‘clearly pushing’ for £59m star as ‘more realistic’ January signing with Chelsea hijack off",
+        "link": "https://www.football365.com/news/liverpool-clearly-pushing-59m-star-realistic-january-signing-chelsea-hijack-off",
+        "rejections": 2,
+        "reason": "Routine transfer speculation regarding Liverpool pushing for a player without a completed deal or formal bid."
+      },
+      "url:https://as.com/futbol/primera/roberto-alternativa-del-milan-a-endrick-f202612-n": {
+        "title": "Roberto, alternativa del Milan a Endrick",
+        "link": "https://as.com/futbol/primera/roberto-alternativa-del-milan-a-endrick-f202612-n",
+        "rejections": 2,
+        "reason": "Speculative transfer interest from AC Milan based on press reports without concrete bids or agreements."
+      },
+      "title:roberto alternativa del milan a endrick": {
+        "title": "Roberto, alternativa del Milan a Endrick",
+        "link": "https://as.com/futbol/primera/roberto-alternativa-del-milan-a-endrick-f202612-n",
+        "rejections": 2,
+        "reason": "Speculative transfer interest from AC Milan based on press reports without concrete bids or agreements."
       }
     }
   },
