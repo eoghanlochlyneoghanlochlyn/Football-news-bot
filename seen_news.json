@@ -1,18 +1,4 @@
 {
-  "https://www.fourfourtwo.com/team/manchester-united-close-to-full-takeover-agreement-following-david-beckham-approval-report": {
-    "title": "Manchester United 'close to full takeover agreement', following David Beckham approval: report",
-    "normalized_title": "manchester united close to full takeover agreement following david beckham approval report",
-    "source": "FourFourTwo",
-    "published": "2026-12-15T12:22:06+00:00",
-    "sent_at": "2026-12-15T12:31:19.330794+00:00"
-  },
-  "https://football-italia.net/official-gasperini-2-game-ban-red-card-v-lazio": {
-    "title": "Roma coach Gasperini gets two-game ban after red card vs. Lazio",
-    "normalized_title": "roma coach gasperini gets two-game ban after red card vs lazio",
-    "source": "Football Italia",
-    "published": "2026-12-15T12:25:45+00:00",
-    "sent_at": "2026-12-15T12:31:29.699188+00:00"
-  },
   "https://football-italia.net/de-bruyne-held-talks-psv-coach-bosz-normal": {
     "title": "De Bruyne already held talks with PSV coach Bosz: ‘Perfectly normal’",
     "normalized_title": "de bruyne already held talks with psv coach bosz perfectly normal",
@@ -12880,6 +12866,20 @@
         "link": "https://frenchfootballweekly.com/2026/12/22/luis-enrique-adores-the-player-jerome-rothen-begs-psg-to-go-for-vinicius-jr",
         "last_score": 48,
         "last_reason": "Pundit opinion and commentary urging PSG to sign Vinicius Jr, which is generic opinion and speculation."
+      },
+      "url:https://www.transfermarkt.co.uk/most-valuable-premier-league-players-out-of-contract-in-2027-ayari-martinez-van-dijk-amp-co-/view/news/492534": {
+        "count": 1,
+        "title": "Most valuable Premier League players out of contract in 2027",
+        "link": "https://www.transfermarkt.co.uk/most-valuable-premier-league-players-out-of-contract-in-2027-ayari-martinez-van-dijk-amp-co-/view/news/492534",
+        "last_score": 20,
+        "last_reason": "Routine listicle about players out of contract in 2027, lacks a specific news event."
+      },
+      "title:most valuable premier league players out of contract in 2027": {
+        "count": 1,
+        "title": "Most valuable Premier League players out of contract in 2027",
+        "link": "https://www.transfermarkt.co.uk/most-valuable-premier-league-players-out-of-contract-in-2027-ayari-martinez-van-dijk-amp-co-/view/news/492534",
+        "last_score": 20,
+        "last_reason": "Routine listicle about players out of contract in 2027, lacks a specific news event."
       }
     },
     "blacklist": {
