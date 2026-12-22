@@ -13575,18 +13575,18 @@
         "last_reason": "The summary contains only generic opinion and commentary from David Trezeguet regarding Michael Olise's future, with no official transfer news."
       },
       "url:https://football-italia.net/marotta-inter-want-italian-core-supercoppa": {
-        "count": 1,
+        "count": 2,
         "title": "Marotta: ‘Inter want Italian core, wonderful Supercoppa Italiana with Lazio’",
         "link": "https://football-italia.net/marotta-inter-want-italian-core-supercoppa",
-        "last_score": 63,
-        "last_reason": "Pre-match routine executive quotes and general club philosophy comments ahead of the Supercoppa."
+        "last_score": 43,
+        "last_reason": "Pre-match comments and routine executive remarks about transfer philosophy do not constitute a major transfer or club decision."
       },
       "title:marotta inter want italian core wonderful supercoppa italiana with lazio": {
-        "count": 1,
+        "count": 2,
         "title": "Marotta: ‘Inter want Italian core, wonderful Supercoppa Italiana with Lazio’",
         "link": "https://football-italia.net/marotta-inter-want-italian-core-supercoppa",
-        "last_score": 63,
-        "last_reason": "Pre-match routine executive quotes and general club philosophy comments ahead of the Supercoppa."
+        "last_score": 43,
+        "last_reason": "Pre-match comments and routine executive remarks about transfer philosophy do not constitute a major transfer or club decision."
       },
       "url:https://www.football365.com/news/fabrizio-romano-reiterates-most-likely-chido-obi-transfer": {
         "count": 2,
@@ -13603,18 +13603,18 @@
         "last_reason": "Recycled transfer speculation and opinion regarding a Manchester United striker without a confirmed bid or agreement."
       },
       "url:https://www.bbc.co.uk/sport/football/articles/cmx2240r5p43o": {
-        "count": 1,
+        "count": 2,
         "title": "Man Utd consider move for England striker Toney",
         "link": "https://www.bbc.co.uk/sport/football/articles/cmx2240r5p43o",
-        "last_score": 68,
-        "last_reason": "Preliminary interest and consideration by Manchester United in a forward, but no confirmed bid or advanced negotiations."
+        "last_score": 53,
+        "last_reason": "Vague exploratory interest in a player without a confirmed bid, negotiation or signed contract falls under routine transfer speculation."
       },
       "title:man utd consider move for england striker toney": {
-        "count": 1,
+        "count": 2,
         "title": "Man Utd consider move for England striker Toney",
         "link": "https://www.bbc.co.uk/sport/football/articles/cmx2240r5p43o",
-        "last_score": 68,
-        "last_reason": "Preliminary interest and consideration by Manchester United in a forward, but no confirmed bid or advanced negotiations."
+        "last_score": 53,
+        "last_reason": "Vague exploratory interest in a player without a confirmed bid, negotiation or signed contract falls under routine transfer speculation."
       }
     },
     "blacklist": {
@@ -18477,6 +18477,30 @@
         "link": "https://www.football365.com/news/fabrizio-romano-reiterates-most-likely-chido-obi-transfer",
         "rejections": 2,
         "reason": "Recycled transfer speculation and opinion regarding a Manchester United striker without a confirmed bid or agreement."
+      },
+      "url:https://football-italia.net/marotta-inter-want-italian-core-supercoppa": {
+        "title": "Marotta: ‘Inter want Italian core, wonderful Supercoppa Italiana with Lazio’",
+        "link": "https://football-italia.net/marotta-inter-want-italian-core-supercoppa",
+        "rejections": 2,
+        "reason": "Pre-match comments and routine executive remarks about transfer philosophy do not constitute a major transfer or club decision."
+      },
+      "title:marotta inter want italian core wonderful supercoppa italiana with lazio": {
+        "title": "Marotta: ‘Inter want Italian core, wonderful Supercoppa Italiana with Lazio’",
+        "link": "https://football-italia.net/marotta-inter-want-italian-core-supercoppa",
+        "rejections": 2,
+        "reason": "Pre-match comments and routine executive remarks about transfer philosophy do not constitute a major transfer or club decision."
+      },
+      "url:https://www.bbc.co.uk/sport/football/articles/cmx2240r5p43o": {
+        "title": "Man Utd consider move for England striker Toney",
+        "link": "https://www.bbc.co.uk/sport/football/articles/cmx2240r5p43o",
+        "rejections": 2,
+        "reason": "Vague exploratory interest in a player without a confirmed bid, negotiation or signed contract falls under routine transfer speculation."
+      },
+      "title:man utd consider move for england striker toney": {
+        "title": "Man Utd consider move for England striker Toney",
+        "link": "https://www.bbc.co.uk/sport/football/articles/cmx2240r5p43o",
+        "rejections": 2,
+        "reason": "Vague exploratory interest in a player without a confirmed bid, negotiation or signed contract falls under routine transfer speculation."
       }
     }
   },
