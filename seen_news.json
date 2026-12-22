@@ -1,11 +1,4 @@
 {
-  "https://frenchfootballweekly.com/2026/12/15/psg-accounts-in-the-red-despite-everything": {
-    "title": "PSG, accounts in the red despite everything",
-    "normalized_title": "psg accounts in the red despite everything",
-    "source": "French Football Weekly",
-    "published": "2026-12-15T06:20:21+00:00",
-    "sent_at": "2026-12-15T06:21:27.378734+00:00"
-  },
   "https://www.caughtoffside.com/2026/12/15/arsenal-and-chelsea-eye-18-year-old-winger-this-season": {
     "title": "Arsenal and Chelsea eye 18-year-old winger with four goals & one assist this season",
     "normalized_title": "arsenal and chelsea eye 18-year-old winger with four goals & one assist this season",
@@ -12432,6 +12425,20 @@
         "link": "https://www.footballfancast.com/arsenal-hold-talks-to-sign-tresoldi-help-tzolis-explode",
         "last_score": 58,
         "last_reason": "Speculative transfer report mixed with opinion and historical commentary, lacking concrete official agreement."
+      },
+      "url:https://as.com/futbol/internacional/arthur-nunca-me-molesto-la-comparacion-con-xavi-e-iniesta-f202612-n": {
+        "count": 1,
+        "title": "Arthur: “Nunca me molestó la comparación con Xavi e Iniesta”",
+        "link": "https://as.com/futbol/internacional/arthur-nunca-me-molesto-la-comparacion-con-xavi-e-iniesta-f202612-n",
+        "last_score": 40,
+        "last_reason": "Generic retrospective player interview reflecting on past career, which falls under routine commentary/opinion."
+      },
+      "title:arthur nunca me molestó la comparación con xavi e iniesta": {
+        "count": 1,
+        "title": "Arthur: “Nunca me molestó la comparación con Xavi e Iniesta”",
+        "link": "https://as.com/futbol/internacional/arthur-nunca-me-molesto-la-comparacion-con-xavi-e-iniesta-f202612-n",
+        "last_score": 40,
+        "last_reason": "Generic retrospective player interview reflecting on past career, which falls under routine commentary/opinion."
       }
     },
     "blacklist": {
