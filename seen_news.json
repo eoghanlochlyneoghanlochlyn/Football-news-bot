@@ -12917,18 +12917,32 @@
         "last_reason": "Routine punditry comments and verbal back-and-forth without concrete club news."
       },
       "url:https://football-italia.net/roma-tottenham-man-utd-chelsea-top-target": {
-        "count": 1,
+        "count": 2,
         "title": "Roma eye Tottenham and Man Utd defenders as Chelsea attacker remains top target",
         "link": "https://football-italia.net/roma-tottenham-man-utd-chelsea-top-target",
-        "last_score": 68,
-        "last_reason": "Speculative transfer interest and ongoing discussions for the January window rather than a confirmed deal or decisive bid."
+        "last_score": 58,
+        "last_reason": "Routine transfer speculation and target tracking without a confirmed bid or decisive negotiation."
       },
       "title:roma eye tottenham and man utd defenders as chelsea attacker remains top target": {
-        "count": 1,
+        "count": 2,
         "title": "Roma eye Tottenham and Man Utd defenders as Chelsea attacker remains top target",
         "link": "https://football-italia.net/roma-tottenham-man-utd-chelsea-top-target",
-        "last_score": 68,
-        "last_reason": "Speculative transfer interest and ongoing discussions for the January window rather than a confirmed deal or decisive bid."
+        "last_score": 58,
+        "last_reason": "Routine transfer speculation and target tracking without a confirmed bid or decisive negotiation."
+      },
+      "url:https://www.football365.com/news/man-utd-get-serious-more-attainable-striker-ivan-toney-ollie-watkins-rejection": {
+        "count": 1,
+        "title": "Man Utd get ‘serious’ for ‘more attainable’ striker after Ollie Watkins rejection",
+        "link": "https://www.football365.com/news/man-utd-get-serious-more-attainable-striker-ivan-toney-ollie-watkins-rejection",
+        "last_score": 53,
+        "last_reason": "Vague transfer speculation regarding Manchester United's interest without official or concrete agreements."
+      },
+      "title:man utd get serious for more attainable striker after ollie watkins rejection": {
+        "count": 1,
+        "title": "Man Utd get ‘serious’ for ‘more attainable’ striker after Ollie Watkins rejection",
+        "link": "https://www.football365.com/news/man-utd-get-serious-more-attainable-striker-ivan-toney-ollie-watkins-rejection",
+        "last_score": 53,
+        "last_reason": "Vague transfer speculation regarding Manchester United's interest without official or concrete agreements."
       }
     },
     "blacklist": {
@@ -16699,6 +16713,18 @@
         "link": "https://www.101greatgoals.com/football/premier-league/former-england-boss-says-he-would-save-man-united-from-relegation-and-accuses-carragher-of-ignorance",
         "rejections": 2,
         "reason": "Routine punditry comments and verbal back-and-forth without concrete club news."
+      },
+      "url:https://football-italia.net/roma-tottenham-man-utd-chelsea-top-target": {
+        "title": "Roma eye Tottenham and Man Utd defenders as Chelsea attacker remains top target",
+        "link": "https://football-italia.net/roma-tottenham-man-utd-chelsea-top-target",
+        "rejections": 2,
+        "reason": "Routine transfer speculation and target tracking without a confirmed bid or decisive negotiation."
+      },
+      "title:roma eye tottenham and man utd defenders as chelsea attacker remains top target": {
+        "title": "Roma eye Tottenham and Man Utd defenders as Chelsea attacker remains top target",
+        "link": "https://football-italia.net/roma-tottenham-man-utd-chelsea-top-target",
+        "rejections": 2,
+        "reason": "Routine transfer speculation and target tracking without a confirmed bid or decisive negotiation."
       }
     }
   },
