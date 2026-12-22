@@ -1,39 +1,4 @@
 {
-  "https://thehardtackle.com/transfer-news/2026/12/15/arsenal-considering-january-move-for-ollie-watkins": {
-    "title": "Arsenal considering January move for Ollie Watkins",
-    "normalized_title": "arsenal considering january move for ollie watkins",
-    "source": "The Hard Tackle",
-    "published": "2026-12-15T10:15:30+00:00",
-    "sent_at": "2026-12-15T10:41:03.047209+00:00"
-  },
-  "https://www.football365.com/news/man-utd-shock-january-move-jarrel-quansah-liverpool": {
-    "title": "Man Utd make shock January move for Jarrel Quansah as they look to beat Liverpool deadline",
-    "normalized_title": "man utd make shock january move for jarrel quansah as they look to beat liverpool deadline",
-    "source": "Football365",
-    "published": "2026-12-15T10:36:32+00:00",
-    "sent_at": "2026-12-15T10:41:09.859052+00:00"
-  },
-  "https://www.football365.com/news/man-utd-transfer-news-joshua-zirkzee-ayden-heaven-double-exit-greenlit": {
-    "title": "Man Utd finally admit flop signing is ‘not cut out for it’ as double exit greenlit",
-    "normalized_title": "man utd finally admit flop signing is not cut out for it as double exit greenlit",
-    "source": "Football365",
-    "published": "2026-12-15T10:38:00+00:00",
-    "sent_at": "2026-12-15T10:41:22.752299+00:00"
-  },
-  "https://www.101greatgoals.com/football/la-liga/real-madrid-boss-jose-mourinho-gets-fed-up-when-his-team-lose-man-united-midfielder": {
-    "title": "Real Madrid boss Jose Mourinho is a ‘funny guy’ but gets ‘f***ed up’ when his team lose, reveals former Man United midfielder",
-    "normalized_title": "real madrid boss jose mourinho is a funny guy but gets f***ed up when his team lose reveals former man united midfielder",
-    "source": "101 Great Goals",
-    "published": "2026-12-15T10:41:05+00:00",
-    "sent_at": "2026-12-15T10:45:54.256620+00:00"
-  },
-  "https://www.football365.com/news/ollie-watkins-arsenal-al-hilal-fabrizio-romano-january-transfer-update": {
-    "title": "Al-Hilal reach decision on selling Ollie Watkins to Arsenal",
-    "normalized_title": "al-hilal reach decision on selling ollie watkins to arsenal",
-    "source": "Football365",
-    "published": "2026-12-15T10:45:04+00:00",
-    "sent_at": "2026-12-15T10:46:00.942239+00:00"
-  },
   "https://bulinews.com/bayern-and-juventus-battling-for-16-year-old-defender": {
     "title": "Bayern and Juventus battling for 16-year-old defender",
     "normalized_title": "bayern and juventus battling for 16-year-old defender",
@@ -12833,18 +12798,32 @@
         "last_reason": "The summary lacks specific details regarding Manchester United's final decision on Victor Osimhen, relying on speculative claims."
       },
       "url:https://football-italia.net/video-juventus-mckennie-surprise-streamer": {
-        "count": 1,
+        "count": 2,
         "title": "Juventus star McKennie surprises random streamer: ‘I want to feel normal’",
         "link": "https://football-italia.net/video-juventus-mckennie-surprise-streamer",
-        "last_score": 48,
-        "last_reason": "Trivial social media anecdote involving a player talking to a random streamer, lacks significant news value."
+        "last_score": 58,
+        "last_reason": "An off-pitch anecdote about a player talking to a random streamer, lacking significant news or sporting value."
       },
       "title:juventus star mckennie surprises random streamer i want to feel normal": {
-        "count": 1,
+        "count": 2,
         "title": "Juventus star McKennie surprises random streamer: ‘I want to feel normal’",
         "link": "https://football-italia.net/video-juventus-mckennie-surprise-streamer",
-        "last_score": 48,
-        "last_reason": "Trivial social media anecdote involving a player talking to a random streamer, lacks significant news value."
+        "last_score": 58,
+        "last_reason": "An off-pitch anecdote about a player talking to a random streamer, lacking significant news or sporting value."
+      },
+      "url:https://www.bbc.co.uk/sport/football/articles/cjr4gy66nn0eo": {
+        "count": 1,
+        "title": "Man City appeal hearing concludes - this is what happens now",
+        "link": "https://www.bbc.co.uk/sport/football/articles/cjr4gy66nn0eo",
+        "last_score": 68,
+        "last_reason": "Speculative or procedural update regarding an ongoing appeal hearing without a definitive resolution or final verdict."
+      },
+      "title:man city appeal hearing concludes - this is what happens now": {
+        "count": 1,
+        "title": "Man City appeal hearing concludes - this is what happens now",
+        "link": "https://www.bbc.co.uk/sport/football/articles/cjr4gy66nn0eo",
+        "last_score": 68,
+        "last_reason": "Speculative or procedural update regarding an ongoing appeal hearing without a definitive resolution or final verdict."
       }
     },
     "blacklist": {
@@ -16375,6 +16354,18 @@
         "link": "https://www.football365.com/news/man-utd-reach-final-decision-signing-victor-osimhen-january-dream",
         "rejections": 2,
         "reason": "The summary lacks specific details regarding Manchester United's final decision on Victor Osimhen, relying on speculative claims."
+      },
+      "url:https://football-italia.net/video-juventus-mckennie-surprise-streamer": {
+        "title": "Juventus star McKennie surprises random streamer: ‘I want to feel normal’",
+        "link": "https://football-italia.net/video-juventus-mckennie-surprise-streamer",
+        "rejections": 2,
+        "reason": "An off-pitch anecdote about a player talking to a random streamer, lacking significant news or sporting value."
+      },
+      "title:juventus star mckennie surprises random streamer i want to feel normal": {
+        "title": "Juventus star McKennie surprises random streamer: ‘I want to feel normal’",
+        "link": "https://football-italia.net/video-juventus-mckennie-surprise-streamer",
+        "rejections": 2,
+        "reason": "An off-pitch anecdote about a player talking to a random streamer, lacking significant news or sporting value."
       }
     }
   },
