@@ -1,11 +1,4 @@
 {
-  "https://www.footballfancast.com/ineos-transfer-talks-to-sign-sega-mbodji-end-amad-man-utd-career": {
-    "title": "INEOS open talks to sign a player who can end Amad's Man Utd career",
-    "normalized_title": "ineos open talks to sign a player who can end amads man utd career",
-    "source": "FootballFanCast",
-    "published": "2026-12-15T16:10:12+00:00",
-    "sent_at": "2026-12-15T16:11:27.479823+00:00"
-  },
   "https://thehardtackle.com/transfer-news/2026/12/15/liverpool-hold-fresh-talks-with-jorge-mendes-for-alejandro-balde-move": {
     "title": "Liverpool hold fresh talks with Jorge Mendes for Alejandro Balde move",
     "normalized_title": "liverpool hold fresh talks with jorge mendes for alejandro balde move",
@@ -13302,18 +13295,32 @@
         "last_reason": "Vague report regarding a young player being allowed to leave on loan without a confirmed agreement or destination."
       },
       "url:https://www.caughtoffside.com/2026/12/22/arsenal-are-watching-him-romano-delivers-update-on-one-of-europes-most-exciting-young-forwards": {
-        "count": 1,
+        "count": 2,
         "title": "“Arsenal are watching him”: Romano delivers update on one of Europe’s most exciting young forwards",
         "link": "https://www.caughtoffside.com/2026/12/22/arsenal-are-watching-him-romano-delivers-update-on-one-of-europes-most-exciting-young-forwards",
         "last_score": 53,
-        "last_reason": "Consists of general monitoring and speculation about a potential summer transfer rather than an active official bid."
+        "last_reason": "Routine transfer speculation regarding general scouting interest and a likely summer departure without concrete bids or negotiations."
       },
       "title:arsenal are watching him romano delivers update on one of europes most exciting young forwards": {
-        "count": 1,
+        "count": 2,
         "title": "“Arsenal are watching him”: Romano delivers update on one of Europe’s most exciting young forwards",
         "link": "https://www.caughtoffside.com/2026/12/22/arsenal-are-watching-him-romano-delivers-update-on-one-of-europes-most-exciting-young-forwards",
         "last_score": 53,
-        "last_reason": "Consists of general monitoring and speculation about a potential summer transfer rather than an active official bid."
+        "last_reason": "Routine transfer speculation regarding general scouting interest and a likely summer departure without concrete bids or negotiations."
+      },
+      "url:https://www.footballfancast.com/man-utd-transfers-talks-a-better-signing-than-ollie-watkins-igor-thiago": {
+        "count": 1,
+        "title": "Man Utd open talks to seal a better striker signing than Ollie Watkins",
+        "link": "https://www.footballfancast.com/man-utd-transfers-talks-a-better-signing-than-ollie-watkins-igor-thiago",
+        "last_score": 43,
+        "last_reason": "Vague transfer speculation about opening talks for an unnamed striker without specific named targets or advanced negotiations."
+      },
+      "title:man utd open talks to seal a better striker signing than ollie watkins": {
+        "count": 1,
+        "title": "Man Utd open talks to seal a better striker signing than Ollie Watkins",
+        "link": "https://www.footballfancast.com/man-utd-transfers-talks-a-better-signing-than-ollie-watkins-igor-thiago",
+        "last_score": 43,
+        "last_reason": "Vague transfer speculation about opening talks for an unnamed striker without specific named targets or advanced negotiations."
       }
     },
     "blacklist": {
@@ -17636,6 +17643,18 @@
         "link": "https://bulinews.com/bayern-youngster-set-leave-loan-january",
         "rejections": 2,
         "reason": "Vague report regarding a young player being allowed to leave on loan without a confirmed agreement or destination."
+      },
+      "url:https://www.caughtoffside.com/2026/12/22/arsenal-are-watching-him-romano-delivers-update-on-one-of-europes-most-exciting-young-forwards": {
+        "title": "“Arsenal are watching him”: Romano delivers update on one of Europe’s most exciting young forwards",
+        "link": "https://www.caughtoffside.com/2026/12/22/arsenal-are-watching-him-romano-delivers-update-on-one-of-europes-most-exciting-young-forwards",
+        "rejections": 2,
+        "reason": "Routine transfer speculation regarding general scouting interest and a likely summer departure without concrete bids or negotiations."
+      },
+      "title:arsenal are watching him romano delivers update on one of europes most exciting young forwards": {
+        "title": "“Arsenal are watching him”: Romano delivers update on one of Europe’s most exciting young forwards",
+        "link": "https://www.caughtoffside.com/2026/12/22/arsenal-are-watching-him-romano-delivers-update-on-one-of-europes-most-exciting-young-forwards",
+        "rejections": 2,
+        "reason": "Routine transfer speculation regarding general scouting interest and a likely summer departure without concrete bids or negotiations."
       }
     }
   },
