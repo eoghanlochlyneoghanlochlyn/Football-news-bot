@@ -1,11 +1,4 @@
 {
-  "https://www.101greatgoals.com/football/tip-of-the-day-oxford-port-vale-to-maintain-promotion-pushes": {
-    "title": "Tip of the Day: Oxford and Port Vale to maintain promotion pushes",
-    "normalized_title": "tip of the day oxford and port vale to maintain promotion pushes",
-    "source": "101 Great Goals",
-    "published": "2026-12-15T09:52:13+00:00",
-    "sent_at": "2026-12-15T09:56:08.706353+00:00"
-  },
   "https://www.football365.com/news/arsenal-transfer-romano-update-esposito-inter-milan": {
     "title": "Arsenal transfer: Romano gives update on accelerated Gunners move for Inter Milan star",
     "normalized_title": "arsenal transfer romano gives update on accelerated gunners move for inter milan star",
@@ -12798,18 +12791,46 @@
         "last_reason": "Speculation and player reaction regarding Endrick's frustration and potential Real Madrid exit, lacking a formal transfer development."
       },
       "url:https://bulinews.com/love-playing-joey-felix-nmecha-opens-partnership-veerman": {
-        "count": 1,
+        "count": 2,
         "title": "\"I love playing with Joey\" – Felix Nmecha opens up on partnership with Veerman",
         "link": "https://bulinews.com/love-playing-joey-felix-nmecha-opens-partnership-veerman",
-        "last_score": 20,
-        "last_reason": "Routine player interview and quotes about midfield partnership."
+        "last_score": 30,
+        "last_reason": "Routine player interview and quotes about midfield partnerships."
       },
       "title:i love playing with joey – felix nmecha opens up on partnership with veerman": {
-        "count": 1,
+        "count": 2,
         "title": "\"I love playing with Joey\" – Felix Nmecha opens up on partnership with Veerman",
         "link": "https://bulinews.com/love-playing-joey-felix-nmecha-opens-partnership-veerman",
-        "last_score": 20,
-        "last_reason": "Routine player interview and quotes about midfield partnership."
+        "last_score": 30,
+        "last_reason": "Routine player interview and quotes about midfield partnerships."
+      },
+      "url:https://www.football365.com/news/tottenham-on-brink-closing-deal-man-utd-target-real-reason-choosing-spurs": {
+        "count": 1,
+        "title": "Tottenham now on brink of ‘closing deal’ for Man Utd target as real reason for choosing Spurs revealed",
+        "link": "https://www.football365.com/news/tottenham-on-brink-closing-deal-man-utd-target-real-reason-choosing-spurs",
+        "last_score": 70,
+        "last_reason": "Vague speculative report regarding a potential executive or player deal without a confirmed agreement."
+      },
+      "title:tottenham now on brink of closing deal for man utd target as real reason for choosing spurs revealed": {
+        "count": 1,
+        "title": "Tottenham now on brink of ‘closing deal’ for Man Utd target as real reason for choosing Spurs revealed",
+        "link": "https://www.football365.com/news/tottenham-on-brink-closing-deal-man-utd-target-real-reason-choosing-spurs",
+        "last_score": 70,
+        "last_reason": "Vague speculative report regarding a potential executive or player deal without a confirmed agreement."
+      },
+      "url:https://www.football365.com/news/man-utd-survival-guide-10-lessons-bottom-christmas-relegation-avoid": {
+        "count": 1,
+        "title": "Man Utd survival guide: 10 lessons from previous bottom-at-Christmas Premier League relegation-dodgers",
+        "link": "https://www.football365.com/news/man-utd-survival-guide-10-lessons-bottom-christmas-relegation-avoid",
+        "last_score": 33,
+        "last_reason": "Generic opinion and historical list article regarding relegation survival."
+      },
+      "title:man utd survival guide 10 lessons from previous bottom-at-christmas premier league relegation-dodgers": {
+        "count": 1,
+        "title": "Man Utd survival guide: 10 lessons from previous bottom-at-Christmas Premier League relegation-dodgers",
+        "link": "https://www.football365.com/news/man-utd-survival-guide-10-lessons-bottom-christmas-relegation-avoid",
+        "last_score": 33,
+        "last_reason": "Generic opinion and historical list article regarding relegation survival."
       }
     },
     "blacklist": {
@@ -16244,6 +16265,18 @@
         "link": "https://www.101greatgoals.com/darts/tip-of-the-day-smith-anderson-to-produce-classic",
         "rejections": 2,
         "reason": "Dart match tip and preview, not football news."
+      },
+      "url:https://bulinews.com/love-playing-joey-felix-nmecha-opens-partnership-veerman": {
+        "title": "\"I love playing with Joey\" – Felix Nmecha opens up on partnership with Veerman",
+        "link": "https://bulinews.com/love-playing-joey-felix-nmecha-opens-partnership-veerman",
+        "rejections": 2,
+        "reason": "Routine player interview and quotes about midfield partnerships."
+      },
+      "title:i love playing with joey – felix nmecha opens up on partnership with veerman": {
+        "title": "\"I love playing with Joey\" – Felix Nmecha opens up on partnership with Veerman",
+        "link": "https://bulinews.com/love-playing-joey-felix-nmecha-opens-partnership-veerman",
+        "rejections": 2,
+        "reason": "Routine player interview and quotes about midfield partnerships."
       }
     }
   },
