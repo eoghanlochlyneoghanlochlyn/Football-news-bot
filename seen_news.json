@@ -13694,32 +13694,46 @@
         "last_reason": "Consists mainly of post-match player reactions and quotes following a final."
       },
       "url:https://bulinews.com/preserve-our-dna-heidenheim-rush-find-schmidt-successor": {
-        "count": 1,
+        "count": 2,
         "title": "“We will preserve our DNA”: Heidenheim in no rush to find Schmidt's successor",
         "link": "https://bulinews.com/preserve-our-dna-heidenheim-rush-find-schmidt-successor",
-        "last_score": 45,
-        "last_reason": "Routine statements from a chairman about taking their time to find a managerial successor lack immediate decisive news value."
+        "last_score": 50,
+        "last_reason": "Routine update about a club searching for a manager without any decisive appointment."
       },
       "title:we will preserve our dna heidenheim in no rush to find schmidts successor": {
-        "count": 1,
+        "count": 2,
         "title": "“We will preserve our DNA”: Heidenheim in no rush to find Schmidt's successor",
         "link": "https://bulinews.com/preserve-our-dna-heidenheim-rush-find-schmidt-successor",
-        "last_score": 45,
-        "last_reason": "Routine statements from a chairman about taking their time to find a managerial successor lack immediate decisive news value."
+        "last_score": 50,
+        "last_reason": "Routine update about a club searching for a manager without any decisive appointment."
       },
       "url:https://football-italia.net/watch-lazio-celebrate-supercoppa-win": {
-        "count": 1,
+        "count": 2,
         "title": "Watch: Lazio celebrate Supercoppa win as Lotito dons RefCam",
         "link": "https://football-italia.net/watch-lazio-celebrate-supercoppa-win",
-        "last_score": 60,
-        "last_reason": "Focuses on post-match celebrations, fan reactions, and novelty elements like the club president wearing a RefCam rather than substantive new developments."
+        "last_score": 45,
+        "last_reason": "Celebration details and anecdotes following the Supercoppa match do not represent major independent news."
       },
       "title:watch lazio celebrate supercoppa win as lotito dons refcam": {
-        "count": 1,
+        "count": 2,
         "title": "Watch: Lazio celebrate Supercoppa win as Lotito dons RefCam",
         "link": "https://football-italia.net/watch-lazio-celebrate-supercoppa-win",
-        "last_score": 60,
-        "last_reason": "Focuses on post-match celebrations, fan reactions, and novelty elements like the club president wearing a RefCam rather than substantive new developments."
+        "last_score": 45,
+        "last_reason": "Celebration details and anecdotes following the Supercoppa match do not represent major independent news."
+      },
+      "url:https://football-italia.net/chivu-inter-suffer-lazio-intensity-impressive": {
+        "count": 1,
+        "title": "Chivu: ‘Inter suffered Lazio intensity, they’ve been impressive for 4 months’",
+        "link": "https://football-italia.net/chivu-inter-suffer-lazio-intensity-impressive",
+        "last_score": 48,
+        "last_reason": "Post-match manager quotes and analysis following the Supercoppa final are routine."
+      },
+      "title:chivu inter suffered lazio intensity theyve been impressive for 4 months": {
+        "count": 1,
+        "title": "Chivu: ‘Inter suffered Lazio intensity, they’ve been impressive for 4 months’",
+        "link": "https://football-italia.net/chivu-inter-suffer-lazio-intensity-impressive",
+        "last_score": 48,
+        "last_reason": "Post-match manager quotes and analysis following the Supercoppa final are routine."
       }
     },
     "blacklist": {
@@ -18822,6 +18836,30 @@
         "link": "https://football-italia.net/isaksen-lazio-play-with-joy-supercoppa-win",
         "rejections": 2,
         "reason": "Consists mainly of post-match player reactions and quotes following a final."
+      },
+      "url:https://bulinews.com/preserve-our-dna-heidenheim-rush-find-schmidt-successor": {
+        "title": "“We will preserve our DNA”: Heidenheim in no rush to find Schmidt's successor",
+        "link": "https://bulinews.com/preserve-our-dna-heidenheim-rush-find-schmidt-successor",
+        "rejections": 2,
+        "reason": "Routine update about a club searching for a manager without any decisive appointment."
+      },
+      "title:we will preserve our dna heidenheim in no rush to find schmidts successor": {
+        "title": "“We will preserve our DNA”: Heidenheim in no rush to find Schmidt's successor",
+        "link": "https://bulinews.com/preserve-our-dna-heidenheim-rush-find-schmidt-successor",
+        "rejections": 2,
+        "reason": "Routine update about a club searching for a manager without any decisive appointment."
+      },
+      "url:https://football-italia.net/watch-lazio-celebrate-supercoppa-win": {
+        "title": "Watch: Lazio celebrate Supercoppa win as Lotito dons RefCam",
+        "link": "https://football-italia.net/watch-lazio-celebrate-supercoppa-win",
+        "rejections": 2,
+        "reason": "Celebration details and anecdotes following the Supercoppa match do not represent major independent news."
+      },
+      "title:watch lazio celebrate supercoppa win as lotito dons refcam": {
+        "title": "Watch: Lazio celebrate Supercoppa win as Lotito dons RefCam",
+        "link": "https://football-italia.net/watch-lazio-celebrate-supercoppa-win",
+        "rejections": 2,
+        "reason": "Celebration details and anecdotes following the Supercoppa match do not represent major independent news."
       }
     }
   },
