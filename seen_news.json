@@ -1,32 +1,4 @@
 {
-  "https://frenchfootballweekly.com/2026/12/15/naples-allegri-lost-his-temper-against-dazn": {
-    "title": "Naples: Allegri lost his temper against DAZN",
-    "normalized_title": "naples allegri lost his temper against dazn",
-    "source": "French Football Weekly",
-    "published": "2026-12-15T08:20:22+00:00",
-    "sent_at": "2026-12-15T08:21:09.329827+00:00"
-  },
-  "https://bulinews.com/como-consider-early-termination-kuhn-gladbach-loan": {
-    "title": "Como consider early termination of Kühn’s Gladbach loan",
-    "normalized_title": "como consider early termination of kühns gladbach loan",
-    "source": "Bulinews",
-    "published": "2026-12-15T08:21:00+00:00",
-    "sent_at": "2026-12-15T08:25:49.920906+00:00"
-  },
-  "https://www.football365.com/news/arsenal-ollie-watkins-transfer-verdict-gyokeres-decision": {
-    "title": "Arsenal reach Ollie Watkins transfer verdict as they decide to listen to offers for Gyokeres",
-    "normalized_title": "arsenal reach ollie watkins transfer verdict as they decide to listen to offers for gyokeres",
-    "source": "Football365",
-    "published": "2026-12-15T08:23:36+00:00",
-    "sent_at": "2026-12-15T08:25:56.618872+00:00"
-  },
-  "https://football-italia.net/todays-papers-juventus-collapse-galliani-promi": {
-    "title": "Today’s Papers – Juventus collapse, Galliani’s promise",
-    "normalized_title": "todays papers – juventus collapse gallianis promise",
-    "source": "Football Italia",
-    "published": "2026-12-15T08:31:51+00:00",
-    "sent_at": "2026-12-15T08:35:49.090121+00:00"
-  },
   "https://www.football365.com/news/man-utd-not-relegated-bruno-fernandes-mailbox": {
     "title": "Man Utd will NOT be relegated but ‘ratty’ captain needs to go…",
     "normalized_title": "man utd will not be relegated but ratty captain needs to go…",
@@ -12691,6 +12663,20 @@
         "link": "https://www.caughtoffside.com/2026/12/22/lifeline-from-la-liga-struggling-man-united-new-forward",
         "last_score": 63,
         "last_reason": "The article discusses routine transfer speculation and interest regarding a potential January target, lacking a confirmed bid, agreement, or official transfer."
+      },
+      "url:https://football-italia.net/todays-papers-lazio-challenge-juve-napoli-swap": {
+        "count": 1,
+        "title": "Today’s Papers – Lazio challenge Inter, potential Juventus-Napoli swap deal",
+        "link": "https://football-italia.net/todays-papers-lazio-challenge-juve-napoli-swap",
+        "last_score": 58,
+        "last_reason": "The summary is a routine press review compiling various speculative transfer rumors, match previews, and scattered headlines rather than a confirmed major development."
+      },
+      "title:todays papers – lazio challenge inter potential juventus-napoli swap deal": {
+        "count": 1,
+        "title": "Today’s Papers – Lazio challenge Inter, potential Juventus-Napoli swap deal",
+        "link": "https://football-italia.net/todays-papers-lazio-challenge-juve-napoli-swap",
+        "last_score": 58,
+        "last_reason": "The summary is a routine press review compiling various speculative transfer rumors, match previews, and scattered headlines rather than a confirmed major development."
       }
     },
     "blacklist": {
@@ -16377,5 +16363,12 @@
     "source": "CaughtOffside",
     "published": "2026-12-22T08:17:08+00:00",
     "sent_at": "2026-12-22T08:21:18.367803+00:00"
+  },
+  "https://www.football365.com/news/man-utd-takeover-pl-verdict-approving-saudi-deal-oust-glazers-man-city-factor": {
+    "title": "Man Utd takeover: PL verdict on ‘approving’ Saudi deal to oust Glazers revealed amid Man City factor",
+    "normalized_title": "man utd takeover pl verdict on approving saudi deal to oust glazers revealed amid man city factor",
+    "source": "Football365",
+    "published": "2026-12-22T08:33:52+00:00",
+    "sent_at": "2026-12-22T08:36:11.421771+00:00"
   }
 }
