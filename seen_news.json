@@ -12630,46 +12630,74 @@
         "last_reason": "Pundit opinions and critical commentary on a team's performance, lacking concrete news value."
       },
       "url:https://thehardtackle.com/transfer-news/2026/12/22/arsenal-competing-with-ac-milan-in-fabian-rieder-chase": {
-        "count": 1,
+        "count": 2,
         "title": "Arsenal competing with AC Milan in Fabian Rieder chase",
         "link": "https://thehardtackle.com/transfer-news/2026/12/22/arsenal-competing-with-ac-milan-in-fabian-rieder-chase",
-        "last_score": 53,
-        "last_reason": "Routine transfer speculation regarding general interest without a confirmed bid, signed contract, or decisive negotiation."
+        "last_score": 48,
+        "last_reason": "Routine transfer speculation about vague interest in a player without confirmed bids or negotiations."
       },
       "title:arsenal competing with ac milan in fabian rieder chase": {
-        "count": 1,
+        "count": 2,
         "title": "Arsenal competing with AC Milan in Fabian Rieder chase",
         "link": "https://thehardtackle.com/transfer-news/2026/12/22/arsenal-competing-with-ac-milan-in-fabian-rieder-chase",
-        "last_score": 53,
-        "last_reason": "Routine transfer speculation regarding general interest without a confirmed bid, signed contract, or decisive negotiation."
+        "last_score": 48,
+        "last_reason": "Routine transfer speculation about vague interest in a player without confirmed bids or negotiations."
       },
       "url:https://www.footballfancast.com/parker-has-discovered-west-ham-jarrod-bowen-successor-ajala": {
-        "count": 1,
+        "count": 2,
         "title": "He's electric: Parker has finally discovered West Ham's real Bowen successor",
         "link": "https://www.footballfancast.com/parker-has-discovered-west-ham-jarrod-bowen-successor-ajala",
-        "last_score": 35,
-        "last_reason": "Opinion and tactical assessment piece regarding player development and team form."
+        "last_score": 30,
+        "last_reason": "Opinion and generic commentary about a team's form and squad development."
       },
       "title:hes electric parker has finally discovered west hams real bowen successor": {
-        "count": 1,
+        "count": 2,
         "title": "He's electric: Parker has finally discovered West Ham's real Bowen successor",
         "link": "https://www.footballfancast.com/parker-has-discovered-west-ham-jarrod-bowen-successor-ajala",
-        "last_score": 35,
-        "last_reason": "Opinion and tactical assessment piece regarding player development and team form."
+        "last_score": 30,
+        "last_reason": "Opinion and generic commentary about a team's form and squad development."
       },
       "url:https://www.footballfancast.com/fernandez-pardo-has-finished-osula-newcastle-career": {
-        "count": 1,
+        "count": 2,
         "title": "Fernandez-Pardo looks to have finished £15m star's Newcastle career",
         "link": "https://www.footballfancast.com/fernandez-pardo-has-finished-osula-newcastle-career",
-        "last_score": 40,
-        "last_reason": "Speculative opinion piece about a player's future based on current form rather than an official transfer action."
+        "last_score": 30,
+        "last_reason": "Speculative opinion regarding a player's future status at the club rather than concrete transfer news."
       },
       "title:fernandez-pardo looks to have finished £15m stars newcastle career": {
-        "count": 1,
+        "count": 2,
         "title": "Fernandez-Pardo looks to have finished £15m star's Newcastle career",
         "link": "https://www.footballfancast.com/fernandez-pardo-has-finished-osula-newcastle-career",
-        "last_score": 40,
-        "last_reason": "Speculative opinion piece about a player's future based on current form rather than an official transfer action."
+        "last_score": 30,
+        "last_reason": "Speculative opinion regarding a player's future status at the club rather than concrete transfer news."
+      },
+      "url:https://www.football365.com/news/five-reasons-man-utd-will-not-be-relegated-this-season": {
+        "count": 1,
+        "title": "Fernandes one of five reasons Man Utd will be too good to go down this season",
+        "link": "https://www.football365.com/news/five-reasons-man-utd-will-not-be-relegated-this-season",
+        "last_score": 33,
+        "last_reason": "Generic opinion piece and speculation about a team's league standing."
+      },
+      "title:fernandes one of five reasons man utd will be too good to go down this season": {
+        "count": 1,
+        "title": "Fernandes one of five reasons Man Utd will be too good to go down this season",
+        "link": "https://www.football365.com/news/five-reasons-man-utd-will-not-be-relegated-this-season",
+        "last_score": 33,
+        "last_reason": "Generic opinion piece and speculation about a team's league standing."
+      },
+      "url:https://www.football365.com/news/man-utd-turned-tables-against-arsenal-tactic-pochettino-hope": {
+        "count": 1,
+        "title": "How Man Utd turned tables against Arsenal with tactic that should give Pochettino hope",
+        "link": "https://www.football365.com/news/man-utd-turned-tables-against-arsenal-tactic-pochettino-hope",
+        "last_score": 43,
+        "last_reason": "Tactical analysis and opinion following a match rather than significant hard news."
+      },
+      "title:how man utd turned tables against arsenal with tactic that should give pochettino hope": {
+        "count": 1,
+        "title": "How Man Utd turned tables against Arsenal with tactic that should give Pochettino hope",
+        "link": "https://www.football365.com/news/man-utd-turned-tables-against-arsenal-tactic-pochettino-hope",
+        "last_score": 43,
+        "last_reason": "Tactical analysis and opinion following a match rather than significant hard news."
       }
     },
     "blacklist": {
@@ -15768,6 +15796,42 @@
         "link": "https://www.football365.com/news/neville-brutally-blasts-chelsea-carragher-reveals-top-transfer-priority-starter-real-worry",
         "rejections": 2,
         "reason": "Pundit opinions and critical commentary on a team's performance, lacking concrete news value."
+      },
+      "url:https://thehardtackle.com/transfer-news/2026/12/22/arsenal-competing-with-ac-milan-in-fabian-rieder-chase": {
+        "title": "Arsenal competing with AC Milan in Fabian Rieder chase",
+        "link": "https://thehardtackle.com/transfer-news/2026/12/22/arsenal-competing-with-ac-milan-in-fabian-rieder-chase",
+        "rejections": 2,
+        "reason": "Routine transfer speculation about vague interest in a player without confirmed bids or negotiations."
+      },
+      "title:arsenal competing with ac milan in fabian rieder chase": {
+        "title": "Arsenal competing with AC Milan in Fabian Rieder chase",
+        "link": "https://thehardtackle.com/transfer-news/2026/12/22/arsenal-competing-with-ac-milan-in-fabian-rieder-chase",
+        "rejections": 2,
+        "reason": "Routine transfer speculation about vague interest in a player without confirmed bids or negotiations."
+      },
+      "url:https://www.footballfancast.com/parker-has-discovered-west-ham-jarrod-bowen-successor-ajala": {
+        "title": "He's electric: Parker has finally discovered West Ham's real Bowen successor",
+        "link": "https://www.footballfancast.com/parker-has-discovered-west-ham-jarrod-bowen-successor-ajala",
+        "rejections": 2,
+        "reason": "Opinion and generic commentary about a team's form and squad development."
+      },
+      "title:hes electric parker has finally discovered west hams real bowen successor": {
+        "title": "He's electric: Parker has finally discovered West Ham's real Bowen successor",
+        "link": "https://www.footballfancast.com/parker-has-discovered-west-ham-jarrod-bowen-successor-ajala",
+        "rejections": 2,
+        "reason": "Opinion and generic commentary about a team's form and squad development."
+      },
+      "url:https://www.footballfancast.com/fernandez-pardo-has-finished-osula-newcastle-career": {
+        "title": "Fernandez-Pardo looks to have finished £15m star's Newcastle career",
+        "link": "https://www.footballfancast.com/fernandez-pardo-has-finished-osula-newcastle-career",
+        "rejections": 2,
+        "reason": "Speculative opinion regarding a player's future status at the club rather than concrete transfer news."
+      },
+      "title:fernandez-pardo looks to have finished £15m stars newcastle career": {
+        "title": "Fernandez-Pardo looks to have finished £15m star's Newcastle career",
+        "link": "https://www.footballfancast.com/fernandez-pardo-has-finished-osula-newcastle-career",
+        "rejections": 2,
+        "reason": "Speculative opinion regarding a player's future status at the club rather than concrete transfer news."
       }
     }
   },
