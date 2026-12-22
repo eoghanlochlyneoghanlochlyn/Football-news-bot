@@ -1,11 +1,4 @@
 {
-  "https://bulinews.com/german-reveal-bayern-position-osimhen-1": {
-    "title": "German reports reveal Bayern's position on Osimhen",
-    "normalized_title": "german reports reveal bayerns position on osimhen",
-    "source": "Bulinews",
-    "published": "2026-12-15T13:37:00+00:00",
-    "sent_at": "2026-12-15T13:40:56.090341+00:00"
-  },
   "https://www.101greatgoals.com/football/premier-league/wayne-rooney-rips-into-the-big-babies-at-manchester-united-and-singles-out-four-players-that-need-to-go": {
     "title": "Rooney rips into the ‘big babies’ at Manchester United and singles out four players that need to go",
     "normalized_title": "rooney rips into the big babies at manchester united and singles out four players that need to go",
@@ -13043,32 +13036,32 @@
         "last_reason": "Generic opinion and speculative feature article about Luxembourg players potentially reaching Serie A, lacking any concrete news event."
       },
       "url:https://www.football365.com/news/tottenham-samu-omorodion-reaches-verdict-joining-january-striker-transfer-agreed": {
-        "count": 1,
+        "count": 2,
         "title": "Tottenham: Samu Omorodion reaches verdict on joining Spurs in January with striker transfer agreed",
         "link": "https://www.football365.com/news/tottenham-samu-omorodion-reaches-verdict-joining-january-striker-transfer-agreed",
-        "last_score": 40,
-        "last_reason": "Relies on speculative transfer reports regarding a January move and a player's verdict without a confirmed agreement."
+        "last_score": 65,
+        "last_reason": "Relies on speculative transfer reports regarding Samu Omorodion's potential move to Tottenham and Richarlison's exit without official confirmation."
       },
       "title:tottenham samu omorodion reaches verdict on joining spurs in january with striker transfer agreed": {
-        "count": 1,
+        "count": 2,
         "title": "Tottenham: Samu Omorodion reaches verdict on joining Spurs in January with striker transfer agreed",
         "link": "https://www.football365.com/news/tottenham-samu-omorodion-reaches-verdict-joining-january-striker-transfer-agreed",
-        "last_score": 40,
-        "last_reason": "Relies on speculative transfer reports regarding a January move and a player's verdict without a confirmed agreement."
+        "last_score": 65,
+        "last_reason": "Relies on speculative transfer reports regarding Samu Omorodion's potential move to Tottenham and Richarlison's exit without official confirmation."
       },
       "url:https://bulinews.com/klopp-defends-musiala-and-criticises-bayern-chiefs-over-public-handling-health-concerns": {
-        "count": 1,
+        "count": 2,
         "title": "Klopp hits out at Bayern's handling of Musiala situation",
         "link": "https://bulinews.com/klopp-defends-musiala-and-criticises-bayern-chiefs-over-public-handling-health-concerns",
-        "last_score": 65,
-        "last_reason": "Consists of press-conference quotes and public criticism regarding a player's health issues rather than a definitive club decision or major official action."
+        "last_score": 60,
+        "last_reason": "Consists of routine press comments and opinions from Jürgen Klopp regarding Bayern Munich's handling of Jamal Musiala's health issues."
       },
       "title:klopp hits out at bayerns handling of musiala situation": {
-        "count": 1,
+        "count": 2,
         "title": "Klopp hits out at Bayern's handling of Musiala situation",
         "link": "https://bulinews.com/klopp-defends-musiala-and-criticises-bayern-chiefs-over-public-handling-health-concerns",
-        "last_score": 65,
-        "last_reason": "Consists of press-conference quotes and public criticism regarding a player's health issues rather than a definitive club decision or major official action."
+        "last_score": 60,
+        "last_reason": "Consists of routine press comments and opinions from Jürgen Klopp regarding Bayern Munich's handling of Jamal Musiala's health issues."
       }
     },
     "blacklist": {
@@ -16971,6 +16964,30 @@
         "link": "https://football-italia.net/will-soon-see-more-players-luxembourg-serie-a",
         "rejections": 2,
         "reason": "Generic opinion and speculative feature article about Luxembourg players potentially reaching Serie A, lacking any concrete news event."
+      },
+      "url:https://www.football365.com/news/tottenham-samu-omorodion-reaches-verdict-joining-january-striker-transfer-agreed": {
+        "title": "Tottenham: Samu Omorodion reaches verdict on joining Spurs in January with striker transfer agreed",
+        "link": "https://www.football365.com/news/tottenham-samu-omorodion-reaches-verdict-joining-january-striker-transfer-agreed",
+        "rejections": 2,
+        "reason": "Relies on speculative transfer reports regarding Samu Omorodion's potential move to Tottenham and Richarlison's exit without official confirmation."
+      },
+      "title:tottenham samu omorodion reaches verdict on joining spurs in january with striker transfer agreed": {
+        "title": "Tottenham: Samu Omorodion reaches verdict on joining Spurs in January with striker transfer agreed",
+        "link": "https://www.football365.com/news/tottenham-samu-omorodion-reaches-verdict-joining-january-striker-transfer-agreed",
+        "rejections": 2,
+        "reason": "Relies on speculative transfer reports regarding Samu Omorodion's potential move to Tottenham and Richarlison's exit without official confirmation."
+      },
+      "url:https://bulinews.com/klopp-defends-musiala-and-criticises-bayern-chiefs-over-public-handling-health-concerns": {
+        "title": "Klopp hits out at Bayern's handling of Musiala situation",
+        "link": "https://bulinews.com/klopp-defends-musiala-and-criticises-bayern-chiefs-over-public-handling-health-concerns",
+        "rejections": 2,
+        "reason": "Consists of routine press comments and opinions from Jürgen Klopp regarding Bayern Munich's handling of Jamal Musiala's health issues."
+      },
+      "title:klopp hits out at bayerns handling of musiala situation": {
+        "title": "Klopp hits out at Bayern's handling of Musiala situation",
+        "link": "https://bulinews.com/klopp-defends-musiala-and-criticises-bayern-chiefs-over-public-handling-health-concerns",
+        "rejections": 2,
+        "reason": "Consists of routine press comments and opinions from Jürgen Klopp regarding Bayern Munich's handling of Jamal Musiala's health issues."
       }
     }
   },
