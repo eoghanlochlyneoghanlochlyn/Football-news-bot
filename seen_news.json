@@ -13435,18 +13435,18 @@
         "last_reason": "Routine transfer speculation regarding general interest from Arsenal and Chelsea in a young player without concrete bids or negotiations."
       },
       "url:https://bulinews.com/neuer-and-saibari-among-the-returnees-bayern-training": {
-        "count": 1,
+        "count": 2,
         "title": "Neuer and Saibari among the returnees in Bayern's latest training session",
         "link": "https://bulinews.com/neuer-and-saibari-among-the-returnees-bayern-training",
-        "last_score": 40,
-        "last_reason": "Routine training update involving players returning to training sessions, lacking major definitive availability news."
+        "last_score": 45,
+        "last_reason": "Routine training updates regarding players returning to training sessions do not meet the high-importance threshold."
       },
       "title:neuer and saibari among the returnees in bayerns latest training session": {
-        "count": 1,
+        "count": 2,
         "title": "Neuer and Saibari among the returnees in Bayern's latest training session",
         "link": "https://bulinews.com/neuer-and-saibari-among-the-returnees-bayern-training",
-        "last_score": 40,
-        "last_reason": "Routine training update involving players returning to training sessions, lacking major definitive availability news."
+        "last_score": 45,
+        "last_reason": "Routine training updates regarding players returning to training sessions do not meet the high-importance threshold."
       }
     },
     "blacklist": {
@@ -18129,6 +18129,18 @@
         "link": "https://www.caughtoffside.com/2026/12/22/arsenal-and-chelsea-battle-for-93m-rated-south-american-midfield-sensation",
         "rejections": 2,
         "reason": "Routine transfer speculation regarding general interest from Arsenal and Chelsea in a young player without concrete bids or negotiations."
+      },
+      "url:https://bulinews.com/neuer-and-saibari-among-the-returnees-bayern-training": {
+        "title": "Neuer and Saibari among the returnees in Bayern's latest training session",
+        "link": "https://bulinews.com/neuer-and-saibari-among-the-returnees-bayern-training",
+        "rejections": 2,
+        "reason": "Routine training updates regarding players returning to training sessions do not meet the high-importance threshold."
+      },
+      "title:neuer and saibari among the returnees in bayerns latest training session": {
+        "title": "Neuer and Saibari among the returnees in Bayern's latest training session",
+        "link": "https://bulinews.com/neuer-and-saibari-among-the-returnees-bayern-training",
+        "rejections": 2,
+        "reason": "Routine training updates regarding players returning to training sessions do not meet the high-importance threshold."
       }
     }
   },
@@ -18880,5 +18892,12 @@
     "source": "Football Italia",
     "published": "2026-12-22T18:35:22+00:00",
     "sent_at": "2026-12-22T18:36:17.645387+00:00"
+  },
+  "https://football-italia.net/report-lucca-ready-for-genoa-loan-napoli": {
+    "title": "Report Lucca ready for Genoa loan move after Napoli failure",
+    "normalized_title": "report lucca ready for genoa loan move after napoli failure",
+    "source": "Football Italia",
+    "published": "2026-12-22T18:48:12+00:00",
+    "sent_at": "2026-12-22T18:51:22.818872+00:00"
   }
 }
