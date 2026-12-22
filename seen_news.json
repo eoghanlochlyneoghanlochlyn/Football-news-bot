@@ -1,18 +1,4 @@
 {
-  "https://www.101greatgoals.com/football/premier-league/former-captain-says-toxic-manchester-united-will-struggle-to-sign-new-players-in-january": {
-    "title": "Former captain says ‘toxic’ Manchester United will struggle to sign new players in January",
-    "normalized_title": "former captain says toxic manchester united will struggle to sign new players in january",
-    "source": "101 Great Goals",
-    "published": "2026-12-15T16:49:56+00:00",
-    "sent_at": "2026-12-15T16:51:42.150137+00:00"
-  },
-  "https://bulinews.com/leipzig-and-roma-among-sides-keen-stuttgart-gem-zarrella": {
-    "title": "RB Leipzig and AS Roma among sides keen on Stuttgart gem Zarrella",
-    "normalized_title": "rb leipzig and as roma among sides keen on stuttgart gem zarrella",
-    "source": "Bulinews",
-    "published": "2026-12-15T16:49:00+00:00",
-    "sent_at": "2026-12-15T16:55:53.576575+00:00"
-  },
   "https://www.football365.com/news/premier-league-power-rankings-2026-27-haaland": {
     "title": "Premier League Power Rankings: Odegaard, Jackson, Wirtz rise; Fernandes drops again",
     "normalized_title": "premier league power rankings odegaard jackson wirtz rise fernandes drops again",
@@ -13295,18 +13281,32 @@
         "last_reason": "This is routine transfer speculation and talks without an official bid, agreement, or completed transfer."
       },
       "url:https://www.football365.com/news/premier-league-2026-27-fastest-players": {
-        "count": 1,
+        "count": 2,
         "title": "Top 10 fastest Prem players: Newcastle flier speeds away from Liverpool wingers",
         "link": "https://www.football365.com/news/premier-league-2026-27-fastest-players",
-        "last_score": 28,
-        "last_reason": "Generic listicle about player rankings/speed without significant news value."
+        "last_score": 23,
+        "last_reason": "Generic rankings and lists without a meaningful news event."
       },
       "title:top 10 fastest prem players newcastle flier speeds away from liverpool wingers": {
-        "count": 1,
+        "count": 2,
         "title": "Top 10 fastest Prem players: Newcastle flier speeds away from Liverpool wingers",
         "link": "https://www.football365.com/news/premier-league-2026-27-fastest-players",
-        "last_score": 28,
-        "last_reason": "Generic listicle about player rankings/speed without significant news value."
+        "last_score": 23,
+        "last_reason": "Generic rankings and lists without a meaningful news event."
+      },
+      "url:https://as.com/futbol/primera/bernardo-silva-tenia-la-opcion-de-irme-a-otros-paises-pero-al-madrid-no-le-puedes-decir-que-no-f202612-n": {
+        "count": 1,
+        "title": "Bernardo Silva: “Tenía la opción de irme a otros países, pero al Madrid no le puedes decir que no”",
+        "link": "https://as.com/futbol/primera/bernardo-silva-tenia-la-opcion-de-irme-a-otros-paises-pero-al-madrid-no-le-puedes-decir-que-no-f202612-n",
+        "last_score": 35,
+        "last_reason": "Routine player interview discussing past transfer thoughts and career reflections."
+      },
+      "title:bernardo silva tenía la opción de irme a otros países pero al madrid no le puedes decir que no": {
+        "count": 1,
+        "title": "Bernardo Silva: “Tenía la opción de irme a otros países, pero al Madrid no le puedes decir que no”",
+        "link": "https://as.com/futbol/primera/bernardo-silva-tenia-la-opcion-de-irme-a-otros-paises-pero-al-madrid-no-le-puedes-decir-que-no-f202612-n",
+        "last_score": 35,
+        "last_reason": "Routine player interview discussing past transfer thoughts and career reflections."
       }
     },
     "blacklist": {
@@ -17689,6 +17689,18 @@
         "link": "https://www.caughtoffside.com/2026/12/22/man-united-reopen-transfer-talks-after-29-year-old-star-approves-potential-old-trafford-move",
         "rejections": 2,
         "reason": "This is routine transfer speculation and talks without an official bid, agreement, or completed transfer."
+      },
+      "url:https://www.football365.com/news/premier-league-2026-27-fastest-players": {
+        "title": "Top 10 fastest Prem players: Newcastle flier speeds away from Liverpool wingers",
+        "link": "https://www.football365.com/news/premier-league-2026-27-fastest-players",
+        "rejections": 2,
+        "reason": "Generic rankings and lists without a meaningful news event."
+      },
+      "title:top 10 fastest prem players newcastle flier speeds away from liverpool wingers": {
+        "title": "Top 10 fastest Prem players: Newcastle flier speeds away from Liverpool wingers",
+        "link": "https://www.football365.com/news/premier-league-2026-27-fastest-players",
+        "rejections": 2,
+        "reason": "Generic rankings and lists without a meaningful news event."
       }
     }
   },
