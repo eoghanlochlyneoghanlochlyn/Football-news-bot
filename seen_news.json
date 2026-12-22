@@ -13393,18 +13393,32 @@
         "last_reason": "Opinion piece/retrospective analysis on a former player sale."
       },
       "url:https://frenchfootballweekly.com/2026/12/22/fc-barcelona-has-announced-its-intention-to-recruit-erling-haaland": {
-        "count": 1,
+        "count": 2,
         "title": "FC Barcelona has announced its intention to recruit Erling Haaland!",
         "link": "https://frenchfootballweekly.com/2026/12/22/fc-barcelona-has-announced-its-intention-to-recruit-erling-haaland",
-        "last_score": 33,
-        "last_reason": "Recycled transfer speculation and mismatched summary content regarding Manchester City's legal case."
+        "last_score": 48,
+        "last_reason": "The summary lacks a confirmed bid, signed contract, or decisive negotiation, and instead consists of vague speculation regarding a player recruitment intention."
       },
       "title:fc barcelona has announced its intention to recruit erling haaland": {
-        "count": 1,
+        "count": 2,
         "title": "FC Barcelona has announced its intention to recruit Erling Haaland!",
         "link": "https://frenchfootballweekly.com/2026/12/22/fc-barcelona-has-announced-its-intention-to-recruit-erling-haaland",
-        "last_score": 33,
-        "last_reason": "Recycled transfer speculation and mismatched summary content regarding Manchester City's legal case."
+        "last_score": 48,
+        "last_reason": "The summary lacks a confirmed bid, signed contract, or decisive negotiation, and instead consists of vague speculation regarding a player recruitment intention."
+      },
+      "url:https://football-italia.net/why-inter-and-lazio-supercup-minutes-silence": {
+        "count": 1,
+        "title": "Why Inter and Lazio will observe a minute’s silence before Supercoppa Italiana clash",
+        "link": "https://football-italia.net/why-inter-and-lazio-supercup-minutes-silence",
+        "last_score": 58,
+        "last_reason": "A routine pre-match tribute (minute of silence) is not considered a major competitive, governance, or disciplinary development."
+      },
+      "title:why inter and lazio will observe a minutes silence before supercoppa italiana clash": {
+        "count": 1,
+        "title": "Why Inter and Lazio will observe a minute’s silence before Supercoppa Italiana clash",
+        "link": "https://football-italia.net/why-inter-and-lazio-supercup-minutes-silence",
+        "last_score": 58,
+        "last_reason": "A routine pre-match tribute (minute of silence) is not considered a major competitive, governance, or disciplinary development."
       }
     },
     "blacklist": {
@@ -17931,6 +17945,18 @@
         "link": "https://www.footballfancast.com/archie-gray-bigger-talent-than-muharemovic-after-being-sold-by-leeds",
         "rejections": 2,
         "reason": "Opinion piece/retrospective analysis on a former player sale."
+      },
+      "url:https://frenchfootballweekly.com/2026/12/22/fc-barcelona-has-announced-its-intention-to-recruit-erling-haaland": {
+        "title": "FC Barcelona has announced its intention to recruit Erling Haaland!",
+        "link": "https://frenchfootballweekly.com/2026/12/22/fc-barcelona-has-announced-its-intention-to-recruit-erling-haaland",
+        "rejections": 2,
+        "reason": "The summary lacks a confirmed bid, signed contract, or decisive negotiation, and instead consists of vague speculation regarding a player recruitment intention."
+      },
+      "title:fc barcelona has announced its intention to recruit erling haaland": {
+        "title": "FC Barcelona has announced its intention to recruit Erling Haaland!",
+        "link": "https://frenchfootballweekly.com/2026/12/22/fc-barcelona-has-announced-its-intention-to-recruit-erling-haaland",
+        "rejections": 2,
+        "reason": "The summary lacks a confirmed bid, signed contract, or decisive negotiation, and instead consists of vague speculation regarding a player recruitment intention."
       }
     }
   },
