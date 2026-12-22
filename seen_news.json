@@ -1,11 +1,4 @@
 {
-  "https://frenchfootballweekly.com/2026/12/15/ol-matthieu-louis-jean-confident-in-the-adil-hamdani-file-despite-psg": {
-    "title": "OL: Matthieu Louis-Jean confident in the Adil Hamdani file despite PSG",
-    "normalized_title": "ol matthieu louis-jean confident in the adil hamdani file despite psg",
-    "source": "French Football Weekly",
-    "published": "2026-12-15T19:20:23+00:00",
-    "sent_at": "2026-12-15T19:20:52.393667+00:00"
-  },
   "https://football-italia.net/balde-agent-mendes-it-all-depends-on-barcelona": {
     "title": "Balde agent Mendes on Barcelona exit as Milan, Juventus and Roma circle",
     "normalized_title": "balde agent mendes on barcelona exit as milan juventus and roma circle",
@@ -13498,18 +13491,32 @@
         "last_reason": "Interviews and discussions involving Fabio Cannavaro confirming talks and contract status with Uzbekistan, but no official managerial appointment has been finalised."
       },
       "url:https://as.com/futbol/videos/la-refcam-muestra-como-vio-el-arbitro-la-patada-en-la-cara-de-gerard-martin-incendio-en-redes-f202612-v": {
-        "count": 1,
+        "count": 2,
         "title": "La RefCam muestra cómo vio el árbitro la patada en la cara de Gerard Martín: incendio en redes",
         "link": "https://as.com/futbol/videos/la-refcam-muestra-como-vio-el-arbitro-la-patada-en-la-cara-de-gerard-martin-incendio-en-redes-f202612-v",
-        "last_score": 40,
-        "last_reason": "Routine match incident review using RefCam and social media reaction, lacking major substantive news value."
+        "last_score": 50,
+        "last_reason": "Social media reaction and referee camera footage of an in-game incident is not a major news event."
       },
       "title:la refcam muestra cómo vio el árbitro la patada en la cara de gerard martín incendio en redes": {
-        "count": 1,
+        "count": 2,
         "title": "La RefCam muestra cómo vio el árbitro la patada en la cara de Gerard Martín: incendio en redes",
         "link": "https://as.com/futbol/videos/la-refcam-muestra-como-vio-el-arbitro-la-patada-en-la-cara-de-gerard-martin-incendio-en-redes-f202612-v",
-        "last_score": 40,
-        "last_reason": "Routine match incident review using RefCam and social media reaction, lacking major substantive news value."
+        "last_score": 50,
+        "last_reason": "Social media reaction and referee camera footage of an in-game incident is not a major news event."
+      },
+      "url:https://frenchfootballweekly.com/2026/12/22/the-press-is-amazed-by-psg-manu-kone-still-in-the-sights-of-a-big-name": {
+        "count": 1,
+        "title": "The press is amazed by PSG, Manu Koné still in the sights of a big name",
+        "link": "https://frenchfootballweekly.com/2026/12/22/the-press-is-amazed-by-psg-manu-kone-still-in-the-sights-of-a-big-name",
+        "last_score": 48,
+        "last_reason": "General press review and vague transfer interest do not meet the strict news threshold."
+      },
+      "title:the press is amazed by psg manu koné still in the sights of a big name": {
+        "count": 1,
+        "title": "The press is amazed by PSG, Manu Koné still in the sights of a big name",
+        "link": "https://frenchfootballweekly.com/2026/12/22/the-press-is-amazed-by-psg-manu-kone-still-in-the-sights-of-a-big-name",
+        "last_score": 48,
+        "last_reason": "General press review and vague transfer interest do not meet the strict news threshold."
       }
     },
     "blacklist": {
@@ -18264,6 +18271,18 @@
         "link": "https://football-italia.net/cannavaro-i-am-italian-working-serie-a-return",
         "rejections": 2,
         "reason": "Interviews and discussions involving Fabio Cannavaro confirming talks and contract status with Uzbekistan, but no official managerial appointment has been finalised."
+      },
+      "url:https://as.com/futbol/videos/la-refcam-muestra-como-vio-el-arbitro-la-patada-en-la-cara-de-gerard-martin-incendio-en-redes-f202612-v": {
+        "title": "La RefCam muestra cómo vio el árbitro la patada en la cara de Gerard Martín: incendio en redes",
+        "link": "https://as.com/futbol/videos/la-refcam-muestra-como-vio-el-arbitro-la-patada-en-la-cara-de-gerard-martin-incendio-en-redes-f202612-v",
+        "rejections": 2,
+        "reason": "Social media reaction and referee camera footage of an in-game incident is not a major news event."
+      },
+      "title:la refcam muestra cómo vio el árbitro la patada en la cara de gerard martín incendio en redes": {
+        "title": "La RefCam muestra cómo vio el árbitro la patada en la cara de Gerard Martín: incendio en redes",
+        "link": "https://as.com/futbol/videos/la-refcam-muestra-como-vio-el-arbitro-la-patada-en-la-cara-de-gerard-martin-incendio-en-redes-f202612-v",
+        "rejections": 2,
+        "reason": "Social media reaction and referee camera footage of an in-game incident is not a major news event."
       }
     }
   },
