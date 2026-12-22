@@ -1,18 +1,4 @@
 {
-  "https://www.caughtoffside.com/2026/12/15/man-united-target-25-year-old-europa-league-standout-as-january-defensive-plans-take-shape": {
-    "title": "Man United target 25-year-old Europa League standout as January defensive plans take shape",
-    "normalized_title": "man united target 25-year-old europa league standout as january defensive plans take shape",
-    "source": "CaughtOffside",
-    "published": "2026-12-15T17:58:17+00:00",
-    "sent_at": "2026-12-15T18:01:44.925555+00:00"
-  },
-  "https://www.101greatgoals.com/football/lionel-messi-mls-mvp-2026-third-consecutive-award-inter-miami": {
-    "title": "Lionel Messi makes MLS history with third consecutive MVP award but admits Inter Miami fell short of their goals",
-    "normalized_title": "lionel messi makes mls history with third consecutive mvp award but admits inter miami fell short of their goals",
-    "source": "101 Great Goals",
-    "published": "2026-12-15T18:00:32+00:00",
-    "sent_at": "2026-12-15T18:02:04.371278+00:00"
-  },
   "https://www.cbssports.com/soccer/news/serie-a-hot-takes-inter-should-change-tactics-juventus-to-replace-manager": {
     "title": "Serie A hot takes: Inter should change tactics; Juventus to replace manager?",
     "normalized_title": "serie a hot takes inter should change tactics juventus to replace manager",
@@ -13421,18 +13407,18 @@
         "last_reason": "Routine transfer speculation about a club being keen on a player without any formal bid or advanced negotiations."
       },
       "url:https://www.cbssports.com/soccer/news/manchester-united-considering-saudi-pro-league-january-transfer-window-relegation-battle": {
-        "count": 1,
+        "count": 2,
         "title": "Manchester United considering Saudi Pro League options in January transfer window amid relegation battle",
         "link": "https://www.cbssports.com/soccer/news/manchester-united-considering-saudi-pro-league-january-transfer-window-relegation-battle",
-        "last_score": 48,
-        "last_reason": "Routine speculation and vague mention of considering options without confirmed bids or signed contracts."
+        "last_score": 38,
+        "last_reason": "The text contains a factual error or implausible premise about Manchester United under Mauricio Pochettino languishing at the bottom of the table, making it unreliable and speculative."
       },
       "title:manchester united considering saudi pro league options in january transfer window amid relegation battle": {
-        "count": 1,
+        "count": 2,
         "title": "Manchester United considering Saudi Pro League options in January transfer window amid relegation battle",
         "link": "https://www.cbssports.com/soccer/news/manchester-united-considering-saudi-pro-league-january-transfer-window-relegation-battle",
-        "last_score": 48,
-        "last_reason": "Routine speculation and vague mention of considering options without confirmed bids or signed contracts."
+        "last_score": 38,
+        "last_reason": "The text contains a factual error or implausible premise about Manchester United under Mauricio Pochettino languishing at the bottom of the table, making it unreliable and speculative."
       }
     },
     "blacklist": {
@@ -18031,6 +18017,18 @@
         "link": "https://bulinews.com/stuttgart-keen-give-mittelstadt-competition-mans-full-back-calodat",
         "rejections": 2,
         "reason": "Routine transfer speculation about a club being keen on a player without any formal bid or advanced negotiations."
+      },
+      "url:https://www.cbssports.com/soccer/news/manchester-united-considering-saudi-pro-league-january-transfer-window-relegation-battle": {
+        "title": "Manchester United considering Saudi Pro League options in January transfer window amid relegation battle",
+        "link": "https://www.cbssports.com/soccer/news/manchester-united-considering-saudi-pro-league-january-transfer-window-relegation-battle",
+        "rejections": 2,
+        "reason": "The text contains a factual error or implausible premise about Manchester United under Mauricio Pochettino languishing at the bottom of the table, making it unreliable and speculative."
+      },
+      "title:manchester united considering saudi pro league options in january transfer window amid relegation battle": {
+        "title": "Manchester United considering Saudi Pro League options in January transfer window amid relegation battle",
+        "link": "https://www.cbssports.com/soccer/news/manchester-united-considering-saudi-pro-league-january-transfer-window-relegation-battle",
+        "rejections": 2,
+        "reason": "The text contains a factual error or implausible premise about Manchester United under Mauricio Pochettino languishing at the bottom of the table, making it unreliable and speculative."
       }
     }
   },
