@@ -1,11 +1,4 @@
 {
-  "https://football-italia.net/mancini-on-lazios-floriani-mussolini-italy": {
-    "title": "Mancini on Lazio’s Floriani Mussolini and why Italy’s youngsters are stalling",
-    "normalized_title": "mancini on lazios floriani mussolini and why italys youngsters are stalling",
-    "source": "Football Italia",
-    "published": "2026-12-15T21:46:00+00:00",
-    "sent_at": "2026-12-15T21:51:01.636778+00:00"
-  },
   "https://www.101greatgoals.com/match-reports/manchester-city-5-0-bradford-report-result-goals": {
     "title": "Manchester City 5-0 Bradford: Cherki stars as holders cruise into EFL Cup semi-finals",
     "normalized_title": "manchester city 5-0 bradford cherki stars as holders cruise into efl cup semi-finals",
@@ -13636,6 +13629,20 @@
         "link": "https://bulinews.com/dortmund-prepare-for-potential-ryerson-departure-amid-contract-stand-off",
         "last_score": 58,
         "last_reason": "Speculative report about a potential summer transfer and contract uncertainty without concrete bids or finalized agreements."
+      },
+      "url:https://www.football365.com/news/premier-league-player-stats-leaders-2026-27-season": {
+        "count": 1,
+        "title": "2026/27 Premier League player stats: Elliot Anderson most duels won, fouls won, touches",
+        "link": "https://www.football365.com/news/premier-league-player-stats-leaders-2026-27-season",
+        "last_score": 20,
+        "last_reason": "Routine statistical compilation and player rankings without a specific news event."
+      },
+      "title:2026/27 premier league player stats elliot anderson most duels won fouls won touches": {
+        "count": 1,
+        "title": "2026/27 Premier League player stats: Elliot Anderson most duels won, fouls won, touches",
+        "link": "https://www.football365.com/news/premier-league-player-stats-leaders-2026-27-season",
+        "last_score": 20,
+        "last_reason": "Routine statistical compilation and player rankings without a specific news event."
       }
     },
     "blacklist": {
