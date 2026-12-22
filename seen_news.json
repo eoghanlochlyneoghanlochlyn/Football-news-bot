@@ -13631,18 +13631,18 @@
         "last_reason": "Speculative report about a potential summer transfer and contract uncertainty without concrete bids or finalized agreements."
       },
       "url:https://www.football365.com/news/premier-league-player-stats-leaders-2026-27-season": {
-        "count": 1,
+        "count": 2,
         "title": "2026/27 Premier League player stats: Elliot Anderson most duels won, fouls won, touches",
         "link": "https://www.football365.com/news/premier-league-player-stats-leaders-2026-27-season",
         "last_score": 20,
-        "last_reason": "Routine statistical compilation and player rankings without a specific news event."
+        "last_reason": "Routine player statistics and metrics list which does not meet the news value threshold."
       },
       "title:2026/27 premier league player stats elliot anderson most duels won fouls won touches": {
-        "count": 1,
+        "count": 2,
         "title": "2026/27 Premier League player stats: Elliot Anderson most duels won, fouls won, touches",
         "link": "https://www.football365.com/news/premier-league-player-stats-leaders-2026-27-season",
         "last_score": 20,
-        "last_reason": "Routine statistical compilation and player rankings without a specific news event."
+        "last_reason": "Routine player statistics and metrics list which does not meet the news value threshold."
       }
     },
     "blacklist": {
@@ -18661,6 +18661,18 @@
         "link": "https://bulinews.com/dortmund-prepare-for-potential-ryerson-departure-amid-contract-stand-off",
         "rejections": 2,
         "reason": "Speculative report about a potential summer transfer and contract uncertainty without concrete bids or finalized agreements."
+      },
+      "url:https://www.football365.com/news/premier-league-player-stats-leaders-2026-27-season": {
+        "title": "2026/27 Premier League player stats: Elliot Anderson most duels won, fouls won, touches",
+        "link": "https://www.football365.com/news/premier-league-player-stats-leaders-2026-27-season",
+        "rejections": 2,
+        "reason": "Routine player statistics and metrics list which does not meet the news value threshold."
+      },
+      "title:2026/27 premier league player stats elliot anderson most duels won fouls won touches": {
+        "title": "2026/27 Premier League player stats: Elliot Anderson most duels won, fouls won, touches",
+        "link": "https://www.football365.com/news/premier-league-player-stats-leaders-2026-27-season",
+        "rejections": 2,
+        "reason": "Routine player statistics and metrics list which does not meet the news value threshold."
       }
     }
   },
@@ -19475,5 +19487,12 @@
     "source": "Bulinews",
     "published": "2026-12-22T21:25:00+00:00",
     "sent_at": "2026-12-22T21:31:45.920933+00:00"
+  },
+  "https://football-italia.net/supercoppa-inter-1-2-lazio-isaksen-double": {
+    "title": "Supercoppa | Inter 1-2 Lazio: Isaksen double gives super Gattuso the trophy",
+    "normalized_title": "supercoppa | inter 1-2 lazio isaksen double gives super gattuso the trophy",
+    "source": "Football Italia",
+    "published": "2026-12-22T21:56:06+00:00",
+    "sent_at": "2026-12-22T22:01:40.287887+00:00"
   }
 }
