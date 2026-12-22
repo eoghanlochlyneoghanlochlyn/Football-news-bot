@@ -1,11 +1,4 @@
 {
-  "https://www.caughtoffside.com/2026/12/15/de-zerbi-considers-ambitious-move-to-sign-former-player-he-knows-very-well-for-tottenham": {
-    "title": "De Zerbi considers ambitious move to sign former player he knows “very well” for Tottenham",
-    "normalized_title": "de zerbi considers ambitious move to sign former player he knows very well for tottenham",
-    "source": "CaughtOffside",
-    "published": "2026-12-15T16:28:48+00:00",
-    "sent_at": "2026-12-15T16:36:00.287806+00:00"
-  },
   "https://www.footballfancast.com/tottenham-transfers-chelsea-sega-mbodji-senegal-january": {
     "title": "Tottenham hold concrete talks to sign Senegal sensation who Chelsea are pushing for",
     "normalized_title": "tottenham hold concrete talks to sign senegal sensation who chelsea are pushing for",
@@ -13295,18 +13288,32 @@
         "last_reason": "The summary is too vague and lacks sufficient details about the verdict and legal developments."
       },
       "url:https://football-italia.net/dortmund-interest-italy-u17-world-cup-croci": {
-        "count": 1,
+        "count": 2,
         "title": "Croci: Italy’s U17 World Cup golden ball winner attracting interest from Dortmund",
         "link": "https://football-italia.net/dortmund-interest-italy-u17-world-cup-croci",
-        "last_score": 63,
-        "last_reason": "The report only mentions routine transfer interest and speculation regarding a young player without any confirmed bids or negotiations."
+        "last_score": 53,
+        "last_reason": "Routine transfer speculation regarding general interest in a 16-year-old player without an official bid or completed deal."
       },
       "title:croci italys u17 world cup golden ball winner attracting interest from dortmund": {
-        "count": 1,
+        "count": 2,
         "title": "Croci: Italy’s U17 World Cup golden ball winner attracting interest from Dortmund",
         "link": "https://football-italia.net/dortmund-interest-italy-u17-world-cup-croci",
-        "last_score": 63,
-        "last_reason": "The report only mentions routine transfer interest and speculation regarding a young player without any confirmed bids or negotiations."
+        "last_score": 53,
+        "last_reason": "Routine transfer speculation regarding general interest in a 16-year-old player without an official bid or completed deal."
+      },
+      "url:https://www.caughtoffside.com/2026/12/22/man-united-reopen-transfer-talks-after-29-year-old-star-approves-potential-old-trafford-move": {
+        "count": 1,
+        "title": "Man United reopen transfer talks after 29-year-old star approves potential Old Trafford move",
+        "link": "https://www.caughtoffside.com/2026/12/22/man-united-reopen-transfer-talks-after-29-year-old-star-approves-potential-old-trafford-move",
+        "last_score": 68,
+        "last_reason": "Recycled transfer speculation and reports of renewed contact without a confirmed bid or agreement between clubs."
+      },
+      "title:man united reopen transfer talks after 29-year-old star approves potential old trafford move": {
+        "count": 1,
+        "title": "Man United reopen transfer talks after 29-year-old star approves potential Old Trafford move",
+        "link": "https://www.caughtoffside.com/2026/12/22/man-united-reopen-transfer-talks-after-29-year-old-star-approves-potential-old-trafford-move",
+        "last_score": 68,
+        "last_reason": "Recycled transfer speculation and reports of renewed contact without a confirmed bid or agreement between clubs."
       }
     },
     "blacklist": {
@@ -17665,6 +17672,18 @@
         "link": "https://www.101greatgoals.com/football/internationals/breaking-six-members-of-maradonas-medical-team-face-prison-after-being-found-guilty-of-malpractice",
         "rejections": 2,
         "reason": "The summary is too vague and lacks sufficient details about the verdict and legal developments."
+      },
+      "url:https://football-italia.net/dortmund-interest-italy-u17-world-cup-croci": {
+        "title": "Croci: Italy’s U17 World Cup golden ball winner attracting interest from Dortmund",
+        "link": "https://football-italia.net/dortmund-interest-italy-u17-world-cup-croci",
+        "rejections": 2,
+        "reason": "Routine transfer speculation regarding general interest in a 16-year-old player without an official bid or completed deal."
+      },
+      "title:croci italys u17 world cup golden ball winner attracting interest from dortmund": {
+        "title": "Croci: Italy’s U17 World Cup golden ball winner attracting interest from Dortmund",
+        "link": "https://football-italia.net/dortmund-interest-italy-u17-world-cup-croci",
+        "rejections": 2,
+        "reason": "Routine transfer speculation regarding general interest in a 16-year-old player without an official bid or completed deal."
       }
     }
   },
