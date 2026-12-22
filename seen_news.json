@@ -1,18 +1,4 @@
 {
-  "https://www.football365.com/news/premier-league-power-rankings-2026-27-haaland": {
-    "title": "Premier League Power Rankings: Odegaard, Jackson, Wirtz rise; Fernandes drops again",
-    "normalized_title": "premier league power rankings odegaard jackson wirtz rise fernandes drops again",
-    "source": "Football365",
-    "published": "2026-12-15T16:50:41+00:00",
-    "sent_at": "2026-12-15T16:56:14.357799+00:00"
-  },
-  "https://football-italia.net/report-romas-malen-eyed-by-barcelona": {
-    "title": "Report: Roma’s Malen eyed by Barcelona",
-    "normalized_title": "report romas malen eyed by barcelona",
-    "source": "Football Italia",
-    "published": "2026-12-15T16:55:00+00:00",
-    "sent_at": "2026-12-15T16:56:33.171432+00:00"
-  },
   "https://www.caughtoffside.com/2026/12/15/liverpool-explore-bargain-move-for-27-year-old-rival-midfielder-ahead-of-summer-window": {
     "title": "Liverpool explore bargain move for 27-year-old rival midfielder ahead of summer window",
     "normalized_title": "liverpool explore bargain move for 27-year-old rival midfielder ahead of summer window",
@@ -13295,18 +13281,32 @@
         "last_reason": "Generic rankings and lists without a meaningful news event."
       },
       "url:https://as.com/futbol/primera/bernardo-silva-tenia-la-opcion-de-irme-a-otros-paises-pero-al-madrid-no-le-puedes-decir-que-no-f202612-n": {
-        "count": 1,
+        "count": 2,
         "title": "Bernardo Silva: “Tenía la opción de irme a otros países, pero al Madrid no le puedes decir que no”",
         "link": "https://as.com/futbol/primera/bernardo-silva-tenia-la-opcion-de-irme-a-otros-paises-pero-al-madrid-no-le-puedes-decir-que-no-f202612-n",
-        "last_score": 35,
-        "last_reason": "Routine player interview discussing past transfer thoughts and career reflections."
+        "last_score": 40,
+        "last_reason": "Routine player interview discussing career and past transfer, which does not constitute a major breaking news event."
       },
       "title:bernardo silva tenía la opción de irme a otros países pero al madrid no le puedes decir que no": {
-        "count": 1,
+        "count": 2,
         "title": "Bernardo Silva: “Tenía la opción de irme a otros países, pero al Madrid no le puedes decir que no”",
         "link": "https://as.com/futbol/primera/bernardo-silva-tenia-la-opcion-de-irme-a-otros-paises-pero-al-madrid-no-le-puedes-decir-que-no-f202612-n",
-        "last_score": 35,
-        "last_reason": "Routine player interview discussing past transfer thoughts and career reflections."
+        "last_score": 40,
+        "last_reason": "Routine player interview discussing career and past transfer, which does not constitute a major breaking news event."
+      },
+      "url:https://www.caughtoffside.com/2026/12/22/tottenham-eye-move-for-top-class-ex-premier-league-star-as-de-zerbi-targets-major-upgrade": {
+        "count": 1,
+        "title": "Tottenham eye move for “top-class” ex-Premier League star as De Zerbi targets major upgrade",
+        "link": "https://www.caughtoffside.com/2026/12/22/tottenham-eye-move-for-top-class-ex-premier-league-star-as-de-zerbi-targets-major-upgrade",
+        "last_score": 55,
+        "last_reason": "Speculative transfer report regarding future interest in a player currently under contract elsewhere, lacking concrete bids or negotiations."
+      },
+      "title:tottenham eye move for top-class ex-premier league star as de zerbi targets major upgrade": {
+        "count": 1,
+        "title": "Tottenham eye move for “top-class” ex-Premier League star as De Zerbi targets major upgrade",
+        "link": "https://www.caughtoffside.com/2026/12/22/tottenham-eye-move-for-top-class-ex-premier-league-star-as-de-zerbi-targets-major-upgrade",
+        "last_score": 55,
+        "last_reason": "Speculative transfer report regarding future interest in a player currently under contract elsewhere, lacking concrete bids or negotiations."
       }
     },
     "blacklist": {
@@ -17701,6 +17701,18 @@
         "link": "https://www.football365.com/news/premier-league-2026-27-fastest-players",
         "rejections": 2,
         "reason": "Generic rankings and lists without a meaningful news event."
+      },
+      "url:https://as.com/futbol/primera/bernardo-silva-tenia-la-opcion-de-irme-a-otros-paises-pero-al-madrid-no-le-puedes-decir-que-no-f202612-n": {
+        "title": "Bernardo Silva: “Tenía la opción de irme a otros países, pero al Madrid no le puedes decir que no”",
+        "link": "https://as.com/futbol/primera/bernardo-silva-tenia-la-opcion-de-irme-a-otros-paises-pero-al-madrid-no-le-puedes-decir-que-no-f202612-n",
+        "rejections": 2,
+        "reason": "Routine player interview discussing career and past transfer, which does not constitute a major breaking news event."
+      },
+      "title:bernardo silva tenía la opción de irme a otros países pero al madrid no le puedes decir que no": {
+        "title": "Bernardo Silva: “Tenía la opción de irme a otros países, pero al Madrid no le puedes decir que no”",
+        "link": "https://as.com/futbol/primera/bernardo-silva-tenia-la-opcion-de-irme-a-otros-paises-pero-al-madrid-no-le-puedes-decir-que-no-f202612-n",
+        "rejections": 2,
+        "reason": "Routine player interview discussing career and past transfer, which does not constitute a major breaking news event."
       }
     }
   },
