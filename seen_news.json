@@ -12833,32 +12833,32 @@
         "last_reason": "Pundit opinion and speculation, including a former player's suggestion to sign a specific player and a relegation prediction."
       },
       "url:https://www.101greatgoals.com/match-previews/al-ahli-v-al-nassr-preview-expected-line-ups-stream-where-to-watch-as-ronaldo-seeks-super-cup-revenge": {
-        "count": 1,
+        "count": 2,
         "title": "Al-Ahli v Al-Nassr: Preview, expected line-ups and where to watch as Ronaldo seeks Super Cup revenge",
         "link": "https://www.101greatgoals.com/match-previews/al-ahli-v-al-nassr-preview-expected-line-ups-stream-where-to-watch-as-ronaldo-seeks-super-cup-revenge",
-        "last_score": 28,
-        "last_reason": "Routine match preview, expected line-ups, and broadcast details for a upcoming game."
+        "last_score": 38,
+        "last_reason": "Match preview and expected line-ups, which are explicitly excluded from publication."
       },
       "title:al-ahli v al-nassr preview expected line-ups and where to watch as ronaldo seeks super cup revenge": {
-        "count": 1,
+        "count": 2,
         "title": "Al-Ahli v Al-Nassr: Preview, expected line-ups and where to watch as Ronaldo seeks Super Cup revenge",
         "link": "https://www.101greatgoals.com/match-previews/al-ahli-v-al-nassr-preview-expected-line-ups-stream-where-to-watch-as-ronaldo-seeks-super-cup-revenge",
-        "last_score": 28,
-        "last_reason": "Routine match preview, expected line-ups, and broadcast details for a upcoming game."
+        "last_score": 38,
+        "last_reason": "Match preview and expected line-ups, which are explicitly excluded from publication."
       },
       "url:https://www.footballfancast.com/artetas-a-big-fan-arsenal-hold-genuine-transfer-interest-christian-kofane": {
-        "count": 1,
+        "count": 2,
         "title": "Arteta's a big fan: Arsenal hold genuine interest in signing £87m Alvarez alternative",
         "link": "https://www.footballfancast.com/artetas-a-big-fan-arsenal-hold-genuine-transfer-interest-christian-kofane",
         "last_score": 53,
-        "last_reason": "Routine transfer interest and speculation regarding a potential future signing without a confirmed bid or negotiation."
+        "last_reason": "Routine transfer speculation and reported interest without a confirmed bid, agreement, or decisive negotiation."
       },
       "title:artetas a big fan arsenal hold genuine interest in signing £87m alvarez alternative": {
-        "count": 1,
+        "count": 2,
         "title": "Arteta's a big fan: Arsenal hold genuine interest in signing £87m Alvarez alternative",
         "link": "https://www.footballfancast.com/artetas-a-big-fan-arsenal-hold-genuine-transfer-interest-christian-kofane",
         "last_score": 53,
-        "last_reason": "Routine transfer interest and speculation regarding a potential future signing without a confirmed bid or negotiation."
+        "last_reason": "Routine transfer speculation and reported interest without a confirmed bid, agreement, or decisive negotiation."
       }
     },
     "blacklist": {
@@ -16437,6 +16437,30 @@
         "link": "https://www.football365.com/news/paul-scholes-tells-man-utd-sign-38-year-old-striker-united-relegated-one-condition",
         "rejections": 2,
         "reason": "Pundit opinion and speculation, including a former player's suggestion to sign a specific player and a relegation prediction."
+      },
+      "url:https://www.101greatgoals.com/match-previews/al-ahli-v-al-nassr-preview-expected-line-ups-stream-where-to-watch-as-ronaldo-seeks-super-cup-revenge": {
+        "title": "Al-Ahli v Al-Nassr: Preview, expected line-ups and where to watch as Ronaldo seeks Super Cup revenge",
+        "link": "https://www.101greatgoals.com/match-previews/al-ahli-v-al-nassr-preview-expected-line-ups-stream-where-to-watch-as-ronaldo-seeks-super-cup-revenge",
+        "rejections": 2,
+        "reason": "Match preview and expected line-ups, which are explicitly excluded from publication."
+      },
+      "title:al-ahli v al-nassr preview expected line-ups and where to watch as ronaldo seeks super cup revenge": {
+        "title": "Al-Ahli v Al-Nassr: Preview, expected line-ups and where to watch as Ronaldo seeks Super Cup revenge",
+        "link": "https://www.101greatgoals.com/match-previews/al-ahli-v-al-nassr-preview-expected-line-ups-stream-where-to-watch-as-ronaldo-seeks-super-cup-revenge",
+        "rejections": 2,
+        "reason": "Match preview and expected line-ups, which are explicitly excluded from publication."
+      },
+      "url:https://www.footballfancast.com/artetas-a-big-fan-arsenal-hold-genuine-transfer-interest-christian-kofane": {
+        "title": "Arteta's a big fan: Arsenal hold genuine interest in signing £87m Alvarez alternative",
+        "link": "https://www.footballfancast.com/artetas-a-big-fan-arsenal-hold-genuine-transfer-interest-christian-kofane",
+        "rejections": 2,
+        "reason": "Routine transfer speculation and reported interest without a confirmed bid, agreement, or decisive negotiation."
+      },
+      "title:artetas a big fan arsenal hold genuine interest in signing £87m alvarez alternative": {
+        "title": "Arteta's a big fan: Arsenal hold genuine interest in signing £87m Alvarez alternative",
+        "link": "https://www.footballfancast.com/artetas-a-big-fan-arsenal-hold-genuine-transfer-interest-christian-kofane",
+        "rejections": 2,
+        "reason": "Routine transfer speculation and reported interest without a confirmed bid, agreement, or decisive negotiation."
       }
     }
   },
