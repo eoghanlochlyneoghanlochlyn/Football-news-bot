@@ -1,60 +1,4 @@
 {
-  "https://bulinews.com/hannover-96-inform-pichler-desire-offload-striker-january": {
-    "title": "Hannover 96 inform Pichler of desire to offload striker in January",
-    "normalized_title": "hannover 96 inform pichler of desire to offload striker in january",
-    "source": "Bulinews",
-    "published": "2026-12-15T14:03:00+00:00",
-    "sent_at": "2026-12-15T14:06:21.603884+00:00"
-  },
-  "https://www.bbc.co.uk/sport/football/articles/ckgpxv2dw9qo": {
-    "title": "The clubs that have never been relegated from Premier League",
-    "normalized_title": "the clubs that have never been relegated from premier league",
-    "source": "BBC Sport",
-    "published": "2026-12-15T14:04:06+00:00",
-    "sent_at": "2026-12-15T14:11:00.589963+00:00"
-  },
-  "https://football-italia.net/scaroni-krosche-step-forward-italy-tgalliani": {
-    "title": "Scaroni: Krösche ‘another step’ forward for Milan, Italy national team ‘top of the list’ for Galliani,",
-    "normalized_title": "scaroni krösche another step forward for milan italy national team top of the list for galliani",
-    "source": "Football Italia",
-    "published": "2026-12-15T14:08:16+00:00",
-    "sent_at": "2026-12-15T14:11:11.977098+00:00"
-  },
-  "https://www.football365.com/news/chelsea-director-play-phil-foden-enzo-maresca-man-city-nico-o-reilly": {
-    "title": "Chelsea director makes play to snatch Phil Foden after Maresca comments at Man City",
-    "normalized_title": "chelsea director makes play to snatch phil foden after maresca comments at man city",
-    "source": "Football365",
-    "published": "2026-12-15T14:17:58+00:00",
-    "sent_at": "2026-12-15T14:21:03.725736+00:00"
-  },
-  "https://www.football365.com/news/antonio-nusa-reaches-verdict-joining-arsenal-rb-leipzig-set-terms-january-transfer": {
-    "title": "Antonio Nusa reaches verdict on joining Arsenal as RB Leipzig set terms for January transfer revealed",
-    "normalized_title": "antonio nusa reaches verdict on joining arsenal as rb leipzig set terms for january transfer revealed",
-    "source": "Football365",
-    "published": "2026-12-15T14:18:51+00:00",
-    "sent_at": "2026-12-15T14:21:21.099754+00:00"
-  },
-  "https://www.football365.com/news/arsenal-most-miserable-runaway-premier-league-leaders-ever": {
-    "title": "Are Arsenal the most miserable runaway Premier League leaders of all time?",
-    "normalized_title": "are arsenal the most miserable runaway premier league leaders of all time",
-    "source": "Football365",
-    "published": "2026-12-15T14:21:48+00:00",
-    "sent_at": "2026-12-15T14:26:18.043498+00:00"
-  },
-  "https://www.football365.com/news/arsenal-contact-donyell-malen-viktor-gyokeres-claim": {
-    "title": "Arsenal make contact for Serie A top scorer with January push on after Gyokeres claim",
-    "normalized_title": "arsenal make contact for serie a top scorer with january push on after gyokeres claim",
-    "source": "Football365",
-    "published": "2026-12-15T14:25:59+00:00",
-    "sent_at": "2026-12-15T14:31:10.296193+00:00"
-  },
-  "https://football-italia.net/juventus-record-teams-survival-concerns-deep": {
-    "title": "Juventus’ record against teams fighting for survival deepens concerns",
-    "normalized_title": "juventus record against teams fighting for survival deepens concerns",
-    "source": "Football Italia",
-    "published": "2026-12-15T14:28:47+00:00",
-    "sent_at": "2026-12-15T14:31:20.550026+00:00"
-  },
   "https://www.cbssports.com/soccer/news/bologna-vs-palermo-live-stream-projected-lineups-how-to-watch-coppa-italia-prediction-odds-pick": {
     "title": "Bologna vs. Palermo live stream, projected lineups: How to watch Coppa Italia, prediction, odds, pick",
     "normalized_title": "bologna vs palermo live stream projected lineups how to watch coppa italia prediction odds pick",
@@ -13127,18 +13071,18 @@
         "last_reason": "The report only mentions vague interest in a winter move without a confirmed bid, agreement, or signed contract."
       },
       "url:https://www.football365.com/news/man-utd-choose-three-top-priority-striker-targets-romano-reveals-two-say-yes-signing": {
-        "count": 1,
+        "count": 2,
         "title": "Man Utd choose THREE top priority striker targets as Romano reveals TWO will say yes to signing",
         "link": "https://www.football365.com/news/man-utd-choose-three-top-priority-striker-targets-romano-reveals-two-say-yes-signing",
-        "last_score": 53,
-        "last_reason": "The report discusses general target identification and speculative interest rather than a confirmed transfer or decisive negotiation."
+        "last_score": 68,
+        "last_reason": "The summary is vague, mentioning unidentified targets and general speculation about winter transfer window intentions without concrete confirmed bids or official agreements."
       },
       "title:man utd choose three top priority striker targets as romano reveals two will say yes to signing": {
-        "count": 1,
+        "count": 2,
         "title": "Man Utd choose THREE top priority striker targets as Romano reveals TWO will say yes to signing",
         "link": "https://www.football365.com/news/man-utd-choose-three-top-priority-striker-targets-romano-reveals-two-say-yes-signing",
-        "last_score": 53,
-        "last_reason": "The report discusses general target identification and speculative interest rather than a confirmed transfer or decisive negotiation."
+        "last_score": 68,
+        "last_reason": "The summary is vague, mentioning unidentified targets and general speculation about winter transfer window intentions without concrete confirmed bids or official agreements."
       }
     },
     "blacklist": {
@@ -17149,6 +17093,18 @@
         "link": "https://frenchfootballweekly.com/2026/12/22/paris-fc-is-heading-towards-abdoul-kone-for-this-winter",
         "rejections": 2,
         "reason": "The report only mentions vague interest in a winter move without a confirmed bid, agreement, or signed contract."
+      },
+      "url:https://www.football365.com/news/man-utd-choose-three-top-priority-striker-targets-romano-reveals-two-say-yes-signing": {
+        "title": "Man Utd choose THREE top priority striker targets as Romano reveals TWO will say yes to signing",
+        "link": "https://www.football365.com/news/man-utd-choose-three-top-priority-striker-targets-romano-reveals-two-say-yes-signing",
+        "rejections": 2,
+        "reason": "The summary is vague, mentioning unidentified targets and general speculation about winter transfer window intentions without concrete confirmed bids or official agreements."
+      },
+      "title:man utd choose three top priority striker targets as romano reveals two will say yes to signing": {
+        "title": "Man Utd choose THREE top priority striker targets as Romano reveals TWO will say yes to signing",
+        "link": "https://www.football365.com/news/man-utd-choose-three-top-priority-striker-targets-romano-reveals-two-say-yes-signing",
+        "rejections": 2,
+        "reason": "The summary is vague, mentioning unidentified targets and general speculation about winter transfer window intentions without concrete confirmed bids or official agreements."
       }
     }
   },
@@ -17774,5 +17730,12 @@
     "source": "Football365",
     "published": "2026-12-22T13:55:58+00:00",
     "sent_at": "2026-12-22T14:06:19.115161+00:00"
+  },
+  "https://football-italia.net/lecce-steer-away-from-cannavaro-look-elsewhere": {
+    "title": "Lecce steer away from Cannavaro and look elsewhere after Di Francesco resignation",
+    "normalized_title": "lecce steer away from cannavaro and look elsewhere after di francesco resignation",
+    "source": "Football Italia",
+    "published": "2026-12-22T14:16:27+00:00",
+    "sent_at": "2026-12-22T14:31:43.489107+00:00"
   }
 }
