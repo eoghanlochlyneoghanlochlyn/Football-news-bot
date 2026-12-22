@@ -12392,18 +12392,18 @@
         "last_reason": "Player complaints about refereeing after a match are routine reactions and do not meet the threshold for major news."
       },
       "url:https://frenchfootballweekly.com/2026/12/21/la-liga-wants-to-take-over-javier-tebas": {
-        "count": 1,
+        "count": 2,
         "title": "La Liga wants to take over Javier Tebas!",
         "link": "https://frenchfootballweekly.com/2026/12/21/la-liga-wants-to-take-over-javier-tebas",
-        "last_score": 55,
-        "last_reason": "The summary is too vague and lacks sufficient concrete details about a major governance or institutional decision."
+        "last_score": 30,
+        "last_reason": "The summary is too vague and lacks concrete details regarding a governance development."
       },
       "title:la liga wants to take over javier tebas": {
-        "count": 1,
+        "count": 2,
         "title": "La Liga wants to take over Javier Tebas!",
         "link": "https://frenchfootballweekly.com/2026/12/21/la-liga-wants-to-take-over-javier-tebas",
-        "last_score": 55,
-        "last_reason": "The summary is too vague and lacks sufficient concrete details about a major governance or institutional decision."
+        "last_score": 30,
+        "last_reason": "The summary is too vague and lacks concrete details regarding a governance development."
       }
     },
     "blacklist": {
@@ -15142,6 +15142,18 @@
         "link": "https://frenchfootballweekly.com/2026/12/21/ac-milan-mike-maignan-rants-against-refereeing",
         "rejections": 2,
         "reason": "Player complaints about refereeing after a match are routine reactions and do not meet the threshold for major news."
+      },
+      "url:https://frenchfootballweekly.com/2026/12/21/la-liga-wants-to-take-over-javier-tebas": {
+        "title": "La Liga wants to take over Javier Tebas!",
+        "link": "https://frenchfootballweekly.com/2026/12/21/la-liga-wants-to-take-over-javier-tebas",
+        "rejections": 2,
+        "reason": "The summary is too vague and lacks concrete details regarding a governance development."
+      },
+      "title:la liga wants to take over javier tebas": {
+        "title": "La Liga wants to take over Javier Tebas!",
+        "link": "https://frenchfootballweekly.com/2026/12/21/la-liga-wants-to-take-over-javier-tebas",
+        "rejections": 2,
+        "reason": "The summary is too vague and lacks concrete details regarding a governance development."
       }
     }
   },
