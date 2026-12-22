@@ -1,11 +1,4 @@
 {
-  "https://frenchfootballweekly.com/2026/12/15/manchester-united-seriously-worries-england-bayern-sinks-into-crisis": {
-    "title": "Manchester United seriously worries England, Bayern sinks into crisis",
-    "normalized_title": "manchester united seriously worries england bayern sinks into crisis",
-    "source": "French Football Weekly",
-    "published": "2026-12-15T07:20:21+00:00",
-    "sent_at": "2026-12-15T07:21:08.805722+00:00"
-  },
   "https://www.football365.com/news/carabao-cup-quarter-finalists-ranked-how-much-should-go-for-it": {
     "title": "Carabao Cup quarter-finalists ranked by how much they should care",
     "normalized_title": "carabao cup quarter-finalists ranked by how much they should care",
@@ -12518,18 +12511,46 @@
         "last_reason": "Speculative opinion article regarding academy players and team struggles rather than a concrete development."
       },
       "url:https://frenchfootballweekly.com/2026/12/22/bayer-leverkusen-afonso-moreira-finally-silences-the-critics": {
-        "count": 1,
+        "count": 2,
         "title": "Bayer Leverkusen: Afonso Moreira finally silences the critics",
         "link": "https://frenchfootballweekly.com/2026/12/22/bayer-leverkusen-afonso-moreira-finally-silences-the-critics",
-        "last_score": 25,
-        "last_reason": "Generic opinion piece about a player's performance without concrete news or official announcements."
+        "last_score": 20,
+        "last_reason": "Generic player evaluation and opinion piece lacking hard news or official developments."
       },
       "title:bayer leverkusen afonso moreira finally silences the critics": {
-        "count": 1,
+        "count": 2,
         "title": "Bayer Leverkusen: Afonso Moreira finally silences the critics",
         "link": "https://frenchfootballweekly.com/2026/12/22/bayer-leverkusen-afonso-moreira-finally-silences-the-critics",
-        "last_score": 25,
-        "last_reason": "Generic opinion piece about a player's performance without concrete news or official announcements."
+        "last_score": 20,
+        "last_reason": "Generic player evaluation and opinion piece lacking hard news or official developments."
+      },
+      "url:https://bulinews.com/bundesliga-trio-weigh-january-move-for-danish-international": {
+        "count": 1,
+        "title": "Bundesliga trio target Danish international ahead of January window",
+        "link": "https://bulinews.com/bundesliga-trio-weigh-january-move-for-danish-international",
+        "last_score": 40,
+        "last_reason": "Vague reported interest from multiple clubs ahead of the window without a formal bid or advanced negotiation."
+      },
+      "title:bundesliga trio target danish international ahead of january window": {
+        "count": 1,
+        "title": "Bundesliga trio target Danish international ahead of January window",
+        "link": "https://bulinews.com/bundesliga-trio-weigh-january-move-for-danish-international",
+        "last_score": 40,
+        "last_reason": "Vague reported interest from multiple clubs ahead of the window without a formal bid or advanced negotiation."
+      },
+      "url:https://www.caughtoffside.com/2026/12/22/psg-cool-interest-in-promising-young-attacker-arsenal": {
+        "count": 1,
+        "title": "PSG cool interest in promising young attacker giving Arsenal major boost to sign him",
+        "link": "https://www.caughtoffside.com/2026/12/22/psg-cool-interest-in-promising-young-attacker-arsenal",
+        "last_score": 63,
+        "last_reason": "Speculative report regarding one club cooling interest and potential remaining suitors, lacking a firm bid or decisive negotiation."
+      },
+      "title:psg cool interest in promising young attacker giving arsenal major boost to sign him": {
+        "count": 1,
+        "title": "PSG cool interest in promising young attacker giving Arsenal major boost to sign him",
+        "link": "https://www.caughtoffside.com/2026/12/22/psg-cool-interest-in-promising-young-attacker-arsenal",
+        "last_score": 63,
+        "last_reason": "Speculative report regarding one club cooling interest and potential remaining suitors, lacking a firm bid or decisive negotiation."
       }
     },
     "blacklist": {
@@ -15484,6 +15505,18 @@
         "link": "https://www.footballfancast.com/spurs-new-will-lankshear-ready-to-replace-dominic-solanke-oliver-boast",
         "rejections": 2,
         "reason": "Speculative opinion article regarding academy players and team struggles rather than a concrete development."
+      },
+      "url:https://frenchfootballweekly.com/2026/12/22/bayer-leverkusen-afonso-moreira-finally-silences-the-critics": {
+        "title": "Bayer Leverkusen: Afonso Moreira finally silences the critics",
+        "link": "https://frenchfootballweekly.com/2026/12/22/bayer-leverkusen-afonso-moreira-finally-silences-the-critics",
+        "rejections": 2,
+        "reason": "Generic player evaluation and opinion piece lacking hard news or official developments."
+      },
+      "title:bayer leverkusen afonso moreira finally silences the critics": {
+        "title": "Bayer Leverkusen: Afonso Moreira finally silences the critics",
+        "link": "https://frenchfootballweekly.com/2026/12/22/bayer-leverkusen-afonso-moreira-finally-silences-the-critics",
+        "rejections": 2,
+        "reason": "Generic player evaluation and opinion piece lacking hard news or official developments."
       }
     }
   },
