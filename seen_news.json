@@ -1,11 +1,4 @@
 {
-  "https://football-italia.net/icardi-agent-reveals-contact-with-lazio": {
-    "title": "Icardi agent reveals: “Contact with Lazio all summer”",
-    "normalized_title": "icardi agent reveals contact with lazio all summer",
-    "source": "Football Italia",
-    "published": "2026-12-15T17:45:00+00:00",
-    "sent_at": "2026-12-15T17:46:18.340955+00:00"
-  },
   "https://www.football365.com/match-preview/liverpool-vs-bournemouth-prediction-gakpo-to-fire-reds-into-the-carabao-cup-semi-finals": {
     "title": "Liverpool vs Bournemouth prediction: Gakpo to fire Reds into the Carabao Cup semi-finals",
     "normalized_title": "liverpool vs bournemouth prediction gakpo to fire reds into the carabao cup semi-finals",
@@ -13393,18 +13386,46 @@
         "last_reason": "A minute of silence before a match is a standard ceremonial protocol and does not constitute major competitive or governance news."
       },
       "url:https://thehardtackle.com/opinion/three-potential-ollie-watkins-alternatives-for-manchester-united": {
-        "count": 1,
+        "count": 2,
         "title": "Three potential Ollie Watkins alternatives for Manchester United",
         "link": "https://thehardtackle.com/opinion/three-potential-ollie-watkins-alternatives-for-manchester-united",
         "last_score": 28,
-        "last_reason": "Routine speculative list of alternative transfer targets."
+        "last_reason": "This is a speculative opinion piece listing potential alternatives for a player, which qualifies as routine transfer speculation and unsupported claims."
       },
       "title:three potential ollie watkins alternatives for manchester united": {
-        "count": 1,
+        "count": 2,
         "title": "Three potential Ollie Watkins alternatives for Manchester United",
         "link": "https://thehardtackle.com/opinion/three-potential-ollie-watkins-alternatives-for-manchester-united",
         "last_score": 28,
-        "last_reason": "Routine speculative list of alternative transfer targets."
+        "last_reason": "This is a speculative opinion piece listing potential alternatives for a player, which qualifies as routine transfer speculation and unsupported claims."
+      },
+      "url:https://football-italia.net/everything-to-know-supercoppa-italiana": {
+        "count": 1,
+        "title": "Everything you need to know about the Supercoppa Italiana: Form, team news, past winners",
+        "link": "https://football-italia.net/everything-to-know-supercoppa-italiana",
+        "last_score": 55,
+        "last_reason": "This is a routine match preview containing form guides, team news, and background information for the Supercoppa Italiana, which falls under prohibited preview content."
+      },
+      "title:everything you need to know about the supercoppa italiana form team news past winners": {
+        "count": 1,
+        "title": "Everything you need to know about the Supercoppa Italiana: Form, team news, past winners",
+        "link": "https://football-italia.net/everything-to-know-supercoppa-italiana",
+        "last_score": 55,
+        "last_reason": "This is a routine match preview containing form guides, team news, and background information for the Supercoppa Italiana, which falls under prohibited preview content."
+      },
+      "url:https://www.football365.com/news/man-city-agree-deal-nico-o-reilly-chelsea": {
+        "count": 1,
+        "title": "Man City agree deal with ‘top talent’ to stun Chelsea – Fabrizio Romano",
+        "link": "https://www.football365.com/news/man-city-agree-deal-nico-o-reilly-chelsea",
+        "last_score": 68,
+        "last_reason": "The summary mentions an agreed deal with a top talent but lacks specific names or concrete official confirmation beyond a generic insider report, making it insufficient for publication."
+      },
+      "title:man city agree deal with top talent to stun chelsea – fabrizio romano": {
+        "count": 1,
+        "title": "Man City agree deal with ‘top talent’ to stun Chelsea – Fabrizio Romano",
+        "link": "https://www.football365.com/news/man-city-agree-deal-nico-o-reilly-chelsea",
+        "last_score": 68,
+        "last_reason": "The summary mentions an agreed deal with a top talent but lacks specific names or concrete official confirmation beyond a generic insider report, making it insufficient for publication."
       }
     },
     "blacklist": {
@@ -17955,6 +17976,18 @@
         "link": "https://football-italia.net/why-inter-and-lazio-supercup-minutes-silence",
         "rejections": 2,
         "reason": "A minute of silence before a match is a standard ceremonial protocol and does not constitute major competitive or governance news."
+      },
+      "url:https://thehardtackle.com/opinion/three-potential-ollie-watkins-alternatives-for-manchester-united": {
+        "title": "Three potential Ollie Watkins alternatives for Manchester United",
+        "link": "https://thehardtackle.com/opinion/three-potential-ollie-watkins-alternatives-for-manchester-united",
+        "rejections": 2,
+        "reason": "This is a speculative opinion piece listing potential alternatives for a player, which qualifies as routine transfer speculation and unsupported claims."
+      },
+      "title:three potential ollie watkins alternatives for manchester united": {
+        "title": "Three potential Ollie Watkins alternatives for Manchester United",
+        "link": "https://thehardtackle.com/opinion/three-potential-ollie-watkins-alternatives-for-manchester-united",
+        "rejections": 2,
+        "reason": "This is a speculative opinion piece listing potential alternatives for a player, which qualifies as routine transfer speculation and unsupported claims."
       }
     }
   },
@@ -18678,5 +18711,12 @@
     "source": "Football Italia",
     "published": "2026-12-22T17:42:25+00:00",
     "sent_at": "2026-12-22T17:46:40.391295+00:00"
+  },
+  "https://as.com/futbol/oficial-patri-2029-f202612-n": {
+    "title": "Oficial: Patri, 2029",
+    "normalized_title": "oficial patri 2029",
+    "source": "AS - Barcelona",
+    "published": "2026-12-22T17:47:49+00:00",
+    "sent_at": "2026-12-22T17:51:24.369544+00:00"
   }
 }
