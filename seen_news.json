@@ -12469,18 +12469,32 @@
         "last_reason": "General roundup containing routine speculation and multiple unsubstantiated transfer claims."
       },
       "url:https://thehardtackle.com/transfer-news/2026/12/22/rio-ngumoha-stalling-liverpool-renewal-but-bayern-munich-move-ruled-out": {
-        "count": 1,
+        "count": 2,
         "title": "Rio Ngumoha stalling Liverpool renewal, but Bayern Munich move ruled out",
         "link": "https://thehardtackle.com/transfer-news/2026/12/22/rio-ngumoha-stalling-liverpool-renewal-but-bayern-munich-move-ruled-out",
-        "last_score": 53,
-        "last_reason": "Speculative contract renewal talk and ruled-out moves without an official agreement or decisive development."
+        "last_score": 58,
+        "last_reason": "Deals with routine contract stalling and speculation regarding a young player without a definitive transfer outcome."
       },
       "title:rio ngumoha stalling liverpool renewal but bayern munich move ruled out": {
-        "count": 1,
+        "count": 2,
         "title": "Rio Ngumoha stalling Liverpool renewal, but Bayern Munich move ruled out",
         "link": "https://thehardtackle.com/transfer-news/2026/12/22/rio-ngumoha-stalling-liverpool-renewal-but-bayern-munich-move-ruled-out",
-        "last_score": 53,
-        "last_reason": "Speculative contract renewal talk and ruled-out moves without an official agreement or decisive development."
+        "last_score": 58,
+        "last_reason": "Deals with routine contract stalling and speculation regarding a young player without a definitive transfer outcome."
+      },
+      "url:https://www.fourfourtwo.com/competition/the-four-premier-league-teams-that-beat-the-bottom-at-christmas-curse": {
+        "count": 1,
+        "title": "The four Premier League teams that beat the bottom-at-Christmas curse",
+        "link": "https://www.fourfourtwo.com/competition/the-four-premier-league-teams-that-beat-the-bottom-at-christmas-curse",
+        "last_score": 40,
+        "last_reason": "An evergreen statistical listicle and historical trivia piece rather than breaking or urgent news."
+      },
+      "title:the four premier league teams that beat the bottom-at-christmas curse": {
+        "count": 1,
+        "title": "The four Premier League teams that beat the bottom-at-Christmas curse",
+        "link": "https://www.fourfourtwo.com/competition/the-four-premier-league-teams-that-beat-the-bottom-at-christmas-curse",
+        "last_score": 40,
+        "last_reason": "An evergreen statistical listicle and historical trivia piece rather than breaking or urgent news."
       }
     },
     "blacklist": {
@@ -15363,6 +15377,18 @@
         "link": "https://thehardtackle.com/opinion/premier-league-roundup-manchester-city-appeal-concludes-ollie-watkins-snubs-manchester-united-and-more",
         "rejections": 2,
         "reason": "General roundup containing routine speculation and multiple unsubstantiated transfer claims."
+      },
+      "url:https://thehardtackle.com/transfer-news/2026/12/22/rio-ngumoha-stalling-liverpool-renewal-but-bayern-munich-move-ruled-out": {
+        "title": "Rio Ngumoha stalling Liverpool renewal, but Bayern Munich move ruled out",
+        "link": "https://thehardtackle.com/transfer-news/2026/12/22/rio-ngumoha-stalling-liverpool-renewal-but-bayern-munich-move-ruled-out",
+        "rejections": 2,
+        "reason": "Deals with routine contract stalling and speculation regarding a young player without a definitive transfer outcome."
+      },
+      "title:rio ngumoha stalling liverpool renewal but bayern munich move ruled out": {
+        "title": "Rio Ngumoha stalling Liverpool renewal, but Bayern Munich move ruled out",
+        "link": "https://thehardtackle.com/transfer-news/2026/12/22/rio-ngumoha-stalling-liverpool-renewal-but-bayern-munich-move-ruled-out",
+        "rejections": 2,
+        "reason": "Deals with routine contract stalling and speculation regarding a young player without a definitive transfer outcome."
       }
     }
   },
