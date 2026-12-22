@@ -1,11 +1,4 @@
 {
-  "https://www.101greatgoals.com/football/real-zaragoza-0-3-barcelona-report-result-goals": {
-    "title": "Real Zaragoza 0-3 Barcelona: Cancelo assists three before seeing red in Copa del Rey win",
-    "normalized_title": "real zaragoza 0-3 barcelona cancelo assists three before seeing red in copa del rey win",
-    "source": "101 Great Goals",
-    "published": "2026-12-15T22:11:19+00:00",
-    "sent_at": "2026-12-15T22:15:55.340593+00:00"
-  },
   "https://frenchfootballweekly.com/2026/12/15/adriano-galliani-new-president-of-the-italian-football-federation": {
     "title": "Adriano Galliani new president of the Italian Football Federation",
     "normalized_title": "adriano galliani new president of the italian football federation",
@@ -13624,32 +13617,46 @@
         "last_reason": "Routine player statistics and metrics list which does not meet the news value threshold."
       },
       "url:https://as.com/opinion/los-gatos-no-son-el-problema-de-mourinho-f202612-n": {
-        "count": 1,
+        "count": 2,
         "title": "Los gatos no son el problema de Mourinho",
         "link": "https://as.com/opinion/los-gatos-no-son-el-problema-de-mourinho-f202612-n",
-        "last_score": 35,
-        "last_reason": "Generic opinion and commentary piece on Jose Mourinho's stint at Real Madrid rather than hard news."
+        "last_score": 40,
+        "last_reason": "This is an opinion-based column and editorial commentary rather than hard news."
       },
       "title:los gatos no son el problema de mourinho": {
-        "count": 1,
+        "count": 2,
         "title": "Los gatos no son el problema de Mourinho",
         "link": "https://as.com/opinion/los-gatos-no-son-el-problema-de-mourinho-f202612-n",
-        "last_score": 35,
-        "last_reason": "Generic opinion and commentary piece on Jose Mourinho's stint at Real Madrid rather than hard news."
+        "last_score": 40,
+        "last_reason": "This is an opinion-based column and editorial commentary rather than hard news."
       },
       "url:https://www.football365.com/news/premier-league-power-rankings-2026-27-haaland": {
-        "count": 1,
+        "count": 2,
         "title": "Premier League Power Rankings: Wirtz, Trafford, Gross, Manzambi all rise",
         "link": "https://www.football365.com/news/premier-league-power-rankings-2026-27-haaland",
-        "last_score": 15,
-        "last_reason": "Power rankings and listicle content without significant news value."
+        "last_score": 20,
+        "last_reason": "Routine power rankings and lists without significant news value."
       },
       "title:premier league power rankings wirtz trafford gross manzambi all rise": {
-        "count": 1,
+        "count": 2,
         "title": "Premier League Power Rankings: Wirtz, Trafford, Gross, Manzambi all rise",
         "link": "https://www.football365.com/news/premier-league-power-rankings-2026-27-haaland",
-        "last_score": 15,
-        "last_reason": "Power rankings and listicle content without significant news value."
+        "last_score": 20,
+        "last_reason": "Routine power rankings and lists without significant news value."
+      },
+      "url:https://www.football365.com/news/man-utd-handed-golden-opportunity-sign-prolific-striker-open-january-switch": {
+        "count": 1,
+        "title": "Man Utd handed golden opportunity to sign prolific striker ‘open’ to January switch",
+        "link": "https://www.football365.com/news/man-utd-handed-golden-opportunity-sign-prolific-striker-open-january-switch",
+        "last_score": 58,
+        "last_reason": "Vague transfer speculation and links without a confirmed bid or concrete negotiation."
+      },
+      "title:man utd handed golden opportunity to sign prolific striker open to january switch": {
+        "count": 1,
+        "title": "Man Utd handed golden opportunity to sign prolific striker ‘open’ to January switch",
+        "link": "https://www.football365.com/news/man-utd-handed-golden-opportunity-sign-prolific-striker-open-january-switch",
+        "last_score": 58,
+        "last_reason": "Vague transfer speculation and links without a confirmed bid or concrete negotiation."
       }
     },
     "blacklist": {
@@ -18680,6 +18687,30 @@
         "link": "https://www.football365.com/news/premier-league-player-stats-leaders-2026-27-season",
         "rejections": 2,
         "reason": "Routine player statistics and metrics list which does not meet the news value threshold."
+      },
+      "url:https://as.com/opinion/los-gatos-no-son-el-problema-de-mourinho-f202612-n": {
+        "title": "Los gatos no son el problema de Mourinho",
+        "link": "https://as.com/opinion/los-gatos-no-son-el-problema-de-mourinho-f202612-n",
+        "rejections": 2,
+        "reason": "This is an opinion-based column and editorial commentary rather than hard news."
+      },
+      "title:los gatos no son el problema de mourinho": {
+        "title": "Los gatos no son el problema de Mourinho",
+        "link": "https://as.com/opinion/los-gatos-no-son-el-problema-de-mourinho-f202612-n",
+        "rejections": 2,
+        "reason": "This is an opinion-based column and editorial commentary rather than hard news."
+      },
+      "url:https://www.football365.com/news/premier-league-power-rankings-2026-27-haaland": {
+        "title": "Premier League Power Rankings: Wirtz, Trafford, Gross, Manzambi all rise",
+        "link": "https://www.football365.com/news/premier-league-power-rankings-2026-27-haaland",
+        "rejections": 2,
+        "reason": "Routine power rankings and lists without significant news value."
+      },
+      "title:premier league power rankings wirtz trafford gross manzambi all rise": {
+        "title": "Premier League Power Rankings: Wirtz, Trafford, Gross, Manzambi all rise",
+        "link": "https://www.football365.com/news/premier-league-power-rankings-2026-27-haaland",
+        "rejections": 2,
+        "reason": "Routine power rankings and lists without significant news value."
       }
     }
   },
