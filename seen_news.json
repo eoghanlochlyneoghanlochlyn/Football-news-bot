@@ -1,18 +1,4 @@
 {
-  "https://thehardtackle.com/transfer-news/2026/12/15/arsenal-rival-manchester-united-in-alex-freeman-pursuit": {
-    "title": "Arsenal rival Manchester United in Alex Freeman pursuit",
-    "normalized_title": "arsenal rival manchester united in alex freeman pursuit",
-    "source": "The Hard Tackle",
-    "published": "2026-12-15T08:42:05+00:00",
-    "sent_at": "2026-12-15T09:25:51.916912+00:00"
-  },
-  "https://thehardtackle.com/transfer-news/2026/12/15/crystal-palace-set-for-talks-with-aston-villa-to-terminate-evann-guessand-loan-deal": {
-    "title": "Crystal Palace set for talks with Aston Villa to terminate Evann Guessand loan deal",
-    "normalized_title": "crystal palace set for talks with aston villa to terminate evann guessand loan deal",
-    "source": "The Hard Tackle",
-    "published": "2026-12-15T08:42:11+00:00",
-    "sent_at": "2026-12-15T09:25:59.869300+00:00"
-  },
   "https://thehardtackle.com/transfer-news/2026/12/15/arsenal-chelsea-fulham-keen-on-signing-kike-salas": {
     "title": "Arsenal, Chelsea, Fulham keen on signing Kike Salas",
     "normalized_title": "arsenal chelsea fulham keen on signing kike salas",
@@ -12735,18 +12721,18 @@
         "last_reason": "The report covers ongoing contract talks and transfer interest in a young player without a finalized transfer or official agreement."
       },
       "url:https://frenchfootballweekly.com/2026/12/22/olympique-lyonnais-is-heading-towards-barca-nugget-hamza-abdelkarim": {
-        "count": 1,
+        "count": 2,
         "title": "Olympique Lyonnais is heading towards Barça nugget Hamza Abdelkarim!",
         "link": "https://frenchfootballweekly.com/2026/12/22/olympique-lyonnais-is-heading-towards-barca-nugget-hamza-abdelkarim",
-        "last_score": 48,
-        "last_reason": "The summary is too vague and merely suggests a potential interest without concrete details of a signed deal or official negotiation."
+        "last_score": 58,
+        "last_reason": "The summary is too vague and brief to establish a concrete transfer development or official negotiation."
       },
       "title:olympique lyonnais is heading towards barça nugget hamza abdelkarim": {
-        "count": 1,
+        "count": 2,
         "title": "Olympique Lyonnais is heading towards Barça nugget Hamza Abdelkarim!",
         "link": "https://frenchfootballweekly.com/2026/12/22/olympique-lyonnais-is-heading-towards-barca-nugget-hamza-abdelkarim",
-        "last_score": 48,
-        "last_reason": "The summary is too vague and merely suggests a potential interest without concrete details of a signed deal or official negotiation."
+        "last_score": 58,
+        "last_reason": "The summary is too vague and brief to establish a concrete transfer development or official negotiation."
       }
     },
     "blacklist": {
@@ -16073,6 +16059,18 @@
         "link": "https://www.caughtoffside.com/2026/12/22/not-for-sale-liverpool-stand-firm-winger-continue-drag-on",
         "rejections": 2,
         "reason": "The report covers ongoing contract talks and transfer interest in a young player without a finalized transfer or official agreement."
+      },
+      "url:https://frenchfootballweekly.com/2026/12/22/olympique-lyonnais-is-heading-towards-barca-nugget-hamza-abdelkarim": {
+        "title": "Olympique Lyonnais is heading towards Barça nugget Hamza Abdelkarim!",
+        "link": "https://frenchfootballweekly.com/2026/12/22/olympique-lyonnais-is-heading-towards-barca-nugget-hamza-abdelkarim",
+        "rejections": 2,
+        "reason": "The summary is too vague and brief to establish a concrete transfer development or official negotiation."
+      },
+      "title:olympique lyonnais is heading towards barça nugget hamza abdelkarim": {
+        "title": "Olympique Lyonnais is heading towards Barça nugget Hamza Abdelkarim!",
+        "link": "https://frenchfootballweekly.com/2026/12/22/olympique-lyonnais-is-heading-towards-barca-nugget-hamza-abdelkarim",
+        "rejections": 2,
+        "reason": "The summary is too vague and brief to establish a concrete transfer development or official negotiation."
       }
     }
   },
@@ -16579,5 +16577,19 @@
     "source": "CaughtOffside",
     "published": "2026-12-22T09:07:52+00:00",
     "sent_at": "2026-12-22T09:11:45.178509+00:00"
+  },
+  "https://football-italia.net/juventus-and-napoli-defender-swap-deal-january": {
+    "title": "Juventus and Napoli consider defender swap deal in January",
+    "normalized_title": "juventus and napoli consider defender swap deal in january",
+    "source": "Football Italia",
+    "published": "2026-12-22T09:19:47+00:00",
+    "sent_at": "2026-12-22T09:26:07.436294+00:00"
+  },
+  "https://www.football365.com/news/man-utd-romano-reveals-decision-simakan-joining-red-devils-striker-solution": {
+    "title": "Man Utd: Romano reveals decision on Simakan joining Red Devils on loan in January and striker ‘solution’",
+    "normalized_title": "man utd romano reveals decision on simakan joining red devils on loan in january and striker solution",
+    "source": "Football365",
+    "published": "2026-12-22T09:24:20+00:00",
+    "sent_at": "2026-12-22T09:26:23.331362+00:00"
   }
 }
