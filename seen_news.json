@@ -1,11 +1,4 @@
 {
-  "https://www.bbc.co.uk/sport/football/articles/cqpv9gm1dlvpo": {
-    "title": "Why McBurnie got yellow card for mask celebration",
-    "normalized_title": "why mcburnie got yellow card for mask celebration",
-    "source": "BBC Sport",
-    "published": "2026-12-15T12:08:58+00:00",
-    "sent_at": "2026-12-15T12:15:53.602647+00:00"
-  },
   "https://thehardtackle.com/transfer-news/2026/12/15/aston-villa-will-sanction-tammy-abraham-sale-if-they-sign-a-replacement-ollie-watkins-move-considered": {
     "title": "Aston Villa will sanction Tammy Abraham sale if they sign a replacement, Ollie Watkins move considered",
     "normalized_title": "aston villa will sanction tammy abraham sale if they sign a replacement ollie watkins move considered",
@@ -12889,18 +12882,32 @@
         "last_reason": "Trivia and statistical coincidence linking Christmas lottery numbers to historical football titles, lacking material news value."
       },
       "url:https://football-italia.net/ferrara-hits-back-de-laurentiis-not-naples": {
-        "count": 1,
+        "count": 2,
         "title": "Ferrara hits back at De Laurentiis again: ‘I don’t think he’s from Naples’",
         "link": "https://football-italia.net/ferrara-hits-back-de-laurentiis-not-naples",
-        "last_score": 40,
-        "last_reason": "Routine media back-and-forth and personal remarks between a former player and a club president, lacking material sporting news value."
+        "last_score": 45,
+        "last_reason": "Routine punditry and public back-and-forth between Ciro Ferrara and Aurelio De Laurentiis, lacking material competitive or structural news."
       },
       "title:ferrara hits back at de laurentiis again i dont think hes from naples": {
-        "count": 1,
+        "count": 2,
         "title": "Ferrara hits back at De Laurentiis again: ‘I don’t think he’s from Naples’",
         "link": "https://football-italia.net/ferrara-hits-back-de-laurentiis-not-naples",
-        "last_score": 40,
-        "last_reason": "Routine media back-and-forth and personal remarks between a former player and a club president, lacking material sporting news value."
+        "last_score": 45,
+        "last_reason": "Routine punditry and public back-and-forth between Ciro Ferrara and Aurelio De Laurentiis, lacking material competitive or structural news."
+      },
+      "url:https://www.football365.com/news/manchester-united-miracle-impossible-escape-crushing-fresh-blow": {
+        "count": 1,
+        "title": "Manchester United need ‘miracle’ for ‘impossible’ escape after crushing ‘fresh blow’",
+        "link": "https://www.football365.com/news/manchester-united-miracle-impossible-escape-crushing-fresh-blow",
+        "last_score": 48,
+        "last_reason": "Vague opinion and commentary piece on Manchester United's struggles without specific new factual developments."
+      },
+      "title:manchester united need miracle for impossible escape after crushing fresh blow": {
+        "count": 1,
+        "title": "Manchester United need ‘miracle’ for ‘impossible’ escape after crushing ‘fresh blow’",
+        "link": "https://www.football365.com/news/manchester-united-miracle-impossible-escape-crushing-fresh-blow",
+        "last_score": 48,
+        "last_reason": "Vague opinion and commentary piece on Manchester United's struggles without specific new factual developments."
       }
     },
     "blacklist": {
@@ -16587,6 +16594,18 @@
         "link": "https://as.com/actualidad/sorteos/titulos-para-real-madrid-y-atletico-lo-que-pasa-cuando-el-gordo-de-la-loteria-de-navidad-acaba-en-6-f202612-n",
         "rejections": 2,
         "reason": "Trivia and statistical coincidence linking Christmas lottery numbers to historical football titles, lacking material news value."
+      },
+      "url:https://football-italia.net/ferrara-hits-back-de-laurentiis-not-naples": {
+        "title": "Ferrara hits back at De Laurentiis again: ‘I don’t think he’s from Naples’",
+        "link": "https://football-italia.net/ferrara-hits-back-de-laurentiis-not-naples",
+        "rejections": 2,
+        "reason": "Routine punditry and public back-and-forth between Ciro Ferrara and Aurelio De Laurentiis, lacking material competitive or structural news."
+      },
+      "title:ferrara hits back at de laurentiis again i dont think hes from naples": {
+        "title": "Ferrara hits back at De Laurentiis again: ‘I don’t think he’s from Naples’",
+        "link": "https://football-italia.net/ferrara-hits-back-de-laurentiis-not-naples",
+        "rejections": 2,
+        "reason": "Routine punditry and public back-and-forth between Ciro Ferrara and Aurelio De Laurentiis, lacking material competitive or structural news."
       }
     }
   },
