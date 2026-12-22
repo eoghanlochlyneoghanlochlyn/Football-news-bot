@@ -1,11 +1,4 @@
 {
-  "https://www.caughtoffside.com/2026/12/15/man-united-eye-prolific-16-goal-striker-as-sesko-injury-creates-attacking-concern": {
-    "title": "Man United eye prolific 16-goal striker as Sesko injury creates attacking concern",
-    "normalized_title": "man united eye prolific 16-goal striker as sesko injury creates attacking concern",
-    "source": "CaughtOffside",
-    "published": "2026-12-15T16:21:28+00:00",
-    "sent_at": "2026-12-15T16:25:58.588943+00:00"
-  },
   "https://www.cbssports.com/soccer/news/cbs-sports-unveils-2027-nwsl-broadcast-schedule-championship-to-air-in-primetime-on-cbs-matchups-and-more": {
     "title": "CBS Sports unveils 2027 NWSL broadcast schedule: Championship to air in primetime on CBS, matchups and more",
     "normalized_title": "cbs sports unveils 2027 nwsl broadcast schedule championship to air in primetime on cbs matchups and more",
@@ -13302,18 +13295,18 @@
         "last_reason": "The report discusses vague striker talks for Manchester United without naming a specific concrete target or advanced negotiation."
       },
       "url:https://www.101greatgoals.com/football/internationals/breaking-six-members-of-maradonas-medical-team-face-prison-after-being-found-guilty-of-malpractice": {
-        "count": 1,
+        "count": 2,
         "title": "Six members of Maradona’s medical team face prison after being found guilty of malpractice",
         "link": "https://www.101greatgoals.com/football/internationals/breaking-six-members-of-maradonas-medical-team-face-prison-after-being-found-guilty-of-malpractice",
-        "last_score": 65,
-        "last_reason": "The summary is too vague and lacks sufficient details about the legal verdict regarding Diego Maradona's medical team."
+        "last_score": 50,
+        "last_reason": "The summary is too vague and lacks sufficient details about the verdict and legal developments."
       },
       "title:six members of maradonas medical team face prison after being found guilty of malpractice": {
-        "count": 1,
+        "count": 2,
         "title": "Six members of Maradona’s medical team face prison after being found guilty of malpractice",
         "link": "https://www.101greatgoals.com/football/internationals/breaking-six-members-of-maradonas-medical-team-face-prison-after-being-found-guilty-of-malpractice",
-        "last_score": 65,
-        "last_reason": "The summary is too vague and lacks sufficient details about the legal verdict regarding Diego Maradona's medical team."
+        "last_score": 50,
+        "last_reason": "The summary is too vague and lacks sufficient details about the verdict and legal developments."
       }
     },
     "blacklist": {
@@ -17660,6 +17653,18 @@
         "link": "https://www.footballfancast.com/man-utd-transfers-talks-a-better-signing-than-ollie-watkins-igor-thiago",
         "rejections": 2,
         "reason": "The report discusses vague striker talks for Manchester United without naming a specific concrete target or advanced negotiation."
+      },
+      "url:https://www.101greatgoals.com/football/internationals/breaking-six-members-of-maradonas-medical-team-face-prison-after-being-found-guilty-of-malpractice": {
+        "title": "Six members of Maradona’s medical team face prison after being found guilty of malpractice",
+        "link": "https://www.101greatgoals.com/football/internationals/breaking-six-members-of-maradonas-medical-team-face-prison-after-being-found-guilty-of-malpractice",
+        "rejections": 2,
+        "reason": "The summary is too vague and lacks sufficient details about the verdict and legal developments."
+      },
+      "title:six members of maradonas medical team face prison after being found guilty of malpractice": {
+        "title": "Six members of Maradona’s medical team face prison after being found guilty of malpractice",
+        "link": "https://www.101greatgoals.com/football/internationals/breaking-six-members-of-maradonas-medical-team-face-prison-after-being-found-guilty-of-malpractice",
+        "rejections": 2,
+        "reason": "The summary is too vague and lacks sufficient details about the verdict and legal developments."
       }
     }
   },
