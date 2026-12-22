@@ -12777,18 +12777,18 @@
         "last_reason": "Dart match tip and preview, not football news."
       },
       "url:https://football-italia.net/video-milan-endrick-off-pitch-real-madrid-exit": {
-        "count": 1,
+        "count": 2,
         "title": "Video: Milan target Endrick storms off pitch, fuelling Real Madrid exit speculation",
         "link": "https://football-italia.net/video-milan-endrick-off-pitch-real-madrid-exit",
         "last_score": 68,
-        "last_reason": "Speculation and player reaction regarding Endrick's frustration and potential Real Madrid exit, lacking a formal transfer development."
+        "last_reason": "Speculative report based on a player's emotional reaction and frustration over playing time rather than concrete transfer negotiations."
       },
       "title:video milan target endrick storms off pitch fuelling real madrid exit speculation": {
-        "count": 1,
+        "count": 2,
         "title": "Video: Milan target Endrick storms off pitch, fuelling Real Madrid exit speculation",
         "link": "https://football-italia.net/video-milan-endrick-off-pitch-real-madrid-exit",
         "last_score": 68,
-        "last_reason": "Speculation and player reaction regarding Endrick's frustration and potential Real Madrid exit, lacking a formal transfer development."
+        "last_reason": "Speculative report based on a player's emotional reaction and frustration over playing time rather than concrete transfer negotiations."
       },
       "url:https://bulinews.com/love-playing-joey-felix-nmecha-opens-partnership-veerman": {
         "count": 2,
@@ -12805,32 +12805,32 @@
         "last_reason": "Routine player interview and quotes about midfield partnerships."
       },
       "url:https://www.football365.com/news/tottenham-on-brink-closing-deal-man-utd-target-real-reason-choosing-spurs": {
-        "count": 1,
+        "count": 2,
         "title": "Tottenham now on brink of ‘closing deal’ for Man Utd target as real reason for choosing Spurs revealed",
         "link": "https://www.football365.com/news/tottenham-on-brink-closing-deal-man-utd-target-real-reason-choosing-spurs",
-        "last_score": 70,
-        "last_reason": "Vague speculative report regarding a potential executive or player deal without a confirmed agreement."
+        "last_score": 48,
+        "last_reason": "Vague transfer speculation lacking sufficient detail or concrete confirmation."
       },
       "title:tottenham now on brink of closing deal for man utd target as real reason for choosing spurs revealed": {
-        "count": 1,
+        "count": 2,
         "title": "Tottenham now on brink of ‘closing deal’ for Man Utd target as real reason for choosing Spurs revealed",
         "link": "https://www.football365.com/news/tottenham-on-brink-closing-deal-man-utd-target-real-reason-choosing-spurs",
-        "last_score": 70,
-        "last_reason": "Vague speculative report regarding a potential executive or player deal without a confirmed agreement."
+        "last_score": 48,
+        "last_reason": "Vague transfer speculation lacking sufficient detail or concrete confirmation."
       },
       "url:https://www.football365.com/news/man-utd-survival-guide-10-lessons-bottom-christmas-relegation-avoid": {
-        "count": 1,
+        "count": 2,
         "title": "Man Utd survival guide: 10 lessons from previous bottom-at-Christmas Premier League relegation-dodgers",
         "link": "https://www.football365.com/news/man-utd-survival-guide-10-lessons-bottom-christmas-relegation-avoid",
-        "last_score": 33,
-        "last_reason": "Generic opinion and historical list article regarding relegation survival."
+        "last_score": 38,
+        "last_reason": "Generic analytical article and historical review rather than breaking news."
       },
       "title:man utd survival guide 10 lessons from previous bottom-at-christmas premier league relegation-dodgers": {
-        "count": 1,
+        "count": 2,
         "title": "Man Utd survival guide: 10 lessons from previous bottom-at-Christmas Premier League relegation-dodgers",
         "link": "https://www.football365.com/news/man-utd-survival-guide-10-lessons-bottom-christmas-relegation-avoid",
-        "last_score": 33,
-        "last_reason": "Generic opinion and historical list article regarding relegation survival."
+        "last_score": 38,
+        "last_reason": "Generic analytical article and historical review rather than breaking news."
       }
     },
     "blacklist": {
@@ -16277,6 +16277,42 @@
         "link": "https://bulinews.com/love-playing-joey-felix-nmecha-opens-partnership-veerman",
         "rejections": 2,
         "reason": "Routine player interview and quotes about midfield partnerships."
+      },
+      "url:https://football-italia.net/video-milan-endrick-off-pitch-real-madrid-exit": {
+        "title": "Video: Milan target Endrick storms off pitch, fuelling Real Madrid exit speculation",
+        "link": "https://football-italia.net/video-milan-endrick-off-pitch-real-madrid-exit",
+        "rejections": 2,
+        "reason": "Speculative report based on a player's emotional reaction and frustration over playing time rather than concrete transfer negotiations."
+      },
+      "title:video milan target endrick storms off pitch fuelling real madrid exit speculation": {
+        "title": "Video: Milan target Endrick storms off pitch, fuelling Real Madrid exit speculation",
+        "link": "https://football-italia.net/video-milan-endrick-off-pitch-real-madrid-exit",
+        "rejections": 2,
+        "reason": "Speculative report based on a player's emotional reaction and frustration over playing time rather than concrete transfer negotiations."
+      },
+      "url:https://www.football365.com/news/tottenham-on-brink-closing-deal-man-utd-target-real-reason-choosing-spurs": {
+        "title": "Tottenham now on brink of ‘closing deal’ for Man Utd target as real reason for choosing Spurs revealed",
+        "link": "https://www.football365.com/news/tottenham-on-brink-closing-deal-man-utd-target-real-reason-choosing-spurs",
+        "rejections": 2,
+        "reason": "Vague transfer speculation lacking sufficient detail or concrete confirmation."
+      },
+      "title:tottenham now on brink of closing deal for man utd target as real reason for choosing spurs revealed": {
+        "title": "Tottenham now on brink of ‘closing deal’ for Man Utd target as real reason for choosing Spurs revealed",
+        "link": "https://www.football365.com/news/tottenham-on-brink-closing-deal-man-utd-target-real-reason-choosing-spurs",
+        "rejections": 2,
+        "reason": "Vague transfer speculation lacking sufficient detail or concrete confirmation."
+      },
+      "url:https://www.football365.com/news/man-utd-survival-guide-10-lessons-bottom-christmas-relegation-avoid": {
+        "title": "Man Utd survival guide: 10 lessons from previous bottom-at-Christmas Premier League relegation-dodgers",
+        "link": "https://www.football365.com/news/man-utd-survival-guide-10-lessons-bottom-christmas-relegation-avoid",
+        "rejections": 2,
+        "reason": "Generic analytical article and historical review rather than breaking news."
+      },
+      "title:man utd survival guide 10 lessons from previous bottom-at-christmas premier league relegation-dodgers": {
+        "title": "Man Utd survival guide: 10 lessons from previous bottom-at-Christmas Premier League relegation-dodgers",
+        "link": "https://www.football365.com/news/man-utd-survival-guide-10-lessons-bottom-christmas-relegation-avoid",
+        "rejections": 2,
+        "reason": "Generic analytical article and historical review rather than breaking news."
       }
     }
   },
