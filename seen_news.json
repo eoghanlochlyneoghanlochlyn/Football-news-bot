@@ -1,32 +1,4 @@
 {
-  "https://frenchfootballweekly.com/2026/12/15/premier-league-crazy-draw-between-manchester-city-and-chelsea": {
-    "title": "Premier League: crazy draw between Manchester City and Chelsea!",
-    "normalized_title": "premier league crazy draw between manchester city and chelsea",
-    "source": "French Football Weekly",
-    "published": "2026-12-15T17:20:23+00:00",
-    "sent_at": "2026-12-15T17:21:12.527794+00:00"
-  },
-  "https://www.cbssports.com/soccer/news/mls-commissioner-don-garber-expresses-cautious-optimism-on-whitecaps-future-in-vancouver": {
-    "title": "MLS commissioner Don Garber expresses 'cautious optimism' on Whitecaps' future in Vancouver",
-    "normalized_title": "mls commissioner don garber expresses cautious optimism on whitecaps future in vancouver",
-    "source": "CBS Sports",
-    "published": "2026-12-15T16:36:50+00:00",
-    "sent_at": "2026-12-15T17:25:52.874012+00:00"
-  },
-  "https://bulinews.com/1-magdeburg-initiate-negotiations-extend-coach-petrik-sander-contract": {
-    "title": "1.FC Magdeburg initiate negotiations to extend coach Petrik Sander's contract",
-    "normalized_title": "1fc magdeburg initiate negotiations to extend coach petrik sanders contract",
-    "source": "Bulinews",
-    "published": "2026-12-15T17:21:00+00:00",
-    "sent_at": "2026-12-15T17:26:06.470315+00:00"
-  },
-  "https://bulinews.com/augsburg-trio-struggling-ahead-visit-paderborn": {
-    "title": "FC Augsburg trio struggling ahead of visit of SC Paderborn",
-    "normalized_title": "fc augsburg trio struggling ahead of visit of sc paderborn",
-    "source": "Bulinews",
-    "published": "2026-12-15T17:37:00+00:00",
-    "sent_at": "2026-12-15T17:41:27.636394+00:00"
-  },
   "https://football-italia.net/icardi-agent-reveals-contact-with-lazio": {
     "title": "Icardi agent reveals: “Contact with Lazio all summer”",
     "normalized_title": "icardi agent reveals contact with lazio all summer",
@@ -13419,6 +13391,20 @@
         "link": "https://football-italia.net/why-inter-and-lazio-supercup-minutes-silence",
         "last_score": 58,
         "last_reason": "A minute of silence before a match is a standard ceremonial protocol and does not constitute major competitive or governance news."
+      },
+      "url:https://thehardtackle.com/opinion/three-potential-ollie-watkins-alternatives-for-manchester-united": {
+        "count": 1,
+        "title": "Three potential Ollie Watkins alternatives for Manchester United",
+        "link": "https://thehardtackle.com/opinion/three-potential-ollie-watkins-alternatives-for-manchester-united",
+        "last_score": 28,
+        "last_reason": "Routine speculative list of alternative transfer targets."
+      },
+      "title:three potential ollie watkins alternatives for manchester united": {
+        "count": 1,
+        "title": "Three potential Ollie Watkins alternatives for Manchester United",
+        "link": "https://thehardtackle.com/opinion/three-potential-ollie-watkins-alternatives-for-manchester-united",
+        "last_score": 28,
+        "last_reason": "Routine speculative list of alternative transfer targets."
       }
     },
     "blacklist": {
@@ -18685,5 +18671,12 @@
     "source": "Football Italia",
     "published": "2026-12-22T16:49:37+00:00",
     "sent_at": "2026-12-22T17:16:23.794984+00:00"
+  },
+  "https://football-italia.net/report-andre-ready-for-napoli-rao-recalled": {
+    "title": "Report André ready for Napoli, while Rao recalled from Pisa loan",
+    "normalized_title": "report andré ready for napoli while rao recalled from pisa loan",
+    "source": "Football Italia",
+    "published": "2026-12-22T17:42:25+00:00",
+    "sent_at": "2026-12-22T17:46:40.391295+00:00"
   }
 }
