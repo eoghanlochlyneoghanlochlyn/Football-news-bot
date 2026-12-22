@@ -12427,18 +12427,18 @@
         "last_reason": "Generic retrospective player interview and career overview, lacking hard news value."
       },
       "url:https://www.caughtoffside.com/2026/12/22/man-united-target-raum-has-new-options-away-from-leipzig": {
-        "count": 1,
+        "count": 2,
         "title": "Problem for Poch: Man United target Raum has new options away from Leipzig",
         "link": "https://www.caughtoffside.com/2026/12/22/man-united-target-raum-has-new-options-away-from-leipzig",
         "last_score": 58,
-        "last_reason": "Routine transfer speculation and reported interest without a completed deal or decisive negotiation."
+        "last_reason": "Routine transfer speculation regarding reported interest and contract tracking without a confirmed deal or decisive negotiation."
       },
       "title:problem for poch man united target raum has new options away from leipzig": {
-        "count": 1,
+        "count": 2,
         "title": "Problem for Poch: Man United target Raum has new options away from Leipzig",
         "link": "https://www.caughtoffside.com/2026/12/22/man-united-target-raum-has-new-options-away-from-leipzig",
         "last_score": 58,
-        "last_reason": "Routine transfer speculation and reported interest without a completed deal or decisive negotiation."
+        "last_reason": "Routine transfer speculation regarding reported interest and contract tracking without a confirmed deal or decisive negotiation."
       },
       "url:https://thehardtackle.com/transfer-news/2026/12/22/bayern-munich-lead-race-to-sign-phil-foden-but-arsenal-chelsea-also-keen": {
         "count": 1,
@@ -12455,18 +12455,32 @@
         "last_reason": "Routine transfer speculation regarding vague interest from multiple clubs without confirmed bids or agreements."
       },
       "url:https://thehardtackle.com/opinion/premier-league-roundup-manchester-city-appeal-concludes-ollie-watkins-snubs-manchester-united-and-more": {
-        "count": 1,
+        "count": 2,
         "title": "Premier League Roundup: Manchester City appeal concludes, Ollie Watkins snubs Manchester United, and more",
         "link": "https://thehardtackle.com/opinion/premier-league-roundup-manchester-city-appeal-concludes-ollie-watkins-snubs-manchester-united-and-more",
-        "last_score": 58,
-        "last_reason": "A routine roundup containing mixed transfer rumors and general summaries rather than a major exclusive or official announcement."
+        "last_score": 48,
+        "last_reason": "General roundup containing routine speculation and multiple unsubstantiated transfer claims."
       },
       "title:premier league roundup manchester city appeal concludes ollie watkins snubs manchester united and more": {
-        "count": 1,
+        "count": 2,
         "title": "Premier League Roundup: Manchester City appeal concludes, Ollie Watkins snubs Manchester United, and more",
         "link": "https://thehardtackle.com/opinion/premier-league-roundup-manchester-city-appeal-concludes-ollie-watkins-snubs-manchester-united-and-more",
-        "last_score": 58,
-        "last_reason": "A routine roundup containing mixed transfer rumors and general summaries rather than a major exclusive or official announcement."
+        "last_score": 48,
+        "last_reason": "General roundup containing routine speculation and multiple unsubstantiated transfer claims."
+      },
+      "url:https://thehardtackle.com/transfer-news/2026/12/22/rio-ngumoha-stalling-liverpool-renewal-but-bayern-munich-move-ruled-out": {
+        "count": 1,
+        "title": "Rio Ngumoha stalling Liverpool renewal, but Bayern Munich move ruled out",
+        "link": "https://thehardtackle.com/transfer-news/2026/12/22/rio-ngumoha-stalling-liverpool-renewal-but-bayern-munich-move-ruled-out",
+        "last_score": 53,
+        "last_reason": "Speculative contract renewal talk and ruled-out moves without an official agreement or decisive development."
+      },
+      "title:rio ngumoha stalling liverpool renewal but bayern munich move ruled out": {
+        "count": 1,
+        "title": "Rio Ngumoha stalling Liverpool renewal, but Bayern Munich move ruled out",
+        "link": "https://thehardtackle.com/transfer-news/2026/12/22/rio-ngumoha-stalling-liverpool-renewal-but-bayern-munich-move-ruled-out",
+        "last_score": 53,
+        "last_reason": "Speculative contract renewal talk and ruled-out moves without an official agreement or decisive development."
       }
     },
     "blacklist": {
@@ -15325,6 +15339,30 @@
         "link": "https://as.com/futbol/internacional/arthur-nunca-me-molesto-la-comparacion-con-xavi-e-iniesta-f202612-n",
         "rejections": 2,
         "reason": "Generic retrospective player interview and career overview, lacking hard news value."
+      },
+      "url:https://www.caughtoffside.com/2026/12/22/man-united-target-raum-has-new-options-away-from-leipzig": {
+        "title": "Problem for Poch: Man United target Raum has new options away from Leipzig",
+        "link": "https://www.caughtoffside.com/2026/12/22/man-united-target-raum-has-new-options-away-from-leipzig",
+        "rejections": 2,
+        "reason": "Routine transfer speculation regarding reported interest and contract tracking without a confirmed deal or decisive negotiation."
+      },
+      "title:problem for poch man united target raum has new options away from leipzig": {
+        "title": "Problem for Poch: Man United target Raum has new options away from Leipzig",
+        "link": "https://www.caughtoffside.com/2026/12/22/man-united-target-raum-has-new-options-away-from-leipzig",
+        "rejections": 2,
+        "reason": "Routine transfer speculation regarding reported interest and contract tracking without a confirmed deal or decisive negotiation."
+      },
+      "url:https://thehardtackle.com/opinion/premier-league-roundup-manchester-city-appeal-concludes-ollie-watkins-snubs-manchester-united-and-more": {
+        "title": "Premier League Roundup: Manchester City appeal concludes, Ollie Watkins snubs Manchester United, and more",
+        "link": "https://thehardtackle.com/opinion/premier-league-roundup-manchester-city-appeal-concludes-ollie-watkins-snubs-manchester-united-and-more",
+        "rejections": 2,
+        "reason": "General roundup containing routine speculation and multiple unsubstantiated transfer claims."
+      },
+      "title:premier league roundup manchester city appeal concludes ollie watkins snubs manchester united and more": {
+        "title": "Premier League Roundup: Manchester City appeal concludes, Ollie Watkins snubs Manchester United, and more",
+        "link": "https://thehardtackle.com/opinion/premier-league-roundup-manchester-city-appeal-concludes-ollie-watkins-snubs-manchester-united-and-more",
+        "rejections": 2,
+        "reason": "General roundup containing routine speculation and multiple unsubstantiated transfer claims."
       }
     }
   },
