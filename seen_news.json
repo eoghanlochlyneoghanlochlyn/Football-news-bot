@@ -1,18 +1,4 @@
 {
-  "https://www.football365.com/news/man-utd-transfer-news-will-lankshear-middlesbrough-january-striker-deal": {
-    "title": "Man Utd target stunning £70m deal for on-fire striker with 18 goals this season",
-    "normalized_title": "man utd target stunning £70m deal for on-fire striker with 18 goals this season",
-    "source": "Football365",
-    "published": "2026-12-15T15:18:55+00:00",
-    "sent_at": "2026-12-15T15:22:23.874345+00:00"
-  },
-  "https://frenchfootballweekly.com/2026/12/15/ac-milan-goncalo-ramos-is-a-problem": {
-    "title": "AC Milan: Gonçalo Ramos is a problem",
-    "normalized_title": "ac milan gonçalo ramos is a problem",
-    "source": "French Football Weekly",
-    "published": "2026-12-15T15:20:22+00:00",
-    "sent_at": "2026-12-15T15:22:32.779142+00:00"
-  },
   "https://www.cbssports.com/soccer/news/mls-mvp-inter-miamis-lionel-messi-wins-again-first-player-win-award-three-times": {
     "title": "MLS MVP: Inter Miami's Lionel Messi wins again, becomes first player in history to win award three times",
     "normalized_title": "mls mvp inter miamis lionel messi wins again becomes first player in history to win award three times",
@@ -13197,46 +13183,74 @@
         "last_reason": "Generic opinion piece and punditry commentary without news value."
       },
       "url:https://thehardtackle.com/transfer-news/2026/12/22/arsenal-aston-villa-newcastle-united-in-transfer-tussle-to-sign-gianluca-prestianni": {
-        "count": 1,
+        "count": 2,
         "title": "Arsenal, Aston Villa, Newcastle United in transfer tussle to sign Gianluca Prestianni",
         "link": "https://thehardtackle.com/transfer-news/2026/12/22/arsenal-aston-villa-newcastle-united-in-transfer-tussle-to-sign-gianluca-prestianni",
-        "last_score": 58,
-        "last_reason": "Routine transfer speculation regarding general interest from multiple clubs without any confirmed bids or advanced negotiations."
+        "last_score": 53,
+        "last_reason": "Routine transfer speculation regarding multiple clubs interested in a player without an official bid or agreement."
       },
       "title:arsenal aston villa newcastle united in transfer tussle to sign gianluca prestianni": {
-        "count": 1,
+        "count": 2,
         "title": "Arsenal, Aston Villa, Newcastle United in transfer tussle to sign Gianluca Prestianni",
         "link": "https://thehardtackle.com/transfer-news/2026/12/22/arsenal-aston-villa-newcastle-united-in-transfer-tussle-to-sign-gianluca-prestianni",
-        "last_score": 58,
-        "last_reason": "Routine transfer speculation regarding general interest from multiple clubs without any confirmed bids or advanced negotiations."
+        "last_score": 53,
+        "last_reason": "Routine transfer speculation regarding multiple clubs interested in a player without an official bid or agreement."
       },
       "url:https://www.football365.com/news/liverpool-top-scorers-games-premier-league-big-six-salah-firmino": {
-        "count": 1,
+        "count": 2,
         "title": "Liverpool top scorers against Big Six: Gakpo goes fourth all time",
         "link": "https://www.football365.com/news/liverpool-top-scorers-games-premier-league-big-six-salah-firmino",
-        "last_score": 53,
-        "last_reason": "Statistical milestone regarding a player's scoring record against top teams, lacking major transformative news value."
+        "last_score": 48,
+        "last_reason": "Routine statistic about a player's goalscoring record against specific teams rather than a major milestone or news event."
       },
       "title:liverpool top scorers against big six gakpo goes fourth all time": {
-        "count": 1,
+        "count": 2,
         "title": "Liverpool top scorers against Big Six: Gakpo goes fourth all time",
         "link": "https://www.football365.com/news/liverpool-top-scorers-games-premier-league-big-six-salah-firmino",
-        "last_score": 53,
-        "last_reason": "Statistical milestone regarding a player's scoring record against top teams, lacking major transformative news value."
+        "last_score": 48,
+        "last_reason": "Routine statistic about a player's goalscoring record against specific teams rather than a major milestone or news event."
       },
       "url:https://frenchfootballweekly.com/2026/12/22/balerdi-on-the-ground-and-clinical-finish-kolo-muanis-great-goal-against-roma": {
-        "count": 1,
+        "count": 2,
         "title": "Balerdi on the ground and clinical finish… Kolo Muani’s great goal against Roma",
         "link": "https://frenchfootballweekly.com/2026/12/22/balerdi-on-the-ground-and-clinical-finish-kolo-muanis-great-goal-against-roma",
-        "last_score": 40,
-        "last_reason": "Descriptive match highlight and goal description rather than major strategic or official club news."
+        "last_score": 30,
+        "last_reason": "Match description of a goal scored during a game, which falls under routine match coverage."
       },
       "title:balerdi on the ground and clinical finish… kolo muanis great goal against roma": {
-        "count": 1,
+        "count": 2,
         "title": "Balerdi on the ground and clinical finish… Kolo Muani’s great goal against Roma",
         "link": "https://frenchfootballweekly.com/2026/12/22/balerdi-on-the-ground-and-clinical-finish-kolo-muanis-great-goal-against-roma",
-        "last_score": 40,
-        "last_reason": "Descriptive match highlight and goal description rather than major strategic or official club news."
+        "last_score": 30,
+        "last_reason": "Match description of a goal scored during a game, which falls under routine match coverage."
+      },
+      "url:https://www.football365.com/news/sky-sports-confirm-decision-man-utd-just-made-hijacking-richarlison-transfer": {
+        "count": 1,
+        "title": "Sky Sports confirm decision Man Utd just made on hijacking Richarlison transfer to Trabzonspor",
+        "link": "https://www.football365.com/news/sky-sports-confirm-decision-man-utd-just-made-hijacking-richarlison-transfer",
+        "last_score": 58,
+        "last_reason": "Vague speculation about a potential transfer hijack without concrete finalized decisions or official confirmation."
+      },
+      "title:sky sports confirm decision man utd just made on hijacking richarlison transfer to trabzonspor": {
+        "count": 1,
+        "title": "Sky Sports confirm decision Man Utd just made on hijacking Richarlison transfer to Trabzonspor",
+        "link": "https://www.football365.com/news/sky-sports-confirm-decision-man-utd-just-made-hijacking-richarlison-transfer",
+        "last_score": 58,
+        "last_reason": "Vague speculation about a potential transfer hijack without concrete finalized decisions or official confirmation."
+      },
+      "url:https://www.football365.com/news/arsenal-top-scorers-games-premier-league-big-six-giroud-sanchez": {
+        "count": 1,
+        "title": "Which Arsenal players have scored the most Premier League goals against the Big Six?",
+        "link": "https://www.football365.com/news/arsenal-top-scorers-games-premier-league-big-six-giroud-sanchez",
+        "last_score": 43,
+        "last_reason": "Routine player achievement statistic comparing goal tallies against big teams."
+      },
+      "title:which arsenal players have scored the most premier league goals against the big six": {
+        "count": 1,
+        "title": "Which Arsenal players have scored the most Premier League goals against the Big Six?",
+        "link": "https://www.football365.com/news/arsenal-top-scorers-games-premier-league-big-six-giroud-sanchez",
+        "last_score": 43,
+        "last_reason": "Routine player achievement statistic comparing goal tallies against big teams."
       }
     },
     "blacklist": {
@@ -17391,6 +17405,42 @@
         "link": "https://www.football365.com/news/man-utd-bruno-fernandes-patrice-evra-ferdinand-january-transfer",
         "rejections": 2,
         "reason": "Generic opinion piece and punditry commentary without news value."
+      },
+      "url:https://thehardtackle.com/transfer-news/2026/12/22/arsenal-aston-villa-newcastle-united-in-transfer-tussle-to-sign-gianluca-prestianni": {
+        "title": "Arsenal, Aston Villa, Newcastle United in transfer tussle to sign Gianluca Prestianni",
+        "link": "https://thehardtackle.com/transfer-news/2026/12/22/arsenal-aston-villa-newcastle-united-in-transfer-tussle-to-sign-gianluca-prestianni",
+        "rejections": 2,
+        "reason": "Routine transfer speculation regarding multiple clubs interested in a player without an official bid or agreement."
+      },
+      "title:arsenal aston villa newcastle united in transfer tussle to sign gianluca prestianni": {
+        "title": "Arsenal, Aston Villa, Newcastle United in transfer tussle to sign Gianluca Prestianni",
+        "link": "https://thehardtackle.com/transfer-news/2026/12/22/arsenal-aston-villa-newcastle-united-in-transfer-tussle-to-sign-gianluca-prestianni",
+        "rejections": 2,
+        "reason": "Routine transfer speculation regarding multiple clubs interested in a player without an official bid or agreement."
+      },
+      "url:https://www.football365.com/news/liverpool-top-scorers-games-premier-league-big-six-salah-firmino": {
+        "title": "Liverpool top scorers against Big Six: Gakpo goes fourth all time",
+        "link": "https://www.football365.com/news/liverpool-top-scorers-games-premier-league-big-six-salah-firmino",
+        "rejections": 2,
+        "reason": "Routine statistic about a player's goalscoring record against specific teams rather than a major milestone or news event."
+      },
+      "title:liverpool top scorers against big six gakpo goes fourth all time": {
+        "title": "Liverpool top scorers against Big Six: Gakpo goes fourth all time",
+        "link": "https://www.football365.com/news/liverpool-top-scorers-games-premier-league-big-six-salah-firmino",
+        "rejections": 2,
+        "reason": "Routine statistic about a player's goalscoring record against specific teams rather than a major milestone or news event."
+      },
+      "url:https://frenchfootballweekly.com/2026/12/22/balerdi-on-the-ground-and-clinical-finish-kolo-muanis-great-goal-against-roma": {
+        "title": "Balerdi on the ground and clinical finish… Kolo Muani’s great goal against Roma",
+        "link": "https://frenchfootballweekly.com/2026/12/22/balerdi-on-the-ground-and-clinical-finish-kolo-muanis-great-goal-against-roma",
+        "rejections": 2,
+        "reason": "Match description of a goal scored during a game, which falls under routine match coverage."
+      },
+      "title:balerdi on the ground and clinical finish… kolo muanis great goal against roma": {
+        "title": "Balerdi on the ground and clinical finish… Kolo Muani’s great goal against Roma",
+        "link": "https://frenchfootballweekly.com/2026/12/22/balerdi-on-the-ground-and-clinical-finish-kolo-muanis-great-goal-against-roma",
+        "rejections": 2,
+        "reason": "Match description of a goal scored during a game, which falls under routine match coverage."
       }
     }
   },
