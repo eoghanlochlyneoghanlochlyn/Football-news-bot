@@ -1,11 +1,4 @@
 {
-  "https://www.caughtoffside.com/2026/12/15/why-chelsea-could-move-for-lamine-camara-in-january": {
-    "title": "Why Chelsea could move for Lamine Camara in January without signing him until summer",
-    "normalized_title": "why chelsea could move for lamine camara in january without signing him until summer",
-    "source": "CaughtOffside",
-    "published": "2026-12-15T07:30:37+00:00",
-    "sent_at": "2026-12-15T07:31:31.008449+00:00"
-  },
   "https://thehardtackle.com/transfer-news/2026/12/15/tottenham-view-esteban-lepaul-as-younes-ebnoutalib-alternative": {
     "title": "Tottenham view Esteban Lepaul as Younes Ebnoutalib alternative",
     "normalized_title": "tottenham view esteban lepaul as younes ebnoutalib alternative",
@@ -12546,18 +12539,32 @@
         "last_reason": "This is speculative reporting on clubs monitoring a player with no active bids or advanced negotiations."
       },
       "url:https://www.football365.com/news/carragher-claims-man-utd-relegation-on-one-huge-reason-two-pronged-formula-survival": {
-        "count": 1,
+        "count": 2,
         "title": "Carragher claims Man Utd relegation ON for one huge reason amid two-pronged ‘formula’ for survival",
         "link": "https://www.football365.com/news/carragher-claims-man-utd-relegation-on-one-huge-reason-two-pronged-formula-survival",
         "last_score": 38,
-        "last_reason": "This is generic pundit opinion and commentary rather than a factual news event."
+        "last_reason": "Generic pundit opinion and commentary about potential relegation rather than a concrete club news event."
       },
       "title:carragher claims man utd relegation on for one huge reason amid two-pronged formula for survival": {
-        "count": 1,
+        "count": 2,
         "title": "Carragher claims Man Utd relegation ON for one huge reason amid two-pronged ‘formula’ for survival",
         "link": "https://www.football365.com/news/carragher-claims-man-utd-relegation-on-one-huge-reason-two-pronged-formula-survival",
         "last_score": 38,
-        "last_reason": "This is generic pundit opinion and commentary rather than a factual news event."
+        "last_reason": "Generic pundit opinion and commentary about potential relegation rather than a concrete club news event."
+      },
+      "url:https://thehardtackle.com/transfer-news/2026/12/22/manchester-united-rival-liverpool-leeds-united-in-miguel-marulanda-race": {
+        "count": 1,
+        "title": "Manchester United rival Liverpool, Leeds United in Miguel Marulanda race",
+        "link": "https://thehardtackle.com/transfer-news/2026/12/22/manchester-united-rival-liverpool-leeds-united-in-miguel-marulanda-race",
+        "last_score": 53,
+        "last_reason": "Routine long-term transfer speculation involving a young prospect without any confirmed bid or advanced agreement."
+      },
+      "title:manchester united rival liverpool leeds united in miguel marulanda race": {
+        "count": 1,
+        "title": "Manchester United rival Liverpool, Leeds United in Miguel Marulanda race",
+        "link": "https://thehardtackle.com/transfer-news/2026/12/22/manchester-united-rival-liverpool-leeds-united-in-miguel-marulanda-race",
+        "last_score": 53,
+        "last_reason": "Routine long-term transfer speculation involving a young prospect without any confirmed bid or advanced agreement."
       }
     },
     "blacklist": {
@@ -15548,6 +15555,18 @@
         "link": "https://www.caughtoffside.com/2026/12/22/psg-cool-interest-in-promising-young-attacker-arsenal",
         "rejections": 2,
         "reason": "This is speculative reporting on clubs monitoring a player with no active bids or advanced negotiations."
+      },
+      "url:https://www.football365.com/news/carragher-claims-man-utd-relegation-on-one-huge-reason-two-pronged-formula-survival": {
+        "title": "Carragher claims Man Utd relegation ON for one huge reason amid two-pronged ‘formula’ for survival",
+        "link": "https://www.football365.com/news/carragher-claims-man-utd-relegation-on-one-huge-reason-two-pronged-formula-survival",
+        "rejections": 2,
+        "reason": "Generic pundit opinion and commentary about potential relegation rather than a concrete club news event."
+      },
+      "title:carragher claims man utd relegation on for one huge reason amid two-pronged formula for survival": {
+        "title": "Carragher claims Man Utd relegation ON for one huge reason amid two-pronged ‘formula’ for survival",
+        "link": "https://www.football365.com/news/carragher-claims-man-utd-relegation-on-one-huge-reason-two-pronged-formula-survival",
+        "rejections": 2,
+        "reason": "Generic pundit opinion and commentary about potential relegation rather than a concrete club news event."
       }
     }
   },
@@ -16019,5 +16038,12 @@
     "source": "CaughtOffside",
     "published": "2026-12-22T07:19:02+00:00",
     "sent_at": "2026-12-22T07:20:59.817712+00:00"
+  },
+  "https://www.caughtoffside.com/2026/12/22/no-interest-man-united-attacking-target-move-premier-league": {
+    "title": "“No interest” – Man United attacking target rules out move to Premier League",
+    "normalized_title": "no interest – man united attacking target rules out move to premier league",
+    "source": "CaughtOffside",
+    "published": "2026-12-22T07:32:18+00:00",
+    "sent_at": "2026-12-22T07:36:34.628883+00:00"
   }
 }
