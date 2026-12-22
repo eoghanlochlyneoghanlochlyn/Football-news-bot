@@ -1,53 +1,4 @@
 {
-  "https://www.football365.com/news/how-premier-league-teams-qualify-for-2027-28-champions-league-and-europa-competitions": {
-    "title": "How Premier League teams qualify for 2027/28 Champions League and Europa competitions",
-    "normalized_title": "how premier league teams qualify for 2027/28 champions league and europa competitions",
-    "source": "Football365",
-    "published": "2026-12-15T07:01:04+00:00",
-    "sent_at": "2026-12-15T07:55:51.005836+00:00"
-  },
-  "https://bulinews.com/potential-reinforcements-for-bayern-munich-this-winter": {
-    "title": "Potential attacking reinforcements for Bayern Munich this winter",
-    "normalized_title": "potential attacking reinforcements for bayern munich this winter",
-    "source": "Bulinews",
-    "published": "2026-12-15T08:00:00+00:00",
-    "sent_at": "2026-12-15T08:01:13.790907+00:00"
-  },
-  "https://www.caughtoffside.com/2026/12/15/five-goals-from-centre-back-chelsea-scout-arsenal-defender": {
-    "title": "Five goals from centre-back: Chelsea scout watches Arsenal-linked defender",
-    "normalized_title": "five goals from centre-back chelsea scout watches arsenal-linked defender",
-    "source": "CaughtOffside",
-    "published": "2026-12-15T08:03:43+00:00",
-    "sent_at": "2026-12-15T08:05:50.381177+00:00"
-  },
-  "https://www.fourfourtwo.com/quiz/the-big-tottenham-hotspur-crossword": {
-    "title": "The Big Tottenham Hotspur Crossword",
-    "normalized_title": "the big tottenham hotspur crossword",
-    "source": "FourFourTwo",
-    "published": "2026-12-15T08:00:00+00:00",
-    "sent_at": "2026-12-15T08:10:51.604727+00:00"
-  },
-  "https://www.football365.com/news/scott-mctominay-manchester-united-napoli-update-fabrizio-romano-latest": {
-    "title": "Man Utd transfer news: Fabrizio Romano drops Scott McTominay update",
-    "normalized_title": "man utd transfer news fabrizio romano drops scott mctominay update",
-    "source": "Football365",
-    "published": "2026-12-15T08:08:06+00:00",
-    "sent_at": "2026-12-15T08:10:58.612405+00:00"
-  },
-  "https://www.footballfancast.com/west-ham-callum-wilson-now-better-than-castellanos-and-piroe": {
-    "title": "West Ham reject is better than Taty and Piroe after leaving on a free",
-    "normalized_title": "west ham reject is better than taty and piroe after leaving on a free",
-    "source": "FootballFanCast",
-    "published": "2026-12-15T08:10:12+00:00",
-    "sent_at": "2026-12-15T08:11:05.582491+00:00"
-  },
-  "https://www.football365.com/news/premier-league-team-of-the-season-so-far-2026-27": {
-    "title": "Still no table-topping Arsenal players in Premier League XI of the season so far",
-    "normalized_title": "still no table-topping arsenal players in premier league xi of the season so far",
-    "source": "Football365",
-    "published": "2026-12-15T08:07:35+00:00",
-    "sent_at": "2026-12-15T08:16:03.049917+00:00"
-  },
   "https://frenchfootballweekly.com/2026/12/15/naples-allegri-lost-his-temper-against-dazn": {
     "title": "Naples: Allegri lost his temper against DAZN",
     "normalized_title": "naples allegri lost his temper against dazn",
@@ -12672,32 +12623,60 @@
         "last_reason": "Speculative opinion regarding a player's future status at the club rather than concrete transfer news."
       },
       "url:https://www.football365.com/news/five-reasons-man-utd-will-not-be-relegated-this-season": {
-        "count": 1,
+        "count": 2,
         "title": "Fernandes one of five reasons Man Utd will be too good to go down this season",
         "link": "https://www.football365.com/news/five-reasons-man-utd-will-not-be-relegated-this-season",
-        "last_score": 33,
-        "last_reason": "Generic opinion piece and speculation about a team's league standing."
+        "last_score": 38,
+        "last_reason": "Generic opinion piece and speculation about a team avoiding relegation."
       },
       "title:fernandes one of five reasons man utd will be too good to go down this season": {
-        "count": 1,
+        "count": 2,
         "title": "Fernandes one of five reasons Man Utd will be too good to go down this season",
         "link": "https://www.football365.com/news/five-reasons-man-utd-will-not-be-relegated-this-season",
-        "last_score": 33,
-        "last_reason": "Generic opinion piece and speculation about a team's league standing."
+        "last_score": 38,
+        "last_reason": "Generic opinion piece and speculation about a team avoiding relegation."
       },
       "url:https://www.football365.com/news/man-utd-turned-tables-against-arsenal-tactic-pochettino-hope": {
-        "count": 1,
+        "count": 2,
         "title": "How Man Utd turned tables against Arsenal with tactic that should give Pochettino hope",
         "link": "https://www.football365.com/news/man-utd-turned-tables-against-arsenal-tactic-pochettino-hope",
         "last_score": 43,
-        "last_reason": "Tactical analysis and opinion following a match rather than significant hard news."
+        "last_reason": "Tactical analysis of a match rather than a major news event."
       },
       "title:how man utd turned tables against arsenal with tactic that should give pochettino hope": {
-        "count": 1,
+        "count": 2,
         "title": "How Man Utd turned tables against Arsenal with tactic that should give Pochettino hope",
         "link": "https://www.football365.com/news/man-utd-turned-tables-against-arsenal-tactic-pochettino-hope",
         "last_score": 43,
-        "last_reason": "Tactical analysis and opinion following a match rather than significant hard news."
+        "last_reason": "Tactical analysis of a match rather than a major news event."
+      },
+      "url:https://frenchfootballweekly.com/2026/12/22/ac-milan-nothing-is-going-well-for-goncalo-ramos-released-under-a-bronca": {
+        "count": 1,
+        "title": "AC Milan: nothing is going well for Gonçalo Ramos, released under a bronca",
+        "link": "https://frenchfootballweekly.com/2026/12/22/ac-milan-nothing-is-going-well-for-goncalo-ramos-released-under-a-bronca",
+        "last_score": 48,
+        "last_reason": "Match reaction and player reception, lacking significant official club or disciplinary news."
+      },
+      "title:ac milan nothing is going well for gonçalo ramos released under a bronca": {
+        "count": 1,
+        "title": "AC Milan: nothing is going well for Gonçalo Ramos, released under a bronca",
+        "link": "https://frenchfootballweekly.com/2026/12/22/ac-milan-nothing-is-going-well-for-goncalo-ramos-released-under-a-bronca",
+        "last_score": 48,
+        "last_reason": "Match reaction and player reception, lacking significant official club or disciplinary news."
+      },
+      "url:https://www.football365.com/news/barcelona-alejandro-balde-picks-liverpool-over-man-utd-january-likely-agreed": {
+        "count": 1,
+        "title": "Barcelona star picks Liverpool over Man Utd with January deal likely to be agreed",
+        "link": "https://www.football365.com/news/barcelona-alejandro-balde-picks-liverpool-over-man-utd-january-likely-agreed",
+        "last_score": 68,
+        "last_reason": "Unconfirmed transfer speculation regarding discussions and player preference without an official deal."
+      },
+      "title:barcelona star picks liverpool over man utd with january deal likely to be agreed": {
+        "count": 1,
+        "title": "Barcelona star picks Liverpool over Man Utd with January deal likely to be agreed",
+        "link": "https://www.football365.com/news/barcelona-alejandro-balde-picks-liverpool-over-man-utd-january-likely-agreed",
+        "last_score": 68,
+        "last_reason": "Unconfirmed transfer speculation regarding discussions and player preference without an official deal."
       }
     },
     "blacklist": {
@@ -15832,6 +15811,30 @@
         "link": "https://www.footballfancast.com/fernandez-pardo-has-finished-osula-newcastle-career",
         "rejections": 2,
         "reason": "Speculative opinion regarding a player's future status at the club rather than concrete transfer news."
+      },
+      "url:https://www.football365.com/news/five-reasons-man-utd-will-not-be-relegated-this-season": {
+        "title": "Fernandes one of five reasons Man Utd will be too good to go down this season",
+        "link": "https://www.football365.com/news/five-reasons-man-utd-will-not-be-relegated-this-season",
+        "rejections": 2,
+        "reason": "Generic opinion piece and speculation about a team avoiding relegation."
+      },
+      "title:fernandes one of five reasons man utd will be too good to go down this season": {
+        "title": "Fernandes one of five reasons Man Utd will be too good to go down this season",
+        "link": "https://www.football365.com/news/five-reasons-man-utd-will-not-be-relegated-this-season",
+        "rejections": 2,
+        "reason": "Generic opinion piece and speculation about a team avoiding relegation."
+      },
+      "url:https://www.football365.com/news/man-utd-turned-tables-against-arsenal-tactic-pochettino-hope": {
+        "title": "How Man Utd turned tables against Arsenal with tactic that should give Pochettino hope",
+        "link": "https://www.football365.com/news/man-utd-turned-tables-against-arsenal-tactic-pochettino-hope",
+        "rejections": 2,
+        "reason": "Tactical analysis of a match rather than a major news event."
+      },
+      "title:how man utd turned tables against arsenal with tactic that should give pochettino hope": {
+        "title": "How Man Utd turned tables against Arsenal with tactic that should give Pochettino hope",
+        "link": "https://www.football365.com/news/man-utd-turned-tables-against-arsenal-tactic-pochettino-hope",
+        "rejections": 2,
+        "reason": "Tactical analysis of a match rather than a major news event."
       }
     }
   },
@@ -16317,5 +16320,12 @@
     "source": "CaughtOffside",
     "published": "2026-12-22T07:50:34+00:00",
     "sent_at": "2026-12-22T07:51:13.837363+00:00"
+  },
+  "https://www.caughtoffside.com/2026/12/22/lifeline-from-la-liga-struggling-man-united-new-forward": {
+    "title": "Lifeline from La Liga: Struggling Man United look for a new forward in January window",
+    "normalized_title": "lifeline from la liga struggling man united look for a new forward in january window",
+    "source": "CaughtOffside",
+    "published": "2026-12-22T08:17:08+00:00",
+    "sent_at": "2026-12-22T08:21:18.367803+00:00"
   }
 }
