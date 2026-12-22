@@ -13505,18 +13505,32 @@
         "last_reason": "Social media reaction and referee camera footage of an in-game incident is not a major news event."
       },
       "url:https://frenchfootballweekly.com/2026/12/22/the-press-is-amazed-by-psg-manu-kone-still-in-the-sights-of-a-big-name": {
-        "count": 1,
+        "count": 2,
         "title": "The press is amazed by PSG, Manu Koné still in the sights of a big name",
         "link": "https://frenchfootballweekly.com/2026/12/22/the-press-is-amazed-by-psg-manu-kone-still-in-the-sights-of-a-big-name",
-        "last_score": 48,
-        "last_reason": "General press review and vague transfer interest do not meet the strict news threshold."
+        "last_score": 38,
+        "last_reason": "The article focuses on press reactions to PSG's title and vague transfer interest, lacking concrete news value."
       },
       "title:the press is amazed by psg manu koné still in the sights of a big name": {
-        "count": 1,
+        "count": 2,
         "title": "The press is amazed by PSG, Manu Koné still in the sights of a big name",
         "link": "https://frenchfootballweekly.com/2026/12/22/the-press-is-amazed-by-psg-manu-kone-still-in-the-sights-of-a-big-name",
+        "last_score": 38,
+        "last_reason": "The article focuses on press reactions to PSG's title and vague transfer interest, lacking concrete news value."
+      },
+      "url:https://football-italia.net/gattuso-lazio-will-make-inter-run-back-suffer": {
+        "count": 1,
+        "title": "Gattuso: ‘Lazio will make Inter run back and suffer too’ in Supercoppa Italiana",
+        "link": "https://football-italia.net/gattuso-lazio-will-make-inter-run-back-suffer",
         "last_score": 48,
-        "last_reason": "General press review and vague transfer interest do not meet the strict news threshold."
+        "last_reason": "Contains pre-match comments and routine press-conference quotes ahead of the Supercoppa Italiana, which falls under excluded preview/promotional content."
+      },
+      "title:gattuso lazio will make inter run back and suffer too in supercoppa italiana": {
+        "count": 1,
+        "title": "Gattuso: ‘Lazio will make Inter run back and suffer too’ in Supercoppa Italiana",
+        "link": "https://football-italia.net/gattuso-lazio-will-make-inter-run-back-suffer",
+        "last_score": 48,
+        "last_reason": "Contains pre-match comments and routine press-conference quotes ahead of the Supercoppa Italiana, which falls under excluded preview/promotional content."
       }
     },
     "blacklist": {
@@ -18283,6 +18297,18 @@
         "link": "https://as.com/futbol/videos/la-refcam-muestra-como-vio-el-arbitro-la-patada-en-la-cara-de-gerard-martin-incendio-en-redes-f202612-v",
         "rejections": 2,
         "reason": "Social media reaction and referee camera footage of an in-game incident is not a major news event."
+      },
+      "url:https://frenchfootballweekly.com/2026/12/22/the-press-is-amazed-by-psg-manu-kone-still-in-the-sights-of-a-big-name": {
+        "title": "The press is amazed by PSG, Manu Koné still in the sights of a big name",
+        "link": "https://frenchfootballweekly.com/2026/12/22/the-press-is-amazed-by-psg-manu-kone-still-in-the-sights-of-a-big-name",
+        "rejections": 2,
+        "reason": "The article focuses on press reactions to PSG's title and vague transfer interest, lacking concrete news value."
+      },
+      "title:the press is amazed by psg manu koné still in the sights of a big name": {
+        "title": "The press is amazed by PSG, Manu Koné still in the sights of a big name",
+        "link": "https://frenchfootballweekly.com/2026/12/22/the-press-is-amazed-by-psg-manu-kone-still-in-the-sights-of-a-big-name",
+        "rejections": 2,
+        "reason": "The article focuses on press reactions to PSG's title and vague transfer interest, lacking concrete news value."
       }
     }
   },
