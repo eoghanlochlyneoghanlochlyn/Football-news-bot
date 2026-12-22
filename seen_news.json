@@ -13400,32 +13400,46 @@
         "last_reason": "This is a speculative opinion piece listing potential alternatives for a player, which qualifies as routine transfer speculation and unsupported claims."
       },
       "url:https://football-italia.net/everything-to-know-supercoppa-italiana": {
-        "count": 1,
+        "count": 2,
         "title": "Everything you need to know about the Supercoppa Italiana: Form, team news, past winners",
         "link": "https://football-italia.net/everything-to-know-supercoppa-italiana",
-        "last_score": 55,
-        "last_reason": "This is a routine match preview containing form guides, team news, and background information for the Supercoppa Italiana, which falls under prohibited preview content."
+        "last_score": 30,
+        "last_reason": "Routine match preview and team news guide for the Supercoppa Italiana."
       },
       "title:everything you need to know about the supercoppa italiana form team news past winners": {
-        "count": 1,
+        "count": 2,
         "title": "Everything you need to know about the Supercoppa Italiana: Form, team news, past winners",
         "link": "https://football-italia.net/everything-to-know-supercoppa-italiana",
-        "last_score": 55,
-        "last_reason": "This is a routine match preview containing form guides, team news, and background information for the Supercoppa Italiana, which falls under prohibited preview content."
+        "last_score": 30,
+        "last_reason": "Routine match preview and team news guide for the Supercoppa Italiana."
       },
       "url:https://www.football365.com/news/man-city-agree-deal-nico-o-reilly-chelsea": {
-        "count": 1,
+        "count": 2,
         "title": "Man City agree deal with ‘top talent’ to stun Chelsea – Fabrizio Romano",
         "link": "https://www.football365.com/news/man-city-agree-deal-nico-o-reilly-chelsea",
-        "last_score": 68,
-        "last_reason": "The summary mentions an agreed deal with a top talent but lacks specific names or concrete official confirmation beyond a generic insider report, making it insufficient for publication."
+        "last_score": 58,
+        "last_reason": "Vague transfer report without specifying the player's name or concrete terms."
       },
       "title:man city agree deal with top talent to stun chelsea – fabrizio romano": {
-        "count": 1,
+        "count": 2,
         "title": "Man City agree deal with ‘top talent’ to stun Chelsea – Fabrizio Romano",
         "link": "https://www.football365.com/news/man-city-agree-deal-nico-o-reilly-chelsea",
-        "last_score": 68,
-        "last_reason": "The summary mentions an agreed deal with a top talent but lacks specific names or concrete official confirmation beyond a generic insider report, making it insufficient for publication."
+        "last_score": 58,
+        "last_reason": "Vague transfer report without specifying the player's name or concrete terms."
+      },
+      "url:https://bulinews.com/stuttgart-keen-give-mittelstadt-competition-mans-full-back-calodat": {
+        "count": 1,
+        "title": "Stuttgart keen to give Mittelstädt competition with Le Mans full-back Calodat",
+        "link": "https://bulinews.com/stuttgart-keen-give-mittelstadt-competition-mans-full-back-calodat",
+        "last_score": 40,
+        "last_reason": "Routine transfer interest and speculation regarding Stuttgart looking at a full-back."
+      },
+      "title:stuttgart keen to give mittelstädt competition with le mans full-back calodat": {
+        "count": 1,
+        "title": "Stuttgart keen to give Mittelstädt competition with Le Mans full-back Calodat",
+        "link": "https://bulinews.com/stuttgart-keen-give-mittelstadt-competition-mans-full-back-calodat",
+        "last_score": 40,
+        "last_reason": "Routine transfer interest and speculation regarding Stuttgart looking at a full-back."
       }
     },
     "blacklist": {
@@ -17988,6 +18002,30 @@
         "link": "https://thehardtackle.com/opinion/three-potential-ollie-watkins-alternatives-for-manchester-united",
         "rejections": 2,
         "reason": "This is a speculative opinion piece listing potential alternatives for a player, which qualifies as routine transfer speculation and unsupported claims."
+      },
+      "url:https://football-italia.net/everything-to-know-supercoppa-italiana": {
+        "title": "Everything you need to know about the Supercoppa Italiana: Form, team news, past winners",
+        "link": "https://football-italia.net/everything-to-know-supercoppa-italiana",
+        "rejections": 2,
+        "reason": "Routine match preview and team news guide for the Supercoppa Italiana."
+      },
+      "title:everything you need to know about the supercoppa italiana form team news past winners": {
+        "title": "Everything you need to know about the Supercoppa Italiana: Form, team news, past winners",
+        "link": "https://football-italia.net/everything-to-know-supercoppa-italiana",
+        "rejections": 2,
+        "reason": "Routine match preview and team news guide for the Supercoppa Italiana."
+      },
+      "url:https://www.football365.com/news/man-city-agree-deal-nico-o-reilly-chelsea": {
+        "title": "Man City agree deal with ‘top talent’ to stun Chelsea – Fabrizio Romano",
+        "link": "https://www.football365.com/news/man-city-agree-deal-nico-o-reilly-chelsea",
+        "rejections": 2,
+        "reason": "Vague transfer report without specifying the player's name or concrete terms."
+      },
+      "title:man city agree deal with top talent to stun chelsea – fabrizio romano": {
+        "title": "Man City agree deal with ‘top talent’ to stun Chelsea – Fabrizio Romano",
+        "link": "https://www.football365.com/news/man-city-agree-deal-nico-o-reilly-chelsea",
+        "rejections": 2,
+        "reason": "Vague transfer report without specifying the player's name or concrete terms."
       }
     }
   },
