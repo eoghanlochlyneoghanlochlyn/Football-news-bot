@@ -1,18 +1,4 @@
 {
-  "https://www.101greatgoals.com/football/real-zaragoza-v-barcelona-confirmed-team-news-line-ups": {
-    "title": "Real Zaragoza v Barcelona: Confirmed team news and line-ups for Copa del Rey clash",
-    "normalized_title": "real zaragoza v barcelona confirmed team news and line-ups for copa del rey clash",
-    "source": "101 Great Goals",
-    "published": "2026-12-15T19:06:25+00:00",
-    "sent_at": "2026-12-15T19:11:01.012630+00:00"
-  },
-  "https://bulinews.com/bayern-move-for-havertz-arsenal-contract-nears-expiry": {
-    "title": "Bayern could move for Havertz when Arsenal contract nears expiry",
-    "normalized_title": "bayern could move for havertz when arsenal contract nears expiry",
-    "source": "Bulinews",
-    "published": "2026-12-15T19:07:00+00:00",
-    "sent_at": "2026-12-15T19:11:16.015317+00:00"
-  },
   "https://www.footballfancast.com/west-ham-manor-solomon-set-course-to-become-new-payet": {
     "title": "The new Dimitri Payet has announced himself to West Ham fans this week",
     "normalized_title": "the new dimitri payet has announced himself to west ham fans this week",
@@ -13489,6 +13475,34 @@
         "link": "https://as.com/futbol/videos/el-mensaje-de-vinicus-a-los-aficionados-del-barca-y-el-atleti-para-reflexionar-f202612-v",
         "last_score": 48,
         "last_reason": "Routine interview comments and player reflections do not meet the publication threshold."
+      },
+      "url:https://bulinews.com/frankfurt-baum-serve-one-game-ban-after-red-card-leverkusen": {
+        "count": 1,
+        "title": "Frankfurt's Baum to serve one game ban after red card in Leverkusen",
+        "link": "https://bulinews.com/frankfurt-baum-serve-one-game-ban-after-red-card-leverkusen",
+        "last_score": 50,
+        "last_reason": "Routine one-match suspension for a young full-back lacks sufficient overall importance for top-tier editorial selection."
+      },
+      "title:frankfurts baum to serve one game ban after red card in leverkusen": {
+        "count": 1,
+        "title": "Frankfurt's Baum to serve one game ban after red card in Leverkusen",
+        "link": "https://bulinews.com/frankfurt-baum-serve-one-game-ban-after-red-card-leverkusen",
+        "last_score": 50,
+        "last_reason": "Routine one-match suspension for a young full-back lacks sufficient overall importance for top-tier editorial selection."
+      },
+      "url:https://football-italia.net/cannavaro-i-am-italian-working-serie-a-return": {
+        "count": 1,
+        "title": "Cannavaro: ‘I am Italian and working for Serie A return’ after Lecce talks",
+        "link": "https://football-italia.net/cannavaro-i-am-italian-working-serie-a-return",
+        "last_score": 45,
+        "last_reason": "Managerial talks that remain inconclusive and speculative while the coach is still under contract do not meet the threshold for a finalized club decision."
+      },
+      "title:cannavaro i am italian and working for serie a return after lecce talks": {
+        "count": 1,
+        "title": "Cannavaro: ‘I am Italian and working for Serie A return’ after Lecce talks",
+        "link": "https://football-italia.net/cannavaro-i-am-italian-working-serie-a-return",
+        "last_score": 45,
+        "last_reason": "Managerial talks that remain inconclusive and speculative while the coach is still under contract do not meet the threshold for a finalized club decision."
       }
     },
     "blacklist": {
