@@ -1,11 +1,4 @@
 {
-  "https://football-italia.net/two-main-serie-a-candidates-chiesa-january": {
-    "title": "Two main Serie A candidates emerge for Chiesa’s January move from Liverpool",
-    "normalized_title": "two main serie a candidates emerge for chiesas january move from liverpool",
-    "source": "Football Italia",
-    "published": "2026-12-15T12:04:08+00:00",
-    "sent_at": "2026-12-15T12:06:04.360272+00:00"
-  },
   "https://www.bbc.co.uk/sport/football/articles/cqpv9gm1dlvpo": {
     "title": "Why McBurnie got yellow card for mask celebration",
     "normalized_title": "why mcburnie got yellow card for mask celebration",
@@ -12894,6 +12887,20 @@
         "link": "https://as.com/actualidad/sorteos/titulos-para-real-madrid-y-atletico-lo-que-pasa-cuando-el-gordo-de-la-loteria-de-navidad-acaba-en-6-f202612-n",
         "last_score": 28,
         "last_reason": "Trivia and statistical coincidence linking Christmas lottery numbers to historical football titles, lacking material news value."
+      },
+      "url:https://football-italia.net/ferrara-hits-back-de-laurentiis-not-naples": {
+        "count": 1,
+        "title": "Ferrara hits back at De Laurentiis again: ‘I don’t think he’s from Naples’",
+        "link": "https://football-italia.net/ferrara-hits-back-de-laurentiis-not-naples",
+        "last_score": 40,
+        "last_reason": "Routine media back-and-forth and personal remarks between a former player and a club president, lacking material sporting news value."
+      },
+      "title:ferrara hits back at de laurentiis again i dont think hes from naples": {
+        "count": 1,
+        "title": "Ferrara hits back at De Laurentiis again: ‘I don’t think he’s from Naples’",
+        "link": "https://football-italia.net/ferrara-hits-back-de-laurentiis-not-naples",
+        "last_score": 40,
+        "last_reason": "Routine media back-and-forth and personal remarks between a former player and a club president, lacking material sporting news value."
       }
     },
     "blacklist": {
