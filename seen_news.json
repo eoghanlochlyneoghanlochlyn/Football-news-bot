@@ -1,18 +1,4 @@
 {
-  "https://www.cbssports.com/soccer/news/bologna-vs-palermo-live-stream-projected-lineups-how-to-watch-coppa-italia-prediction-odds-pick": {
-    "title": "Bologna vs. Palermo live stream, projected lineups: How to watch Coppa Italia, prediction, odds, pick",
-    "normalized_title": "bologna vs palermo live stream projected lineups how to watch coppa italia prediction odds pick",
-    "source": "CBS Sports",
-    "published": "2026-12-15T14:18:25+00:00",
-    "sent_at": "2026-12-15T14:40:56.938946+00:00"
-  },
-  "https://www.football365.com/news/erling-haaland-reliable-journalist-stunning-man-city-exit-update-pimienta-talks": {
-    "title": "Erling Haaland: Reliable journalist reveals stunning Man City exit update after Pimienta talks",
-    "normalized_title": "erling haaland reliable journalist reveals stunning man city exit update after pimienta talks",
-    "source": "Football365",
-    "published": "2026-12-15T14:37:26+00:00",
-    "sent_at": "2026-12-15T14:41:03.401491+00:00"
-  },
   "https://www.bbc.co.uk/sport/football/articles/cjr4gy66nn0eo": {
     "title": "Is Man City appeal the beginning of the end or just the end of the beginning?",
     "normalized_title": "is man city appeal the beginning of the end or just the end of the beginning",
@@ -13092,11 +13078,32 @@
         "last_reason": "Generic opinion and tactical analysis piece about Jose Mourinho's stint at Real Madrid without reporting a concrete new event or decision."
       },
       "title:mourinhos real madrid return has been a failure but he does have a shot at redemption": {
-        "count": 1,
+        "count": 2,
         "title": "Mourinho’s Real Madrid return has been a failure but he does have a shot at redemption",
-        "link": "https://www.101greatgoals.com/news/jose-mourinho-real-madrid-failure-shot-at-redemption",
-        "last_score": 43,
-        "last_reason": "Generic opinion and tactical analysis piece about Jose Mourinho's stint at Real Madrid without reporting a concrete new event or decision."
+        "link": "https://www.101greatgoals.com/football/la-liga/jose-mourinho-real-madrid-failure-shot-at-redemption",
+        "last_score": 38,
+        "last_reason": "Generic opinion piece and tactical commentary lacking hard news value."
+      },
+      "url:https://www.101greatgoals.com/football/la-liga/jose-mourinho-real-madrid-failure-shot-at-redemption": {
+        "count": 2,
+        "title": "Mourinho’s Real Madrid return has been a failure but he does have a shot at redemption",
+        "link": "https://www.101greatgoals.com/football/la-liga/jose-mourinho-real-madrid-failure-shot-at-redemption",
+        "last_score": 38,
+        "last_reason": "Generic opinion piece and tactical commentary lacking hard news value."
+      },
+      "url:https://bulinews.com/german-gives-verdict-leroy-sane-hull-rumours": {
+        "count": 1,
+        "title": "German report gives verdict on Leroy Sané to Hull rumours",
+        "link": "https://bulinews.com/german-gives-verdict-leroy-sane-hull-rumours",
+        "last_score": 25,
+        "last_reason": "Denial of a routine or unlikely transfer rumour without material new official club action."
+      },
+      "title:german report gives verdict on leroy sané to hull rumours": {
+        "count": 1,
+        "title": "German report gives verdict on Leroy Sané to Hull rumours",
+        "link": "https://bulinews.com/german-gives-verdict-leroy-sane-hull-rumours",
+        "last_score": 25,
+        "last_reason": "Denial of a routine or unlikely transfer rumour without material new official club action."
       }
     },
     "blacklist": {
@@ -17119,6 +17126,18 @@
         "link": "https://www.football365.com/news/man-utd-choose-three-top-priority-striker-targets-romano-reveals-two-say-yes-signing",
         "rejections": 2,
         "reason": "The summary is vague, mentioning unidentified targets and general speculation about winter transfer window intentions without concrete confirmed bids or official agreements."
+      },
+      "url:https://www.101greatgoals.com/football/la-liga/jose-mourinho-real-madrid-failure-shot-at-redemption": {
+        "title": "Mourinho’s Real Madrid return has been a failure but he does have a shot at redemption",
+        "link": "https://www.101greatgoals.com/football/la-liga/jose-mourinho-real-madrid-failure-shot-at-redemption",
+        "rejections": 2,
+        "reason": "Generic opinion piece and tactical commentary lacking hard news value."
+      },
+      "title:mourinhos real madrid return has been a failure but he does have a shot at redemption": {
+        "title": "Mourinho’s Real Madrid return has been a failure but he does have a shot at redemption",
+        "link": "https://www.101greatgoals.com/football/la-liga/jose-mourinho-real-madrid-failure-shot-at-redemption",
+        "rejections": 2,
+        "reason": "Generic opinion piece and tactical commentary lacking hard news value."
       }
     }
   },
