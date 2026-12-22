@@ -1,32 +1,4 @@
 {
-  "https://www.cbssports.com/soccer/news/serie-a-hot-takes-inter-should-change-tactics-juventus-to-replace-manager": {
-    "title": "Serie A hot takes: Inter should change tactics; Juventus to replace manager?",
-    "normalized_title": "serie a hot takes inter should change tactics juventus to replace manager",
-    "source": "CBS Sports",
-    "published": "2026-12-15T17:59:48+00:00",
-    "sent_at": "2026-12-15T18:06:29.152363+00:00"
-  },
-  "https://www.football365.com/news/liverpool-reach-decision-signing-newcastle-star-january-reds-contact-shock-signing": {
-    "title": "Liverpool reach decision on signing Newcastle star in January after Reds make contact for shock signing",
-    "normalized_title": "liverpool reach decision on signing newcastle star in january after reds make contact for shock signing",
-    "source": "Football365",
-    "published": "2026-12-15T18:01:29+00:00",
-    "sent_at": "2026-12-15T18:06:41.886966+00:00"
-  },
-  "https://football-italia.net/milan-satisfied-hutchinson-nottingham-forest": {
-    "title": "Milan satisfied with Hutchinson: How much Nottingham Forest could earn from sale",
-    "normalized_title": "milan satisfied with hutchinson how much nottingham forest could earn from sale",
-    "source": "Football Italia",
-    "published": "2026-12-15T18:05:00+00:00",
-    "sent_at": "2026-12-15T18:07:03.206677+00:00"
-  },
-  "https://www.footballfancast.com/liverpool-surprise-talks-joe-willock-newcastle-transfers": {
-    "title": "Liverpool hold surprise talks over move for 'underrated' ex-Arsenal player",
-    "normalized_title": "liverpool hold surprise talks over move for underrated ex-arsenal player",
-    "source": "FootballFanCast",
-    "published": "2026-12-15T18:05:12+00:00",
-    "sent_at": "2026-12-15T18:07:13.211361+00:00"
-  },
   "https://www.football365.com/news/premier-league-player-stats-leaders-2026-27-season": {
     "title": "2026/27 Premier League player stats: Doku most dribbles, Tzolakis most saves, Haaland top scorer",
     "normalized_title": "2026/27 premier league player stats doku most dribbles tzolakis most saves haaland top scorer",
@@ -13419,6 +13391,34 @@
         "link": "https://www.cbssports.com/soccer/news/manchester-united-considering-saudi-pro-league-january-transfer-window-relegation-battle",
         "last_score": 38,
         "last_reason": "The text contains a factual error or implausible premise about Manchester United under Mauricio Pochettino languishing at the bottom of the table, making it unreliable and speculative."
+      },
+      "url:https://www.caughtoffside.com/2026/12/22/liverpool-join-arsenal-and-manchester-united-in-race-for-highly-rated-argentine-defender": {
+        "count": 1,
+        "title": "Liverpool join Arsenal and Manchester United in race for highly-rated Argentine defender",
+        "link": "https://www.caughtoffside.com/2026/12/22/liverpool-join-arsenal-and-manchester-united-in-race-for-highly-rated-argentine-defender",
+        "last_score": 53,
+        "last_reason": "Routine transfer speculation regarding multiple clubs monitoring a young player without a confirmed bid or advanced negotiation."
+      },
+      "title:liverpool join arsenal and manchester united in race for highly-rated argentine defender": {
+        "count": 1,
+        "title": "Liverpool join Arsenal and Manchester United in race for highly-rated Argentine defender",
+        "link": "https://www.caughtoffside.com/2026/12/22/liverpool-join-arsenal-and-manchester-united-in-race-for-highly-rated-argentine-defender",
+        "last_score": 53,
+        "last_reason": "Routine transfer speculation regarding multiple clubs monitoring a young player without a confirmed bid or advanced negotiation."
+      },
+      "url:https://bulinews.com/chance-holstein-kiel-rule-out-january-departure-2-bundesliga-top-scorer-harres-zec-set-leave-germany": {
+        "count": 1,
+        "title": "“No chance”: Holstein Kiel rule out January departure of 2. Bundesliga top-scorer Harres as Zec set to leave Germany",
+        "link": "https://bulinews.com/chance-holstein-kiel-rule-out-january-departure-2-bundesliga-top-scorer-harres-zec-set-leave-germany",
+        "last_score": 50,
+        "last_reason": "Generic statement about a club ruling out a January departure without concrete bids or advanced transfer actions."
+      },
+      "title:no chance holstein kiel rule out january departure of 2 bundesliga top-scorer harres as zec set to leave germany": {
+        "count": 1,
+        "title": "“No chance”: Holstein Kiel rule out January departure of 2. Bundesliga top-scorer Harres as Zec set to leave Germany",
+        "link": "https://bulinews.com/chance-holstein-kiel-rule-out-january-departure-2-bundesliga-top-scorer-harres-zec-set-leave-germany",
+        "last_score": 50,
+        "last_reason": "Generic statement about a club ruling out a January departure without concrete bids or advanced transfer actions."
       }
     },
     "blacklist": {
