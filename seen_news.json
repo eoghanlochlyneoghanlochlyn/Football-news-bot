@@ -1,18 +1,4 @@
 {
-  "https://football-italia.net/juventus-italy-legend-chiellini-on-figc": {
-    "title": "Juventus & Italy legend Chiellini on FIGC: ‘I saw a lot of ugly things’",
-    "normalized_title": "juventus & italy legend chiellini on figc i saw a lot of ugly things",
-    "source": "Football Italia",
-    "published": "2026-12-15T21:20:00+00:00",
-    "sent_at": "2026-12-15T21:21:16.657118+00:00"
-  },
-  "https://frenchfootballweekly.com/2026/12/15/bayern-munich-will-try-to-recruit-kai-havertz": {
-    "title": "Bayern Munich will try to recruit Kai Havertz",
-    "normalized_title": "bayern munich will try to recruit kai havertz",
-    "source": "French Football Weekly",
-    "published": "2026-12-15T21:20:22+00:00",
-    "sent_at": "2026-12-15T21:21:24.278330+00:00"
-  },
   "https://www.caughtoffside.com/2026/12/15/liverpool-want-player-iraola-is-a-huge-fan-of-as-two-familiar-names-emerge-on-transfer-shortlist": {
     "title": "Liverpool want player Iraola is a ‘huge fan’ of as two familiar names emerge on transfer shortlist",
     "normalized_title": "liverpool want player iraola is a huge fan of as two familiar names emerge on transfer shortlist",
@@ -13636,6 +13622,20 @@
         "link": "https://www.bbc.co.uk/sport/football/articles/cm0qqzp8yjvdo",
         "last_score": 65,
         "last_reason": "The report states Ipswich are close to appointing Barry, but it is not yet a confirmed official appointment."
+      },
+      "url:https://football-italia.net/watch-isaksen-gives-lazio-supercoppa-lead": {
+        "count": 1,
+        "title": "Watch: Isaksen chip gives Lazio Supercoppa lead against Inter",
+        "link": "https://football-italia.net/watch-isaksen-gives-lazio-supercoppa-lead",
+        "last_score": 63,
+        "last_reason": "This is live match reporting of an ongoing game, which falls under routine live-event coverage excluded from publication."
+      },
+      "title:watch isaksen chip gives lazio supercoppa lead against inter": {
+        "count": 1,
+        "title": "Watch: Isaksen chip gives Lazio Supercoppa lead against Inter",
+        "link": "https://football-italia.net/watch-isaksen-gives-lazio-supercoppa-lead",
+        "last_score": 63,
+        "last_reason": "This is live match reporting of an ongoing game, which falls under routine live-event coverage excluded from publication."
       }
     },
     "blacklist": {
@@ -19430,5 +19430,12 @@
     "source": "Football Italia",
     "published": "2026-12-22T20:57:41+00:00",
     "sent_at": "2026-12-22T21:01:29.884134+00:00"
+  },
+  "https://football-italia.net/inter-sweat-on-dimarco-half-time-supercoppa": {
+    "title": "Inter sweat on Dimarco after half-time Supercoppa withdrawal",
+    "normalized_title": "inter sweat on dimarco after half-time supercoppa withdrawal",
+    "source": "Football Italia",
+    "published": "2026-12-22T21:20:52+00:00",
+    "sent_at": "2026-12-22T21:26:03.977481+00:00"
   }
 }
