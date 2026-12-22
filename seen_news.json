@@ -12406,18 +12406,18 @@
         "last_reason": "The summary is too vague and lacks concrete details regarding a governance development."
       },
       "url:https://frenchfootballweekly.com/2026/12/21/not-even-allowed-to-clean-our-crampons-patrice-evra-destroys-manchester-united-players": {
-        "count": 1,
+        "count": 2,
         "title": "“Not even allowed to clean our crampons”: Patrice Evra destroys Manchester United players!",
         "link": "https://frenchfootballweekly.com/2026/12/21/not-even-allowed-to-clean-our-crampons-patrice-evra-destroys-manchester-united-players",
-        "last_score": 38,
-        "last_reason": "Generic opinion and critical remarks from a former player on a podcast, lacking actionable club news."
+        "last_score": 28,
+        "last_reason": "The item is a routine podcast interview and opinion piece featuring a former player criticizing current squad members, lacking concrete news value."
       },
       "title:not even allowed to clean our crampons patrice evra destroys manchester united players": {
-        "count": 1,
+        "count": 2,
         "title": "“Not even allowed to clean our crampons”: Patrice Evra destroys Manchester United players!",
         "link": "https://frenchfootballweekly.com/2026/12/21/not-even-allowed-to-clean-our-crampons-patrice-evra-destroys-manchester-united-players",
-        "last_score": 38,
-        "last_reason": "Generic opinion and critical remarks from a former player on a podcast, lacking actionable club news."
+        "last_score": 28,
+        "last_reason": "The item is a routine podcast interview and opinion piece featuring a former player criticizing current squad members, lacking concrete news value."
       }
     },
     "blacklist": {
@@ -15168,6 +15168,18 @@
         "link": "https://frenchfootballweekly.com/2026/12/21/la-liga-wants-to-take-over-javier-tebas",
         "rejections": 2,
         "reason": "The summary is too vague and lacks concrete details regarding a governance development."
+      },
+      "url:https://frenchfootballweekly.com/2026/12/21/not-even-allowed-to-clean-our-crampons-patrice-evra-destroys-manchester-united-players": {
+        "title": "“Not even allowed to clean our crampons”: Patrice Evra destroys Manchester United players!",
+        "link": "https://frenchfootballweekly.com/2026/12/21/not-even-allowed-to-clean-our-crampons-patrice-evra-destroys-manchester-united-players",
+        "rejections": 2,
+        "reason": "The item is a routine podcast interview and opinion piece featuring a former player criticizing current squad members, lacking concrete news value."
+      },
+      "title:not even allowed to clean our crampons patrice evra destroys manchester united players": {
+        "title": "“Not even allowed to clean our crampons”: Patrice Evra destroys Manchester United players!",
+        "link": "https://frenchfootballweekly.com/2026/12/21/not-even-allowed-to-clean-our-crampons-patrice-evra-destroys-manchester-united-players",
+        "rejections": 2,
+        "reason": "The item is a routine podcast interview and opinion piece featuring a former player criticizing current squad members, lacking concrete news value."
       }
     }
   },
