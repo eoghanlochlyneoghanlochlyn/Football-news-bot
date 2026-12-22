@@ -13407,18 +13407,32 @@
         "last_reason": "Club statement ruling out a January departure for Phil Harres, which is routine stance-taking rather than a major transfer action."
       },
       "url:https://as.com/futbol/primera/el-madrid-tambien-cierra-la-puerta-a-militao-f202612-n": {
-        "count": 1,
+        "count": 2,
         "title": "El Madrid también cierra la puerta a Militao",
         "link": "https://as.com/futbol/primera/el-madrid-tambien-cierra-la-puerta-a-militao-f202612-n",
         "last_score": 60,
-        "last_reason": "Reports of Manchester United scouting Éder Militão and the transfer being blocked by an injury are speculative transfer developments lacking a finalized agreement or club statement."
+        "last_reason": "Involves transfer speculation and a rumored approach by Manchester United that was blocked; does not represent a completed deal or decisive negotiation."
       },
       "title:el madrid también cierra la puerta a militao": {
-        "count": 1,
+        "count": 2,
         "title": "El Madrid también cierra la puerta a Militao",
         "link": "https://as.com/futbol/primera/el-madrid-tambien-cierra-la-puerta-a-militao-f202612-n",
         "last_score": 60,
-        "last_reason": "Reports of Manchester United scouting Éder Militão and the transfer being blocked by an injury are speculative transfer developments lacking a finalized agreement or club statement."
+        "last_reason": "Involves transfer speculation and a rumored approach by Manchester United that was blocked; does not represent a completed deal or decisive negotiation."
+      },
+      "url:https://football-italia.net/supercoppa-italiana-liveblog-inter-vs-lazio": {
+        "count": 1,
+        "title": "Supercoppa Italiana Liveblog: Inter vs. Lazio",
+        "link": "https://football-italia.net/supercoppa-italiana-liveblog-inter-vs-lazio",
+        "last_score": 28,
+        "last_reason": "Routine live blog for an ongoing match, which is excluded by editorial rules."
+      },
+      "title:supercoppa italiana liveblog inter vs lazio": {
+        "count": 1,
+        "title": "Supercoppa Italiana Liveblog: Inter vs. Lazio",
+        "link": "https://football-italia.net/supercoppa-italiana-liveblog-inter-vs-lazio",
+        "last_score": 28,
+        "last_reason": "Routine live blog for an ongoing match, which is excluded by editorial rules."
       }
     },
     "blacklist": {
@@ -18053,6 +18067,18 @@
         "link": "https://bulinews.com/chance-holstein-kiel-rule-out-january-departure-2-bundesliga-top-scorer-harres-zec-set-leave-germany",
         "rejections": 2,
         "reason": "Club statement ruling out a January departure for Phil Harres, which is routine stance-taking rather than a major transfer action."
+      },
+      "url:https://as.com/futbol/primera/el-madrid-tambien-cierra-la-puerta-a-militao-f202612-n": {
+        "title": "El Madrid también cierra la puerta a Militao",
+        "link": "https://as.com/futbol/primera/el-madrid-tambien-cierra-la-puerta-a-militao-f202612-n",
+        "rejections": 2,
+        "reason": "Involves transfer speculation and a rumored approach by Manchester United that was blocked; does not represent a completed deal or decisive negotiation."
+      },
+      "title:el madrid también cierra la puerta a militao": {
+        "title": "El Madrid también cierra la puerta a Militao",
+        "link": "https://as.com/futbol/primera/el-madrid-tambien-cierra-la-puerta-a-militao-f202612-n",
+        "rejections": 2,
+        "reason": "Involves transfer speculation and a rumored approach by Manchester United that was blocked; does not represent a completed deal or decisive negotiation."
       }
     }
   },
