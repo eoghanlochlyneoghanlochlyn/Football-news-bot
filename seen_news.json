@@ -1,11 +1,4 @@
 {
-  "https://frenchfootballweekly.com/2026/12/15/french-team-the-strong-testimony-of-samuel-umtiti-on-the-2018-world-cup": {
-    "title": "French team: the strong testimony of Samuel Umtiti on the 2018 World Cup",
-    "normalized_title": "french team the strong testimony of samuel umtiti on the 2018 world cup",
-    "source": "French Football Weekly",
-    "published": "2026-12-15T18:20:24+00:00",
-    "sent_at": "2026-12-15T18:21:29.608520+00:00"
-  },
   "https://football-italia.net/adani-allegri-cannot-stay-at-napoli": {
     "title": "Adani: ‘Allegri cannot stay at Napoli, where people bleed for football’",
     "normalized_title": "adani allegri cannot stay at napoli where people bleed for football",
@@ -13421,18 +13414,46 @@
         "last_reason": "Involves transfer speculation and a rumored approach by Manchester United that was blocked; does not represent a completed deal or decisive negotiation."
       },
       "url:https://football-italia.net/supercoppa-italiana-liveblog-inter-vs-lazio": {
-        "count": 1,
+        "count": 2,
         "title": "Supercoppa Italiana Liveblog: Inter vs. Lazio",
         "link": "https://football-italia.net/supercoppa-italiana-liveblog-inter-vs-lazio",
         "last_score": 28,
-        "last_reason": "Routine live blog for an ongoing match, which is excluded by editorial rules."
+        "last_reason": "Liveblog coverage of an ongoing match, which falls under excluded live-event reporting."
       },
       "title:supercoppa italiana liveblog inter vs lazio": {
-        "count": 1,
+        "count": 2,
         "title": "Supercoppa Italiana Liveblog: Inter vs. Lazio",
         "link": "https://football-italia.net/supercoppa-italiana-liveblog-inter-vs-lazio",
         "last_score": 28,
-        "last_reason": "Routine live blog for an ongoing match, which is excluded by editorial rules."
+        "last_reason": "Liveblog coverage of an ongoing match, which falls under excluded live-event reporting."
+      },
+      "url:https://bulinews.com/darmstadt-closing-free-agent-cedric-teuchert": {
+        "count": 1,
+        "title": "SV Darmstadt closing in on free agent Cedric Teuchert",
+        "link": "https://bulinews.com/darmstadt-closing-free-agent-cedric-teuchert",
+        "last_score": 55,
+        "last_reason": "Vague speculation about a player closing in on a move without confirmed contract details."
+      },
+      "title:sv darmstadt closing in on free agent cedric teuchert": {
+        "count": 1,
+        "title": "SV Darmstadt closing in on free agent Cedric Teuchert",
+        "link": "https://bulinews.com/darmstadt-closing-free-agent-cedric-teuchert",
+        "last_score": 55,
+        "last_reason": "Vague speculation about a player closing in on a move without confirmed contract details."
+      },
+      "url:https://bulinews.com/teuchert-set-follow-hartel-2-bundesliga-return-louis-city": {
+        "count": 1,
+        "title": "Teuchert set to follow Hartel with 2. Bundesliga return from St. Louis City",
+        "link": "https://bulinews.com/teuchert-set-follow-hartel-2-bundesliga-return-louis-city",
+        "last_score": 58,
+        "last_reason": "Routine transfer speculation about a free agent move without official club confirmation."
+      },
+      "title:teuchert set to follow hartel with 2 bundesliga return from st louis city": {
+        "count": 1,
+        "title": "Teuchert set to follow Hartel with 2. Bundesliga return from St. Louis City",
+        "link": "https://bulinews.com/teuchert-set-follow-hartel-2-bundesliga-return-louis-city",
+        "last_score": 58,
+        "last_reason": "Routine transfer speculation about a free agent move without official club confirmation."
       }
     },
     "blacklist": {
@@ -18079,6 +18100,18 @@
         "link": "https://as.com/futbol/primera/el-madrid-tambien-cierra-la-puerta-a-militao-f202612-n",
         "rejections": 2,
         "reason": "Involves transfer speculation and a rumored approach by Manchester United that was blocked; does not represent a completed deal or decisive negotiation."
+      },
+      "url:https://football-italia.net/supercoppa-italiana-liveblog-inter-vs-lazio": {
+        "title": "Supercoppa Italiana Liveblog: Inter vs. Lazio",
+        "link": "https://football-italia.net/supercoppa-italiana-liveblog-inter-vs-lazio",
+        "rejections": 2,
+        "reason": "Liveblog coverage of an ongoing match, which falls under excluded live-event reporting."
+      },
+      "title:supercoppa italiana liveblog inter vs lazio": {
+        "title": "Supercoppa Italiana Liveblog: Inter vs. Lazio",
+        "link": "https://football-italia.net/supercoppa-italiana-liveblog-inter-vs-lazio",
+        "rejections": 2,
+        "reason": "Liveblog coverage of an ongoing match, which falls under excluded live-event reporting."
       }
     }
   },
