@@ -1,11 +1,4 @@
 {
-  "https://bulinews.com/leroy-sane-leave-galatasaray-january-hull-city-emerge-potential-destination": {
-    "title": "Leroy Sané could leave Galatasaray in January as Hull City emerge as potential destination",
-    "normalized_title": "leroy sané could leave galatasaray in january as hull city emerge as potential destination",
-    "source": "Bulinews",
-    "published": "2026-12-15T12:21:00+00:00",
-    "sent_at": "2026-12-15T12:25:57.302095+00:00"
-  },
   "https://www.football365.com/news/liverpool-fresh-talks-balde-kerkez-replacement-january-barcelona-tsimikas": {
     "title": "Liverpool engage in fresh talks for Kerkez replacement with star free to depart in January",
     "normalized_title": "liverpool engage in fresh talks for kerkez replacement with star free to depart in january",
@@ -12889,18 +12882,18 @@
         "last_reason": "Generic opinion and commentary piece on Manchester United's league position without material new factual developments."
       },
       "url:https://frenchfootballweekly.com/2026/12/22/luis-enrique-adores-the-player-jerome-rothen-begs-psg-to-go-for-vinicius-jr": {
-        "count": 1,
+        "count": 2,
         "title": "“Luis Enrique adores the player”: Jérôme Rothen begs PSG to go for Vinicius Jr",
         "link": "https://frenchfootballweekly.com/2026/12/22/luis-enrique-adores-the-player-jerome-rothen-begs-psg-to-go-for-vinicius-jr",
-        "last_score": 43,
-        "last_reason": "Pundit opinion and speculation urging PSG to sign Vinicius Jr, lacking concrete transfer news."
+        "last_score": 48,
+        "last_reason": "Pundit opinion and commentary urging PSG to sign Vinicius Jr, which is generic opinion and speculation."
       },
       "title:luis enrique adores the player jérôme rothen begs psg to go for vinicius jr": {
-        "count": 1,
+        "count": 2,
         "title": "“Luis Enrique adores the player”: Jérôme Rothen begs PSG to go for Vinicius Jr",
         "link": "https://frenchfootballweekly.com/2026/12/22/luis-enrique-adores-the-player-jerome-rothen-begs-psg-to-go-for-vinicius-jr",
-        "last_score": 43,
-        "last_reason": "Pundit opinion and speculation urging PSG to sign Vinicius Jr, lacking concrete transfer news."
+        "last_score": 48,
+        "last_reason": "Pundit opinion and commentary urging PSG to sign Vinicius Jr, which is generic opinion and speculation."
       }
     },
     "blacklist": {
@@ -16611,6 +16604,18 @@
         "link": "https://www.football365.com/news/manchester-united-miracle-impossible-escape-crushing-fresh-blow",
         "rejections": 2,
         "reason": "Generic opinion and commentary piece on Manchester United's league position without material new factual developments."
+      },
+      "url:https://frenchfootballweekly.com/2026/12/22/luis-enrique-adores-the-player-jerome-rothen-begs-psg-to-go-for-vinicius-jr": {
+        "title": "“Luis Enrique adores the player”: Jérôme Rothen begs PSG to go for Vinicius Jr",
+        "link": "https://frenchfootballweekly.com/2026/12/22/luis-enrique-adores-the-player-jerome-rothen-begs-psg-to-go-for-vinicius-jr",
+        "rejections": 2,
+        "reason": "Pundit opinion and commentary urging PSG to sign Vinicius Jr, which is generic opinion and speculation."
+      },
+      "title:luis enrique adores the player jérôme rothen begs psg to go for vinicius jr": {
+        "title": "“Luis Enrique adores the player”: Jérôme Rothen begs PSG to go for Vinicius Jr",
+        "link": "https://frenchfootballweekly.com/2026/12/22/luis-enrique-adores-the-player-jerome-rothen-begs-psg-to-go-for-vinicius-jr",
+        "rejections": 2,
+        "reason": "Pundit opinion and commentary urging PSG to sign Vinicius Jr, which is generic opinion and speculation."
       }
     }
   },
