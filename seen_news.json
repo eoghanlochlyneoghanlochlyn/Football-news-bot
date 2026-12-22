@@ -1,11 +1,4 @@
 {
-  "https://thehardtackle.com/transfer-news/2026/12/15/arsenal-will-consider-viktor-gyokeres-sale-if-they-sign-ollie-watkins": {
-    "title": "Arsenal will consider Viktor Gyokeres sale if they sign Ollie Watkins",
-    "normalized_title": "arsenal will consider viktor gyokeres sale if they sign ollie watkins",
-    "source": "The Hard Tackle",
-    "published": "2026-12-15T15:10:43+00:00",
-    "sent_at": "2026-12-15T15:16:14.530285+00:00"
-  },
   "https://bulinews.com/bayern-chief-salihamidzic-failed-move-for-fantastic-erling-haaland": {
     "title": "Ex-Bayern chief Salihamidžić on failed move for \"fantastic\" Erling Haaland",
     "normalized_title": "ex-bayern chief salihamidžić on failed move for fantastic erling haaland",
@@ -13169,18 +13162,18 @@
         "last_reason": "Vague transfer interest and speculation with no formal approach or concrete negotiations."
       },
       "url:https://thehardtackle.com/transfer-news/2026/12/22/jorge-mendes-working-on-liverpool-move-for-alejandro-balde-manchester-united-snubbed": {
-        "count": 1,
+        "count": 2,
         "title": "Jorge Mendes working on Liverpool move for Alejandro Balde, Manchester United snubbed",
         "link": "https://thehardtackle.com/transfer-news/2026/12/22/jorge-mendes-working-on-liverpool-move-for-alejandro-balde-manchester-united-snubbed",
-        "last_score": 48,
-        "last_reason": "Recycled transfer speculation about Jorge Mendes working on a move for Alejandro Balde."
+        "last_score": 63,
+        "last_reason": "Routine transfer speculation regarding Jorge Mendes working on a potential move without confirmed bids or official agreements."
       },
       "title:jorge mendes working on liverpool move for alejandro balde manchester united snubbed": {
-        "count": 1,
+        "count": 2,
         "title": "Jorge Mendes working on Liverpool move for Alejandro Balde, Manchester United snubbed",
         "link": "https://thehardtackle.com/transfer-news/2026/12/22/jorge-mendes-working-on-liverpool-move-for-alejandro-balde-manchester-united-snubbed",
-        "last_score": 48,
-        "last_reason": "Recycled transfer speculation about Jorge Mendes working on a move for Alejandro Balde."
+        "last_score": 63,
+        "last_reason": "Routine transfer speculation regarding Jorge Mendes working on a potential move without confirmed bids or official agreements."
       },
       "url:https://www.football365.com/news/liverpool-agreement-marquee-january-signing-reds-double-sale-59m-arrival": {
         "count": 1,
@@ -13197,18 +13190,18 @@
         "last_reason": "Unconfirmed transfer speculation regarding terms agreed for Lamine Camara."
       },
       "url:https://www.football365.com/news/man-utd-bruno-fernandes-patrice-evra-ferdinand-january-transfer": {
-        "count": 1,
+        "count": 2,
         "title": "Bruno Fernandes should listen to Evra and co and leave Man Utd in the sh*t",
         "link": "https://www.football365.com/news/man-utd-bruno-fernandes-patrice-evra-ferdinand-january-transfer",
-        "last_score": 23,
-        "last_reason": "Opinion piece and commentary rather than hard news."
+        "last_score": 28,
+        "last_reason": "Generic opinion piece and punditry commentary without news value."
       },
       "title:bruno fernandes should listen to evra and co and leave man utd in the sh*t": {
-        "count": 1,
+        "count": 2,
         "title": "Bruno Fernandes should listen to Evra and co and leave Man Utd in the sh*t",
         "link": "https://www.football365.com/news/man-utd-bruno-fernandes-patrice-evra-ferdinand-january-transfer",
-        "last_score": 23,
-        "last_reason": "Opinion piece and commentary rather than hard news."
+        "last_score": 28,
+        "last_reason": "Generic opinion piece and punditry commentary without news value."
       }
     },
     "blacklist": {
@@ -17339,6 +17332,30 @@
         "link": "https://www.caughtoffside.com/2026/12/22/tottenham-identify-22-year-old-spaniard-as-january-target-but-face-major-transfer-obstacle",
         "rejections": 2,
         "reason": "Vague transfer interest and speculation with no formal approach or concrete negotiations."
+      },
+      "url:https://thehardtackle.com/transfer-news/2026/12/22/jorge-mendes-working-on-liverpool-move-for-alejandro-balde-manchester-united-snubbed": {
+        "title": "Jorge Mendes working on Liverpool move for Alejandro Balde, Manchester United snubbed",
+        "link": "https://thehardtackle.com/transfer-news/2026/12/22/jorge-mendes-working-on-liverpool-move-for-alejandro-balde-manchester-united-snubbed",
+        "rejections": 2,
+        "reason": "Routine transfer speculation regarding Jorge Mendes working on a potential move without confirmed bids or official agreements."
+      },
+      "title:jorge mendes working on liverpool move for alejandro balde manchester united snubbed": {
+        "title": "Jorge Mendes working on Liverpool move for Alejandro Balde, Manchester United snubbed",
+        "link": "https://thehardtackle.com/transfer-news/2026/12/22/jorge-mendes-working-on-liverpool-move-for-alejandro-balde-manchester-united-snubbed",
+        "rejections": 2,
+        "reason": "Routine transfer speculation regarding Jorge Mendes working on a potential move without confirmed bids or official agreements."
+      },
+      "url:https://www.football365.com/news/man-utd-bruno-fernandes-patrice-evra-ferdinand-january-transfer": {
+        "title": "Bruno Fernandes should listen to Evra and co and leave Man Utd in the sh*t",
+        "link": "https://www.football365.com/news/man-utd-bruno-fernandes-patrice-evra-ferdinand-january-transfer",
+        "rejections": 2,
+        "reason": "Generic opinion piece and punditry commentary without news value."
+      },
+      "title:bruno fernandes should listen to evra and co and leave man utd in the sh*t": {
+        "title": "Bruno Fernandes should listen to Evra and co and leave Man Utd in the sh*t",
+        "link": "https://www.football365.com/news/man-utd-bruno-fernandes-patrice-evra-ferdinand-january-transfer",
+        "rejections": 2,
+        "reason": "Generic opinion piece and punditry commentary without news value."
       }
     }
   },
