@@ -13666,18 +13666,18 @@
         "last_reason": "The report indicates a plan or readiness to hire rather than a confirmed permanent managerial appointment."
       },
       "url:https://frenchfootballweekly.com/2026/12/22/serie-a-juventus-wins-in-style-against-as-roma": {
-        "count": 1,
+        "count": 2,
         "title": "Serie A: Juventus wins in style against AS Roma",
         "link": "https://frenchfootballweekly.com/2026/12/22/serie-a-juventus-wins-in-style-against-as-roma",
-        "last_score": 68,
-        "last_reason": "Routine match result summary without significant tactical or tournament-defining context beyond the score."
+        "last_score": 63,
+        "last_reason": "Routine match result reporting without significant broader news value."
       },
       "title:serie a juventus wins in style against as roma": {
-        "count": 1,
+        "count": 2,
         "title": "Serie A: Juventus wins in style against AS Roma",
         "link": "https://frenchfootballweekly.com/2026/12/22/serie-a-juventus-wins-in-style-against-as-roma",
-        "last_score": 68,
-        "last_reason": "Routine match result summary without significant tactical or tournament-defining context beyond the score."
+        "last_score": 63,
+        "last_reason": "Routine match result reporting without significant broader news value."
       },
       "url:https://football-italia.net/gattuso-lazio-time-to-earn-career-as-coach": {
         "count": 1,
@@ -18772,6 +18772,18 @@
         "link": "https://www.football365.com/news/man-utd-handed-golden-opportunity-sign-prolific-striker-open-january-switch",
         "rejections": 2,
         "reason": "Vague transfer speculation and links without a confirmed bid, signed contract, or decisive negotiation."
+      },
+      "url:https://frenchfootballweekly.com/2026/12/22/serie-a-juventus-wins-in-style-against-as-roma": {
+        "title": "Serie A: Juventus wins in style against AS Roma",
+        "link": "https://frenchfootballweekly.com/2026/12/22/serie-a-juventus-wins-in-style-against-as-roma",
+        "rejections": 2,
+        "reason": "Routine match result reporting without significant broader news value."
+      },
+      "title:serie a juventus wins in style against as roma": {
+        "title": "Serie A: Juventus wins in style against AS Roma",
+        "link": "https://frenchfootballweekly.com/2026/12/22/serie-a-juventus-wins-in-style-against-as-roma",
+        "rejections": 2,
+        "reason": "Routine match result reporting without significant broader news value."
       }
     }
   },
