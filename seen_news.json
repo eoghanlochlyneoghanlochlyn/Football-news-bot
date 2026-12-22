@@ -12322,32 +12322,46 @@
         "last_reason": "Routine post-match manager interview and quotes without significant standalone news value."
       },
       "url:https://www.bbc.co.uk/sport/football/articles/ck988582qyngo": {
-        "count": 1,
+        "count": 2,
         "title": "Who has made Troy's Premier League team of the week?",
         "link": "https://www.bbc.co.uk/sport/football/articles/ck988582qyngo",
-        "last_score": 15,
-        "last_reason": "Routine team of the week opinion piece and poll, lacking significant news value."
+        "last_score": 20,
+        "last_reason": "Routine opinion piece and team of the week selection."
       },
       "title:who has made troys premier league team of the week": {
-        "count": 1,
+        "count": 2,
         "title": "Who has made Troy's Premier League team of the week?",
         "link": "https://www.bbc.co.uk/sport/football/articles/ck988582qyngo",
-        "last_score": 15,
-        "last_reason": "Routine team of the week opinion piece and poll, lacking significant news value."
+        "last_score": 20,
+        "last_reason": "Routine opinion piece and team of the week selection."
       },
       "url:https://www.bbc.co.uk/sport/football/articles/cx7vv5vzr7reo": {
-        "count": 1,
+        "count": 2,
         "title": "One rushed and one overturned - Aston Villa's red card chaos",
         "link": "https://www.bbc.co.uk/sport/football/articles/cx7vv5vzr7reo",
-        "last_score": 25,
-        "last_reason": "Match analysis and retrospective opinion on refereeing incidents rather than a major disciplinary ruling or official club announcement."
+        "last_score": 50,
+        "last_reason": "Routine match analysis and refereeing discussion regarding red cards."
       },
       "title:one rushed and one overturned - aston villas red card chaos": {
-        "count": 1,
+        "count": 2,
         "title": "One rushed and one overturned - Aston Villa's red card chaos",
         "link": "https://www.bbc.co.uk/sport/football/articles/cx7vv5vzr7reo",
-        "last_score": 25,
-        "last_reason": "Match analysis and retrospective opinion on refereeing incidents rather than a major disciplinary ruling or official club announcement."
+        "last_score": 50,
+        "last_reason": "Routine match analysis and refereeing discussion regarding red cards."
+      },
+      "url:https://www.bbc.co.uk/sport/football/articles/ck0jjpj3d238o": {
+        "count": 1,
+        "title": "Alysson outshines Estevao as Villa's Brazilian forward impresses again",
+        "link": "https://www.bbc.co.uk/sport/football/articles/ck0jjpj3d238o",
+        "last_score": 45,
+        "last_reason": "Routine player performance summary from a completed match."
+      },
+      "title:alysson outshines estevao as villas brazilian forward impresses again": {
+        "count": 1,
+        "title": "Alysson outshines Estevao as Villa's Brazilian forward impresses again",
+        "link": "https://www.bbc.co.uk/sport/football/articles/ck0jjpj3d238o",
+        "last_score": 45,
+        "last_reason": "Routine player performance summary from a completed match."
       }
     },
     "blacklist": {
@@ -15026,6 +15040,30 @@
         "link": "https://www.bbc.co.uk/sport/football/videos/c8n55r5nv70zo",
         "rejections": 2,
         "reason": "Routine post-match manager interview and quotes without significant standalone news value."
+      },
+      "url:https://www.bbc.co.uk/sport/football/articles/ck988582qyngo": {
+        "title": "Who has made Troy's Premier League team of the week?",
+        "link": "https://www.bbc.co.uk/sport/football/articles/ck988582qyngo",
+        "rejections": 2,
+        "reason": "Routine opinion piece and team of the week selection."
+      },
+      "title:who has made troys premier league team of the week": {
+        "title": "Who has made Troy's Premier League team of the week?",
+        "link": "https://www.bbc.co.uk/sport/football/articles/ck988582qyngo",
+        "rejections": 2,
+        "reason": "Routine opinion piece and team of the week selection."
+      },
+      "url:https://www.bbc.co.uk/sport/football/articles/cx7vv5vzr7reo": {
+        "title": "One rushed and one overturned - Aston Villa's red card chaos",
+        "link": "https://www.bbc.co.uk/sport/football/articles/cx7vv5vzr7reo",
+        "rejections": 2,
+        "reason": "Routine match analysis and refereeing discussion regarding red cards."
+      },
+      "title:one rushed and one overturned - aston villas red card chaos": {
+        "title": "One rushed and one overturned - Aston Villa's red card chaos",
+        "link": "https://www.bbc.co.uk/sport/football/articles/cx7vv5vzr7reo",
+        "rejections": 2,
+        "reason": "Routine match analysis and refereeing discussion regarding red cards."
       }
     }
   },
