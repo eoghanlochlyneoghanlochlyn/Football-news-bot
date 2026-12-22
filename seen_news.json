@@ -13729,32 +13729,32 @@
         "last_reason": "Contains post-match manager quotes and mentions player ratings, which falls under routine post-match coverage rather than a major standalone news event."
       },
       "url:https://bulinews.com/dynamo-dresden-plot-sign-amoako-after-difficult-hsv-spell": {
-        "count": 1,
+        "count": 2,
         "title": "Dynamo Dresden plot to re-sign Amoako after difficult HSV spell",
         "link": "https://bulinews.com/dynamo-dresden-plot-sign-amoako-after-difficult-hsv-spell",
-        "last_score": 40,
-        "last_reason": "Routine transfer speculation regarding a potential loan move without confirmed agreement."
+        "last_score": 45,
+        "last_reason": "Routine transfer speculation regarding a potential loan move that lacks official confirmation."
       },
       "title:dynamo dresden plot to re-sign amoako after difficult hsv spell": {
-        "count": 1,
+        "count": 2,
         "title": "Dynamo Dresden plot to re-sign Amoako after difficult HSV spell",
         "link": "https://bulinews.com/dynamo-dresden-plot-sign-amoako-after-difficult-hsv-spell",
-        "last_score": 40,
-        "last_reason": "Routine transfer speculation regarding a potential loan move without confirmed agreement."
+        "last_score": 45,
+        "last_reason": "Routine transfer speculation regarding a potential loan move that lacks official confirmation."
       },
       "url:https://frenchfootballweekly.com/2026/12/22/ballon-dor-the-rant-of-lamine-yamals-agent": {
-        "count": 1,
+        "count": 2,
         "title": "Ballon d’Or: the rant of Lamine Yamal’s agent",
         "link": "https://frenchfootballweekly.com/2026/12/22/ballon-dor-the-rant-of-lamine-yamals-agent",
         "last_score": 35,
-        "last_reason": "Generic report on an agent's comments/rant following an awards ceremony, lacking major factual news value."
+        "last_reason": "Generic opinion and agent rants regarding an awards ceremony do not meet the high-value news threshold."
       },
       "title:ballon dor the rant of lamine yamals agent": {
-        "count": 1,
+        "count": 2,
         "title": "Ballon d’Or: the rant of Lamine Yamal’s agent",
         "link": "https://frenchfootballweekly.com/2026/12/22/ballon-dor-the-rant-of-lamine-yamals-agent",
         "last_score": 35,
-        "last_reason": "Generic report on an agent's comments/rant following an awards ceremony, lacking major factual news value."
+        "last_reason": "Generic opinion and agent rants regarding an awards ceremony do not meet the high-value news threshold."
       }
     },
     "blacklist": {
@@ -18893,6 +18893,30 @@
         "link": "https://football-italia.net/chivu-inter-suffer-lazio-intensity-impressive",
         "rejections": 2,
         "reason": "Contains post-match manager quotes and mentions player ratings, which falls under routine post-match coverage rather than a major standalone news event."
+      },
+      "url:https://bulinews.com/dynamo-dresden-plot-sign-amoako-after-difficult-hsv-spell": {
+        "title": "Dynamo Dresden plot to re-sign Amoako after difficult HSV spell",
+        "link": "https://bulinews.com/dynamo-dresden-plot-sign-amoako-after-difficult-hsv-spell",
+        "rejections": 2,
+        "reason": "Routine transfer speculation regarding a potential loan move that lacks official confirmation."
+      },
+      "title:dynamo dresden plot to re-sign amoako after difficult hsv spell": {
+        "title": "Dynamo Dresden plot to re-sign Amoako after difficult HSV spell",
+        "link": "https://bulinews.com/dynamo-dresden-plot-sign-amoako-after-difficult-hsv-spell",
+        "rejections": 2,
+        "reason": "Routine transfer speculation regarding a potential loan move that lacks official confirmation."
+      },
+      "url:https://frenchfootballweekly.com/2026/12/22/ballon-dor-the-rant-of-lamine-yamals-agent": {
+        "title": "Ballon d’Or: the rant of Lamine Yamal’s agent",
+        "link": "https://frenchfootballweekly.com/2026/12/22/ballon-dor-the-rant-of-lamine-yamals-agent",
+        "rejections": 2,
+        "reason": "Generic opinion and agent rants regarding an awards ceremony do not meet the high-value news threshold."
+      },
+      "title:ballon dor the rant of lamine yamals agent": {
+        "title": "Ballon d’Or: the rant of Lamine Yamal’s agent",
+        "link": "https://frenchfootballweekly.com/2026/12/22/ballon-dor-the-rant-of-lamine-yamals-agent",
+        "rejections": 2,
+        "reason": "Generic opinion and agent rants regarding an awards ceremony do not meet the high-value news threshold."
       }
     }
   },
