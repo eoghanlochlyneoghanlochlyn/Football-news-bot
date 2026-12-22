@@ -12826,18 +12826,18 @@
         "last_reason": "Routine transfer speculation about a club's interest in a player without confirmed bids or negotiations."
       },
       "url:https://www.football365.com/news/liverpool-fabrizio-romano-dream-394-word-update-lamine-camara-transfer": {
-        "count": 1,
+        "count": 2,
         "title": "Liverpool: Fabrizio Romano drops dream 394-word update on Lamine Camara transfer",
         "link": "https://www.football365.com/news/liverpool-fabrizio-romano-dream-394-word-update-lamine-camara-transfer",
-        "last_score": 68,
-        "last_reason": "Transfer rumour update citing willingness to sell, but lacks a confirmed official agreement or completed deal."
+        "last_score": 58,
+        "last_reason": "Routine transfer speculation about a potential January move without a confirmed bid or agreement."
       },
       "title:liverpool fabrizio romano drops dream 394-word update on lamine camara transfer": {
-        "count": 1,
+        "count": 2,
         "title": "Liverpool: Fabrizio Romano drops dream 394-word update on Lamine Camara transfer",
         "link": "https://www.football365.com/news/liverpool-fabrizio-romano-dream-394-word-update-lamine-camara-transfer",
-        "last_score": 68,
-        "last_reason": "Transfer rumour update citing willingness to sell, but lacks a confirmed official agreement or completed deal."
+        "last_score": 58,
+        "last_reason": "Routine transfer speculation about a potential January move without a confirmed bid or agreement."
       },
       "url:https://as.com/opinion/la-seriedad-puede-bastar-f202612-n": {
         "count": 2,
@@ -12868,18 +12868,32 @@
         "last_reason": "Puntual opinion/advice from a former player urging clubs to sign someone in the distant future, lacking concrete news value."
       },
       "url:https://bulinews.com/they-are-our-reach-klopp-confident-germany-can-close-gap-spain-france-and-england": {
-        "count": 1,
+        "count": 2,
         "title": "\"They are within our reach\" – Klopp confident Germany can close gap on Spain, France and England",
         "link": "https://bulinews.com/they-are-our-reach-klopp-confident-germany-can-close-gap-spain-france-and-england",
-        "last_score": 45,
-        "last_reason": "Routine press-conference quotes and generic interview statements about national team ambitions."
+        "last_score": 40,
+        "last_reason": "Generic press-conference quotes and opinion from a manager about national team ambitions."
       },
       "title:they are within our reach – klopp confident germany can close gap on spain france and england": {
-        "count": 1,
+        "count": 2,
         "title": "\"They are within our reach\" – Klopp confident Germany can close gap on Spain, France and England",
         "link": "https://bulinews.com/they-are-our-reach-klopp-confident-germany-can-close-gap-spain-france-and-england",
-        "last_score": 45,
-        "last_reason": "Routine press-conference quotes and generic interview statements about national team ambitions."
+        "last_score": 40,
+        "last_reason": "Generic press-conference quotes and opinion from a manager about national team ambitions."
+      },
+      "url:https://www.football365.com/news/arsenal-romano-reveals-leading-transfer-target-will-leave-pl-rivals": {
+        "count": 1,
+        "title": "Arsenal: Romano reveals top priority Gunners transfer target will leave PL rivals – ‘I expect him to go’",
+        "link": "https://www.football365.com/news/arsenal-romano-reveals-leading-transfer-target-will-leave-pl-rivals",
+        "last_score": 53,
+        "last_reason": "Speculative transfer update regarding a potential future move without a formal offer or agreement."
+      },
+      "title:arsenal romano reveals top priority gunners transfer target will leave pl rivals – i expect him to go": {
+        "count": 1,
+        "title": "Arsenal: Romano reveals top priority Gunners transfer target will leave PL rivals – ‘I expect him to go’",
+        "link": "https://www.football365.com/news/arsenal-romano-reveals-leading-transfer-target-will-leave-pl-rivals",
+        "last_score": 53,
+        "last_reason": "Speculative transfer update regarding a potential future move without a formal offer or agreement."
       }
     },
     "blacklist": {
@@ -16518,6 +16532,30 @@
         "link": "https://as.com/opinion/la-seriedad-puede-bastar-f202612-n",
         "rejections": 2,
         "reason": "Generic tactical analysis and opinion piece about Real Madrid's performance."
+      },
+      "url:https://www.football365.com/news/liverpool-fabrizio-romano-dream-394-word-update-lamine-camara-transfer": {
+        "title": "Liverpool: Fabrizio Romano drops dream 394-word update on Lamine Camara transfer",
+        "link": "https://www.football365.com/news/liverpool-fabrizio-romano-dream-394-word-update-lamine-camara-transfer",
+        "rejections": 2,
+        "reason": "Routine transfer speculation about a potential January move without a confirmed bid or agreement."
+      },
+      "title:liverpool fabrizio romano drops dream 394-word update on lamine camara transfer": {
+        "title": "Liverpool: Fabrizio Romano drops dream 394-word update on Lamine Camara transfer",
+        "link": "https://www.football365.com/news/liverpool-fabrizio-romano-dream-394-word-update-lamine-camara-transfer",
+        "rejections": 2,
+        "reason": "Routine transfer speculation about a potential January move without a confirmed bid or agreement."
+      },
+      "url:https://bulinews.com/they-are-our-reach-klopp-confident-germany-can-close-gap-spain-france-and-england": {
+        "title": "\"They are within our reach\" – Klopp confident Germany can close gap on Spain, France and England",
+        "link": "https://bulinews.com/they-are-our-reach-klopp-confident-germany-can-close-gap-spain-france-and-england",
+        "rejections": 2,
+        "reason": "Generic press-conference quotes and opinion from a manager about national team ambitions."
+      },
+      "title:they are within our reach – klopp confident germany can close gap on spain france and england": {
+        "title": "\"They are within our reach\" – Klopp confident Germany can close gap on Spain, France and England",
+        "link": "https://bulinews.com/they-are-our-reach-klopp-confident-germany-can-close-gap-spain-france-and-england",
+        "rejections": 2,
+        "reason": "Generic press-conference quotes and opinion from a manager about national team ambitions."
       }
     }
   },
