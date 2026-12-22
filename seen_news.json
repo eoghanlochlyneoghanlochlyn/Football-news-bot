@@ -1,25 +1,4 @@
 {
-  "https://thehardtackle.com/round-up/2026/12/16/crystal-palace-vs-sunderland-preview-prediction-probable-lineups-tactics-team-news-key-stats": {
-    "title": "Crystal Palace vs Sunderland Preview: Prediction, Probable Lineups, Tactics, Team News & Key Stats",
-    "normalized_title": "crystal palace vs sunderland preview prediction probable lineups tactics team news & key stats",
-    "source": "The Hard Tackle",
-    "published": "2026-12-15T18:30:48+00:00",
-    "sent_at": "2026-12-15T18:36:10.200436+00:00"
-  },
-  "https://www.football365.com/news/victor-osimhen-responds-to-man-utd-interest-claim-said-yes-joining-really-pssed-off": {
-    "title": "Victor Osimhen responds to Man Utd interest amid claim he has said yes on joining – ‘really p*ssed off’",
-    "normalized_title": "victor osimhen responds to man utd interest amid claim he has said yes on joining – really p*ssed off",
-    "source": "Football365",
-    "published": "2026-12-15T18:35:01+00:00",
-    "sent_at": "2026-12-15T18:36:22.081281+00:00"
-  },
-  "https://www.footballfancast.com/man-utd-transfer-news-ac-milan-ardon-jashari-january": {
-    "title": "Man Utd hold initial talks over signing AC Milan star who is 'from another planet'",
-    "normalized_title": "man utd hold initial talks over signing ac milan star who is from another planet",
-    "source": "FootballFanCast",
-    "published": "2026-12-15T18:35:12+00:00",
-    "sent_at": "2026-12-15T18:36:29.932609+00:00"
-  },
   "https://www.101greatgoals.com/football/manchester-city-v-bradford-city-confirmed-team-news-line-ups": {
     "title": "Manchester City v Bradford City: Confirmed team news and line-ups for League Cup quarter-final",
     "normalized_title": "manchester city v bradford city confirmed team news and line-ups for league cup quarter-final",
@@ -13442,18 +13421,18 @@
         "last_reason": "The report only states that the player is set to join, lacking final official confirmation."
       },
       "url:https://www.caughtoffside.com/2026/12/22/arsenal-and-chelsea-battle-for-93m-rated-south-american-midfield-sensation": {
-        "count": 1,
+        "count": 2,
         "title": "Arsenal and Chelsea battle for £93m-rated South American midfield sensation",
         "link": "https://www.caughtoffside.com/2026/12/22/arsenal-and-chelsea-battle-for-93m-rated-south-american-midfield-sensation",
         "last_score": 48,
-        "last_reason": "Routine transfer speculation regarding general interest from Chelsea and Arsenal without any concrete bids or negotiations."
+        "last_reason": "Routine transfer speculation regarding general interest from Arsenal and Chelsea in a young player without concrete bids or negotiations."
       },
       "title:arsenal and chelsea battle for £93m-rated south american midfield sensation": {
-        "count": 1,
+        "count": 2,
         "title": "Arsenal and Chelsea battle for £93m-rated South American midfield sensation",
         "link": "https://www.caughtoffside.com/2026/12/22/arsenal-and-chelsea-battle-for-93m-rated-south-american-midfield-sensation",
         "last_score": 48,
-        "last_reason": "Routine transfer speculation regarding general interest from Chelsea and Arsenal without any concrete bids or negotiations."
+        "last_reason": "Routine transfer speculation regarding general interest from Arsenal and Chelsea in a young player without concrete bids or negotiations."
       }
     },
     "blacklist": {
@@ -18124,6 +18103,18 @@
         "link": "https://bulinews.com/teuchert-set-follow-hartel-2-bundesliga-return-louis-city",
         "rejections": 2,
         "reason": "The report only states that the player is set to join, lacking final official confirmation."
+      },
+      "url:https://www.caughtoffside.com/2026/12/22/arsenal-and-chelsea-battle-for-93m-rated-south-american-midfield-sensation": {
+        "title": "Arsenal and Chelsea battle for £93m-rated South American midfield sensation",
+        "link": "https://www.caughtoffside.com/2026/12/22/arsenal-and-chelsea-battle-for-93m-rated-south-american-midfield-sensation",
+        "rejections": 2,
+        "reason": "Routine transfer speculation regarding general interest from Arsenal and Chelsea in a young player without concrete bids or negotiations."
+      },
+      "title:arsenal and chelsea battle for £93m-rated south american midfield sensation": {
+        "title": "Arsenal and Chelsea battle for £93m-rated South American midfield sensation",
+        "link": "https://www.caughtoffside.com/2026/12/22/arsenal-and-chelsea-battle-for-93m-rated-south-american-midfield-sensation",
+        "rejections": 2,
+        "reason": "Routine transfer speculation regarding general interest from Arsenal and Chelsea in a young player without concrete bids or negotiations."
       }
     }
   },
