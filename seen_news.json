@@ -1,11 +1,4 @@
 {
-  "https://www.football365.com/news/man-utd-survival-top-10-relegation-beating-january-transfers": {
-    "title": "Man Utd survival hope abounds in top 10 relegation-dodging January transfers",
-    "normalized_title": "man utd survival hope abounds in top 10 relegation-dodging january transfers",
-    "source": "Football365",
-    "published": "2026-12-15T07:50:08+00:00",
-    "sent_at": "2026-12-15T07:50:52.799054+00:00"
-  },
   "https://www.football365.com/news/how-premier-league-teams-qualify-for-2027-28-champions-league-and-europa-competitions": {
     "title": "How Premier League teams qualify for 2027/28 Champions League and Europa competitions",
     "normalized_title": "how premier league teams qualify for 2027/28 champions league and europa competitions",
@@ -12539,18 +12532,18 @@
         "last_reason": "Routine transfer speculation regarding a young player without a confirmed bid or agreement."
       },
       "url:https://www.caughtoffside.com/2026/12/22/no-interest-man-united-attacking-target-move-premier-league": {
-        "count": 1,
+        "count": 2,
         "title": "“No interest” – Man United attacking target rules out move to Premier League",
         "link": "https://www.caughtoffside.com/2026/12/22/no-interest-man-united-attacking-target-move-premier-league",
-        "last_score": 63,
-        "last_reason": "Player rejecting a potential move is a routine transfer development and does not constitute a completed transfer or club decision."
+        "last_score": 68,
+        "last_reason": "Routine transfer rumor and player comments regarding Ollie Watkins ruling out a move to Manchester United."
       },
       "title:no interest – man united attacking target rules out move to premier league": {
-        "count": 1,
+        "count": 2,
         "title": "“No interest” – Man United attacking target rules out move to Premier League",
         "link": "https://www.caughtoffside.com/2026/12/22/no-interest-man-united-attacking-target-move-premier-league",
-        "last_score": 63,
-        "last_reason": "Player rejecting a potential move is a routine transfer development and does not constitute a completed transfer or club decision."
+        "last_score": 68,
+        "last_reason": "Routine transfer rumor and player comments regarding Ollie Watkins ruling out a move to Manchester United."
       },
       "url:https://www.caughtoffside.com/2026/12/22/report-italian-club-explore-january-loan-option-chelsea-winger": {
         "count": 1,
@@ -12565,6 +12558,34 @@
         "link": "https://www.caughtoffside.com/2026/12/22/report-italian-club-explore-january-loan-option-chelsea-winger",
         "last_score": 63,
         "last_reason": "Routine transfer speculation regarding ongoing talks with no agreement reached."
+      },
+      "url:https://thehardtackle.com/transfer-news/2026/12/22/chelsea-liverpool-in-transfer-tussle-to-sign-alvaro-carreras": {
+        "count": 1,
+        "title": "Chelsea, Liverpool in transfer tussle to sign Alvaro Carreras",
+        "link": "https://thehardtackle.com/transfer-news/2026/12/22/chelsea-liverpool-in-transfer-tussle-to-sign-alvaro-carreras",
+        "last_score": 58,
+        "last_reason": "Routine transfer speculation about vague interest from Chelsea and Liverpool in Alvaro Carreras."
+      },
+      "title:chelsea liverpool in transfer tussle to sign alvaro carreras": {
+        "count": 1,
+        "title": "Chelsea, Liverpool in transfer tussle to sign Alvaro Carreras",
+        "link": "https://thehardtackle.com/transfer-news/2026/12/22/chelsea-liverpool-in-transfer-tussle-to-sign-alvaro-carreras",
+        "last_score": 58,
+        "last_reason": "Routine transfer speculation about vague interest from Chelsea and Liverpool in Alvaro Carreras."
+      },
+      "url:https://bulinews.com/luis-diaz-forecasts-incredible-year-for-bayern-2027": {
+        "count": 1,
+        "title": "Luis Díaz forecasts \"incredible year\" for Bayern Munich in 2027",
+        "link": "https://bulinews.com/luis-diaz-forecasts-incredible-year-for-bayern-2027",
+        "last_score": 48,
+        "last_reason": "Routine player quotes and general optimism about the future rather than a significant news event."
+      },
+      "title:luis díaz forecasts incredible year for bayern munich in 2027": {
+        "count": 1,
+        "title": "Luis Díaz forecasts \"incredible year\" for Bayern Munich in 2027",
+        "link": "https://bulinews.com/luis-diaz-forecasts-incredible-year-for-bayern-2027",
+        "last_score": 48,
+        "last_reason": "Routine player quotes and general optimism about the future rather than a significant news event."
       }
     },
     "blacklist": {
@@ -15579,6 +15600,18 @@
         "link": "https://thehardtackle.com/transfer-news/2026/12/22/manchester-united-rival-liverpool-leeds-united-in-miguel-marulanda-race",
         "rejections": 2,
         "reason": "Routine transfer speculation regarding a young player without a confirmed bid or agreement."
+      },
+      "url:https://www.caughtoffside.com/2026/12/22/no-interest-man-united-attacking-target-move-premier-league": {
+        "title": "“No interest” – Man United attacking target rules out move to Premier League",
+        "link": "https://www.caughtoffside.com/2026/12/22/no-interest-man-united-attacking-target-move-premier-league",
+        "rejections": 2,
+        "reason": "Routine transfer rumor and player comments regarding Ollie Watkins ruling out a move to Manchester United."
+      },
+      "title:no interest – man united attacking target rules out move to premier league": {
+        "title": "“No interest” – Man United attacking target rules out move to Premier League",
+        "link": "https://www.caughtoffside.com/2026/12/22/no-interest-man-united-attacking-target-move-premier-league",
+        "rejections": 2,
+        "reason": "Routine transfer rumor and player comments regarding Ollie Watkins ruling out a move to Manchester United."
       }
     }
   },
@@ -16057,5 +16090,12 @@
     "source": "CaughtOffside",
     "published": "2026-12-22T07:32:18+00:00",
     "sent_at": "2026-12-22T07:36:34.628883+00:00"
+  },
+  "https://www.caughtoffside.com/2026/12/22/latest-haaland-tells-his-agents-the-club-he-prefers-man-city": {
+    "title": "Latest: Haaland tells his agents the club he prefers to join if he leaves Man City",
+    "normalized_title": "latest haaland tells his agents the club he prefers to join if he leaves man city",
+    "source": "CaughtOffside",
+    "published": "2026-12-22T07:50:34+00:00",
+    "sent_at": "2026-12-22T07:51:13.837363+00:00"
   }
 }
