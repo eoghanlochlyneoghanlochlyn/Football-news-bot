@@ -12868,18 +12868,60 @@
         "last_reason": "Pundit opinion and commentary urging PSG to sign Vinicius Jr, which is generic opinion and speculation."
       },
       "url:https://www.transfermarkt.co.uk/most-valuable-premier-league-players-out-of-contract-in-2027-ayari-martinez-van-dijk-amp-co-/view/news/492534": {
-        "count": 1,
+        "count": 2,
         "title": "Most valuable Premier League players out of contract in 2027",
         "link": "https://www.transfermarkt.co.uk/most-valuable-premier-league-players-out-of-contract-in-2027-ayari-martinez-van-dijk-amp-co-/view/news/492534",
-        "last_score": 20,
-        "last_reason": "Routine listicle about players out of contract in 2027, lacks a specific news event."
+        "last_score": 35,
+        "last_reason": "General listicle regarding players out of contract in 2027, lacking specific imminent transfer news."
       },
       "title:most valuable premier league players out of contract in 2027": {
-        "count": 1,
+        "count": 2,
         "title": "Most valuable Premier League players out of contract in 2027",
         "link": "https://www.transfermarkt.co.uk/most-valuable-premier-league-players-out-of-contract-in-2027-ayari-martinez-van-dijk-amp-co-/view/news/492534",
-        "last_score": 20,
-        "last_reason": "Routine listicle about players out of contract in 2027, lacks a specific news event."
+        "last_score": 35,
+        "last_reason": "General listicle regarding players out of contract in 2027, lacking specific imminent transfer news."
+      },
+      "url:https://as.com/futbol/primera/un-muro-llamado-courtois-f202612-n": {
+        "count": 1,
+        "title": "Un muro llamado Courtois",
+        "link": "https://as.com/futbol/primera/un-muro-llamado-courtois-f202612-n",
+        "last_score": 55,
+        "last_reason": "Generic match report and performance praise for Thibaut Courtois, lacking significant distinctiveness beyond routine match coverage."
+      },
+      "title:un muro llamado courtois": {
+        "count": 1,
+        "title": "Un muro llamado Courtois",
+        "link": "https://as.com/futbol/primera/un-muro-llamado-courtois-f202612-n",
+        "last_score": 55,
+        "last_reason": "Generic match report and performance praise for Thibaut Courtois, lacking significant distinctiveness beyond routine match coverage."
+      },
+      "url:https://as.com/opinion/courtois-es-el-pichichi-de-las-porterias-f202612-n": {
+        "count": 1,
+        "title": "Courtois es el pichichi de las porterías",
+        "link": "https://as.com/opinion/courtois-es-el-pichichi-de-las-porterias-f202612-n",
+        "last_score": 40,
+        "last_reason": "Generic opinion piece and praise regarding Thibaut Courtois without a specific newsworthy event."
+      },
+      "title:courtois es el pichichi de las porterías": {
+        "count": 1,
+        "title": "Courtois es el pichichi de las porterías",
+        "link": "https://as.com/opinion/courtois-es-el-pichichi-de-las-porterias-f202612-n",
+        "last_score": 40,
+        "last_reason": "Generic opinion piece and praise regarding Thibaut Courtois without a specific newsworthy event."
+      },
+      "url:https://www.101greatgoals.com/football/premier-league/former-england-boss-says-he-would-save-man-united-from-relegation-and-accuses-carragher-of-ignorance": {
+        "count": 1,
+        "title": "Former England boss says he would save Man United from relegation and accuses Carragher of ‘ignorance’",
+        "link": "https://www.101greatgoals.com/football/premier-league/former-england-boss-says-he-would-save-man-united-from-relegation-and-accuses-carragher-of-ignorance",
+        "last_score": 38,
+        "last_reason": "Routine punditry argument and quotes from a former manager, constituting generic opinion."
+      },
+      "title:former england boss says he would save man united from relegation and accuses carragher of ignorance": {
+        "count": 1,
+        "title": "Former England boss says he would save Man United from relegation and accuses Carragher of ‘ignorance’",
+        "link": "https://www.101greatgoals.com/football/premier-league/former-england-boss-says-he-would-save-man-united-from-relegation-and-accuses-carragher-of-ignorance",
+        "last_score": 38,
+        "last_reason": "Routine punditry argument and quotes from a former manager, constituting generic opinion."
       }
     },
     "blacklist": {
@@ -16602,6 +16644,18 @@
         "link": "https://frenchfootballweekly.com/2026/12/22/luis-enrique-adores-the-player-jerome-rothen-begs-psg-to-go-for-vinicius-jr",
         "rejections": 2,
         "reason": "Pundit opinion and commentary urging PSG to sign Vinicius Jr, which is generic opinion and speculation."
+      },
+      "url:https://www.transfermarkt.co.uk/most-valuable-premier-league-players-out-of-contract-in-2027-ayari-martinez-van-dijk-amp-co-/view/news/492534": {
+        "title": "Most valuable Premier League players out of contract in 2027",
+        "link": "https://www.transfermarkt.co.uk/most-valuable-premier-league-players-out-of-contract-in-2027-ayari-martinez-van-dijk-amp-co-/view/news/492534",
+        "rejections": 2,
+        "reason": "General listicle regarding players out of contract in 2027, lacking specific imminent transfer news."
+      },
+      "title:most valuable premier league players out of contract in 2027": {
+        "title": "Most valuable Premier League players out of contract in 2027",
+        "link": "https://www.transfermarkt.co.uk/most-valuable-premier-league-players-out-of-contract-in-2027-ayari-martinez-van-dijk-amp-co-/view/news/492534",
+        "rejections": 2,
+        "reason": "General listicle regarding players out of contract in 2027, lacking specific imminent transfer news."
       }
     }
   },
@@ -17199,5 +17253,12 @@
     "source": "Bulinews",
     "published": "2026-12-22T11:57:00+00:00",
     "sent_at": "2026-12-22T12:01:35.734001+00:00"
+  },
+  "https://football-italia.net/roma-tottenham-man-utd-chelsea-top-target": {
+    "title": "Roma eye Tottenham and Man Utd defenders as Chelsea attacker remains top target",
+    "normalized_title": "roma eye tottenham and man utd defenders as chelsea attacker remains top target",
+    "source": "Football Italia",
+    "published": "2026-12-22T12:40:26+00:00",
+    "sent_at": "2026-12-22T12:41:19.640564+00:00"
   }
 }
