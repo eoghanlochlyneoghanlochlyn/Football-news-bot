@@ -13568,18 +13568,18 @@
         "last_reason": "Vague summary focusing on fan whistles and promotional content without significant club news value."
       },
       "url:https://bulinews.com/trezeguet-shares-thoughts-olise-bayern-future-amid-psg-and-real-madrid-interest": {
-        "count": 1,
+        "count": 2,
         "title": "Trezeguet shares thoughts on Olise's Bayern future amid PSG and Real Madrid interest",
         "link": "https://bulinews.com/trezeguet-shares-thoughts-olise-bayern-future-amid-psg-and-real-madrid-interest",
-        "last_score": 33,
-        "last_reason": "Consists of generic opinion and commentary from a former player rather than hard news."
+        "last_score": 48,
+        "last_reason": "The summary contains only generic opinion and commentary from David Trezeguet regarding Michael Olise's future, with no official transfer news."
       },
       "title:trezeguet shares thoughts on olises bayern future amid psg and real madrid interest": {
-        "count": 1,
+        "count": 2,
         "title": "Trezeguet shares thoughts on Olise's Bayern future amid PSG and Real Madrid interest",
         "link": "https://bulinews.com/trezeguet-shares-thoughts-olise-bayern-future-amid-psg-and-real-madrid-interest",
-        "last_score": 33,
-        "last_reason": "Consists of generic opinion and commentary from a former player rather than hard news."
+        "last_score": 48,
+        "last_reason": "The summary contains only generic opinion and commentary from David Trezeguet regarding Michael Olise's future, with no official transfer news."
       },
       "url:https://football-italia.net/marotta-inter-want-italian-core-supercoppa": {
         "count": 1,
@@ -13594,6 +13594,20 @@
         "link": "https://football-italia.net/marotta-inter-want-italian-core-supercoppa",
         "last_score": 63,
         "last_reason": "Pre-match routine executive quotes and general club philosophy comments ahead of the Supercoppa."
+      },
+      "url:https://www.football365.com/news/fabrizio-romano-reiterates-most-likely-chido-obi-transfer": {
+        "count": 1,
+        "title": "Romano reiterates ‘most likely’ move for Man Utd striker ‘unless something crazy happens’",
+        "link": "https://www.football365.com/news/fabrizio-romano-reiterates-most-likely-chido-obi-transfer",
+        "last_score": 53,
+        "last_reason": "The item references recycled transfer speculation and vague reporting about a Manchester United striker without providing concrete signed deals or decisive negotiations."
+      },
+      "title:romano reiterates most likely move for man utd striker unless something crazy happens": {
+        "count": 1,
+        "title": "Romano reiterates ‘most likely’ move for Man Utd striker ‘unless something crazy happens’",
+        "link": "https://www.football365.com/news/fabrizio-romano-reiterates-most-likely-chido-obi-transfer",
+        "last_score": 53,
+        "last_reason": "The item references recycled transfer speculation and vague reporting about a Manchester United striker without providing concrete signed deals or decisive negotiations."
       }
     },
     "blacklist": {
@@ -18420,6 +18434,18 @@
         "link": "https://www.caughtoffside.com/2026/12/22/arsenal-join-aston-villa-and-newcastle-in-race-for-23-g-a-argentine-sensation",
         "rejections": 2,
         "reason": "Routine transfer speculation and monitoring without a formal bid or advanced decisive negotiation."
+      },
+      "url:https://bulinews.com/trezeguet-shares-thoughts-olise-bayern-future-amid-psg-and-real-madrid-interest": {
+        "title": "Trezeguet shares thoughts on Olise's Bayern future amid PSG and Real Madrid interest",
+        "link": "https://bulinews.com/trezeguet-shares-thoughts-olise-bayern-future-amid-psg-and-real-madrid-interest",
+        "rejections": 2,
+        "reason": "The summary contains only generic opinion and commentary from David Trezeguet regarding Michael Olise's future, with no official transfer news."
+      },
+      "title:trezeguet shares thoughts on olises bayern future amid psg and real madrid interest": {
+        "title": "Trezeguet shares thoughts on Olise's Bayern future amid PSG and Real Madrid interest",
+        "link": "https://bulinews.com/trezeguet-shares-thoughts-olise-bayern-future-amid-psg-and-real-madrid-interest",
+        "rejections": 2,
+        "reason": "The summary contains only generic opinion and commentary from David Trezeguet regarding Michael Olise's future, with no official transfer news."
       }
     }
   },
@@ -19185,5 +19211,12 @@
     "source": "Bulinews",
     "published": "2026-12-22T19:02:00+00:00",
     "sent_at": "2026-12-22T19:06:01.418467+00:00"
+  },
+  "https://football-italia.net/marotta-inter-want-italian-core-supercoppa": {
+    "title": "Marotta: ‘Inter want Italian core, wonderful Supercoppa Italiana with Lazio’",
+    "normalized_title": "marotta inter want italian core wonderful supercoppa italiana with lazio",
+    "source": "Football Italia",
+    "published": "2026-12-22T19:40:05+00:00",
+    "sent_at": "2026-12-22T19:46:16.735373+00:00"
   }
 }
