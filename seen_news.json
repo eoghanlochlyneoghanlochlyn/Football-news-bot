@@ -1,39 +1,4 @@
 {
-  "https://www.footballfancast.com/arsenal-already-agreed-to-sign-bartishvili-answer-to-nusa": {
-    "title": "Arsenal have already officially agreed to sign their answer to Nusa",
-    "normalized_title": "arsenal have already officially agreed to sign their answer to nusa",
-    "source": "FootballFanCast",
-    "published": "2026-12-15T09:10:12+00:00",
-    "sent_at": "2026-12-15T09:11:32.600755+00:00"
-  },
-  "https://bulinews.com/bayern-star-sets-clear-target-for-injury-return": {
-    "title": "Bayern star sets clear target for injury return",
-    "normalized_title": "bayern star sets clear target for injury return",
-    "source": "Bulinews",
-    "published": "2026-12-15T09:14:00+00:00",
-    "sent_at": "2026-12-15T09:15:57.295001+00:00"
-  },
-  "https://www.footballfancast.com/goodbye-solanke-tottenham-constant-transfer-talks-younes-ebnoutalib": {
-    "title": "Goodbye Solanke? Tottenham holding constant talks to sign £38m star who's outscoring Kane",
-    "normalized_title": "goodbye solanke tottenham holding constant talks to sign £38m star whos outscoring kane",
-    "source": "FootballFanCast",
-    "published": "2026-12-15T09:15:12+00:00",
-    "sent_at": "2026-12-15T09:16:04.604819+00:00"
-  },
-  "https://football-italia.net/newspapers-spalletti-juventus-loss-monza": {
-    "title": "Italian newspapers slam Spalletti after Juventus’ ‘inexplicable’ loss to Monza",
-    "normalized_title": "italian newspapers slam spalletti after juventus inexplicable loss to monza",
-    "source": "Football Italia",
-    "published": "2026-12-15T09:18:36+00:00",
-    "sent_at": "2026-12-15T09:20:53.861259+00:00"
-  },
-  "https://frenchfootballweekly.com/2026/12/15/jose-mourinhos-astonishing-revelations-about-the-real-madrid-locker-room": {
-    "title": "José Mourinho’s astonishing revelations about the Real Madrid locker room",
-    "normalized_title": "josé mourinhos astonishing revelations about the real madrid locker room",
-    "source": "French Football Weekly",
-    "published": "2026-12-15T09:20:23+00:00",
-    "sent_at": "2026-12-15T09:21:01.869185+00:00"
-  },
   "https://thehardtackle.com/transfer-news/2026/12/15/arsenal-rival-manchester-united-in-alex-freeman-pursuit": {
     "title": "Arsenal rival Manchester United in Alex Freeman pursuit",
     "normalized_title": "arsenal rival manchester united in alex freeman pursuit",
@@ -12756,18 +12721,32 @@
         "last_reason": "Speculative transfer rumour regarding a potential replacement."
       },
       "url:https://www.caughtoffside.com/2026/12/22/not-for-sale-liverpool-stand-firm-winger-continue-drag-on": {
-        "count": 1,
+        "count": 2,
         "title": "Not for sale: Liverpool stand firm as new contract talks with winger continue to drag on",
         "link": "https://www.caughtoffside.com/2026/12/22/not-for-sale-liverpool-stand-firm-winger-continue-drag-on",
         "last_score": 63,
-        "last_reason": "Routine transfer speculation and contract talks without a completed deal."
+        "last_reason": "The report covers ongoing contract talks and transfer interest in a young player without a finalized transfer or official agreement."
       },
       "title:not for sale liverpool stand firm as new contract talks with winger continue to drag on": {
-        "count": 1,
+        "count": 2,
         "title": "Not for sale: Liverpool stand firm as new contract talks with winger continue to drag on",
         "link": "https://www.caughtoffside.com/2026/12/22/not-for-sale-liverpool-stand-firm-winger-continue-drag-on",
         "last_score": 63,
-        "last_reason": "Routine transfer speculation and contract talks without a completed deal."
+        "last_reason": "The report covers ongoing contract talks and transfer interest in a young player without a finalized transfer or official agreement."
+      },
+      "url:https://frenchfootballweekly.com/2026/12/22/olympique-lyonnais-is-heading-towards-barca-nugget-hamza-abdelkarim": {
+        "count": 1,
+        "title": "Olympique Lyonnais is heading towards Barça nugget Hamza Abdelkarim!",
+        "link": "https://frenchfootballweekly.com/2026/12/22/olympique-lyonnais-is-heading-towards-barca-nugget-hamza-abdelkarim",
+        "last_score": 48,
+        "last_reason": "The summary is too vague and merely suggests a potential interest without concrete details of a signed deal or official negotiation."
+      },
+      "title:olympique lyonnais is heading towards barça nugget hamza abdelkarim": {
+        "count": 1,
+        "title": "Olympique Lyonnais is heading towards Barça nugget Hamza Abdelkarim!",
+        "link": "https://frenchfootballweekly.com/2026/12/22/olympique-lyonnais-is-heading-towards-barca-nugget-hamza-abdelkarim",
+        "last_score": 48,
+        "last_reason": "The summary is too vague and merely suggests a potential interest without concrete details of a signed deal or official negotiation."
       }
     },
     "blacklist": {
@@ -16082,6 +16061,18 @@
         "link": "https://www.footballfancast.com/already-bid-celtic-can-replace-mcgregor-by-signing-gineitis",
         "rejections": 2,
         "reason": "Speculative transfer rumour regarding a potential replacement."
+      },
+      "url:https://www.caughtoffside.com/2026/12/22/not-for-sale-liverpool-stand-firm-winger-continue-drag-on": {
+        "title": "Not for sale: Liverpool stand firm as new contract talks with winger continue to drag on",
+        "link": "https://www.caughtoffside.com/2026/12/22/not-for-sale-liverpool-stand-firm-winger-continue-drag-on",
+        "rejections": 2,
+        "reason": "The report covers ongoing contract talks and transfer interest in a young player without a finalized transfer or official agreement."
+      },
+      "title:not for sale liverpool stand firm as new contract talks with winger continue to drag on": {
+        "title": "Not for sale: Liverpool stand firm as new contract talks with winger continue to drag on",
+        "link": "https://www.caughtoffside.com/2026/12/22/not-for-sale-liverpool-stand-firm-winger-continue-drag-on",
+        "rejections": 2,
+        "reason": "The report covers ongoing contract talks and transfer interest in a young player without a finalized transfer or official agreement."
       }
     }
   },
