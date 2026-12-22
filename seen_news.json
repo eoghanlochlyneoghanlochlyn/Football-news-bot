@@ -12399,18 +12399,18 @@
         "last_reason": "Opinion piece criticizing past club transfers with no new official development."
       },
       "url:https://thehardtackle.com/transfer-news/2026/12/22/juventus-in-talks-with-newcastle-united-over-fresh-nick-woltemade-deal-player-stance-revealed": {
-        "count": 1,
+        "count": 2,
         "title": "Juventus in talks with Newcastle United over fresh Nick Woltemade deal, player stance revealed",
         "link": "https://thehardtackle.com/transfer-news/2026/12/22/juventus-in-talks-with-newcastle-united-over-fresh-nick-woltemade-deal-player-stance-revealed",
-        "last_score": 48,
-        "last_reason": "General transfer talks report lacking concrete agreement or official confirmation."
+        "last_score": 63,
+        "last_reason": "Routine transfer speculation regarding ongoing talks without a confirmed deal."
       },
       "title:juventus in talks with newcastle united over fresh nick woltemade deal player stance revealed": {
-        "count": 1,
+        "count": 2,
         "title": "Juventus in talks with Newcastle United over fresh Nick Woltemade deal, player stance revealed",
         "link": "https://thehardtackle.com/transfer-news/2026/12/22/juventus-in-talks-with-newcastle-united-over-fresh-nick-woltemade-deal-player-stance-revealed",
-        "last_score": 48,
-        "last_reason": "General transfer talks report lacking concrete agreement or official confirmation."
+        "last_score": 63,
+        "last_reason": "Routine transfer speculation regarding ongoing talks without a confirmed deal."
       },
       "url:https://www.footballfancast.com/arsenal-hold-talks-to-sign-tresoldi-help-tzolis-explode": {
         "count": 2,
@@ -12427,18 +12427,18 @@
         "last_reason": "Speculative transfer report mixed with opinion and historical commentary, lacking concrete official agreement."
       },
       "url:https://as.com/futbol/internacional/arthur-nunca-me-molesto-la-comparacion-con-xavi-e-iniesta-f202612-n": {
-        "count": 1,
+        "count": 2,
         "title": "Arthur: “Nunca me molestó la comparación con Xavi e Iniesta”",
         "link": "https://as.com/futbol/internacional/arthur-nunca-me-molesto-la-comparacion-con-xavi-e-iniesta-f202612-n",
-        "last_score": 40,
-        "last_reason": "Generic retrospective player interview reflecting on past career, which falls under routine commentary/opinion."
+        "last_score": 20,
+        "last_reason": "Generic retrospective player interview and career overview, lacking hard news value."
       },
       "title:arthur nunca me molestó la comparación con xavi e iniesta": {
-        "count": 1,
+        "count": 2,
         "title": "Arthur: “Nunca me molestó la comparación con Xavi e Iniesta”",
         "link": "https://as.com/futbol/internacional/arthur-nunca-me-molesto-la-comparacion-con-xavi-e-iniesta-f202612-n",
-        "last_score": 40,
-        "last_reason": "Generic retrospective player interview reflecting on past career, which falls under routine commentary/opinion."
+        "last_score": 20,
+        "last_reason": "Generic retrospective player interview and career overview, lacking hard news value."
       }
     },
     "blacklist": {
@@ -15273,6 +15273,30 @@
         "link": "https://www.footballfancast.com/arsenal-hold-talks-to-sign-tresoldi-help-tzolis-explode",
         "rejections": 2,
         "reason": "Speculative transfer report mixed with opinion and historical commentary, lacking concrete official agreement."
+      },
+      "url:https://thehardtackle.com/transfer-news/2026/12/22/juventus-in-talks-with-newcastle-united-over-fresh-nick-woltemade-deal-player-stance-revealed": {
+        "title": "Juventus in talks with Newcastle United over fresh Nick Woltemade deal, player stance revealed",
+        "link": "https://thehardtackle.com/transfer-news/2026/12/22/juventus-in-talks-with-newcastle-united-over-fresh-nick-woltemade-deal-player-stance-revealed",
+        "rejections": 2,
+        "reason": "Routine transfer speculation regarding ongoing talks without a confirmed deal."
+      },
+      "title:juventus in talks with newcastle united over fresh nick woltemade deal player stance revealed": {
+        "title": "Juventus in talks with Newcastle United over fresh Nick Woltemade deal, player stance revealed",
+        "link": "https://thehardtackle.com/transfer-news/2026/12/22/juventus-in-talks-with-newcastle-united-over-fresh-nick-woltemade-deal-player-stance-revealed",
+        "rejections": 2,
+        "reason": "Routine transfer speculation regarding ongoing talks without a confirmed deal."
+      },
+      "url:https://as.com/futbol/internacional/arthur-nunca-me-molesto-la-comparacion-con-xavi-e-iniesta-f202612-n": {
+        "title": "Arthur: “Nunca me molestó la comparación con Xavi e Iniesta”",
+        "link": "https://as.com/futbol/internacional/arthur-nunca-me-molesto-la-comparacion-con-xavi-e-iniesta-f202612-n",
+        "rejections": 2,
+        "reason": "Generic retrospective player interview and career overview, lacking hard news value."
+      },
+      "title:arthur nunca me molestó la comparación con xavi e iniesta": {
+        "title": "Arthur: “Nunca me molestó la comparación con Xavi e Iniesta”",
+        "link": "https://as.com/futbol/internacional/arthur-nunca-me-molesto-la-comparacion-con-xavi-e-iniesta-f202612-n",
+        "rejections": 2,
+        "reason": "Generic retrospective player interview and career overview, lacking hard news value."
       }
     }
   },
@@ -15730,5 +15754,12 @@
     "source": "French Football Weekly",
     "published": "2026-12-22T06:20:20+00:00",
     "sent_at": "2026-12-22T06:21:32.653236+00:00"
+  },
+  "https://www.caughtoffside.com/2026/12/22/man-united-target-raum-has-new-options-away-from-leipzig": {
+    "title": "Problem for Poch: Man United target Raum has new options away from Leipzig",
+    "normalized_title": "problem for poch man united target raum has new options away from leipzig",
+    "source": "CaughtOffside",
+    "published": "2026-12-22T06:29:12+00:00",
+    "sent_at": "2026-12-22T06:31:38.510249+00:00"
   }
 }
