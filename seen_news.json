@@ -13274,18 +13274,46 @@
         "last_reason": "Generic pre-match punditry, opinions, and predictions for an upcoming cup fixture."
       },
       "url:https://www.football365.com/news/man-utd-ryan-giggs-surprised-shea-lacey-call-bryan-mbuemo-matheus-cunha": {
-        "count": 1,
+        "count": 2,
         "title": "Man Utd: Ryan Giggs ‘surprised’ by Shea Lacey call in Mbeumo, Cunha comparison",
         "link": "https://www.football365.com/news/man-utd-ryan-giggs-surprised-shea-lacey-call-bryan-mbuemo-matheus-cunha",
-        "last_score": 53,
-        "last_reason": "Pundit opinion and commentary on a manager's decision regarding a young player."
+        "last_score": 38,
+        "last_reason": "Generic opinion and pundit commentary about a player."
       },
       "title:man utd ryan giggs surprised by shea lacey call in mbeumo cunha comparison": {
-        "count": 1,
+        "count": 2,
         "title": "Man Utd: Ryan Giggs ‘surprised’ by Shea Lacey call in Mbeumo, Cunha comparison",
         "link": "https://www.football365.com/news/man-utd-ryan-giggs-surprised-shea-lacey-call-bryan-mbuemo-matheus-cunha",
-        "last_score": 53,
-        "last_reason": "Pundit opinion and commentary on a manager's decision regarding a young player."
+        "last_score": 38,
+        "last_reason": "Generic opinion and pundit commentary about a player."
+      },
+      "url:https://football-italia.net/report-juventus-set-for-another-gk-overhaul": {
+        "count": 1,
+        "title": "Report: Juventus set for another goalkeeping overhaul with Vicario and Palmisani",
+        "link": "https://football-italia.net/report-juventus-set-for-another-gk-overhaul",
+        "last_score": 63,
+        "last_reason": "Routine transfer speculation and summer planning reports without a confirmed agreement."
+      },
+      "title:report juventus set for another goalkeeping overhaul with vicario and palmisani": {
+        "count": 1,
+        "title": "Report: Juventus set for another goalkeeping overhaul with Vicario and Palmisani",
+        "link": "https://football-italia.net/report-juventus-set-for-another-gk-overhaul",
+        "last_score": 63,
+        "last_reason": "Routine transfer speculation and summer planning reports without a confirmed agreement."
+      },
+      "url:https://bulinews.com/bayern-youngster-set-leave-loan-january": {
+        "count": 1,
+        "title": "Bayern youngster set to leave on loan in January",
+        "link": "https://bulinews.com/bayern-youngster-set-leave-loan-january",
+        "last_score": 58,
+        "last_reason": "Routine loan speculation regarding a youth player without an official club announcement."
+      },
+      "title:bayern youngster set to leave on loan in january": {
+        "count": 1,
+        "title": "Bayern youngster set to leave on loan in January",
+        "link": "https://bulinews.com/bayern-youngster-set-leave-loan-january",
+        "last_score": 58,
+        "last_reason": "Routine loan speculation regarding a youth player without an official club announcement."
       }
     },
     "blacklist": {
@@ -17572,6 +17600,18 @@
         "link": "https://football-italia.net/klinsmann-has-bold-prediction-inter-esposito",
         "rejections": 2,
         "reason": "Generic pre-match punditry, opinions, and predictions for an upcoming cup fixture."
+      },
+      "url:https://www.football365.com/news/man-utd-ryan-giggs-surprised-shea-lacey-call-bryan-mbuemo-matheus-cunha": {
+        "title": "Man Utd: Ryan Giggs ‘surprised’ by Shea Lacey call in Mbeumo, Cunha comparison",
+        "link": "https://www.football365.com/news/man-utd-ryan-giggs-surprised-shea-lacey-call-bryan-mbuemo-matheus-cunha",
+        "rejections": 2,
+        "reason": "Generic opinion and pundit commentary about a player."
+      },
+      "title:man utd ryan giggs surprised by shea lacey call in mbeumo cunha comparison": {
+        "title": "Man Utd: Ryan Giggs ‘surprised’ by Shea Lacey call in Mbeumo, Cunha comparison",
+        "link": "https://www.football365.com/news/man-utd-ryan-giggs-surprised-shea-lacey-call-bryan-mbuemo-matheus-cunha",
+        "rejections": 2,
+        "reason": "Generic opinion and pundit commentary about a player."
       }
     }
   },
