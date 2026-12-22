@@ -1,18 +1,4 @@
 {
-  "https://www.caughtoffside.com/2026/12/15/liverpool-want-player-iraola-is-a-huge-fan-of-as-two-familiar-names-emerge-on-transfer-shortlist": {
-    "title": "Liverpool want player Iraola is a ‘huge fan’ of as two familiar names emerge on transfer shortlist",
-    "normalized_title": "liverpool want player iraola is a huge fan of as two familiar names emerge on transfer shortlist",
-    "source": "CaughtOffside",
-    "published": "2026-12-15T21:30:00+00:00",
-    "sent_at": "2026-12-15T21:35:59.804882+00:00"
-  },
-  "https://bulinews.com/kwasniok-settles-outstanding-koln-payment-karlsruher-rumours-grow": {
-    "title": "Kwasniok settles outstanding Köln payment as Karlsruher SC rumours grow",
-    "normalized_title": "kwasniok settles outstanding köln payment as karlsruher sc rumours grow",
-    "source": "Bulinews",
-    "published": "2026-12-15T21:32:00+00:00",
-    "sent_at": "2026-12-15T21:36:09.955305+00:00"
-  },
   "https://football-italia.net/mancini-on-lazios-floriani-mussolini-italy": {
     "title": "Mancini on Lazio’s Floriani Mussolini and why Italy’s youngsters are stalling",
     "normalized_title": "mancini on lazios floriani mussolini and why italys youngsters are stalling",
@@ -13636,6 +13622,20 @@
         "link": "https://football-italia.net/watch-isaksen-gives-lazio-supercoppa-lead",
         "last_score": 53,
         "last_reason": "Live match updates and in-game scoring details are excluded per guidelines against live coverage and match-related live developments."
+      },
+      "url:https://bulinews.com/dortmund-prepare-for-potential-ryerson-departure-amid-contract-stand-off": {
+        "count": 1,
+        "title": "Dortmund prepare for potential Ryerson departure amid contract uncertainty",
+        "link": "https://bulinews.com/dortmund-prepare-for-potential-ryerson-departure-amid-contract-stand-off",
+        "last_score": 48,
+        "last_reason": "Speculative report about a potential summer transfer and contract uncertainty without a confirmed bid or decisive negotiation."
+      },
+      "title:dortmund prepare for potential ryerson departure amid contract uncertainty": {
+        "count": 1,
+        "title": "Dortmund prepare for potential Ryerson departure amid contract uncertainty",
+        "link": "https://bulinews.com/dortmund-prepare-for-potential-ryerson-departure-amid-contract-stand-off",
+        "last_score": 48,
+        "last_reason": "Speculative report about a potential summer transfer and contract uncertainty without a confirmed bid or decisive negotiation."
       }
     },
     "blacklist": {
