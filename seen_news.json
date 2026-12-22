@@ -12812,18 +12812,18 @@
         "last_reason": "Speculative and routine commentary on the aftermath of a hearing without delivering a final verdict or new ruling."
       },
       "url:https://www.fourfourtwo.com/products-kit/novelty-is-often-a-motivating-factor-when-it-comes-to-buying-the-shirt-of-another-team-with-whom-we-may-not-have-an-allegiance-loch-ness-fc-home-2020-21-the-shirts-a-bit-special-4": {
-        "count": 1,
+        "count": 2,
         "title": "\"Novelty is often a motivating factor when it comes to buying the shirt of another team with whom we may not have an allegiance\" Loch Ness FC Home 2020-21 – The Shirt's A Bit Special #4",
         "link": "https://www.fourfourtwo.com/products-kit/novelty-is-often-a-motivating-factor-when-it-comes-to-buying-the-shirt-of-another-team-with-whom-we-may-not-have-an-allegiance-loch-ness-fc-home-2020-21-the-shirts-a-bit-special-4",
-        "last_score": 10,
-        "last_reason": "An opinion piece/feature about football shirt collecting and lower-league club merchandise, lacking news value."
+        "last_score": 20,
+        "last_reason": "Feature article on football shirt collecting and historical club jerseys, lacking any significant news value."
       },
       "title:novelty is often a motivating factor when it comes to buying the shirt of another team with whom we may not have an allegiance loch ness fc home 2020-21 – the shirts a bit special #4": {
-        "count": 1,
+        "count": 2,
         "title": "\"Novelty is often a motivating factor when it comes to buying the shirt of another team with whom we may not have an allegiance\" Loch Ness FC Home 2020-21 – The Shirt's A Bit Special #4",
         "link": "https://www.fourfourtwo.com/products-kit/novelty-is-often-a-motivating-factor-when-it-comes-to-buying-the-shirt-of-another-team-with-whom-we-may-not-have-an-allegiance-loch-ness-fc-home-2020-21-the-shirts-a-bit-special-4",
-        "last_score": 10,
-        "last_reason": "An opinion piece/feature about football shirt collecting and lower-league club merchandise, lacking news value."
+        "last_score": 20,
+        "last_reason": "Feature article on football shirt collecting and historical club jerseys, lacking any significant news value."
       },
       "url:https://football-italia.net/juventus-zhegrova-january-exit-2-futures-uncer": {
         "count": 1,
@@ -12838,6 +12838,20 @@
         "link": "https://football-italia.net/juventus-zhegrova-january-exit-2-futures-uncer",
         "last_score": 68,
         "last_reason": "Recycled transfer speculation and uncertain squad futures rather than concrete bids or completed agreements."
+      },
+      "url:https://www.football365.com/news/paul-scholes-tells-man-utd-sign-38-year-old-striker-united-relegated-one-condition": {
+        "count": 1,
+        "title": "Paul Scholes tells Man Utd to sign 38-year-old striker as United tipped to get relegated on one condition",
+        "link": "https://www.football365.com/news/paul-scholes-tells-man-utd-sign-38-year-old-striker-united-relegated-one-condition",
+        "last_score": 48,
+        "last_reason": "Pundit opinion and speculation regarding Paul Scholes' transfer suggestions and generic relegation banter."
+      },
+      "title:paul scholes tells man utd to sign 38-year-old striker as united tipped to get relegated on one condition": {
+        "count": 1,
+        "title": "Paul Scholes tells Man Utd to sign 38-year-old striker as United tipped to get relegated on one condition",
+        "link": "https://www.football365.com/news/paul-scholes-tells-man-utd-sign-38-year-old-striker-united-relegated-one-condition",
+        "last_score": 48,
+        "last_reason": "Pundit opinion and speculation regarding Paul Scholes' transfer suggestions and generic relegation banter."
       }
     },
     "blacklist": {
@@ -16392,6 +16406,18 @@
         "link": "https://www.bbc.co.uk/sport/football/articles/cjr4gy66nn0eo",
         "rejections": 2,
         "reason": "Speculative and routine commentary on the aftermath of a hearing without delivering a final verdict or new ruling."
+      },
+      "url:https://www.fourfourtwo.com/products-kit/novelty-is-often-a-motivating-factor-when-it-comes-to-buying-the-shirt-of-another-team-with-whom-we-may-not-have-an-allegiance-loch-ness-fc-home-2020-21-the-shirts-a-bit-special-4": {
+        "title": "\"Novelty is often a motivating factor when it comes to buying the shirt of another team with whom we may not have an allegiance\" Loch Ness FC Home 2020-21 – The Shirt's A Bit Special #4",
+        "link": "https://www.fourfourtwo.com/products-kit/novelty-is-often-a-motivating-factor-when-it-comes-to-buying-the-shirt-of-another-team-with-whom-we-may-not-have-an-allegiance-loch-ness-fc-home-2020-21-the-shirts-a-bit-special-4",
+        "rejections": 2,
+        "reason": "Feature article on football shirt collecting and historical club jerseys, lacking any significant news value."
+      },
+      "title:novelty is often a motivating factor when it comes to buying the shirt of another team with whom we may not have an allegiance loch ness fc home 2020-21 – the shirts a bit special #4": {
+        "title": "\"Novelty is often a motivating factor when it comes to buying the shirt of another team with whom we may not have an allegiance\" Loch Ness FC Home 2020-21 – The Shirt's A Bit Special #4",
+        "link": "https://www.fourfourtwo.com/products-kit/novelty-is-often-a-motivating-factor-when-it-comes-to-buying-the-shirt-of-another-team-with-whom-we-may-not-have-an-allegiance-loch-ness-fc-home-2020-21-the-shirts-a-bit-special-4",
+        "rejections": 2,
+        "reason": "Feature article on football shirt collecting and historical club jerseys, lacking any significant news value."
       }
     }
   },
@@ -16954,5 +16980,12 @@
     "source": "Bulinews",
     "published": "2026-12-22T10:33:00+00:00",
     "sent_at": "2026-12-22T10:35:58.964242+00:00"
+  },
+  "https://football-italia.net/juventus-zhegrova-january-exit-2-futures-uncer": {
+    "title": "Juventus: Zhegrova seeks January exit, two more players face uncertain futures",
+    "normalized_title": "juventus zhegrova seeks january exit two more players face uncertain futures",
+    "source": "Football Italia",
+    "published": "2026-12-22T11:03:43+00:00",
+    "sent_at": "2026-12-22T11:11:12.982741+00:00"
   }
 }
