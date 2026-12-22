@@ -13757,46 +13757,46 @@
         "last_reason": "Generic opinion and agent rants regarding an awards ceremony do not meet the high-value news threshold."
       },
       "url:https://bulinews.com/3-liga-leading-goalscorer-david-otto-very-relaxed-over-viktoria-koln-future": {
-        "count": 1,
+        "count": 2,
         "title": "3. Liga leading goalscorer David Otto \"very relaxed\" over Viktoria Köln future",
         "link": "https://bulinews.com/3-liga-leading-goalscorer-david-otto-very-relaxed-over-viktoria-koln-future",
-        "last_score": 30,
-        "last_reason": "Routine transfer speculation and player comments regarding future."
+        "last_score": 45,
+        "last_reason": "The summary only describes a player's relaxed reaction to routine transfer speculation without any confirmed deals or decisive negotiations."
       },
       "title:3 liga leading goalscorer david otto very relaxed over viktoria köln future": {
-        "count": 1,
+        "count": 2,
         "title": "3. Liga leading goalscorer David Otto \"very relaxed\" over Viktoria Köln future",
         "link": "https://bulinews.com/3-liga-leading-goalscorer-david-otto-very-relaxed-over-viktoria-koln-future",
-        "last_score": 30,
-        "last_reason": "Routine transfer speculation and player comments regarding future."
+        "last_score": 45,
+        "last_reason": "The summary only describes a player's relaxed reaction to routine transfer speculation without any confirmed deals or decisive negotiations."
       },
       "url:https://as.com/opinion/endrick-mejor-morata-que-etoo-f202612-n": {
-        "count": 1,
+        "count": 2,
         "title": "Endrick, mejor Morata que Eto’o",
         "link": "https://as.com/opinion/endrick-mejor-morata-que-etoo-f202612-n",
-        "last_score": 40,
-        "last_reason": "Generic opinion and tactical analysis piece on a player's performance."
+        "last_score": 35,
+        "last_reason": "The article is a generic opinion piece and tactical analysis regarding a player's performance, which does not meet the threshold for news."
       },
       "title:endrick mejor morata que etoo": {
-        "count": 1,
+        "count": 2,
         "title": "Endrick, mejor Morata que Eto’o",
         "link": "https://as.com/opinion/endrick-mejor-morata-que-etoo-f202612-n",
-        "last_score": 40,
-        "last_reason": "Generic opinion and tactical analysis piece on a player's performance."
+        "last_score": 35,
+        "last_reason": "The article is a generic opinion piece and tactical analysis regarding a player's performance, which does not meet the threshold for news."
       },
       "url:https://as.com/futbol/expectacion-por-la-jornada-de-puertas-abiertas-f202612-n": {
-        "count": 1,
+        "count": 2,
         "title": "Expectación por la jornada de puertas abiertas",
         "link": "https://as.com/futbol/expectacion-por-la-jornada-de-puertas-abiertas-f202612-n",
-        "last_score": 20,
-        "last_reason": "Routine training update and promotional open-door session for fans."
+        "last_score": 40,
+        "last_reason": "The summary reports a routine holiday open-training session for fans, which is promotional and lacks substantive news value."
       },
       "title:expectación por la jornada de puertas abiertas": {
-        "count": 1,
+        "count": 2,
         "title": "Expectación por la jornada de puertas abiertas",
         "link": "https://as.com/futbol/expectacion-por-la-jornada-de-puertas-abiertas-f202612-n",
-        "last_score": 20,
-        "last_reason": "Routine training update and promotional open-door session for fans."
+        "last_score": 40,
+        "last_reason": "The summary reports a routine holiday open-training session for fans, which is promotional and lacks substantive news value."
       }
     },
     "blacklist": {
@@ -18959,6 +18959,42 @@
         "link": "https://frenchfootballweekly.com/2026/12/22/ballon-dor-the-rant-of-lamine-yamals-agent",
         "rejections": 2,
         "reason": "Generic opinion and agent rants regarding an awards ceremony do not meet the high-value news threshold."
+      },
+      "url:https://bulinews.com/3-liga-leading-goalscorer-david-otto-very-relaxed-over-viktoria-koln-future": {
+        "title": "3. Liga leading goalscorer David Otto \"very relaxed\" over Viktoria Köln future",
+        "link": "https://bulinews.com/3-liga-leading-goalscorer-david-otto-very-relaxed-over-viktoria-koln-future",
+        "rejections": 2,
+        "reason": "The summary only describes a player's relaxed reaction to routine transfer speculation without any confirmed deals or decisive negotiations."
+      },
+      "title:3 liga leading goalscorer david otto very relaxed over viktoria köln future": {
+        "title": "3. Liga leading goalscorer David Otto \"very relaxed\" over Viktoria Köln future",
+        "link": "https://bulinews.com/3-liga-leading-goalscorer-david-otto-very-relaxed-over-viktoria-koln-future",
+        "rejections": 2,
+        "reason": "The summary only describes a player's relaxed reaction to routine transfer speculation without any confirmed deals or decisive negotiations."
+      },
+      "url:https://as.com/opinion/endrick-mejor-morata-que-etoo-f202612-n": {
+        "title": "Endrick, mejor Morata que Eto’o",
+        "link": "https://as.com/opinion/endrick-mejor-morata-que-etoo-f202612-n",
+        "rejections": 2,
+        "reason": "The article is a generic opinion piece and tactical analysis regarding a player's performance, which does not meet the threshold for news."
+      },
+      "title:endrick mejor morata que etoo": {
+        "title": "Endrick, mejor Morata que Eto’o",
+        "link": "https://as.com/opinion/endrick-mejor-morata-que-etoo-f202612-n",
+        "rejections": 2,
+        "reason": "The article is a generic opinion piece and tactical analysis regarding a player's performance, which does not meet the threshold for news."
+      },
+      "url:https://as.com/futbol/expectacion-por-la-jornada-de-puertas-abiertas-f202612-n": {
+        "title": "Expectación por la jornada de puertas abiertas",
+        "link": "https://as.com/futbol/expectacion-por-la-jornada-de-puertas-abiertas-f202612-n",
+        "rejections": 2,
+        "reason": "The summary reports a routine holiday open-training session for fans, which is promotional and lacks substantive news value."
+      },
+      "title:expectación por la jornada de puertas abiertas": {
+        "title": "Expectación por la jornada de puertas abiertas",
+        "link": "https://as.com/futbol/expectacion-por-la-jornada-de-puertas-abiertas-f202612-n",
+        "rejections": 2,
+        "reason": "The summary reports a routine holiday open-training session for fans, which is promotional and lacks substantive news value."
       }
     }
   },
