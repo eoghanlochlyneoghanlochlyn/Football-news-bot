@@ -1,11 +1,4 @@
 {
-  "https://bulinews.com/uefa-women-champions-league-preview-bayern-frauen-barcelona-femeni-1": {
-    "title": "UEFA Women's Champions League Preview: FC Bayern Frauen vs. FC Barcelona Femení",
-    "normalized_title": "uefa womens champions league preview fc bayern frauen vs fc barcelona femení",
-    "source": "Bulinews",
-    "published": "2026-12-15T01:02:00+00:00",
-    "sent_at": "2026-12-15T01:05:56.518475+00:00"
-  },
   "https://frenchfootballweekly.com/2026/12/14/inter-milan-the-heavy-sanction-imposed-on-yann-bisseck": {
     "title": "Inter Milan: the heavy sanction imposed on Yann Bisseck",
     "normalized_title": "inter milan the heavy sanction imposed on yann bisseck",
@@ -12371,18 +12364,18 @@
         "last_reason": "Routine match result and league standings update."
       },
       "url:https://www.cbssports.com/soccer/news/aston-villa-better-end-of-summer-dealings-chelsea-2-0-win-stamford-bridge": {
-        "count": 1,
+        "count": 2,
         "title": "Aston Villa seem to have gotten better end of summer dealings with Chelsea after 2-0 win at Stamford Bridge",
         "link": "https://www.cbssports.com/soccer/news/aston-villa-better-end-of-summer-dealings-chelsea-2-0-win-stamford-bridge",
-        "last_score": 48,
-        "last_reason": "Generic opinion piece and analysis on summer transfer dealings following a match result."
+        "last_score": 38,
+        "last_reason": "The summary reads more like an opinion or analytical take on past summer dealings rather than a breaking or significant news event."
       },
       "title:aston villa seem to have gotten better end of summer dealings with chelsea after 2-0 win at stamford bridge": {
-        "count": 1,
+        "count": 2,
         "title": "Aston Villa seem to have gotten better end of summer dealings with Chelsea after 2-0 win at Stamford Bridge",
         "link": "https://www.cbssports.com/soccer/news/aston-villa-better-end-of-summer-dealings-chelsea-2-0-win-stamford-bridge",
-        "last_score": 48,
-        "last_reason": "Generic opinion piece and analysis on summer transfer dealings following a match result."
+        "last_score": 38,
+        "last_reason": "The summary reads more like an opinion or analytical take on past summer dealings rather than a breaking or significant news event."
       }
     },
     "blacklist": {
@@ -15097,6 +15090,18 @@
         "link": "https://www.bbc.co.uk/sport/football/articles/ck0jjpj3d238o",
         "rejections": 2,
         "reason": "The article is a general performance evaluation and match summary rather than a major transfer, official decision, or critical injury news."
+      },
+      "url:https://www.cbssports.com/soccer/news/aston-villa-better-end-of-summer-dealings-chelsea-2-0-win-stamford-bridge": {
+        "title": "Aston Villa seem to have gotten better end of summer dealings with Chelsea after 2-0 win at Stamford Bridge",
+        "link": "https://www.cbssports.com/soccer/news/aston-villa-better-end-of-summer-dealings-chelsea-2-0-win-stamford-bridge",
+        "rejections": 2,
+        "reason": "The summary reads more like an opinion or analytical take on past summer dealings rather than a breaking or significant news event."
+      },
+      "title:aston villa seem to have gotten better end of summer dealings with chelsea after 2-0 win at stamford bridge": {
+        "title": "Aston Villa seem to have gotten better end of summer dealings with Chelsea after 2-0 win at Stamford Bridge",
+        "link": "https://www.cbssports.com/soccer/news/aston-villa-better-end-of-summer-dealings-chelsea-2-0-win-stamford-bridge",
+        "rejections": 2,
+        "reason": "The summary reads more like an opinion or analytical take on past summer dealings rather than a breaking or significant news event."
       }
     }
   },
