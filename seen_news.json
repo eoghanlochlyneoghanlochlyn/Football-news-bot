@@ -12420,18 +12420,18 @@
         "last_reason": "The item is a routine podcast interview and opinion piece featuring a former player criticizing current squad members, lacking concrete news value."
       },
       "url:https://frenchfootballweekly.com/2026/12/22/psg-guy-stephan-bows-to-the-work-of-luis-enrique": {
-        "count": 1,
+        "count": 2,
         "title": "PSG: Guy Stéphan bows to the work of Luis Enrique",
         "link": "https://frenchfootballweekly.com/2026/12/22/psg-guy-stephan-bows-to-the-work-of-luis-enrique",
         "last_score": 38,
-        "last_reason": "The summary only contains generic praise of a manager's work after a match win, which constitutes routine opinion and press quotes rather than hard news."
+        "last_reason": "The summary only contains routine praise and a post-match result comment, lacking any major news value."
       },
       "title:psg guy stéphan bows to the work of luis enrique": {
-        "count": 1,
+        "count": 2,
         "title": "PSG: Guy Stéphan bows to the work of Luis Enrique",
         "link": "https://frenchfootballweekly.com/2026/12/22/psg-guy-stephan-bows-to-the-work-of-luis-enrique",
         "last_score": 38,
-        "last_reason": "The summary only contains generic praise of a manager's work after a match win, which constitutes routine opinion and press quotes rather than hard news."
+        "last_reason": "The summary only contains routine praise and a post-match result comment, lacking any major news value."
       }
     },
     "blacklist": {
@@ -15194,6 +15194,18 @@
         "link": "https://frenchfootballweekly.com/2026/12/21/not-even-allowed-to-clean-our-crampons-patrice-evra-destroys-manchester-united-players",
         "rejections": 2,
         "reason": "The item is a routine podcast interview and opinion piece featuring a former player criticizing current squad members, lacking concrete news value."
+      },
+      "url:https://frenchfootballweekly.com/2026/12/22/psg-guy-stephan-bows-to-the-work-of-luis-enrique": {
+        "title": "PSG: Guy Stéphan bows to the work of Luis Enrique",
+        "link": "https://frenchfootballweekly.com/2026/12/22/psg-guy-stephan-bows-to-the-work-of-luis-enrique",
+        "rejections": 2,
+        "reason": "The summary only contains routine praise and a post-match result comment, lacking any major news value."
+      },
+      "title:psg guy stéphan bows to the work of luis enrique": {
+        "title": "PSG: Guy Stéphan bows to the work of Luis Enrique",
+        "link": "https://frenchfootballweekly.com/2026/12/22/psg-guy-stephan-bows-to-the-work-of-luis-enrique",
+        "rejections": 2,
+        "reason": "The summary only contains routine praise and a post-match result comment, lacking any major news value."
       }
     }
   },
