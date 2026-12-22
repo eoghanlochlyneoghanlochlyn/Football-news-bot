@@ -1,11 +1,4 @@
 {
-  "https://www.football365.com/news/antonio-nusa-reaches-decision-joining-arsenal-asap-one-thing-certain-chelsea-hijack": {
-    "title": "Antonio Nusa reaches decision on joining Arsenal ASAP as ‘one thing for certain’ on Chelsea hijack",
-    "normalized_title": "antonio nusa reaches decision on joining arsenal asap as one thing for certain on chelsea hijack",
-    "source": "Football365",
-    "published": "2026-12-15T22:54:31+00:00",
-    "sent_at": "2026-12-15T22:55:56.809902+00:00"
-  },
   "https://frenchfootballweekly.com/2026/12/15/real-madrid-new-blow-for-raul-asencio": {
     "title": "Real Madrid: new blow for Raúl Asencio",
     "normalized_title": "real madrid new blow for raúl asencio",
@@ -13699,6 +13692,34 @@
         "link": "https://football-italia.net/isaksen-lazio-play-with-joy-supercoppa-win",
         "last_score": 60,
         "last_reason": "Consists mainly of post-match player reactions and quotes following a final."
+      },
+      "url:https://bulinews.com/preserve-our-dna-heidenheim-rush-find-schmidt-successor": {
+        "count": 1,
+        "title": "“We will preserve our DNA”: Heidenheim in no rush to find Schmidt's successor",
+        "link": "https://bulinews.com/preserve-our-dna-heidenheim-rush-find-schmidt-successor",
+        "last_score": 45,
+        "last_reason": "Routine statements from a chairman about taking their time to find a managerial successor lack immediate decisive news value."
+      },
+      "title:we will preserve our dna heidenheim in no rush to find schmidts successor": {
+        "count": 1,
+        "title": "“We will preserve our DNA”: Heidenheim in no rush to find Schmidt's successor",
+        "link": "https://bulinews.com/preserve-our-dna-heidenheim-rush-find-schmidt-successor",
+        "last_score": 45,
+        "last_reason": "Routine statements from a chairman about taking their time to find a managerial successor lack immediate decisive news value."
+      },
+      "url:https://football-italia.net/watch-lazio-celebrate-supercoppa-win": {
+        "count": 1,
+        "title": "Watch: Lazio celebrate Supercoppa win as Lotito dons RefCam",
+        "link": "https://football-italia.net/watch-lazio-celebrate-supercoppa-win",
+        "last_score": 60,
+        "last_reason": "Focuses on post-match celebrations, fan reactions, and novelty elements like the club president wearing a RefCam rather than substantive new developments."
+      },
+      "title:watch lazio celebrate supercoppa win as lotito dons refcam": {
+        "count": 1,
+        "title": "Watch: Lazio celebrate Supercoppa win as Lotito dons RefCam",
+        "link": "https://football-italia.net/watch-lazio-celebrate-supercoppa-win",
+        "last_score": 60,
+        "last_reason": "Focuses on post-match celebrations, fan reactions, and novelty elements like the club president wearing a RefCam rather than substantive new developments."
       }
     },
     "blacklist": {
