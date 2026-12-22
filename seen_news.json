@@ -1,11 +1,4 @@
 {
-  "https://www.football365.com/news/man-utd-not-relegated-bruno-fernandes-mailbox": {
-    "title": "Man Utd will NOT be relegated but ‘ratty’ captain needs to go…",
-    "normalized_title": "man utd will not be relegated but ratty captain needs to go…",
-    "source": "Football365",
-    "published": "2026-12-15T08:38:07+00:00",
-    "sent_at": "2026-12-15T08:40:57.618367+00:00"
-  },
   "https://www.football365.com/news/liverpool-araujo-transfer-doubts-barcelona": {
     "title": "Liverpool: Araujo now ‘has doubts’ about joining permanently as three giants circle",
     "normalized_title": "liverpool araujo now has doubts about joining permanently as three giants circle",
@@ -12665,18 +12658,18 @@
         "last_reason": "The article discusses routine transfer speculation and interest regarding a potential January target, lacking a confirmed bid, agreement, or official transfer."
       },
       "url:https://football-italia.net/todays-papers-lazio-challenge-juve-napoli-swap": {
-        "count": 1,
+        "count": 2,
         "title": "Today’s Papers – Lazio challenge Inter, potential Juventus-Napoli swap deal",
         "link": "https://football-italia.net/todays-papers-lazio-challenge-juve-napoli-swap",
-        "last_score": 58,
-        "last_reason": "The summary is a routine press review compiling various speculative transfer rumors, match previews, and scattered headlines rather than a confirmed major development."
+        "last_score": 53,
+        "last_reason": "The item is a routine press review compiling various speculative transfer rumours and match previews, lacking a confirmed major deal or official club announcement."
       },
       "title:todays papers – lazio challenge inter potential juventus-napoli swap deal": {
-        "count": 1,
+        "count": 2,
         "title": "Today’s Papers – Lazio challenge Inter, potential Juventus-Napoli swap deal",
         "link": "https://football-italia.net/todays-papers-lazio-challenge-juve-napoli-swap",
-        "last_score": 58,
-        "last_reason": "The summary is a routine press review compiling various speculative transfer rumors, match previews, and scattered headlines rather than a confirmed major development."
+        "last_score": 53,
+        "last_reason": "The item is a routine press review compiling various speculative transfer rumours and match previews, lacking a confirmed major deal or official club announcement."
       }
     },
     "blacklist": {
@@ -15871,6 +15864,18 @@
         "link": "https://www.caughtoffside.com/2026/12/22/lifeline-from-la-liga-struggling-man-united-new-forward",
         "rejections": 2,
         "reason": "The article discusses routine transfer speculation and interest regarding a potential January target, lacking a confirmed bid, agreement, or official transfer."
+      },
+      "url:https://football-italia.net/todays-papers-lazio-challenge-juve-napoli-swap": {
+        "title": "Today’s Papers – Lazio challenge Inter, potential Juventus-Napoli swap deal",
+        "link": "https://football-italia.net/todays-papers-lazio-challenge-juve-napoli-swap",
+        "rejections": 2,
+        "reason": "The item is a routine press review compiling various speculative transfer rumours and match previews, lacking a confirmed major deal or official club announcement."
+      },
+      "title:todays papers – lazio challenge inter potential juventus-napoli swap deal": {
+        "title": "Today’s Papers – Lazio challenge Inter, potential Juventus-Napoli swap deal",
+        "link": "https://football-italia.net/todays-papers-lazio-challenge-juve-napoli-swap",
+        "rejections": 2,
+        "reason": "The item is a routine press review compiling various speculative transfer rumours and match previews, lacking a confirmed major deal or official club announcement."
       }
     }
   },
