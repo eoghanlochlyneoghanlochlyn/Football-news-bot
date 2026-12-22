@@ -12672,32 +12672,32 @@
         "last_reason": "The item is a routine press review compiling various speculative transfer rumours and match previews, lacking a confirmed major deal or official club announcement."
       },
       "url:https://www.football365.com/news/man-utd-takeover-pl-verdict-approving-saudi-deal-oust-glazers-man-city-factor": {
-        "count": 1,
+        "count": 2,
         "title": "Man Utd takeover: PL verdict on ‘approving’ Saudi deal to oust Glazers revealed amid Man City factor",
         "link": "https://www.football365.com/news/man-utd-takeover-pl-verdict-approving-saudi-deal-oust-glazers-man-city-factor",
-        "last_score": 68,
-        "last_reason": "Speculative report regarding a potential Premier League verdict on a takeover rather than a confirmed development."
+        "last_score": 53,
+        "last_reason": "The summary only discusses speculation and a tip about a potential Premier League verdict, lacking concrete takeover news or a confirmed bid."
       },
       "title:man utd takeover pl verdict on approving saudi deal to oust glazers revealed amid man city factor": {
-        "count": 1,
+        "count": 2,
         "title": "Man Utd takeover: PL verdict on ‘approving’ Saudi deal to oust Glazers revealed amid Man City factor",
         "link": "https://www.football365.com/news/man-utd-takeover-pl-verdict-approving-saudi-deal-oust-glazers-man-city-factor",
-        "last_score": 68,
-        "last_reason": "Speculative report regarding a potential Premier League verdict on a takeover rather than a confirmed development."
+        "last_score": 53,
+        "last_reason": "The summary only discusses speculation and a tip about a potential Premier League verdict, lacking concrete takeover news or a confirmed bid."
       },
       "url:https://bulinews.com/klopp-excited-emotional-return-dortmund": {
-        "count": 1,
+        "count": 2,
         "title": "Klopp excited about emotional return to Dortmund",
         "link": "https://bulinews.com/klopp-excited-emotional-return-dortmund",
-        "last_score": 53,
-        "last_reason": "Routine press-conference quote about an emotional return rather than a major administrative or competitive event."
+        "last_score": 68,
+        "last_reason": "The summary contains routine comments about an emotional return rather than a significant official club or managerial decision."
       },
       "title:klopp excited about emotional return to dortmund": {
-        "count": 1,
+        "count": 2,
         "title": "Klopp excited about emotional return to Dortmund",
         "link": "https://bulinews.com/klopp-excited-emotional-return-dortmund",
-        "last_score": 53,
-        "last_reason": "Routine press-conference quote about an emotional return rather than a major administrative or competitive event."
+        "last_score": 68,
+        "last_reason": "The summary contains routine comments about an emotional return rather than a significant official club or managerial decision."
       }
     },
     "blacklist": {
@@ -15904,6 +15904,30 @@
         "link": "https://football-italia.net/todays-papers-lazio-challenge-juve-napoli-swap",
         "rejections": 2,
         "reason": "The item is a routine press review compiling various speculative transfer rumours and match previews, lacking a confirmed major deal or official club announcement."
+      },
+      "url:https://www.football365.com/news/man-utd-takeover-pl-verdict-approving-saudi-deal-oust-glazers-man-city-factor": {
+        "title": "Man Utd takeover: PL verdict on ‘approving’ Saudi deal to oust Glazers revealed amid Man City factor",
+        "link": "https://www.football365.com/news/man-utd-takeover-pl-verdict-approving-saudi-deal-oust-glazers-man-city-factor",
+        "rejections": 2,
+        "reason": "The summary only discusses speculation and a tip about a potential Premier League verdict, lacking concrete takeover news or a confirmed bid."
+      },
+      "title:man utd takeover pl verdict on approving saudi deal to oust glazers revealed amid man city factor": {
+        "title": "Man Utd takeover: PL verdict on ‘approving’ Saudi deal to oust Glazers revealed amid Man City factor",
+        "link": "https://www.football365.com/news/man-utd-takeover-pl-verdict-approving-saudi-deal-oust-glazers-man-city-factor",
+        "rejections": 2,
+        "reason": "The summary only discusses speculation and a tip about a potential Premier League verdict, lacking concrete takeover news or a confirmed bid."
+      },
+      "url:https://bulinews.com/klopp-excited-emotional-return-dortmund": {
+        "title": "Klopp excited about emotional return to Dortmund",
+        "link": "https://bulinews.com/klopp-excited-emotional-return-dortmund",
+        "rejections": 2,
+        "reason": "The summary contains routine comments about an emotional return rather than a significant official club or managerial decision."
+      },
+      "title:klopp excited about emotional return to dortmund": {
+        "title": "Klopp excited about emotional return to Dortmund",
+        "link": "https://bulinews.com/klopp-excited-emotional-return-dortmund",
+        "rejections": 2,
+        "reason": "The summary contains routine comments about an emotional return rather than a significant official club or managerial decision."
       }
     }
   },
