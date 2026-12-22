@@ -1,18 +1,4 @@
 {
-  "https://www.football365.com/news/premier-league-player-stats-leaders-2026-27-season": {
-    "title": "2026/27 Premier League player stats: Doku most dribbles, Tzolakis most saves, Haaland top scorer",
-    "normalized_title": "2026/27 premier league player stats doku most dribbles tzolakis most saves haaland top scorer",
-    "source": "Football365",
-    "published": "2026-12-15T18:03:20+00:00",
-    "sent_at": "2026-12-15T18:11:03.238619+00:00"
-  },
-  "https://football-italia.net/football-italia-show-galliani-figc-president": {
-    "title": "Football Italia Show: How Galliani became FIGC President & what it means for Italy",
-    "normalized_title": "football italia show how galliani became figc president & what it means for italy",
-    "source": "Football Italia",
-    "published": "2026-12-15T18:08:13+00:00",
-    "sent_at": "2026-12-15T18:11:28.196045+00:00"
-  },
   "https://frenchfootballweekly.com/2026/12/15/french-team-the-strong-testimony-of-samuel-umtiti-on-the-2018-world-cup": {
     "title": "French team: the strong testimony of Samuel Umtiti on the 2018 World Cup",
     "normalized_title": "french team the strong testimony of samuel umtiti on the 2018 world cup",
@@ -13393,32 +13379,46 @@
         "last_reason": "The text contains a factual error or implausible premise about Manchester United under Mauricio Pochettino languishing at the bottom of the table, making it unreliable and speculative."
       },
       "url:https://www.caughtoffside.com/2026/12/22/liverpool-join-arsenal-and-manchester-united-in-race-for-highly-rated-argentine-defender": {
-        "count": 1,
+        "count": 2,
         "title": "Liverpool join Arsenal and Manchester United in race for highly-rated Argentine defender",
         "link": "https://www.caughtoffside.com/2026/12/22/liverpool-join-arsenal-and-manchester-united-in-race-for-highly-rated-argentine-defender",
-        "last_score": 53,
-        "last_reason": "Routine transfer speculation regarding multiple clubs monitoring a young player without a confirmed bid or advanced negotiation."
+        "last_score": 58,
+        "last_reason": "General transfer interest linking multiple clubs including Liverpool and Manchester United to Facundo Herrera without any confirmed bids or advanced negotiations."
       },
       "title:liverpool join arsenal and manchester united in race for highly-rated argentine defender": {
-        "count": 1,
+        "count": 2,
         "title": "Liverpool join Arsenal and Manchester United in race for highly-rated Argentine defender",
         "link": "https://www.caughtoffside.com/2026/12/22/liverpool-join-arsenal-and-manchester-united-in-race-for-highly-rated-argentine-defender",
-        "last_score": 53,
-        "last_reason": "Routine transfer speculation regarding multiple clubs monitoring a young player without a confirmed bid or advanced negotiation."
+        "last_score": 58,
+        "last_reason": "General transfer interest linking multiple clubs including Liverpool and Manchester United to Facundo Herrera without any confirmed bids or advanced negotiations."
       },
       "url:https://bulinews.com/chance-holstein-kiel-rule-out-january-departure-2-bundesliga-top-scorer-harres-zec-set-leave-germany": {
-        "count": 1,
+        "count": 2,
         "title": "“No chance”: Holstein Kiel rule out January departure of 2. Bundesliga top-scorer Harres as Zec set to leave Germany",
         "link": "https://bulinews.com/chance-holstein-kiel-rule-out-january-departure-2-bundesliga-top-scorer-harres-zec-set-leave-germany",
-        "last_score": 50,
-        "last_reason": "Generic statement about a club ruling out a January departure without concrete bids or advanced transfer actions."
+        "last_score": 40,
+        "last_reason": "Club statement ruling out a January departure for Phil Harres, which is routine stance-taking rather than a major transfer action."
       },
       "title:no chance holstein kiel rule out january departure of 2 bundesliga top-scorer harres as zec set to leave germany": {
-        "count": 1,
+        "count": 2,
         "title": "“No chance”: Holstein Kiel rule out January departure of 2. Bundesliga top-scorer Harres as Zec set to leave Germany",
         "link": "https://bulinews.com/chance-holstein-kiel-rule-out-january-departure-2-bundesliga-top-scorer-harres-zec-set-leave-germany",
-        "last_score": 50,
-        "last_reason": "Generic statement about a club ruling out a January departure without concrete bids or advanced transfer actions."
+        "last_score": 40,
+        "last_reason": "Club statement ruling out a January departure for Phil Harres, which is routine stance-taking rather than a major transfer action."
+      },
+      "url:https://as.com/futbol/primera/el-madrid-tambien-cierra-la-puerta-a-militao-f202612-n": {
+        "count": 1,
+        "title": "El Madrid también cierra la puerta a Militao",
+        "link": "https://as.com/futbol/primera/el-madrid-tambien-cierra-la-puerta-a-militao-f202612-n",
+        "last_score": 60,
+        "last_reason": "Reports of Manchester United scouting Éder Militão and the transfer being blocked by an injury are speculative transfer developments lacking a finalized agreement or club statement."
+      },
+      "title:el madrid también cierra la puerta a militao": {
+        "count": 1,
+        "title": "El Madrid también cierra la puerta a Militao",
+        "link": "https://as.com/futbol/primera/el-madrid-tambien-cierra-la-puerta-a-militao-f202612-n",
+        "last_score": 60,
+        "last_reason": "Reports of Manchester United scouting Éder Militão and the transfer being blocked by an injury are speculative transfer developments lacking a finalized agreement or club statement."
       }
     },
     "blacklist": {
@@ -18029,6 +18029,30 @@
         "link": "https://www.cbssports.com/soccer/news/manchester-united-considering-saudi-pro-league-january-transfer-window-relegation-battle",
         "rejections": 2,
         "reason": "The text contains a factual error or implausible premise about Manchester United under Mauricio Pochettino languishing at the bottom of the table, making it unreliable and speculative."
+      },
+      "url:https://www.caughtoffside.com/2026/12/22/liverpool-join-arsenal-and-manchester-united-in-race-for-highly-rated-argentine-defender": {
+        "title": "Liverpool join Arsenal and Manchester United in race for highly-rated Argentine defender",
+        "link": "https://www.caughtoffside.com/2026/12/22/liverpool-join-arsenal-and-manchester-united-in-race-for-highly-rated-argentine-defender",
+        "rejections": 2,
+        "reason": "General transfer interest linking multiple clubs including Liverpool and Manchester United to Facundo Herrera without any confirmed bids or advanced negotiations."
+      },
+      "title:liverpool join arsenal and manchester united in race for highly-rated argentine defender": {
+        "title": "Liverpool join Arsenal and Manchester United in race for highly-rated Argentine defender",
+        "link": "https://www.caughtoffside.com/2026/12/22/liverpool-join-arsenal-and-manchester-united-in-race-for-highly-rated-argentine-defender",
+        "rejections": 2,
+        "reason": "General transfer interest linking multiple clubs including Liverpool and Manchester United to Facundo Herrera without any confirmed bids or advanced negotiations."
+      },
+      "url:https://bulinews.com/chance-holstein-kiel-rule-out-january-departure-2-bundesliga-top-scorer-harres-zec-set-leave-germany": {
+        "title": "“No chance”: Holstein Kiel rule out January departure of 2. Bundesliga top-scorer Harres as Zec set to leave Germany",
+        "link": "https://bulinews.com/chance-holstein-kiel-rule-out-january-departure-2-bundesliga-top-scorer-harres-zec-set-leave-germany",
+        "rejections": 2,
+        "reason": "Club statement ruling out a January departure for Phil Harres, which is routine stance-taking rather than a major transfer action."
+      },
+      "title:no chance holstein kiel rule out january departure of 2 bundesliga top-scorer harres as zec set to leave germany": {
+        "title": "“No chance”: Holstein Kiel rule out January departure of 2. Bundesliga top-scorer Harres as Zec set to leave Germany",
+        "link": "https://bulinews.com/chance-holstein-kiel-rule-out-january-departure-2-bundesliga-top-scorer-harres-zec-set-leave-germany",
+        "rejections": 2,
+        "reason": "Club statement ruling out a January departure for Phil Harres, which is routine stance-taking rather than a major transfer action."
       }
     }
   },
@@ -18766,5 +18790,12 @@
     "source": "AS - Real Madrid",
     "published": "2026-12-22T17:57:52+00:00",
     "sent_at": "2026-12-22T18:01:37.192299+00:00"
+  },
+  "https://football-italia.net/maradona-medical-team-napoli-death-in-2020": {
+    "title": "Maradona medical team found criminally liable for Napoli legend’s death in 2020",
+    "normalized_title": "maradona medical team found criminally liable for napoli legends death in 2020",
+    "source": "Football Italia",
+    "published": "2026-12-22T18:11:10+00:00",
+    "sent_at": "2026-12-22T18:16:15.664805+00:00"
   }
 }
