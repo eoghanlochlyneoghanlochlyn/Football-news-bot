@@ -1,11 +1,4 @@
 {
-  "https://football-italia.net/official-juventus-appoint-cangini-head-scout": {
-    "title": "Official: Juventus appoint Cangini as new Head of Scouting",
-    "normalized_title": "official juventus appoint cangini as new head of scouting",
-    "source": "Football Italia",
-    "published": "2026-12-16T15:14:36+00:00",
-    "sent_at": "2026-12-16T15:22:15.755889+00:00"
-  },
   "https://www.footballfancast.com/tottenham-aston-villa-transfer-battle-psg-lucas-chevalier": {
     "title": "Tottenham and Aston Villa racing to sign \"top class\" PSG star in January",
     "normalized_title": "tottenham and aston villa racing to sign top class psg star in january",
@@ -14282,18 +14275,18 @@
         "last_reason": "Routine fan greeting after winning the Supercoppa Italiana, lacking significant hard news value."
       },
       "url:https://bulinews.com/shines-light-rummenigge-rift-eberl-over-contract": {
-        "count": 1,
+        "count": 2,
         "title": "Report shines light on Rummenigge's rift with Eberl over Bayern contract extension",
         "link": "https://bulinews.com/shines-light-rummenigge-rift-eberl-over-contract",
-        "last_score": 58,
-        "last_reason": "Tabloid report on internal boardroom tensions without official confirmation or decisive action."
+        "last_score": 53,
+        "last_reason": "The summary lacks specific factual details about a concrete board decision, offering only tabloid reporting on an alleged internal rift."
       },
       "title:report shines light on rummenigges rift with eberl over bayern contract extension": {
-        "count": 1,
+        "count": 2,
         "title": "Report shines light on Rummenigge's rift with Eberl over Bayern contract extension",
         "link": "https://bulinews.com/shines-light-rummenigge-rift-eberl-over-contract",
-        "last_score": 58,
-        "last_reason": "Tabloid report on internal boardroom tensions without official confirmation or decisive action."
+        "last_score": 53,
+        "last_reason": "The summary lacks specific factual details about a concrete board decision, offering only tabloid reporting on an alleged internal rift."
       }
     },
     "blacklist": {
@@ -20656,6 +20649,18 @@
         "link": "https://football-italia.net/lazio-fans-welcome-team-back-home-supercoppa",
         "rejections": 2,
         "reason": "Routine fan greeting after winning the Supercoppa Italiana, lacking significant hard news value."
+      },
+      "url:https://bulinews.com/shines-light-rummenigge-rift-eberl-over-contract": {
+        "title": "Report shines light on Rummenigge's rift with Eberl over Bayern contract extension",
+        "link": "https://bulinews.com/shines-light-rummenigge-rift-eberl-over-contract",
+        "rejections": 2,
+        "reason": "The summary lacks specific factual details about a concrete board decision, offering only tabloid reporting on an alleged internal rift."
+      },
+      "title:report shines light on rummenigges rift with eberl over bayern contract extension": {
+        "title": "Report shines light on Rummenigge's rift with Eberl over Bayern contract extension",
+        "link": "https://bulinews.com/shines-light-rummenigge-rift-eberl-over-contract",
+        "rejections": 2,
+        "reason": "The summary lacks specific factual details about a concrete board decision, offering only tabloid reporting on an alleged internal rift."
       }
     }
   },
