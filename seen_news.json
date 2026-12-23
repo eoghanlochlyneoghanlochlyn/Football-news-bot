@@ -1,11 +1,4 @@
 {
-  "https://www.footballfancast.com/tottenham-aston-villa-transfer-battle-psg-lucas-chevalier": {
-    "title": "Tottenham and Aston Villa racing to sign \"top class\" PSG star in January",
-    "normalized_title": "tottenham and aston villa racing to sign top class psg star in january",
-    "source": "FootballFanCast",
-    "published": "2026-12-16T15:20:13+00:00",
-    "sent_at": "2026-12-16T15:27:11.217080+00:00"
-  },
   "https://www.football365.com/news/man-city-ffp-pl-rivals-fume-nonsense-decision-championship-stockpiling": {
     "title": "Man City FFP: PL rivals fume at ‘nonsense’ decision to sanction Championship ‘stockpiling’",
     "normalized_title": "man city ffp pl rivals fume at nonsense decision to sanction championship stockpiling",
@@ -14163,18 +14156,18 @@
         "last_reason": "Routine transfer speculation regarding an enquiry without an official bid or completed agreement."
       },
       "url:https://www.football365.com/news/roberto-fernandez-man-utd-espanyol-sale": {
-        "count": 1,
+        "count": 2,
         "title": "Roberto Fernandez: Man Utd told Espanyol won’t consider 10-goal striker’s sale",
         "link": "https://www.football365.com/news/roberto-fernandez-man-utd-espanyol-sale",
-        "last_score": 68,
-        "last_reason": "Recycled transfer talk and club stance regarding a release clause, lacking a concrete bid or agreement."
+        "last_score": 53,
+        "last_reason": "The report discusses a rejection of negotiations by a club, which constitutes routine transfer speculation and does not reflect a completed or decisive transfer."
       },
       "title:roberto fernandez man utd told espanyol wont consider 10-goal strikers sale": {
-        "count": 1,
+        "count": 2,
         "title": "Roberto Fernandez: Man Utd told Espanyol won’t consider 10-goal striker’s sale",
         "link": "https://www.football365.com/news/roberto-fernandez-man-utd-espanyol-sale",
-        "last_score": 68,
-        "last_reason": "Recycled transfer talk and club stance regarding a release clause, lacking a concrete bid or agreement."
+        "last_score": 53,
+        "last_reason": "The report discusses a rejection of negotiations by a club, which constitutes routine transfer speculation and does not reflect a completed or decisive transfer."
       },
       "url:https://www.101greatgoals.com/football/al-ahli-v-al-nassr-confirmed-team-news-stream-line-ups-as-ronaldo-starts-seeking-goal-992": {
         "count": 2,
@@ -14287,6 +14280,20 @@
         "link": "https://bulinews.com/shines-light-rummenigge-rift-eberl-over-contract",
         "last_score": 53,
         "last_reason": "The summary lacks specific factual details about a concrete board decision, offering only tabloid reporting on an alleged internal rift."
+      },
+      "url:https://www.101greatgoals.com/football/la-liga/psg-boss-luis-enrique-rules-out-barcelona-return-laughs-off-real-madrid-link-one-spanish-club-hed-like-to-coach": {
+        "count": 1,
+        "title": "PSG boss Luis Enrique rules out Barcelona return, laughs off Real Madrid link and reveals the one Spanish club he’d like to coach",
+        "link": "https://www.101greatgoals.com/football/la-liga/psg-boss-luis-enrique-rules-out-barcelona-return-laughs-off-real-madrid-link-one-spanish-club-hed-like-to-coach",
+        "last_score": 38,
+        "last_reason": "The article is based on routine press conference quotes and hypothetical managerial speculation rather than concrete club decisions or official news."
+      },
+      "title:psg boss luis enrique rules out barcelona return laughs off real madrid link and reveals the one spanish club hed like to coach": {
+        "count": 1,
+        "title": "PSG boss Luis Enrique rules out Barcelona return, laughs off Real Madrid link and reveals the one Spanish club he’d like to coach",
+        "link": "https://www.101greatgoals.com/football/la-liga/psg-boss-luis-enrique-rules-out-barcelona-return-laughs-off-real-madrid-link-one-spanish-club-hed-like-to-coach",
+        "last_score": 38,
+        "last_reason": "The article is based on routine press conference quotes and hypothetical managerial speculation rather than concrete club decisions or official news."
       }
     },
     "blacklist": {
@@ -20661,6 +20668,18 @@
         "link": "https://bulinews.com/shines-light-rummenigge-rift-eberl-over-contract",
         "rejections": 2,
         "reason": "The summary lacks specific factual details about a concrete board decision, offering only tabloid reporting on an alleged internal rift."
+      },
+      "url:https://www.football365.com/news/roberto-fernandez-man-utd-espanyol-sale": {
+        "title": "Roberto Fernandez: Man Utd told Espanyol won’t consider 10-goal striker’s sale",
+        "link": "https://www.football365.com/news/roberto-fernandez-man-utd-espanyol-sale",
+        "rejections": 2,
+        "reason": "The report discusses a rejection of negotiations by a club, which constitutes routine transfer speculation and does not reflect a completed or decisive transfer."
+      },
+      "title:roberto fernandez man utd told espanyol wont consider 10-goal strikers sale": {
+        "title": "Roberto Fernandez: Man Utd told Espanyol won’t consider 10-goal striker’s sale",
+        "link": "https://www.football365.com/news/roberto-fernandez-man-utd-espanyol-sale",
+        "rejections": 2,
+        "reason": "The report discusses a rejection of negotiations by a club, which constitutes routine transfer speculation and does not reflect a completed or decisive transfer."
       }
     }
   },
@@ -21664,5 +21683,12 @@
     "source": "Football Italia",
     "published": "2026-12-23T14:50:02+00:00",
     "sent_at": "2026-12-23T14:51:18.887083+00:00"
+  },
+  "https://football-italia.net/abraham-frosinone-medical-4m-raimondo-bologna": {
+    "title": "Abraham has Frosinone medical in €4m deal, as Bologna ready to recall Raimondo",
+    "normalized_title": "abraham has frosinone medical in €4m deal as bologna ready to recall raimondo",
+    "source": "Football Italia",
+    "published": "2026-12-23T15:27:45+00:00",
+    "sent_at": "2026-12-23T15:31:57.548332+00:00"
   }
 }
