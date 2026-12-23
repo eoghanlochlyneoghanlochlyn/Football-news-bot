@@ -13862,18 +13862,32 @@
         "last_reason": "Routine transfer speculation about potential January targets without a confirmed bid, agreement, or decisive negotiation."
       },
       "url:https://www.footballfancast.com/better-move-than-nusa-arsenal-lining-up-kroupi-transfer": {
-        "count": 1,
+        "count": 2,
         "title": "Better move than Nusa: Arsenal lining up transfer to sign £100m star",
         "link": "https://www.footballfancast.com/better-move-than-nusa-arsenal-lining-up-kroupi-transfer",
-        "last_score": 48,
-        "last_reason": "Speculative transfer linking Arsenal to a player without a confirmed bid, signed contract, or advanced negotiation."
+        "last_score": 43,
+        "last_reason": "Routine transfer speculation about Arsenal lining up a target without confirmed bids or decisive negotiations."
       },
       "title:better move than nusa arsenal lining up transfer to sign £100m star": {
-        "count": 1,
+        "count": 2,
         "title": "Better move than Nusa: Arsenal lining up transfer to sign £100m star",
         "link": "https://www.footballfancast.com/better-move-than-nusa-arsenal-lining-up-kroupi-transfer",
+        "last_score": 43,
+        "last_reason": "Routine transfer speculation about Arsenal lining up a target without confirmed bids or decisive negotiations."
+      },
+      "url:https://frenchfootballweekly.com/2026/12/23/real-madrid-kylian-mbappe-won-a-new-trophy": {
+        "count": 1,
+        "title": "Real Madrid: Kylian Mbappé won a new trophy",
+        "link": "https://frenchfootballweekly.com/2026/12/23/real-madrid-kylian-mbappe-won-a-new-trophy",
         "last_score": 48,
-        "last_reason": "Speculative transfer linking Arsenal to a player without a confirmed bid, signed contract, or advanced negotiation."
+        "last_reason": "Generic award win for an individual player which does not constitute a major sporting development."
+      },
+      "title:real madrid kylian mbappé won a new trophy": {
+        "count": 1,
+        "title": "Real Madrid: Kylian Mbappé won a new trophy",
+        "link": "https://frenchfootballweekly.com/2026/12/23/real-madrid-kylian-mbappe-won-a-new-trophy",
+        "last_score": 48,
+        "last_reason": "Generic award win for an individual player which does not constitute a major sporting development."
       }
     },
     "blacklist": {
@@ -19132,6 +19146,18 @@
         "link": "https://www.footballfancast.com/man-utd-readying-move-to-sign-antonee-robinson-better-than-dalot",
         "rejections": 2,
         "reason": "Routine transfer speculation about potential January targets without a confirmed bid, agreement, or decisive negotiation."
+      },
+      "url:https://www.footballfancast.com/better-move-than-nusa-arsenal-lining-up-kroupi-transfer": {
+        "title": "Better move than Nusa: Arsenal lining up transfer to sign £100m star",
+        "link": "https://www.footballfancast.com/better-move-than-nusa-arsenal-lining-up-kroupi-transfer",
+        "rejections": 2,
+        "reason": "Routine transfer speculation about Arsenal lining up a target without confirmed bids or decisive negotiations."
+      },
+      "title:better move than nusa arsenal lining up transfer to sign £100m star": {
+        "title": "Better move than Nusa: Arsenal lining up transfer to sign £100m star",
+        "link": "https://www.footballfancast.com/better-move-than-nusa-arsenal-lining-up-kroupi-transfer",
+        "rejections": 2,
+        "reason": "Routine transfer speculation about Arsenal lining up a target without confirmed bids or decisive negotiations."
       }
     }
   },
