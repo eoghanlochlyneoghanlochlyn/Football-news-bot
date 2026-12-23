@@ -1,11 +1,4 @@
 {
-  "https://football-italia.net/serie-a-week-20-and-21-fixtures-made-official": {
-    "title": "Serie A Week 20 and 21 fixtures made official",
-    "normalized_title": "serie a week 20 and 21 fixtures made official",
-    "source": "Football Italia",
-    "published": "2026-12-16T20:23:55+00:00",
-    "sent_at": "2026-12-16T20:25:54.240849+00:00"
-  },
   "https://www.footballfancast.com/man-utd-opened-talks-to-sign-malen-embarrass-zirkzee": {
     "title": "Man Utd have opened talks to sign 19-goal star who'd embarrass Zirkzee",
     "normalized_title": "man utd have opened talks to sign 19-goal star whod embarrass zirkzee",
@@ -14842,18 +14835,18 @@
         "last_reason": "The summary provides vague speculative reporting about Sir Alex Ferguson's intervention without official confirmation or sufficient material detail."
       },
       "url:https://frenchfootballweekly.com/2026/12/23/mauricio-pochettino-imposed-8-new-iron-rules-on-manchester-united": {
-        "count": 1,
+        "count": 2,
         "title": "Mauricio Pochettino imposed 8 new iron rules on Manchester United",
         "link": "https://frenchfootballweekly.com/2026/12/23/mauricio-pochettino-imposed-8-new-iron-rules-on-manchester-united",
-        "last_score": 53,
-        "last_reason": "Routine coaching rules and speculative management reporting do not meet the threshold for high-value club news."
+        "last_score": 68,
+        "last_reason": "The summary lacks specific details regarding Mauricio Pochettino's rules and does not meet the necessary threshold of substantial club news."
       },
       "title:mauricio pochettino imposed 8 new iron rules on manchester united": {
-        "count": 1,
+        "count": 2,
         "title": "Mauricio Pochettino imposed 8 new iron rules on Manchester United",
         "link": "https://frenchfootballweekly.com/2026/12/23/mauricio-pochettino-imposed-8-new-iron-rules-on-manchester-united",
-        "last_score": 53,
-        "last_reason": "Routine coaching rules and speculative management reporting do not meet the threshold for high-value club news."
+        "last_score": 68,
+        "last_reason": "The summary lacks specific details regarding Mauricio Pochettino's rules and does not meet the necessary threshold of substantial club news."
       }
     },
     "blacklist": {
@@ -21984,6 +21977,18 @@
         "link": "https://www.football365.com/news/sir-alex-ferguson-intervenes-to-pick-new-man-utd-sporting-director-against-pochettino-wishes",
         "rejections": 2,
         "reason": "The summary provides vague speculative reporting about Sir Alex Ferguson's intervention without official confirmation or sufficient material detail."
+      },
+      "url:https://frenchfootballweekly.com/2026/12/23/mauricio-pochettino-imposed-8-new-iron-rules-on-manchester-united": {
+        "title": "Mauricio Pochettino imposed 8 new iron rules on Manchester United",
+        "link": "https://frenchfootballweekly.com/2026/12/23/mauricio-pochettino-imposed-8-new-iron-rules-on-manchester-united",
+        "rejections": 2,
+        "reason": "The summary lacks specific details regarding Mauricio Pochettino's rules and does not meet the necessary threshold of substantial club news."
+      },
+      "title:mauricio pochettino imposed 8 new iron rules on manchester united": {
+        "title": "Mauricio Pochettino imposed 8 new iron rules on Manchester United",
+        "link": "https://frenchfootballweekly.com/2026/12/23/mauricio-pochettino-imposed-8-new-iron-rules-on-manchester-united",
+        "rejections": 2,
+        "reason": "The summary lacks specific details regarding Mauricio Pochettino's rules and does not meet the necessary threshold of substantial club news."
       }
     }
   },
