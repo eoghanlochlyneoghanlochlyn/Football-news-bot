@@ -1,11 +1,4 @@
 {
-  "https://bulinews.com/fantasy-bundesliga-tips-10-players-consider-for-matchday-14-1": {
-    "title": "Fantasy Bundesliga tips: 10 players to consider for Matchday 14",
-    "normalized_title": "fantasy bundesliga tips 10 players to consider for matchday 14",
-    "source": "Bulinews",
-    "published": "2026-12-16T13:10:00+00:00",
-    "sent_at": "2026-12-16T13:16:03.925596+00:00"
-  },
   "https://frenchfootballweekly.com/2026/12/16/real-madrid-three-absent-for-the-osasuna-reception": {
     "title": "Real Madrid: three absent for the Osasuna reception",
     "normalized_title": "real madrid three absent for the osasuna reception",
@@ -14184,32 +14177,32 @@
         "last_reason": "Retrospective interview anecdote about a past international career technicality rather than breaking news."
       },
       "url:https://www.bbc.co.uk/sport/football/articles/cmg44q77zw4yo": {
-        "count": 1,
+        "count": 2,
         "title": "Maresca happy with Donnarumma despite mistakes",
         "link": "https://www.bbc.co.uk/sport/football/articles/cmg44q77zw4yo",
-        "last_score": 50,
-        "last_reason": "Routine press-conference quotes supporting a player after mistakes, lacking major news value."
+        "last_score": 40,
+        "last_reason": "Routine press conference quotes and manager support do not meet the threshold for major club news."
       },
       "title:maresca happy with donnarumma despite mistakes": {
-        "count": 1,
+        "count": 2,
         "title": "Maresca happy with Donnarumma despite mistakes",
         "link": "https://www.bbc.co.uk/sport/football/articles/cmg44q77zw4yo",
-        "last_score": 50,
-        "last_reason": "Routine press-conference quotes supporting a player after mistakes, lacking major news value."
+        "last_score": 40,
+        "last_reason": "Routine press conference quotes and manager support do not meet the threshold for major club news."
       },
       "url:https://www.football365.com/news/aston-villa-star-johan-manzambi-didnt-know-psg-barcelona": {
-        "count": 1,
+        "count": 2,
         "title": "Aston Villa star drops ‘didn’t know’ claim as PSG and Barcelona look to steal in",
         "link": "https://www.football365.com/news/aston-villa-star-johan-manzambi-didnt-know-psg-barcelona",
         "last_score": 43,
-        "last_reason": "Speculative transfer interest and a player's reaction to stats, lacking concrete transfer news."
+        "last_reason": "Vague transfer speculation regarding PSG and Barcelona interest combined with player quotes, lacking concrete transfer developments."
       },
       "title:aston villa star drops didnt know claim as psg and barcelona look to steal in": {
-        "count": 1,
+        "count": 2,
         "title": "Aston Villa star drops ‘didn’t know’ claim as PSG and Barcelona look to steal in",
         "link": "https://www.football365.com/news/aston-villa-star-johan-manzambi-didnt-know-psg-barcelona",
         "last_score": 43,
-        "last_reason": "Speculative transfer interest and a player's reaction to stats, lacking concrete transfer news."
+        "last_reason": "Vague transfer speculation regarding PSG and Barcelona interest combined with player quotes, lacking concrete transfer developments."
       }
     },
     "blacklist": {
@@ -20320,6 +20313,30 @@
         "link": "https://www.fourfourtwo.com/person/player/they-said-if-you-want-to-play-we-will-organise-a-passport-i-still-have-a-slovakian-one-former-chelsea-and-manchester-united-star-nemanja-matic-reveals-how-uefa-stopped-him-switching-countries",
         "rejections": 2,
         "reason": "Retrospective interview anecdote about a past international career technicality rather than breaking news."
+      },
+      "url:https://www.bbc.co.uk/sport/football/articles/cmg44q77zw4yo": {
+        "title": "Maresca happy with Donnarumma despite mistakes",
+        "link": "https://www.bbc.co.uk/sport/football/articles/cmg44q77zw4yo",
+        "rejections": 2,
+        "reason": "Routine press conference quotes and manager support do not meet the threshold for major club news."
+      },
+      "title:maresca happy with donnarumma despite mistakes": {
+        "title": "Maresca happy with Donnarumma despite mistakes",
+        "link": "https://www.bbc.co.uk/sport/football/articles/cmg44q77zw4yo",
+        "rejections": 2,
+        "reason": "Routine press conference quotes and manager support do not meet the threshold for major club news."
+      },
+      "url:https://www.football365.com/news/aston-villa-star-johan-manzambi-didnt-know-psg-barcelona": {
+        "title": "Aston Villa star drops ‘didn’t know’ claim as PSG and Barcelona look to steal in",
+        "link": "https://www.football365.com/news/aston-villa-star-johan-manzambi-didnt-know-psg-barcelona",
+        "rejections": 2,
+        "reason": "Vague transfer speculation regarding PSG and Barcelona interest combined with player quotes, lacking concrete transfer developments."
+      },
+      "title:aston villa star drops didnt know claim as psg and barcelona look to steal in": {
+        "title": "Aston Villa star drops ‘didn’t know’ claim as PSG and Barcelona look to steal in",
+        "link": "https://www.football365.com/news/aston-villa-star-johan-manzambi-didnt-know-psg-barcelona",
+        "rejections": 2,
+        "reason": "Vague transfer speculation regarding PSG and Barcelona interest combined with player quotes, lacking concrete transfer developments."
       }
     }
   },
