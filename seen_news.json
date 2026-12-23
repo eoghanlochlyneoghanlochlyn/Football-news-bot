@@ -13820,18 +13820,18 @@
         "last_reason": "The milestone involves an equality of records by a player after a match win, which is a minor statistical trivia rather than a major distinct news event."
       },
       "url:https://frenchfootballweekly.com/2026/12/22/mercato-psg-a-georgian-winger-in-the-sights": {
-        "count": 1,
+        "count": 2,
         "title": "Mercato: PSG, a Georgian winger in the sights",
         "link": "https://frenchfootballweekly.com/2026/12/22/mercato-psg-a-georgian-winger-in-the-sights",
         "last_score": 53,
-        "last_reason": "Routine transfer speculation about vague interest without a confirmed bid, negotiation, or signed contract."
+        "last_reason": "This is routine transfer speculation about vague interest without a confirmed bid, negotiation, or signed contract."
       },
       "title:mercato psg a georgian winger in the sights": {
-        "count": 1,
+        "count": 2,
         "title": "Mercato: PSG, a Georgian winger in the sights",
         "link": "https://frenchfootballweekly.com/2026/12/22/mercato-psg-a-georgian-winger-in-the-sights",
         "last_score": 53,
-        "last_reason": "Routine transfer speculation about vague interest without a confirmed bid, negotiation, or signed contract."
+        "last_reason": "This is routine transfer speculation about vague interest without a confirmed bid, negotiation, or signed contract."
       }
     },
     "blacklist": {
@@ -19054,6 +19054,18 @@
         "link": "https://frenchfootballweekly.com/2026/12/22/psg-ousmane-dembele-equals-franck-riberys-record",
         "rejections": 2,
         "reason": "The milestone involves an equality of records by a player after a match win, which is a minor statistical trivia rather than a major distinct news event."
+      },
+      "url:https://frenchfootballweekly.com/2026/12/22/mercato-psg-a-georgian-winger-in-the-sights": {
+        "title": "Mercato: PSG, a Georgian winger in the sights",
+        "link": "https://frenchfootballweekly.com/2026/12/22/mercato-psg-a-georgian-winger-in-the-sights",
+        "rejections": 2,
+        "reason": "This is routine transfer speculation about vague interest without a confirmed bid, negotiation, or signed contract."
+      },
+      "title:mercato psg a georgian winger in the sights": {
+        "title": "Mercato: PSG, a Georgian winger in the sights",
+        "link": "https://frenchfootballweekly.com/2026/12/22/mercato-psg-a-georgian-winger-in-the-sights",
+        "rejections": 2,
+        "reason": "This is routine transfer speculation about vague interest without a confirmed bid, negotiation, or signed contract."
       }
     }
   },
