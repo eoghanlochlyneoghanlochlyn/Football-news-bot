@@ -14812,6 +14812,20 @@
         "link": "https://www.football365.com/news/lammens-man-utd-did-what-wanted-carrick-pochettino-shock",
         "last_score": 63,
         "last_reason": "Retrospective player comments on past managerial changes."
+      },
+      "url:https://www.footballfancast.com/messis-a-big-fan-chelsea-plotting-january-transfer-move-nico-paz": {
+        "count": 1,
+        "title": "Messi's a big fan: Chelsea plotting move for £67m star with January deal now possible",
+        "link": "https://www.footballfancast.com/messis-a-big-fan-chelsea-plotting-january-transfer-move-nico-paz",
+        "last_score": 68,
+        "last_reason": "Routine transfer speculation linking Chelsea with a player from Como, lacking confirmed bids or decisive negotiations."
+      },
+      "title:messis a big fan chelsea plotting move for £67m star with january deal now possible": {
+        "count": 1,
+        "title": "Messi's a big fan: Chelsea plotting move for £67m star with January deal now possible",
+        "link": "https://www.footballfancast.com/messis-a-big-fan-chelsea-plotting-january-transfer-move-nico-paz",
+        "last_score": 68,
+        "last_reason": "Routine transfer speculation linking Chelsea with a player from Como, lacking confirmed bids or decisive negotiations."
       }
     },
     "blacklist": {
@@ -23103,5 +23117,12 @@
     "source": "Football Italia",
     "published": "2026-12-23T20:01:26+00:00",
     "sent_at": "2026-12-23T20:06:14.543051+00:00"
+  },
+  "https://www.football365.com/news/sir-alex-ferguson-intervenes-to-pick-new-man-utd-sporting-director-against-pochettino-wishes": {
+    "title": "Sir Alex Ferguson intervenes to pick new Man Utd sporting director against Pochettino wishes",
+    "normalized_title": "sir alex ferguson intervenes to pick new man utd sporting director against pochettino wishes",
+    "source": "Football365",
+    "published": "2026-12-23T20:06:38+00:00",
+    "sent_at": "2026-12-23T20:11:22.526784+00:00"
   }
 }
