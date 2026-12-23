@@ -13841,32 +13841,32 @@
         "last_reason": "Minor award win at a promotional sports event, lacking significant sporting milestone or news value."
       },
       "url:https://thehardtackle.com/transfer-news/2026/12/23/leeds-united-eager-to-keep-daniel-james-as-vfb-stuttgart-join-race": {
-        "count": 1,
+        "count": 2,
         "title": "Leeds United eager to keep Daniel James as VfB Stuttgart join race",
         "link": "https://thehardtackle.com/transfer-news/2026/12/23/leeds-united-eager-to-keep-daniel-james-as-vfb-stuttgart-join-race",
-        "last_score": 35,
-        "last_reason": "Routine transfer speculation about a club wanting to keep a player amidst minor interest."
+        "last_score": 45,
+        "last_reason": "Routine transfer speculation regarding vague interest and a club's intent to keep a player."
       },
       "title:leeds united eager to keep daniel james as vfb stuttgart join race": {
-        "count": 1,
+        "count": 2,
         "title": "Leeds United eager to keep Daniel James as VfB Stuttgart join race",
         "link": "https://thehardtackle.com/transfer-news/2026/12/23/leeds-united-eager-to-keep-daniel-james-as-vfb-stuttgart-join-race",
-        "last_score": 35,
-        "last_reason": "Routine transfer speculation about a club wanting to keep a player amidst minor interest."
+        "last_score": 45,
+        "last_reason": "Routine transfer speculation regarding vague interest and a club's intent to keep a player."
       },
       "url:https://thehardtackle.com/transfer-news/2026/12/23/ac-milan-rival-west-ham-united-in-harry-amass-race": {
-        "count": 1,
+        "count": 2,
         "title": "AC Milan rival West Ham United in Harry Amass race",
         "link": "https://thehardtackle.com/transfer-news/2026/12/23/ac-milan-rival-west-ham-united-in-harry-amass-race",
         "last_score": 48,
-        "last_reason": "Early-stage transfer interest and competition between clubs for a player, lacking decisive negotiations."
+        "last_reason": "Speculative race involving multiple clubs for a young player without a confirmed bid or decisive negotiation."
       },
       "title:ac milan rival west ham united in harry amass race": {
-        "count": 1,
+        "count": 2,
         "title": "AC Milan rival West Ham United in Harry Amass race",
         "link": "https://thehardtackle.com/transfer-news/2026/12/23/ac-milan-rival-west-ham-united-in-harry-amass-race",
         "last_score": 48,
-        "last_reason": "Early-stage transfer interest and competition between clubs for a player, lacking decisive negotiations."
+        "last_reason": "Speculative race involving multiple clubs for a young player without a confirmed bid or decisive negotiation."
       }
     },
     "blacklist": {
@@ -19149,6 +19149,30 @@
         "link": "https://frenchfootballweekly.com/2026/12/23/real-madrid-kylian-mbappe-won-a-new-trophy",
         "rejections": 2,
         "reason": "Minor award win at a promotional sports event, lacking significant sporting milestone or news value."
+      },
+      "url:https://thehardtackle.com/transfer-news/2026/12/23/leeds-united-eager-to-keep-daniel-james-as-vfb-stuttgart-join-race": {
+        "title": "Leeds United eager to keep Daniel James as VfB Stuttgart join race",
+        "link": "https://thehardtackle.com/transfer-news/2026/12/23/leeds-united-eager-to-keep-daniel-james-as-vfb-stuttgart-join-race",
+        "rejections": 2,
+        "reason": "Routine transfer speculation regarding vague interest and a club's intent to keep a player."
+      },
+      "title:leeds united eager to keep daniel james as vfb stuttgart join race": {
+        "title": "Leeds United eager to keep Daniel James as VfB Stuttgart join race",
+        "link": "https://thehardtackle.com/transfer-news/2026/12/23/leeds-united-eager-to-keep-daniel-james-as-vfb-stuttgart-join-race",
+        "rejections": 2,
+        "reason": "Routine transfer speculation regarding vague interest and a club's intent to keep a player."
+      },
+      "url:https://thehardtackle.com/transfer-news/2026/12/23/ac-milan-rival-west-ham-united-in-harry-amass-race": {
+        "title": "AC Milan rival West Ham United in Harry Amass race",
+        "link": "https://thehardtackle.com/transfer-news/2026/12/23/ac-milan-rival-west-ham-united-in-harry-amass-race",
+        "rejections": 2,
+        "reason": "Speculative race involving multiple clubs for a young player without a confirmed bid or decisive negotiation."
+      },
+      "title:ac milan rival west ham united in harry amass race": {
+        "title": "AC Milan rival West Ham United in Harry Amass race",
+        "link": "https://thehardtackle.com/transfer-news/2026/12/23/ac-milan-rival-west-ham-united-in-harry-amass-race",
+        "rejections": 2,
+        "reason": "Speculative race involving multiple clubs for a young player without a confirmed bid or decisive negotiation."
       }
     }
   },
