@@ -1,18 +1,4 @@
 {
-  "https://bulinews.com/karl-ends-bayern-training-abruptly-ahead-werder-bremen-clash": {
-    "title": "Karl ends Bayern training abruptly ahead of Werder Bremen clash",
-    "normalized_title": "karl ends bayern training abruptly ahead of werder bremen clash",
-    "source": "Bulinews",
-    "published": "2026-12-16T18:28:00+00:00",
-    "sent_at": "2026-12-16T18:31:39.056934+00:00"
-  },
-  "https://www.caughtoffside.com/2026/12/16/chelsea-close-in-on-50m-signing-after-agreement-in-principle-with-25-year-old-star": {
-    "title": "Chelsea close in on £50m signing after agreement in principle with 25-year-old star",
-    "normalized_title": "chelsea close in on £50m signing after agreement in principle with 25-year-old star",
-    "source": "CaughtOffside",
-    "published": "2026-12-16T18:30:00+00:00",
-    "sent_at": "2026-12-16T18:35:57.212905+00:00"
-  },
   "https://thehardtackle.com/round-up/2026/12/17/fleetwood-town-vs-everton-preview-prediction-probable-lineups-team-news-key-stats": {
     "title": "Fleetwood Town vs Everton Preview: Prediction, Probable Lineups, Team News & Key Stats",
     "normalized_title": "fleetwood town vs everton preview prediction probable lineups team news & key stats",
@@ -14681,18 +14667,46 @@
         "last_reason": "Routine post-match manager comments following Juventus's win over Roma do not meet the major news threshold."
       },
       "url:https://www.football365.com/match-preview/hull-vs-liverpool-prediction-mcburnie-absence-throws-up-big-value-scorer-bet": {
-        "count": 1,
+        "count": 2,
         "title": "Hull vs Liverpool prediction: McBurnie absence throws up big-value scorer bet",
         "link": "https://www.football365.com/match-preview/hull-vs-liverpool-prediction-mcburnie-absence-throws-up-big-value-scorer-bet",
-        "last_score": 38,
-        "last_reason": "Routine match prediction, preview, and team news guide which does not meet the publication threshold."
+        "last_score": 28,
+        "last_reason": "Routine match prediction, preview, and betting odds guide."
       },
       "title:hull vs liverpool prediction mcburnie absence throws up big-value scorer bet": {
-        "count": 1,
+        "count": 2,
         "title": "Hull vs Liverpool prediction: McBurnie absence throws up big-value scorer bet",
         "link": "https://www.football365.com/match-preview/hull-vs-liverpool-prediction-mcburnie-absence-throws-up-big-value-scorer-bet",
-        "last_score": 38,
-        "last_reason": "Routine match prediction, preview, and team news guide which does not meet the publication threshold."
+        "last_score": 28,
+        "last_reason": "Routine match prediction, preview, and betting odds guide."
+      },
+      "url:https://www.caughtoffside.com/2026/12/23/they-need-to-look-at-man-utd-legend-urges-shock-move-for-11-goal-veteran-in-january": {
+        "count": 1,
+        "title": "“They need to look at…”: Man Utd legend urges shock move for 11-goal veteran in January",
+        "link": "https://www.caughtoffside.com/2026/12/23/they-need-to-look-at-man-utd-legend-urges-shock-move-for-11-goal-veteran-in-january",
+        "last_score": 48,
+        "last_reason": "Recycled transfer speculation and pundit opinion regarding Paul Scholes suggesting a player move."
+      },
+      "title:they need to look at… man utd legend urges shock move for 11-goal veteran in january": {
+        "count": 1,
+        "title": "“They need to look at…”: Man Utd legend urges shock move for 11-goal veteran in January",
+        "link": "https://www.caughtoffside.com/2026/12/23/they-need-to-look-at-man-utd-legend-urges-shock-move-for-11-goal-veteran-in-january",
+        "last_score": 48,
+        "last_reason": "Recycled transfer speculation and pundit opinion regarding Paul Scholes suggesting a player move."
+      },
+      "url:https://bulinews.com/edin-terzic-leaves-door-open-for-future-bundesliga-reunion": {
+        "count": 1,
+        "title": "Edin Terzić leaves door open for future Bundesliga reunion",
+        "link": "https://bulinews.com/edin-terzic-leaves-door-open-for-future-bundesliga-reunion",
+        "last_score": 30,
+        "last_reason": "Generic manager comments expressing general openness to future opportunities without immediate concrete developments."
+      },
+      "title:edin terzić leaves door open for future bundesliga reunion": {
+        "count": 1,
+        "title": "Edin Terzić leaves door open for future Bundesliga reunion",
+        "link": "https://bulinews.com/edin-terzic-leaves-door-open-for-future-bundesliga-reunion",
+        "last_score": 30,
+        "last_reason": "Generic manager comments expressing general openness to future opportunities without immediate concrete developments."
       }
     },
     "blacklist": {
@@ -21595,6 +21609,18 @@
         "link": "https://frenchfootballweekly.com/2026/12/23/juventus-despite-the-victory-against-roma-luciano-spalletti-expects-even-more",
         "rejections": 2,
         "reason": "Routine post-match manager comments following Juventus's win over Roma do not meet the major news threshold."
+      },
+      "url:https://www.football365.com/match-preview/hull-vs-liverpool-prediction-mcburnie-absence-throws-up-big-value-scorer-bet": {
+        "title": "Hull vs Liverpool prediction: McBurnie absence throws up big-value scorer bet",
+        "link": "https://www.football365.com/match-preview/hull-vs-liverpool-prediction-mcburnie-absence-throws-up-big-value-scorer-bet",
+        "rejections": 2,
+        "reason": "Routine match prediction, preview, and betting odds guide."
+      },
+      "title:hull vs liverpool prediction mcburnie absence throws up big-value scorer bet": {
+        "title": "Hull vs Liverpool prediction: McBurnie absence throws up big-value scorer bet",
+        "link": "https://www.football365.com/match-preview/hull-vs-liverpool-prediction-mcburnie-absence-throws-up-big-value-scorer-bet",
+        "rejections": 2,
+        "reason": "Routine match prediction, preview, and betting odds guide."
       }
     }
   },
