@@ -1,32 +1,4 @@
 {
-  "https://football-italia.net/report-napoli-secure-thorstvedt-could-january": {
-    "title": "Report: Napoli secure Thorstvedt but could bring transfer forward to January",
-    "normalized_title": "report napoli secure thorstvedt but could bring transfer forward to january",
-    "source": "Football Italia",
-    "published": "2026-12-16T14:19:26+00:00",
-    "sent_at": "2026-12-16T14:51:14.786624+00:00"
-  },
-  "https://www.caughtoffside.com/2026/12/16/jean-philippe-mateta-eyes-transfer-man-united": {
-    "title": "Premier League star “hopeful” of January move as Manchester United explore transfer",
-    "normalized_title": "premier league star hopeful of january move as manchester united explore transfer",
-    "source": "CaughtOffside",
-    "published": "2026-12-16T14:40:50+00:00",
-    "sent_at": "2026-12-16T14:51:34.063981+00:00"
-  },
-  "https://www.101greatgoals.com/football/ligue-1/paris-saint-germain-v-mamelodi-sundowns-confirmed-team-news-and-line-ups-for-intercontinental-cup-final": {
-    "title": "Paris Saint-Germain v Mamelodi Sundowns: Confirmed team news and line-ups for Intercontinental Cup final",
-    "normalized_title": "paris saint-germain v mamelodi sundowns confirmed team news and line-ups for intercontinental cup final",
-    "source": "101 Great Goals",
-    "published": "2026-12-16T14:48:36+00:00",
-    "sent_at": "2026-12-16T14:53:19.102407+00:00"
-  },
-  "https://thehardtackle.com/transfer-news/2026/12/16/monza-unwilling-to-sell-gustavo-varela-in-january-amid-tottenham-links": {
-    "title": "Monza unwilling to sell Gustavo Varela in January amid Tottenham links",
-    "normalized_title": "monza unwilling to sell gustavo varela in january amid tottenham links",
-    "source": "The Hard Tackle",
-    "published": "2026-12-16T14:42:31+00:00",
-    "sent_at": "2026-12-16T14:56:05.348272+00:00"
-  },
   "https://www.101greatgoals.com/football/al-fayha-al-nassr-confirmed-team-news-line-ups-cristiano-ronaldo-starts-in-pursuit-of-goal-990": {
     "title": "Al-Fayha v Al-Nassr: Confirmed team news and line-ups as Ronaldo starts in pursuit of goal 990",
     "normalized_title": "al-fayha v al-nassr confirmed team news and line-ups as ronaldo starts in pursuit of goal 990",
@@ -14238,6 +14210,48 @@
         "link": "https://as.com/futbol/primera/laporta-se-lo-pide-todo-f202612-n",
         "last_score": 40,
         "last_reason": "Generic optimistic remarks and wishes from the club president rather than a concrete institutional decision."
+      },
+      "url:https://www.caughtoffside.com/2026/12/23/man-utd-enquire-about-25m-rated-brazilian-ahead-of-january-transfer-window": {
+        "count": 1,
+        "title": "Man Utd enquire about £25m-rated Brazilian ahead of January transfer window",
+        "link": "https://www.caughtoffside.com/2026/12/23/man-utd-enquire-about-25m-rated-brazilian-ahead-of-january-transfer-window",
+        "last_score": 63,
+        "last_reason": "Routine transfer speculation regarding an enquiry without a confirmed bid or advanced negotiation."
+      },
+      "title:man utd enquire about £25m-rated brazilian ahead of january transfer window": {
+        "count": 1,
+        "title": "Man Utd enquire about £25m-rated Brazilian ahead of January transfer window",
+        "link": "https://www.caughtoffside.com/2026/12/23/man-utd-enquire-about-25m-rated-brazilian-ahead-of-january-transfer-window",
+        "last_score": 63,
+        "last_reason": "Routine transfer speculation regarding an enquiry without a confirmed bid or advanced negotiation."
+      },
+      "url:https://www.football365.com/news/roberto-fernandez-man-utd-espanyol-sale": {
+        "count": 1,
+        "title": "Roberto Fernandez: Man Utd told Espanyol won’t consider 10-goal striker’s sale",
+        "link": "https://www.football365.com/news/roberto-fernandez-man-utd-espanyol-sale",
+        "last_score": 68,
+        "last_reason": "Recycled transfer talk and club stance regarding a release clause, lacking a concrete bid or agreement."
+      },
+      "title:roberto fernandez man utd told espanyol wont consider 10-goal strikers sale": {
+        "count": 1,
+        "title": "Roberto Fernandez: Man Utd told Espanyol won’t consider 10-goal striker’s sale",
+        "link": "https://www.football365.com/news/roberto-fernandez-man-utd-espanyol-sale",
+        "last_score": 68,
+        "last_reason": "Recycled transfer talk and club stance regarding a release clause, lacking a concrete bid or agreement."
+      },
+      "url:https://www.101greatgoals.com/football/al-ahli-v-al-nassr-confirmed-team-news-stream-line-ups-as-ronaldo-starts-seeking-goal-992": {
+        "count": 1,
+        "title": "Al-Ahli v Al-Nassr: Confirmed team news and line-ups as Ronaldo seeks goal 992 in Saudi Super Cup final",
+        "link": "https://www.101greatgoals.com/football/al-ahli-v-al-nassr-confirmed-team-news-stream-line-ups-as-ronaldo-starts-seeking-goal-992",
+        "last_score": 48,
+        "last_reason": "Routine team news, confirmed lineups and match preview content which is excluded by editorial rules."
+      },
+      "title:al-ahli v al-nassr confirmed team news and line-ups as ronaldo seeks goal 992 in saudi super cup final": {
+        "count": 1,
+        "title": "Al-Ahli v Al-Nassr: Confirmed team news and line-ups as Ronaldo seeks goal 992 in Saudi Super Cup final",
+        "link": "https://www.101greatgoals.com/football/al-ahli-v-al-nassr-confirmed-team-news-stream-line-ups-as-ronaldo-starts-seeking-goal-992",
+        "last_score": 48,
+        "last_reason": "Routine team news, confirmed lineups and match preview content which is excluded by editorial rules."
       }
     },
     "blacklist": {
