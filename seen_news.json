@@ -14863,60 +14863,74 @@
         "last_reason": "Speculative transfer report without concrete bids or agreements."
       },
       "url:https://as.com/futbol/butragueno-ya-tiene-su-buho-de-la-suerte-f202612-n": {
-        "count": 1,
+        "count": 2,
         "title": "Butragueño ya tiene su ‘Búho de la suerte’",
         "link": "https://as.com/futbol/butragueno-ya-tiene-su-buho-de-la-suerte-f202612-n",
         "last_score": 20,
-        "last_reason": "Routine honorary award given to a club legend, lacking major news value."
+        "last_reason": "A minor promotional award presentation to a club legend, lacking significant sporting news value."
       },
       "title:butragueño ya tiene su búho de la suerte": {
-        "count": 1,
+        "count": 2,
         "title": "Butragueño ya tiene su ‘Búho de la suerte’",
         "link": "https://as.com/futbol/butragueno-ya-tiene-su-buho-de-la-suerte-f202612-n",
         "last_score": 20,
-        "last_reason": "Routine honorary award given to a club legend, lacking major news value."
+        "last_reason": "A minor promotional award presentation to a club legend, lacking significant sporting news value."
       },
       "url:https://www.footballfancast.com/man-utd-enter-talks-to-sign-best-defender-since-nemanja-vidic-militao": {
-        "count": 1,
+        "count": 2,
         "title": "Man Utd enter talks to sign their best centre-back since Nemanja Vidic",
         "link": "https://www.footballfancast.com/man-utd-enter-talks-to-sign-best-defender-since-nemanja-vidic-militao",
         "last_score": 38,
-        "last_reason": "Vague speculative transfer headline without confirmed negotiations or official details."
+        "last_reason": "Speculative transfer report without concrete offers, signed contracts, or decisive negotiations."
       },
       "title:man utd enter talks to sign their best centre-back since nemanja vidic": {
-        "count": 1,
+        "count": 2,
         "title": "Man Utd enter talks to sign their best centre-back since Nemanja Vidic",
         "link": "https://www.footballfancast.com/man-utd-enter-talks-to-sign-best-defender-since-nemanja-vidic-militao",
         "last_score": 38,
-        "last_reason": "Vague speculative transfer headline without confirmed negotiations or official details."
+        "last_reason": "Speculative transfer report without concrete offers, signed contracts, or decisive negotiations."
       },
       "url:https://www.footballfancast.com/big-solanke-upgrade-spurs-open-talks-to-seal-vlahovic-transfer": {
-        "count": 1,
+        "count": 2,
         "title": "Big Solanke upgrade: Spurs open talks to sign \"one of the best in the world\"",
         "link": "https://www.footballfancast.com/big-solanke-upgrade-spurs-open-talks-to-seal-vlahovic-transfer",
-        "last_score": 35,
-        "last_reason": "Speculative transfer claim regarding contact made for an unnamed striker."
+        "last_score": 40,
+        "last_reason": "Vague transfer speculation about opening talks for an unnamed striker, lacking official confirmation."
       },
       "title:big solanke upgrade spurs open talks to sign one of the best in the world": {
-        "count": 1,
+        "count": 2,
         "title": "Big Solanke upgrade: Spurs open talks to sign \"one of the best in the world\"",
         "link": "https://www.footballfancast.com/big-solanke-upgrade-spurs-open-talks-to-seal-vlahovic-transfer",
-        "last_score": 35,
-        "last_reason": "Speculative transfer claim regarding contact made for an unnamed striker."
+        "last_score": 40,
+        "last_reason": "Vague transfer speculation about opening talks for an unnamed striker, lacking official confirmation."
       },
       "url:https://www.footballfancast.com/arsenal-ready-to-launch-move-to-sign-alex-scott-guimaraes-upgrade": {
-        "count": 1,
+        "count": 2,
         "title": "Arsenal ready to launch move to sign £100m Bruno Guimaraes upgrade",
         "link": "https://www.footballfancast.com/arsenal-ready-to-launch-move-to-sign-alex-scott-guimaraes-upgrade",
-        "last_score": 38,
-        "last_reason": "Speculative transfer speculation about a potential move without confirmed negotiations or bids."
+        "last_score": 43,
+        "last_reason": "Speculative transfer rumor regarding a readiness to launch a move, lacking definitive negotiations or bids."
       },
       "title:arsenal ready to launch move to sign £100m bruno guimaraes upgrade": {
-        "count": 1,
+        "count": 2,
         "title": "Arsenal ready to launch move to sign £100m Bruno Guimaraes upgrade",
         "link": "https://www.footballfancast.com/arsenal-ready-to-launch-move-to-sign-alex-scott-guimaraes-upgrade",
-        "last_score": 38,
-        "last_reason": "Speculative transfer speculation about a potential move without confirmed negotiations or bids."
+        "last_score": 43,
+        "last_reason": "Speculative transfer rumor regarding a readiness to launch a move, lacking definitive negotiations or bids."
+      },
+      "url:https://football-italia.net/tchatchoua-wolverhampton-situation-udinese": {
+        "count": 1,
+        "title": "Tchatchoua Wolverhampton situation a problem for Udinese",
+        "link": "https://football-italia.net/tchatchoua-wolverhampton-situation-udinese",
+        "last_score": 65,
+        "last_reason": "Routine transfer speculation regarding ongoing talks between Udinese and Wolverhampton Wanderers with no completed deal."
+      },
+      "title:tchatchoua wolverhampton situation a problem for udinese": {
+        "count": 1,
+        "title": "Tchatchoua Wolverhampton situation a problem for Udinese",
+        "link": "https://football-italia.net/tchatchoua-wolverhampton-situation-udinese",
+        "last_score": 65,
+        "last_reason": "Routine transfer speculation regarding ongoing talks between Udinese and Wolverhampton Wanderers with no completed deal."
       }
     },
     "blacklist": {
@@ -22083,6 +22097,54 @@
         "link": "https://www.footballfancast.com/he-is-like-jacquet-liverpool-ready-to-beat-man-utd-to-facundo-herrera",
         "rejections": 2,
         "reason": "Speculative transfer report without concrete bids or agreements."
+      },
+      "url:https://as.com/futbol/butragueno-ya-tiene-su-buho-de-la-suerte-f202612-n": {
+        "title": "Butragueño ya tiene su ‘Búho de la suerte’",
+        "link": "https://as.com/futbol/butragueno-ya-tiene-su-buho-de-la-suerte-f202612-n",
+        "rejections": 2,
+        "reason": "A minor promotional award presentation to a club legend, lacking significant sporting news value."
+      },
+      "title:butragueño ya tiene su búho de la suerte": {
+        "title": "Butragueño ya tiene su ‘Búho de la suerte’",
+        "link": "https://as.com/futbol/butragueno-ya-tiene-su-buho-de-la-suerte-f202612-n",
+        "rejections": 2,
+        "reason": "A minor promotional award presentation to a club legend, lacking significant sporting news value."
+      },
+      "url:https://www.footballfancast.com/man-utd-enter-talks-to-sign-best-defender-since-nemanja-vidic-militao": {
+        "title": "Man Utd enter talks to sign their best centre-back since Nemanja Vidic",
+        "link": "https://www.footballfancast.com/man-utd-enter-talks-to-sign-best-defender-since-nemanja-vidic-militao",
+        "rejections": 2,
+        "reason": "Speculative transfer report without concrete offers, signed contracts, or decisive negotiations."
+      },
+      "title:man utd enter talks to sign their best centre-back since nemanja vidic": {
+        "title": "Man Utd enter talks to sign their best centre-back since Nemanja Vidic",
+        "link": "https://www.footballfancast.com/man-utd-enter-talks-to-sign-best-defender-since-nemanja-vidic-militao",
+        "rejections": 2,
+        "reason": "Speculative transfer report without concrete offers, signed contracts, or decisive negotiations."
+      },
+      "url:https://www.footballfancast.com/big-solanke-upgrade-spurs-open-talks-to-seal-vlahovic-transfer": {
+        "title": "Big Solanke upgrade: Spurs open talks to sign \"one of the best in the world\"",
+        "link": "https://www.footballfancast.com/big-solanke-upgrade-spurs-open-talks-to-seal-vlahovic-transfer",
+        "rejections": 2,
+        "reason": "Vague transfer speculation about opening talks for an unnamed striker, lacking official confirmation."
+      },
+      "title:big solanke upgrade spurs open talks to sign one of the best in the world": {
+        "title": "Big Solanke upgrade: Spurs open talks to sign \"one of the best in the world\"",
+        "link": "https://www.footballfancast.com/big-solanke-upgrade-spurs-open-talks-to-seal-vlahovic-transfer",
+        "rejections": 2,
+        "reason": "Vague transfer speculation about opening talks for an unnamed striker, lacking official confirmation."
+      },
+      "url:https://www.footballfancast.com/arsenal-ready-to-launch-move-to-sign-alex-scott-guimaraes-upgrade": {
+        "title": "Arsenal ready to launch move to sign £100m Bruno Guimaraes upgrade",
+        "link": "https://www.footballfancast.com/arsenal-ready-to-launch-move-to-sign-alex-scott-guimaraes-upgrade",
+        "rejections": 2,
+        "reason": "Speculative transfer rumor regarding a readiness to launch a move, lacking definitive negotiations or bids."
+      },
+      "title:arsenal ready to launch move to sign £100m bruno guimaraes upgrade": {
+        "title": "Arsenal ready to launch move to sign £100m Bruno Guimaraes upgrade",
+        "link": "https://www.footballfancast.com/arsenal-ready-to-launch-move-to-sign-alex-scott-guimaraes-upgrade",
+        "rejections": 2,
+        "reason": "Speculative transfer rumor regarding a readiness to launch a move, lacking definitive negotiations or bids."
       }
     }
   },
