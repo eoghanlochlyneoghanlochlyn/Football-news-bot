@@ -14065,18 +14065,18 @@
         "last_reason": "Speculative transfer report based on conditional interest ('could sell if') rather than an official agreement."
       },
       "url:https://www.caughtoffside.com/2026/12/23/ex-premier-league-manager-man-united-from-relegation": {
-        "count": 1,
+        "count": 2,
         "title": "Ex-Premier League manager claims he could save Man United from relegation",
         "link": "https://www.caughtoffside.com/2026/12/23/ex-premier-league-manager-man-united-from-relegation",
-        "last_score": 58,
-        "last_reason": "Generic opinion and podcast quotes from a former manager offering advice and commentary rather than a concrete club decision or official appointment."
+        "last_score": 43,
+        "last_reason": "This is a generic opinion piece based on a podcast interview, offering speculation rather than a confirmed club decision or official news."
       },
       "title:ex-premier league manager claims he could save man united from relegation": {
-        "count": 1,
+        "count": 2,
         "title": "Ex-Premier League manager claims he could save Man United from relegation",
         "link": "https://www.caughtoffside.com/2026/12/23/ex-premier-league-manager-man-united-from-relegation",
-        "last_score": 58,
-        "last_reason": "Generic opinion and podcast quotes from a former manager offering advice and commentary rather than a concrete club decision or official appointment."
+        "last_score": 43,
+        "last_reason": "This is a generic opinion piece based on a podcast interview, offering speculation rather than a confirmed club decision or official news."
       }
     },
     "blacklist": {
@@ -19683,6 +19683,18 @@
         "link": "https://thehardtackle.com/transfer-news/2026/12/23/coventry-city-could-sell-jack-rudoni-if-they-receive-a-big-offer",
         "rejections": 2,
         "reason": "Speculative transfer report based on conditional interest ('could sell if') rather than an official agreement."
+      },
+      "url:https://www.caughtoffside.com/2026/12/23/ex-premier-league-manager-man-united-from-relegation": {
+        "title": "Ex-Premier League manager claims he could save Man United from relegation",
+        "link": "https://www.caughtoffside.com/2026/12/23/ex-premier-league-manager-man-united-from-relegation",
+        "rejections": 2,
+        "reason": "This is a generic opinion piece based on a podcast interview, offering speculation rather than a confirmed club decision or official news."
+      },
+      "title:ex-premier league manager claims he could save man united from relegation": {
+        "title": "Ex-Premier League manager claims he could save Man United from relegation",
+        "link": "https://www.caughtoffside.com/2026/12/23/ex-premier-league-manager-man-united-from-relegation",
+        "rejections": 2,
+        "reason": "This is a generic opinion piece based on a podcast interview, offering speculation rather than a confirmed club decision or official news."
       }
     }
   },
