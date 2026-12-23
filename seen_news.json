@@ -1,18 +1,4 @@
 {
-  "https://thehardtackle.com/transfer-news/2026/12/16/newcastle-united-vying-for-anis-hadj-moussa-besiktas-lead-race": {
-    "title": "Newcastle United vying for Anis Hadj Moussa, Besiktas lead race",
-    "normalized_title": "newcastle united vying for anis hadj moussa besiktas lead race",
-    "source": "The Hard Tackle",
-    "published": "2026-12-16T06:54:32+00:00",
-    "sent_at": "2026-12-16T07:20:57.157761+00:00"
-  },
-  "https://www.footballfancast.com/everton-transfers-aston-villa-tammy-abraham-ollie-watkins": {
-    "title": "Everton working to sign Aston Villa player as Villa chiefs eye former star to replace him",
-    "normalized_title": "everton working to sign aston villa player as villa chiefs eye former star to replace him",
-    "source": "FootballFanCast",
-    "published": "2026-12-16T07:20:12+00:00",
-    "sent_at": "2026-12-16T07:21:07.922732+00:00"
-  },
   "https://frenchfootballweekly.com/2026/12/16/chelsea-emmanuel-emeghas-determined-message-after-his-injury": {
     "title": "Chelsea: Emmanuel Emegha’s determined message after his injury",
     "normalized_title": "chelsea emmanuel emeghas determined message after his injury",
@@ -13897,32 +13883,46 @@
         "last_reason": "Vague transfer speculation lacking concrete bid or agreement details."
       },
       "url:https://www.footballfancast.com/chelsea-eyeing-move-to-sign-moises-caicedos-perfect-cm-partner": {
-        "count": 1,
+        "count": 2,
         "title": "Chelsea eyeing move to sign Moises Caicedo's perfect CM partner",
         "link": "https://www.footballfancast.com/chelsea-eyeing-move-to-sign-moises-caicedos-perfect-cm-partner",
-        "last_score": 43,
-        "last_reason": "Generic speculation and opinion piece about potential Chelsea midfield targets without concrete negotiations."
+        "last_score": 38,
+        "last_reason": "Vague transfer speculation regarding Chelsea eyeing a midfielder without concrete bids or advanced negotiations."
       },
       "title:chelsea eyeing move to sign moises caicedos perfect cm partner": {
-        "count": 1,
+        "count": 2,
         "title": "Chelsea eyeing move to sign Moises Caicedo's perfect CM partner",
         "link": "https://www.footballfancast.com/chelsea-eyeing-move-to-sign-moises-caicedos-perfect-cm-partner",
-        "last_score": 43,
-        "last_reason": "Generic speculation and opinion piece about potential Chelsea midfield targets without concrete negotiations."
+        "last_score": 38,
+        "last_reason": "Vague transfer speculation regarding Chelsea eyeing a midfielder without concrete bids or advanced negotiations."
       },
       "url:https://www.footballfancast.com/more-exciting-than-williams-barnett-spurs-held-talks-to-sign-yildiz": {
-        "count": 1,
+        "count": 2,
         "title": "More exciting than Williams-Barnett: Spurs have held talks to sign £125m star",
         "link": "https://www.footballfancast.com/more-exciting-than-williams-barnett-spurs-held-talks-to-sign-yildiz",
-        "last_score": 45,
-        "last_reason": "Vague transfer speculation about preliminary talks for an unnamed star player."
+        "last_score": 25,
+        "last_reason": "Vague transfer speculation and general discussion regarding Tottenham holding talks for an unspecified star."
       },
       "title:more exciting than williams-barnett spurs have held talks to sign £125m star": {
-        "count": 1,
+        "count": 2,
         "title": "More exciting than Williams-Barnett: Spurs have held talks to sign £125m star",
         "link": "https://www.footballfancast.com/more-exciting-than-williams-barnett-spurs-held-talks-to-sign-yildiz",
-        "last_score": 45,
-        "last_reason": "Vague transfer speculation about preliminary talks for an unnamed star player."
+        "last_score": 25,
+        "last_reason": "Vague transfer speculation and general discussion regarding Tottenham holding talks for an unspecified star."
+      },
+      "url:https://frenchfootballweekly.com/2026/12/23/manchester-united-mauricio-pochettino-targeted-four-undesirables": {
+        "count": 1,
+        "title": "Manchester United: Mauricio Pochettino targeted four undesirables",
+        "link": "https://frenchfootballweekly.com/2026/12/23/manchester-united-mauricio-pochettino-targeted-four-undesirables",
+        "last_score": 43,
+        "last_reason": "General speculation about unwanted players at Manchester United without definitive club action or official announcements."
+      },
+      "title:manchester united mauricio pochettino targeted four undesirables": {
+        "count": 1,
+        "title": "Manchester United: Mauricio Pochettino targeted four undesirables",
+        "link": "https://frenchfootballweekly.com/2026/12/23/manchester-united-mauricio-pochettino-targeted-four-undesirables",
+        "last_score": 43,
+        "last_reason": "General speculation about unwanted players at Manchester United without definitive club action or official announcements."
       }
     },
     "blacklist": {
@@ -19301,6 +19301,30 @@
         "link": "https://www.footballfancast.com/liverpool-open-talks-to-sign-lamine-camara-szoboszlai-replacement",
         "rejections": 2,
         "reason": "Vague transfer speculation lacking concrete bid or agreement details."
+      },
+      "url:https://www.footballfancast.com/chelsea-eyeing-move-to-sign-moises-caicedos-perfect-cm-partner": {
+        "title": "Chelsea eyeing move to sign Moises Caicedo's perfect CM partner",
+        "link": "https://www.footballfancast.com/chelsea-eyeing-move-to-sign-moises-caicedos-perfect-cm-partner",
+        "rejections": 2,
+        "reason": "Vague transfer speculation regarding Chelsea eyeing a midfielder without concrete bids or advanced negotiations."
+      },
+      "title:chelsea eyeing move to sign moises caicedos perfect cm partner": {
+        "title": "Chelsea eyeing move to sign Moises Caicedo's perfect CM partner",
+        "link": "https://www.footballfancast.com/chelsea-eyeing-move-to-sign-moises-caicedos-perfect-cm-partner",
+        "rejections": 2,
+        "reason": "Vague transfer speculation regarding Chelsea eyeing a midfielder without concrete bids or advanced negotiations."
+      },
+      "url:https://www.footballfancast.com/more-exciting-than-williams-barnett-spurs-held-talks-to-sign-yildiz": {
+        "title": "More exciting than Williams-Barnett: Spurs have held talks to sign £125m star",
+        "link": "https://www.footballfancast.com/more-exciting-than-williams-barnett-spurs-held-talks-to-sign-yildiz",
+        "rejections": 2,
+        "reason": "Vague transfer speculation and general discussion regarding Tottenham holding talks for an unspecified star."
+      },
+      "title:more exciting than williams-barnett spurs have held talks to sign £125m star": {
+        "title": "More exciting than Williams-Barnett: Spurs have held talks to sign £125m star",
+        "link": "https://www.footballfancast.com/more-exciting-than-williams-barnett-spurs-held-talks-to-sign-yildiz",
+        "rejections": 2,
+        "reason": "Vague transfer speculation and general discussion regarding Tottenham holding talks for an unspecified star."
       }
     }
   },
