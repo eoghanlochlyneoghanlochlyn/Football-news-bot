@@ -1,11 +1,4 @@
 {
-  "https://thehardtackle.com/transfer-news/2026/12/16/liverpool-in-preliminary-discussions-to-sign-joe-willock": {
-    "title": "Liverpool in preliminary discussions to sign Joe Willock",
-    "normalized_title": "liverpool in preliminary discussions to sign joe willock",
-    "source": "The Hard Tackle",
-    "published": "2026-12-16T10:38:09+00:00",
-    "sent_at": "2026-12-16T11:01:40.313704+00:00"
-  },
   "https://football-italia.net/milan-forest-striker-endrick-agent-transfer": {
     "title": "Milan look to Forest striker as Endrick’s agent puts pressure on Real Madrid",
     "normalized_title": "milan look to forest striker as endricks agent puts pressure on real madrid",
@@ -14079,18 +14072,32 @@
         "last_reason": "Vague speculative report about long-term transfer priorities and conditional future moves."
       },
       "url:https://www.caughtoffside.com/2026/12/23/report-fresh-fitness-concerns-liverpool-boss-backline-reshuffle": {
-        "count": 1,
+        "count": 2,
         "title": "Report: Fresh fitness concerns could force Liverpool boss into backline reshuffle",
         "link": "https://www.caughtoffside.com/2026/12/23/report-fresh-fitness-concerns-liverpool-boss-backline-reshuffle",
         "last_score": 68,
-        "last_reason": "Routine fitness doubt and ongoing rehabilitation update prior to an upcoming match rather than a confirmed major long-term injury or definitive absence."
+        "last_reason": "The report discusses ongoing fitness concerns and rehabilitation for a player ahead of a fixture without confirming an official absence or major long-term injury ruling."
       },
       "title:report fresh fitness concerns could force liverpool boss into backline reshuffle": {
-        "count": 1,
+        "count": 2,
         "title": "Report: Fresh fitness concerns could force Liverpool boss into backline reshuffle",
         "link": "https://www.caughtoffside.com/2026/12/23/report-fresh-fitness-concerns-liverpool-boss-backline-reshuffle",
         "last_score": 68,
-        "last_reason": "Routine fitness doubt and ongoing rehabilitation update prior to an upcoming match rather than a confirmed major long-term injury or definitive absence."
+        "last_reason": "The report discusses ongoing fitness concerns and rehabilitation for a player ahead of a fixture without confirming an official absence or major long-term injury ruling."
+      },
+      "url:https://www.fourfourtwo.com/products-kit/psgs-now-iconic-colour-palette-of-blue-white-red-white-blue-came-about-after-their-fashion-designer-president-saw-a-ford-mustang-that-had-a-band-on-its-bonnet-paris-st-germain-home-1990-91-the-shirts-a-bit-special-5": {
+        "count": 1,
+        "title": "\"PSG’s now-iconic colour palette of blue, white, red, white, blue came about after their fashion designer president saw a Ford Mustang that had a band on its bonnet\" Paris St-Germain 1990-91 – The Shirt's A Bit Special #5",
+        "link": "https://www.fourfourtwo.com/products-kit/psgs-now-iconic-colour-palette-of-blue-white-red-white-blue-came-about-after-their-fashion-designer-president-saw-a-ford-mustang-that-had-a-band-on-its-bonnet-paris-st-germain-home-1990-91-the-shirts-a-bit-special-5",
+        "last_score": 30,
+        "last_reason": "This is an evergreen historical feature piece about a football kit and club history, containing no breaking news or important current developments."
+      },
+      "title:psgs now-iconic colour palette of blue white red white blue came about after their fashion designer president saw a ford mustang that had a band on its bonnet paris st-germain 1990-91 – the shirts a bit special #5": {
+        "count": 1,
+        "title": "\"PSG’s now-iconic colour palette of blue, white, red, white, blue came about after their fashion designer president saw a Ford Mustang that had a band on its bonnet\" Paris St-Germain 1990-91 – The Shirt's A Bit Special #5",
+        "link": "https://www.fourfourtwo.com/products-kit/psgs-now-iconic-colour-palette-of-blue-white-red-white-blue-came-about-after-their-fashion-designer-president-saw-a-ford-mustang-that-had-a-band-on-its-bonnet-paris-st-germain-home-1990-91-the-shirts-a-bit-special-5",
+        "last_score": 30,
+        "last_reason": "This is an evergreen historical feature piece about a football kit and club history, containing no breaking news or important current developments."
       }
     },
     "blacklist": {
@@ -19949,6 +19956,18 @@
         "link": "https://www.football365.com/news/liverpool-choose-four-top-priority-signings-59m-january-arrival-advance-one-condition",
         "rejections": 2,
         "reason": "Vague speculative report about long-term transfer priorities and conditional future moves."
+      },
+      "url:https://www.caughtoffside.com/2026/12/23/report-fresh-fitness-concerns-liverpool-boss-backline-reshuffle": {
+        "title": "Report: Fresh fitness concerns could force Liverpool boss into backline reshuffle",
+        "link": "https://www.caughtoffside.com/2026/12/23/report-fresh-fitness-concerns-liverpool-boss-backline-reshuffle",
+        "rejections": 2,
+        "reason": "The report discusses ongoing fitness concerns and rehabilitation for a player ahead of a fixture without confirming an official absence or major long-term injury ruling."
+      },
+      "title:report fresh fitness concerns could force liverpool boss into backline reshuffle": {
+        "title": "Report: Fresh fitness concerns could force Liverpool boss into backline reshuffle",
+        "link": "https://www.caughtoffside.com/2026/12/23/report-fresh-fitness-concerns-liverpool-boss-backline-reshuffle",
+        "rejections": 2,
+        "reason": "The report discusses ongoing fitness concerns and rehabilitation for a player ahead of a fixture without confirming an official absence or major long-term injury ruling."
       }
     }
   },
