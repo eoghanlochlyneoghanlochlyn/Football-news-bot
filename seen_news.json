@@ -14065,18 +14065,32 @@
         "last_reason": "Routine transfer speculation and preliminary interest regarding a potential January move without a confirmed deal or bid."
       },
       "url:https://www.football365.com/news/liverpool-choose-four-top-priority-signings-59m-january-arrival-advance-one-condition": {
-        "count": 1,
+        "count": 2,
         "title": "Liverpool choose FOUR top priority signings as £59m January arrival set to ‘advance’ on one condition",
         "link": "https://www.football365.com/news/liverpool-choose-four-top-priority-signings-59m-january-arrival-advance-one-condition",
         "last_score": 48,
-        "last_reason": "Vague long-term transfer planning and speculation regarding distant future windows without concrete negotiations or agreements."
+        "last_reason": "Vague speculative report about long-term transfer priorities and conditional future moves."
       },
       "title:liverpool choose four top priority signings as £59m january arrival set to advance on one condition": {
-        "count": 1,
+        "count": 2,
         "title": "Liverpool choose FOUR top priority signings as £59m January arrival set to ‘advance’ on one condition",
         "link": "https://www.football365.com/news/liverpool-choose-four-top-priority-signings-59m-january-arrival-advance-one-condition",
         "last_score": 48,
-        "last_reason": "Vague long-term transfer planning and speculation regarding distant future windows without concrete negotiations or agreements."
+        "last_reason": "Vague speculative report about long-term transfer priorities and conditional future moves."
+      },
+      "url:https://www.caughtoffside.com/2026/12/23/report-fresh-fitness-concerns-liverpool-boss-backline-reshuffle": {
+        "count": 1,
+        "title": "Report: Fresh fitness concerns could force Liverpool boss into backline reshuffle",
+        "link": "https://www.caughtoffside.com/2026/12/23/report-fresh-fitness-concerns-liverpool-boss-backline-reshuffle",
+        "last_score": 68,
+        "last_reason": "Routine fitness doubt and ongoing rehabilitation update prior to an upcoming match rather than a confirmed major long-term injury or definitive absence."
+      },
+      "title:report fresh fitness concerns could force liverpool boss into backline reshuffle": {
+        "count": 1,
+        "title": "Report: Fresh fitness concerns could force Liverpool boss into backline reshuffle",
+        "link": "https://www.caughtoffside.com/2026/12/23/report-fresh-fitness-concerns-liverpool-boss-backline-reshuffle",
+        "last_score": 68,
+        "last_reason": "Routine fitness doubt and ongoing rehabilitation update prior to an upcoming match rather than a confirmed major long-term injury or definitive absence."
       }
     },
     "blacklist": {
@@ -19923,6 +19937,18 @@
         "link": "https://www.101greatgoals.com/darts/tip-of-the-day-souter-van-gerwen-and-searle-to-shine-at-ally-pally",
         "rejections": 2,
         "reason": "Not related to football; covers tips for a darts tournament."
+      },
+      "url:https://www.football365.com/news/liverpool-choose-four-top-priority-signings-59m-january-arrival-advance-one-condition": {
+        "title": "Liverpool choose FOUR top priority signings as £59m January arrival set to ‘advance’ on one condition",
+        "link": "https://www.football365.com/news/liverpool-choose-four-top-priority-signings-59m-january-arrival-advance-one-condition",
+        "rejections": 2,
+        "reason": "Vague speculative report about long-term transfer priorities and conditional future moves."
+      },
+      "title:liverpool choose four top priority signings as £59m january arrival set to advance on one condition": {
+        "title": "Liverpool choose FOUR top priority signings as £59m January arrival set to ‘advance’ on one condition",
+        "link": "https://www.football365.com/news/liverpool-choose-four-top-priority-signings-59m-january-arrival-advance-one-condition",
+        "rejections": 2,
+        "reason": "Vague speculative report about long-term transfer priorities and conditional future moves."
       }
     }
   },
