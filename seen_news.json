@@ -14380,18 +14380,60 @@
         "last_reason": "Speculative transfer report based on vague interest and clickbait framing."
       },
       "url:https://bulinews.com/bayern-duo-win-austria-footballer-the-year-awards": {
-        "count": 1,
+        "count": 2,
         "title": "FC Bayern duo win “Austria Footballer of the Year” awards",
         "link": "https://bulinews.com/bayern-duo-win-austria-footballer-the-year-awards",
         "last_score": 68,
-        "last_reason": "Routine annual player awards lack high-tier competitive significance for the main news channel."
+        "last_reason": "Routine award announcement for players winning Austria Footballer of the Year."
       },
       "title:fc bayern duo win austria footballer of the year awards": {
-        "count": 1,
+        "count": 2,
         "title": "FC Bayern duo win “Austria Footballer of the Year” awards",
         "link": "https://bulinews.com/bayern-duo-win-austria-footballer-the-year-awards",
         "last_score": 68,
-        "last_reason": "Routine annual player awards lack high-tier competitive significance for the main news channel."
+        "last_reason": "Routine award announcement for players winning Austria Footballer of the Year."
+      },
+      "url:https://bulinews.com/been-there-myself-stuttgart-legend-cacau-defends-undav": {
+        "count": 1,
+        "title": "“I've been there myself”: Stuttgart legend Cacau defends Undav",
+        "link": "https://bulinews.com/been-there-myself-stuttgart-legend-cacau-defends-undav",
+        "last_score": 30,
+        "last_reason": "Generic opinion piece and defense of a player's lack of form."
+      },
+      "title:ive been there myself stuttgart legend cacau defends undav": {
+        "count": 1,
+        "title": "“I've been there myself”: Stuttgart legend Cacau defends Undav",
+        "link": "https://bulinews.com/been-there-myself-stuttgart-legend-cacau-defends-undav",
+        "last_score": 30,
+        "last_reason": "Generic opinion piece and defense of a player's lack of form."
+      },
+      "url:https://bulinews.com/elversberg-plotting-contract-extension-for-coach-vincent-wagner": {
+        "count": 1,
+        "title": "Elversberg plotting contract extension for coach Vincent Wagner",
+        "link": "https://bulinews.com/elversberg-plotting-contract-extension-for-coach-vincent-wagner",
+        "last_score": 50,
+        "last_reason": "Preliminary reports of plotting a contract extension without a finalized agreement."
+      },
+      "title:elversberg plotting contract extension for coach vincent wagner": {
+        "count": 1,
+        "title": "Elversberg plotting contract extension for coach Vincent Wagner",
+        "link": "https://bulinews.com/elversberg-plotting-contract-extension-for-coach-vincent-wagner",
+        "last_score": 50,
+        "last_reason": "Preliminary reports of plotting a contract extension without a finalized agreement."
+      },
+      "url:https://frenchfootballweekly.com/2026/12/23/psg-thibaut-courtois-entourage-tackles-matvey-safonovs-level": {
+        "count": 1,
+        "title": "PSG: Thibaut Courtois’ entourage tackles Matvey Safonov’s level",
+        "link": "https://frenchfootballweekly.com/2026/12/23/psg-thibaut-courtois-entourage-tackles-matvey-safonovs-level",
+        "last_score": 48,
+        "last_reason": "Routine commentary and entourage remarks regarding a goalkeeper's level, lacking substantive news value."
+      },
+      "title:psg thibaut courtois entourage tackles matvey safonovs level": {
+        "count": 1,
+        "title": "PSG: Thibaut Courtois’ entourage tackles Matvey Safonov’s level",
+        "link": "https://frenchfootballweekly.com/2026/12/23/psg-thibaut-courtois-entourage-tackles-matvey-safonovs-level",
+        "last_score": 48,
+        "last_reason": "Routine commentary and entourage remarks regarding a goalkeeper's level, lacking substantive news value."
       }
     },
     "blacklist": {
@@ -20886,6 +20928,18 @@
         "link": "https://www.footballfancast.com/pochettino-next-kane-ivan-toney-now-wants-to-join-man-utd",
         "rejections": 2,
         "reason": "Speculative transfer report based on vague interest and clickbait framing."
+      },
+      "url:https://bulinews.com/bayern-duo-win-austria-footballer-the-year-awards": {
+        "title": "FC Bayern duo win “Austria Footballer of the Year” awards",
+        "link": "https://bulinews.com/bayern-duo-win-austria-footballer-the-year-awards",
+        "rejections": 2,
+        "reason": "Routine award announcement for players winning Austria Footballer of the Year."
+      },
+      "title:fc bayern duo win austria footballer of the year awards": {
+        "title": "FC Bayern duo win “Austria Footballer of the Year” awards",
+        "link": "https://bulinews.com/bayern-duo-win-austria-footballer-the-year-awards",
+        "rejections": 2,
+        "reason": "Routine award announcement for players winning Austria Footballer of the Year."
       }
     }
   },
@@ -21938,5 +21992,12 @@
     "source": "Football Italia",
     "published": "2026-12-23T16:14:17+00:00",
     "sent_at": "2026-12-23T16:16:05.888695+00:00"
+  },
+  "https://bulinews.com/heidenheim-sign-austrian-youth-international-filip-milojevic": {
+    "title": "Heidenheim sign Austrian youth international Filip Milojević",
+    "normalized_title": "heidenheim sign austrian youth international filip milojević",
+    "source": "Bulinews",
+    "published": "2026-12-23T16:19:00+00:00",
+    "sent_at": "2026-12-23T16:21:23.229434+00:00"
   }
 }
