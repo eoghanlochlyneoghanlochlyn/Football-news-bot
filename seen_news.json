@@ -13995,18 +13995,46 @@
         "last_reason": "This is a generic opinion piece containing a team of the season selection, lacking hard news value."
       },
       "url:https://www.fourfourtwo.com/quiz/quiz-can-you-name-every-player-to-have-scored-20-premier-league-goals-for-three-different-clubs": {
-        "count": 1,
+        "count": 2,
         "title": "Quiz! Can you name every player to have scored 20+ Premier League goals for three different clubs?",
         "link": "https://www.fourfourtwo.com/quiz/quiz-can-you-name-every-player-to-have-scored-20-premier-league-goals-for-three-different-clubs",
         "last_score": 10,
-        "last_reason": "This is a routine football trivia quiz and does not contain any news value."
+        "last_reason": "This is a routine trivia quiz article, which falls under explicitly excluded content."
       },
       "title:quiz can you name every player to have scored 20+ premier league goals for three different clubs": {
-        "count": 1,
+        "count": 2,
         "title": "Quiz! Can you name every player to have scored 20+ Premier League goals for three different clubs?",
         "link": "https://www.fourfourtwo.com/quiz/quiz-can-you-name-every-player-to-have-scored-20-premier-league-goals-for-three-different-clubs",
         "last_score": 10,
-        "last_reason": "This is a routine football trivia quiz and does not contain any news value."
+        "last_reason": "This is a routine trivia quiz article, which falls under explicitly excluded content."
+      },
+      "url:https://www.footballfancast.com/konstantinos-mavropanos-officially-became-west-ham-best-player": {
+        "count": 1,
+        "title": "Forget Bowen: £17m star has became West Ham's best player since Payet",
+        "link": "https://www.footballfancast.com/konstantinos-mavropanos-officially-became-west-ham-best-player",
+        "last_score": 20,
+        "last_reason": "This is an opinion piece and player praise article, which contains no hard news."
+      },
+      "title:forget bowen £17m star has became west hams best player since payet": {
+        "count": 1,
+        "title": "Forget Bowen: £17m star has became West Ham's best player since Payet",
+        "link": "https://www.footballfancast.com/konstantinos-mavropanos-officially-became-west-ham-best-player",
+        "last_score": 20,
+        "last_reason": "This is an opinion piece and player praise article, which contains no hard news."
+      },
+      "url:https://www.footballfancast.com/newcastle-ready-move-to-sign-their-best-cf-since-alexander-isak": {
+        "count": 1,
+        "title": "Newcastle ready move to sign their best CF since Alexander Isak",
+        "link": "https://www.footballfancast.com/newcastle-ready-move-to-sign-their-best-cf-since-alexander-isak",
+        "last_score": 35,
+        "last_reason": "Vague speculation about a potential transfer move without concrete bids, agreements, or decisive negotiations."
+      },
+      "title:newcastle ready move to sign their best cf since alexander isak": {
+        "count": 1,
+        "title": "Newcastle ready move to sign their best CF since Alexander Isak",
+        "link": "https://www.footballfancast.com/newcastle-ready-move-to-sign-their-best-cf-since-alexander-isak",
+        "last_score": 35,
+        "last_reason": "Vague speculation about a potential transfer move without concrete bids, agreements, or decisive negotiations."
       }
     },
     "blacklist": {
@@ -19505,6 +19533,18 @@
         "link": "https://bulinews.com/bundesliga-team-the-season-far-1",
         "rejections": 2,
         "reason": "This is a generic opinion piece containing a team of the season selection, lacking hard news value."
+      },
+      "url:https://www.fourfourtwo.com/quiz/quiz-can-you-name-every-player-to-have-scored-20-premier-league-goals-for-three-different-clubs": {
+        "title": "Quiz! Can you name every player to have scored 20+ Premier League goals for three different clubs?",
+        "link": "https://www.fourfourtwo.com/quiz/quiz-can-you-name-every-player-to-have-scored-20-premier-league-goals-for-three-different-clubs",
+        "rejections": 2,
+        "reason": "This is a routine trivia quiz article, which falls under explicitly excluded content."
+      },
+      "title:quiz can you name every player to have scored 20+ premier league goals for three different clubs": {
+        "title": "Quiz! Can you name every player to have scored 20+ Premier League goals for three different clubs?",
+        "link": "https://www.fourfourtwo.com/quiz/quiz-can-you-name-every-player-to-have-scored-20-premier-league-goals-for-three-different-clubs",
+        "rejections": 2,
+        "reason": "This is a routine trivia quiz article, which falls under explicitly excluded content."
       }
     }
   },
