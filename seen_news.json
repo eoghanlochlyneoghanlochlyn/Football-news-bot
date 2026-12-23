@@ -1,18 +1,4 @@
 {
-  "https://football-italia.net/why-juventus-napoli-are-struggling-serie-a": {
-    "title": "Why Juventus and Napoli Are Struggling to Keep Pace with Serie A’s Leading Clubs",
-    "normalized_title": "why juventus and napoli are struggling to keep pace with serie as leading clubs",
-    "source": "Football Italia",
-    "published": "2026-12-16T14:53:00+00:00",
-    "sent_at": "2026-12-16T15:41:51.652223+00:00"
-  },
-  "https://www.football365.com/news/gyokeres-var-audio-good-process-broken-diaz-debacle-arsenal": {
-    "title": "Gyokeres VAR audio confirms that ‘good process’ remains hilariously broken after Diaz debacle",
-    "normalized_title": "gyokeres var audio confirms that good process remains hilariously broken after diaz debacle",
-    "source": "Football365",
-    "published": "2026-12-16T15:35:33+00:00",
-    "sent_at": "2026-12-16T15:45:57.287387+00:00"
-  },
   "https://bulinews.com/kauno-zalgiris-freiburg-uefa-conference-league-preview-team-news-and-predicted-lineups": {
     "title": "FK Kauno Žalgiris vs. SC Freiburg UEFA Conference League preview: Team news and predicted lineups",
     "normalized_title": "fk kauno žalgiris vs sc freiburg uefa conference league preview team news and predicted lineups",
@@ -14289,18 +14275,32 @@
         "last_reason": "Manager quotes discussing hypothetical future destinations and routine press conference remarks lack significant news value."
       },
       "url:https://bulinews.com/leverkusen-talisman-maza-very-happy-linked-psg-amongst-others": {
-        "count": 1,
+        "count": 2,
         "title": "Leverkusen talisman Maza \"very happy\" to be linked with PSG amongst others",
         "link": "https://bulinews.com/leverkusen-talisman-maza-very-happy-linked-psg-amongst-others",
         "last_score": 58,
-        "last_reason": "Vague transfer speculation and player comments regarding general interest."
+        "last_reason": "Vague player comments about transfer links to PSG and other clubs, lacking concrete negotiation details."
       },
       "title:leverkusen talisman maza very happy to be linked with psg amongst others": {
-        "count": 1,
+        "count": 2,
         "title": "Leverkusen talisman Maza \"very happy\" to be linked with PSG amongst others",
         "link": "https://bulinews.com/leverkusen-talisman-maza-very-happy-linked-psg-amongst-others",
         "last_score": 58,
-        "last_reason": "Vague transfer speculation and player comments regarding general interest."
+        "last_reason": "Vague player comments about transfer links to PSG and other clubs, lacking concrete negotiation details."
+      },
+      "url:https://www.caughtoffside.com/2026/12/23/liverpool-emerge-as-favourites-to-sign-la-liga-star-in-potential-e30m-january-deal": {
+        "count": 1,
+        "title": "Liverpool emerge as favourites to sign La Liga star in potential €30m January deal",
+        "link": "https://www.caughtoffside.com/2026/12/23/liverpool-emerge-as-favourites-to-sign-la-liga-star-in-potential-e30m-january-deal",
+        "last_score": 68,
+        "last_reason": "Routine transfer speculation and reports regarding potential interest in Barcelona defender Alejandro Balde without a confirmed bid or agreement."
+      },
+      "title:liverpool emerge as favourites to sign la liga star in potential €30m january deal": {
+        "count": 1,
+        "title": "Liverpool emerge as favourites to sign La Liga star in potential €30m January deal",
+        "link": "https://www.caughtoffside.com/2026/12/23/liverpool-emerge-as-favourites-to-sign-la-liga-star-in-potential-e30m-january-deal",
+        "last_score": 68,
+        "last_reason": "Routine transfer speculation and reports regarding potential interest in Barcelona defender Alejandro Balde without a confirmed bid or agreement."
       }
     },
     "blacklist": {
@@ -20699,6 +20699,18 @@
         "link": "https://www.101greatgoals.com/football/la-liga/psg-boss-luis-enrique-rules-out-barcelona-return-laughs-off-real-madrid-link-one-spanish-club-hed-like-to-coach",
         "rejections": 2,
         "reason": "Manager quotes discussing hypothetical future destinations and routine press conference remarks lack significant news value."
+      },
+      "url:https://bulinews.com/leverkusen-talisman-maza-very-happy-linked-psg-amongst-others": {
+        "title": "Leverkusen talisman Maza \"very happy\" to be linked with PSG amongst others",
+        "link": "https://bulinews.com/leverkusen-talisman-maza-very-happy-linked-psg-amongst-others",
+        "rejections": 2,
+        "reason": "Vague player comments about transfer links to PSG and other clubs, lacking concrete negotiation details."
+      },
+      "title:leverkusen talisman maza very happy to be linked with psg amongst others": {
+        "title": "Leverkusen talisman Maza \"very happy\" to be linked with PSG amongst others",
+        "link": "https://bulinews.com/leverkusen-talisman-maza-very-happy-linked-psg-amongst-others",
+        "rejections": 2,
+        "reason": "Vague player comments about transfer links to PSG and other clubs, lacking concrete negotiation details."
       }
     }
   },
@@ -21723,5 +21735,12 @@
     "source": "CaughtOffside",
     "published": "2026-12-23T15:35:13+00:00",
     "sent_at": "2026-12-23T15:41:23.660032+00:00"
+  },
+  "https://www.caughtoffside.com/2026/12/23/mikel-arteta-cristhian-mosquera-arsenal-january-transfer-exit": {
+    "title": "‘I have no intention to let him go’: Mikel Arteta makes clear statement on Arsenal star’s future amid exit links",
+    "normalized_title": "i have no intention to let him go mikel arteta makes clear statement on arsenal stars future amid exit links",
+    "source": "CaughtOffside",
+    "published": "2026-12-23T15:39:27+00:00",
+    "sent_at": "2026-12-23T15:46:31.370652+00:00"
   }
 }
