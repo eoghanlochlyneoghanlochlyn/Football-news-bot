@@ -1,11 +1,4 @@
 {
-  "https://frenchfootballweekly.com/2026/12/16/the-psg-nugget-that-shakes-up-luis-enriques-plans-the-crazy-challenge-that-awaits-kylian-mbappe": {
-    "title": "The PSG nugget that shakes up Luis Enrique’s plans, the crazy challenge that awaits Kylian Mbappé",
-    "normalized_title": "the psg nugget that shakes up luis enriques plans the crazy challenge that awaits kylian mbappé",
-    "source": "French Football Weekly",
-    "published": "2026-12-16T14:20:21+00:00",
-    "sent_at": "2026-12-16T14:21:01.711044+00:00"
-  },
   "https://www.football365.com/news/man-utd-takeover-blow-glazers-not-keen-sell-saudi-price": {
     "title": "Massive Man Utd takeover blow as Glazers ‘not keen to sell’ with Saudi price unacceptable",
     "normalized_title": "massive man utd takeover blow as glazers not keen to sell with saudi price unacceptable",
@@ -14233,18 +14226,32 @@
         "last_reason": "Routine press conference quote and speculation regarding Luis Enrique, which lacks concrete news value."
       },
       "url:https://frenchfootballweekly.com/2026/12/23/chelsea-estevaos-surreal-contract-clause-which-questions-his-playing-time": {
-        "count": 1,
+        "count": 2,
         "title": "Chelsea: Estêvão’s surreal contract clause which questions his playing time",
         "link": "https://frenchfootballweekly.com/2026/12/23/chelsea-estevaos-surreal-contract-clause-which-questions-his-playing-time",
         "last_score": 53,
-        "last_reason": "Speculative or opinion-based report concerning a contract clause and playing time without official confirmation."
+        "last_reason": "Vague speculation regarding a contract clause and playing time without official confirmation."
       },
       "title:chelsea estêvãos surreal contract clause which questions his playing time": {
-        "count": 1,
+        "count": 2,
         "title": "Chelsea: Estêvão’s surreal contract clause which questions his playing time",
         "link": "https://frenchfootballweekly.com/2026/12/23/chelsea-estevaos-surreal-contract-clause-which-questions-his-playing-time",
         "last_score": 53,
-        "last_reason": "Speculative or opinion-based report concerning a contract clause and playing time without official confirmation."
+        "last_reason": "Vague speculation regarding a contract clause and playing time without official confirmation."
+      },
+      "url:https://www.football365.com/news/tottenham-reach-decision-selling-gallagher-spurs-star-set-exit-brutal-garnacho-treatment": {
+        "count": 1,
+        "title": "Tottenham reach decision on selling Gallagher as Spurs star set for exit via brutal Garnacho treatment",
+        "link": "https://www.football365.com/news/tottenham-reach-decision-selling-gallagher-spurs-star-set-exit-brutal-garnacho-treatment",
+        "last_score": 40,
+        "last_reason": "Speculative transfer reporting regarding Conor Gallagher and Pape Sarr without concrete official bids or confirmed decisions."
+      },
+      "title:tottenham reach decision on selling gallagher as spurs star set for exit via brutal garnacho treatment": {
+        "count": 1,
+        "title": "Tottenham reach decision on selling Gallagher as Spurs star set for exit via brutal Garnacho treatment",
+        "link": "https://www.football365.com/news/tottenham-reach-decision-selling-gallagher-spurs-star-set-exit-brutal-garnacho-treatment",
+        "last_score": 40,
+        "last_reason": "Speculative transfer reporting regarding Conor Gallagher and Pape Sarr without concrete official bids or confirmed decisions."
       }
     },
     "blacklist": {
@@ -20463,6 +20470,18 @@
         "link": "https://as.com/futbol/videos/le-preguntan-a-luis-enrique-si-entrenaria-al-madrid-f202612-v",
         "rejections": 2,
         "reason": "Routine press conference quote and speculation regarding Luis Enrique, which lacks concrete news value."
+      },
+      "url:https://frenchfootballweekly.com/2026/12/23/chelsea-estevaos-surreal-contract-clause-which-questions-his-playing-time": {
+        "title": "Chelsea: Estêvão’s surreal contract clause which questions his playing time",
+        "link": "https://frenchfootballweekly.com/2026/12/23/chelsea-estevaos-surreal-contract-clause-which-questions-his-playing-time",
+        "rejections": 2,
+        "reason": "Vague speculation regarding a contract clause and playing time without official confirmation."
+      },
+      "title:chelsea estêvãos surreal contract clause which questions his playing time": {
+        "title": "Chelsea: Estêvão’s surreal contract clause which questions his playing time",
+        "link": "https://frenchfootballweekly.com/2026/12/23/chelsea-estevaos-surreal-contract-clause-which-questions-his-playing-time",
+        "rejections": 2,
+        "reason": "Vague speculation regarding a contract clause and playing time without official confirmation."
       }
     }
   },
