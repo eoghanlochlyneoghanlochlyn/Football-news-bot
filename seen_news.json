@@ -1,32 +1,4 @@
 {
-  "https://bulinews.com/dortmund-talks-extend-contract-exceptional-talent-who-snubbed-bayern": {
-    "title": "Dortmund in talks to extend contract of \"exceptional talent\" who snubbed Bayern",
-    "normalized_title": "dortmund in talks to extend contract of exceptional talent who snubbed bayern",
-    "source": "Bulinews",
-    "published": "2026-12-16T13:42:00+00:00",
-    "sent_at": "2026-12-16T13:46:28.860779+00:00"
-  },
-  "https://www.footballfancast.com/fabrizio-romano-reveals-man-utds-january-transfer-budget": {
-    "title": "Fabrizio Romano reveals Man Utd's January transfer budget",
-    "normalized_title": "fabrizio romano reveals man utds january transfer budget",
-    "source": "FootballFanCast",
-    "published": "2026-12-16T13:42:28+00:00",
-    "sent_at": "2026-12-16T13:46:49.828833+00:00"
-  },
-  "https://www.caughtoffside.com/2026/12/16/nicolo-tresoldi-transfer-update-from-fabrizio-romano": {
-    "title": "“There is movement” – Fabrizio Romano provides update on Man United & Chelsea transfer target",
-    "normalized_title": "there is movement – fabrizio romano provides update on man united & chelsea transfer target",
-    "source": "CaughtOffside",
-    "published": "2026-12-16T13:45:35+00:00",
-    "sent_at": "2026-12-16T13:47:06.426682+00:00"
-  },
-  "https://www.football365.com/news/antonio-nusa-arsenal-rb-leipzig-january-transfer-latest": {
-    "title": "Arsenal reach decision on signing Antonio Nusa for €125m in January",
-    "normalized_title": "arsenal reach decision on signing antonio nusa for €125m in january",
-    "source": "Football365",
-    "published": "2026-12-16T13:49:52+00:00",
-    "sent_at": "2026-12-16T13:50:58.630876+00:00"
-  },
   "https://www.football365.com/news/man-utd-romano-truth-revealed-barcelona-martinez-balde-swap": {
     "title": "Man Utd: Romano reveals truth on Barcelona swap deal for Lisandro Martinez",
     "normalized_title": "man utd romano reveals truth on barcelona swap deal for lisandro martinez",
@@ -14245,6 +14217,20 @@
         "link": "https://football-italia.net/report-roma-targeted-gittens-dorgu-kone",
         "last_score": 50,
         "last_reason": "Recycled transfer speculation and reports of long-term interest ahead of the transfer window, lacking a confirmed deal or official bid."
+      },
+      "url:https://www.101greatgoals.com/football/premier-league/manchester-city-boss-maresca-backs-dithering-donnarumma-to-get-better": {
+        "count": 1,
+        "title": "Manchester City boss Maresca backs dithering Donnarumma to get better",
+        "link": "https://www.101greatgoals.com/football/premier-league/manchester-city-boss-maresca-backs-dithering-donnarumma-to-get-better",
+        "last_score": 48,
+        "last_reason": "Generic manager quote and routine backing of a player without substantial new factual developments."
+      },
+      "title:manchester city boss maresca backs dithering donnarumma to get better": {
+        "count": 1,
+        "title": "Manchester City boss Maresca backs dithering Donnarumma to get better",
+        "link": "https://www.101greatgoals.com/football/premier-league/manchester-city-boss-maresca-backs-dithering-donnarumma-to-get-better",
+        "last_score": 48,
+        "last_reason": "Generic manager quote and routine backing of a player without substantial new factual developments."
       }
     },
     "blacklist": {
