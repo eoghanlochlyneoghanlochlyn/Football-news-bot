@@ -1,11 +1,4 @@
 {
-  "https://www.football365.com/news/ollie-watkins-reaches-decision-on-joining-man-utd-in-january-as-red-devils-come-knocking-for-saudi-pair": {
-    "title": "Ollie Watkins reaches decision on joining Man Utd in January as Red Devils ‘come knocking’ for Saudi pair",
-    "normalized_title": "ollie watkins reaches decision on joining man utd in january as red devils come knocking for saudi pair",
-    "source": "Football365",
-    "published": "2026-12-16T17:40:35+00:00",
-    "sent_at": "2026-12-16T17:46:10.313817+00:00"
-  },
   "https://www.footballfancast.com/tottenham-transfers-dion-beljo-update": {
     "title": "Tottenham ready to pay big for striker as they eye league's top scorer from last season",
     "normalized_title": "tottenham ready to pay big for striker as they eye leagues top scorer from last season",
@@ -14653,18 +14646,18 @@
         "last_reason": "Historical and general opinion piece about a club's league position rather than a breaking news event."
       },
       "url:https://football-italia.net/report-bremer-targeted-by-manchester-united": {
-        "count": 1,
+        "count": 2,
         "title": "Report Bremer targeted by Manchester United as Juventus set €50m asking price",
         "link": "https://football-italia.net/report-bremer-targeted-by-manchester-united",
         "last_score": 68,
-        "last_reason": "Routine transfer speculation concerning early-stage inquiries and a potential asking price for Gleison Bremer, with no formal negotiations or signed deal."
+        "last_reason": "The report describes early-stage enquiries and speculative asking prices rather than a confirmed bid, negotiation, or official transfer."
       },
       "title:report bremer targeted by manchester united as juventus set €50m asking price": {
-        "count": 1,
+        "count": 2,
         "title": "Report Bremer targeted by Manchester United as Juventus set €50m asking price",
         "link": "https://football-italia.net/report-bremer-targeted-by-manchester-united",
         "last_score": 68,
-        "last_reason": "Routine transfer speculation concerning early-stage inquiries and a potential asking price for Gleison Bremer, with no formal negotiations or signed deal."
+        "last_reason": "The report describes early-stage enquiries and speculative asking prices rather than a confirmed bid, negotiation, or official transfer."
       },
       "url:https://www.cbssports.com/soccer/news/usmnt-go-for-flash-over-substance-with-roberto-martinez-hire": {
         "count": 2,
@@ -14681,18 +14674,32 @@
         "last_reason": "Opinion-based commentary on the managerial hire rather than an official club announcement or verified new reporting."
       },
       "url:https://www.caughtoffside.com/2026/12/23/manchester-united-identify-60m-rated-tottenham-target-as-bruno-fernandes-successor": {
-        "count": 1,
+        "count": 2,
         "title": "Manchester United identify £60m-rated Tottenham target as Bruno Fernandes successor",
         "link": "https://www.caughtoffside.com/2026/12/23/manchester-united-identify-60m-rated-tottenham-target-as-bruno-fernandes-successor",
-        "last_score": 58,
-        "last_reason": "Routine long-term transfer speculation linking multiple clubs with Morgan Gibbs-White, amounting to general interest and enquiries rather than a confirmed deal."
+        "last_score": 63,
+        "last_reason": "The article discusses general scouting interest and enquiries from multiple clubs regarding Morgan Gibbs-White without any official bid or completed deal."
       },
       "title:manchester united identify £60m-rated tottenham target as bruno fernandes successor": {
-        "count": 1,
+        "count": 2,
         "title": "Manchester United identify £60m-rated Tottenham target as Bruno Fernandes successor",
         "link": "https://www.caughtoffside.com/2026/12/23/manchester-united-identify-60m-rated-tottenham-target-as-bruno-fernandes-successor",
-        "last_score": 58,
-        "last_reason": "Routine long-term transfer speculation linking multiple clubs with Morgan Gibbs-White, amounting to general interest and enquiries rather than a confirmed deal."
+        "last_score": 63,
+        "last_reason": "The article discusses general scouting interest and enquiries from multiple clubs regarding Morgan Gibbs-White without any official bid or completed deal."
+      },
+      "url:https://football-italia.net/galliani-message-for-mancini-italy-euro-2028": {
+        "count": 1,
+        "title": "Galliani message for Mancini: ‘Italy must go for victory in EURO 2028’",
+        "link": "https://football-italia.net/galliani-message-for-mancini-italy-euro-2028",
+        "last_score": 65,
+        "last_reason": "The piece outlines general plans, statements, and administrative discussions from FIGC President Adriano Galliani rather than a major definitive governance ruling or sanction."
+      },
+      "title:galliani message for mancini italy must go for victory in euro 2028": {
+        "count": 1,
+        "title": "Galliani message for Mancini: ‘Italy must go for victory in EURO 2028’",
+        "link": "https://football-italia.net/galliani-message-for-mancini-italy-euro-2028",
+        "last_score": 65,
+        "last_reason": "The piece outlines general plans, statements, and administrative discussions from FIGC President Adriano Galliani rather than a major definitive governance ruling or sanction."
       }
     },
     "blacklist": {
@@ -21523,6 +21530,30 @@
         "link": "https://www.cbssports.com/soccer/news/usmnt-go-for-flash-over-substance-with-roberto-martinez-hire",
         "rejections": 2,
         "reason": "Opinion-based commentary on the managerial hire rather than an official club announcement or verified new reporting."
+      },
+      "url:https://football-italia.net/report-bremer-targeted-by-manchester-united": {
+        "title": "Report Bremer targeted by Manchester United as Juventus set €50m asking price",
+        "link": "https://football-italia.net/report-bremer-targeted-by-manchester-united",
+        "rejections": 2,
+        "reason": "The report describes early-stage enquiries and speculative asking prices rather than a confirmed bid, negotiation, or official transfer."
+      },
+      "title:report bremer targeted by manchester united as juventus set €50m asking price": {
+        "title": "Report Bremer targeted by Manchester United as Juventus set €50m asking price",
+        "link": "https://football-italia.net/report-bremer-targeted-by-manchester-united",
+        "rejections": 2,
+        "reason": "The report describes early-stage enquiries and speculative asking prices rather than a confirmed bid, negotiation, or official transfer."
+      },
+      "url:https://www.caughtoffside.com/2026/12/23/manchester-united-identify-60m-rated-tottenham-target-as-bruno-fernandes-successor": {
+        "title": "Manchester United identify £60m-rated Tottenham target as Bruno Fernandes successor",
+        "link": "https://www.caughtoffside.com/2026/12/23/manchester-united-identify-60m-rated-tottenham-target-as-bruno-fernandes-successor",
+        "rejections": 2,
+        "reason": "The article discusses general scouting interest and enquiries from multiple clubs regarding Morgan Gibbs-White without any official bid or completed deal."
+      },
+      "title:manchester united identify £60m-rated tottenham target as bruno fernandes successor": {
+        "title": "Manchester United identify £60m-rated Tottenham target as Bruno Fernandes successor",
+        "link": "https://www.caughtoffside.com/2026/12/23/manchester-united-identify-60m-rated-tottenham-target-as-bruno-fernandes-successor",
+        "rejections": 2,
+        "reason": "The article discusses general scouting interest and enquiries from multiple clubs regarding Morgan Gibbs-White without any official bid or completed deal."
       }
     }
   },
