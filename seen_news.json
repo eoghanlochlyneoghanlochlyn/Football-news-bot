@@ -1,18 +1,4 @@
 {
-  "https://www.caughtoffside.com/2026/12/16/arsenal-must-pay-108m-for-antonio-nusa-transfer": {
-    "title": "Club-record fee needed for Arsenal to land their top January transfer target",
-    "normalized_title": "club-record fee needed for arsenal to land their top january transfer target",
-    "source": "CaughtOffside",
-    "published": "2026-12-16T06:52:27+00:00",
-    "sent_at": "2026-12-16T06:55:50.250689+00:00"
-  },
-  "https://thehardtackle.com/transfer-news/2026/12/16/manchester-united-open-to-selling-harry-maguire-luke-shaw-in-january": {
-    "title": "Manchester United open to selling Harry Maguire, Luke Shaw in January",
-    "normalized_title": "manchester united open to selling harry maguire luke shaw in january",
-    "source": "The Hard Tackle",
-    "published": "2026-12-16T06:54:25+00:00",
-    "sent_at": "2026-12-16T06:56:06.074151+00:00"
-  },
   "https://thehardtackle.com/opinion/alysson-and-more-tht-top-differential-tips-gameweek-16": {
     "title": "Alysson and more – THT Top Differential Tips: Gameweek 16",
     "normalized_title": "alysson and more – tht top differential tips gameweek 16",
@@ -13869,32 +13855,60 @@
         "last_reason": "Speculative race involving multiple clubs for a young player without a confirmed bid or decisive negotiation."
       },
       "url:https://www.caughtoffside.com/2026/12/23/liverpool-chelsea-handed-transfer-setback-midfielders-father": {
-        "count": 1,
+        "count": 2,
         "title": "Liverpool and Chelsea handed transfer setback as midfielder’s father speaks out",
         "link": "https://www.caughtoffside.com/2026/12/23/liverpool-chelsea-handed-transfer-setback-midfielders-father",
-        "last_score": 58,
-        "last_reason": "Routine transfer speculation regarding general interest and enquiries without any official bids or advanced negotiations."
+        "last_score": 53,
+        "last_reason": "Routine transfer speculation and reported interest without a confirmed bid or decisive negotiation."
       },
       "title:liverpool and chelsea handed transfer setback as midfielders father speaks out": {
-        "count": 1,
+        "count": 2,
         "title": "Liverpool and Chelsea handed transfer setback as midfielder’s father speaks out",
         "link": "https://www.caughtoffside.com/2026/12/23/liverpool-chelsea-handed-transfer-setback-midfielders-father",
-        "last_score": 58,
-        "last_reason": "Routine transfer speculation regarding general interest and enquiries without any official bids or advanced negotiations."
+        "last_score": 53,
+        "last_reason": "Routine transfer speculation and reported interest without a confirmed bid or decisive negotiation."
       },
       "url:https://www.caughtoffside.com/2026/12/23/report-man-united-face-fresh-transfer-decision-22-year-old": {
-        "count": 1,
+        "count": 2,
         "title": "Report: Man United face fresh transfer decision as Serie A club target 22-year-old",
         "link": "https://www.caughtoffside.com/2026/12/23/report-man-united-face-fresh-transfer-decision-22-year-old",
-        "last_score": 53,
-        "last_reason": "Speculative report regarding potential loan interest from Roma with no formal contacts or active negotiations."
+        "last_score": 58,
+        "last_reason": "Early-stage transfer monitoring and speculative loan interest without formal club contact."
       },
       "title:report man united face fresh transfer decision as serie a club target 22-year-old": {
-        "count": 1,
+        "count": 2,
         "title": "Report: Man United face fresh transfer decision as Serie A club target 22-year-old",
         "link": "https://www.caughtoffside.com/2026/12/23/report-man-united-face-fresh-transfer-decision-22-year-old",
-        "last_score": 53,
-        "last_reason": "Speculative report regarding potential loan interest from Roma with no formal contacts or active negotiations."
+        "last_score": 58,
+        "last_reason": "Early-stage transfer monitoring and speculative loan interest without formal club contact."
+      },
+      "url:https://thehardtackle.com/transfer-news/2026/12/23/ac-milan-atletico-madrid-sunderland-vying-for-amad-diallo": {
+        "count": 1,
+        "title": "AC Milan, Atletico Madrid, Sunderland vying for Amad Diallo",
+        "link": "https://thehardtackle.com/transfer-news/2026/12/23/ac-milan-atletico-madrid-sunderland-vying-for-amad-diallo",
+        "last_score": 48,
+        "last_reason": "Vague transfer interest and general speculation involving multiple clubs."
+      },
+      "title:ac milan atletico madrid sunderland vying for amad diallo": {
+        "count": 1,
+        "title": "AC Milan, Atletico Madrid, Sunderland vying for Amad Diallo",
+        "link": "https://thehardtackle.com/transfer-news/2026/12/23/ac-milan-atletico-madrid-sunderland-vying-for-amad-diallo",
+        "last_score": 48,
+        "last_reason": "Vague transfer interest and general speculation involving multiple clubs."
+      },
+      "url:https://thehardtackle.com/transfer-news/2026/12/23/manchester-united-line-up-january-move-for-nathan-ngoy": {
+        "count": 1,
+        "title": "Manchester United line up January move for Nathan Ngoy",
+        "link": "https://thehardtackle.com/transfer-news/2026/12/23/manchester-united-line-up-january-move-for-nathan-ngoy",
+        "last_score": 48,
+        "last_reason": "Speculative January transfer link without concrete negotiations or confirmed bids."
+      },
+      "title:manchester united line up january move for nathan ngoy": {
+        "count": 1,
+        "title": "Manchester United line up January move for Nathan Ngoy",
+        "link": "https://thehardtackle.com/transfer-news/2026/12/23/manchester-united-line-up-january-move-for-nathan-ngoy",
+        "last_score": 48,
+        "last_reason": "Speculative January transfer link without concrete negotiations or confirmed bids."
       }
     },
     "blacklist": {
@@ -19201,6 +19215,30 @@
         "link": "https://thehardtackle.com/transfer-news/2026/12/23/ac-milan-rival-west-ham-united-in-harry-amass-race",
         "rejections": 2,
         "reason": "Speculative race involving multiple clubs for a young player without a confirmed bid or decisive negotiation."
+      },
+      "url:https://www.caughtoffside.com/2026/12/23/liverpool-chelsea-handed-transfer-setback-midfielders-father": {
+        "title": "Liverpool and Chelsea handed transfer setback as midfielder’s father speaks out",
+        "link": "https://www.caughtoffside.com/2026/12/23/liverpool-chelsea-handed-transfer-setback-midfielders-father",
+        "rejections": 2,
+        "reason": "Routine transfer speculation and reported interest without a confirmed bid or decisive negotiation."
+      },
+      "title:liverpool and chelsea handed transfer setback as midfielders father speaks out": {
+        "title": "Liverpool and Chelsea handed transfer setback as midfielder’s father speaks out",
+        "link": "https://www.caughtoffside.com/2026/12/23/liverpool-chelsea-handed-transfer-setback-midfielders-father",
+        "rejections": 2,
+        "reason": "Routine transfer speculation and reported interest without a confirmed bid or decisive negotiation."
+      },
+      "url:https://www.caughtoffside.com/2026/12/23/report-man-united-face-fresh-transfer-decision-22-year-old": {
+        "title": "Report: Man United face fresh transfer decision as Serie A club target 22-year-old",
+        "link": "https://www.caughtoffside.com/2026/12/23/report-man-united-face-fresh-transfer-decision-22-year-old",
+        "rejections": 2,
+        "reason": "Early-stage transfer monitoring and speculative loan interest without formal club contact."
+      },
+      "title:report man united face fresh transfer decision as serie a club target 22-year-old": {
+        "title": "Report: Man United face fresh transfer decision as Serie A club target 22-year-old",
+        "link": "https://www.caughtoffside.com/2026/12/23/report-man-united-face-fresh-transfer-decision-22-year-old",
+        "rejections": 2,
+        "reason": "Early-stage transfer monitoring and speculative loan interest without formal club contact."
       }
     }
   },
