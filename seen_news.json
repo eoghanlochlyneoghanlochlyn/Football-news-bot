@@ -1,11 +1,4 @@
 {
-  "https://www.101greatgoals.com/football/ligue-1/paris-saint-germain-1-0-mamelodi-sundowns-torres-strikes-to-put-european-champions-in-charge-at-half-time": {
-    "title": "Paris Saint-Germain 1-0 Mamelodi Sundowns: Torres strikes to put European champions in charge at half-time",
-    "normalized_title": "paris saint-germain 1-0 mamelodi sundowns torres strikes to put european champions in charge at half-time",
-    "source": "101 Great Goals",
-    "published": "2026-12-16T17:08:53+00:00",
-    "sent_at": "2026-12-16T17:11:42.491308+00:00"
-  },
   "https://bulinews.com/union-berlin-defender-makes-progress-recovering-calf-injury": {
     "title": "Union Berlin defender makes progress in recovering from calf injury",
     "normalized_title": "union berlin defender makes progress in recovering from calf injury",
@@ -14562,32 +14555,74 @@
         "last_reason": "Retrospective interview and nostalgic reflections by a former manager, containing no current news value."
       },
       "url:https://www.footballfancast.com/same-agent-as-marmoush-ivan-toney-january-transfer-target-tottenham": {
-        "count": 1,
+        "count": 2,
         "title": "Same agent as Marmoush: 24-goal striker named as January target for Tottenham",
         "link": "https://www.footballfancast.com/same-agent-as-marmoush-ivan-toney-january-transfer-target-tottenham",
         "last_score": 50,
-        "last_reason": "Speculative transfer target report lacking concrete negotiation details or official confirmation."
+        "last_reason": "Vague transfer link regarding Tottenham targeting a striker without concrete negotiation details."
       },
       "title:same agent as marmoush 24-goal striker named as january target for tottenham": {
-        "count": 1,
+        "count": 2,
         "title": "Same agent as Marmoush: 24-goal striker named as January target for Tottenham",
         "link": "https://www.footballfancast.com/same-agent-as-marmoush-ivan-toney-january-transfer-target-tottenham",
         "last_score": 50,
-        "last_reason": "Speculative transfer target report lacking concrete negotiation details or official confirmation."
+        "last_reason": "Vague transfer link regarding Tottenham targeting a striker without concrete negotiation details."
       },
       "url:https://www.footballfancast.com/arsenal-join-transfer-race-to-sign-gianluca-prestianni-nusa": {
-        "count": 1,
+        "count": 2,
         "title": "Arsenal join race to sign £84m Nusa alternative with 15 goals this season",
         "link": "https://www.footballfancast.com/arsenal-join-transfer-race-to-sign-gianluca-prestianni-nusa",
-        "last_score": 63,
-        "last_reason": "Generic transfer speculation linking a player as an alternative option without a concrete bid or advanced talks."
+        "last_score": 53,
+        "last_reason": "Speculative link regarding Arsenal looking at a player as an alternative option."
       },
       "title:arsenal join race to sign £84m nusa alternative with 15 goals this season": {
-        "count": 1,
+        "count": 2,
         "title": "Arsenal join race to sign £84m Nusa alternative with 15 goals this season",
         "link": "https://www.footballfancast.com/arsenal-join-transfer-race-to-sign-gianluca-prestianni-nusa",
+        "last_score": 53,
+        "last_reason": "Speculative link regarding Arsenal looking at a player as an alternative option."
+      },
+      "url:https://football-italia.net/premier-league-clubs-want-thuram-inter-deal": {
+        "count": 1,
+        "title": "Premier League clubs want Thuram, but Inter discussing new contract",
+        "link": "https://football-italia.net/premier-league-clubs-want-thuram-inter-deal",
+        "last_score": 68,
+        "last_reason": "Routine transfer interest and ongoing contract talks without a definitive agreement or breakthrough."
+      },
+      "title:premier league clubs want thuram but inter discussing new contract": {
+        "count": 1,
+        "title": "Premier League clubs want Thuram, but Inter discussing new contract",
+        "link": "https://football-italia.net/premier-league-clubs-want-thuram-inter-deal",
+        "last_score": 68,
+        "last_reason": "Routine transfer interest and ongoing contract talks without a definitive agreement or breakthrough."
+      },
+      "url:https://www.footballfancast.com/fabrizio-romano-confirms-liverpool-lamine-camara-transfer-news": {
+        "count": 1,
+        "title": "Fabrizio Romano confirms Liverpool are \"seriously interested\" in signing £59m star",
+        "link": "https://www.footballfancast.com/fabrizio-romano-confirms-liverpool-lamine-camara-transfer-news",
         "last_score": 63,
-        "last_reason": "Generic transfer speculation linking a player as an alternative option without a concrete bid or advanced talks."
+        "last_reason": "General transfer interest and active work on a deal without confirmed bids or agreements."
+      },
+      "title:fabrizio romano confirms liverpool are seriously interested in signing £59m star": {
+        "count": 1,
+        "title": "Fabrizio Romano confirms Liverpool are \"seriously interested\" in signing £59m star",
+        "link": "https://www.footballfancast.com/fabrizio-romano-confirms-liverpool-lamine-camara-transfer-news",
+        "last_score": 63,
+        "last_reason": "General transfer interest and active work on a deal without confirmed bids or agreements."
+      },
+      "url:https://www.footballfancast.com/talks-held-leeds-can-sign-bigger-talent-than-calvert-lewin-sucic": {
+        "count": 1,
+        "title": "Leeds can sign a bigger talent than Calvert-Lewin for £54m",
+        "link": "https://www.footballfancast.com/talks-held-leeds-can-sign-bigger-talent-than-calvert-lewin-sucic",
+        "last_score": 30,
+        "last_reason": "Pundit opinion and speculative talk regarding Leeds United transfer possibilities."
+      },
+      "title:leeds can sign a bigger talent than calvert-lewin for £54m": {
+        "count": 1,
+        "title": "Leeds can sign a bigger talent than Calvert-Lewin for £54m",
+        "link": "https://www.footballfancast.com/talks-held-leeds-can-sign-bigger-talent-than-calvert-lewin-sucic",
+        "last_score": 30,
+        "last_reason": "Pundit opinion and speculative talk regarding Leeds United transfer possibilities."
       }
     },
     "blacklist": {
@@ -21310,6 +21345,30 @@
         "link": "https://www.fourfourtwo.com/person/player/it-was-plain-to-see-manchester-city-were-going-to-take-over-from-manchester-united-we-gave-them-a-proper-game-in-the-fa-cup-final-tony-pulis-recalls-his-biggest-what-if-moment-in-management",
         "rejections": 2,
         "reason": "Retrospective interview and nostalgic reflections by a former manager, containing no current news value."
+      },
+      "url:https://www.footballfancast.com/same-agent-as-marmoush-ivan-toney-january-transfer-target-tottenham": {
+        "title": "Same agent as Marmoush: 24-goal striker named as January target for Tottenham",
+        "link": "https://www.footballfancast.com/same-agent-as-marmoush-ivan-toney-january-transfer-target-tottenham",
+        "rejections": 2,
+        "reason": "Vague transfer link regarding Tottenham targeting a striker without concrete negotiation details."
+      },
+      "title:same agent as marmoush 24-goal striker named as january target for tottenham": {
+        "title": "Same agent as Marmoush: 24-goal striker named as January target for Tottenham",
+        "link": "https://www.footballfancast.com/same-agent-as-marmoush-ivan-toney-january-transfer-target-tottenham",
+        "rejections": 2,
+        "reason": "Vague transfer link regarding Tottenham targeting a striker without concrete negotiation details."
+      },
+      "url:https://www.footballfancast.com/arsenal-join-transfer-race-to-sign-gianluca-prestianni-nusa": {
+        "title": "Arsenal join race to sign £84m Nusa alternative with 15 goals this season",
+        "link": "https://www.footballfancast.com/arsenal-join-transfer-race-to-sign-gianluca-prestianni-nusa",
+        "rejections": 2,
+        "reason": "Speculative link regarding Arsenal looking at a player as an alternative option."
+      },
+      "title:arsenal join race to sign £84m nusa alternative with 15 goals this season": {
+        "title": "Arsenal join race to sign £84m Nusa alternative with 15 goals this season",
+        "link": "https://www.footballfancast.com/arsenal-join-transfer-race-to-sign-gianluca-prestianni-nusa",
+        "rejections": 2,
+        "reason": "Speculative link regarding Arsenal looking at a player as an alternative option."
       }
     }
   },
