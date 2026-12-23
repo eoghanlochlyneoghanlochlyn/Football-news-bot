@@ -1,25 +1,4 @@
 {
-  "https://bulinews.com/kauno-zalgiris-freiburg-uefa-conference-league-preview-team-news-and-predicted-lineups": {
-    "title": "FK Kauno Žalgiris vs. SC Freiburg UEFA Conference League preview: Team news and predicted lineups",
-    "normalized_title": "fk kauno žalgiris vs sc freiburg uefa conference league preview team news and predicted lineups",
-    "source": "Bulinews",
-    "published": "2026-12-16T15:45:00+00:00",
-    "sent_at": "2026-12-16T15:46:19.524736+00:00"
-  },
-  "https://www.101greatgoals.com/football/la-liga/jose-mourinho-warns-real-madrid-players-betray-group-copa-clash-real-avila": {
-    "title": "Mourinho warns Real Madrid players not to ‘betray the group’ by taking Copa clash at Real Avila lightly",
-    "normalized_title": "mourinho warns real madrid players not to betray the group by taking copa clash at real avila lightly",
-    "source": "101 Great Goals",
-    "published": "2026-12-16T15:46:17+00:00",
-    "sent_at": "2026-12-16T15:51:15.841668+00:00"
-  },
-  "https://bulinews.com/hoffenheim-striker-linked-potential-january-move-bundesliga": {
-    "title": "Hoffenheim striker linked with potential January move within the Bundesliga",
-    "normalized_title": "hoffenheim striker linked with potential january move within the bundesliga",
-    "source": "Bulinews",
-    "published": "2026-12-16T15:49:00+00:00",
-    "sent_at": "2026-12-16T15:52:01.452727+00:00"
-  },
   "https://thehardtackle.com/transfer-news/2026/12/16/xabi-alonso-pushing-chelsea-to-sign-phil-foden-nico-oreilly-as-talks-held": {
     "title": "Xabi Alonso pushing Chelsea to sign Phil Foden, Nico O’Reilly as talks held",
     "normalized_title": "xabi alonso pushing chelsea to sign phil foden nico oreilly as talks held",
@@ -14301,6 +14280,34 @@
         "link": "https://www.caughtoffside.com/2026/12/23/liverpool-emerge-as-favourites-to-sign-la-liga-star-in-potential-e30m-january-deal",
         "last_score": 68,
         "last_reason": "Routine transfer speculation and reports regarding potential interest in Barcelona defender Alejandro Balde without a confirmed bid or agreement."
+      },
+      "url:https://bulinews.com/vfb-stuttgart-linked-leeds-united-speedster-daniel-james": {
+        "count": 1,
+        "title": "VfB Stuttgart linked with Leeds United speedster Daniel James",
+        "link": "https://bulinews.com/vfb-stuttgart-linked-leeds-united-speedster-daniel-james",
+        "last_score": 40,
+        "last_reason": "Vague transfer link of VfB Stuttgart being interested in Leeds United's Daniel James."
+      },
+      "title:vfb stuttgart linked with leeds united speedster daniel james": {
+        "count": 1,
+        "title": "VfB Stuttgart linked with Leeds United speedster Daniel James",
+        "link": "https://bulinews.com/vfb-stuttgart-linked-leeds-united-speedster-daniel-james",
+        "last_score": 40,
+        "last_reason": "Vague transfer link of VfB Stuttgart being interested in Leeds United's Daniel James."
+      },
+      "url:https://football-italia.net/milan-interest-in-tiago-gabriel-singo-ghilardi": {
+        "count": 1,
+        "title": "Milan interest in Tiago Gabriel, Singo and Ghilardi to boost defence",
+        "link": "https://football-italia.net/milan-interest-in-tiago-gabriel-singo-ghilardi",
+        "last_score": 63,
+        "last_reason": "Routine transfer rumors regarding AC Milan evaluating multiple defensive targets."
+      },
+      "title:milan interest in tiago gabriel singo and ghilardi to boost defence": {
+        "count": 1,
+        "title": "Milan interest in Tiago Gabriel, Singo and Ghilardi to boost defence",
+        "link": "https://football-italia.net/milan-interest-in-tiago-gabriel-singo-ghilardi",
+        "last_score": 63,
+        "last_reason": "Routine transfer rumors regarding AC Milan evaluating multiple defensive targets."
       }
     },
     "blacklist": {
@@ -21742,5 +21749,12 @@
     "source": "CaughtOffside",
     "published": "2026-12-23T15:39:27+00:00",
     "sent_at": "2026-12-23T15:46:31.370652+00:00"
+  },
+  "https://bulinews.com/bayern-duo-win-austria-footballer-the-year-awards": {
+    "title": "FC Bayern duo win “Austria Footballer of the Year” awards",
+    "normalized_title": "fc bayern duo win austria footballer of the year awards",
+    "source": "Bulinews",
+    "published": "2026-12-23T15:48:00+00:00",
+    "sent_at": "2026-12-23T15:56:18.989984+00:00"
   }
 }
