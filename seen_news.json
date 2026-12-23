@@ -1,11 +1,4 @@
 {
-  "https://www.fourfourtwo.com/team/newcastle-united-leaving-st-james-park-for-new-66-000-capacity-stadium-is-the-best-outcome-even-if-you-dont-want-it": {
-    "title": "Newcastle United leaving St James' Park for new, 66,000-capacity stadium is the best outcome - even if you don't want it",
-    "normalized_title": "newcastle united leaving st james park for new 66000-capacity stadium is the best outcome - even if you dont want it",
-    "source": "FourFourTwo",
-    "published": "2026-12-16T13:04:49+00:00",
-    "sent_at": "2026-12-16T13:10:59.978028+00:00"
-  },
   "https://bulinews.com/fantasy-bundesliga-tips-10-players-consider-for-matchday-14-1": {
     "title": "Fantasy Bundesliga tips: 10 players to consider for Matchday 14",
     "normalized_title": "fantasy bundesliga tips 10 players to consider for matchday 14",
@@ -14177,18 +14170,46 @@
         "last_reason": "Routine transfer speculation regarding Joshua Zirkzee without official confirmation."
       },
       "url:https://www.fourfourtwo.com/person/player/they-said-if-you-want-to-play-we-will-organise-a-passport-i-still-have-a-slovakian-one-former-chelsea-and-manchester-united-star-nemanja-matic-reveals-how-uefa-stopped-him-switching-countries": {
-        "count": 1,
+        "count": 2,
         "title": "“They said 'If you want to play, we will organise a passport'. I still have a Slovakian one!” Former Chelsea and Manchester United star Nemanja Matic reveals how UEFA stopped him switching countries",
         "link": "https://www.fourfourtwo.com/person/player/they-said-if-you-want-to-play-we-will-organise-a-passport-i-still-have-a-slovakian-one-former-chelsea-and-manchester-united-star-nemanja-matic-reveals-how-uefa-stopped-him-switching-countries",
         "last_score": 48,
-        "last_reason": "A historical interview anecdote about past events rather than a current major news development."
+        "last_reason": "Retrospective interview anecdote about a past international career technicality rather than breaking news."
       },
       "title:they said if you want to play we will organise a passport i still have a slovakian one former chelsea and manchester united star nemanja matic reveals how uefa stopped him switching countries": {
-        "count": 1,
+        "count": 2,
         "title": "“They said 'If you want to play, we will organise a passport'. I still have a Slovakian one!” Former Chelsea and Manchester United star Nemanja Matic reveals how UEFA stopped him switching countries",
         "link": "https://www.fourfourtwo.com/person/player/they-said-if-you-want-to-play-we-will-organise-a-passport-i-still-have-a-slovakian-one-former-chelsea-and-manchester-united-star-nemanja-matic-reveals-how-uefa-stopped-him-switching-countries",
         "last_score": 48,
-        "last_reason": "A historical interview anecdote about past events rather than a current major news development."
+        "last_reason": "Retrospective interview anecdote about a past international career technicality rather than breaking news."
+      },
+      "url:https://www.bbc.co.uk/sport/football/articles/cmg44q77zw4yo": {
+        "count": 1,
+        "title": "Maresca happy with Donnarumma despite mistakes",
+        "link": "https://www.bbc.co.uk/sport/football/articles/cmg44q77zw4yo",
+        "last_score": 50,
+        "last_reason": "Routine press-conference quotes supporting a player after mistakes, lacking major news value."
+      },
+      "title:maresca happy with donnarumma despite mistakes": {
+        "count": 1,
+        "title": "Maresca happy with Donnarumma despite mistakes",
+        "link": "https://www.bbc.co.uk/sport/football/articles/cmg44q77zw4yo",
+        "last_score": 50,
+        "last_reason": "Routine press-conference quotes supporting a player after mistakes, lacking major news value."
+      },
+      "url:https://www.football365.com/news/aston-villa-star-johan-manzambi-didnt-know-psg-barcelona": {
+        "count": 1,
+        "title": "Aston Villa star drops ‘didn’t know’ claim as PSG and Barcelona look to steal in",
+        "link": "https://www.football365.com/news/aston-villa-star-johan-manzambi-didnt-know-psg-barcelona",
+        "last_score": 43,
+        "last_reason": "Speculative transfer interest and a player's reaction to stats, lacking concrete transfer news."
+      },
+      "title:aston villa star drops didnt know claim as psg and barcelona look to steal in": {
+        "count": 1,
+        "title": "Aston Villa star drops ‘didn’t know’ claim as PSG and Barcelona look to steal in",
+        "link": "https://www.football365.com/news/aston-villa-star-johan-manzambi-didnt-know-psg-barcelona",
+        "last_score": 43,
+        "last_reason": "Speculative transfer interest and a player's reaction to stats, lacking concrete transfer news."
       }
     },
     "blacklist": {
@@ -20287,6 +20308,18 @@
         "link": "https://thehardtackle.com/transfer-news/2026/12/23/como-front-runners-to-sign-joshua-zirkzee-everton-move-ruled-out",
         "rejections": 2,
         "reason": "Routine transfer speculation regarding Joshua Zirkzee without official confirmation."
+      },
+      "url:https://www.fourfourtwo.com/person/player/they-said-if-you-want-to-play-we-will-organise-a-passport-i-still-have-a-slovakian-one-former-chelsea-and-manchester-united-star-nemanja-matic-reveals-how-uefa-stopped-him-switching-countries": {
+        "title": "“They said 'If you want to play, we will organise a passport'. I still have a Slovakian one!” Former Chelsea and Manchester United star Nemanja Matic reveals how UEFA stopped him switching countries",
+        "link": "https://www.fourfourtwo.com/person/player/they-said-if-you-want-to-play-we-will-organise-a-passport-i-still-have-a-slovakian-one-former-chelsea-and-manchester-united-star-nemanja-matic-reveals-how-uefa-stopped-him-switching-countries",
+        "rejections": 2,
+        "reason": "Retrospective interview anecdote about a past international career technicality rather than breaking news."
+      },
+      "title:they said if you want to play we will organise a passport i still have a slovakian one former chelsea and manchester united star nemanja matic reveals how uefa stopped him switching countries": {
+        "title": "“They said 'If you want to play, we will organise a passport'. I still have a Slovakian one!” Former Chelsea and Manchester United star Nemanja Matic reveals how UEFA stopped him switching countries",
+        "link": "https://www.fourfourtwo.com/person/player/they-said-if-you-want-to-play-we-will-organise-a-passport-i-still-have-a-slovakian-one-former-chelsea-and-manchester-united-star-nemanja-matic-reveals-how-uefa-stopped-him-switching-countries",
+        "rejections": 2,
+        "reason": "Retrospective interview anecdote about a past international career technicality rather than breaking news."
       }
     }
   },
