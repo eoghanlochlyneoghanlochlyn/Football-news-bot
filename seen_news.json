@@ -14030,18 +14030,18 @@
         "last_reason": "Not related to football; covers tips for a darts tournament."
       },
       "url:https://www.caughtoffside.com/2026/12/23/five-clubs-monitoring-man-united-defender-january-shake-up": {
-        "count": 1,
+        "count": 2,
         "title": "Five clubs monitoring Man United defender as Pochettino considers January shake-up",
         "link": "https://www.caughtoffside.com/2026/12/23/five-clubs-monitoring-man-united-defender-january-shake-up",
         "last_score": 63,
-        "last_reason": "Routine transfer speculation and preliminary interest regarding a potential January move without a confirmed deal or bid."
+        "last_reason": "Routine transfer speculation and preliminary discussions regarding potential January window moves."
       },
       "title:five clubs monitoring man united defender as pochettino considers january shake-up": {
-        "count": 1,
+        "count": 2,
         "title": "Five clubs monitoring Man United defender as Pochettino considers January shake-up",
         "link": "https://www.caughtoffside.com/2026/12/23/five-clubs-monitoring-man-united-defender-january-shake-up",
         "last_score": 63,
-        "last_reason": "Routine transfer speculation and preliminary interest regarding a potential January move without a confirmed deal or bid."
+        "last_reason": "Routine transfer speculation and preliminary discussions regarding potential January window moves."
       },
       "url:https://www.football365.com/news/liverpool-choose-four-top-priority-signings-59m-january-arrival-advance-one-condition": {
         "count": 2,
@@ -14154,6 +14154,20 @@
         "link": "https://www.footballfancast.com/crystal-palace-exploring-january-transfer-move-to-sign-michael-keane",
         "last_score": 40,
         "last_reason": "Vague transfer interest report regarding Crystal Palace exploring a move for Michael Keane."
+      },
+      "url:https://www.caughtoffside.com/2026/12/23/25-year-old-man-united-ace-rules-out-move-premier-league-rivals": {
+        "count": 1,
+        "title": "25-year-old Man United ace rules out move to Premier League rivals ahead of January",
+        "link": "https://www.caughtoffside.com/2026/12/23/25-year-old-man-united-ace-rules-out-move-premier-league-rivals",
+        "last_score": 68,
+        "last_reason": "Routine transfer speculation regarding player preferences and potential January exits."
+      },
+      "title:25-year-old man united ace rules out move to premier league rivals ahead of january": {
+        "count": 1,
+        "title": "25-year-old Man United ace rules out move to Premier League rivals ahead of January",
+        "link": "https://www.caughtoffside.com/2026/12/23/25-year-old-man-united-ace-rules-out-move-premier-league-rivals",
+        "last_score": 68,
+        "last_reason": "Routine transfer speculation regarding player preferences and potential January exits."
       }
     },
     "blacklist": {
@@ -20096,6 +20110,18 @@
         "link": "https://www.footballfancast.com/crystal-palace-exploring-january-transfer-move-to-sign-michael-keane",
         "rejections": 2,
         "reason": "Vague transfer interest report regarding Crystal Palace exploring a move for Michael Keane."
+      },
+      "url:https://www.caughtoffside.com/2026/12/23/five-clubs-monitoring-man-united-defender-january-shake-up": {
+        "title": "Five clubs monitoring Man United defender as Pochettino considers January shake-up",
+        "link": "https://www.caughtoffside.com/2026/12/23/five-clubs-monitoring-man-united-defender-january-shake-up",
+        "rejections": 2,
+        "reason": "Routine transfer speculation and preliminary discussions regarding potential January window moves."
+      },
+      "title:five clubs monitoring man united defender as pochettino considers january shake-up": {
+        "title": "Five clubs monitoring Man United defender as Pochettino considers January shake-up",
+        "link": "https://www.caughtoffside.com/2026/12/23/five-clubs-monitoring-man-united-defender-january-shake-up",
+        "rejections": 2,
+        "reason": "Routine transfer speculation and preliminary discussions regarding potential January window moves."
       }
     }
   },
@@ -21008,5 +21034,12 @@
     "source": "Football Italia",
     "published": "2026-12-23T11:04:25+00:00",
     "sent_at": "2026-12-23T11:16:10.412860+00:00"
+  },
+  "https://frenchfootballweekly.com/2026/12/23/bayern-joshua-kimmichs-stalker-escapes-from-psychiatric-hospital-and-shows-up-at-his-home": {
+    "title": "Bayern: Joshua Kimmich’s stalker escapes from psychiatric hospital and shows up at his home",
+    "normalized_title": "bayern joshua kimmichs stalker escapes from psychiatric hospital and shows up at his home",
+    "source": "French Football Weekly",
+    "published": "2026-12-23T11:20:21+00:00",
+    "sent_at": "2026-12-23T11:21:20.428223+00:00"
   }
 }
