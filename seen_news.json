@@ -13946,18 +13946,32 @@
         "last_reason": "Direct contact by a manager exploring a potential transfer is speculative and lacks any confirmed agreement or bid."
       },
       "url:https://as.com/tikitakas/videos/pide-una-foto-a-gavi-y-le-dice-hala-madrid-tienen-que-ver-su-reaccion-f202612-v": {
-        "count": 1,
+        "count": 2,
         "title": "Pide una foto a Gavi y le dice “Hala Madrid”: tienen que ver su reacción",
         "link": "https://as.com/tikitakas/videos/pide-una-foto-a-gavi-y-le-dice-hala-madrid-tienen-que-ver-su-reaccion-f202612-v",
         "last_score": 20,
-        "last_reason": "An anecdote about a fan teasing a player during vacation is trivial social media content and not significant football news."
+        "last_reason": "Trivial social media interaction involving a fan and a player, lacking any football news value."
       },
       "title:pide una foto a gavi y le dice hala madrid tienen que ver su reacción": {
-        "count": 1,
+        "count": 2,
         "title": "Pide una foto a Gavi y le dice “Hala Madrid”: tienen que ver su reacción",
         "link": "https://as.com/tikitakas/videos/pide-una-foto-a-gavi-y-le-dice-hala-madrid-tienen-que-ver-su-reaccion-f202612-v",
         "last_score": 20,
-        "last_reason": "An anecdote about a fan teasing a player during vacation is trivial social media content and not significant football news."
+        "last_reason": "Trivial social media interaction involving a fan and a player, lacking any football news value."
+      },
+      "url:https://thehardtackle.com/transfer-news/2026/12/23/mateo-kovacic-keen-on-sealing-serie-a-return-amid-ac-milan-return": {
+        "count": 1,
+        "title": "Mateo Kovacic keen on sealing Serie A return amid AC Milan return",
+        "link": "https://thehardtackle.com/transfer-news/2026/12/23/mateo-kovacic-keen-on-sealing-serie-a-return-amid-ac-milan-return",
+        "last_score": 68,
+        "last_reason": "Vague speculation about a player wanting a future return and potential separation."
+      },
+      "title:mateo kovacic keen on sealing serie a return amid ac milan return": {
+        "count": 1,
+        "title": "Mateo Kovacic keen on sealing Serie A return amid AC Milan return",
+        "link": "https://thehardtackle.com/transfer-news/2026/12/23/mateo-kovacic-keen-on-sealing-serie-a-return-amid-ac-milan-return",
+        "last_score": 68,
+        "last_reason": "Vague speculation about a player wanting a future return and potential separation."
       }
     },
     "blacklist": {
@@ -19420,6 +19434,18 @@
         "link": "https://www.caughtoffside.com/2026/12/23/de-zerbi-makes-direct-contact-striker-over-tottenham-transfer",
         "rejections": 2,
         "reason": "Direct contact by a manager exploring a potential transfer is speculative and lacks any confirmed agreement or bid."
+      },
+      "url:https://as.com/tikitakas/videos/pide-una-foto-a-gavi-y-le-dice-hala-madrid-tienen-que-ver-su-reaccion-f202612-v": {
+        "title": "Pide una foto a Gavi y le dice “Hala Madrid”: tienen que ver su reacción",
+        "link": "https://as.com/tikitakas/videos/pide-una-foto-a-gavi-y-le-dice-hala-madrid-tienen-que-ver-su-reaccion-f202612-v",
+        "rejections": 2,
+        "reason": "Trivial social media interaction involving a fan and a player, lacking any football news value."
+      },
+      "title:pide una foto a gavi y le dice hala madrid tienen que ver su reacción": {
+        "title": "Pide una foto a Gavi y le dice “Hala Madrid”: tienen que ver su reacción",
+        "link": "https://as.com/tikitakas/videos/pide-una-foto-a-gavi-y-le-dice-hala-madrid-tienen-que-ver-su-reaccion-f202612-v",
+        "rejections": 2,
+        "reason": "Trivial social media interaction involving a fan and a player, lacking any football news value."
       }
     }
   },
