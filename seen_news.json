@@ -1,11 +1,4 @@
 {
-  "https://www.football365.com/news/man-city-ffp-pl-rivals-fume-nonsense-decision-championship-stockpiling": {
-    "title": "Man City FFP: PL rivals fume at ‘nonsense’ decision to sanction Championship ‘stockpiling’",
-    "normalized_title": "man city ffp pl rivals fume at nonsense decision to sanction championship stockpiling",
-    "source": "Football365",
-    "published": "2026-12-16T15:26:58+00:00",
-    "sent_at": "2026-12-16T15:32:08.712416+00:00"
-  },
   "https://football-italia.net/why-juventus-napoli-are-struggling-serie-a": {
     "title": "Why Juventus and Napoli Are Struggling to Keep Pace with Serie A’s Leading Clubs",
     "normalized_title": "why juventus and napoli are struggling to keep pace with serie as leading clubs",
@@ -14282,18 +14275,18 @@
         "last_reason": "The summary lacks specific factual details about a concrete board decision, offering only tabloid reporting on an alleged internal rift."
       },
       "url:https://www.101greatgoals.com/football/la-liga/psg-boss-luis-enrique-rules-out-barcelona-return-laughs-off-real-madrid-link-one-spanish-club-hed-like-to-coach": {
-        "count": 1,
+        "count": 2,
         "title": "PSG boss Luis Enrique rules out Barcelona return, laughs off Real Madrid link and reveals the one Spanish club he’d like to coach",
         "link": "https://www.101greatgoals.com/football/la-liga/psg-boss-luis-enrique-rules-out-barcelona-return-laughs-off-real-madrid-link-one-spanish-club-hed-like-to-coach",
-        "last_score": 38,
-        "last_reason": "The article is based on routine press conference quotes and hypothetical managerial speculation rather than concrete club decisions or official news."
+        "last_score": 53,
+        "last_reason": "Manager quotes discussing hypothetical future destinations and routine press conference remarks lack significant news value."
       },
       "title:psg boss luis enrique rules out barcelona return laughs off real madrid link and reveals the one spanish club hed like to coach": {
-        "count": 1,
+        "count": 2,
         "title": "PSG boss Luis Enrique rules out Barcelona return, laughs off Real Madrid link and reveals the one Spanish club he’d like to coach",
         "link": "https://www.101greatgoals.com/football/la-liga/psg-boss-luis-enrique-rules-out-barcelona-return-laughs-off-real-madrid-link-one-spanish-club-hed-like-to-coach",
-        "last_score": 38,
-        "last_reason": "The article is based on routine press conference quotes and hypothetical managerial speculation rather than concrete club decisions or official news."
+        "last_score": 53,
+        "last_reason": "Manager quotes discussing hypothetical future destinations and routine press conference remarks lack significant news value."
       }
     },
     "blacklist": {
@@ -20680,6 +20673,18 @@
         "link": "https://www.football365.com/news/roberto-fernandez-man-utd-espanyol-sale",
         "rejections": 2,
         "reason": "The report discusses a rejection of negotiations by a club, which constitutes routine transfer speculation and does not reflect a completed or decisive transfer."
+      },
+      "url:https://www.101greatgoals.com/football/la-liga/psg-boss-luis-enrique-rules-out-barcelona-return-laughs-off-real-madrid-link-one-spanish-club-hed-like-to-coach": {
+        "title": "PSG boss Luis Enrique rules out Barcelona return, laughs off Real Madrid link and reveals the one Spanish club he’d like to coach",
+        "link": "https://www.101greatgoals.com/football/la-liga/psg-boss-luis-enrique-rules-out-barcelona-return-laughs-off-real-madrid-link-one-spanish-club-hed-like-to-coach",
+        "rejections": 2,
+        "reason": "Manager quotes discussing hypothetical future destinations and routine press conference remarks lack significant news value."
+      },
+      "title:psg boss luis enrique rules out barcelona return laughs off real madrid link and reveals the one spanish club hed like to coach": {
+        "title": "PSG boss Luis Enrique rules out Barcelona return, laughs off Real Madrid link and reveals the one Spanish club he’d like to coach",
+        "link": "https://www.101greatgoals.com/football/la-liga/psg-boss-luis-enrique-rules-out-barcelona-return-laughs-off-real-madrid-link-one-spanish-club-hed-like-to-coach",
+        "rejections": 2,
+        "reason": "Manager quotes discussing hypothetical future destinations and routine press conference remarks lack significant news value."
       }
     }
   },
