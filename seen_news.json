@@ -1,18 +1,4 @@
 {
-  "https://frenchfootballweekly.com/2026/12/16/chelsea-emmanuel-emeghas-determined-message-after-his-injury": {
-    "title": "Chelsea: Emmanuel Emegha’s determined message after his injury",
-    "normalized_title": "chelsea emmanuel emeghas determined message after his injury",
-    "source": "French Football Weekly",
-    "published": "2026-12-16T07:20:21+00:00",
-    "sent_at": "2026-12-16T07:21:19.161457+00:00"
-  },
-  "https://www.football365.com/news/feature-six-man-utd-january-signings-weaken-relegation-rivals": {
-    "title": "Six Manchester United January signings to weaken relegation rivals includes Crystal Palace double deal",
-    "normalized_title": "six manchester united january signings to weaken relegation rivals includes crystal palace double deal",
-    "source": "Football365",
-    "published": "2026-12-16T07:22:53+00:00",
-    "sent_at": "2026-12-16T07:25:42.052596+00:00"
-  },
   "https://www.football365.com/news/independent-football-regulator-ignore-environmental-sustainability": {
     "title": "Why Independent Football Regulator should not ignore environmental sustainability",
     "normalized_title": "why independent football regulator should not ignore environmental sustainability",
@@ -13911,18 +13897,32 @@
         "last_reason": "Vague transfer speculation and general discussion regarding Tottenham holding talks for an unspecified star."
       },
       "url:https://frenchfootballweekly.com/2026/12/23/manchester-united-mauricio-pochettino-targeted-four-undesirables": {
-        "count": 1,
+        "count": 2,
         "title": "Manchester United: Mauricio Pochettino targeted four undesirables",
         "link": "https://frenchfootballweekly.com/2026/12/23/manchester-united-mauricio-pochettino-targeted-four-undesirables",
-        "last_score": 43,
-        "last_reason": "General speculation about unwanted players at Manchester United without definitive club action or official announcements."
+        "last_score": 38,
+        "last_reason": "Vague speculation regarding targeted players without concrete negotiations or official updates."
       },
       "title:manchester united mauricio pochettino targeted four undesirables": {
-        "count": 1,
+        "count": 2,
         "title": "Manchester United: Mauricio Pochettino targeted four undesirables",
         "link": "https://frenchfootballweekly.com/2026/12/23/manchester-united-mauricio-pochettino-targeted-four-undesirables",
-        "last_score": 43,
-        "last_reason": "General speculation about unwanted players at Manchester United without definitive club action or official announcements."
+        "last_score": 38,
+        "last_reason": "Vague speculation regarding targeted players without concrete negotiations or official updates."
+      },
+      "url:https://www.football365.com/news/manchester-united-must-break-january-transfer-record-set-by-guimaraes": {
+        "count": 1,
+        "title": "Manchester United must break January transfer record set by Guimaraes to achieve the ‘impossible’",
+        "link": "https://www.football365.com/news/manchester-united-must-break-january-transfer-record-set-by-guimaraes",
+        "last_score": 28,
+        "last_reason": "Opinion-based commentary about potential record transfer spending rather than concrete news."
+      },
+      "title:manchester united must break january transfer record set by guimaraes to achieve the impossible": {
+        "count": 1,
+        "title": "Manchester United must break January transfer record set by Guimaraes to achieve the ‘impossible’",
+        "link": "https://www.football365.com/news/manchester-united-must-break-january-transfer-record-set-by-guimaraes",
+        "last_score": 28,
+        "last_reason": "Opinion-based commentary about potential record transfer spending rather than concrete news."
       }
     },
     "blacklist": {
@@ -19325,6 +19325,18 @@
         "link": "https://www.footballfancast.com/more-exciting-than-williams-barnett-spurs-held-talks-to-sign-yildiz",
         "rejections": 2,
         "reason": "Vague transfer speculation and general discussion regarding Tottenham holding talks for an unspecified star."
+      },
+      "url:https://frenchfootballweekly.com/2026/12/23/manchester-united-mauricio-pochettino-targeted-four-undesirables": {
+        "title": "Manchester United: Mauricio Pochettino targeted four undesirables",
+        "link": "https://frenchfootballweekly.com/2026/12/23/manchester-united-mauricio-pochettino-targeted-four-undesirables",
+        "rejections": 2,
+        "reason": "Vague speculation regarding targeted players without concrete negotiations or official updates."
+      },
+      "title:manchester united mauricio pochettino targeted four undesirables": {
+        "title": "Manchester United: Mauricio Pochettino targeted four undesirables",
+        "link": "https://frenchfootballweekly.com/2026/12/23/manchester-united-mauricio-pochettino-targeted-four-undesirables",
+        "rejections": 2,
+        "reason": "Vague speculation regarding targeted players without concrete negotiations or official updates."
       }
     }
   },
@@ -20181,5 +20193,12 @@
     "source": "CaughtOffside",
     "published": "2026-12-23T07:13:24+00:00",
     "sent_at": "2026-12-23T07:16:31.851031+00:00"
+  },
+  "https://www.caughtoffside.com/2026/12/23/arteta-faces-big-decision-arsenal-plan-strategy-alex-scott": {
+    "title": "Arteta faces big decision as Arsenal plan strategy behind the scenes to sign Alex Scott",
+    "normalized_title": "arteta faces big decision as arsenal plan strategy behind the scenes to sign alex scott",
+    "source": "CaughtOffside",
+    "published": "2026-12-23T07:23:44+00:00",
+    "sent_at": "2026-12-23T07:26:26.660699+00:00"
   }
 }
