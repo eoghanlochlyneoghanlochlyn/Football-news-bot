@@ -14268,46 +14268,60 @@
         "last_reason": "Vague player comments about transfer links to PSG and other clubs, lacking concrete negotiation details."
       },
       "url:https://www.caughtoffside.com/2026/12/23/liverpool-emerge-as-favourites-to-sign-la-liga-star-in-potential-e30m-january-deal": {
-        "count": 1,
+        "count": 2,
         "title": "Liverpool emerge as favourites to sign La Liga star in potential €30m January deal",
         "link": "https://www.caughtoffside.com/2026/12/23/liverpool-emerge-as-favourites-to-sign-la-liga-star-in-potential-e30m-january-deal",
         "last_score": 68,
-        "last_reason": "Routine transfer speculation and reports regarding potential interest in Barcelona defender Alejandro Balde without a confirmed bid or agreement."
+        "last_reason": "Routine transfer speculation linking Alejandro Balde to Liverpool without a confirmed bid or agreement."
       },
       "title:liverpool emerge as favourites to sign la liga star in potential €30m january deal": {
-        "count": 1,
+        "count": 2,
         "title": "Liverpool emerge as favourites to sign La Liga star in potential €30m January deal",
         "link": "https://www.caughtoffside.com/2026/12/23/liverpool-emerge-as-favourites-to-sign-la-liga-star-in-potential-e30m-january-deal",
         "last_score": 68,
-        "last_reason": "Routine transfer speculation and reports regarding potential interest in Barcelona defender Alejandro Balde without a confirmed bid or agreement."
+        "last_reason": "Routine transfer speculation linking Alejandro Balde to Liverpool without a confirmed bid or agreement."
       },
       "url:https://bulinews.com/vfb-stuttgart-linked-leeds-united-speedster-daniel-james": {
-        "count": 1,
+        "count": 2,
         "title": "VfB Stuttgart linked with Leeds United speedster Daniel James",
         "link": "https://bulinews.com/vfb-stuttgart-linked-leeds-united-speedster-daniel-james",
-        "last_score": 40,
-        "last_reason": "Vague transfer link of VfB Stuttgart being interested in Leeds United's Daniel James."
+        "last_score": 45,
+        "last_reason": "Vague transfer link between VfB Stuttgart and Daniel James without any concrete negotiations."
       },
       "title:vfb stuttgart linked with leeds united speedster daniel james": {
-        "count": 1,
+        "count": 2,
         "title": "VfB Stuttgart linked with Leeds United speedster Daniel James",
         "link": "https://bulinews.com/vfb-stuttgart-linked-leeds-united-speedster-daniel-james",
-        "last_score": 40,
-        "last_reason": "Vague transfer link of VfB Stuttgart being interested in Leeds United's Daniel James."
+        "last_score": 45,
+        "last_reason": "Vague transfer link between VfB Stuttgart and Daniel James without any concrete negotiations."
       },
       "url:https://football-italia.net/milan-interest-in-tiago-gabriel-singo-ghilardi": {
-        "count": 1,
+        "count": 2,
         "title": "Milan interest in Tiago Gabriel, Singo and Ghilardi to boost defence",
         "link": "https://football-italia.net/milan-interest-in-tiago-gabriel-singo-ghilardi",
         "last_score": 63,
-        "last_reason": "Routine transfer rumors regarding AC Milan evaluating multiple defensive targets."
+        "last_reason": "Speculative list of defensive options being evaluated by Milan for the January window."
       },
       "title:milan interest in tiago gabriel singo and ghilardi to boost defence": {
-        "count": 1,
+        "count": 2,
         "title": "Milan interest in Tiago Gabriel, Singo and Ghilardi to boost defence",
         "link": "https://football-italia.net/milan-interest-in-tiago-gabriel-singo-ghilardi",
         "last_score": 63,
-        "last_reason": "Routine transfer rumors regarding AC Milan evaluating multiple defensive targets."
+        "last_reason": "Speculative list of defensive options being evaluated by Milan for the January window."
+      },
+      "url:https://www.caughtoffside.com/2026/12/23/manchester-united-target-shock-january-move-for-27-year-old-former-rival-player": {
+        "count": 1,
+        "title": "Manchester United target shock January move for 27-year-old former rival player",
+        "link": "https://www.caughtoffside.com/2026/12/23/manchester-united-target-shock-january-move-for-27-year-old-former-rival-player",
+        "last_score": 58,
+        "last_reason": "Routine transfer rumour regarding Manchester United's interest in Darwin Nunez without a formal bid."
+      },
+      "title:manchester united target shock january move for 27-year-old former rival player": {
+        "count": 1,
+        "title": "Manchester United target shock January move for 27-year-old former rival player",
+        "link": "https://www.caughtoffside.com/2026/12/23/manchester-united-target-shock-january-move-for-27-year-old-former-rival-player",
+        "last_score": 58,
+        "last_reason": "Routine transfer rumour regarding Manchester United's interest in Darwin Nunez without a formal bid."
       }
     },
     "blacklist": {
@@ -20718,6 +20732,42 @@
         "link": "https://bulinews.com/leverkusen-talisman-maza-very-happy-linked-psg-amongst-others",
         "rejections": 2,
         "reason": "Vague player comments about transfer links to PSG and other clubs, lacking concrete negotiation details."
+      },
+      "url:https://www.caughtoffside.com/2026/12/23/liverpool-emerge-as-favourites-to-sign-la-liga-star-in-potential-e30m-january-deal": {
+        "title": "Liverpool emerge as favourites to sign La Liga star in potential €30m January deal",
+        "link": "https://www.caughtoffside.com/2026/12/23/liverpool-emerge-as-favourites-to-sign-la-liga-star-in-potential-e30m-january-deal",
+        "rejections": 2,
+        "reason": "Routine transfer speculation linking Alejandro Balde to Liverpool without a confirmed bid or agreement."
+      },
+      "title:liverpool emerge as favourites to sign la liga star in potential €30m january deal": {
+        "title": "Liverpool emerge as favourites to sign La Liga star in potential €30m January deal",
+        "link": "https://www.caughtoffside.com/2026/12/23/liverpool-emerge-as-favourites-to-sign-la-liga-star-in-potential-e30m-january-deal",
+        "rejections": 2,
+        "reason": "Routine transfer speculation linking Alejandro Balde to Liverpool without a confirmed bid or agreement."
+      },
+      "url:https://bulinews.com/vfb-stuttgart-linked-leeds-united-speedster-daniel-james": {
+        "title": "VfB Stuttgart linked with Leeds United speedster Daniel James",
+        "link": "https://bulinews.com/vfb-stuttgart-linked-leeds-united-speedster-daniel-james",
+        "rejections": 2,
+        "reason": "Vague transfer link between VfB Stuttgart and Daniel James without any concrete negotiations."
+      },
+      "title:vfb stuttgart linked with leeds united speedster daniel james": {
+        "title": "VfB Stuttgart linked with Leeds United speedster Daniel James",
+        "link": "https://bulinews.com/vfb-stuttgart-linked-leeds-united-speedster-daniel-james",
+        "rejections": 2,
+        "reason": "Vague transfer link between VfB Stuttgart and Daniel James without any concrete negotiations."
+      },
+      "url:https://football-italia.net/milan-interest-in-tiago-gabriel-singo-ghilardi": {
+        "title": "Milan interest in Tiago Gabriel, Singo and Ghilardi to boost defence",
+        "link": "https://football-italia.net/milan-interest-in-tiago-gabriel-singo-ghilardi",
+        "rejections": 2,
+        "reason": "Speculative list of defensive options being evaluated by Milan for the January window."
+      },
+      "title:milan interest in tiago gabriel singo and ghilardi to boost defence": {
+        "title": "Milan interest in Tiago Gabriel, Singo and Ghilardi to boost defence",
+        "link": "https://football-italia.net/milan-interest-in-tiago-gabriel-singo-ghilardi",
+        "rejections": 2,
+        "reason": "Speculative list of defensive options being evaluated by Milan for the January window."
       }
     }
   },
@@ -21756,5 +21806,12 @@
     "source": "Bulinews",
     "published": "2026-12-23T15:48:00+00:00",
     "sent_at": "2026-12-23T15:56:18.989984+00:00"
+  },
+  "https://www.bbc.co.uk/sport/football/articles/cv5yy3ye4z0wo": {
+    "title": "Sunderland's Brobbey suffers 'significant' injury setback",
+    "normalized_title": "sunderlands brobbey suffers significant injury setback",
+    "source": "BBC Sport",
+    "published": "2026-12-23T15:53:52+00:00",
+    "sent_at": "2026-12-23T16:01:40.497028+00:00"
   }
 }
