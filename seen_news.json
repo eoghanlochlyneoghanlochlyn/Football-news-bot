@@ -1,11 +1,4 @@
 {
-  "https://football-italia.net/report-milan-lining-up-e10m-nagida-bid": {
-    "title": "Report: Milan lining up €10m Nagida bid and have two Premier League alternatives",
-    "normalized_title": "report milan lining up €10m nagida bid and have two premier league alternatives",
-    "source": "Football Italia",
-    "published": "2026-12-16T11:46:54+00:00",
-    "sent_at": "2026-12-16T11:55:54.276142+00:00"
-  },
   "https://www.fourfourtwo.com/team/arsenal-approach-for-portuguese-manager-revealed-with-trouble-stirring-mentioned": {
     "title": "Arsenal approach for Portuguese manager revealed, with 'trouble stirring' mentioned",
     "normalized_title": "arsenal approach for portuguese manager revealed with trouble stirring mentioned",
@@ -14142,18 +14135,18 @@
         "last_reason": "Reflects past retrospective comments and opinions from a former manager regarding Cristiano Ronaldo's national team departure rather than breaking news."
       },
       "url:https://football-italia.net/caused-of-touchline-drama-inter-lazio-supercup": {
-        "count": 1,
+        "count": 2,
         "title": "What caused the touchline drama in 87th minute of Lazio’s Super Cup victory over Inter",
         "link": "https://football-italia.net/caused-of-touchline-drama-inter-lazio-supercup",
         "last_score": 68,
-        "last_reason": "Describes a minor touchline scuffle at the end of a match, which is routine match incident reporting rather than major news."
+        "last_reason": "Focuses on a minor late-match touchline scuffle during a match, lacking sufficient overall news weight for publication."
       },
       "title:what caused the touchline drama in 87th minute of lazios super cup victory over inter": {
-        "count": 1,
+        "count": 2,
         "title": "What caused the touchline drama in 87th minute of Lazio’s Super Cup victory over Inter",
         "link": "https://football-italia.net/caused-of-touchline-drama-inter-lazio-supercup",
         "last_score": 68,
-        "last_reason": "Describes a minor touchline scuffle at the end of a match, which is routine match incident reporting rather than major news."
+        "last_reason": "Focuses on a minor late-match touchline scuffle during a match, lacking sufficient overall news weight for publication."
       }
     },
     "blacklist": {
@@ -20144,6 +20137,18 @@
         "link": "https://as.com/futbol/internacional/queiroz-lo-ocurrido-con-cristiano-es-una-mancha-en-su-carrera-f202612-n",
         "rejections": 2,
         "reason": "Reflects past retrospective comments and opinions from a former manager regarding Cristiano Ronaldo's national team departure rather than breaking news."
+      },
+      "url:https://football-italia.net/caused-of-touchline-drama-inter-lazio-supercup": {
+        "title": "What caused the touchline drama in 87th minute of Lazio’s Super Cup victory over Inter",
+        "link": "https://football-italia.net/caused-of-touchline-drama-inter-lazio-supercup",
+        "rejections": 2,
+        "reason": "Focuses on a minor late-match touchline scuffle during a match, lacking sufficient overall news weight for publication."
+      },
+      "title:what caused the touchline drama in 87th minute of lazios super cup victory over inter": {
+        "title": "What caused the touchline drama in 87th minute of Lazio’s Super Cup victory over Inter",
+        "link": "https://football-italia.net/caused-of-touchline-drama-inter-lazio-supercup",
+        "rejections": 2,
+        "reason": "Focuses on a minor late-match touchline scuffle during a match, lacking sufficient overall news weight for publication."
       }
     }
   },
