@@ -1,39 +1,4 @@
 {
-  "https://www.footballfancast.com/rangers-transformed-ryan-naderi-into-best-player-in-scotland": {
-    "title": "McInnes has transformed Rangers star into the best player in Scotland",
-    "normalized_title": "mcinnes has transformed rangers star into the best player in scotland",
-    "source": "FootballFanCast",
-    "published": "2026-12-16T09:10:12+00:00",
-    "sent_at": "2026-12-16T09:11:06.014156+00:00"
-  },
-  "https://www.footballfancast.com/bad-news-for-barcola-liverpool-brand-new-salah-on-his-way": {
-    "title": "Bad news for Barcola: Liverpool's brand new Salah is officially on his way",
-    "normalized_title": "bad news for barcola liverpools brand new salah is officially on his way",
-    "source": "FootballFanCast",
-    "published": "2026-12-16T09:10:12+00:00",
-    "sent_at": "2026-12-16T09:11:12.857929+00:00"
-  },
-  "https://www.footballfancast.com/man-utd-new-wayne-rooney-lacey-ready-to-replace-mbeumo": {
-    "title": "Man Utd's new Wayne Rooney is ready to replace Mbeumo",
-    "normalized_title": "man utds new wayne rooney is ready to replace mbeumo",
-    "source": "FootballFanCast",
-    "published": "2026-12-16T09:10:12+00:00",
-    "sent_at": "2026-12-16T09:11:26.275117+00:00"
-  },
-  "https://www.footballfancast.com/arsenal-ready-to-launch-big-move-to-sign-baena-tzolis-upgrade": {
-    "title": "Arsenal ready to launch big move to sign £67m Tzolis upgrade",
-    "normalized_title": "arsenal ready to launch big move to sign £67m tzolis upgrade",
-    "source": "FootballFanCast",
-    "published": "2026-12-16T09:10:12+00:00",
-    "sent_at": "2026-12-16T09:11:36.614227+00:00"
-  },
-  "https://bulinews.com/leverkusen-defender-set-for-wolfsburg-move": {
-    "title": "Leverkusen defender set for Wolfsburg move",
-    "normalized_title": "leverkusen defender set for wolfsburg move",
-    "source": "Bulinews",
-    "published": "2026-12-16T09:11:00+00:00",
-    "sent_at": "2026-12-16T09:15:56.183837+00:00"
-  },
   "https://www.football365.com/news/man-utd-romano-january-transfer-budget-update-creative-zirkzee": {
     "title": "Romano gives huge Man Utd January budget update: ‘I’m told by my sources’",
     "normalized_title": "romano gives huge man utd january budget update im told by my sources",
@@ -14093,32 +14058,32 @@
         "last_reason": "Based on distant speculation regarding a potential 2027 move and a pundit's opinion rather than a concrete transfer development."
       },
       "url:https://www.footballfancast.com/the-best-signing-since-muharemovic-could-now-join-leeds": {
-        "count": 1,
+        "count": 2,
         "title": "The 49ers' best signing since Muharemovic could now join Leeds",
         "link": "https://www.footballfancast.com/the-best-signing-since-muharemovic-could-now-join-leeds",
-        "last_score": 20,
-        "last_reason": "Vague speculation and generic commentary about potential January window recruitment."
+        "last_score": 30,
+        "last_reason": "Routine transfer speculation and opinion piece about potential January window signings."
       },
       "title:the 49ers best signing since muharemovic could now join leeds": {
-        "count": 1,
+        "count": 2,
         "title": "The 49ers' best signing since Muharemovic could now join Leeds",
         "link": "https://www.footballfancast.com/the-best-signing-since-muharemovic-could-now-join-leeds",
-        "last_score": 20,
-        "last_reason": "Vague speculation and generic commentary about potential January window recruitment."
+        "last_score": 30,
+        "last_reason": "Routine transfer speculation and opinion piece about potential January window signings."
       },
       "url:https://www.footballfancast.com/thanks-to-naderi-youssef-chermiti-played-his-final-game-for-rangers": {
-        "count": 1,
+        "count": 2,
         "title": "Thanks to Naderi: £12m star may have played his final game for Rangers",
         "link": "https://www.footballfancast.com/thanks-to-naderi-youssef-chermiti-played-his-final-game-for-rangers",
-        "last_score": 35,
-        "last_reason": "Speculative assessment regarding a player's future based on squad form rather than an official or confirmed departure."
+        "last_score": 40,
+        "last_reason": "Speculative transfer commentary based on player form rather than a confirmed deal or decisive negotiation."
       },
       "title:thanks to naderi £12m star may have played his final game for rangers": {
-        "count": 1,
+        "count": 2,
         "title": "Thanks to Naderi: £12m star may have played his final game for Rangers",
         "link": "https://www.footballfancast.com/thanks-to-naderi-youssef-chermiti-played-his-final-game-for-rangers",
-        "last_score": 35,
-        "last_reason": "Speculative assessment regarding a player's future based on squad form rather than an official or confirmed departure."
+        "last_score": 40,
+        "last_reason": "Speculative transfer commentary based on player form rather than a confirmed deal or decisive negotiation."
       }
     },
     "blacklist": {
@@ -19785,6 +19750,30 @@
         "link": "https://www.caughtoffside.com/2026/12/23/thatd-be-crazy-pundit-questions-liverpool-stars-transfer",
         "rejections": 2,
         "reason": "Based on distant speculation regarding a potential 2027 move and a pundit's opinion rather than a concrete transfer development."
+      },
+      "url:https://www.footballfancast.com/the-best-signing-since-muharemovic-could-now-join-leeds": {
+        "title": "The 49ers' best signing since Muharemovic could now join Leeds",
+        "link": "https://www.footballfancast.com/the-best-signing-since-muharemovic-could-now-join-leeds",
+        "rejections": 2,
+        "reason": "Routine transfer speculation and opinion piece about potential January window signings."
+      },
+      "title:the 49ers best signing since muharemovic could now join leeds": {
+        "title": "The 49ers' best signing since Muharemovic could now join Leeds",
+        "link": "https://www.footballfancast.com/the-best-signing-since-muharemovic-could-now-join-leeds",
+        "rejections": 2,
+        "reason": "Routine transfer speculation and opinion piece about potential January window signings."
+      },
+      "url:https://www.footballfancast.com/thanks-to-naderi-youssef-chermiti-played-his-final-game-for-rangers": {
+        "title": "Thanks to Naderi: £12m star may have played his final game for Rangers",
+        "link": "https://www.footballfancast.com/thanks-to-naderi-youssef-chermiti-played-his-final-game-for-rangers",
+        "rejections": 2,
+        "reason": "Speculative transfer commentary based on player form rather than a confirmed deal or decisive negotiation."
+      },
+      "title:thanks to naderi £12m star may have played his final game for rangers": {
+        "title": "Thanks to Naderi: £12m star may have played his final game for Rangers",
+        "link": "https://www.footballfancast.com/thanks-to-naderi-youssef-chermiti-played-his-final-game-for-rangers",
+        "rejections": 2,
+        "reason": "Speculative transfer commentary based on player form rather than a confirmed deal or decisive negotiation."
       }
     }
   },
