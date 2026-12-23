@@ -1,11 +1,4 @@
 {
-  "https://football-italia.net/bologna-confirm-orsolini-remain-in-hospital": {
-    "title": "Bologna confirm Orsolini will remain in hospital for observation after nasty fall",
-    "normalized_title": "bologna confirm orsolini will remain in hospital for observation after nasty fall",
-    "source": "Football Italia",
-    "published": "2026-12-16T18:27:33+00:00",
-    "sent_at": "2026-12-16T18:31:23.761626+00:00"
-  },
   "https://bulinews.com/karl-ends-bayern-training-abruptly-ahead-werder-bremen-clash": {
     "title": "Karl ends Bayern training abruptly ahead of Werder Bremen clash",
     "normalized_title": "karl ends bayern training abruptly ahead of werder bremen clash",
@@ -14686,6 +14679,20 @@
         "link": "https://frenchfootballweekly.com/2026/12/23/juventus-despite-the-victory-against-roma-luciano-spalletti-expects-even-more",
         "last_score": 53,
         "last_reason": "Routine post-match manager comments following Juventus's win over Roma do not meet the major news threshold."
+      },
+      "url:https://www.football365.com/match-preview/hull-vs-liverpool-prediction-mcburnie-absence-throws-up-big-value-scorer-bet": {
+        "count": 1,
+        "title": "Hull vs Liverpool prediction: McBurnie absence throws up big-value scorer bet",
+        "link": "https://www.football365.com/match-preview/hull-vs-liverpool-prediction-mcburnie-absence-throws-up-big-value-scorer-bet",
+        "last_score": 38,
+        "last_reason": "Routine match prediction, preview, and team news guide which does not meet the publication threshold."
+      },
+      "title:hull vs liverpool prediction mcburnie absence throws up big-value scorer bet": {
+        "count": 1,
+        "title": "Hull vs Liverpool prediction: McBurnie absence throws up big-value scorer bet",
+        "link": "https://www.football365.com/match-preview/hull-vs-liverpool-prediction-mcburnie-absence-throws-up-big-value-scorer-bet",
+        "last_score": 38,
+        "last_reason": "Routine match prediction, preview, and team news guide which does not meet the publication threshold."
       }
     },
     "blacklist": {
