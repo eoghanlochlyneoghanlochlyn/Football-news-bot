@@ -14310,18 +14310,60 @@
         "last_reason": "Speculative list of defensive options being evaluated by Milan for the January window."
       },
       "url:https://www.caughtoffside.com/2026/12/23/manchester-united-target-shock-january-move-for-27-year-old-former-rival-player": {
-        "count": 1,
+        "count": 2,
         "title": "Manchester United target shock January move for 27-year-old former rival player",
         "link": "https://www.caughtoffside.com/2026/12/23/manchester-united-target-shock-january-move-for-27-year-old-former-rival-player",
-        "last_score": 58,
-        "last_reason": "Routine transfer rumour regarding Manchester United's interest in Darwin Nunez without a formal bid."
+        "last_score": 48,
+        "last_reason": "Routine speculative transfer link and unconfirmed interest reports."
       },
       "title:manchester united target shock january move for 27-year-old former rival player": {
-        "count": 1,
+        "count": 2,
         "title": "Manchester United target shock January move for 27-year-old former rival player",
         "link": "https://www.caughtoffside.com/2026/12/23/manchester-united-target-shock-january-move-for-27-year-old-former-rival-player",
-        "last_score": 58,
-        "last_reason": "Routine transfer rumour regarding Manchester United's interest in Darwin Nunez without a formal bid."
+        "last_score": 48,
+        "last_reason": "Routine speculative transfer link and unconfirmed interest reports."
+      },
+      "url:https://www.caughtoffside.com/2026/12/23/mikel-arteta-cristhian-mosquera-arsenal-january-transfer-exit": {
+        "count": 1,
+        "title": "‘I have no intention to let him go’: Mikel Arteta makes clear statement on Arsenal star’s future amid exit links",
+        "link": "https://www.caughtoffside.com/2026/12/23/mikel-arteta-cristhian-mosquera-arsenal-january-transfer-exit",
+        "last_score": 48,
+        "last_reason": "Routine manager quote addressing exit speculation and squad rotation rather than a definitive transfer agreement."
+      },
+      "title:i have no intention to let him go mikel arteta makes clear statement on arsenal stars future amid exit links": {
+        "count": 1,
+        "title": "‘I have no intention to let him go’: Mikel Arteta makes clear statement on Arsenal star’s future amid exit links",
+        "link": "https://www.caughtoffside.com/2026/12/23/mikel-arteta-cristhian-mosquera-arsenal-january-transfer-exit",
+        "last_score": 48,
+        "last_reason": "Routine manager quote addressing exit speculation and squad rotation rather than a definitive transfer agreement."
+      },
+      "url:https://www.bbc.co.uk/sport/football/articles/cmvgglgjeln3o": {
+        "count": 1,
+        "title": "Arsenal must 'minimise risk' to Saka - Arteta",
+        "link": "https://www.bbc.co.uk/sport/football/articles/cmvgglgjeln3o",
+        "last_score": 53,
+        "last_reason": "Routine press conference comments about managing a player's return without a new injury or definitive availability date."
+      },
+      "title:arsenal must minimise risk to saka - arteta": {
+        "count": 1,
+        "title": "Arsenal must 'minimise risk' to Saka - Arteta",
+        "link": "https://www.bbc.co.uk/sport/football/articles/cmvgglgjeln3o",
+        "last_score": 53,
+        "last_reason": "Routine press conference comments about managing a player's return without a new injury or definitive availability date."
+      },
+      "url:https://bulinews.com/has-tah-backs-musiala-after-mistreatment-bayern-bosses": {
+        "count": 1,
+        "title": "\"He has us\" – Tah backs Musiala after mistreatment from Bayern bosses",
+        "link": "https://bulinews.com/has-tah-backs-musiala-after-mistreatment-bayern-bosses",
+        "last_score": 48,
+        "last_reason": "Routine player comments reacting to club criticism, lacking official disciplinary or sporting action."
+      },
+      "title:he has us – tah backs musiala after mistreatment from bayern bosses": {
+        "count": 1,
+        "title": "\"He has us\" – Tah backs Musiala after mistreatment from Bayern bosses",
+        "link": "https://bulinews.com/has-tah-backs-musiala-after-mistreatment-bayern-bosses",
+        "last_score": 48,
+        "last_reason": "Routine player comments reacting to club criticism, lacking official disciplinary or sporting action."
       }
     },
     "blacklist": {
@@ -20768,6 +20810,18 @@
         "link": "https://football-italia.net/milan-interest-in-tiago-gabriel-singo-ghilardi",
         "rejections": 2,
         "reason": "Speculative list of defensive options being evaluated by Milan for the January window."
+      },
+      "url:https://www.caughtoffside.com/2026/12/23/manchester-united-target-shock-january-move-for-27-year-old-former-rival-player": {
+        "title": "Manchester United target shock January move for 27-year-old former rival player",
+        "link": "https://www.caughtoffside.com/2026/12/23/manchester-united-target-shock-january-move-for-27-year-old-former-rival-player",
+        "rejections": 2,
+        "reason": "Routine speculative transfer link and unconfirmed interest reports."
+      },
+      "title:manchester united target shock january move for 27-year-old former rival player": {
+        "title": "Manchester United target shock January move for 27-year-old former rival player",
+        "link": "https://www.caughtoffside.com/2026/12/23/manchester-united-target-shock-january-move-for-27-year-old-former-rival-player",
+        "rejections": 2,
+        "reason": "Routine speculative transfer link and unconfirmed interest reports."
       }
     }
   },
