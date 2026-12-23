@@ -1,11 +1,4 @@
 {
-  "https://frenchfootballweekly.com/2026/12/16/rb-leipzig-sets-crazy-price-for-antonio-nusa": {
-    "title": "RB Leipzig sets crazy price for Antonio Nusa",
-    "normalized_title": "rb leipzig sets crazy price for antonio nusa",
-    "source": "French Football Weekly",
-    "published": "2026-12-16T18:20:23+00:00",
-    "sent_at": "2026-12-16T18:21:07.881541+00:00"
-  },
   "https://football-italia.net/bologna-confirm-orsolini-remain-in-hospital": {
     "title": "Bologna confirm Orsolini will remain in hospital for observation after nasty fall",
     "normalized_title": "bologna confirm orsolini will remain in hospital for observation after nasty fall",
@@ -14679,6 +14672,20 @@
         "link": "https://www.caughtoffside.com/2026/12/23/24-goals-in-23-games-prolific-striker-now-open-to-manchester-united-switch",
         "last_score": 68,
         "last_reason": "Routine transfer speculation and reported interest regarding Ivan Toney and Manchester United without a completed deal."
+      },
+      "url:https://frenchfootballweekly.com/2026/12/23/juventus-despite-the-victory-against-roma-luciano-spalletti-expects-even-more": {
+        "count": 1,
+        "title": "Juventus: despite the victory against Roma, Luciano Spalletti expects even more",
+        "link": "https://frenchfootballweekly.com/2026/12/23/juventus-despite-the-victory-against-roma-luciano-spalletti-expects-even-more",
+        "last_score": 48,
+        "last_reason": "Routine post-match comments from a manager after a victory do not meet the threshold for important news."
+      },
+      "title:juventus despite the victory against roma luciano spalletti expects even more": {
+        "count": 1,
+        "title": "Juventus: despite the victory against Roma, Luciano Spalletti expects even more",
+        "link": "https://frenchfootballweekly.com/2026/12/23/juventus-despite-the-victory-against-roma-luciano-spalletti-expects-even-more",
+        "last_score": 48,
+        "last_reason": "Routine post-match comments from a manager after a victory do not meet the threshold for important news."
       }
     },
     "blacklist": {
