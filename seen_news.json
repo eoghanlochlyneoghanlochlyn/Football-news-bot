@@ -14828,18 +14828,32 @@
         "last_reason": "Routine transfer speculation regarding Chelsea's interest in Nico Paz and a potential January deal."
       },
       "url:https://www.football365.com/news/sir-alex-ferguson-intervenes-to-pick-new-man-utd-sporting-director-against-pochettino-wishes": {
-        "count": 1,
+        "count": 2,
         "title": "Sir Alex Ferguson intervenes to pick new Man Utd sporting director against Pochettino wishes",
         "link": "https://www.football365.com/news/sir-alex-ferguson-intervenes-to-pick-new-man-utd-sporting-director-against-pochettino-wishes",
-        "last_score": 63,
-        "last_reason": "Summary is too brief and lacks concrete details regarding Sir Alex Ferguson's reported intervention or official club confirmations."
+        "last_score": 58,
+        "last_reason": "The summary provides vague speculative reporting about Sir Alex Ferguson's intervention without official confirmation or sufficient material detail."
       },
       "title:sir alex ferguson intervenes to pick new man utd sporting director against pochettino wishes": {
-        "count": 1,
+        "count": 2,
         "title": "Sir Alex Ferguson intervenes to pick new Man Utd sporting director against Pochettino wishes",
         "link": "https://www.football365.com/news/sir-alex-ferguson-intervenes-to-pick-new-man-utd-sporting-director-against-pochettino-wishes",
-        "last_score": 63,
-        "last_reason": "Summary is too brief and lacks concrete details regarding Sir Alex Ferguson's reported intervention or official club confirmations."
+        "last_score": 58,
+        "last_reason": "The summary provides vague speculative reporting about Sir Alex Ferguson's intervention without official confirmation or sufficient material detail."
+      },
+      "url:https://frenchfootballweekly.com/2026/12/23/mauricio-pochettino-imposed-8-new-iron-rules-on-manchester-united": {
+        "count": 1,
+        "title": "Mauricio Pochettino imposed 8 new iron rules on Manchester United",
+        "link": "https://frenchfootballweekly.com/2026/12/23/mauricio-pochettino-imposed-8-new-iron-rules-on-manchester-united",
+        "last_score": 53,
+        "last_reason": "Routine coaching rules and speculative management reporting do not meet the threshold for high-value club news."
+      },
+      "title:mauricio pochettino imposed 8 new iron rules on manchester united": {
+        "count": 1,
+        "title": "Mauricio Pochettino imposed 8 new iron rules on Manchester United",
+        "link": "https://frenchfootballweekly.com/2026/12/23/mauricio-pochettino-imposed-8-new-iron-rules-on-manchester-united",
+        "last_score": 53,
+        "last_reason": "Routine coaching rules and speculative management reporting do not meet the threshold for high-value club news."
       }
     },
     "blacklist": {
@@ -21958,6 +21972,18 @@
         "link": "https://www.footballfancast.com/messis-a-big-fan-chelsea-plotting-january-transfer-move-nico-paz",
         "rejections": 2,
         "reason": "Routine transfer speculation regarding Chelsea's interest in Nico Paz and a potential January deal."
+      },
+      "url:https://www.football365.com/news/sir-alex-ferguson-intervenes-to-pick-new-man-utd-sporting-director-against-pochettino-wishes": {
+        "title": "Sir Alex Ferguson intervenes to pick new Man Utd sporting director against Pochettino wishes",
+        "link": "https://www.football365.com/news/sir-alex-ferguson-intervenes-to-pick-new-man-utd-sporting-director-against-pochettino-wishes",
+        "rejections": 2,
+        "reason": "The summary provides vague speculative reporting about Sir Alex Ferguson's intervention without official confirmation or sufficient material detail."
+      },
+      "title:sir alex ferguson intervenes to pick new man utd sporting director against pochettino wishes": {
+        "title": "Sir Alex Ferguson intervenes to pick new Man Utd sporting director against Pochettino wishes",
+        "link": "https://www.football365.com/news/sir-alex-ferguson-intervenes-to-pick-new-man-utd-sporting-director-against-pochettino-wishes",
+        "rejections": 2,
+        "reason": "The summary provides vague speculative reporting about Sir Alex Ferguson's intervention without official confirmation or sufficient material detail."
       }
     }
   },
