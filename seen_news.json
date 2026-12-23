@@ -1,11 +1,4 @@
 {
-  "https://frenchfootballweekly.com/2026/12/16/serie-a-juventus-beaten-at-home-by-monza": {
-    "title": "Serie A: Juventus beaten at home by Monza",
-    "normalized_title": "serie a juventus beaten at home by monza",
-    "source": "French Football Weekly",
-    "published": "2026-12-16T19:20:22+00:00",
-    "sent_at": "2026-12-16T19:21:15.055747+00:00"
-  },
   "https://football-italia.net/sarri-atalanta-battle-to-avoid-play-offs": {
     "title": "Sarri: ‘Atalanta battle to avoid play-offs, club has faith in me’",
     "normalized_title": "sarri atalanta battle to avoid play-offs club has faith in me",
@@ -14730,18 +14723,18 @@
         "last_reason": "Speculative report about a club lining up a move and entering a race for a player, lacking concrete negotiations or a completed deal."
       },
       "url:https://football-italia.net/report-maxi-araujo-back-on-milan-radar-40m": {
-        "count": 1,
+        "count": 2,
         "title": "Report Maxi Araujo back on Milan radar for under €40m",
         "link": "https://football-italia.net/report-maxi-araujo-back-on-milan-radar-40m",
-        "last_score": 53,
-        "last_reason": "Routine transfer speculation regarding potential interest and lowered valuations for an upcoming window, lacking a confirmed agreement or official bid."
+        "last_score": 68,
+        "last_reason": "The report discusses routine transfer speculation and preliminary interest without a confirmed bid or agreement."
       },
       "title:report maxi araujo back on milan radar for under €40m": {
-        "count": 1,
+        "count": 2,
         "title": "Report Maxi Araujo back on Milan radar for under €40m",
         "link": "https://football-italia.net/report-maxi-araujo-back-on-milan-radar-40m",
-        "last_score": 53,
-        "last_reason": "Routine transfer speculation regarding potential interest and lowered valuations for an upcoming window, lacking a confirmed agreement or official bid."
+        "last_score": 68,
+        "last_reason": "The report discusses routine transfer speculation and preliminary interest without a confirmed bid or agreement."
       },
       "url:https://www.caughtoffside.com/2026/12/23/man-utd-make-contact-to-sign-28-year-old-champions-league-winner-to-fix-key-weakness": {
         "count": 1,
@@ -14758,18 +14751,32 @@
         "last_reason": "Early-stage transfer enquiry and speculative interest that is met with reluctance and no intention from the selling club to sell."
       },
       "url:https://football-italia.net/mastantuono-worry-fiorentina-real-madrid": {
-        "count": 1,
+        "count": 2,
         "title": "Mastantuono worry sees Fiorentina and Real Madrid have crisis meeting",
         "link": "https://football-italia.net/mastantuono-worry-fiorentina-real-madrid",
-        "last_score": 63,
-        "last_reason": "Reports of a meeting to discuss a loanee's progress and playing time without any official decision or transfer action taken yet."
+        "last_score": 68,
+        "last_reason": "Discusses a scheduled meeting regarding a loanee's struggles and future, lacking a definitive club decision or transfer action."
       },
       "title:mastantuono worry sees fiorentina and real madrid have crisis meeting": {
-        "count": 1,
+        "count": 2,
         "title": "Mastantuono worry sees Fiorentina and Real Madrid have crisis meeting",
         "link": "https://football-italia.net/mastantuono-worry-fiorentina-real-madrid",
-        "last_score": 63,
-        "last_reason": "Reports of a meeting to discuss a loanee's progress and playing time without any official decision or transfer action taken yet."
+        "last_score": 68,
+        "last_reason": "Discusses a scheduled meeting regarding a loanee's struggles and future, lacking a definitive club decision or transfer action."
+      },
+      "url:https://frenchfootballweekly.com/2026/12/23/mercato-erling-haaland-has-reached-an-agreement-with-real-madrid": {
+        "count": 1,
+        "title": "Mercato: Erling Haaland has reached an agreement with Real Madrid…",
+        "link": "https://frenchfootballweekly.com/2026/12/23/mercato-erling-haaland-has-reached-an-agreement-with-real-madrid",
+        "last_score": 58,
+        "last_reason": "Vague transfer speculation regarding Erling Haaland without official confirmation or a concrete completed agreement."
+      },
+      "title:mercato erling haaland has reached an agreement with real madrid…": {
+        "count": 1,
+        "title": "Mercato: Erling Haaland has reached an agreement with Real Madrid…",
+        "link": "https://frenchfootballweekly.com/2026/12/23/mercato-erling-haaland-has-reached-an-agreement-with-real-madrid",
+        "last_score": 58,
+        "last_reason": "Vague transfer speculation regarding Erling Haaland without official confirmation or a concrete completed agreement."
       }
     },
     "blacklist": {
@@ -21780,6 +21787,30 @@
         "link": "https://www.footballfancast.com/dream-solomon-replacement-west-ham-line-up-dan-james-move",
         "rejections": 2,
         "reason": "Speculative report about a club lining up a move and entering a race for a player, lacking concrete negotiations or a completed deal."
+      },
+      "url:https://football-italia.net/report-maxi-araujo-back-on-milan-radar-40m": {
+        "title": "Report Maxi Araujo back on Milan radar for under €40m",
+        "link": "https://football-italia.net/report-maxi-araujo-back-on-milan-radar-40m",
+        "rejections": 2,
+        "reason": "The report discusses routine transfer speculation and preliminary interest without a confirmed bid or agreement."
+      },
+      "title:report maxi araujo back on milan radar for under €40m": {
+        "title": "Report Maxi Araujo back on Milan radar for under €40m",
+        "link": "https://football-italia.net/report-maxi-araujo-back-on-milan-radar-40m",
+        "rejections": 2,
+        "reason": "The report discusses routine transfer speculation and preliminary interest without a confirmed bid or agreement."
+      },
+      "url:https://football-italia.net/mastantuono-worry-fiorentina-real-madrid": {
+        "title": "Mastantuono worry sees Fiorentina and Real Madrid have crisis meeting",
+        "link": "https://football-italia.net/mastantuono-worry-fiorentina-real-madrid",
+        "rejections": 2,
+        "reason": "Discusses a scheduled meeting regarding a loanee's struggles and future, lacking a definitive club decision or transfer action."
+      },
+      "title:mastantuono worry sees fiorentina and real madrid have crisis meeting": {
+        "title": "Mastantuono worry sees Fiorentina and Real Madrid have crisis meeting",
+        "link": "https://football-italia.net/mastantuono-worry-fiorentina-real-madrid",
+        "rejections": 2,
+        "reason": "Discusses a scheduled meeting regarding a loanee's struggles and future, lacking a definitive club decision or transfer action."
       }
     }
   },
