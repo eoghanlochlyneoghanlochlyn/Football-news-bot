@@ -1,39 +1,4 @@
 {
-  "https://www.caughtoffside.com/2026/12/16/liverpool-rayan-ait-nouri-transfer-agent-meetings-manchester-city": {
-    "title": "Agent of €40m Man City star set to meet two Premier League clubs this week, Liverpool mentioned – report",
-    "normalized_title": "agent of €40m man city star set to meet two premier league clubs this week liverpool mentioned – report",
-    "source": "CaughtOffside",
-    "published": "2026-12-16T14:31:58+00:00",
-    "sent_at": "2026-12-16T14:41:21.954832+00:00"
-  },
-  "https://www.101greatgoals.com/football/la-liga/real-madrid-can-laugh-at-anyone-jose-mourinho-lashes-out-at-criticism-from-endricks-agent": {
-    "title": "‘Real Madrid can laugh at anyone’ – Mourinho lashes out at criticism from Endrick’s agent",
-    "normalized_title": "real madrid can laugh at anyone – mourinho lashes out at criticism from endricks agent",
-    "source": "101 Great Goals",
-    "published": "2026-12-16T14:38:46+00:00",
-    "sent_at": "2026-12-16T14:41:29.982189+00:00"
-  },
-  "https://bulinews.com/said-mala-responds-continued-speculation-over-koln-future": {
-    "title": "Said El Mala responds to continued speculation over Köln future",
-    "normalized_title": "said el mala responds to continued speculation over köln future",
-    "source": "Bulinews",
-    "published": "2026-12-16T14:42:00+00:00",
-    "sent_at": "2026-12-16T14:47:20.434050+00:00"
-  },
-  "https://www.fourfourtwo.com/transfer/first-manchester-united-january-move-given-green-light-as-mauricio-pochettino-weakens-rivals-report": {
-    "title": "First Manchester United January move given green light, as Mauricio Pochettino weakens rivals: report",
-    "normalized_title": "first manchester united january move given green light as mauricio pochettino weakens rivals report",
-    "source": "FourFourTwo",
-    "published": "2026-12-16T14:43:47+00:00",
-    "sent_at": "2026-12-16T14:47:52.004844+00:00"
-  },
-  "https://www.football365.com/news/how-to-watch-psg-vs-mamelodi-sundowns-in-the-intercontinental-cup-final": {
-    "title": "How to watch PSG vs Mamelodi Sundowns in the Intercontinental Cup Final",
-    "normalized_title": "how to watch psg vs mamelodi sundowns in the intercontinental cup final",
-    "source": "Football365",
-    "published": "2026-12-16T14:45:17+00:00",
-    "sent_at": "2026-12-16T14:48:11.578472+00:00"
-  },
   "https://football-italia.net/report-napoli-secure-thorstvedt-could-january": {
     "title": "Report: Napoli secure Thorstvedt but could bring transfer forward to January",
     "normalized_title": "report napoli secure thorstvedt but could bring transfer forward to january",
@@ -14261,18 +14226,18 @@
         "last_reason": "Routine long-term transfer speculation and monitoring without a concrete bid or completed deal."
       },
       "url:https://as.com/futbol/primera/laporta-se-lo-pide-todo-f202612-n": {
-        "count": 1,
+        "count": 2,
         "title": "Laporta se lo pide todo",
         "link": "https://as.com/futbol/primera/laporta-se-lo-pide-todo-f202612-n",
         "last_score": 40,
-        "last_reason": "Generic presidential comments and holiday wishes containing no concrete club decisions or news."
+        "last_reason": "Generic optimistic remarks and wishes from the club president rather than a concrete institutional decision."
       },
       "title:laporta se lo pide todo": {
-        "count": 1,
+        "count": 2,
         "title": "Laporta se lo pide todo",
         "link": "https://as.com/futbol/primera/laporta-se-lo-pide-todo-f202612-n",
         "last_score": 40,
-        "last_reason": "Generic presidential comments and holiday wishes containing no concrete club decisions or news."
+        "last_reason": "Generic optimistic remarks and wishes from the club president rather than a concrete institutional decision."
       }
     },
     "blacklist": {
@@ -20527,6 +20492,18 @@
         "link": "https://www.caughtoffside.com/2026/12/23/fabrizio-romano-names-lamine-camara-as-liverpool-target-for-2027",
         "rejections": 2,
         "reason": "Routine long-term transfer speculation and monitoring without a concrete bid or completed deal."
+      },
+      "url:https://as.com/futbol/primera/laporta-se-lo-pide-todo-f202612-n": {
+        "title": "Laporta se lo pide todo",
+        "link": "https://as.com/futbol/primera/laporta-se-lo-pide-todo-f202612-n",
+        "rejections": 2,
+        "reason": "Generic optimistic remarks and wishes from the club president rather than a concrete institutional decision."
+      },
+      "title:laporta se lo pide todo": {
+        "title": "Laporta se lo pide todo",
+        "link": "https://as.com/futbol/primera/laporta-se-lo-pide-todo-f202612-n",
+        "rejections": 2,
+        "reason": "Generic optimistic remarks and wishes from the club president rather than a concrete institutional decision."
       }
     }
   },
@@ -21523,5 +21500,12 @@
     "source": "Football365",
     "published": "2026-12-23T14:39:41+00:00",
     "sent_at": "2026-12-23T14:41:29.705917+00:00"
+  },
+  "https://football-italia.net/leoni-finally-set-epl-opportunity-liverpool": {
+    "title": "Leoni finally set for Premier League opportunity with Liverpool, Iraola confirms",
+    "normalized_title": "leoni finally set for premier league opportunity with liverpool iraola confirms",
+    "source": "Football Italia",
+    "published": "2026-12-23T14:50:02+00:00",
+    "sent_at": "2026-12-23T14:51:18.887083+00:00"
   }
 }
