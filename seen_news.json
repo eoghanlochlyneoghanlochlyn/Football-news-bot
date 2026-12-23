@@ -1,11 +1,4 @@
 {
-  "https://frenchfootballweekly.com/2026/12/16/ipswich-former-strasbourg-coach-gary-oneil-already-on-the-edge-of-the-precipice": {
-    "title": "Ipswich: former Strasbourg coach Gary O’Neil already on the edge of the precipice",
-    "normalized_title": "ipswich former strasbourg coach gary oneil already on the edge of the precipice",
-    "source": "French Football Weekly",
-    "published": "2026-12-16T21:20:21+00:00",
-    "sent_at": "2026-12-16T21:21:02.226776+00:00"
-  },
   "https://www.101greatgoals.com/news/crystal-palace-1-0-sunderland-timber-strike-sends-eagles-to-last-four": {
     "title": "Crystal Palace 1-0 Sunderland: Timber strike sends Eagles to last four",
     "normalized_title": "crystal palace 1-0 sunderland timber strike sends eagles to last four",
@@ -14952,6 +14945,20 @@
         "link": "https://bulinews.com/bremen-boss-thioune-defends-estonian-player-the-year-hein-after-mistakes-against-bayern",
         "last_score": 48,
         "last_reason": "Routine player award announcement without major club decisions or transfer impact."
+      },
+      "url:https://as.com/futbol/vamos-a-luchar-por-todo-f202612-n": {
+        "count": 1,
+        "title": "“¡Vamos a luchar por todo!\"",
+        "link": "https://as.com/futbol/vamos-a-luchar-por-todo-f202612-n",
+        "last_score": 50,
+        "last_reason": "Routine holiday greeting message and generic optimistic quotes from management without material new club decisions."
+      },
+      "title:¡vamos a luchar por todo": {
+        "count": 1,
+        "title": "“¡Vamos a luchar por todo!\"",
+        "link": "https://as.com/futbol/vamos-a-luchar-por-todo-f202612-n",
+        "last_score": 50,
+        "last_reason": "Routine holiday greeting message and generic optimistic quotes from management without material new club decisions."
       }
     },
     "blacklist": {
