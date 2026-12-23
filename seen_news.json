@@ -14555,18 +14555,18 @@
         "last_reason": "Speculative link regarding Arsenal looking at a player as an alternative option."
       },
       "url:https://football-italia.net/premier-league-clubs-want-thuram-inter-deal": {
-        "count": 1,
+        "count": 2,
         "title": "Premier League clubs want Thuram, but Inter discussing new contract",
         "link": "https://football-italia.net/premier-league-clubs-want-thuram-inter-deal",
-        "last_score": 68,
-        "last_reason": "Routine transfer interest and ongoing contract talks without a definitive agreement or breakthrough."
+        "last_score": 63,
+        "last_reason": "Routine transfer interest from unnamed Premier League clubs alongside ongoing contract discussions, lacking a concrete bid or official agreement."
       },
       "title:premier league clubs want thuram but inter discussing new contract": {
-        "count": 1,
+        "count": 2,
         "title": "Premier League clubs want Thuram, but Inter discussing new contract",
         "link": "https://football-italia.net/premier-league-clubs-want-thuram-inter-deal",
-        "last_score": 68,
-        "last_reason": "Routine transfer interest and ongoing contract talks without a definitive agreement or breakthrough."
+        "last_score": 63,
+        "last_reason": "Routine transfer interest from unnamed Premier League clubs alongside ongoing contract discussions, lacking a concrete bid or official agreement."
       },
       "url:https://www.footballfancast.com/fabrizio-romano-confirms-liverpool-lamine-camara-transfer-news": {
         "count": 1,
@@ -14651,6 +14651,48 @@
         "link": "https://frenchfootballweekly.com/2026/12/23/from-c1-with-plea-and-thuram-to-bottom-of-the-bundesliga-the-terrible-descent-into-hell-of-borussia-monchengladbach",
         "last_score": 30,
         "last_reason": "Historical and general opinion piece about a club's league position rather than a breaking news event."
+      },
+      "url:https://football-italia.net/report-bremer-targeted-by-manchester-united": {
+        "count": 1,
+        "title": "Report Bremer targeted by Manchester United as Juventus set €50m asking price",
+        "link": "https://football-italia.net/report-bremer-targeted-by-manchester-united",
+        "last_score": 68,
+        "last_reason": "Routine transfer speculation concerning early-stage inquiries and a potential asking price for Gleison Bremer, with no formal negotiations or signed deal."
+      },
+      "title:report bremer targeted by manchester united as juventus set €50m asking price": {
+        "count": 1,
+        "title": "Report Bremer targeted by Manchester United as Juventus set €50m asking price",
+        "link": "https://football-italia.net/report-bremer-targeted-by-manchester-united",
+        "last_score": 68,
+        "last_reason": "Routine transfer speculation concerning early-stage inquiries and a potential asking price for Gleison Bremer, with no formal negotiations or signed deal."
+      },
+      "url:https://www.cbssports.com/soccer/news/usmnt-go-for-flash-over-substance-with-roberto-martinez-hire": {
+        "count": 1,
+        "title": "USMNT go for flash over substance with Roberto Martinez hire",
+        "link": "https://www.cbssports.com/soccer/news/usmnt-go-for-flash-over-substance-with-roberto-martinez-hire",
+        "last_score": 60,
+        "last_reason": "Opinion-based commentary and analysis on the appointment of Roberto Martinez as USMNT head coach rather than a pure news announcement."
+      },
+      "title:usmnt go for flash over substance with roberto martinez hire": {
+        "count": 1,
+        "title": "USMNT go for flash over substance with Roberto Martinez hire",
+        "link": "https://www.cbssports.com/soccer/news/usmnt-go-for-flash-over-substance-with-roberto-martinez-hire",
+        "last_score": 60,
+        "last_reason": "Opinion-based commentary and analysis on the appointment of Roberto Martinez as USMNT head coach rather than a pure news announcement."
+      },
+      "url:https://www.caughtoffside.com/2026/12/23/manchester-united-identify-60m-rated-tottenham-target-as-bruno-fernandes-successor": {
+        "count": 1,
+        "title": "Manchester United identify £60m-rated Tottenham target as Bruno Fernandes successor",
+        "link": "https://www.caughtoffside.com/2026/12/23/manchester-united-identify-60m-rated-tottenham-target-as-bruno-fernandes-successor",
+        "last_score": 58,
+        "last_reason": "Routine long-term transfer speculation linking multiple clubs with Morgan Gibbs-White, amounting to general interest and enquiries rather than a confirmed deal."
+      },
+      "title:manchester united identify £60m-rated tottenham target as bruno fernandes successor": {
+        "count": 1,
+        "title": "Manchester United identify £60m-rated Tottenham target as Bruno Fernandes successor",
+        "link": "https://www.caughtoffside.com/2026/12/23/manchester-united-identify-60m-rated-tottenham-target-as-bruno-fernandes-successor",
+        "last_score": 58,
+        "last_reason": "Routine long-term transfer speculation linking multiple clubs with Morgan Gibbs-White, amounting to general interest and enquiries rather than a confirmed deal."
       }
     },
     "blacklist": {
@@ -21457,6 +21499,18 @@
         "link": "https://frenchfootballweekly.com/2026/12/23/from-c1-with-plea-and-thuram-to-bottom-of-the-bundesliga-the-terrible-descent-into-hell-of-borussia-monchengladbach",
         "rejections": 2,
         "reason": "Historical and general opinion piece about a club's league position rather than a breaking news event."
+      },
+      "url:https://football-italia.net/premier-league-clubs-want-thuram-inter-deal": {
+        "title": "Premier League clubs want Thuram, but Inter discussing new contract",
+        "link": "https://football-italia.net/premier-league-clubs-want-thuram-inter-deal",
+        "rejections": 2,
+        "reason": "Routine transfer interest from unnamed Premier League clubs alongside ongoing contract discussions, lacking a concrete bid or official agreement."
+      },
+      "title:premier league clubs want thuram but inter discussing new contract": {
+        "title": "Premier League clubs want Thuram, but Inter discussing new contract",
+        "link": "https://football-italia.net/premier-league-clubs-want-thuram-inter-deal",
+        "rejections": 2,
+        "reason": "Routine transfer interest from unnamed Premier League clubs alongside ongoing contract discussions, lacking a concrete bid or official agreement."
       }
     }
   },
