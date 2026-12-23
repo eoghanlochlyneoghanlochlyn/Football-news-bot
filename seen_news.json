@@ -1,11 +1,4 @@
 {
-  "https://www.caughtoffside.com/2026/12/16/man-united-not-in-talks-over-martinez-balde-swap-transfer": {
-    "title": "“My understanding…” – Fabrizio Romano reveals truth about potential Man United swap deal",
-    "normalized_title": "my understanding… – fabrizio romano reveals truth about potential man united swap deal",
-    "source": "CaughtOffside",
-    "published": "2026-12-16T13:00:16+00:00",
-    "sent_at": "2026-12-16T13:02:41.545012+00:00"
-  },
   "https://www.fourfourtwo.com/team/newcastle-united-leaving-st-james-park-for-new-66-000-capacity-stadium-is-the-best-outcome-even-if-you-dont-want-it": {
     "title": "Newcastle United leaving St James' Park for new, 66,000-capacity stadium is the best outcome - even if you don't want it",
     "normalized_title": "newcastle united leaving st james park for new 66000-capacity stadium is the best outcome - even if you dont want it",
@@ -14170,18 +14163,32 @@
         "last_reason": "Routine managerial speculation linking multiple names to a vacant head coach post without a confirmed appointment."
       },
       "url:https://thehardtackle.com/transfer-news/2026/12/23/como-front-runners-to-sign-joshua-zirkzee-everton-move-ruled-out": {
-        "count": 1,
+        "count": 2,
         "title": "Como front-runners to sign Joshua Zirkzee, Everton move ruled out",
         "link": "https://thehardtackle.com/transfer-news/2026/12/23/como-front-runners-to-sign-joshua-zirkzee-everton-move-ruled-out",
-        "last_score": 50,
-        "last_reason": "Routine transfer speculation regarding Joshua Zirkzee without a completed agreement or official bid."
+        "last_score": 55,
+        "last_reason": "Routine transfer speculation regarding Joshua Zirkzee without official confirmation."
       },
       "title:como front-runners to sign joshua zirkzee everton move ruled out": {
-        "count": 1,
+        "count": 2,
         "title": "Como front-runners to sign Joshua Zirkzee, Everton move ruled out",
         "link": "https://thehardtackle.com/transfer-news/2026/12/23/como-front-runners-to-sign-joshua-zirkzee-everton-move-ruled-out",
-        "last_score": 50,
-        "last_reason": "Routine transfer speculation regarding Joshua Zirkzee without a completed agreement or official bid."
+        "last_score": 55,
+        "last_reason": "Routine transfer speculation regarding Joshua Zirkzee without official confirmation."
+      },
+      "url:https://www.fourfourtwo.com/person/player/they-said-if-you-want-to-play-we-will-organise-a-passport-i-still-have-a-slovakian-one-former-chelsea-and-manchester-united-star-nemanja-matic-reveals-how-uefa-stopped-him-switching-countries": {
+        "count": 1,
+        "title": "“They said 'If you want to play, we will organise a passport'. I still have a Slovakian one!” Former Chelsea and Manchester United star Nemanja Matic reveals how UEFA stopped him switching countries",
+        "link": "https://www.fourfourtwo.com/person/player/they-said-if-you-want-to-play-we-will-organise-a-passport-i-still-have-a-slovakian-one-former-chelsea-and-manchester-united-star-nemanja-matic-reveals-how-uefa-stopped-him-switching-countries",
+        "last_score": 48,
+        "last_reason": "A historical interview anecdote about past events rather than a current major news development."
+      },
+      "title:they said if you want to play we will organise a passport i still have a slovakian one former chelsea and manchester united star nemanja matic reveals how uefa stopped him switching countries": {
+        "count": 1,
+        "title": "“They said 'If you want to play, we will organise a passport'. I still have a Slovakian one!” Former Chelsea and Manchester United star Nemanja Matic reveals how UEFA stopped him switching countries",
+        "link": "https://www.fourfourtwo.com/person/player/they-said-if-you-want-to-play-we-will-organise-a-passport-i-still-have-a-slovakian-one-former-chelsea-and-manchester-united-star-nemanja-matic-reveals-how-uefa-stopped-him-switching-countries",
+        "last_score": 48,
+        "last_reason": "A historical interview anecdote about past events rather than a current major news development."
       }
     },
     "blacklist": {
@@ -20268,6 +20275,18 @@
         "link": "https://football-italia.net/pirlo-umtiti-among-names-linked-with-lecce",
         "rejections": 2,
         "reason": "Routine managerial speculation linking multiple names to a vacant head coach post without a confirmed appointment."
+      },
+      "url:https://thehardtackle.com/transfer-news/2026/12/23/como-front-runners-to-sign-joshua-zirkzee-everton-move-ruled-out": {
+        "title": "Como front-runners to sign Joshua Zirkzee, Everton move ruled out",
+        "link": "https://thehardtackle.com/transfer-news/2026/12/23/como-front-runners-to-sign-joshua-zirkzee-everton-move-ruled-out",
+        "rejections": 2,
+        "reason": "Routine transfer speculation regarding Joshua Zirkzee without official confirmation."
+      },
+      "title:como front-runners to sign joshua zirkzee everton move ruled out": {
+        "title": "Como front-runners to sign Joshua Zirkzee, Everton move ruled out",
+        "link": "https://thehardtackle.com/transfer-news/2026/12/23/como-front-runners-to-sign-joshua-zirkzee-everton-move-ruled-out",
+        "rejections": 2,
+        "reason": "Routine transfer speculation regarding Joshua Zirkzee without official confirmation."
       }
     }
   },
