@@ -14667,18 +14667,18 @@
         "last_reason": "Routine transfer speculation concerning early-stage inquiries and a potential asking price for Gleison Bremer, with no formal negotiations or signed deal."
       },
       "url:https://www.cbssports.com/soccer/news/usmnt-go-for-flash-over-substance-with-roberto-martinez-hire": {
-        "count": 1,
+        "count": 2,
         "title": "USMNT go for flash over substance with Roberto Martinez hire",
         "link": "https://www.cbssports.com/soccer/news/usmnt-go-for-flash-over-substance-with-roberto-martinez-hire",
         "last_score": 60,
-        "last_reason": "Opinion-based commentary and analysis on the appointment of Roberto Martinez as USMNT head coach rather than a pure news announcement."
+        "last_reason": "Opinion-based commentary on the managerial hire rather than an official club announcement or verified new reporting."
       },
       "title:usmnt go for flash over substance with roberto martinez hire": {
-        "count": 1,
+        "count": 2,
         "title": "USMNT go for flash over substance with Roberto Martinez hire",
         "link": "https://www.cbssports.com/soccer/news/usmnt-go-for-flash-over-substance-with-roberto-martinez-hire",
         "last_score": 60,
-        "last_reason": "Opinion-based commentary and analysis on the appointment of Roberto Martinez as USMNT head coach rather than a pure news announcement."
+        "last_reason": "Opinion-based commentary on the managerial hire rather than an official club announcement or verified new reporting."
       },
       "url:https://www.caughtoffside.com/2026/12/23/manchester-united-identify-60m-rated-tottenham-target-as-bruno-fernandes-successor": {
         "count": 1,
@@ -21511,6 +21511,18 @@
         "link": "https://football-italia.net/premier-league-clubs-want-thuram-inter-deal",
         "rejections": 2,
         "reason": "Routine transfer interest from unnamed Premier League clubs alongside ongoing contract discussions, lacking a concrete bid or official agreement."
+      },
+      "url:https://www.cbssports.com/soccer/news/usmnt-go-for-flash-over-substance-with-roberto-martinez-hire": {
+        "title": "USMNT go for flash over substance with Roberto Martinez hire",
+        "link": "https://www.cbssports.com/soccer/news/usmnt-go-for-flash-over-substance-with-roberto-martinez-hire",
+        "rejections": 2,
+        "reason": "Opinion-based commentary on the managerial hire rather than an official club announcement or verified new reporting."
+      },
+      "title:usmnt go for flash over substance with roberto martinez hire": {
+        "title": "USMNT go for flash over substance with Roberto Martinez hire",
+        "link": "https://www.cbssports.com/soccer/news/usmnt-go-for-flash-over-substance-with-roberto-martinez-hire",
+        "rejections": 2,
+        "reason": "Opinion-based commentary on the managerial hire rather than an official club announcement or verified new reporting."
       }
     }
   },
@@ -22612,5 +22624,19 @@
     "source": "FootballFanCast",
     "published": "2026-12-23T17:10:13+00:00",
     "sent_at": "2026-12-23T17:11:39.002025+00:00"
+  },
+  "https://www.caughtoffside.com/2026/12/23/manchester-united-identify-60m-rated-tottenham-target-as-bruno-fernandes-successor": {
+    "title": "Manchester United identify £60m-rated Tottenham target as Bruno Fernandes successor",
+    "normalized_title": "manchester united identify £60m-rated tottenham target as bruno fernandes successor",
+    "source": "CaughtOffside",
+    "published": "2026-12-23T17:30:00+00:00",
+    "sent_at": "2026-12-23T17:41:19.302779+00:00"
+  },
+  "https://football-italia.net/galliani-message-for-mancini-italy-euro-2028": {
+    "title": "Galliani message for Mancini: ‘Italy must go for victory in EURO 2028’",
+    "normalized_title": "galliani message for mancini italy must go for victory in euro 2028",
+    "source": "Football Italia",
+    "published": "2026-12-23T17:39:19+00:00",
+    "sent_at": "2026-12-23T17:41:38.913602+00:00"
   }
 }
