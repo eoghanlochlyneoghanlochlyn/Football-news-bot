@@ -1,18 +1,4 @@
 {
-  "https://football-italia.net/como-interested-in-january-loan-for-emegha": {
-    "title": "Como interested in January loan for Chelsea striker Emegha",
-    "normalized_title": "como interested in january loan for chelsea striker emegha",
-    "source": "Football Italia",
-    "published": "2026-12-16T12:32:10+00:00",
-    "sent_at": "2026-12-16T12:52:02.672999+00:00"
-  },
-  "https://www.football365.com/news/newcastle-plans-second-biggest-stadium-club-uk-approved": {
-    "title": "Newcastle announce plans for second-biggest club ground in UK after board approval",
-    "normalized_title": "newcastle announce plans for second-biggest club ground in uk after board approval",
-    "source": "Football365",
-    "published": "2026-12-16T12:48:16+00:00",
-    "sent_at": "2026-12-16T12:52:18.947323+00:00"
-  },
   "https://bulinews.com/mikey-moore-boost-for-koln-ahead-mainz-clash": {
     "title": "Mikey Moore boost for Köln ahead of Mainz clash",
     "normalized_title": "mikey moore boost for köln ahead of mainz clash",
@@ -14163,32 +14149,32 @@
         "last_reason": "Routine press quotes and personal project presentation by Luis Enrique containing no decisive club or transfer news."
       },
       "url:https://www.football365.com/news/man-city-ffp-expert-appropriate-punishment-claim-appeal-hearing-settlement-off": {
-        "count": 1,
+        "count": 2,
         "title": "Man City FFP: Expert makes ‘appropriate punishment’ claim after appeal hearing with settlement off",
         "link": "https://www.football365.com/news/man-city-ffp-expert-appropriate-punishment-claim-appeal-hearing-settlement-off",
-        "last_score": 58,
-        "last_reason": "Opinion and analysis from a finance expert regarding an ongoing FFP case rather than a final official ruling."
+        "last_score": 68,
+        "last_reason": "Expert commentary and speculation on an ongoing financial case without a definitive club or league decision."
       },
       "title:man city ffp expert makes appropriate punishment claim after appeal hearing with settlement off": {
-        "count": 1,
+        "count": 2,
         "title": "Man City FFP: Expert makes ‘appropriate punishment’ claim after appeal hearing with settlement off",
         "link": "https://www.football365.com/news/man-city-ffp-expert-appropriate-punishment-claim-appeal-hearing-settlement-off",
-        "last_score": 58,
-        "last_reason": "Opinion and analysis from a finance expert regarding an ongoing FFP case rather than a final official ruling."
+        "last_score": 68,
+        "last_reason": "Expert commentary and speculation on an ongoing financial case without a definitive club or league decision."
       },
       "url:https://football-italia.net/pirlo-umtiti-among-names-linked-with-lecce": {
-        "count": 1,
+        "count": 2,
         "title": "Pirlo and Umtiti among names linked with Lecce job after Cannavaro snub",
         "link": "https://football-italia.net/pirlo-umtiti-among-names-linked-with-lecce",
-        "last_score": 60,
-        "last_reason": "Vague managerial speculation linking various candidates (Pirlo, Umtiti) to the Lecce job without a confirmed appointment."
+        "last_score": 55,
+        "last_reason": "Routine managerial speculation linking multiple names to a vacant head coach post without a confirmed appointment."
       },
       "title:pirlo and umtiti among names linked with lecce job after cannavaro snub": {
-        "count": 1,
+        "count": 2,
         "title": "Pirlo and Umtiti among names linked with Lecce job after Cannavaro snub",
         "link": "https://football-italia.net/pirlo-umtiti-among-names-linked-with-lecce",
-        "last_score": 60,
-        "last_reason": "Vague managerial speculation linking various candidates (Pirlo, Umtiti) to the Lecce job without a confirmed appointment."
+        "last_score": 55,
+        "last_reason": "Routine managerial speculation linking multiple names to a vacant head coach post without a confirmed appointment."
       }
     },
     "blacklist": {
@@ -20251,6 +20237,30 @@
         "link": "https://football-italia.net/malen-could-become-romas-highest-paid-player",
         "rejections": 2,
         "reason": "Routine contract extension talks and transfer speculation regarding Manchester United interest without a completed deal."
+      },
+      "url:https://www.football365.com/news/man-city-ffp-expert-appropriate-punishment-claim-appeal-hearing-settlement-off": {
+        "title": "Man City FFP: Expert makes ‘appropriate punishment’ claim after appeal hearing with settlement off",
+        "link": "https://www.football365.com/news/man-city-ffp-expert-appropriate-punishment-claim-appeal-hearing-settlement-off",
+        "rejections": 2,
+        "reason": "Expert commentary and speculation on an ongoing financial case without a definitive club or league decision."
+      },
+      "title:man city ffp expert makes appropriate punishment claim after appeal hearing with settlement off": {
+        "title": "Man City FFP: Expert makes ‘appropriate punishment’ claim after appeal hearing with settlement off",
+        "link": "https://www.football365.com/news/man-city-ffp-expert-appropriate-punishment-claim-appeal-hearing-settlement-off",
+        "rejections": 2,
+        "reason": "Expert commentary and speculation on an ongoing financial case without a definitive club or league decision."
+      },
+      "url:https://football-italia.net/pirlo-umtiti-among-names-linked-with-lecce": {
+        "title": "Pirlo and Umtiti among names linked with Lecce job after Cannavaro snub",
+        "link": "https://football-italia.net/pirlo-umtiti-among-names-linked-with-lecce",
+        "rejections": 2,
+        "reason": "Routine managerial speculation linking multiple names to a vacant head coach post without a confirmed appointment."
+      },
+      "title:pirlo and umtiti among names linked with lecce job after cannavaro snub": {
+        "title": "Pirlo and Umtiti among names linked with Lecce job after Cannavaro snub",
+        "link": "https://football-italia.net/pirlo-umtiti-among-names-linked-with-lecce",
+        "rejections": 2,
+        "reason": "Routine managerial speculation linking multiple names to a vacant head coach post without a confirmed appointment."
       }
     }
   },
