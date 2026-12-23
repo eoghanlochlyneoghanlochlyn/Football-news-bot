@@ -1,18 +1,4 @@
 {
-  "https://www.football365.com/news/cundy-ohara-tottenham-talksport-content-trenches": {
-    "title": "Jason Cundy and Jamie O’Hara are the new AFTV and we’re hopelessly addicted",
-    "normalized_title": "jason cundy and jamie ohara are the new aftv and were hopelessly addicted",
-    "source": "Football365",
-    "published": "2026-12-16T08:51:02+00:00",
-    "sent_at": "2026-12-16T09:21:06.514423+00:00"
-  },
-  "https://frenchfootballweekly.com/2026/12/16/psg-pfc-the-official-line-ups": {
-    "title": "PSG – PFC: the official line-ups",
-    "normalized_title": "psg – pfc the official line-ups",
-    "source": "French Football Weekly",
-    "published": "2026-12-16T09:20:22+00:00",
-    "sent_at": "2026-12-16T09:21:16.844579+00:00"
-  },
   "https://football-italia.net/coppa-italia-napoli-fiorentina-line-ups-tv": {
     "title": "Coppa Italia: Napoli vs. Fiorentina – probable line-ups, where to watch on TV",
     "normalized_title": "coppa italia napoli vs fiorentina – probable line-ups where to watch on tv",
@@ -14072,18 +14058,18 @@
         "last_reason": "Speculative transfer commentary based on player form rather than a confirmed deal or decisive negotiation."
       },
       "url:https://frenchfootballweekly.com/2026/12/23/psg-the-thorny-case-of-ousmane-dembele-questions": {
-        "count": 1,
+        "count": 2,
         "title": "PSG: the thorny case of Ousmane Dembélé questions",
         "link": "https://frenchfootballweekly.com/2026/12/23/psg-the-thorny-case-of-ousmane-dembele-questions",
-        "last_score": 43,
-        "last_reason": "The summary is too vague and discusses a thorny case regarding Ousmane Dembele without providing concrete news or a specific event."
+        "last_score": 58,
+        "last_reason": "The summary mentions a trophy win but lacks concrete details about the Ousmane Dembele case, making it too vague to meet the publication threshold."
       },
       "title:psg the thorny case of ousmane dembélé questions": {
-        "count": 1,
+        "count": 2,
         "title": "PSG: the thorny case of Ousmane Dembélé questions",
         "link": "https://frenchfootballweekly.com/2026/12/23/psg-the-thorny-case-of-ousmane-dembele-questions",
-        "last_score": 43,
-        "last_reason": "The summary is too vague and discusses a thorny case regarding Ousmane Dembele without providing concrete news or a specific event."
+        "last_score": 58,
+        "last_reason": "The summary mentions a trophy win but lacks concrete details about the Ousmane Dembele case, making it too vague to meet the publication threshold."
       }
     },
     "blacklist": {
@@ -19774,6 +19760,18 @@
         "link": "https://www.footballfancast.com/thanks-to-naderi-youssef-chermiti-played-his-final-game-for-rangers",
         "rejections": 2,
         "reason": "Speculative transfer commentary based on player form rather than a confirmed deal or decisive negotiation."
+      },
+      "url:https://frenchfootballweekly.com/2026/12/23/psg-the-thorny-case-of-ousmane-dembele-questions": {
+        "title": "PSG: the thorny case of Ousmane Dembélé questions",
+        "link": "https://frenchfootballweekly.com/2026/12/23/psg-the-thorny-case-of-ousmane-dembele-questions",
+        "rejections": 2,
+        "reason": "The summary mentions a trophy win but lacks concrete details about the Ousmane Dembele case, making it too vague to meet the publication threshold."
+      },
+      "title:psg the thorny case of ousmane dembélé questions": {
+        "title": "PSG: the thorny case of Ousmane Dembélé questions",
+        "link": "https://frenchfootballweekly.com/2026/12/23/psg-the-thorny-case-of-ousmane-dembele-questions",
+        "rejections": 2,
+        "reason": "The summary mentions a trophy win but lacks concrete details about the Ousmane Dembele case, making it too vague to meet the publication threshold."
       }
     }
   },
