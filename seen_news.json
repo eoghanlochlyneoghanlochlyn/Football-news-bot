@@ -14324,18 +14324,18 @@
         "last_reason": "Routine speculative transfer link and unconfirmed interest reports."
       },
       "url:https://www.caughtoffside.com/2026/12/23/mikel-arteta-cristhian-mosquera-arsenal-january-transfer-exit": {
-        "count": 1,
+        "count": 2,
         "title": "‘I have no intention to let him go’: Mikel Arteta makes clear statement on Arsenal star’s future amid exit links",
         "link": "https://www.caughtoffside.com/2026/12/23/mikel-arteta-cristhian-mosquera-arsenal-january-transfer-exit",
-        "last_score": 48,
-        "last_reason": "Routine manager quote addressing exit speculation and squad rotation rather than a definitive transfer agreement."
+        "last_score": 68,
+        "last_reason": "Managerial comments dismissing exit speculation on an ongoing transfer rumor."
       },
       "title:i have no intention to let him go mikel arteta makes clear statement on arsenal stars future amid exit links": {
-        "count": 1,
+        "count": 2,
         "title": "‘I have no intention to let him go’: Mikel Arteta makes clear statement on Arsenal star’s future amid exit links",
         "link": "https://www.caughtoffside.com/2026/12/23/mikel-arteta-cristhian-mosquera-arsenal-january-transfer-exit",
-        "last_score": 48,
-        "last_reason": "Routine manager quote addressing exit speculation and squad rotation rather than a definitive transfer agreement."
+        "last_score": 68,
+        "last_reason": "Managerial comments dismissing exit speculation on an ongoing transfer rumor."
       },
       "url:https://www.bbc.co.uk/sport/football/articles/cmvgglgjeln3o": {
         "count": 2,
@@ -14394,46 +14394,60 @@
         "last_reason": "Routine award announcement for players winning Austria Footballer of the Year."
       },
       "url:https://bulinews.com/been-there-myself-stuttgart-legend-cacau-defends-undav": {
-        "count": 1,
+        "count": 2,
         "title": "“I've been there myself”: Stuttgart legend Cacau defends Undav",
         "link": "https://bulinews.com/been-there-myself-stuttgart-legend-cacau-defends-undav",
-        "last_score": 30,
-        "last_reason": "Generic opinion piece and defense of a player's lack of form."
+        "last_score": 40,
+        "last_reason": "Routine defender quotes and commentary on player form."
       },
       "title:ive been there myself stuttgart legend cacau defends undav": {
-        "count": 1,
+        "count": 2,
         "title": "“I've been there myself”: Stuttgart legend Cacau defends Undav",
         "link": "https://bulinews.com/been-there-myself-stuttgart-legend-cacau-defends-undav",
-        "last_score": 30,
-        "last_reason": "Generic opinion piece and defense of a player's lack of form."
+        "last_score": 40,
+        "last_reason": "Routine defender quotes and commentary on player form."
       },
       "url:https://bulinews.com/elversberg-plotting-contract-extension-for-coach-vincent-wagner": {
-        "count": 1,
+        "count": 2,
         "title": "Elversberg plotting contract extension for coach Vincent Wagner",
         "link": "https://bulinews.com/elversberg-plotting-contract-extension-for-coach-vincent-wagner",
         "last_score": 50,
-        "last_reason": "Preliminary reports of plotting a contract extension without a finalized agreement."
+        "last_reason": "Routine planned contract extension talks for a manager."
       },
       "title:elversberg plotting contract extension for coach vincent wagner": {
-        "count": 1,
+        "count": 2,
         "title": "Elversberg plotting contract extension for coach Vincent Wagner",
         "link": "https://bulinews.com/elversberg-plotting-contract-extension-for-coach-vincent-wagner",
         "last_score": 50,
-        "last_reason": "Preliminary reports of plotting a contract extension without a finalized agreement."
+        "last_reason": "Routine planned contract extension talks for a manager."
       },
       "url:https://frenchfootballweekly.com/2026/12/23/psg-thibaut-courtois-entourage-tackles-matvey-safonovs-level": {
-        "count": 1,
+        "count": 2,
         "title": "PSG: Thibaut Courtois’ entourage tackles Matvey Safonov’s level",
         "link": "https://frenchfootballweekly.com/2026/12/23/psg-thibaut-courtois-entourage-tackles-matvey-safonovs-level",
-        "last_score": 48,
-        "last_reason": "Routine commentary and entourage remarks regarding a goalkeeper's level, lacking substantive news value."
+        "last_score": 53,
+        "last_reason": "Vague commentary and media noise concerning player entourages."
       },
       "title:psg thibaut courtois entourage tackles matvey safonovs level": {
-        "count": 1,
+        "count": 2,
         "title": "PSG: Thibaut Courtois’ entourage tackles Matvey Safonov’s level",
         "link": "https://frenchfootballweekly.com/2026/12/23/psg-thibaut-courtois-entourage-tackles-matvey-safonovs-level",
-        "last_score": 48,
-        "last_reason": "Routine commentary and entourage remarks regarding a goalkeeper's level, lacking substantive news value."
+        "last_score": 53,
+        "last_reason": "Vague commentary and media noise concerning player entourages."
+      },
+      "url:https://www.bbc.co.uk/sport/football/articles/cqm22yl2gp78o": {
+        "count": 1,
+        "title": "Ekitike, Bradley recovery 'slower than expected' - Iraola",
+        "link": "https://www.bbc.co.uk/sport/football/articles/cqm22yl2gp78o",
+        "last_score": 65,
+        "last_reason": "Minor injury setback news, falls short of major long-term importance threshold."
+      },
+      "title:ekitike bradley recovery slower than expected - iraola": {
+        "count": 1,
+        "title": "Ekitike, Bradley recovery 'slower than expected' - Iraola",
+        "link": "https://www.bbc.co.uk/sport/football/articles/cqm22yl2gp78o",
+        "last_score": 65,
+        "last_reason": "Minor injury setback news, falls short of major long-term importance threshold."
       }
     },
     "blacklist": {
@@ -20940,6 +20954,54 @@
         "link": "https://bulinews.com/bayern-duo-win-austria-footballer-the-year-awards",
         "rejections": 2,
         "reason": "Routine award announcement for players winning Austria Footballer of the Year."
+      },
+      "url:https://www.caughtoffside.com/2026/12/23/mikel-arteta-cristhian-mosquera-arsenal-january-transfer-exit": {
+        "title": "‘I have no intention to let him go’: Mikel Arteta makes clear statement on Arsenal star’s future amid exit links",
+        "link": "https://www.caughtoffside.com/2026/12/23/mikel-arteta-cristhian-mosquera-arsenal-january-transfer-exit",
+        "rejections": 2,
+        "reason": "Managerial comments dismissing exit speculation on an ongoing transfer rumor."
+      },
+      "title:i have no intention to let him go mikel arteta makes clear statement on arsenal stars future amid exit links": {
+        "title": "‘I have no intention to let him go’: Mikel Arteta makes clear statement on Arsenal star’s future amid exit links",
+        "link": "https://www.caughtoffside.com/2026/12/23/mikel-arteta-cristhian-mosquera-arsenal-january-transfer-exit",
+        "rejections": 2,
+        "reason": "Managerial comments dismissing exit speculation on an ongoing transfer rumor."
+      },
+      "url:https://bulinews.com/been-there-myself-stuttgart-legend-cacau-defends-undav": {
+        "title": "“I've been there myself”: Stuttgart legend Cacau defends Undav",
+        "link": "https://bulinews.com/been-there-myself-stuttgart-legend-cacau-defends-undav",
+        "rejections": 2,
+        "reason": "Routine defender quotes and commentary on player form."
+      },
+      "title:ive been there myself stuttgart legend cacau defends undav": {
+        "title": "“I've been there myself”: Stuttgart legend Cacau defends Undav",
+        "link": "https://bulinews.com/been-there-myself-stuttgart-legend-cacau-defends-undav",
+        "rejections": 2,
+        "reason": "Routine defender quotes and commentary on player form."
+      },
+      "url:https://bulinews.com/elversberg-plotting-contract-extension-for-coach-vincent-wagner": {
+        "title": "Elversberg plotting contract extension for coach Vincent Wagner",
+        "link": "https://bulinews.com/elversberg-plotting-contract-extension-for-coach-vincent-wagner",
+        "rejections": 2,
+        "reason": "Routine planned contract extension talks for a manager."
+      },
+      "title:elversberg plotting contract extension for coach vincent wagner": {
+        "title": "Elversberg plotting contract extension for coach Vincent Wagner",
+        "link": "https://bulinews.com/elversberg-plotting-contract-extension-for-coach-vincent-wagner",
+        "rejections": 2,
+        "reason": "Routine planned contract extension talks for a manager."
+      },
+      "url:https://frenchfootballweekly.com/2026/12/23/psg-thibaut-courtois-entourage-tackles-matvey-safonovs-level": {
+        "title": "PSG: Thibaut Courtois’ entourage tackles Matvey Safonov’s level",
+        "link": "https://frenchfootballweekly.com/2026/12/23/psg-thibaut-courtois-entourage-tackles-matvey-safonovs-level",
+        "rejections": 2,
+        "reason": "Vague commentary and media noise concerning player entourages."
+      },
+      "title:psg thibaut courtois entourage tackles matvey safonovs level": {
+        "title": "PSG: Thibaut Courtois’ entourage tackles Matvey Safonov’s level",
+        "link": "https://frenchfootballweekly.com/2026/12/23/psg-thibaut-courtois-entourage-tackles-matvey-safonovs-level",
+        "rejections": 2,
+        "reason": "Vague commentary and media noise concerning player entourages."
       }
     }
   },
