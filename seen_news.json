@@ -14366,18 +14366,32 @@
         "last_reason": "Routine player comments reacting to management criticism, lacks decisive club news value."
       },
       "url:https://www.footballfancast.com/pochettino-next-kane-ivan-toney-now-wants-to-join-man-utd": {
-        "count": 1,
+        "count": 2,
         "title": "Pochettino's next Kane: Big-money striker now wants to join Man Utd",
         "link": "https://www.footballfancast.com/pochettino-next-kane-ivan-toney-now-wants-to-join-man-utd",
         "last_score": 48,
-        "last_reason": "Speculative transfer report and opinion piece without official confirmation or solid negotiation facts."
+        "last_reason": "Speculative transfer report based on vague interest and clickbait framing."
       },
       "title:pochettinos next kane big-money striker now wants to join man utd": {
-        "count": 1,
+        "count": 2,
         "title": "Pochettino's next Kane: Big-money striker now wants to join Man Utd",
         "link": "https://www.footballfancast.com/pochettino-next-kane-ivan-toney-now-wants-to-join-man-utd",
         "last_score": 48,
-        "last_reason": "Speculative transfer report and opinion piece without official confirmation or solid negotiation facts."
+        "last_reason": "Speculative transfer report based on vague interest and clickbait framing."
+      },
+      "url:https://bulinews.com/bayern-duo-win-austria-footballer-the-year-awards": {
+        "count": 1,
+        "title": "FC Bayern duo win “Austria Footballer of the Year” awards",
+        "link": "https://bulinews.com/bayern-duo-win-austria-footballer-the-year-awards",
+        "last_score": 68,
+        "last_reason": "Routine annual player awards lack high-tier competitive significance for the main news channel."
+      },
+      "title:fc bayern duo win austria footballer of the year awards": {
+        "count": 1,
+        "title": "FC Bayern duo win “Austria Footballer of the Year” awards",
+        "link": "https://bulinews.com/bayern-duo-win-austria-footballer-the-year-awards",
+        "last_score": 68,
+        "last_reason": "Routine annual player awards lack high-tier competitive significance for the main news channel."
       }
     },
     "blacklist": {
@@ -20860,6 +20874,18 @@
         "link": "https://bulinews.com/has-tah-backs-musiala-after-mistreatment-bayern-bosses",
         "rejections": 2,
         "reason": "Routine player comments reacting to management criticism, lacks decisive club news value."
+      },
+      "url:https://www.footballfancast.com/pochettino-next-kane-ivan-toney-now-wants-to-join-man-utd": {
+        "title": "Pochettino's next Kane: Big-money striker now wants to join Man Utd",
+        "link": "https://www.footballfancast.com/pochettino-next-kane-ivan-toney-now-wants-to-join-man-utd",
+        "rejections": 2,
+        "reason": "Speculative transfer report based on vague interest and clickbait framing."
+      },
+      "title:pochettinos next kane big-money striker now wants to join man utd": {
+        "title": "Pochettino's next Kane: Big-money striker now wants to join Man Utd",
+        "link": "https://www.footballfancast.com/pochettino-next-kane-ivan-toney-now-wants-to-join-man-utd",
+        "rejections": 2,
+        "reason": "Speculative transfer report based on vague interest and clickbait framing."
       }
     }
   },
@@ -21905,5 +21931,12 @@
     "source": "BBC Sport",
     "published": "2026-12-23T15:53:52+00:00",
     "sent_at": "2026-12-23T16:01:40.497028+00:00"
+  },
+  "https://football-italia.net/mandas-target-real-madrid-atletico-madrid": {
+    "title": "Report Mandas targeted by Real Madrid and Atletico Madrid after heroic Lazio displays",
+    "normalized_title": "report mandas targeted by real madrid and atletico madrid after heroic lazio displays",
+    "source": "Football Italia",
+    "published": "2026-12-23T16:14:17+00:00",
+    "sent_at": "2026-12-23T16:16:05.888695+00:00"
   }
 }
