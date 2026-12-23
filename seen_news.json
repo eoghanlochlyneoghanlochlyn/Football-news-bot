@@ -14436,18 +14436,32 @@
         "last_reason": "Vague commentary and media noise concerning player entourages."
       },
       "url:https://www.bbc.co.uk/sport/football/articles/cqm22yl2gp78o": {
-        "count": 1,
+        "count": 2,
         "title": "Ekitike, Bradley recovery 'slower than expected' - Iraola",
         "link": "https://www.bbc.co.uk/sport/football/articles/cqm22yl2gp78o",
-        "last_score": 65,
-        "last_reason": "Minor injury setback news, falls short of major long-term importance threshold."
+        "last_score": 68,
+        "last_reason": "Minor injury setback details for squad players do not meet the major importance threshold."
       },
       "title:ekitike bradley recovery slower than expected - iraola": {
-        "count": 1,
+        "count": 2,
         "title": "Ekitike, Bradley recovery 'slower than expected' - Iraola",
         "link": "https://www.bbc.co.uk/sport/football/articles/cqm22yl2gp78o",
-        "last_score": 65,
-        "last_reason": "Minor injury setback news, falls short of major long-term importance threshold."
+        "last_score": 68,
+        "last_reason": "Minor injury setback details for squad players do not meet the major importance threshold."
+      },
+      "url:https://www.bbc.co.uk/sport/football/articles/cv5yy3ye4z0wo": {
+        "count": 1,
+        "title": "Sunderland's Brobbey suffers 'significant' injury setback",
+        "link": "https://www.bbc.co.uk/sport/football/articles/cv5yy3ye4z0wo",
+        "last_score": 70,
+        "last_reason": "Significant injury update for a forward, but lacks the high-profile club status required to push it over the threshold."
+      },
+      "title:sunderlands brobbey suffers significant injury setback": {
+        "count": 1,
+        "title": "Sunderland's Brobbey suffers 'significant' injury setback",
+        "link": "https://www.bbc.co.uk/sport/football/articles/cv5yy3ye4z0wo",
+        "last_score": 70,
+        "last_reason": "Significant injury update for a forward, but lacks the high-profile club status required to push it over the threshold."
       }
     },
     "blacklist": {
@@ -21002,6 +21016,18 @@
         "link": "https://frenchfootballweekly.com/2026/12/23/psg-thibaut-courtois-entourage-tackles-matvey-safonovs-level",
         "rejections": 2,
         "reason": "Vague commentary and media noise concerning player entourages."
+      },
+      "url:https://www.bbc.co.uk/sport/football/articles/cqm22yl2gp78o": {
+        "title": "Ekitike, Bradley recovery 'slower than expected' - Iraola",
+        "link": "https://www.bbc.co.uk/sport/football/articles/cqm22yl2gp78o",
+        "rejections": 2,
+        "reason": "Minor injury setback details for squad players do not meet the major importance threshold."
+      },
+      "title:ekitike bradley recovery slower than expected - iraola": {
+        "title": "Ekitike, Bradley recovery 'slower than expected' - Iraola",
+        "link": "https://www.bbc.co.uk/sport/football/articles/cqm22yl2gp78o",
+        "rejections": 2,
+        "reason": "Minor injury setback details for squad players do not meet the major importance threshold."
       }
     }
   },
@@ -22061,5 +22087,12 @@
     "source": "Bulinews",
     "published": "2026-12-23T16:19:00+00:00",
     "sent_at": "2026-12-23T16:21:23.229434+00:00"
+  },
+  "https://www.caughtoffside.com/2026/12/23/man-utd-rival-everton-for-40m-rated-forward-as-premier-league-return-beckons": {
+    "title": "Man Utd rival Everton for £40m-rated forward as Premier League return beckons",
+    "normalized_title": "man utd rival everton for £40m-rated forward as premier league return beckons",
+    "source": "CaughtOffside",
+    "published": "2026-12-23T16:30:00+00:00",
+    "sent_at": "2026-12-23T16:31:43.193024+00:00"
   }
 }
