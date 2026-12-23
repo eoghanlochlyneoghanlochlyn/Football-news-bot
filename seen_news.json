@@ -14338,32 +14338,46 @@
         "last_reason": "Routine manager quote addressing exit speculation and squad rotation rather than a definitive transfer agreement."
       },
       "url:https://www.bbc.co.uk/sport/football/articles/cmvgglgjeln3o": {
-        "count": 1,
+        "count": 2,
         "title": "Arsenal must 'minimise risk' to Saka - Arteta",
         "link": "https://www.bbc.co.uk/sport/football/articles/cmvgglgjeln3o",
-        "last_score": 53,
-        "last_reason": "Routine press conference comments about managing a player's return without a new injury or definitive availability date."
+        "last_score": 68,
+        "last_reason": "Routine fitness update regarding a player nearing return without specific new major injury details."
       },
       "title:arsenal must minimise risk to saka - arteta": {
-        "count": 1,
+        "count": 2,
         "title": "Arsenal must 'minimise risk' to Saka - Arteta",
         "link": "https://www.bbc.co.uk/sport/football/articles/cmvgglgjeln3o",
-        "last_score": 53,
-        "last_reason": "Routine press conference comments about managing a player's return without a new injury or definitive availability date."
+        "last_score": 68,
+        "last_reason": "Routine fitness update regarding a player nearing return without specific new major injury details."
       },
       "url:https://bulinews.com/has-tah-backs-musiala-after-mistreatment-bayern-bosses": {
-        "count": 1,
+        "count": 2,
         "title": "\"He has us\" – Tah backs Musiala after mistreatment from Bayern bosses",
         "link": "https://bulinews.com/has-tah-backs-musiala-after-mistreatment-bayern-bosses",
-        "last_score": 48,
-        "last_reason": "Routine player comments reacting to club criticism, lacking official disciplinary or sporting action."
+        "last_score": 70,
+        "last_reason": "Routine player comments reacting to management criticism, lacks decisive club news value."
       },
       "title:he has us – tah backs musiala after mistreatment from bayern bosses": {
-        "count": 1,
+        "count": 2,
         "title": "\"He has us\" – Tah backs Musiala after mistreatment from Bayern bosses",
         "link": "https://bulinews.com/has-tah-backs-musiala-after-mistreatment-bayern-bosses",
+        "last_score": 70,
+        "last_reason": "Routine player comments reacting to management criticism, lacks decisive club news value."
+      },
+      "url:https://www.footballfancast.com/pochettino-next-kane-ivan-toney-now-wants-to-join-man-utd": {
+        "count": 1,
+        "title": "Pochettino's next Kane: Big-money striker now wants to join Man Utd",
+        "link": "https://www.footballfancast.com/pochettino-next-kane-ivan-toney-now-wants-to-join-man-utd",
         "last_score": 48,
-        "last_reason": "Routine player comments reacting to club criticism, lacking official disciplinary or sporting action."
+        "last_reason": "Speculative transfer report and opinion piece without official confirmation or solid negotiation facts."
+      },
+      "title:pochettinos next kane big-money striker now wants to join man utd": {
+        "count": 1,
+        "title": "Pochettino's next Kane: Big-money striker now wants to join Man Utd",
+        "link": "https://www.footballfancast.com/pochettino-next-kane-ivan-toney-now-wants-to-join-man-utd",
+        "last_score": 48,
+        "last_reason": "Speculative transfer report and opinion piece without official confirmation or solid negotiation facts."
       }
     },
     "blacklist": {
@@ -20822,6 +20836,30 @@
         "link": "https://www.caughtoffside.com/2026/12/23/manchester-united-target-shock-january-move-for-27-year-old-former-rival-player",
         "rejections": 2,
         "reason": "Routine speculative transfer link and unconfirmed interest reports."
+      },
+      "url:https://www.bbc.co.uk/sport/football/articles/cmvgglgjeln3o": {
+        "title": "Arsenal must 'minimise risk' to Saka - Arteta",
+        "link": "https://www.bbc.co.uk/sport/football/articles/cmvgglgjeln3o",
+        "rejections": 2,
+        "reason": "Routine fitness update regarding a player nearing return without specific new major injury details."
+      },
+      "title:arsenal must minimise risk to saka - arteta": {
+        "title": "Arsenal must 'minimise risk' to Saka - Arteta",
+        "link": "https://www.bbc.co.uk/sport/football/articles/cmvgglgjeln3o",
+        "rejections": 2,
+        "reason": "Routine fitness update regarding a player nearing return without specific new major injury details."
+      },
+      "url:https://bulinews.com/has-tah-backs-musiala-after-mistreatment-bayern-bosses": {
+        "title": "\"He has us\" – Tah backs Musiala after mistreatment from Bayern bosses",
+        "link": "https://bulinews.com/has-tah-backs-musiala-after-mistreatment-bayern-bosses",
+        "rejections": 2,
+        "reason": "Routine player comments reacting to management criticism, lacks decisive club news value."
+      },
+      "title:he has us – tah backs musiala after mistreatment from bayern bosses": {
+        "title": "\"He has us\" – Tah backs Musiala after mistreatment from Bayern bosses",
+        "link": "https://bulinews.com/has-tah-backs-musiala-after-mistreatment-bayern-bosses",
+        "rejections": 2,
+        "reason": "Routine player comments reacting to management criticism, lacks decisive club news value."
       }
     }
   },
