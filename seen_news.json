@@ -1,25 +1,4 @@
 {
-  "https://bulinews.com/dortmund-reach-full-agreement-extend-contract-man-united-linked-key-defender": {
-    "title": "Dortmund reach full agreement to extend contract of Man United-linked key defender",
-    "normalized_title": "dortmund reach full agreement to extend contract of man united-linked key defender",
-    "source": "Bulinews",
-    "published": "2026-12-16T11:30:00+00:00",
-    "sent_at": "2026-12-16T11:36:09.346661+00:00"
-  },
-  "https://www.bbc.co.uk/sport/football/articles/ck792pyq3z9po": {
-    "title": "'Nonsense' - clubs frustrated by potential Man City January transfers",
-    "normalized_title": "nonsense - clubs frustrated by potential man city january transfers",
-    "source": "BBC Sport",
-    "published": "2026-12-16T11:31:58+00:00",
-    "sent_at": "2026-12-16T11:36:19.280752+00:00"
-  },
-  "https://www.football365.com/news/every-premier-league-club-worst-january-signing": {
-    "title": "Every club’s worst January signing ever – Manchester United might never beat theirs",
-    "normalized_title": "every clubs worst january signing ever – manchester united might never beat theirs",
-    "source": "Football365",
-    "published": "2026-12-16T11:32:07+00:00",
-    "sent_at": "2026-12-16T11:41:07.860234+00:00"
-  },
   "https://football-italia.net/report-milan-lining-up-e10m-nagida-bid": {
     "title": "Report: Milan lining up €10m Nagida bid and have two Premier League alternatives",
     "normalized_title": "report milan lining up €10m nagida bid and have two premier league alternatives",
@@ -14133,6 +14112,20 @@
         "link": "https://www.football365.com/news/alan-shearer-claims-man-utd-going-down-one-condition",
         "last_score": 38,
         "last_reason": "Presents generic pundit opinion and commentary rather than factual club news."
+      },
+      "url:https://as.com/futbol/primera/la-renovacion-de-rodrygo-no-corre-prisa-f202612-n": {
+        "count": 1,
+        "title": "La renovación de Rodrygo no corre prisa",
+        "link": "https://as.com/futbol/primera/la-renovacion-de-rodrygo-no-corre-prisa-f202612-n",
+        "last_score": 60,
+        "last_reason": "Routine update on a long-term injury recovery and general club stance without a definitive contractual or immediate availability breakthrough."
+      },
+      "title:la renovación de rodrygo no corre prisa": {
+        "count": 1,
+        "title": "La renovación de Rodrygo no corre prisa",
+        "link": "https://as.com/futbol/primera/la-renovacion-de-rodrygo-no-corre-prisa-f202612-n",
+        "last_score": 60,
+        "last_reason": "Routine update on a long-term injury recovery and general club stance without a definitive contractual or immediate availability breakthrough."
       }
     },
     "blacklist": {
