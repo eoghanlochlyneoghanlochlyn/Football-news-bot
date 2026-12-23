@@ -1,18 +1,4 @@
 {
-  "https://thehardtackle.com/transfer-news/2026/12/16/manchester-united-open-to-selling-amad-diallo-in-january-as-struggles-continue": {
-    "title": "Manchester United open to selling Amad Diallo in January as struggles continue",
-    "normalized_title": "manchester united open to selling amad diallo in january as struggles continue",
-    "source": "The Hard Tackle",
-    "published": "2026-12-16T10:38:16+00:00",
-    "sent_at": "2026-12-16T10:41:11.762688+00:00"
-  },
-  "https://thehardtackle.com/transfer-news/2026/12/16/manchester-united-line-up-january-move-for-will-lankshear": {
-    "title": "Manchester United line up January move for Will Lankshear",
-    "normalized_title": "manchester united line up january move for will lankshear",
-    "source": "The Hard Tackle",
-    "published": "2026-12-16T10:38:30+00:00",
-    "sent_at": "2026-12-16T10:41:30.538416+00:00"
-  },
   "https://www.football365.com/news/premier-league-transfer-net-spend-table-for-26-27-season": {
     "title": "Premier League transfer net spend table for 26/27 season ahead of January window",
     "normalized_title": "premier league transfer net spend table for 26/27 season ahead of january window",
@@ -14086,18 +14072,18 @@
         "last_reason": "The report focuses on squad market value updates and financial estimations from Transfermarkt rather than a definitive club decision, transfer, or major competition development."
       },
       "url:https://www.101greatgoals.com/darts/tip-of-the-day-souter-van-gerwen-and-searle-to-shine-at-ally-pally": {
-        "count": 1,
+        "count": 2,
         "title": "Tip of the Day: Souter, Van Gerwen and Searle to shine at Ally Pally",
         "link": "https://www.101greatgoals.com/darts/tip-of-the-day-souter-van-gerwen-and-searle-to-shine-at-ally-pally",
-        "last_score": 10,
-        "last_reason": "Darts betting tips and accumulator preview, completely unrelated to football news."
+        "last_score": 0,
+        "last_reason": "Not related to football; covers tips for a darts tournament."
       },
       "title:tip of the day souter van gerwen and searle to shine at ally pally": {
-        "count": 1,
+        "count": 2,
         "title": "Tip of the Day: Souter, Van Gerwen and Searle to shine at Ally Pally",
         "link": "https://www.101greatgoals.com/darts/tip-of-the-day-souter-van-gerwen-and-searle-to-shine-at-ally-pally",
-        "last_score": 10,
-        "last_reason": "Darts betting tips and accumulator preview, completely unrelated to football news."
+        "last_score": 0,
+        "last_reason": "Not related to football; covers tips for a darts tournament."
       }
     },
     "blacklist": {
@@ -19932,6 +19918,18 @@
         "link": "https://football-italia.net/lazio-squad-value-rises-by-125m-supercoppa",
         "rejections": 2,
         "reason": "The report focuses on squad market value updates and financial estimations from Transfermarkt rather than a definitive club decision, transfer, or major competition development."
+      },
+      "url:https://www.101greatgoals.com/darts/tip-of-the-day-souter-van-gerwen-and-searle-to-shine-at-ally-pally": {
+        "title": "Tip of the Day: Souter, Van Gerwen and Searle to shine at Ally Pally",
+        "link": "https://www.101greatgoals.com/darts/tip-of-the-day-souter-van-gerwen-and-searle-to-shine-at-ally-pally",
+        "rejections": 2,
+        "reason": "Not related to football; covers tips for a darts tournament."
+      },
+      "title:tip of the day souter van gerwen and searle to shine at ally pally": {
+        "title": "Tip of the Day: Souter, Van Gerwen and Searle to shine at Ally Pally",
+        "link": "https://www.101greatgoals.com/darts/tip-of-the-day-souter-van-gerwen-and-searle-to-shine-at-ally-pally",
+        "rejections": 2,
+        "reason": "Not related to football; covers tips for a darts tournament."
       }
     }
   },
