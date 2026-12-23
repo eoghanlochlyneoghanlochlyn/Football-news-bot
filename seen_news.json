@@ -1,25 +1,4 @@
 {
-  "https://football-italia.net/chivu-pio-esposito-careful-lazio-serie-a": {
-    "title": "Chivu’s warning on Pio Esposito: ‘We have to be careful’, Lazio ‘dominating’ Serie A",
-    "normalized_title": "chivus warning on pio esposito we have to be careful lazio dominating serie a",
-    "source": "Football Italia",
-    "published": "2026-12-16T09:56:46+00:00",
-    "sent_at": "2026-12-16T10:01:47.157828+00:00"
-  },
-  "https://www.football365.com/news/arsenal-psg-antonio-nusa-rb-leipzig-january-2027-transfer": {
-    "title": "Arsenal react after learning PSG want to sign Antonio Nusa in January",
-    "normalized_title": "arsenal react after learning psg want to sign antonio nusa in january",
-    "source": "Football365",
-    "published": "2026-12-16T09:58:54+00:00",
-    "sent_at": "2026-12-16T10:01:54.226270+00:00"
-  },
-  "https://www.football365.com/news/man-utd-relegation-battle-only-second-most-incongruous-premier-league-sight": {
-    "title": "Man Utd relegation battle only second most incongruous thing about the Premier League table",
-    "normalized_title": "man utd relegation battle only second most incongruous thing about the premier league table",
-    "source": "Football365",
-    "published": "2026-12-16T09:59:55+00:00",
-    "sent_at": "2026-12-16T10:02:10.997676+00:00"
-  },
   "https://www.football365.com/news/arsenal-ornstein-bayern-munich-havertz-ready-sell": {
     "title": "Arsenal: Ornstein clarifies Bayern Munich interest in Havertz after claims Gunners are ready to sell",
     "normalized_title": "arsenal ornstein clarifies bayern munich interest in havertz after claims gunners are ready to sell",
@@ -14065,18 +14044,18 @@
         "last_reason": "Routine post-match celebration and holiday schedule news following the Supercoppa Italiana."
       },
       "url:https://as.com/futbol/sorpresas-en-el-vestuario-cule-f202612-n": {
-        "count": 1,
+        "count": 2,
         "title": "Sorpresas en el vestuario culé",
         "link": "https://as.com/futbol/sorpresas-en-el-vestuario-cule-f202612-n",
-        "last_score": 40,
-        "last_reason": "Routine training break and holiday schedule report for Barcelona players."
+        "last_score": 30,
+        "last_reason": "Routine holiday update about Barcelona squad members dispersing for the winter break."
       },
       "title:sorpresas en el vestuario culé": {
-        "count": 1,
+        "count": 2,
         "title": "Sorpresas en el vestuario culé",
         "link": "https://as.com/futbol/sorpresas-en-el-vestuario-cule-f202612-n",
-        "last_score": 40,
-        "last_reason": "Routine training break and holiday schedule report for Barcelona players."
+        "last_score": 30,
+        "last_reason": "Routine holiday update about Barcelona squad members dispersing for the winter break."
       },
       "url:https://www.football365.com/news/roberto-de-zerbi-bold-dominic-solanke-tottenham": {
         "count": 2,
@@ -14091,6 +14070,20 @@
         "link": "https://www.football365.com/news/roberto-de-zerbi-bold-dominic-solanke-tottenham",
         "last_score": 53,
         "last_reason": "Routine post-match manager comments on a player's missed chances, lacking a major news development."
+      },
+      "url:https://as.com/futbol/primera/crees-que-el-madrid-o-el-barca-deberian-reforzarse-en-el-mercado-de-invierno-f202612-n": {
+        "count": 1,
+        "title": "¿Crees que el Madrid o el Barça deberían reforzarse en el mercado de invierno?",
+        "link": "https://as.com/futbol/primera/crees-que-el-madrid-o-el-barca-deberian-reforzarse-en-el-mercado-de-invierno-f202612-n",
+        "last_score": 28,
+        "last_reason": "Poll/survey asking readers if Real Madrid or Barcelona should reinforce in the winter transfer window, lacking a hard news event."
+      },
+      "title:¿crees que el madrid o el barça deberían reforzarse en el mercado de invierno": {
+        "count": 1,
+        "title": "¿Crees que el Madrid o el Barça deberían reforzarse en el mercado de invierno?",
+        "link": "https://as.com/futbol/primera/crees-que-el-madrid-o-el-barca-deberian-reforzarse-en-el-mercado-de-invierno-f202612-n",
+        "last_score": 28,
+        "last_reason": "Poll/survey asking readers if Real Madrid or Barcelona should reinforce in the winter transfer window, lacking a hard news event."
       }
     },
     "blacklist": {
@@ -19853,6 +19846,18 @@
         "link": "https://www.football365.com/news/roberto-de-zerbi-bold-dominic-solanke-tottenham",
         "rejections": 2,
         "reason": "Routine post-match manager comments on a player's missed chances, lacking a major news development."
+      },
+      "url:https://as.com/futbol/sorpresas-en-el-vestuario-cule-f202612-n": {
+        "title": "Sorpresas en el vestuario culé",
+        "link": "https://as.com/futbol/sorpresas-en-el-vestuario-cule-f202612-n",
+        "rejections": 2,
+        "reason": "Routine holiday update about Barcelona squad members dispersing for the winter break."
+      },
+      "title:sorpresas en el vestuario culé": {
+        "title": "Sorpresas en el vestuario culé",
+        "link": "https://as.com/futbol/sorpresas-en-el-vestuario-cule-f202612-n",
+        "rejections": 2,
+        "reason": "Routine holiday update about Barcelona squad members dispersing for the winter break."
       }
     }
   },
