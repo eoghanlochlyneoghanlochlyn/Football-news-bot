@@ -1,18 +1,4 @@
 {
-  "https://football-italia.net/chivu-jokes-inter-transfers-send-whatsapp-text": {
-    "title": "Chivu jokes about Inter transfers: ‘I should send a WhatsApp message’",
-    "normalized_title": "chivu jokes about inter transfers i should send a whatsapp message",
-    "source": "Football Italia",
-    "published": "2026-12-16T09:41:06+00:00",
-    "sent_at": "2026-12-16T09:51:57.559908+00:00"
-  },
-  "https://bulinews.com/can-uzun-exit-very-likely-eintracht-frankfurt-slash-asking-price-for-galatasaray-target": {
-    "title": "Can Uzun exit “very likely” as Eintracht Frankfurt slash asking price for Galatasaray target",
-    "normalized_title": "can uzun exit very likely as eintracht frankfurt slash asking price for galatasaray target",
-    "source": "Bulinews",
-    "published": "2026-12-16T09:47:00+00:00",
-    "sent_at": "2026-12-16T09:52:11.134246+00:00"
-  },
   "https://football-italia.net/chivu-pio-esposito-careful-lazio-serie-a": {
     "title": "Chivu’s warning on Pio Esposito: ‘We have to be careful’, Lazio ‘dominating’ Serie A",
     "normalized_title": "chivus warning on pio esposito we have to be careful lazio dominating serie a",
@@ -14093,18 +14079,18 @@
         "last_reason": "Routine training break and holiday schedule report for Barcelona players."
       },
       "url:https://www.football365.com/news/roberto-de-zerbi-bold-dominic-solanke-tottenham": {
-        "count": 1,
+        "count": 2,
         "title": "Tottenham: De Zerbi makes bold Solanke claim after two big misses against Liverpool",
         "link": "https://www.football365.com/news/roberto-de-zerbi-bold-dominic-solanke-tottenham",
-        "last_score": 43,
-        "last_reason": "The summary consists of routine post-match quotes and manager commentary regarding a player's missed chances, lacking significant news value."
+        "last_score": 53,
+        "last_reason": "Routine post-match manager comments on a player's missed chances, lacking a major news development."
       },
       "title:tottenham de zerbi makes bold solanke claim after two big misses against liverpool": {
-        "count": 1,
+        "count": 2,
         "title": "Tottenham: De Zerbi makes bold Solanke claim after two big misses against Liverpool",
         "link": "https://www.football365.com/news/roberto-de-zerbi-bold-dominic-solanke-tottenham",
-        "last_score": 43,
-        "last_reason": "The summary consists of routine post-match quotes and manager commentary regarding a player's missed chances, lacking significant news value."
+        "last_score": 53,
+        "last_reason": "Routine post-match manager comments on a player's missed chances, lacking a major news development."
       }
     },
     "blacklist": {
@@ -19855,6 +19841,18 @@
         "link": "https://www.football365.com/news/man-city-ffp-city-backed-breaching-unjust-rules-real-reason-hysterical-outrage-revealed",
         "rejections": 2,
         "reason": "Opinion and commentary on Manchester City's financial regulations rather than a new legal or governance ruling."
+      },
+      "url:https://www.football365.com/news/roberto-de-zerbi-bold-dominic-solanke-tottenham": {
+        "title": "Tottenham: De Zerbi makes bold Solanke claim after two big misses against Liverpool",
+        "link": "https://www.football365.com/news/roberto-de-zerbi-bold-dominic-solanke-tottenham",
+        "rejections": 2,
+        "reason": "Routine post-match manager comments on a player's missed chances, lacking a major news development."
+      },
+      "title:tottenham de zerbi makes bold solanke claim after two big misses against liverpool": {
+        "title": "Tottenham: De Zerbi makes bold Solanke claim after two big misses against Liverpool",
+        "link": "https://www.football365.com/news/roberto-de-zerbi-bold-dominic-solanke-tottenham",
+        "rejections": 2,
+        "reason": "Routine post-match manager comments on a player's missed chances, lacking a major news development."
       }
     }
   },
