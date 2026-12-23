@@ -14912,18 +14912,18 @@
         "last_reason": "Routine holiday wish list and promotional content for NWSL."
       },
       "url:https://www.caughtoffside.com/2026/12/23/patrice-evra-victor-osimhen-manchester-united-transfer-rejection": {
-        "count": 1,
+        "count": 2,
         "title": "Patrice Evra reveals Man United turned down chance to sign 183-goal striker who dreamed of playing for them",
         "link": "https://www.caughtoffside.com/2026/12/23/patrice-evra-victor-osimhen-manchester-united-transfer-rejection",
-        "last_score": 53,
-        "last_reason": "Recounts past podcast anecdotes and retrospective comments about a missed transfer opportunity rather than a current deal."
+        "last_score": 63,
+        "last_reason": "Retrospective podcast anecdote about a past missed transfer opportunity rather than a current decisive negotiation or official move."
       },
       "title:patrice evra reveals man united turned down chance to sign 183-goal striker who dreamed of playing for them": {
-        "count": 1,
+        "count": 2,
         "title": "Patrice Evra reveals Man United turned down chance to sign 183-goal striker who dreamed of playing for them",
         "link": "https://www.caughtoffside.com/2026/12/23/patrice-evra-victor-osimhen-manchester-united-transfer-rejection",
-        "last_score": 53,
-        "last_reason": "Recounts past podcast anecdotes and retrospective comments about a missed transfer opportunity rather than a current deal."
+        "last_score": 63,
+        "last_reason": "Retrospective podcast anecdote about a past missed transfer opportunity rather than a current decisive negotiation or official move."
       },
       "url:https://as.com/futbol/videos/bellingham-no-duda-ni-un-segundo-al-elegir-al-mejor-jugador-con-el-que-ha-jugado-f202612-v": {
         "count": 2,
@@ -14940,18 +14940,18 @@
         "last_reason": "Generic opinion piece about a player's choice of best teammate."
       },
       "url:https://bulinews.com/bremen-boss-thioune-defends-estonian-player-the-year-hein-after-mistakes-against-bayern": {
-        "count": 1,
+        "count": 2,
         "title": "Bremen boss Thioune defends “Estonian Player of the Year” Hein after mistakes against Bayern",
         "link": "https://bulinews.com/bremen-boss-thioune-defends-estonian-player-the-year-hein-after-mistakes-against-bayern",
-        "last_score": 38,
-        "last_reason": "Routine award announcement and manager defense after a match."
+        "last_score": 48,
+        "last_reason": "Routine player award announcement without major club decisions or transfer impact."
       },
       "title:bremen boss thioune defends estonian player of the year hein after mistakes against bayern": {
-        "count": 1,
+        "count": 2,
         "title": "Bremen boss Thioune defends “Estonian Player of the Year” Hein after mistakes against Bayern",
         "link": "https://bulinews.com/bremen-boss-thioune-defends-estonian-player-the-year-hein-after-mistakes-against-bayern",
-        "last_score": 38,
-        "last_reason": "Routine award announcement and manager defense after a match."
+        "last_score": 48,
+        "last_reason": "Routine player award announcement without major club decisions or transfer impact."
       }
     },
     "blacklist": {
@@ -22190,6 +22190,30 @@
         "link": "https://as.com/futbol/videos/bellingham-no-duda-ni-un-segundo-al-elegir-al-mejor-jugador-con-el-que-ha-jugado-f202612-v",
         "rejections": 2,
         "reason": "Generic opinion piece about a player's choice of best teammate."
+      },
+      "url:https://www.caughtoffside.com/2026/12/23/patrice-evra-victor-osimhen-manchester-united-transfer-rejection": {
+        "title": "Patrice Evra reveals Man United turned down chance to sign 183-goal striker who dreamed of playing for them",
+        "link": "https://www.caughtoffside.com/2026/12/23/patrice-evra-victor-osimhen-manchester-united-transfer-rejection",
+        "rejections": 2,
+        "reason": "Retrospective podcast anecdote about a past missed transfer opportunity rather than a current decisive negotiation or official move."
+      },
+      "title:patrice evra reveals man united turned down chance to sign 183-goal striker who dreamed of playing for them": {
+        "title": "Patrice Evra reveals Man United turned down chance to sign 183-goal striker who dreamed of playing for them",
+        "link": "https://www.caughtoffside.com/2026/12/23/patrice-evra-victor-osimhen-manchester-united-transfer-rejection",
+        "rejections": 2,
+        "reason": "Retrospective podcast anecdote about a past missed transfer opportunity rather than a current decisive negotiation or official move."
+      },
+      "url:https://bulinews.com/bremen-boss-thioune-defends-estonian-player-the-year-hein-after-mistakes-against-bayern": {
+        "title": "Bremen boss Thioune defends “Estonian Player of the Year” Hein after mistakes against Bayern",
+        "link": "https://bulinews.com/bremen-boss-thioune-defends-estonian-player-the-year-hein-after-mistakes-against-bayern",
+        "rejections": 2,
+        "reason": "Routine player award announcement without major club decisions or transfer impact."
+      },
+      "title:bremen boss thioune defends estonian player of the year hein after mistakes against bayern": {
+        "title": "Bremen boss Thioune defends “Estonian Player of the Year” Hein after mistakes against Bayern",
+        "link": "https://bulinews.com/bremen-boss-thioune-defends-estonian-player-the-year-hein-after-mistakes-against-bayern",
+        "rejections": 2,
+        "reason": "Routine player award announcement without major club decisions or transfer impact."
       }
     }
   },
@@ -23396,5 +23420,12 @@
     "source": "Football Italia",
     "published": "2026-12-23T21:03:02+00:00",
     "sent_at": "2026-12-23T21:06:35.108440+00:00"
+  },
+  "https://www.caughtoffside.com/2026/12/23/giovanni-leoni-liverpool-january-transfer-fabrizio-romano": {
+    "title": "‘No chance’: Liverpool send clear message to interested clubs as Fabrizio Romano rules out January exit for defender",
+    "normalized_title": "no chance liverpool send clear message to interested clubs as fabrizio romano rules out january exit for defender",
+    "source": "CaughtOffside",
+    "published": "2026-12-23T21:10:45+00:00",
+    "sent_at": "2026-12-23T21:11:19.627819+00:00"
   }
 }
