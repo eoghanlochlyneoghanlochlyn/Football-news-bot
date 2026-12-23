@@ -1,18 +1,4 @@
 {
-  "https://www.footballfancast.com/tottenham-transfers-dion-beljo-update": {
-    "title": "Tottenham ready to pay big for striker as they eye league's top scorer from last season",
-    "normalized_title": "tottenham ready to pay big for striker as they eye leagues top scorer from last season",
-    "source": "FootballFanCast",
-    "published": "2026-12-16T17:41:12+00:00",
-    "sent_at": "2026-12-16T17:46:26.873724+00:00"
-  },
-  "https://www.bbc.co.uk/sport/football/videos/cwkgmjmk5mrdo": {
-    "title": "Why Man City can still play in Europe next season",
-    "normalized_title": "why man city can still play in europe next season",
-    "source": "BBC Sport - Europa League",
-    "published": "2026-12-16T17:44:51+00:00",
-    "sent_at": "2026-12-16T17:46:34.434550+00:00"
-  },
   "https://www.caughtoffside.com/2026/12/16/liverpool-target-cut-price-25m-deal-for-27-year-old-south-american-star": {
     "title": "Liverpool target cut-price £25m deal for 27-year-old South American star",
     "normalized_title": "liverpool target cut-price £25m deal for 27-year-old south american star",
@@ -14562,18 +14548,18 @@
         "last_reason": "Routine transfer interest from unnamed Premier League clubs alongside ongoing contract discussions, lacking a concrete bid or official agreement."
       },
       "url:https://www.footballfancast.com/fabrizio-romano-confirms-liverpool-lamine-camara-transfer-news": {
-        "count": 1,
+        "count": 2,
         "title": "Fabrizio Romano confirms Liverpool are \"seriously interested\" in signing £59m star",
         "link": "https://www.footballfancast.com/fabrizio-romano-confirms-liverpool-lamine-camara-transfer-news",
         "last_score": 63,
-        "last_reason": "General transfer interest and active work on a deal without confirmed bids or agreements."
+        "last_reason": "Routine long-term transfer speculation about a future interest, falling below the publication threshold."
       },
       "title:fabrizio romano confirms liverpool are seriously interested in signing £59m star": {
-        "count": 1,
+        "count": 2,
         "title": "Fabrizio Romano confirms Liverpool are \"seriously interested\" in signing £59m star",
         "link": "https://www.footballfancast.com/fabrizio-romano-confirms-liverpool-lamine-camara-transfer-news",
         "last_score": 63,
-        "last_reason": "General transfer interest and active work on a deal without confirmed bids or agreements."
+        "last_reason": "Routine long-term transfer speculation about a future interest, falling below the publication threshold."
       },
       "url:https://www.footballfancast.com/talks-held-leeds-can-sign-bigger-talent-than-calvert-lewin-sucic": {
         "count": 2,
@@ -14700,6 +14686,20 @@
         "link": "https://football-italia.net/galliani-message-for-mancini-italy-euro-2028",
         "last_score": 65,
         "last_reason": "The piece outlines general plans, statements, and administrative discussions from FIGC President Adriano Galliani rather than a major definitive governance ruling or sanction."
+      },
+      "url:https://bulinews.com/schalke-porath-joins-vfl-osnabruck-noode-set-for-monterey-bay-loan": {
+        "count": 1,
+        "title": "Schalke's Porath joins VfL Osnabrück, Noode set for Monterey Bay loan",
+        "link": "https://bulinews.com/schalke-porath-joins-vfl-osnabruck-noode-set-for-monterey-bay-loan",
+        "last_score": 60,
+        "last_reason": "Routine lower-tier player transfer and loan movement lacking major news significance."
+      },
+      "title:schalkes porath joins vfl osnabrück noode set for monterey bay loan": {
+        "count": 1,
+        "title": "Schalke's Porath joins VfL Osnabrück, Noode set for Monterey Bay loan",
+        "link": "https://bulinews.com/schalke-porath-joins-vfl-osnabruck-noode-set-for-monterey-bay-loan",
+        "last_score": 60,
+        "last_reason": "Routine lower-tier player transfer and loan movement lacking major news significance."
       }
     },
     "blacklist": {
@@ -21554,6 +21554,18 @@
         "link": "https://www.caughtoffside.com/2026/12/23/manchester-united-identify-60m-rated-tottenham-target-as-bruno-fernandes-successor",
         "rejections": 2,
         "reason": "The article discusses general scouting interest and enquiries from multiple clubs regarding Morgan Gibbs-White without any official bid or completed deal."
+      },
+      "url:https://www.footballfancast.com/fabrizio-romano-confirms-liverpool-lamine-camara-transfer-news": {
+        "title": "Fabrizio Romano confirms Liverpool are \"seriously interested\" in signing £59m star",
+        "link": "https://www.footballfancast.com/fabrizio-romano-confirms-liverpool-lamine-camara-transfer-news",
+        "rejections": 2,
+        "reason": "Routine long-term transfer speculation about a future interest, falling below the publication threshold."
+      },
+      "title:fabrizio romano confirms liverpool are seriously interested in signing £59m star": {
+        "title": "Fabrizio Romano confirms Liverpool are \"seriously interested\" in signing £59m star",
+        "link": "https://www.footballfancast.com/fabrizio-romano-confirms-liverpool-lamine-camara-transfer-news",
+        "rejections": 2,
+        "reason": "Routine long-term transfer speculation about a future interest, falling below the publication threshold."
       }
     }
   },
