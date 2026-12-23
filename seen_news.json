@@ -14287,6 +14287,20 @@
         "link": "https://www.101greatgoals.com/football/la-liga/psg-boss-luis-enrique-rules-out-barcelona-return-laughs-off-real-madrid-link-one-spanish-club-hed-like-to-coach",
         "last_score": 53,
         "last_reason": "Manager quotes discussing hypothetical future destinations and routine press conference remarks lack significant news value."
+      },
+      "url:https://bulinews.com/leverkusen-talisman-maza-very-happy-linked-psg-amongst-others": {
+        "count": 1,
+        "title": "Leverkusen talisman Maza \"very happy\" to be linked with PSG amongst others",
+        "link": "https://bulinews.com/leverkusen-talisman-maza-very-happy-linked-psg-amongst-others",
+        "last_score": 58,
+        "last_reason": "Vague transfer speculation and player comments regarding general interest."
+      },
+      "title:leverkusen talisman maza very happy to be linked with psg amongst others": {
+        "count": 1,
+        "title": "Leverkusen talisman Maza \"very happy\" to be linked with PSG amongst others",
+        "link": "https://bulinews.com/leverkusen-talisman-maza-very-happy-linked-psg-amongst-others",
+        "last_score": 58,
+        "last_reason": "Vague transfer speculation and player comments regarding general interest."
       }
     },
     "blacklist": {
@@ -21695,5 +21709,19 @@
     "source": "Football Italia",
     "published": "2026-12-23T15:27:45+00:00",
     "sent_at": "2026-12-23T15:31:57.548332+00:00"
+  },
+  "https://www.bbc.co.uk/sport/football/articles/cqm22yl2gp78o": {
+    "title": "Ekitike, Bradley recovery 'slower than expected' - Iraola",
+    "normalized_title": "ekitike bradley recovery slower than expected - iraola",
+    "source": "BBC Sport",
+    "published": "2026-12-23T15:34:40+00:00",
+    "sent_at": "2026-12-23T15:41:10.786937+00:00"
+  },
+  "https://www.caughtoffside.com/2026/12/23/liverpool-emerge-as-favourites-to-sign-la-liga-star-in-potential-e30m-january-deal": {
+    "title": "Liverpool emerge as favourites to sign La Liga star in potential €30m January deal",
+    "normalized_title": "liverpool emerge as favourites to sign la liga star in potential €30m january deal",
+    "source": "CaughtOffside",
+    "published": "2026-12-23T15:35:13+00:00",
+    "sent_at": "2026-12-23T15:41:23.660032+00:00"
   }
 }
