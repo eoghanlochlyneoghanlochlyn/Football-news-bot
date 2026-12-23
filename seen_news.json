@@ -14135,18 +14135,32 @@
         "last_reason": "Match previews, predictions, and opinion pieces are excluded from publication."
       },
       "url:https://www.football365.com/news/man-utd-green-light-five-january-transfers-deals-terminated-mediawatch": {
-        "count": 1,
+        "count": 2,
         "title": "Man Utd ‘green light for five £229m January transfers’ revealed as two deals TERMINATED",
         "link": "https://www.football365.com/news/man-utd-green-light-five-january-transfers-deals-terminated-mediawatch",
-        "last_score": 23,
-        "last_reason": "The item is speculative transfer gossip and an unhinged fantasy dream XI rather than concrete news."
+        "last_score": 28,
+        "last_reason": "Speculative dream XI and transfer gossip lacking credible official news value."
       },
       "title:man utd green light for five £229m january transfers revealed as two deals terminated": {
-        "count": 1,
+        "count": 2,
         "title": "Man Utd ‘green light for five £229m January transfers’ revealed as two deals TERMINATED",
         "link": "https://www.football365.com/news/man-utd-green-light-five-january-transfers-deals-terminated-mediawatch",
-        "last_score": 23,
-        "last_reason": "The item is speculative transfer gossip and an unhinged fantasy dream XI rather than concrete news."
+        "last_score": 28,
+        "last_reason": "Speculative dream XI and transfer gossip lacking credible official news value."
+      },
+      "url:https://football-italia.net/malen-could-become-romas-highest-paid-player": {
+        "count": 1,
+        "title": "Malen could become Roma’s highest-paid player with new contract to fend off Man United",
+        "link": "https://football-italia.net/malen-could-become-romas-highest-paid-player",
+        "last_score": 63,
+        "last_reason": "Routine contract extension talks and transfer speculation regarding Manchester United interest without a confirmed agreement."
+      },
+      "title:malen could become romas highest-paid player with new contract to fend off man united": {
+        "count": 1,
+        "title": "Malen could become Roma’s highest-paid player with new contract to fend off Man United",
+        "link": "https://football-italia.net/malen-could-become-romas-highest-paid-player",
+        "last_score": 63,
+        "last_reason": "Routine contract extension talks and transfer speculation regarding Manchester United interest without a confirmed agreement."
       }
     },
     "blacklist": {
@@ -20161,6 +20175,18 @@
         "link": "https://www.101greatgoals.com/football/premier-league/premier-league-predictions-arsenal-march-on-manchester-city-liverpool-win-festive-woe-for-sorry-manchester-united",
         "rejections": 2,
         "reason": "Match previews, predictions, and opinion pieces are excluded from publication."
+      },
+      "url:https://www.football365.com/news/man-utd-green-light-five-january-transfers-deals-terminated-mediawatch": {
+        "title": "Man Utd ‘green light for five £229m January transfers’ revealed as two deals TERMINATED",
+        "link": "https://www.football365.com/news/man-utd-green-light-five-january-transfers-deals-terminated-mediawatch",
+        "rejections": 2,
+        "reason": "Speculative dream XI and transfer gossip lacking credible official news value."
+      },
+      "title:man utd green light for five £229m january transfers revealed as two deals terminated": {
+        "title": "Man Utd ‘green light for five £229m January transfers’ revealed as two deals TERMINATED",
+        "link": "https://www.football365.com/news/man-utd-green-light-five-january-transfers-deals-terminated-mediawatch",
+        "rejections": 2,
+        "reason": "Speculative dream XI and transfer gossip lacking credible official news value."
       }
     }
   },
