@@ -1,11 +1,4 @@
 {
-  "https://bulinews.com/borussia-dortmund-midfielder-reportedly-offered-inter": {
-    "title": "Borussia Dortmund midfielder reportedly offered to Inter",
-    "normalized_title": "borussia dortmund midfielder reportedly offered to inter",
-    "source": "Bulinews",
-    "published": "2026-12-16T14:17:00+00:00",
-    "sent_at": "2026-12-16T14:20:50.024717+00:00"
-  },
   "https://frenchfootballweekly.com/2026/12/16/the-psg-nugget-that-shakes-up-luis-enriques-plans-the-crazy-challenge-that-awaits-kylian-mbappe": {
     "title": "The PSG nugget that shakes up Luis Enrique’s plans, the crazy challenge that awaits Kylian Mbappé",
     "normalized_title": "the psg nugget that shakes up luis enriques plans the crazy challenge that awaits kylian mbappé",
@@ -14238,6 +14231,20 @@
         "link": "https://as.com/futbol/videos/le-preguntan-a-luis-enrique-si-entrenaria-al-madrid-f202612-v",
         "last_score": 15,
         "last_reason": "Routine press conference quote and speculation regarding Luis Enrique, which lacks concrete news value."
+      },
+      "url:https://frenchfootballweekly.com/2026/12/23/chelsea-estevaos-surreal-contract-clause-which-questions-his-playing-time": {
+        "count": 1,
+        "title": "Chelsea: Estêvão’s surreal contract clause which questions his playing time",
+        "link": "https://frenchfootballweekly.com/2026/12/23/chelsea-estevaos-surreal-contract-clause-which-questions-his-playing-time",
+        "last_score": 53,
+        "last_reason": "Speculative or opinion-based report concerning a contract clause and playing time without official confirmation."
+      },
+      "title:chelsea estêvãos surreal contract clause which questions his playing time": {
+        "count": 1,
+        "title": "Chelsea: Estêvão’s surreal contract clause which questions his playing time",
+        "link": "https://frenchfootballweekly.com/2026/12/23/chelsea-estevaos-surreal-contract-clause-which-questions-his-playing-time",
+        "last_score": 53,
+        "last_reason": "Speculative or opinion-based report concerning a contract clause and playing time without official confirmation."
       }
     },
     "blacklist": {
