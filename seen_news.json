@@ -1,11 +1,4 @@
 {
-  "https://frenchfootballweekly.com/2026/12/16/mercato-free-offensive-reinforcement-for-om": {
-    "title": "Mercato: Free offensive reinforcement for OM?",
-    "normalized_title": "mercato free offensive reinforcement for om",
-    "source": "French Football Weekly",
-    "published": "2026-12-16T17:20:21+00:00",
-    "sent_at": "2026-12-16T17:22:50.288891+00:00"
-  },
   "https://football-italia.net/iraola-confirms-chiesas-out-of-favour-status": {
     "title": "Iraola confirms Chiesa’s out-of-favour status at Liverpool: ‘Don’t give up’",
     "normalized_title": "iraola confirms chiesas out-of-favour status at liverpool dont give up",
@@ -14618,46 +14611,60 @@
         "last_reason": "Pundit commentary and opinion piece regarding Leeds United and Dominic Calvert-Lewin."
       },
       "url:https://thehardtackle.com/transfer-news/2026/12/23/everton-hesitant-to-sell-michael-keane-amid-crystal-palace-links": {
-        "count": 1,
+        "count": 2,
         "title": "Everton hesitant to sell Michael Keane amid Crystal Palace links",
         "link": "https://thehardtackle.com/transfer-news/2026/12/23/everton-hesitant-to-sell-michael-keane-amid-crystal-palace-links",
         "last_score": 40,
-        "last_reason": "Routine speculation regarding Everton's reluctance to sell Michael Keane to Crystal Palace."
+        "last_reason": "Routine transfer speculation regarding Crystal Palace's interest in Everton's Michael Keane without a confirmed bid or advanced negotiation."
       },
       "title:everton hesitant to sell michael keane amid crystal palace links": {
-        "count": 1,
+        "count": 2,
         "title": "Everton hesitant to sell Michael Keane amid Crystal Palace links",
         "link": "https://thehardtackle.com/transfer-news/2026/12/23/everton-hesitant-to-sell-michael-keane-amid-crystal-palace-links",
         "last_score": 40,
-        "last_reason": "Routine speculation regarding Everton's reluctance to sell Michael Keane to Crystal Palace."
+        "last_reason": "Routine transfer speculation regarding Crystal Palace's interest in Everton's Michael Keane without a confirmed bid or advanced negotiation."
       },
       "url:https://bulinews.com/frankfurt-prepare-for-flash-sales-revenue-priority": {
-        "count": 1,
+        "count": 2,
         "title": "Eintracht Frankfurt prepare for flash sales with revenue a priority",
         "link": "https://bulinews.com/frankfurt-prepare-for-flash-sales-revenue-priority",
         "last_score": 35,
-        "last_reason": "Vague speculation about Eintracht Frankfurt preparing for player sales to generate revenue."
+        "last_reason": "Vague speculation regarding potential player sales by Eintracht Frankfurt for revenue generation."
       },
       "title:eintracht frankfurt prepare for flash sales with revenue a priority": {
-        "count": 1,
+        "count": 2,
         "title": "Eintracht Frankfurt prepare for flash sales with revenue a priority",
         "link": "https://bulinews.com/frankfurt-prepare-for-flash-sales-revenue-priority",
         "last_score": 35,
-        "last_reason": "Vague speculation about Eintracht Frankfurt preparing for player sales to generate revenue."
+        "last_reason": "Vague speculation regarding potential player sales by Eintracht Frankfurt for revenue generation."
       },
       "url:https://frenchfootballweekly.com/2026/12/23/vitinha-what-happened-to-this-big-om-flop": {
-        "count": 1,
+        "count": 2,
         "title": "Vitinha, what happened to this big OM flop?",
         "link": "https://frenchfootballweekly.com/2026/12/23/vitinha-what-happened-to-this-big-om-flop",
-        "last_score": 10,
-        "last_reason": "Retrospective opinion piece about a former player, lacking current news value."
+        "last_score": 20,
+        "last_reason": "Retrospective opinion piece about a former player's performance."
       },
       "title:vitinha what happened to this big om flop": {
-        "count": 1,
+        "count": 2,
         "title": "Vitinha, what happened to this big OM flop?",
         "link": "https://frenchfootballweekly.com/2026/12/23/vitinha-what-happened-to-this-big-om-flop",
-        "last_score": 10,
-        "last_reason": "Retrospective opinion piece about a former player, lacking current news value."
+        "last_score": 20,
+        "last_reason": "Retrospective opinion piece about a former player's performance."
+      },
+      "url:https://frenchfootballweekly.com/2026/12/23/from-c1-with-plea-and-thuram-to-bottom-of-the-bundesliga-the-terrible-descent-into-hell-of-borussia-monchengladbach": {
+        "count": 1,
+        "title": "From C1 with Pléa and Thuram to bottom of the Bundesliga: the terrible descent into hell of Borussia Mönchengladbach",
+        "link": "https://frenchfootballweekly.com/2026/12/23/from-c1-with-plea-and-thuram-to-bottom-of-the-bundesliga-the-terrible-descent-into-hell-of-borussia-monchengladbach",
+        "last_score": 20,
+        "last_reason": "Historical review and evergreen analysis of Borussia Mönchengladbach's struggles."
+      },
+      "title:from c1 with pléa and thuram to bottom of the bundesliga the terrible descent into hell of borussia mönchengladbach": {
+        "count": 1,
+        "title": "From C1 with Pléa and Thuram to bottom of the Bundesliga: the terrible descent into hell of Borussia Mönchengladbach",
+        "link": "https://frenchfootballweekly.com/2026/12/23/from-c1-with-plea-and-thuram-to-bottom-of-the-bundesliga-the-terrible-descent-into-hell-of-borussia-monchengladbach",
+        "last_score": 20,
+        "last_reason": "Historical review and evergreen analysis of Borussia Mönchengladbach's struggles."
       }
     },
     "blacklist": {
@@ -21416,6 +21423,42 @@
         "link": "https://www.footballfancast.com/talks-held-leeds-can-sign-bigger-talent-than-calvert-lewin-sucic",
         "rejections": 2,
         "reason": "Pundit commentary and opinion piece regarding Leeds United and Dominic Calvert-Lewin."
+      },
+      "url:https://thehardtackle.com/transfer-news/2026/12/23/everton-hesitant-to-sell-michael-keane-amid-crystal-palace-links": {
+        "title": "Everton hesitant to sell Michael Keane amid Crystal Palace links",
+        "link": "https://thehardtackle.com/transfer-news/2026/12/23/everton-hesitant-to-sell-michael-keane-amid-crystal-palace-links",
+        "rejections": 2,
+        "reason": "Routine transfer speculation regarding Crystal Palace's interest in Everton's Michael Keane without a confirmed bid or advanced negotiation."
+      },
+      "title:everton hesitant to sell michael keane amid crystal palace links": {
+        "title": "Everton hesitant to sell Michael Keane amid Crystal Palace links",
+        "link": "https://thehardtackle.com/transfer-news/2026/12/23/everton-hesitant-to-sell-michael-keane-amid-crystal-palace-links",
+        "rejections": 2,
+        "reason": "Routine transfer speculation regarding Crystal Palace's interest in Everton's Michael Keane without a confirmed bid or advanced negotiation."
+      },
+      "url:https://bulinews.com/frankfurt-prepare-for-flash-sales-revenue-priority": {
+        "title": "Eintracht Frankfurt prepare for flash sales with revenue a priority",
+        "link": "https://bulinews.com/frankfurt-prepare-for-flash-sales-revenue-priority",
+        "rejections": 2,
+        "reason": "Vague speculation regarding potential player sales by Eintracht Frankfurt for revenue generation."
+      },
+      "title:eintracht frankfurt prepare for flash sales with revenue a priority": {
+        "title": "Eintracht Frankfurt prepare for flash sales with revenue a priority",
+        "link": "https://bulinews.com/frankfurt-prepare-for-flash-sales-revenue-priority",
+        "rejections": 2,
+        "reason": "Vague speculation regarding potential player sales by Eintracht Frankfurt for revenue generation."
+      },
+      "url:https://frenchfootballweekly.com/2026/12/23/vitinha-what-happened-to-this-big-om-flop": {
+        "title": "Vitinha, what happened to this big OM flop?",
+        "link": "https://frenchfootballweekly.com/2026/12/23/vitinha-what-happened-to-this-big-om-flop",
+        "rejections": 2,
+        "reason": "Retrospective opinion piece about a former player's performance."
+      },
+      "title:vitinha what happened to this big om flop": {
+        "title": "Vitinha, what happened to this big OM flop?",
+        "link": "https://frenchfootballweekly.com/2026/12/23/vitinha-what-happened-to-this-big-om-flop",
+        "rejections": 2,
+        "reason": "Retrospective opinion piece about a former player's performance."
       }
     }
   },
