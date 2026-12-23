@@ -1,11 +1,4 @@
 {
-  "https://www.football365.com/news/man-utd-takeover-blow-glazers-not-keen-sell-saudi-price": {
-    "title": "Massive Man Utd takeover blow as Glazers ‘not keen to sell’ with Saudi price unacceptable",
-    "normalized_title": "massive man utd takeover blow as glazers not keen to sell with saudi price unacceptable",
-    "source": "Football365",
-    "published": "2026-12-16T14:33:04+00:00",
-    "sent_at": "2026-12-16T14:38:04.868099+00:00"
-  },
   "https://www.caughtoffside.com/2026/12/16/liverpool-rayan-ait-nouri-transfer-agent-meetings-manchester-city": {
     "title": "Agent of €40m Man City star set to meet two Premier League clubs this week, Liverpool mentioned – report",
     "normalized_title": "agent of €40m man city star set to meet two premier league clubs this week liverpool mentioned – report",
@@ -14266,6 +14259,20 @@
         "link": "https://www.caughtoffside.com/2026/12/23/fabrizio-romano-names-lamine-camara-as-liverpool-target-for-2027",
         "last_score": 63,
         "last_reason": "Routine long-term transfer speculation and monitoring without a concrete bid or completed deal."
+      },
+      "url:https://as.com/futbol/primera/laporta-se-lo-pide-todo-f202612-n": {
+        "count": 1,
+        "title": "Laporta se lo pide todo",
+        "link": "https://as.com/futbol/primera/laporta-se-lo-pide-todo-f202612-n",
+        "last_score": 40,
+        "last_reason": "Generic presidential comments and holiday wishes containing no concrete club decisions or news."
+      },
+      "title:laporta se lo pide todo": {
+        "count": 1,
+        "title": "Laporta se lo pide todo",
+        "link": "https://as.com/futbol/primera/laporta-se-lo-pide-todo-f202612-n",
+        "last_score": 40,
+        "last_reason": "Generic presidential comments and holiday wishes containing no concrete club decisions or news."
       }
     },
     "blacklist": {
@@ -21502,5 +21509,19 @@
     "source": "101 Great Goals",
     "published": "2026-12-23T14:09:19+00:00",
     "sent_at": "2026-12-23T14:11:12.630270+00:00"
+  },
+  "https://www.caughtoffside.com/2026/12/23/man-utd-enquire-about-25m-rated-brazilian-ahead-of-january-transfer-window": {
+    "title": "Man Utd enquire about £25m-rated Brazilian ahead of January transfer window",
+    "normalized_title": "man utd enquire about £25m-rated brazilian ahead of january transfer window",
+    "source": "CaughtOffside",
+    "published": "2026-12-23T14:30:00+00:00",
+    "sent_at": "2026-12-23T14:41:21.168323+00:00"
+  },
+  "https://www.football365.com/news/roberto-fernandez-man-utd-espanyol-sale": {
+    "title": "Roberto Fernandez: Man Utd told Espanyol won’t consider 10-goal striker’s sale",
+    "normalized_title": "roberto fernandez man utd told espanyol wont consider 10-goal strikers sale",
+    "source": "Football365",
+    "published": "2026-12-23T14:39:41+00:00",
+    "sent_at": "2026-12-23T14:41:29.705917+00:00"
   }
 }
