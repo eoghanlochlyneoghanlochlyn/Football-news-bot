@@ -14814,18 +14814,32 @@
         "last_reason": "Retrospective player comments on past managerial changes."
       },
       "url:https://www.footballfancast.com/messis-a-big-fan-chelsea-plotting-january-transfer-move-nico-paz": {
-        "count": 1,
+        "count": 2,
         "title": "Messi's a big fan: Chelsea plotting move for £67m star with January deal now possible",
         "link": "https://www.footballfancast.com/messis-a-big-fan-chelsea-plotting-january-transfer-move-nico-paz",
-        "last_score": 68,
-        "last_reason": "Routine transfer speculation linking Chelsea with a player from Como, lacking confirmed bids or decisive negotiations."
+        "last_score": 53,
+        "last_reason": "Routine transfer speculation regarding Chelsea's interest in Nico Paz and a potential January deal."
       },
       "title:messis a big fan chelsea plotting move for £67m star with january deal now possible": {
-        "count": 1,
+        "count": 2,
         "title": "Messi's a big fan: Chelsea plotting move for £67m star with January deal now possible",
         "link": "https://www.footballfancast.com/messis-a-big-fan-chelsea-plotting-january-transfer-move-nico-paz",
-        "last_score": 68,
-        "last_reason": "Routine transfer speculation linking Chelsea with a player from Como, lacking confirmed bids or decisive negotiations."
+        "last_score": 53,
+        "last_reason": "Routine transfer speculation regarding Chelsea's interest in Nico Paz and a potential January deal."
+      },
+      "url:https://www.football365.com/news/sir-alex-ferguson-intervenes-to-pick-new-man-utd-sporting-director-against-pochettino-wishes": {
+        "count": 1,
+        "title": "Sir Alex Ferguson intervenes to pick new Man Utd sporting director against Pochettino wishes",
+        "link": "https://www.football365.com/news/sir-alex-ferguson-intervenes-to-pick-new-man-utd-sporting-director-against-pochettino-wishes",
+        "last_score": 63,
+        "last_reason": "Summary is too brief and lacks concrete details regarding Sir Alex Ferguson's reported intervention or official club confirmations."
+      },
+      "title:sir alex ferguson intervenes to pick new man utd sporting director against pochettino wishes": {
+        "count": 1,
+        "title": "Sir Alex Ferguson intervenes to pick new Man Utd sporting director against Pochettino wishes",
+        "link": "https://www.football365.com/news/sir-alex-ferguson-intervenes-to-pick-new-man-utd-sporting-director-against-pochettino-wishes",
+        "last_score": 63,
+        "last_reason": "Summary is too brief and lacks concrete details regarding Sir Alex Ferguson's reported intervention or official club confirmations."
       }
     },
     "blacklist": {
@@ -21932,6 +21946,18 @@
         "link": "https://www.football365.com/news/lammens-man-utd-did-what-wanted-carrick-pochettino-shock",
         "rejections": 2,
         "reason": "Retrospective player comments on past managerial changes."
+      },
+      "url:https://www.footballfancast.com/messis-a-big-fan-chelsea-plotting-january-transfer-move-nico-paz": {
+        "title": "Messi's a big fan: Chelsea plotting move for £67m star with January deal now possible",
+        "link": "https://www.footballfancast.com/messis-a-big-fan-chelsea-plotting-january-transfer-move-nico-paz",
+        "rejections": 2,
+        "reason": "Routine transfer speculation regarding Chelsea's interest in Nico Paz and a potential January deal."
+      },
+      "title:messis a big fan chelsea plotting move for £67m star with january deal now possible": {
+        "title": "Messi's a big fan: Chelsea plotting move for £67m star with January deal now possible",
+        "link": "https://www.footballfancast.com/messis-a-big-fan-chelsea-plotting-january-transfer-move-nico-paz",
+        "rejections": 2,
+        "reason": "Routine transfer speculation regarding Chelsea's interest in Nico Paz and a potential January deal."
       }
     }
   },
