@@ -1,11 +1,4 @@
 {
-  "https://www.caughtoffside.com/2026/12/16/arsenal-lead-race-for-17-year-old-defensive-prospect-after-repeated-scouting-trips": {
-    "title": "Arsenal lead race for 17-year-old defensive prospect after repeated scouting trips",
-    "normalized_title": "arsenal lead race for 17-year-old defensive prospect after repeated scouting trips",
-    "source": "CaughtOffside",
-    "published": "2026-12-16T16:51:08+00:00",
-    "sent_at": "2026-12-16T16:56:17.294025+00:00"
-  },
   "https://www.101greatgoals.com/football/al-fayha-1-2-al-nassr-postecoglous-side-in-front-at-half-time-but-ronaldo-not-among-the-goals-yet": {
     "title": "Al-Fayha 1-2 Al-Nassr: Postecoglou’s side in front at half-time but Ronaldo not among the goals…yet",
     "normalized_title": "al-fayha 1-2 al-nassr postecoglous side in front at half-time but ronaldo not among the goals…yet",
@@ -14532,6 +14525,20 @@
         "link": "https://as.com/futbol/fotorrelato/las-fotos-con-las-que-el-real-madrid-felicita-la-navidad-f202612-f",
         "last_score": 18,
         "last_reason": "Routine promotional holiday message and greetings from Real Madrid's club president."
+      },
+      "url:https://bulinews.com/stuttgart-chief-wehrle-fully-convinced-hoeness-amid-turbulent-season": {
+        "count": 1,
+        "title": "Stuttgart chief Wehrle \"fully convinced\" by Hoeneß amid turbulent season",
+        "link": "https://bulinews.com/stuttgart-chief-wehrle-fully-convinced-hoeness-amid-turbulent-season",
+        "last_score": 50,
+        "last_reason": "Routine vote of confidence from a club chief for their manager during a turbulent season, lacking a major structural decision."
+      },
+      "title:stuttgart chief wehrle fully convinced by hoeneß amid turbulent season": {
+        "count": 1,
+        "title": "Stuttgart chief Wehrle \"fully convinced\" by Hoeneß amid turbulent season",
+        "link": "https://bulinews.com/stuttgart-chief-wehrle-fully-convinced-hoeness-amid-turbulent-season",
+        "last_score": 50,
+        "last_reason": "Routine vote of confidence from a club chief for their manager during a turbulent season, lacking a major structural decision."
       }
     },
     "blacklist": {
@@ -22274,5 +22281,12 @@
     "source": "CaughtOffside",
     "published": "2026-12-23T16:38:34+00:00",
     "sent_at": "2026-12-23T16:41:39.566778+00:00"
+  },
+  "https://football-italia.net/report-bremer-targeted-by-manchester-united": {
+    "title": "Report Bremer targeted by Manchester United as Juventus set €50m asking price",
+    "normalized_title": "report bremer targeted by manchester united as juventus set €50m asking price",
+    "source": "Football Italia",
+    "published": "2026-12-23T16:51:14+00:00",
+    "sent_at": "2026-12-23T16:56:30.704890+00:00"
   }
 }
