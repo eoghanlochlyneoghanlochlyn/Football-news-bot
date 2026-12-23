@@ -1,11 +1,4 @@
 {
-  "https://bulinews.com/union-berlin-defender-makes-progress-recovering-calf-injury": {
-    "title": "Union Berlin defender makes progress in recovering from calf injury",
-    "normalized_title": "union berlin defender makes progress in recovering from calf injury",
-    "source": "Bulinews",
-    "published": "2026-12-16T17:12:00+00:00",
-    "sent_at": "2026-12-16T17:16:28.993326+00:00"
-  },
   "https://frenchfootballweekly.com/2026/12/16/mercato-free-offensive-reinforcement-for-om": {
     "title": "Mercato: Free offensive reinforcement for OM?",
     "normalized_title": "mercato free offensive reinforcement for om",
@@ -14611,18 +14604,60 @@
         "last_reason": "General transfer interest and active work on a deal without confirmed bids or agreements."
       },
       "url:https://www.footballfancast.com/talks-held-leeds-can-sign-bigger-talent-than-calvert-lewin-sucic": {
-        "count": 1,
+        "count": 2,
         "title": "Leeds can sign a bigger talent than Calvert-Lewin for £54m",
         "link": "https://www.footballfancast.com/talks-held-leeds-can-sign-bigger-talent-than-calvert-lewin-sucic",
-        "last_score": 30,
-        "last_reason": "Pundit opinion and speculative talk regarding Leeds United transfer possibilities."
+        "last_score": 20,
+        "last_reason": "Pundit commentary and opinion piece regarding Leeds United and Dominic Calvert-Lewin."
       },
       "title:leeds can sign a bigger talent than calvert-lewin for £54m": {
-        "count": 1,
+        "count": 2,
         "title": "Leeds can sign a bigger talent than Calvert-Lewin for £54m",
         "link": "https://www.footballfancast.com/talks-held-leeds-can-sign-bigger-talent-than-calvert-lewin-sucic",
-        "last_score": 30,
-        "last_reason": "Pundit opinion and speculative talk regarding Leeds United transfer possibilities."
+        "last_score": 20,
+        "last_reason": "Pundit commentary and opinion piece regarding Leeds United and Dominic Calvert-Lewin."
+      },
+      "url:https://thehardtackle.com/transfer-news/2026/12/23/everton-hesitant-to-sell-michael-keane-amid-crystal-palace-links": {
+        "count": 1,
+        "title": "Everton hesitant to sell Michael Keane amid Crystal Palace links",
+        "link": "https://thehardtackle.com/transfer-news/2026/12/23/everton-hesitant-to-sell-michael-keane-amid-crystal-palace-links",
+        "last_score": 40,
+        "last_reason": "Routine speculation regarding Everton's reluctance to sell Michael Keane to Crystal Palace."
+      },
+      "title:everton hesitant to sell michael keane amid crystal palace links": {
+        "count": 1,
+        "title": "Everton hesitant to sell Michael Keane amid Crystal Palace links",
+        "link": "https://thehardtackle.com/transfer-news/2026/12/23/everton-hesitant-to-sell-michael-keane-amid-crystal-palace-links",
+        "last_score": 40,
+        "last_reason": "Routine speculation regarding Everton's reluctance to sell Michael Keane to Crystal Palace."
+      },
+      "url:https://bulinews.com/frankfurt-prepare-for-flash-sales-revenue-priority": {
+        "count": 1,
+        "title": "Eintracht Frankfurt prepare for flash sales with revenue a priority",
+        "link": "https://bulinews.com/frankfurt-prepare-for-flash-sales-revenue-priority",
+        "last_score": 35,
+        "last_reason": "Vague speculation about Eintracht Frankfurt preparing for player sales to generate revenue."
+      },
+      "title:eintracht frankfurt prepare for flash sales with revenue a priority": {
+        "count": 1,
+        "title": "Eintracht Frankfurt prepare for flash sales with revenue a priority",
+        "link": "https://bulinews.com/frankfurt-prepare-for-flash-sales-revenue-priority",
+        "last_score": 35,
+        "last_reason": "Vague speculation about Eintracht Frankfurt preparing for player sales to generate revenue."
+      },
+      "url:https://frenchfootballweekly.com/2026/12/23/vitinha-what-happened-to-this-big-om-flop": {
+        "count": 1,
+        "title": "Vitinha, what happened to this big OM flop?",
+        "link": "https://frenchfootballweekly.com/2026/12/23/vitinha-what-happened-to-this-big-om-flop",
+        "last_score": 10,
+        "last_reason": "Retrospective opinion piece about a former player, lacking current news value."
+      },
+      "title:vitinha what happened to this big om flop": {
+        "count": 1,
+        "title": "Vitinha, what happened to this big OM flop?",
+        "link": "https://frenchfootballweekly.com/2026/12/23/vitinha-what-happened-to-this-big-om-flop",
+        "last_score": 10,
+        "last_reason": "Retrospective opinion piece about a former player, lacking current news value."
       }
     },
     "blacklist": {
@@ -21369,6 +21404,18 @@
         "link": "https://www.footballfancast.com/arsenal-join-transfer-race-to-sign-gianluca-prestianni-nusa",
         "rejections": 2,
         "reason": "Speculative link regarding Arsenal looking at a player as an alternative option."
+      },
+      "url:https://www.footballfancast.com/talks-held-leeds-can-sign-bigger-talent-than-calvert-lewin-sucic": {
+        "title": "Leeds can sign a bigger talent than Calvert-Lewin for £54m",
+        "link": "https://www.footballfancast.com/talks-held-leeds-can-sign-bigger-talent-than-calvert-lewin-sucic",
+        "rejections": 2,
+        "reason": "Pundit commentary and opinion piece regarding Leeds United and Dominic Calvert-Lewin."
+      },
+      "title:leeds can sign a bigger talent than calvert-lewin for £54m": {
+        "title": "Leeds can sign a bigger talent than Calvert-Lewin for £54m",
+        "link": "https://www.footballfancast.com/talks-held-leeds-can-sign-bigger-talent-than-calvert-lewin-sucic",
+        "rejections": 2,
+        "reason": "Pundit commentary and opinion piece regarding Leeds United and Dominic Calvert-Lewin."
       }
     }
   },
