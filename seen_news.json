@@ -1,11 +1,4 @@
 {
-  "https://www.transfermarkt.co.uk/ivan-toney-surpasses-cristiano-ronaldo-by-smashing-saudi-pro-league-scoring-record/view/news/492493": {
-    "title": "Ivan Toney surpasses Cristiano Ronaldo by smashing Saudi Pro League record",
-    "normalized_title": "ivan toney surpasses cristiano ronaldo by smashing saudi pro league record",
-    "source": "Transfermarkt",
-    "published": "2026-12-16T12:33:48+00:00",
-    "sent_at": "2026-12-16T12:46:25.557359+00:00"
-  },
   "https://football-italia.net/como-interested-in-january-loan-for-emegha": {
     "title": "Como interested in January loan for Chelsea striker Emegha",
     "normalized_title": "como interested in january loan for chelsea striker emegha",
@@ -14182,6 +14175,20 @@
         "link": "https://www.football365.com/news/man-city-ffp-expert-appropriate-punishment-claim-appeal-hearing-settlement-off",
         "last_score": 58,
         "last_reason": "Opinion and analysis from a finance expert regarding an ongoing FFP case rather than a final official ruling."
+      },
+      "url:https://football-italia.net/pirlo-umtiti-among-names-linked-with-lecce": {
+        "count": 1,
+        "title": "Pirlo and Umtiti among names linked with Lecce job after Cannavaro snub",
+        "link": "https://football-italia.net/pirlo-umtiti-among-names-linked-with-lecce",
+        "last_score": 60,
+        "last_reason": "Vague managerial speculation linking various candidates (Pirlo, Umtiti) to the Lecce job without a confirmed appointment."
+      },
+      "title:pirlo and umtiti among names linked with lecce job after cannavaro snub": {
+        "count": 1,
+        "title": "Pirlo and Umtiti among names linked with Lecce job after Cannavaro snub",
+        "link": "https://football-italia.net/pirlo-umtiti-among-names-linked-with-lecce",
+        "last_score": 60,
+        "last_reason": "Vague managerial speculation linking various candidates (Pirlo, Umtiti) to the Lecce job without a confirmed appointment."
       }
     },
     "blacklist": {
@@ -21205,5 +21212,12 @@
     "source": "French Football Weekly",
     "published": "2026-12-23T12:20:22+00:00",
     "sent_at": "2026-12-23T12:21:29.708541+00:00"
+  },
+  "https://www.football365.com/news/man-city-ffp-expert-appropriate-punishment-claim-appeal-hearing-settlement-off": {
+    "title": "Man City FFP: Expert makes ‘appropriate punishment’ claim after appeal hearing with settlement off",
+    "normalized_title": "man city ffp expert makes appropriate punishment claim after appeal hearing with settlement off",
+    "source": "Football365",
+    "published": "2026-12-23T12:43:25+00:00",
+    "sent_at": "2026-12-23T12:51:13.112100+00:00"
   }
 }
