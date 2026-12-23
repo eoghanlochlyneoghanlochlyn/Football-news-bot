@@ -14674,18 +14674,18 @@
         "last_reason": "Routine transfer speculation and reported interest regarding Ivan Toney and Manchester United without a completed deal."
       },
       "url:https://frenchfootballweekly.com/2026/12/23/juventus-despite-the-victory-against-roma-luciano-spalletti-expects-even-more": {
-        "count": 1,
+        "count": 2,
         "title": "Juventus: despite the victory against Roma, Luciano Spalletti expects even more",
         "link": "https://frenchfootballweekly.com/2026/12/23/juventus-despite-the-victory-against-roma-luciano-spalletti-expects-even-more",
-        "last_score": 48,
-        "last_reason": "Routine post-match comments from a manager after a victory do not meet the threshold for important news."
+        "last_score": 53,
+        "last_reason": "Routine post-match manager comments following Juventus's win over Roma do not meet the major news threshold."
       },
       "title:juventus despite the victory against roma luciano spalletti expects even more": {
-        "count": 1,
+        "count": 2,
         "title": "Juventus: despite the victory against Roma, Luciano Spalletti expects even more",
         "link": "https://frenchfootballweekly.com/2026/12/23/juventus-despite-the-victory-against-roma-luciano-spalletti-expects-even-more",
-        "last_score": 48,
-        "last_reason": "Routine post-match comments from a manager after a victory do not meet the threshold for important news."
+        "last_score": 53,
+        "last_reason": "Routine post-match manager comments following Juventus's win over Roma do not meet the major news threshold."
       }
     },
     "blacklist": {
@@ -21576,6 +21576,18 @@
         "link": "https://www.caughtoffside.com/2026/12/23/24-goals-in-23-games-prolific-striker-now-open-to-manchester-united-switch",
         "rejections": 2,
         "reason": "Routine transfer speculation and reported interest regarding Ivan Toney and Manchester United without a completed deal."
+      },
+      "url:https://frenchfootballweekly.com/2026/12/23/juventus-despite-the-victory-against-roma-luciano-spalletti-expects-even-more": {
+        "title": "Juventus: despite the victory against Roma, Luciano Spalletti expects even more",
+        "link": "https://frenchfootballweekly.com/2026/12/23/juventus-despite-the-victory-against-roma-luciano-spalletti-expects-even-more",
+        "rejections": 2,
+        "reason": "Routine post-match manager comments following Juventus's win over Roma do not meet the major news threshold."
+      },
+      "title:juventus despite the victory against roma luciano spalletti expects even more": {
+        "title": "Juventus: despite the victory against Roma, Luciano Spalletti expects even more",
+        "link": "https://frenchfootballweekly.com/2026/12/23/juventus-despite-the-victory-against-roma-luciano-spalletti-expects-even-more",
+        "rejections": 2,
+        "reason": "Routine post-match manager comments following Juventus's win over Roma do not meet the major news threshold."
       }
     }
   },
