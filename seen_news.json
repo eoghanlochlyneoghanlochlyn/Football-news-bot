@@ -1,25 +1,4 @@
 {
-  "https://www.footballfancast.com/arsenal-in-alvarez-talks-better-signing-than-vinicius-junior": {
-    "title": "Arsenal in ongoing talks to seal a better signing than Vinicius Junior",
-    "normalized_title": "arsenal in ongoing talks to seal a better signing than vinicius junior",
-    "source": "FootballFanCast",
-    "published": "2026-12-16T20:45:12+00:00",
-    "sent_at": "2026-12-16T20:46:11.036422+00:00"
-  },
-  "https://www.footballfancast.com/spurs-transfer-talks-to-sign-biggest-superstar-since-kane-samu-aghehowa": {
-    "title": "Spurs hold talks to sign their biggest superstar since Kane",
-    "normalized_title": "spurs hold talks to sign their biggest superstar since kane",
-    "source": "FootballFanCast",
-    "published": "2026-12-16T20:45:12+00:00",
-    "sent_at": "2026-12-16T20:46:18.098820+00:00"
-  },
-  "https://www.101greatgoals.com/football/liverpool-2-0-bournemouth-reds-take-control-of-efl-cup-tie": {
-    "title": "Liverpool 2-0 Bournemouth: Reds take control of EFL Cup tie",
-    "normalized_title": "liverpool 2-0 bournemouth reds take control of efl cup tie",
-    "source": "101 Great Goals",
-    "published": "2026-12-16T20:49:38+00:00",
-    "sent_at": "2026-12-16T20:50:49.923126+00:00"
-  },
   "https://www.caughtoffside.com/2026/12/16/james-mcconnell-victor-munoz-liverpool-bournemouth-bbc-reaction": {
     "title": "‘That is brilliant’: BBC reporter blown away by what two Liverpool players did against Bournemouth in the first half",
     "normalized_title": "that is brilliant bbc reporter blown away by what two liverpool players did against bournemouth in the first half",
@@ -14931,6 +14910,48 @@
         "link": "https://football-italia.net/tchatchoua-wolverhampton-situation-udinese",
         "last_score": 65,
         "last_reason": "Routine transfer speculation regarding ongoing talks between Udinese and Wolverhampton Wanderers with no completed deal."
+      },
+      "url:https://www.cbssports.com/soccer/news/nwsl-holiday-wish-list-what-league-find-under-tree": {
+        "count": 1,
+        "title": "NWSL holiday wish list: What the league should be hoping to find under the tree",
+        "link": "https://www.cbssports.com/soccer/news/nwsl-holiday-wish-list-what-league-find-under-tree",
+        "last_score": 10,
+        "last_reason": "Holiday wish list and promotional content with no concrete news value."
+      },
+      "title:nwsl holiday wish list what the league should be hoping to find under the tree": {
+        "count": 1,
+        "title": "NWSL holiday wish list: What the league should be hoping to find under the tree",
+        "link": "https://www.cbssports.com/soccer/news/nwsl-holiday-wish-list-what-league-find-under-tree",
+        "last_score": 10,
+        "last_reason": "Holiday wish list and promotional content with no concrete news value."
+      },
+      "url:https://www.caughtoffside.com/2026/12/23/patrice-evra-victor-osimhen-manchester-united-transfer-rejection": {
+        "count": 1,
+        "title": "Patrice Evra reveals Man United turned down chance to sign 183-goal striker who dreamed of playing for them",
+        "link": "https://www.caughtoffside.com/2026/12/23/patrice-evra-victor-osimhen-manchester-united-transfer-rejection",
+        "last_score": 53,
+        "last_reason": "Recounts past podcast anecdotes and retrospective comments about a missed transfer opportunity rather than a current deal."
+      },
+      "title:patrice evra reveals man united turned down chance to sign 183-goal striker who dreamed of playing for them": {
+        "count": 1,
+        "title": "Patrice Evra reveals Man United turned down chance to sign 183-goal striker who dreamed of playing for them",
+        "link": "https://www.caughtoffside.com/2026/12/23/patrice-evra-victor-osimhen-manchester-united-transfer-rejection",
+        "last_score": 53,
+        "last_reason": "Recounts past podcast anecdotes and retrospective comments about a missed transfer opportunity rather than a current deal."
+      },
+      "url:https://as.com/futbol/videos/bellingham-no-duda-ni-un-segundo-al-elegir-al-mejor-jugador-con-el-que-ha-jugado-f202612-v": {
+        "count": 1,
+        "title": "Bellingham no duda ni un segundo al elegir al mejor jugador con el que ha jugado",
+        "link": "https://as.com/futbol/videos/bellingham-no-duda-ni-un-segundo-al-elegir-al-mejor-jugador-con-el-que-ha-jugado-f202612-v",
+        "last_score": 15,
+        "last_reason": "Routine player quote/trivia about his best teammate, lacking significant news value."
+      },
+      "title:bellingham no duda ni un segundo al elegir al mejor jugador con el que ha jugado": {
+        "count": 1,
+        "title": "Bellingham no duda ni un segundo al elegir al mejor jugador con el que ha jugado",
+        "link": "https://as.com/futbol/videos/bellingham-no-duda-ni-un-segundo-al-elegir-al-mejor-jugador-con-el-que-ha-jugado-f202612-v",
+        "last_score": 15,
+        "last_reason": "Routine player quote/trivia about his best teammate, lacking significant news value."
       }
     },
     "blacklist": {
