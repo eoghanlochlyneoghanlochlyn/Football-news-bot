@@ -14947,18 +14947,18 @@
         "last_reason": "Routine player award announcement without major club decisions or transfer impact."
       },
       "url:https://as.com/futbol/vamos-a-luchar-por-todo-f202612-n": {
-        "count": 1,
+        "count": 2,
         "title": "“¡Vamos a luchar por todo!\"",
         "link": "https://as.com/futbol/vamos-a-luchar-por-todo-f202612-n",
-        "last_score": 50,
-        "last_reason": "Routine holiday greeting message and generic optimistic quotes from management without material new club decisions."
+        "last_score": 45,
+        "last_reason": "Routine Christmas greetings and standard motivational statements from club figures without significant hard news."
       },
       "title:¡vamos a luchar por todo": {
-        "count": 1,
+        "count": 2,
         "title": "“¡Vamos a luchar por todo!\"",
         "link": "https://as.com/futbol/vamos-a-luchar-por-todo-f202612-n",
-        "last_score": 50,
-        "last_reason": "Routine holiday greeting message and generic optimistic quotes from management without material new club decisions."
+        "last_score": 45,
+        "last_reason": "Routine Christmas greetings and standard motivational statements from club figures without significant hard news."
       }
     },
     "blacklist": {
@@ -22221,6 +22221,18 @@
         "link": "https://bulinews.com/bremen-boss-thioune-defends-estonian-player-the-year-hein-after-mistakes-against-bayern",
         "rejections": 2,
         "reason": "Routine player award announcement without major club decisions or transfer impact."
+      },
+      "url:https://as.com/futbol/vamos-a-luchar-por-todo-f202612-n": {
+        "title": "“¡Vamos a luchar por todo!\"",
+        "link": "https://as.com/futbol/vamos-a-luchar-por-todo-f202612-n",
+        "rejections": 2,
+        "reason": "Routine Christmas greetings and standard motivational statements from club figures without significant hard news."
+      },
+      "title:¡vamos a luchar por todo": {
+        "title": "“¡Vamos a luchar por todo!\"",
+        "link": "https://as.com/futbol/vamos-a-luchar-por-todo-f202612-n",
+        "rejections": 2,
+        "reason": "Routine Christmas greetings and standard motivational statements from club figures without significant hard news."
       }
     }
   },
