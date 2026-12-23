@@ -1,18 +1,4 @@
 {
-  "https://www.football365.com/news/man-utd-romano-heaven-can-leave-january-romano-update": {
-    "title": "Man Utd: Poch starter told he ‘can leave’ in January in huge Romano update",
-    "normalized_title": "man utd poch starter told he can leave in january in huge romano update",
-    "source": "Football365",
-    "published": "2026-12-16T07:35:05+00:00",
-    "sent_at": "2026-12-16T07:41:03.245805+00:00"
-  },
-  "https://www.caughtoffside.com/2026/12/16/liverpool-lead-man-utd-for-alejandro-balde-transfer": {
-    "title": "Liverpool have edge over Man Utd for transfer to replace failed Arne Slot signing",
-    "normalized_title": "liverpool have edge over man utd for transfer to replace failed arne slot signing",
-    "source": "CaughtOffside",
-    "published": "2026-12-16T07:40:26+00:00",
-    "sent_at": "2026-12-16T07:41:15.222546+00:00"
-  },
   "https://www.transfermarkt.co.uk/leeds-united-1st-how-would-the-premier-league-table-look-if-only-english-scorers-counted-/view/news/492408": {
     "title": "Leeds United in 1st place: How would the Premier League table look if only English scorers counted?",
     "normalized_title": "leeds united in 1st place how would the premier league table look if only english scorers counted",
@@ -13932,32 +13918,46 @@
         "last_reason": "Routine transfer speculation regarding Arsenal's interest in Alex Scott and potential midfield departures without concrete bids or agreements."
       },
       "url:https://www.football365.com/news/pochettino-pushing-man-utd-sign-ex-liverpool-striker-shock-january-transfer": {
-        "count": 1,
+        "count": 2,
         "title": "Pochettino ‘pushing’ Man Utd to sign ex-Liverpool striker amid TWO reasons for potential shock transfer",
         "link": "https://www.football365.com/news/pochettino-pushing-man-utd-sign-ex-liverpool-striker-shock-january-transfer",
-        "last_score": 48,
-        "last_reason": "Unsubstantiated transfer speculation and routine rumours regarding Manchester United's interest in Darwin Nunez."
+        "last_score": 58,
+        "last_reason": "Report of a manager pushing for a specific player is speculative transfer rumor without a confirmed bid or agreement."
       },
       "title:pochettino pushing man utd to sign ex-liverpool striker amid two reasons for potential shock transfer": {
-        "count": 1,
+        "count": 2,
         "title": "Pochettino ‘pushing’ Man Utd to sign ex-Liverpool striker amid TWO reasons for potential shock transfer",
         "link": "https://www.football365.com/news/pochettino-pushing-man-utd-sign-ex-liverpool-striker-shock-january-transfer",
-        "last_score": 48,
-        "last_reason": "Unsubstantiated transfer speculation and routine rumours regarding Manchester United's interest in Darwin Nunez."
+        "last_score": 58,
+        "last_reason": "Report of a manager pushing for a specific player is speculative transfer rumor without a confirmed bid or agreement."
       },
       "url:https://www.caughtoffside.com/2026/12/23/de-zerbi-makes-direct-contact-striker-over-tottenham-transfer": {
-        "count": 1,
+        "count": 2,
         "title": "From Italy: De Zerbi makes direct contact with 14-goal striker over Tottenham transfer",
         "link": "https://www.caughtoffside.com/2026/12/23/de-zerbi-makes-direct-contact-striker-over-tottenham-transfer",
-        "last_score": 50,
-        "last_reason": "Speculative transfer report regarding Tottenham's interest and direct contact for a striker, lacking a confirmed bid or agreement."
+        "last_score": 60,
+        "last_reason": "Direct contact by a manager exploring a potential transfer is speculative and lacks any confirmed agreement or bid."
       },
       "title:from italy de zerbi makes direct contact with 14-goal striker over tottenham transfer": {
-        "count": 1,
+        "count": 2,
         "title": "From Italy: De Zerbi makes direct contact with 14-goal striker over Tottenham transfer",
         "link": "https://www.caughtoffside.com/2026/12/23/de-zerbi-makes-direct-contact-striker-over-tottenham-transfer",
-        "last_score": 50,
-        "last_reason": "Speculative transfer report regarding Tottenham's interest and direct contact for a striker, lacking a confirmed bid or agreement."
+        "last_score": 60,
+        "last_reason": "Direct contact by a manager exploring a potential transfer is speculative and lacks any confirmed agreement or bid."
+      },
+      "url:https://as.com/tikitakas/videos/pide-una-foto-a-gavi-y-le-dice-hala-madrid-tienen-que-ver-su-reaccion-f202612-v": {
+        "count": 1,
+        "title": "Pide una foto a Gavi y le dice “Hala Madrid”: tienen que ver su reacción",
+        "link": "https://as.com/tikitakas/videos/pide-una-foto-a-gavi-y-le-dice-hala-madrid-tienen-que-ver-su-reaccion-f202612-v",
+        "last_score": 20,
+        "last_reason": "An anecdote about a fan teasing a player during vacation is trivial social media content and not significant football news."
+      },
+      "title:pide una foto a gavi y le dice hala madrid tienen que ver su reacción": {
+        "count": 1,
+        "title": "Pide una foto a Gavi y le dice “Hala Madrid”: tienen que ver su reacción",
+        "link": "https://as.com/tikitakas/videos/pide-una-foto-a-gavi-y-le-dice-hala-madrid-tienen-que-ver-su-reaccion-f202612-v",
+        "last_score": 20,
+        "last_reason": "An anecdote about a fan teasing a player during vacation is trivial social media content and not significant football news."
       }
     },
     "blacklist": {
@@ -19396,6 +19396,30 @@
         "link": "https://www.caughtoffside.com/2026/12/23/arteta-faces-big-decision-arsenal-plan-strategy-alex-scott",
         "rejections": 2,
         "reason": "Routine transfer speculation regarding Arsenal's interest in Alex Scott and potential midfield departures without concrete bids or agreements."
+      },
+      "url:https://www.football365.com/news/pochettino-pushing-man-utd-sign-ex-liverpool-striker-shock-january-transfer": {
+        "title": "Pochettino ‘pushing’ Man Utd to sign ex-Liverpool striker amid TWO reasons for potential shock transfer",
+        "link": "https://www.football365.com/news/pochettino-pushing-man-utd-sign-ex-liverpool-striker-shock-january-transfer",
+        "rejections": 2,
+        "reason": "Report of a manager pushing for a specific player is speculative transfer rumor without a confirmed bid or agreement."
+      },
+      "title:pochettino pushing man utd to sign ex-liverpool striker amid two reasons for potential shock transfer": {
+        "title": "Pochettino ‘pushing’ Man Utd to sign ex-Liverpool striker amid TWO reasons for potential shock transfer",
+        "link": "https://www.football365.com/news/pochettino-pushing-man-utd-sign-ex-liverpool-striker-shock-january-transfer",
+        "rejections": 2,
+        "reason": "Report of a manager pushing for a specific player is speculative transfer rumor without a confirmed bid or agreement."
+      },
+      "url:https://www.caughtoffside.com/2026/12/23/de-zerbi-makes-direct-contact-striker-over-tottenham-transfer": {
+        "title": "From Italy: De Zerbi makes direct contact with 14-goal striker over Tottenham transfer",
+        "link": "https://www.caughtoffside.com/2026/12/23/de-zerbi-makes-direct-contact-striker-over-tottenham-transfer",
+        "rejections": 2,
+        "reason": "Direct contact by a manager exploring a potential transfer is speculative and lacks any confirmed agreement or bid."
+      },
+      "title:from italy de zerbi makes direct contact with 14-goal striker over tottenham transfer": {
+        "title": "From Italy: De Zerbi makes direct contact with 14-goal striker over Tottenham transfer",
+        "link": "https://www.caughtoffside.com/2026/12/23/de-zerbi-makes-direct-contact-striker-over-tottenham-transfer",
+        "rejections": 2,
+        "reason": "Direct contact by a manager exploring a potential transfer is speculative and lacks any confirmed agreement or bid."
       }
     }
   },
