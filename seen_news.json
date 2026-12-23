@@ -14219,18 +14219,32 @@
         "last_reason": "Recycled transfer speculation and reports of long-term interest ahead of the transfer window, lacking a confirmed deal or official bid."
       },
       "url:https://www.101greatgoals.com/football/premier-league/manchester-city-boss-maresca-backs-dithering-donnarumma-to-get-better": {
-        "count": 1,
+        "count": 2,
         "title": "Manchester City boss Maresca backs dithering Donnarumma to get better",
         "link": "https://www.101greatgoals.com/football/premier-league/manchester-city-boss-maresca-backs-dithering-donnarumma-to-get-better",
-        "last_score": 48,
-        "last_reason": "Generic manager quote and routine backing of a player without substantial new factual developments."
+        "last_score": 38,
+        "last_reason": "Routine manager press conference quotes backing a player, lacking major news value."
       },
       "title:manchester city boss maresca backs dithering donnarumma to get better": {
-        "count": 1,
+        "count": 2,
         "title": "Manchester City boss Maresca backs dithering Donnarumma to get better",
         "link": "https://www.101greatgoals.com/football/premier-league/manchester-city-boss-maresca-backs-dithering-donnarumma-to-get-better",
-        "last_score": 48,
-        "last_reason": "Generic manager quote and routine backing of a player without substantial new factual developments."
+        "last_score": 38,
+        "last_reason": "Routine manager press conference quotes backing a player, lacking major news value."
+      },
+      "url:https://as.com/futbol/videos/el-detalle-de-diomande-que-explica-a-la-perfeccion-el-gran-jugador-de-equipo-que-es-f202612-v": {
+        "count": 1,
+        "title": "El detalle de Diomande que explica a la perfección el gran jugador de equipo que es",
+        "link": "https://as.com/futbol/videos/el-detalle-de-diomande-que-explica-a-la-perfeccion-el-gran-jugador-de-equipo-que-es-f202612-v",
+        "last_score": 10,
+        "last_reason": "Trivial lifestyle content about a player wearing a teammate's jersey on vacation, lacking substantive news value."
+      },
+      "title:el detalle de diomande que explica a la perfección el gran jugador de equipo que es": {
+        "count": 1,
+        "title": "El detalle de Diomande que explica a la perfección el gran jugador de equipo que es",
+        "link": "https://as.com/futbol/videos/el-detalle-de-diomande-que-explica-a-la-perfeccion-el-gran-jugador-de-equipo-que-es-f202612-v",
+        "last_score": 10,
+        "last_reason": "Trivial lifestyle content about a player wearing a teammate's jersey on vacation, lacking substantive news value."
       }
     },
     "blacklist": {
@@ -20413,6 +20427,18 @@
         "link": "https://football-italia.net/report-roma-targeted-gittens-dorgu-kone",
         "rejections": 2,
         "reason": "Recycled transfer speculation and reports of long-term interest ahead of the transfer window, lacking a confirmed deal or official bid."
+      },
+      "url:https://www.101greatgoals.com/football/premier-league/manchester-city-boss-maresca-backs-dithering-donnarumma-to-get-better": {
+        "title": "Manchester City boss Maresca backs dithering Donnarumma to get better",
+        "link": "https://www.101greatgoals.com/football/premier-league/manchester-city-boss-maresca-backs-dithering-donnarumma-to-get-better",
+        "rejections": 2,
+        "reason": "Routine manager press conference quotes backing a player, lacking major news value."
+      },
+      "title:manchester city boss maresca backs dithering donnarumma to get better": {
+        "title": "Manchester City boss Maresca backs dithering Donnarumma to get better",
+        "link": "https://www.101greatgoals.com/football/premier-league/manchester-city-boss-maresca-backs-dithering-donnarumma-to-get-better",
+        "rejections": 2,
+        "reason": "Routine manager press conference quotes backing a player, lacking major news value."
       }
     }
   },
