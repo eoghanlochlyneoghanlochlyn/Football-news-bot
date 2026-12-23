@@ -1,18 +1,4 @@
 {
-  "https://football-italia.net/report-inter-offered-chuwuemeka": {
-    "title": "Report: Inter offered Dortmund and former Chelsea midfielder Chuwuemeka",
-    "normalized_title": "report inter offered dortmund and former chelsea midfielder chuwuemeka",
-    "source": "Football Italia",
-    "published": "2026-12-16T13:59:14+00:00",
-    "sent_at": "2026-12-16T14:06:02.663752+00:00"
-  },
-  "https://bulinews.com/dfb-pokal-quarter-final-dates-and-kick-off-times-confirmed": {
-    "title": "DFB-Pokal quarter-final dates and kick-off times confirmed",
-    "normalized_title": "dfb-pokal quarter-final dates and kick-off times confirmed",
-    "source": "Bulinews",
-    "published": "2026-12-16T14:06:00+00:00",
-    "sent_at": "2026-12-16T14:10:58.192942+00:00"
-  },
   "https://www.caughtoffside.com/2026/12/16/kai-havertz-open-to-bayern-munich-transfer": {
     "title": "No move yet but Arsenal star open to transfer to Champions League giants",
     "normalized_title": "no move yet but arsenal star open to transfer to champions league giants",
@@ -14240,11 +14226,11 @@
         "last_reason": "Generic opinion piece and social media anecdote about a player wearing a teammate's shirt during vacation, lacking significant news value."
       },
       "url:https://as.com/futbol/videos/le-preguntan-a-luis-enrique-si-entrenaria-al-madrid-f202612-v": {
-        "count": 1,
-        "title": "Le preguntan a Luis Enrique si entrenaría al Madrid",
+        "count": 2,
+        "title": "Le preguntan a Luis Enrique si entrenaría al Madrid y deja una respuesta que se va a hacer viral",
         "link": "https://as.com/futbol/videos/le-preguntan-a-luis-enrique-si-entrenaria-al-madrid-f202612-v",
-        "last_score": 30,
-        "last_reason": "Routine press conference quote and speculation about managing a rival club, lacking significant news value."
+        "last_score": 15,
+        "last_reason": "Routine press conference quote and speculation regarding Luis Enrique, which lacks concrete news value."
       },
       "title:le preguntan a luis enrique si entrenaría al madrid": {
         "count": 1,
@@ -14252,6 +14238,13 @@
         "link": "https://as.com/futbol/videos/le-preguntan-a-luis-enrique-si-entrenaria-al-madrid-f202612-v",
         "last_score": 30,
         "last_reason": "Routine press conference quote and speculation about managing a rival club, lacking significant news value."
+      },
+      "title:le preguntan a luis enrique si entrenaría al madrid y deja una respuesta que se va a hacer viral": {
+        "count": 2,
+        "title": "Le preguntan a Luis Enrique si entrenaría al Madrid y deja una respuesta que se va a hacer viral",
+        "link": "https://as.com/futbol/videos/le-preguntan-a-luis-enrique-si-entrenaria-al-madrid-f202612-v",
+        "last_score": 15,
+        "last_reason": "Routine press conference quote and speculation regarding Luis Enrique, which lacks concrete news value."
       }
     },
     "blacklist": {
@@ -20458,6 +20451,18 @@
         "link": "https://as.com/futbol/videos/el-detalle-de-diomande-que-explica-a-la-perfeccion-el-gran-jugador-de-equipo-que-es-f202612-v",
         "rejections": 2,
         "reason": "Generic opinion piece and social media anecdote about a player wearing a teammate's shirt during vacation, lacking significant news value."
+      },
+      "url:https://as.com/futbol/videos/le-preguntan-a-luis-enrique-si-entrenaria-al-madrid-f202612-v": {
+        "title": "Le preguntan a Luis Enrique si entrenaría al Madrid y deja una respuesta que se va a hacer viral",
+        "link": "https://as.com/futbol/videos/le-preguntan-a-luis-enrique-si-entrenaria-al-madrid-f202612-v",
+        "rejections": 2,
+        "reason": "Routine press conference quote and speculation regarding Luis Enrique, which lacks concrete news value."
+      },
+      "title:le preguntan a luis enrique si entrenaría al madrid y deja una respuesta que se va a hacer viral": {
+        "title": "Le preguntan a Luis Enrique si entrenaría al Madrid y deja una respuesta que se va a hacer viral",
+        "link": "https://as.com/futbol/videos/le-preguntan-a-luis-enrique-si-entrenaria-al-madrid-f202612-v",
+        "rejections": 2,
+        "reason": "Routine press conference quote and speculation regarding Luis Enrique, which lacks concrete news value."
       }
     }
   },
@@ -21433,5 +21438,12 @@
     "source": "Football Italia",
     "published": "2026-12-23T13:34:35+00:00",
     "sent_at": "2026-12-23T13:41:08.753531+00:00"
+  },
+  "https://www.101greatgoals.com/football/premier-league/struggling-sunderland-suffer-significant-brobbey-blow": {
+    "title": "Struggling Sunderland suffer significant Brobbey blow",
+    "normalized_title": "struggling sunderland suffer significant brobbey blow",
+    "source": "101 Great Goals",
+    "published": "2026-12-23T14:09:19+00:00",
+    "sent_at": "2026-12-23T14:11:12.630270+00:00"
   }
 }
