@@ -1,25 +1,4 @@
 {
-  "https://www.101greatgoals.com/football/la-liga/manchester-united-disappointment-barcelona-star-outlines-desire-remain-camp-nou": {
-    "title": "Manchester United set for disappointment after Barcelona star outlines desire to remain at Camp Nou",
-    "normalized_title": "manchester united set for disappointment after barcelona star outlines desire to remain at camp nou",
-    "source": "101 Great Goals",
-    "published": "2026-12-16T09:41:16+00:00",
-    "sent_at": "2026-12-16T09:46:39.905004+00:00"
-  },
-  "https://www.transfermarkt.co.uk/premier-league-transfer-latest-arsenal-ready-to-break-records-for-antonio-nusa-signing/view/news/488436": {
-    "title": "Premier League transfer LATEST: Arsenal ready to break records for Antonio Nusa signing",
-    "normalized_title": "premier league transfer latest arsenal ready to break records for antonio nusa signing",
-    "source": "Transfermarkt",
-    "published": "2026-12-16T09:41:57+00:00",
-    "sent_at": "2026-12-16T09:46:53.659814+00:00"
-  },
-  "https://thehardtackle.com/transfer-news/2026/12/16/chelsea-aston-villa-real-madrid-in-transfer-tussle-to-sign-karim-coulibaly": {
-    "title": "Chelsea, Aston Villa, Real Madrid in transfer tussle to sign Karim Coulibaly",
-    "normalized_title": "chelsea aston villa real madrid in transfer tussle to sign karim coulibaly",
-    "source": "The Hard Tackle",
-    "published": "2026-12-16T09:26:49+00:00",
-    "sent_at": "2026-12-16T09:50:56.256015+00:00"
-  },
   "https://football-italia.net/chivu-jokes-inter-transfers-send-whatsapp-text": {
     "title": "Chivu jokes about Inter transfers: ‘I should send a WhatsApp message’",
     "normalized_title": "chivu jokes about inter transfers i should send a whatsapp message",
@@ -14112,6 +14091,20 @@
         "link": "https://as.com/futbol/sorpresas-en-el-vestuario-cule-f202612-n",
         "last_score": 40,
         "last_reason": "Routine training break and holiday schedule report for Barcelona players."
+      },
+      "url:https://www.football365.com/news/roberto-de-zerbi-bold-dominic-solanke-tottenham": {
+        "count": 1,
+        "title": "Tottenham: De Zerbi makes bold Solanke claim after two big misses against Liverpool",
+        "link": "https://www.football365.com/news/roberto-de-zerbi-bold-dominic-solanke-tottenham",
+        "last_score": 43,
+        "last_reason": "The summary consists of routine post-match quotes and manager commentary regarding a player's missed chances, lacking significant news value."
+      },
+      "title:tottenham de zerbi makes bold solanke claim after two big misses against liverpool": {
+        "count": 1,
+        "title": "Tottenham: De Zerbi makes bold Solanke claim after two big misses against Liverpool",
+        "link": "https://www.football365.com/news/roberto-de-zerbi-bold-dominic-solanke-tottenham",
+        "last_score": 43,
+        "last_reason": "The summary consists of routine post-match quotes and manager commentary regarding a player's missed chances, lacking significant news value."
       }
     },
     "blacklist": {
