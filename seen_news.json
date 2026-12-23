@@ -1,11 +1,4 @@
 {
-  "https://www.transfermarkt.co.uk/leeds-united-1st-how-would-the-premier-league-table-look-if-only-english-scorers-counted-/view/news/492408": {
-    "title": "Leeds United in 1st place: How would the Premier League table look if only English scorers counted?",
-    "normalized_title": "leeds united in 1st place how would the premier league table look if only english scorers counted",
-    "source": "Transfermarkt",
-    "published": "2026-12-16T07:58:11+00:00",
-    "sent_at": "2026-12-16T08:01:45.245899+00:00"
-  },
   "https://thehardtackle.com/transfer-news/2026/12/16/brentford-optimistic-of-keeping-michael-kayode-amid-liverpool-manchester-city-links": {
     "title": "Brentford optimistic of keeping Michael Kayode amid Liverpool, Manchester City links",
     "normalized_title": "brentford optimistic of keeping michael kayode amid liverpool manchester city links",
@@ -13988,18 +13981,32 @@
         "last_reason": "Pundit opinion and tactical advice on squad selection, lacking concrete news value."
       },
       "url:https://bulinews.com/bundesliga-team-the-season-far-1": {
-        "count": 1,
+        "count": 2,
         "title": "Bundesliga Team of The Season So Far",
         "link": "https://bulinews.com/bundesliga-team-the-season-far-1",
-        "last_score": 30,
-        "last_reason": "Generic rankings and team of the season selection without a significant news event."
+        "last_score": 15,
+        "last_reason": "This is a generic opinion piece containing a team of the season selection, lacking hard news value."
       },
       "title:bundesliga team of the season so far": {
-        "count": 1,
+        "count": 2,
         "title": "Bundesliga Team of The Season So Far",
         "link": "https://bulinews.com/bundesliga-team-the-season-far-1",
-        "last_score": 30,
-        "last_reason": "Generic rankings and team of the season selection without a significant news event."
+        "last_score": 15,
+        "last_reason": "This is a generic opinion piece containing a team of the season selection, lacking hard news value."
+      },
+      "url:https://www.fourfourtwo.com/quiz/quiz-can-you-name-every-player-to-have-scored-20-premier-league-goals-for-three-different-clubs": {
+        "count": 1,
+        "title": "Quiz! Can you name every player to have scored 20+ Premier League goals for three different clubs?",
+        "link": "https://www.fourfourtwo.com/quiz/quiz-can-you-name-every-player-to-have-scored-20-premier-league-goals-for-three-different-clubs",
+        "last_score": 10,
+        "last_reason": "This is a routine football trivia quiz and does not contain any news value."
+      },
+      "title:quiz can you name every player to have scored 20+ premier league goals for three different clubs": {
+        "count": 1,
+        "title": "Quiz! Can you name every player to have scored 20+ Premier League goals for three different clubs?",
+        "link": "https://www.fourfourtwo.com/quiz/quiz-can-you-name-every-player-to-have-scored-20-premier-league-goals-for-three-different-clubs",
+        "last_score": 10,
+        "last_reason": "This is a routine football trivia quiz and does not contain any news value."
       }
     },
     "blacklist": {
@@ -19486,6 +19493,18 @@
         "link": "https://www.football365.com/news/ian-wright-tells-arsenal-drop-summer-signing-man-utd-win",
         "rejections": 2,
         "reason": "Pundit opinion and tactical advice on squad selection, lacking concrete news value."
+      },
+      "url:https://bulinews.com/bundesliga-team-the-season-far-1": {
+        "title": "Bundesliga Team of The Season So Far",
+        "link": "https://bulinews.com/bundesliga-team-the-season-far-1",
+        "rejections": 2,
+        "reason": "This is a generic opinion piece containing a team of the season selection, lacking hard news value."
+      },
+      "title:bundesliga team of the season so far": {
+        "title": "Bundesliga Team of The Season So Far",
+        "link": "https://bulinews.com/bundesliga-team-the-season-far-1",
+        "rejections": 2,
+        "reason": "This is a generic opinion piece containing a team of the season selection, lacking hard news value."
       }
     }
   },
