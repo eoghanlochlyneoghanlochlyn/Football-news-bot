@@ -1,11 +1,4 @@
 {
-  "https://www.football365.com/news/independent-football-regulator-ignore-environmental-sustainability": {
-    "title": "Why Independent Football Regulator should not ignore environmental sustainability",
-    "normalized_title": "why independent football regulator should not ignore environmental sustainability",
-    "source": "Football365",
-    "published": "2026-12-16T07:26:11+00:00",
-    "sent_at": "2026-12-16T07:31:32.658513+00:00"
-  },
   "https://www.football365.com/news/man-utd-romano-heaven-can-leave-january-romano-update": {
     "title": "Man Utd: Poch starter told he ‘can leave’ in January in huge Romano update",
     "normalized_title": "man utd poch starter told he can leave in january in huge romano update",
@@ -13925,18 +13918,46 @@
         "last_reason": "Opinion piece discussing Manchester United's potential transfer record without concrete negotiation or bid details."
       },
       "url:https://www.caughtoffside.com/2026/12/23/arteta-faces-big-decision-arsenal-plan-strategy-alex-scott": {
-        "count": 1,
+        "count": 2,
         "title": "Arteta faces big decision as Arsenal plan strategy behind the scenes to sign Alex Scott",
         "link": "https://www.caughtoffside.com/2026/12/23/arteta-faces-big-decision-arsenal-plan-strategy-alex-scott",
-        "last_score": 68,
-        "last_reason": "Routine transfer speculation regarding Arsenal's interest in Alex Scott and potential future midfield sales."
+        "last_score": 53,
+        "last_reason": "Routine transfer speculation regarding Arsenal's interest in Alex Scott and potential midfield departures without concrete bids or agreements."
       },
       "title:arteta faces big decision as arsenal plan strategy behind the scenes to sign alex scott": {
-        "count": 1,
+        "count": 2,
         "title": "Arteta faces big decision as Arsenal plan strategy behind the scenes to sign Alex Scott",
         "link": "https://www.caughtoffside.com/2026/12/23/arteta-faces-big-decision-arsenal-plan-strategy-alex-scott",
-        "last_score": 68,
-        "last_reason": "Routine transfer speculation regarding Arsenal's interest in Alex Scott and potential future midfield sales."
+        "last_score": 53,
+        "last_reason": "Routine transfer speculation regarding Arsenal's interest in Alex Scott and potential midfield departures without concrete bids or agreements."
+      },
+      "url:https://www.football365.com/news/pochettino-pushing-man-utd-sign-ex-liverpool-striker-shock-january-transfer": {
+        "count": 1,
+        "title": "Pochettino ‘pushing’ Man Utd to sign ex-Liverpool striker amid TWO reasons for potential shock transfer",
+        "link": "https://www.football365.com/news/pochettino-pushing-man-utd-sign-ex-liverpool-striker-shock-january-transfer",
+        "last_score": 48,
+        "last_reason": "Unsubstantiated transfer speculation and routine rumours regarding Manchester United's interest in Darwin Nunez."
+      },
+      "title:pochettino pushing man utd to sign ex-liverpool striker amid two reasons for potential shock transfer": {
+        "count": 1,
+        "title": "Pochettino ‘pushing’ Man Utd to sign ex-Liverpool striker amid TWO reasons for potential shock transfer",
+        "link": "https://www.football365.com/news/pochettino-pushing-man-utd-sign-ex-liverpool-striker-shock-january-transfer",
+        "last_score": 48,
+        "last_reason": "Unsubstantiated transfer speculation and routine rumours regarding Manchester United's interest in Darwin Nunez."
+      },
+      "url:https://www.caughtoffside.com/2026/12/23/de-zerbi-makes-direct-contact-striker-over-tottenham-transfer": {
+        "count": 1,
+        "title": "From Italy: De Zerbi makes direct contact with 14-goal striker over Tottenham transfer",
+        "link": "https://www.caughtoffside.com/2026/12/23/de-zerbi-makes-direct-contact-striker-over-tottenham-transfer",
+        "last_score": 50,
+        "last_reason": "Speculative transfer report regarding Tottenham's interest and direct contact for a striker, lacking a confirmed bid or agreement."
+      },
+      "title:from italy de zerbi makes direct contact with 14-goal striker over tottenham transfer": {
+        "count": 1,
+        "title": "From Italy: De Zerbi makes direct contact with 14-goal striker over Tottenham transfer",
+        "link": "https://www.caughtoffside.com/2026/12/23/de-zerbi-makes-direct-contact-striker-over-tottenham-transfer",
+        "last_score": 50,
+        "last_reason": "Speculative transfer report regarding Tottenham's interest and direct contact for a striker, lacking a confirmed bid or agreement."
       }
     },
     "blacklist": {
@@ -19363,6 +19384,18 @@
         "link": "https://www.football365.com/news/manchester-united-must-break-january-transfer-record-set-by-guimaraes",
         "rejections": 2,
         "reason": "Opinion piece discussing Manchester United's potential transfer record without concrete negotiation or bid details."
+      },
+      "url:https://www.caughtoffside.com/2026/12/23/arteta-faces-big-decision-arsenal-plan-strategy-alex-scott": {
+        "title": "Arteta faces big decision as Arsenal plan strategy behind the scenes to sign Alex Scott",
+        "link": "https://www.caughtoffside.com/2026/12/23/arteta-faces-big-decision-arsenal-plan-strategy-alex-scott",
+        "rejections": 2,
+        "reason": "Routine transfer speculation regarding Arsenal's interest in Alex Scott and potential midfield departures without concrete bids or agreements."
+      },
+      "title:arteta faces big decision as arsenal plan strategy behind the scenes to sign alex scott": {
+        "title": "Arteta faces big decision as Arsenal plan strategy behind the scenes to sign Alex Scott",
+        "link": "https://www.caughtoffside.com/2026/12/23/arteta-faces-big-decision-arsenal-plan-strategy-alex-scott",
+        "rejections": 2,
+        "reason": "Routine transfer speculation regarding Arsenal's interest in Alex Scott and potential midfield departures without concrete bids or agreements."
       }
     }
   },
