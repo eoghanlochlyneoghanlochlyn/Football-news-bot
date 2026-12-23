@@ -14009,32 +14009,46 @@
         "last_reason": "This is a routine trivia quiz article, which falls under explicitly excluded content."
       },
       "url:https://www.footballfancast.com/konstantinos-mavropanos-officially-became-west-ham-best-player": {
-        "count": 1,
+        "count": 2,
         "title": "Forget Bowen: £17m star has became West Ham's best player since Payet",
         "link": "https://www.footballfancast.com/konstantinos-mavropanos-officially-became-west-ham-best-player",
-        "last_score": 20,
-        "last_reason": "This is an opinion piece and player praise article, which contains no hard news."
+        "last_score": 30,
+        "last_reason": "Generic opinion piece and player praise without significant news value."
       },
       "title:forget bowen £17m star has became west hams best player since payet": {
-        "count": 1,
+        "count": 2,
         "title": "Forget Bowen: £17m star has became West Ham's best player since Payet",
         "link": "https://www.footballfancast.com/konstantinos-mavropanos-officially-became-west-ham-best-player",
-        "last_score": 20,
-        "last_reason": "This is an opinion piece and player praise article, which contains no hard news."
+        "last_score": 30,
+        "last_reason": "Generic opinion piece and player praise without significant news value."
       },
       "url:https://www.footballfancast.com/newcastle-ready-move-to-sign-their-best-cf-since-alexander-isak": {
-        "count": 1,
+        "count": 2,
         "title": "Newcastle ready move to sign their best CF since Alexander Isak",
         "link": "https://www.footballfancast.com/newcastle-ready-move-to-sign-their-best-cf-since-alexander-isak",
-        "last_score": 35,
-        "last_reason": "Vague speculation about a potential transfer move without concrete bids, agreements, or decisive negotiations."
+        "last_score": 25,
+        "last_reason": "Vague transfer speculation and routine rumor regarding a potential striker move."
       },
       "title:newcastle ready move to sign their best cf since alexander isak": {
-        "count": 1,
+        "count": 2,
         "title": "Newcastle ready move to sign their best CF since Alexander Isak",
         "link": "https://www.footballfancast.com/newcastle-ready-move-to-sign-their-best-cf-since-alexander-isak",
-        "last_score": 35,
-        "last_reason": "Vague speculation about a potential transfer move without concrete bids, agreements, or decisive negotiations."
+        "last_score": 25,
+        "last_reason": "Vague transfer speculation and routine rumor regarding a potential striker move."
+      },
+      "url:https://www.football365.com/news/mikel-arteta-cult-leader-silvio-dante-mailbox": {
+        "count": 1,
+        "title": "Mikel Arteta is a ‘cult leader’ but needs a Silvio Dante to share the strain",
+        "link": "https://www.football365.com/news/mikel-arteta-cult-leader-silvio-dante-mailbox",
+        "last_score": 20,
+        "last_reason": "Generic opinion article about a manager's leadership style rather than a concrete club decision."
+      },
+      "title:mikel arteta is a cult leader but needs a silvio dante to share the strain": {
+        "count": 1,
+        "title": "Mikel Arteta is a ‘cult leader’ but needs a Silvio Dante to share the strain",
+        "link": "https://www.football365.com/news/mikel-arteta-cult-leader-silvio-dante-mailbox",
+        "last_score": 20,
+        "last_reason": "Generic opinion article about a manager's leadership style rather than a concrete club decision."
       }
     },
     "blacklist": {
@@ -19545,6 +19559,30 @@
         "link": "https://www.fourfourtwo.com/quiz/quiz-can-you-name-every-player-to-have-scored-20-premier-league-goals-for-three-different-clubs",
         "rejections": 2,
         "reason": "This is a routine trivia quiz article, which falls under explicitly excluded content."
+      },
+      "url:https://www.footballfancast.com/konstantinos-mavropanos-officially-became-west-ham-best-player": {
+        "title": "Forget Bowen: £17m star has became West Ham's best player since Payet",
+        "link": "https://www.footballfancast.com/konstantinos-mavropanos-officially-became-west-ham-best-player",
+        "rejections": 2,
+        "reason": "Generic opinion piece and player praise without significant news value."
+      },
+      "title:forget bowen £17m star has became west hams best player since payet": {
+        "title": "Forget Bowen: £17m star has became West Ham's best player since Payet",
+        "link": "https://www.footballfancast.com/konstantinos-mavropanos-officially-became-west-ham-best-player",
+        "rejections": 2,
+        "reason": "Generic opinion piece and player praise without significant news value."
+      },
+      "url:https://www.footballfancast.com/newcastle-ready-move-to-sign-their-best-cf-since-alexander-isak": {
+        "title": "Newcastle ready move to sign their best CF since Alexander Isak",
+        "link": "https://www.footballfancast.com/newcastle-ready-move-to-sign-their-best-cf-since-alexander-isak",
+        "rejections": 2,
+        "reason": "Vague transfer speculation and routine rumor regarding a potential striker move."
+      },
+      "title:newcastle ready move to sign their best cf since alexander isak": {
+        "title": "Newcastle ready move to sign their best CF since Alexander Isak",
+        "link": "https://www.footballfancast.com/newcastle-ready-move-to-sign-their-best-cf-since-alexander-isak",
+        "rejections": 2,
+        "reason": "Vague transfer speculation and routine rumor regarding a potential striker move."
       }
     }
   },
