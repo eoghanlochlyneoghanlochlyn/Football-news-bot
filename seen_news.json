@@ -1,18 +1,4 @@
 {
-  "https://football-italia.net/iraola-confirms-chiesas-out-of-favour-status": {
-    "title": "Iraola confirms Chiesa’s out-of-favour status at Liverpool: ‘Don’t give up’",
-    "normalized_title": "iraola confirms chiesas out-of-favour status at liverpool dont give up",
-    "source": "Football Italia",
-    "published": "2026-12-16T17:20:09+00:00",
-    "sent_at": "2026-12-16T17:26:09.992443+00:00"
-  },
-  "https://bulinews.com/lewandowski-been-more-than-happy-help-injury-hit-bayern": {
-    "title": "Lewandowski would have been \"more than happy to help\" injury-hit Bayern",
-    "normalized_title": "lewandowski would have been more than happy to help injury-hit bayern",
-    "source": "Bulinews",
-    "published": "2026-12-16T17:26:00+00:00",
-    "sent_at": "2026-12-16T17:31:18.258293+00:00"
-  },
   "https://www.football365.com/news/ollie-watkins-reaches-decision-on-joining-man-utd-in-january-as-red-devils-come-knocking-for-saudi-pair": {
     "title": "Ollie Watkins reaches decision on joining Man Utd in January as Red Devils ‘come knocking’ for Saudi pair",
     "normalized_title": "ollie watkins reaches decision on joining man utd in january as red devils come knocking for saudi pair",
@@ -14653,18 +14639,18 @@
         "last_reason": "Retrospective opinion piece about a former player's performance."
       },
       "url:https://frenchfootballweekly.com/2026/12/23/from-c1-with-plea-and-thuram-to-bottom-of-the-bundesliga-the-terrible-descent-into-hell-of-borussia-monchengladbach": {
-        "count": 1,
+        "count": 2,
         "title": "From C1 with Pléa and Thuram to bottom of the Bundesliga: the terrible descent into hell of Borussia Mönchengladbach",
         "link": "https://frenchfootballweekly.com/2026/12/23/from-c1-with-plea-and-thuram-to-bottom-of-the-bundesliga-the-terrible-descent-into-hell-of-borussia-monchengladbach",
-        "last_score": 20,
-        "last_reason": "Historical review and evergreen analysis of Borussia Mönchengladbach's struggles."
+        "last_score": 30,
+        "last_reason": "Historical and general opinion piece about a club's league position rather than a breaking news event."
       },
       "title:from c1 with pléa and thuram to bottom of the bundesliga the terrible descent into hell of borussia mönchengladbach": {
-        "count": 1,
+        "count": 2,
         "title": "From C1 with Pléa and Thuram to bottom of the Bundesliga: the terrible descent into hell of Borussia Mönchengladbach",
         "link": "https://frenchfootballweekly.com/2026/12/23/from-c1-with-plea-and-thuram-to-bottom-of-the-bundesliga-the-terrible-descent-into-hell-of-borussia-monchengladbach",
-        "last_score": 20,
-        "last_reason": "Historical review and evergreen analysis of Borussia Mönchengladbach's struggles."
+        "last_score": 30,
+        "last_reason": "Historical and general opinion piece about a club's league position rather than a breaking news event."
       }
     },
     "blacklist": {
@@ -21459,6 +21445,18 @@
         "link": "https://frenchfootballweekly.com/2026/12/23/vitinha-what-happened-to-this-big-om-flop",
         "rejections": 2,
         "reason": "Retrospective opinion piece about a former player's performance."
+      },
+      "url:https://frenchfootballweekly.com/2026/12/23/from-c1-with-plea-and-thuram-to-bottom-of-the-bundesliga-the-terrible-descent-into-hell-of-borussia-monchengladbach": {
+        "title": "From C1 with Pléa and Thuram to bottom of the Bundesliga: the terrible descent into hell of Borussia Mönchengladbach",
+        "link": "https://frenchfootballweekly.com/2026/12/23/from-c1-with-plea-and-thuram-to-bottom-of-the-bundesliga-the-terrible-descent-into-hell-of-borussia-monchengladbach",
+        "rejections": 2,
+        "reason": "Historical and general opinion piece about a club's league position rather than a breaking news event."
+      },
+      "title:from c1 with pléa and thuram to bottom of the bundesliga the terrible descent into hell of borussia mönchengladbach": {
+        "title": "From C1 with Pléa and Thuram to bottom of the Bundesliga: the terrible descent into hell of Borussia Mönchengladbach",
+        "link": "https://frenchfootballweekly.com/2026/12/23/from-c1-with-plea-and-thuram-to-bottom-of-the-bundesliga-the-terrible-descent-into-hell-of-borussia-monchengladbach",
+        "rejections": 2,
+        "reason": "Historical and general opinion piece about a club's league position rather than a breaking news event."
       }
     }
   },
