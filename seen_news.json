@@ -1,18 +1,4 @@
 {
-  "https://www.caughtoffside.com/2026/12/16/liverpool-target-cut-price-25m-deal-for-27-year-old-south-american-star": {
-    "title": "Liverpool target cut-price £25m deal for 27-year-old South American star",
-    "normalized_title": "liverpool target cut-price £25m deal for 27-year-old south american star",
-    "source": "CaughtOffside",
-    "published": "2026-12-16T17:35:49+00:00",
-    "sent_at": "2026-12-16T17:51:40.985627+00:00"
-  },
-  "https://football-italia.net/report-napoli-want-ranieri-in-consultancy-role": {
-    "title": "Report: Napoli want Ranieri in consultancy role tied to new stadium",
-    "normalized_title": "report napoli want ranieri in consultancy role tied to new stadium",
-    "source": "Football Italia",
-    "published": "2026-12-16T17:50:56+00:00",
-    "sent_at": "2026-12-16T17:51:50.857894+00:00"
-  },
   "https://www.101greatgoals.com/football/al-fayha-2-4-al-nassr-ronaldo-moves-past-990-career-goals-with-double": {
     "title": "Al-Fayha 2-4 Al-Nassr: Ronaldo moves past 990 career goals with double",
     "normalized_title": "al-fayha 2-4 al-nassr ronaldo moves past 990 career goals with double",
@@ -14700,6 +14686,20 @@
         "link": "https://bulinews.com/schalke-porath-joins-vfl-osnabruck-noode-set-for-monterey-bay-loan",
         "last_score": 60,
         "last_reason": "Routine lower-tier player transfer and loan movement lacking major news significance."
+      },
+      "url:https://www.caughtoffside.com/2026/12/23/24-goals-in-23-games-prolific-striker-now-open-to-manchester-united-switch": {
+        "count": 1,
+        "title": "24 goals in 23 games: Prolific striker now open to Manchester United switch",
+        "link": "https://www.caughtoffside.com/2026/12/23/24-goals-in-23-games-prolific-striker-now-open-to-manchester-united-switch",
+        "last_score": 68,
+        "last_reason": "Relies on speculative reporting about player interest and potential transfer links to Manchester United without a finalized deal."
+      },
+      "title:24 goals in 23 games prolific striker now open to manchester united switch": {
+        "count": 1,
+        "title": "24 goals in 23 games: Prolific striker now open to Manchester United switch",
+        "link": "https://www.caughtoffside.com/2026/12/23/24-goals-in-23-games-prolific-striker-now-open-to-manchester-united-switch",
+        "last_score": 68,
+        "last_reason": "Relies on speculative reporting about player interest and potential transfer links to Manchester United without a finalized deal."
       }
     },
     "blacklist": {
@@ -22681,5 +22681,12 @@
     "source": "Football Italia",
     "published": "2026-12-23T17:39:19+00:00",
     "sent_at": "2026-12-23T17:41:38.913602+00:00"
+  },
+  "https://bulinews.com/schalke-porath-joins-vfl-osnabruck-noode-set-for-monterey-bay-loan": {
+    "title": "Schalke's Porath joins VfL Osnabrück, Noode set for Monterey Bay loan",
+    "normalized_title": "schalkes porath joins vfl osnabrück noode set for monterey bay loan",
+    "source": "Bulinews",
+    "published": "2026-12-23T17:47:00+00:00",
+    "sent_at": "2026-12-23T17:56:39.368019+00:00"
   }
 }
