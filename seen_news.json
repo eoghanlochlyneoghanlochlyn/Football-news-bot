@@ -1,11 +1,4 @@
 {
-  "https://www.footballfancast.com/everton-ready-to-pay-big-fee-for-striker-as-toffees-eye-dion-beljo": {
-    "title": "Everton ready to pay large fee for striker as Toffees eye \"nightmare\" goalscorer",
-    "normalized_title": "everton ready to pay large fee for striker as toffees eye nightmare goalscorer",
-    "source": "FootballFanCast",
-    "published": "2026-12-16T18:40:13+00:00",
-    "sent_at": "2026-12-16T18:41:11.855620+00:00"
-  },
   "https://football-italia.net/francisco-conceicao-60m-asking-price-juventus": {
     "title": "Report Francisco Conceicao given €60m asking price by Juventus",
     "normalized_title": "report francisco conceicao given €60m asking price by juventus",
@@ -14695,18 +14688,60 @@
         "last_reason": "Generic quotes from Edin Terzić about being open to future opportunities without any concrete club decision or development."
       },
       "url:https://www.footballfancast.com/man-utd-planning-january-transfer-move-for-nico-paz-news": {
-        "count": 1,
+        "count": 2,
         "title": "Man Utd planning January move for £67m star who's \"one of the best in the world\"",
         "link": "https://www.footballfancast.com/man-utd-planning-january-transfer-move-for-nico-paz-news",
-        "last_score": 48,
-        "last_reason": "Routine transfer speculation regarding Manchester United's interest in Nico Paz without any official bid or confirmed negotiation."
+        "last_score": 53,
+        "last_reason": "Routine transfer speculation regarding Manchester United planning a potential future move for a player."
       },
       "title:man utd planning january move for £67m star whos one of the best in the world": {
-        "count": 1,
+        "count": 2,
         "title": "Man Utd planning January move for £67m star who's \"one of the best in the world\"",
         "link": "https://www.footballfancast.com/man-utd-planning-january-transfer-move-for-nico-paz-news",
+        "last_score": 53,
+        "last_reason": "Routine transfer speculation regarding Manchester United planning a potential future move for a player."
+      },
+      "url:https://bulinews.com/wages-won-prevent-leipzig-signing-nkunku-ayanoui": {
+        "count": 1,
+        "title": "Wages won't prevent RB Leipzig from signing Nkunku or El Ayanoui",
+        "link": "https://bulinews.com/wages-won-prevent-leipzig-signing-nkunku-ayanoui",
+        "last_score": 40,
+        "last_reason": "Vague transfer commentary about player affordability without any formal bid or agreement."
+      },
+      "title:wages wont prevent rb leipzig from signing nkunku or el ayanoui": {
+        "count": 1,
+        "title": "Wages won't prevent RB Leipzig from signing Nkunku or El Ayanoui",
+        "link": "https://bulinews.com/wages-won-prevent-leipzig-signing-nkunku-ayanoui",
+        "last_score": 40,
+        "last_reason": "Vague transfer commentary about player affordability without any formal bid or agreement."
+      },
+      "url:https://www.caughtoffside.com/2026/12/23/roberto-de-zerbi-james-maddison-alternatives-luca-williams-barnett": {
+        "count": 1,
+        "title": "Roberto De Zerbi names four potential replacements for James Maddison but rules out one Tottenham youngster",
+        "link": "https://www.caughtoffside.com/2026/12/23/roberto-de-zerbi-james-maddison-alternatives-luca-williams-barnett",
+        "last_score": 35,
+        "last_reason": "Routine press conference quotes from a manager discussing tactical options and covering player deployment."
+      },
+      "title:roberto de zerbi names four potential replacements for james maddison but rules out one tottenham youngster": {
+        "count": 1,
+        "title": "Roberto De Zerbi names four potential replacements for James Maddison but rules out one Tottenham youngster",
+        "link": "https://www.caughtoffside.com/2026/12/23/roberto-de-zerbi-james-maddison-alternatives-luca-williams-barnett",
+        "last_score": 35,
+        "last_reason": "Routine press conference quotes from a manager discussing tactical options and covering player deployment."
+      },
+      "url:https://www.football365.com/news/man-utd-romano-shock-mourinho-message-signing-perfect-real-madrid-star-january": {
+        "count": 1,
+        "title": "Man Utd: Romano delivers shock Mourinho ‘message’ on signing ‘perfect’ Real Madrid star in January",
+        "link": "https://www.football365.com/news/man-utd-romano-shock-mourinho-message-signing-perfect-real-madrid-star-january",
         "last_score": 48,
-        "last_reason": "Routine transfer speculation regarding Manchester United's interest in Nico Paz without any official bid or confirmed negotiation."
+        "last_reason": "Recycled transfer speculation and third-party relayed messages regarding potential moves."
+      },
+      "title:man utd romano delivers shock mourinho message on signing perfect real madrid star in january": {
+        "count": 1,
+        "title": "Man Utd: Romano delivers shock Mourinho ‘message’ on signing ‘perfect’ Real Madrid star in January",
+        "link": "https://www.football365.com/news/man-utd-romano-shock-mourinho-message-signing-perfect-real-madrid-star-january",
+        "last_score": 48,
+        "last_reason": "Recycled transfer speculation and third-party relayed messages regarding potential moves."
       }
     },
     "blacklist": {
@@ -21645,6 +21680,18 @@
         "link": "https://bulinews.com/edin-terzic-leaves-door-open-for-future-bundesliga-reunion",
         "rejections": 2,
         "reason": "Generic quotes from Edin Terzić about being open to future opportunities without any concrete club decision or development."
+      },
+      "url:https://www.footballfancast.com/man-utd-planning-january-transfer-move-for-nico-paz-news": {
+        "title": "Man Utd planning January move for £67m star who's \"one of the best in the world\"",
+        "link": "https://www.footballfancast.com/man-utd-planning-january-transfer-move-for-nico-paz-news",
+        "rejections": 2,
+        "reason": "Routine transfer speculation regarding Manchester United planning a potential future move for a player."
+      },
+      "title:man utd planning january move for £67m star whos one of the best in the world": {
+        "title": "Man Utd planning January move for £67m star who's \"one of the best in the world\"",
+        "link": "https://www.footballfancast.com/man-utd-planning-january-transfer-move-for-nico-paz-news",
+        "rejections": 2,
+        "reason": "Routine transfer speculation regarding Manchester United planning a potential future move for a player."
       }
     }
   },
@@ -22788,5 +22835,12 @@
     "source": "Football Italia",
     "published": "2026-12-23T18:13:53+00:00",
     "sent_at": "2026-12-23T18:16:47.302531+00:00"
+  },
+  "https://football-italia.net/report-maxi-araujo-back-on-milan-radar-40m": {
+    "title": "Report Maxi Araujo back on Milan radar for under €40m",
+    "normalized_title": "report maxi araujo back on milan radar for under €40m",
+    "source": "Football Italia",
+    "published": "2026-12-23T18:41:41+00:00",
+    "sent_at": "2026-12-23T18:46:16.530942+00:00"
   }
 }
