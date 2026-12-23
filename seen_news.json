@@ -14961,18 +14961,18 @@
         "last_reason": "Routine praise from club president after a match, lacking material news value."
       },
       "url:https://bulinews.com/arsenal-reportedly-close-abruptly-ending-nwaneri-loan-dortmund": {
-        "count": 1,
+        "count": 2,
         "title": "Arsenal reportedly close to abruptly ending Nwaneri's loan at Dortmund",
         "link": "https://bulinews.com/arsenal-reportedly-close-abruptly-ending-nwaneri-loan-dortmund",
-        "last_score": 58,
-        "last_reason": "The report is based on vague speculation ('reportedly close to') rather than a confirmed official decision or signed agreement."
+        "last_score": 63,
+        "last_reason": "The report is based on vague speculation ('reportedly close to abruptly ending') rather than a confirmed official transfer agreement or club decision."
       },
       "title:arsenal reportedly close to abruptly ending nwaneris loan at dortmund": {
-        "count": 1,
+        "count": 2,
         "title": "Arsenal reportedly close to abruptly ending Nwaneri's loan at Dortmund",
         "link": "https://bulinews.com/arsenal-reportedly-close-abruptly-ending-nwaneri-loan-dortmund",
-        "last_score": 58,
-        "last_reason": "The report is based on vague speculation ('reportedly close to') rather than a confirmed official decision or signed agreement."
+        "last_score": 63,
+        "last_reason": "The report is based on vague speculation ('reportedly close to abruptly ending') rather than a confirmed official transfer agreement or club decision."
       }
     },
     "blacklist": {
@@ -22283,6 +22283,18 @@
         "link": "https://frenchfootballweekly.com/2026/12/23/psg-nasser-al-khelaifi-praises-luis-enrique",
         "rejections": 2,
         "reason": "Routine praise from club president after a match, lacking material news value."
+      },
+      "url:https://bulinews.com/arsenal-reportedly-close-abruptly-ending-nwaneri-loan-dortmund": {
+        "title": "Arsenal reportedly close to abruptly ending Nwaneri's loan at Dortmund",
+        "link": "https://bulinews.com/arsenal-reportedly-close-abruptly-ending-nwaneri-loan-dortmund",
+        "rejections": 2,
+        "reason": "The report is based on vague speculation ('reportedly close to abruptly ending') rather than a confirmed official transfer agreement or club decision."
+      },
+      "title:arsenal reportedly close to abruptly ending nwaneris loan at dortmund": {
+        "title": "Arsenal reportedly close to abruptly ending Nwaneri's loan at Dortmund",
+        "link": "https://bulinews.com/arsenal-reportedly-close-abruptly-ending-nwaneri-loan-dortmund",
+        "rejections": 2,
+        "reason": "The report is based on vague speculation ('reportedly close to abruptly ending') rather than a confirmed official transfer agreement or club decision."
       }
     }
   },
