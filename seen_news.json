@@ -13911,18 +13911,32 @@
         "last_reason": "Vague speculation regarding targeted players without concrete negotiations or official updates."
       },
       "url:https://www.football365.com/news/manchester-united-must-break-january-transfer-record-set-by-guimaraes": {
-        "count": 1,
+        "count": 2,
         "title": "Manchester United must break January transfer record set by Guimaraes to achieve the ‘impossible’",
         "link": "https://www.football365.com/news/manchester-united-must-break-january-transfer-record-set-by-guimaraes",
-        "last_score": 28,
-        "last_reason": "Opinion-based commentary about potential record transfer spending rather than concrete news."
+        "last_score": 58,
+        "last_reason": "Opinion piece discussing Manchester United's potential transfer record without concrete negotiation or bid details."
       },
       "title:manchester united must break january transfer record set by guimaraes to achieve the impossible": {
-        "count": 1,
+        "count": 2,
         "title": "Manchester United must break January transfer record set by Guimaraes to achieve the ‘impossible’",
         "link": "https://www.football365.com/news/manchester-united-must-break-january-transfer-record-set-by-guimaraes",
-        "last_score": 28,
-        "last_reason": "Opinion-based commentary about potential record transfer spending rather than concrete news."
+        "last_score": 58,
+        "last_reason": "Opinion piece discussing Manchester United's potential transfer record without concrete negotiation or bid details."
+      },
+      "url:https://www.caughtoffside.com/2026/12/23/arteta-faces-big-decision-arsenal-plan-strategy-alex-scott": {
+        "count": 1,
+        "title": "Arteta faces big decision as Arsenal plan strategy behind the scenes to sign Alex Scott",
+        "link": "https://www.caughtoffside.com/2026/12/23/arteta-faces-big-decision-arsenal-plan-strategy-alex-scott",
+        "last_score": 68,
+        "last_reason": "Routine transfer speculation regarding Arsenal's interest in Alex Scott and potential future midfield sales."
+      },
+      "title:arteta faces big decision as arsenal plan strategy behind the scenes to sign alex scott": {
+        "count": 1,
+        "title": "Arteta faces big decision as Arsenal plan strategy behind the scenes to sign Alex Scott",
+        "link": "https://www.caughtoffside.com/2026/12/23/arteta-faces-big-decision-arsenal-plan-strategy-alex-scott",
+        "last_score": 68,
+        "last_reason": "Routine transfer speculation regarding Arsenal's interest in Alex Scott and potential future midfield sales."
       }
     },
     "blacklist": {
@@ -19337,6 +19351,18 @@
         "link": "https://frenchfootballweekly.com/2026/12/23/manchester-united-mauricio-pochettino-targeted-four-undesirables",
         "rejections": 2,
         "reason": "Vague speculation regarding targeted players without concrete negotiations or official updates."
+      },
+      "url:https://www.football365.com/news/manchester-united-must-break-january-transfer-record-set-by-guimaraes": {
+        "title": "Manchester United must break January transfer record set by Guimaraes to achieve the ‘impossible’",
+        "link": "https://www.football365.com/news/manchester-united-must-break-january-transfer-record-set-by-guimaraes",
+        "rejections": 2,
+        "reason": "Opinion piece discussing Manchester United's potential transfer record without concrete negotiation or bid details."
+      },
+      "title:manchester united must break january transfer record set by guimaraes to achieve the impossible": {
+        "title": "Manchester United must break January transfer record set by Guimaraes to achieve the ‘impossible’",
+        "link": "https://www.football365.com/news/manchester-united-must-break-january-transfer-record-set-by-guimaraes",
+        "rejections": 2,
+        "reason": "Opinion piece discussing Manchester United's potential transfer record without concrete negotiation or bid details."
       }
     }
   },
