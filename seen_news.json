@@ -1,11 +1,4 @@
 {
-  "https://thehardtackle.com/opinion/alysson-and-more-tht-top-differential-tips-gameweek-16": {
-    "title": "Alysson and more – THT Top Differential Tips: Gameweek 16",
-    "normalized_title": "alysson and more – tht top differential tips gameweek 16",
-    "source": "The Hard Tackle",
-    "published": "2026-12-16T06:54:45+00:00",
-    "sent_at": "2026-12-16T07:01:13.197204+00:00"
-  },
   "https://www.fourfourtwo.com/person/player/why-andoni-iraola-needs-to-unleash-liverpools-academy-goal-machine-against-bournemouth": {
     "title": "Why Andoni Iraola needs to unleash Liverpool's academy goal machine against Bournemouth",
     "normalized_title": "why andoni iraola needs to unleash liverpools academy goal machine against bournemouth",
@@ -13883,32 +13876,32 @@
         "last_reason": "Early-stage transfer monitoring and speculative loan interest without formal club contact."
       },
       "url:https://thehardtackle.com/transfer-news/2026/12/23/ac-milan-atletico-madrid-sunderland-vying-for-amad-diallo": {
-        "count": 1,
+        "count": 2,
         "title": "AC Milan, Atletico Madrid, Sunderland vying for Amad Diallo",
         "link": "https://thehardtackle.com/transfer-news/2026/12/23/ac-milan-atletico-madrid-sunderland-vying-for-amad-diallo",
-        "last_score": 48,
-        "last_reason": "Vague transfer interest and general speculation involving multiple clubs."
+        "last_score": 58,
+        "last_reason": "Routine transfer speculation involving vague interest without a confirmed bid or decisive negotiation."
       },
       "title:ac milan atletico madrid sunderland vying for amad diallo": {
-        "count": 1,
+        "count": 2,
         "title": "AC Milan, Atletico Madrid, Sunderland vying for Amad Diallo",
         "link": "https://thehardtackle.com/transfer-news/2026/12/23/ac-milan-atletico-madrid-sunderland-vying-for-amad-diallo",
-        "last_score": 48,
-        "last_reason": "Vague transfer interest and general speculation involving multiple clubs."
+        "last_score": 58,
+        "last_reason": "Routine transfer speculation involving vague interest without a confirmed bid or decisive negotiation."
       },
       "url:https://thehardtackle.com/transfer-news/2026/12/23/manchester-united-line-up-january-move-for-nathan-ngoy": {
-        "count": 1,
+        "count": 2,
         "title": "Manchester United line up January move for Nathan Ngoy",
         "link": "https://thehardtackle.com/transfer-news/2026/12/23/manchester-united-line-up-january-move-for-nathan-ngoy",
-        "last_score": 48,
-        "last_reason": "Speculative January transfer link without concrete negotiations or confirmed bids."
+        "last_score": 58,
+        "last_reason": "Routine transfer speculation regarding a potential future move without a confirmed bid or agreement."
       },
       "title:manchester united line up january move for nathan ngoy": {
-        "count": 1,
+        "count": 2,
         "title": "Manchester United line up January move for Nathan Ngoy",
         "link": "https://thehardtackle.com/transfer-news/2026/12/23/manchester-united-line-up-january-move-for-nathan-ngoy",
-        "last_score": 48,
-        "last_reason": "Speculative January transfer link without concrete negotiations or confirmed bids."
+        "last_score": 58,
+        "last_reason": "Routine transfer speculation regarding a potential future move without a confirmed bid or agreement."
       }
     },
     "blacklist": {
@@ -19239,6 +19232,30 @@
         "link": "https://www.caughtoffside.com/2026/12/23/report-man-united-face-fresh-transfer-decision-22-year-old",
         "rejections": 2,
         "reason": "Early-stage transfer monitoring and speculative loan interest without formal club contact."
+      },
+      "url:https://thehardtackle.com/transfer-news/2026/12/23/ac-milan-atletico-madrid-sunderland-vying-for-amad-diallo": {
+        "title": "AC Milan, Atletico Madrid, Sunderland vying for Amad Diallo",
+        "link": "https://thehardtackle.com/transfer-news/2026/12/23/ac-milan-atletico-madrid-sunderland-vying-for-amad-diallo",
+        "rejections": 2,
+        "reason": "Routine transfer speculation involving vague interest without a confirmed bid or decisive negotiation."
+      },
+      "title:ac milan atletico madrid sunderland vying for amad diallo": {
+        "title": "AC Milan, Atletico Madrid, Sunderland vying for Amad Diallo",
+        "link": "https://thehardtackle.com/transfer-news/2026/12/23/ac-milan-atletico-madrid-sunderland-vying-for-amad-diallo",
+        "rejections": 2,
+        "reason": "Routine transfer speculation involving vague interest without a confirmed bid or decisive negotiation."
+      },
+      "url:https://thehardtackle.com/transfer-news/2026/12/23/manchester-united-line-up-january-move-for-nathan-ngoy": {
+        "title": "Manchester United line up January move for Nathan Ngoy",
+        "link": "https://thehardtackle.com/transfer-news/2026/12/23/manchester-united-line-up-january-move-for-nathan-ngoy",
+        "rejections": 2,
+        "reason": "Routine transfer speculation regarding a potential future move without a confirmed bid or agreement."
+      },
+      "title:manchester united line up january move for nathan ngoy": {
+        "title": "Manchester United line up January move for Nathan Ngoy",
+        "link": "https://thehardtackle.com/transfer-news/2026/12/23/manchester-united-line-up-january-move-for-nathan-ngoy",
+        "rejections": 2,
+        "reason": "Routine transfer speculation regarding a potential future move without a confirmed bid or agreement."
       }
     }
   },
