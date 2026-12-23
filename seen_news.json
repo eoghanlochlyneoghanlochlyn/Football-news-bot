@@ -1,18 +1,4 @@
 {
-  "https://www.football365.com/news/man-utd-monaco-reach-decision-balogun-transfer-realistic": {
-    "title": "Man Utd: Monaco reach decision on selling Balogun to Red Devils in ‘realistic scenario’",
-    "normalized_title": "man utd monaco reach decision on selling balogun to red devils in realistic scenario",
-    "source": "Football365",
-    "published": "2026-12-16T12:26:38+00:00",
-    "sent_at": "2026-12-16T12:31:26.268022+00:00"
-  },
-  "https://www.football365.com/news/andy-robertson-liverpool-return-spending-fairness-mediawatch": {
-    "title": "Andy Robertson makes shock Liverpool return while historic privilege finds an unlikely foe",
-    "normalized_title": "andy robertson makes shock liverpool return while historic privilege finds an unlikely foe",
-    "source": "Football365",
-    "published": "2026-12-16T12:30:13+00:00",
-    "sent_at": "2026-12-16T12:31:40.539673+00:00"
-  },
   "https://www.101greatgoals.com/football/premier-league/newcastle-announce-proposal-to-bulldoze-st-james-park-and-build-new-stadium": {
     "title": "Newcastle announce proposal to bulldoze St James’ Park and build new stadium",
     "normalized_title": "newcastle announce proposal to bulldoze st james park and build new stadium",
@@ -14163,32 +14149,32 @@
         "last_reason": "Routine contract extension talks and transfer speculation regarding Manchester United interest without a confirmed agreement."
       },
       "url:https://as.com/futbol/videos/bellingham-completamente-emocionado-tras-el-homenaje-en-dudley-f202612-v": {
-        "count": 1,
+        "count": 2,
         "title": "Bellingham, completamente emocionado tras el homenaje en Dudley",
         "link": "https://as.com/futbol/videos/bellingham-completamente-emocionado-tras-el-homenaje-en-dudley-f202612-v",
-        "last_score": 50,
-        "last_reason": "Routine player tribute and civic honor news without material competitive or transfer impact."
+        "last_score": 60,
+        "last_reason": "Jude Bellingham receiving a civic honor (citizen of honor) in his hometown, which is a ceremonial event rather than a sporting news development."
       },
       "title:bellingham completamente emocionado tras el homenaje en dudley": {
-        "count": 1,
+        "count": 2,
         "title": "Bellingham, completamente emocionado tras el homenaje en Dudley",
         "link": "https://as.com/futbol/videos/bellingham-completamente-emocionado-tras-el-homenaje-en-dudley-f202612-v",
-        "last_score": 50,
-        "last_reason": "Routine player tribute and civic honor news without material competitive or transfer impact."
+        "last_score": 60,
+        "last_reason": "Jude Bellingham receiving a civic honor (citizen of honor) in his hometown, which is a ceremonial event rather than a sporting news development."
       },
       "url:https://as.com/futbol/luis-enrique-no-me-importaria-enfrentarme-al-madrid-al-barca-no-lo-quiero-ni-en-pintura-f202612-n": {
-        "count": 1,
+        "count": 2,
         "title": "Luis Enrique: “No me importaría enfrentarme al Madrid, al Barça no lo quiero ni en pintura”",
         "link": "https://as.com/futbol/luis-enrique-no-me-importaria-enfrentarme-al-madrid-al-barca-no-lo-quiero-ni-en-pintura-f202612-n",
-        "last_score": 48,
-        "last_reason": "Routine manager press conference quotes and personal foundation event."
+        "last_score": 58,
+        "last_reason": "Routine press quotes and personal project presentation by Luis Enrique containing no decisive club or transfer news."
       },
       "title:luis enrique no me importaría enfrentarme al madrid al barça no lo quiero ni en pintura": {
-        "count": 1,
+        "count": 2,
         "title": "Luis Enrique: “No me importaría enfrentarme al Madrid, al Barça no lo quiero ni en pintura”",
         "link": "https://as.com/futbol/luis-enrique-no-me-importaria-enfrentarme-al-madrid-al-barca-no-lo-quiero-ni-en-pintura-f202612-n",
-        "last_score": 48,
-        "last_reason": "Routine manager press conference quotes and personal foundation event."
+        "last_score": 58,
+        "last_reason": "Routine press quotes and personal project presentation by Luis Enrique containing no decisive club or transfer news."
       }
     },
     "blacklist": {
@@ -20215,6 +20201,30 @@
         "link": "https://www.football365.com/news/man-utd-green-light-five-january-transfers-deals-terminated-mediawatch",
         "rejections": 2,
         "reason": "Speculative dream XI and transfer gossip lacking credible official news value."
+      },
+      "url:https://as.com/futbol/videos/bellingham-completamente-emocionado-tras-el-homenaje-en-dudley-f202612-v": {
+        "title": "Bellingham, completamente emocionado tras el homenaje en Dudley",
+        "link": "https://as.com/futbol/videos/bellingham-completamente-emocionado-tras-el-homenaje-en-dudley-f202612-v",
+        "rejections": 2,
+        "reason": "Jude Bellingham receiving a civic honor (citizen of honor) in his hometown, which is a ceremonial event rather than a sporting news development."
+      },
+      "title:bellingham completamente emocionado tras el homenaje en dudley": {
+        "title": "Bellingham, completamente emocionado tras el homenaje en Dudley",
+        "link": "https://as.com/futbol/videos/bellingham-completamente-emocionado-tras-el-homenaje-en-dudley-f202612-v",
+        "rejections": 2,
+        "reason": "Jude Bellingham receiving a civic honor (citizen of honor) in his hometown, which is a ceremonial event rather than a sporting news development."
+      },
+      "url:https://as.com/futbol/luis-enrique-no-me-importaria-enfrentarme-al-madrid-al-barca-no-lo-quiero-ni-en-pintura-f202612-n": {
+        "title": "Luis Enrique: “No me importaría enfrentarme al Madrid, al Barça no lo quiero ni en pintura”",
+        "link": "https://as.com/futbol/luis-enrique-no-me-importaria-enfrentarme-al-madrid-al-barca-no-lo-quiero-ni-en-pintura-f202612-n",
+        "rejections": 2,
+        "reason": "Routine press quotes and personal project presentation by Luis Enrique containing no decisive club or transfer news."
+      },
+      "title:luis enrique no me importaría enfrentarme al madrid al barça no lo quiero ni en pintura": {
+        "title": "Luis Enrique: “No me importaría enfrentarme al Madrid, al Barça no lo quiero ni en pintura”",
+        "link": "https://as.com/futbol/luis-enrique-no-me-importaria-enfrentarme-al-madrid-al-barca-no-lo-quiero-ni-en-pintura-f202612-n",
+        "rejections": 2,
+        "reason": "Routine press quotes and personal project presentation by Luis Enrique containing no decisive club or transfer news."
       }
     }
   },
