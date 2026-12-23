@@ -1,11 +1,4 @@
 {
-  "https://www.101greatgoals.com/football/premier-league/newcastle-announce-proposal-to-bulldoze-st-james-park-and-build-new-stadium": {
-    "title": "Newcastle announce proposal to bulldoze St James’ Park and build new stadium",
-    "normalized_title": "newcastle announce proposal to bulldoze st james park and build new stadium",
-    "source": "101 Great Goals",
-    "published": "2026-12-16T12:36:06+00:00",
-    "sent_at": "2026-12-16T12:41:25.513864+00:00"
-  },
   "https://www.transfermarkt.co.uk/ivan-toney-surpasses-cristiano-ronaldo-by-smashing-saudi-pro-league-scoring-record/view/news/492493": {
     "title": "Ivan Toney surpasses Cristiano Ronaldo by smashing Saudi Pro League record",
     "normalized_title": "ivan toney surpasses cristiano ronaldo by smashing saudi pro league record",
@@ -14135,18 +14128,18 @@
         "last_reason": "Speculative dream XI and transfer gossip lacking credible official news value."
       },
       "url:https://football-italia.net/malen-could-become-romas-highest-paid-player": {
-        "count": 1,
+        "count": 2,
         "title": "Malen could become Roma’s highest-paid player with new contract to fend off Man United",
         "link": "https://football-italia.net/malen-could-become-romas-highest-paid-player",
         "last_score": 63,
-        "last_reason": "Routine contract extension talks and transfer speculation regarding Manchester United interest without a confirmed agreement."
+        "last_reason": "Routine contract extension talks and transfer speculation regarding Manchester United interest without a completed deal."
       },
       "title:malen could become romas highest-paid player with new contract to fend off man united": {
-        "count": 1,
+        "count": 2,
         "title": "Malen could become Roma’s highest-paid player with new contract to fend off Man United",
         "link": "https://football-italia.net/malen-could-become-romas-highest-paid-player",
         "last_score": 63,
-        "last_reason": "Routine contract extension talks and transfer speculation regarding Manchester United interest without a confirmed agreement."
+        "last_reason": "Routine contract extension talks and transfer speculation regarding Manchester United interest without a completed deal."
       },
       "url:https://as.com/futbol/videos/bellingham-completamente-emocionado-tras-el-homenaje-en-dudley-f202612-v": {
         "count": 2,
@@ -14175,6 +14168,20 @@
         "link": "https://as.com/futbol/luis-enrique-no-me-importaria-enfrentarme-al-madrid-al-barca-no-lo-quiero-ni-en-pintura-f202612-n",
         "last_score": 58,
         "last_reason": "Routine press quotes and personal project presentation by Luis Enrique containing no decisive club or transfer news."
+      },
+      "url:https://www.football365.com/news/man-city-ffp-expert-appropriate-punishment-claim-appeal-hearing-settlement-off": {
+        "count": 1,
+        "title": "Man City FFP: Expert makes ‘appropriate punishment’ claim after appeal hearing with settlement off",
+        "link": "https://www.football365.com/news/man-city-ffp-expert-appropriate-punishment-claim-appeal-hearing-settlement-off",
+        "last_score": 58,
+        "last_reason": "Opinion and analysis from a finance expert regarding an ongoing FFP case rather than a final official ruling."
+      },
+      "title:man city ffp expert makes appropriate punishment claim after appeal hearing with settlement off": {
+        "count": 1,
+        "title": "Man City FFP: Expert makes ‘appropriate punishment’ claim after appeal hearing with settlement off",
+        "link": "https://www.football365.com/news/man-city-ffp-expert-appropriate-punishment-claim-appeal-hearing-settlement-off",
+        "last_score": 58,
+        "last_reason": "Opinion and analysis from a finance expert regarding an ongoing FFP case rather than a final official ruling."
       }
     },
     "blacklist": {
@@ -20225,6 +20232,18 @@
         "link": "https://as.com/futbol/luis-enrique-no-me-importaria-enfrentarme-al-madrid-al-barca-no-lo-quiero-ni-en-pintura-f202612-n",
         "rejections": 2,
         "reason": "Routine press quotes and personal project presentation by Luis Enrique containing no decisive club or transfer news."
+      },
+      "url:https://football-italia.net/malen-could-become-romas-highest-paid-player": {
+        "title": "Malen could become Roma’s highest-paid player with new contract to fend off Man United",
+        "link": "https://football-italia.net/malen-could-become-romas-highest-paid-player",
+        "rejections": 2,
+        "reason": "Routine contract extension talks and transfer speculation regarding Manchester United interest without a completed deal."
+      },
+      "title:malen could become romas highest-paid player with new contract to fend off man united": {
+        "title": "Malen could become Roma’s highest-paid player with new contract to fend off Man United",
+        "link": "https://football-italia.net/malen-could-become-romas-highest-paid-player",
+        "rejections": 2,
+        "reason": "Routine contract extension talks and transfer speculation regarding Manchester United interest without a completed deal."
       }
     }
   },
