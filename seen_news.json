@@ -14548,18 +14548,46 @@
         "last_reason": "Pundit opinion urging a club to sign a former player, lacking any actual transfer negotiations or official interest."
       },
       "url:https://www.fourfourtwo.com/person/player/it-was-plain-to-see-manchester-city-were-going-to-take-over-from-manchester-united-we-gave-them-a-proper-game-in-the-fa-cup-final-tony-pulis-recalls-his-biggest-what-if-moment-in-management": {
-        "count": 1,
+        "count": 2,
         "title": "'It was plain to see Manchester City were going to take over from Manchester United. We gave them a proper game in the FA Cup final' Tony Pulis recalls his biggest 'what if' moment in management",
         "link": "https://www.fourfourtwo.com/person/player/it-was-plain-to-see-manchester-city-were-going-to-take-over-from-manchester-united-we-gave-them-a-proper-game-in-the-fa-cup-final-tony-pulis-recalls-his-biggest-what-if-moment-in-management",
         "last_score": 38,
-        "last_reason": "Retrospective interview and personal recollections from a former manager."
+        "last_reason": "Retrospective interview and nostalgic reflections by a former manager, containing no current news value."
       },
       "title:it was plain to see manchester city were going to take over from manchester united we gave them a proper game in the fa cup final tony pulis recalls his biggest what if moment in management": {
-        "count": 1,
+        "count": 2,
         "title": "'It was plain to see Manchester City were going to take over from Manchester United. We gave them a proper game in the FA Cup final' Tony Pulis recalls his biggest 'what if' moment in management",
         "link": "https://www.fourfourtwo.com/person/player/it-was-plain-to-see-manchester-city-were-going-to-take-over-from-manchester-united-we-gave-them-a-proper-game-in-the-fa-cup-final-tony-pulis-recalls-his-biggest-what-if-moment-in-management",
         "last_score": 38,
-        "last_reason": "Retrospective interview and personal recollections from a former manager."
+        "last_reason": "Retrospective interview and nostalgic reflections by a former manager, containing no current news value."
+      },
+      "url:https://www.footballfancast.com/same-agent-as-marmoush-ivan-toney-january-transfer-target-tottenham": {
+        "count": 1,
+        "title": "Same agent as Marmoush: 24-goal striker named as January target for Tottenham",
+        "link": "https://www.footballfancast.com/same-agent-as-marmoush-ivan-toney-january-transfer-target-tottenham",
+        "last_score": 50,
+        "last_reason": "Speculative transfer target report lacking concrete negotiation details or official confirmation."
+      },
+      "title:same agent as marmoush 24-goal striker named as january target for tottenham": {
+        "count": 1,
+        "title": "Same agent as Marmoush: 24-goal striker named as January target for Tottenham",
+        "link": "https://www.footballfancast.com/same-agent-as-marmoush-ivan-toney-january-transfer-target-tottenham",
+        "last_score": 50,
+        "last_reason": "Speculative transfer target report lacking concrete negotiation details or official confirmation."
+      },
+      "url:https://www.footballfancast.com/arsenal-join-transfer-race-to-sign-gianluca-prestianni-nusa": {
+        "count": 1,
+        "title": "Arsenal join race to sign £84m Nusa alternative with 15 goals this season",
+        "link": "https://www.footballfancast.com/arsenal-join-transfer-race-to-sign-gianluca-prestianni-nusa",
+        "last_score": 63,
+        "last_reason": "Generic transfer speculation linking a player as an alternative option without a concrete bid or advanced talks."
+      },
+      "title:arsenal join race to sign £84m nusa alternative with 15 goals this season": {
+        "count": 1,
+        "title": "Arsenal join race to sign £84m Nusa alternative with 15 goals this season",
+        "link": "https://www.footballfancast.com/arsenal-join-transfer-race-to-sign-gianluca-prestianni-nusa",
+        "last_score": 63,
+        "last_reason": "Generic transfer speculation linking a player as an alternative option without a concrete bid or advanced talks."
       }
     },
     "blacklist": {
@@ -21270,6 +21298,18 @@
         "link": "https://www.caughtoffside.com/2026/12/23/chelsea-urged-to-sign-26-year-old-former-star-who-will-make-them-so-much-better",
         "rejections": 2,
         "reason": "Pundit opinion urging a club to sign a former player, lacking any actual transfer negotiations or official interest."
+      },
+      "url:https://www.fourfourtwo.com/person/player/it-was-plain-to-see-manchester-city-were-going-to-take-over-from-manchester-united-we-gave-them-a-proper-game-in-the-fa-cup-final-tony-pulis-recalls-his-biggest-what-if-moment-in-management": {
+        "title": "'It was plain to see Manchester City were going to take over from Manchester United. We gave them a proper game in the FA Cup final' Tony Pulis recalls his biggest 'what if' moment in management",
+        "link": "https://www.fourfourtwo.com/person/player/it-was-plain-to-see-manchester-city-were-going-to-take-over-from-manchester-united-we-gave-them-a-proper-game-in-the-fa-cup-final-tony-pulis-recalls-his-biggest-what-if-moment-in-management",
+        "rejections": 2,
+        "reason": "Retrospective interview and nostalgic reflections by a former manager, containing no current news value."
+      },
+      "title:it was plain to see manchester city were going to take over from manchester united we gave them a proper game in the fa cup final tony pulis recalls his biggest what if moment in management": {
+        "title": "'It was plain to see Manchester City were going to take over from Manchester United. We gave them a proper game in the FA Cup final' Tony Pulis recalls his biggest 'what if' moment in management",
+        "link": "https://www.fourfourtwo.com/person/player/it-was-plain-to-see-manchester-city-were-going-to-take-over-from-manchester-united-we-gave-them-a-proper-game-in-the-fa-cup-final-tony-pulis-recalls-his-biggest-what-if-moment-in-management",
+        "rejections": 2,
+        "reason": "Retrospective interview and nostalgic reflections by a former manager, containing no current news value."
       }
     }
   },
@@ -22357,5 +22397,19 @@
     "source": "Football Italia",
     "published": "2026-12-23T16:51:14+00:00",
     "sent_at": "2026-12-23T16:56:30.704890+00:00"
+  },
+  "https://football-italia.net/premier-league-clubs-want-thuram-inter-deal": {
+    "title": "Premier League clubs want Thuram, but Inter discussing new contract",
+    "normalized_title": "premier league clubs want thuram but inter discussing new contract",
+    "source": "Football Italia",
+    "published": "2026-12-23T17:06:59+00:00",
+    "sent_at": "2026-12-23T17:11:14.205727+00:00"
+  },
+  "https://www.footballfancast.com/fabrizio-romano-confirms-liverpool-lamine-camara-transfer-news": {
+    "title": "Fabrizio Romano confirms Liverpool are \"seriously interested\" in signing £59m star",
+    "normalized_title": "fabrizio romano confirms liverpool are seriously interested in signing £59m star",
+    "source": "FootballFanCast",
+    "published": "2026-12-23T17:10:13+00:00",
+    "sent_at": "2026-12-23T17:11:39.002025+00:00"
   }
 }
