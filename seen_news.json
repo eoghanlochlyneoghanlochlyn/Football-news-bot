@@ -1,18 +1,4 @@
 {
-  "https://www.caughtoffside.com/2026/12/16/chelsea-unlikely-to-sign-midfielders-in-january": {
-    "title": "Chelsea make risky transfer decision ahead of January",
-    "normalized_title": "chelsea make risky transfer decision ahead of january",
-    "source": "CaughtOffside",
-    "published": "2026-12-16T10:21:07+00:00",
-    "sent_at": "2026-12-16T10:26:24.254122+00:00"
-  },
-  "https://bulinews.com/highly-rated-german-youngster-paris-brunner-extends-monaco-contract": {
-    "title": "Highly-rated German youngster Paris Brunner extends Monaco contract",
-    "normalized_title": "highly-rated german youngster paris brunner extends monaco contract",
-    "source": "Bulinews",
-    "published": "2026-12-16T10:28:00+00:00",
-    "sent_at": "2026-12-16T10:31:02.662875+00:00"
-  },
   "https://thehardtackle.com/transfer-news/2026/12/16/atletico-madrid-make-approach-for-ethan-nwaneri-move": {
     "title": "Atletico Madrid make approach for Ethan Nwaneri move",
     "normalized_title": "atletico madrid make approach for ethan nwaneri move",
@@ -14093,18 +14079,18 @@
         "last_reason": "Historical retrospective commentary from Laurent Blanc on a match from 1993, lacking current actionable news value."
       },
       "url:https://football-italia.net/lazio-squad-value-rises-by-125m-supercoppa": {
-        "count": 1,
+        "count": 2,
         "title": "Lazio squad value rises by €125m after Supercoppa Italiana victory over Inter",
         "link": "https://football-italia.net/lazio-squad-value-rises-by-125m-supercoppa",
-        "last_score": 53,
-        "last_reason": "Reports on general squad market valuation updates by Transfermarkt rather than a concrete transfer, match development, or club decision."
+        "last_score": 68,
+        "last_reason": "The report focuses on squad market value updates and financial estimations from Transfermarkt rather than a definitive club decision, transfer, or major competition development."
       },
       "title:lazio squad value rises by €125m after supercoppa italiana victory over inter": {
-        "count": 1,
+        "count": 2,
         "title": "Lazio squad value rises by €125m after Supercoppa Italiana victory over Inter",
         "link": "https://football-italia.net/lazio-squad-value-rises-by-125m-supercoppa",
-        "last_score": 53,
-        "last_reason": "Reports on general squad market valuation updates by Transfermarkt rather than a concrete transfer, match development, or club decision."
+        "last_score": 68,
+        "last_reason": "The report focuses on squad market value updates and financial estimations from Transfermarkt rather than a definitive club decision, transfer, or major competition development."
       }
     },
     "blacklist": {
@@ -19927,6 +19913,18 @@
         "link": "https://frenchfootballweekly.com/2026/12/23/ginola-houllier-the-truth-restored-33-years-later",
         "rejections": 2,
         "reason": "Historical retrospective commentary from Laurent Blanc on a match from 1993, lacking current actionable news value."
+      },
+      "url:https://football-italia.net/lazio-squad-value-rises-by-125m-supercoppa": {
+        "title": "Lazio squad value rises by €125m after Supercoppa Italiana victory over Inter",
+        "link": "https://football-italia.net/lazio-squad-value-rises-by-125m-supercoppa",
+        "rejections": 2,
+        "reason": "The report focuses on squad market value updates and financial estimations from Transfermarkt rather than a definitive club decision, transfer, or major competition development."
+      },
+      "title:lazio squad value rises by €125m after supercoppa italiana victory over inter": {
+        "title": "Lazio squad value rises by €125m after Supercoppa Italiana victory over Inter",
+        "link": "https://football-italia.net/lazio-squad-value-rises-by-125m-supercoppa",
+        "rejections": 2,
+        "reason": "The report focuses on squad market value updates and financial estimations from Transfermarkt rather than a definitive club decision, transfer, or major competition development."
       }
     }
   },
