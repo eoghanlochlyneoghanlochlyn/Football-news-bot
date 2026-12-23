@@ -14254,18 +14254,18 @@
         "last_reason": "Vague transfer speculation and sensationalized phrasing regarding Conor Gallagher and Pape Sarr without concrete bids or club statements."
       },
       "url:https://www.caughtoffside.com/2026/12/23/fabrizio-romano-names-lamine-camara-as-liverpool-target-for-2027": {
-        "count": 1,
+        "count": 2,
         "title": "‘One to watch’: Fabrizio Romano drops exciting Liverpool transfer update",
         "link": "https://www.caughtoffside.com/2026/12/23/fabrizio-romano-names-lamine-camara-as-liverpool-target-for-2027",
-        "last_score": 48,
-        "last_reason": "Routine transfer monitoring and speculation regarding Lamine Camara without an official bid or confirmed agreement."
+        "last_score": 63,
+        "last_reason": "Routine long-term transfer speculation and monitoring without a concrete bid or completed deal."
       },
       "title:one to watch fabrizio romano drops exciting liverpool transfer update": {
-        "count": 1,
+        "count": 2,
         "title": "‘One to watch’: Fabrizio Romano drops exciting Liverpool transfer update",
         "link": "https://www.caughtoffside.com/2026/12/23/fabrizio-romano-names-lamine-camara-as-liverpool-target-for-2027",
-        "last_score": 48,
-        "last_reason": "Routine transfer monitoring and speculation regarding Lamine Camara without an official bid or confirmed agreement."
+        "last_score": 63,
+        "last_reason": "Routine long-term transfer speculation and monitoring without a concrete bid or completed deal."
       }
     },
     "blacklist": {
@@ -20508,6 +20508,18 @@
         "link": "https://www.football365.com/news/tottenham-reach-decision-selling-gallagher-spurs-star-set-exit-brutal-garnacho-treatment",
         "rejections": 2,
         "reason": "Vague transfer speculation and sensationalized phrasing regarding Conor Gallagher and Pape Sarr without concrete bids or club statements."
+      },
+      "url:https://www.caughtoffside.com/2026/12/23/fabrizio-romano-names-lamine-camara-as-liverpool-target-for-2027": {
+        "title": "‘One to watch’: Fabrizio Romano drops exciting Liverpool transfer update",
+        "link": "https://www.caughtoffside.com/2026/12/23/fabrizio-romano-names-lamine-camara-as-liverpool-target-for-2027",
+        "rejections": 2,
+        "reason": "Routine long-term transfer speculation and monitoring without a concrete bid or completed deal."
+      },
+      "title:one to watch fabrizio romano drops exciting liverpool transfer update": {
+        "title": "‘One to watch’: Fabrizio Romano drops exciting Liverpool transfer update",
+        "link": "https://www.caughtoffside.com/2026/12/23/fabrizio-romano-names-lamine-camara-as-liverpool-target-for-2027",
+        "rejections": 2,
+        "reason": "Routine long-term transfer speculation and monitoring without a concrete bid or completed deal."
       }
     }
   },
