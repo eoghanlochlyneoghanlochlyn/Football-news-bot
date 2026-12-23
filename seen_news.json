@@ -14975,18 +14975,32 @@
         "last_reason": "The report is based on vague speculation ('reportedly close to abruptly ending') rather than a confirmed official transfer agreement or club decision."
       },
       "url:https://www.football365.com/news/liverpool-perfect-joe-gomez-replacement-rc-lens-ready-accept-33-5m-bid": {
-        "count": 1,
+        "count": 2,
         "title": "Liverpool source ‘perfect’ Joe Gomez replacement and RC Lens are ‘ready to accept’ £33.5m January bid",
         "link": "https://www.football365.com/news/liverpool-perfect-joe-gomez-replacement-rc-lens-ready-accept-33-5m-bid",
-        "last_score": 63,
-        "last_reason": "The report relies on speculative transfer claims about a potential future bid and replacement, lacking official confirmation."
+        "last_score": 53,
+        "last_reason": "The report relies on speculative transfer claims and unsourced rumours about a potential bid rather than an official agreement or confirmed negotiation."
       },
       "title:liverpool source perfect joe gomez replacement and rc lens are ready to accept £335m january bid": {
-        "count": 1,
+        "count": 2,
         "title": "Liverpool source ‘perfect’ Joe Gomez replacement and RC Lens are ‘ready to accept’ £33.5m January bid",
         "link": "https://www.football365.com/news/liverpool-perfect-joe-gomez-replacement-rc-lens-ready-accept-33-5m-bid",
-        "last_score": 63,
-        "last_reason": "The report relies on speculative transfer claims about a potential future bid and replacement, lacking official confirmation."
+        "last_score": 53,
+        "last_reason": "The report relies on speculative transfer claims and unsourced rumours about a potential bid rather than an official agreement or confirmed negotiation."
+      },
+      "url:https://frenchfootballweekly.com/2026/12/23/clint-eastwood-when-the-actor-was-bad-luck-for-ol": {
+        "count": 1,
+        "title": "Clint Eastwood, when the actor was bad luck for OL",
+        "link": "https://frenchfootballweekly.com/2026/12/23/clint-eastwood-when-the-actor-was-bad-luck-for-ol",
+        "last_score": 20,
+        "last_reason": "An anecdotal piece of trivia regarding an actor's past appearance, lacking current news value, milestones, or important club developments."
+      },
+      "title:clint eastwood when the actor was bad luck for ol": {
+        "count": 1,
+        "title": "Clint Eastwood, when the actor was bad luck for OL",
+        "link": "https://frenchfootballweekly.com/2026/12/23/clint-eastwood-when-the-actor-was-bad-luck-for-ol",
+        "last_score": 20,
+        "last_reason": "An anecdotal piece of trivia regarding an actor's past appearance, lacking current news value, milestones, or important club developments."
       }
     },
     "blacklist": {
@@ -22309,6 +22323,18 @@
         "link": "https://bulinews.com/arsenal-reportedly-close-abruptly-ending-nwaneri-loan-dortmund",
         "rejections": 2,
         "reason": "The report is based on vague speculation ('reportedly close to abruptly ending') rather than a confirmed official transfer agreement or club decision."
+      },
+      "url:https://www.football365.com/news/liverpool-perfect-joe-gomez-replacement-rc-lens-ready-accept-33-5m-bid": {
+        "title": "Liverpool source ‘perfect’ Joe Gomez replacement and RC Lens are ‘ready to accept’ £33.5m January bid",
+        "link": "https://www.football365.com/news/liverpool-perfect-joe-gomez-replacement-rc-lens-ready-accept-33-5m-bid",
+        "rejections": 2,
+        "reason": "The report relies on speculative transfer claims and unsourced rumours about a potential bid rather than an official agreement or confirmed negotiation."
+      },
+      "title:liverpool source perfect joe gomez replacement and rc lens are ready to accept £335m january bid": {
+        "title": "Liverpool source ‘perfect’ Joe Gomez replacement and RC Lens are ‘ready to accept’ £33.5m January bid",
+        "link": "https://www.football365.com/news/liverpool-perfect-joe-gomez-replacement-rc-lens-ready-accept-33-5m-bid",
+        "rejections": 2,
+        "reason": "The report relies on speculative transfer claims and unsourced rumours about a potential bid rather than an official agreement or confirmed negotiation."
       }
     }
   },
