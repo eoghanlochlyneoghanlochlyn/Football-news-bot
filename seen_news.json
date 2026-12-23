@@ -1,25 +1,4 @@
 {
-  "https://www.football365.com/news/arsenal-ornstein-bayern-munich-havertz-ready-sell": {
-    "title": "Arsenal: Ornstein clarifies Bayern Munich interest in Havertz after claims Gunners are ready to sell",
-    "normalized_title": "arsenal ornstein clarifies bayern munich interest in havertz after claims gunners are ready to sell",
-    "source": "Football365",
-    "published": "2026-12-16T10:03:32+00:00",
-    "sent_at": "2026-12-16T10:06:15.703230+00:00"
-  },
-  "https://www.101greatgoals.com/football/tip-of-the-day-delight-for-ronaldo-but-cup-woe-for-sunderland": {
-    "title": "Tip of the Day: Delight for Ronaldo but cup woe for Sunderland",
-    "normalized_title": "tip of the day delight for ronaldo but cup woe for sunderland",
-    "source": "101 Great Goals",
-    "published": "2026-12-16T10:04:12+00:00",
-    "sent_at": "2026-12-16T10:06:22.366566+00:00"
-  },
-  "https://bulinews.com/wehrle-makes-stuttgart-stance-sebastian-hoeness-crystal-clear-amid-crisis-talk": {
-    "title": "Wehrle makes Stuttgart's stance on Sebastian Hoeneß crystal clear amid crisis talk",
-    "normalized_title": "wehrle makes stuttgarts stance on sebastian hoeneß crystal clear amid crisis talk",
-    "source": "Bulinews",
-    "published": "2026-12-16T10:07:00+00:00",
-    "sent_at": "2026-12-16T10:11:24.319964+00:00"
-  },
   "https://frenchfootballweekly.com/2026/12/16/league-cup-cherki-scores-points-with-manchester-city": {
     "title": "League Cup: Cherki scores points with Manchester City",
     "normalized_title": "league cup cherki scores points with manchester city",
@@ -14100,18 +14079,18 @@
         "last_reason": "Reports that a manager's job is secure after a defeat, which lacks the threshold of a definitive club decision or structural change."
       },
       "url:https://www.football365.com/news/arsenal-now-willing-huge-sacrifice-sign-100m-star-ahead-liverpool-chelsea": {
-        "count": 1,
+        "count": 2,
         "title": "Arsenal now willing to make huge sacrifice to sign £100m star ahead of Liverpool, Chelsea in January",
         "link": "https://www.football365.com/news/arsenal-now-willing-huge-sacrifice-sign-100m-star-ahead-liverpool-chelsea",
-        "last_score": 58,
-        "last_reason": "Speculative transfer report regarding a potential future sale and signing without concrete bids or agreements."
+        "last_score": 53,
+        "last_reason": "Routine transfer speculation and willingness to sell players for a potential signing without a confirmed bid or agreement."
       },
       "title:arsenal now willing to make huge sacrifice to sign £100m star ahead of liverpool chelsea in january": {
-        "count": 1,
+        "count": 2,
         "title": "Arsenal now willing to make huge sacrifice to sign £100m star ahead of Liverpool, Chelsea in January",
         "link": "https://www.football365.com/news/arsenal-now-willing-huge-sacrifice-sign-100m-star-ahead-liverpool-chelsea",
-        "last_score": 58,
-        "last_reason": "Speculative transfer report regarding a potential future sale and signing without concrete bids or agreements."
+        "last_score": 53,
+        "last_reason": "Routine transfer speculation and willingness to sell players for a potential signing without a confirmed bid or agreement."
       }
     },
     "blacklist": {
@@ -19910,6 +19889,18 @@
         "link": "https://as.com/futbol/primera/crees-que-el-madrid-o-el-barca-deberian-reforzarse-en-el-mercado-de-invierno-f202612-n",
         "rejections": 2,
         "reason": "This is a fan poll about winter transfer window speculations."
+      },
+      "url:https://www.football365.com/news/arsenal-now-willing-huge-sacrifice-sign-100m-star-ahead-liverpool-chelsea": {
+        "title": "Arsenal now willing to make huge sacrifice to sign £100m star ahead of Liverpool, Chelsea in January",
+        "link": "https://www.football365.com/news/arsenal-now-willing-huge-sacrifice-sign-100m-star-ahead-liverpool-chelsea",
+        "rejections": 2,
+        "reason": "Routine transfer speculation and willingness to sell players for a potential signing without a confirmed bid or agreement."
+      },
+      "title:arsenal now willing to make huge sacrifice to sign £100m star ahead of liverpool chelsea in january": {
+        "title": "Arsenal now willing to make huge sacrifice to sign £100m star ahead of Liverpool, Chelsea in January",
+        "link": "https://www.football365.com/news/arsenal-now-willing-huge-sacrifice-sign-100m-star-ahead-liverpool-chelsea",
+        "rejections": 2,
+        "reason": "Routine transfer speculation and willingness to sell players for a potential signing without a confirmed bid or agreement."
       }
     }
   },
