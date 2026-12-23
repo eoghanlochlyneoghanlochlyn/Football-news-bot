@@ -14786,39 +14786,39 @@
         "last_reason": "Match prediction and preview article, explicitly excluded from publication."
       },
       "url:https://www.caughtoffside.com/2026/12/23/liverpool-consider-move-for-18-year-old-south-american-sensation-attracting-european-interest": {
-        "count": 1,
+        "count": 2,
         "title": "Liverpool consider move for 18-year-old South American sensation attracting European interest",
         "link": "https://www.caughtoffside.com/2026/12/23/liverpool-consider-move-for-18-year-old-south-american-sensation-attracting-european-interest",
-        "last_score": 48,
-        "last_reason": "Vague transfer interest and scouting reports without any concrete bid or advanced agreement."
+        "last_score": 58,
+        "last_reason": "Routine transfer speculation regarding Liverpool's interest in a young player."
       },
       "title:liverpool consider move for 18-year-old south american sensation attracting european interest": {
-        "count": 1,
+        "count": 2,
         "title": "Liverpool consider move for 18-year-old South American sensation attracting European interest",
         "link": "https://www.caughtoffside.com/2026/12/23/liverpool-consider-move-for-18-year-old-south-american-sensation-attracting-european-interest",
-        "last_score": 48,
-        "last_reason": "Vague transfer interest and scouting reports without any concrete bid or advanced agreement."
+        "last_score": 58,
+        "last_reason": "Routine transfer speculation regarding Liverpool's interest in a young player."
       },
       "url:https://bulinews.com/ricken-confident-dortmund-can-fend-off-interest-kobel-new-contract": {
-        "count": 1,
+        "count": 2,
         "title": "Ricken confident Dortmund can fend off interest in Kobel with new contract",
         "link": "https://bulinews.com/ricken-confident-dortmund-can-fend-off-interest-kobel-new-contract",
-        "last_score": 43,
-        "last_reason": "Director's confidence regarding a potential future contract extension rather than a completed deal or concrete development."
+        "last_score": 53,
+        "last_reason": "Routine contract extension confidence and speculation without a concrete agreement."
       },
       "title:ricken confident dortmund can fend off interest in kobel with new contract": {
-        "count": 1,
+        "count": 2,
         "title": "Ricken confident Dortmund can fend off interest in Kobel with new contract",
         "link": "https://bulinews.com/ricken-confident-dortmund-can-fend-off-interest-kobel-new-contract",
-        "last_score": 43,
-        "last_reason": "Director's confidence regarding a potential future contract extension rather than a completed deal or concrete development."
+        "last_score": 53,
+        "last_reason": "Routine contract extension confidence and speculation without a concrete agreement."
       },
       "url:https://www.football365.com/news/lammens-man-utd-did-what-wanted-carrick-pochettino-shock": {
-        "count": 1,
-        "title": "Lammens reveals Man Utd players ‘did what they wanted’ under Carrick before Pochettino ‘shock’ to the system",
+        "count": 2,
+        "title": "Lammens says Man Utd players ‘did what they wanted’ under Carrick before Pochettino ‘shock’ to the system",
         "link": "https://www.football365.com/news/lammens-man-utd-did-what-wanted-carrick-pochettino-shock",
-        "last_score": 38,
-        "last_reason": "Retrospective player quotes and opinions about past management rather than breaking news."
+        "last_score": 63,
+        "last_reason": "Retrospective player comments on past managerial changes."
       },
       "title:lammens reveals man utd players did what they wanted under carrick before pochettino shock to the system": {
         "count": 1,
@@ -14826,6 +14826,13 @@
         "link": "https://www.football365.com/news/lammens-man-utd-did-what-wanted-carrick-pochettino-shock",
         "last_score": 38,
         "last_reason": "Retrospective player quotes and opinions about past management rather than breaking news."
+      },
+      "title:lammens says man utd players did what they wanted under carrick before pochettino shock to the system": {
+        "count": 2,
+        "title": "Lammens says Man Utd players ‘did what they wanted’ under Carrick before Pochettino ‘shock’ to the system",
+        "link": "https://www.football365.com/news/lammens-man-utd-did-what-wanted-carrick-pochettino-shock",
+        "last_score": 63,
+        "last_reason": "Retrospective player comments on past managerial changes."
       }
     },
     "blacklist": {
@@ -21896,6 +21903,42 @@
         "link": "https://www.football365.com/match-preview/newcastle-vs-man-city-prediction-barnes-and-doku-to-shine-in-score-draw",
         "rejections": 2,
         "reason": "Match prediction and preview article, explicitly excluded from publication."
+      },
+      "url:https://www.caughtoffside.com/2026/12/23/liverpool-consider-move-for-18-year-old-south-american-sensation-attracting-european-interest": {
+        "title": "Liverpool consider move for 18-year-old South American sensation attracting European interest",
+        "link": "https://www.caughtoffside.com/2026/12/23/liverpool-consider-move-for-18-year-old-south-american-sensation-attracting-european-interest",
+        "rejections": 2,
+        "reason": "Routine transfer speculation regarding Liverpool's interest in a young player."
+      },
+      "title:liverpool consider move for 18-year-old south american sensation attracting european interest": {
+        "title": "Liverpool consider move for 18-year-old South American sensation attracting European interest",
+        "link": "https://www.caughtoffside.com/2026/12/23/liverpool-consider-move-for-18-year-old-south-american-sensation-attracting-european-interest",
+        "rejections": 2,
+        "reason": "Routine transfer speculation regarding Liverpool's interest in a young player."
+      },
+      "url:https://bulinews.com/ricken-confident-dortmund-can-fend-off-interest-kobel-new-contract": {
+        "title": "Ricken confident Dortmund can fend off interest in Kobel with new contract",
+        "link": "https://bulinews.com/ricken-confident-dortmund-can-fend-off-interest-kobel-new-contract",
+        "rejections": 2,
+        "reason": "Routine contract extension confidence and speculation without a concrete agreement."
+      },
+      "title:ricken confident dortmund can fend off interest in kobel with new contract": {
+        "title": "Ricken confident Dortmund can fend off interest in Kobel with new contract",
+        "link": "https://bulinews.com/ricken-confident-dortmund-can-fend-off-interest-kobel-new-contract",
+        "rejections": 2,
+        "reason": "Routine contract extension confidence and speculation without a concrete agreement."
+      },
+      "url:https://www.football365.com/news/lammens-man-utd-did-what-wanted-carrick-pochettino-shock": {
+        "title": "Lammens says Man Utd players ‘did what they wanted’ under Carrick before Pochettino ‘shock’ to the system",
+        "link": "https://www.football365.com/news/lammens-man-utd-did-what-wanted-carrick-pochettino-shock",
+        "rejections": 2,
+        "reason": "Retrospective player comments on past managerial changes."
+      },
+      "title:lammens says man utd players did what they wanted under carrick before pochettino shock to the system": {
+        "title": "Lammens says Man Utd players ‘did what they wanted’ under Carrick before Pochettino ‘shock’ to the system",
+        "link": "https://www.football365.com/news/lammens-man-utd-did-what-wanted-carrick-pochettino-shock",
+        "rejections": 2,
+        "reason": "Retrospective player comments on past managerial changes."
       }
     }
   },
@@ -23067,5 +23110,12 @@
     "source": "Bulinews",
     "published": "2026-12-23T19:08:00+00:00",
     "sent_at": "2026-12-23T19:11:28.625129+00:00"
+  },
+  "https://football-italia.net/mastantuono-frustration-fiorentina-time": {
+    "title": "Mastantuono frustration not reflected in Fiorentina playing time",
+    "normalized_title": "mastantuono frustration not reflected in fiorentina playing time",
+    "source": "Football Italia",
+    "published": "2026-12-23T19:40:10+00:00",
+    "sent_at": "2026-12-23T19:41:13.690165+00:00"
   }
 }
