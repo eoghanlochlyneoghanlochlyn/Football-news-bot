@@ -14037,18 +14037,32 @@
         "last_reason": "Vague transfer speculation and routine rumor regarding a potential striker move."
       },
       "url:https://www.football365.com/news/mikel-arteta-cult-leader-silvio-dante-mailbox": {
-        "count": 1,
+        "count": 2,
         "title": "Mikel Arteta is a ‘cult leader’ but needs a Silvio Dante to share the strain",
         "link": "https://www.football365.com/news/mikel-arteta-cult-leader-silvio-dante-mailbox",
         "last_score": 20,
-        "last_reason": "Generic opinion article about a manager's leadership style rather than a concrete club decision."
+        "last_reason": "This is a generic opinion piece and commentary about a manager rather than a hard news development."
       },
       "title:mikel arteta is a cult leader but needs a silvio dante to share the strain": {
-        "count": 1,
+        "count": 2,
         "title": "Mikel Arteta is a ‘cult leader’ but needs a Silvio Dante to share the strain",
         "link": "https://www.football365.com/news/mikel-arteta-cult-leader-silvio-dante-mailbox",
         "last_score": 20,
-        "last_reason": "Generic opinion article about a manager's leadership style rather than a concrete club decision."
+        "last_reason": "This is a generic opinion piece and commentary about a manager rather than a hard news development."
+      },
+      "url:https://www.football365.com/news/roy-keane-blasts-man-utd-star-giving-two-fingers-club": {
+        "count": 1,
+        "title": "Roy Keane blasts Man Utd star for ‘giving two fingers to the club’ as he makes brutal ‘no chance’ claim",
+        "link": "https://www.football365.com/news/roy-keane-blasts-man-utd-star-giving-two-fingers-club",
+        "last_score": 53,
+        "last_reason": "This report consists of pundit commentary and opinion on past events rather than an official club decision or disciplinary action."
+      },
+      "title:roy keane blasts man utd star for giving two fingers to the club as he makes brutal no chance claim": {
+        "count": 1,
+        "title": "Roy Keane blasts Man Utd star for ‘giving two fingers to the club’ as he makes brutal ‘no chance’ claim",
+        "link": "https://www.football365.com/news/roy-keane-blasts-man-utd-star-giving-two-fingers-club",
+        "last_score": 53,
+        "last_reason": "This report consists of pundit commentary and opinion on past events rather than an official club decision or disciplinary action."
       }
     },
     "blacklist": {
@@ -19583,6 +19597,18 @@
         "link": "https://www.footballfancast.com/newcastle-ready-move-to-sign-their-best-cf-since-alexander-isak",
         "rejections": 2,
         "reason": "Vague transfer speculation and routine rumor regarding a potential striker move."
+      },
+      "url:https://www.football365.com/news/mikel-arteta-cult-leader-silvio-dante-mailbox": {
+        "title": "Mikel Arteta is a ‘cult leader’ but needs a Silvio Dante to share the strain",
+        "link": "https://www.football365.com/news/mikel-arteta-cult-leader-silvio-dante-mailbox",
+        "rejections": 2,
+        "reason": "This is a generic opinion piece and commentary about a manager rather than a hard news development."
+      },
+      "title:mikel arteta is a cult leader but needs a silvio dante to share the strain": {
+        "title": "Mikel Arteta is a ‘cult leader’ but needs a Silvio Dante to share the strain",
+        "link": "https://www.football365.com/news/mikel-arteta-cult-leader-silvio-dante-mailbox",
+        "rejections": 2,
+        "reason": "This is a generic opinion piece and commentary about a manager rather than a hard news development."
       }
     }
   },
