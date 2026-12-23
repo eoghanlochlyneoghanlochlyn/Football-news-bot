@@ -14205,32 +14205,32 @@
         "last_reason": "Vague transfer speculation regarding PSG and Barcelona interest combined with player quotes, lacking concrete transfer developments."
       },
       "url:https://thehardtackle.com/transfer-news/2026/12/23/newcastle-united-make-approach-for-ruben-vargas-move": {
-        "count": 1,
+        "count": 2,
         "title": "Newcastle United make approach for Ruben Vargas move",
         "link": "https://thehardtackle.com/transfer-news/2026/12/23/newcastle-united-make-approach-for-ruben-vargas-move",
         "last_score": 55,
-        "last_reason": "The summary only mentions speculative transfer interest for the winter window without any confirmed bid, agreement, or decisive negotiation."
+        "last_reason": "Routine transfer speculation regarding an approach without a confirmed bid or agreement."
       },
       "title:newcastle united make approach for ruben vargas move": {
-        "count": 1,
+        "count": 2,
         "title": "Newcastle United make approach for Ruben Vargas move",
         "link": "https://thehardtackle.com/transfer-news/2026/12/23/newcastle-united-make-approach-for-ruben-vargas-move",
         "last_score": 55,
-        "last_reason": "The summary only mentions speculative transfer interest for the winter window without any confirmed bid, agreement, or decisive negotiation."
+        "last_reason": "Routine transfer speculation regarding an approach without a confirmed bid or agreement."
       },
       "url:https://frenchfootballweekly.com/2026/12/23/barca-baldes-agent-confirms-club-interests": {
-        "count": 1,
+        "count": 2,
         "title": "Barça: Balde’s agent confirms club interests",
         "link": "https://frenchfootballweekly.com/2026/12/23/barca-baldes-agent-confirms-club-interests",
         "last_score": 68,
-        "last_reason": "The summary mentions agent confirmation of club interests for Alejandro Balde, but lacks any concrete transfer development, bid, or official decision."
+        "last_reason": "Vague transfer speculation about agent confirming interests without concrete offers or decisive negotiations."
       },
       "title:barça baldes agent confirms club interests": {
-        "count": 1,
+        "count": 2,
         "title": "Barça: Balde’s agent confirms club interests",
         "link": "https://frenchfootballweekly.com/2026/12/23/barca-baldes-agent-confirms-club-interests",
         "last_score": 68,
-        "last_reason": "The summary mentions agent confirmation of club interests for Alejandro Balde, but lacks any concrete transfer development, bid, or official decision."
+        "last_reason": "Vague transfer speculation about agent confirming interests without concrete offers or decisive negotiations."
       }
     },
     "blacklist": {
@@ -20365,6 +20365,30 @@
         "link": "https://www.football365.com/news/aston-villa-star-johan-manzambi-didnt-know-psg-barcelona",
         "rejections": 2,
         "reason": "Vague transfer speculation regarding PSG and Barcelona interest combined with player quotes, lacking concrete transfer developments."
+      },
+      "url:https://thehardtackle.com/transfer-news/2026/12/23/newcastle-united-make-approach-for-ruben-vargas-move": {
+        "title": "Newcastle United make approach for Ruben Vargas move",
+        "link": "https://thehardtackle.com/transfer-news/2026/12/23/newcastle-united-make-approach-for-ruben-vargas-move",
+        "rejections": 2,
+        "reason": "Routine transfer speculation regarding an approach without a confirmed bid or agreement."
+      },
+      "title:newcastle united make approach for ruben vargas move": {
+        "title": "Newcastle United make approach for Ruben Vargas move",
+        "link": "https://thehardtackle.com/transfer-news/2026/12/23/newcastle-united-make-approach-for-ruben-vargas-move",
+        "rejections": 2,
+        "reason": "Routine transfer speculation regarding an approach without a confirmed bid or agreement."
+      },
+      "url:https://frenchfootballweekly.com/2026/12/23/barca-baldes-agent-confirms-club-interests": {
+        "title": "Barça: Balde’s agent confirms club interests",
+        "link": "https://frenchfootballweekly.com/2026/12/23/barca-baldes-agent-confirms-club-interests",
+        "rejections": 2,
+        "reason": "Vague transfer speculation about agent confirming interests without concrete offers or decisive negotiations."
+      },
+      "title:barça baldes agent confirms club interests": {
+        "title": "Barça: Balde’s agent confirms club interests",
+        "link": "https://frenchfootballweekly.com/2026/12/23/barca-baldes-agent-confirms-club-interests",
+        "rejections": 2,
+        "reason": "Vague transfer speculation about agent confirming interests without concrete offers or decisive negotiations."
       }
     }
   },
