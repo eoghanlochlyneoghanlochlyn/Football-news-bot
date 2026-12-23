@@ -14240,18 +14240,32 @@
         "last_reason": "Vague speculation regarding a contract clause and playing time without official confirmation."
       },
       "url:https://www.football365.com/news/tottenham-reach-decision-selling-gallagher-spurs-star-set-exit-brutal-garnacho-treatment": {
-        "count": 1,
+        "count": 2,
         "title": "Tottenham reach decision on selling Gallagher as Spurs star set for exit via brutal Garnacho treatment",
         "link": "https://www.football365.com/news/tottenham-reach-decision-selling-gallagher-spurs-star-set-exit-brutal-garnacho-treatment",
-        "last_score": 40,
-        "last_reason": "Speculative transfer reporting regarding Conor Gallagher and Pape Sarr without concrete official bids or confirmed decisions."
+        "last_score": 30,
+        "last_reason": "Vague transfer speculation and sensationalized phrasing regarding Conor Gallagher and Pape Sarr without concrete bids or club statements."
       },
       "title:tottenham reach decision on selling gallagher as spurs star set for exit via brutal garnacho treatment": {
-        "count": 1,
+        "count": 2,
         "title": "Tottenham reach decision on selling Gallagher as Spurs star set for exit via brutal Garnacho treatment",
         "link": "https://www.football365.com/news/tottenham-reach-decision-selling-gallagher-spurs-star-set-exit-brutal-garnacho-treatment",
-        "last_score": 40,
-        "last_reason": "Speculative transfer reporting regarding Conor Gallagher and Pape Sarr without concrete official bids or confirmed decisions."
+        "last_score": 30,
+        "last_reason": "Vague transfer speculation and sensationalized phrasing regarding Conor Gallagher and Pape Sarr without concrete bids or club statements."
+      },
+      "url:https://www.caughtoffside.com/2026/12/23/fabrizio-romano-names-lamine-camara-as-liverpool-target-for-2027": {
+        "count": 1,
+        "title": "‘One to watch’: Fabrizio Romano drops exciting Liverpool transfer update",
+        "link": "https://www.caughtoffside.com/2026/12/23/fabrizio-romano-names-lamine-camara-as-liverpool-target-for-2027",
+        "last_score": 48,
+        "last_reason": "Routine transfer monitoring and speculation regarding Lamine Camara without an official bid or confirmed agreement."
+      },
+      "title:one to watch fabrizio romano drops exciting liverpool transfer update": {
+        "count": 1,
+        "title": "‘One to watch’: Fabrizio Romano drops exciting Liverpool transfer update",
+        "link": "https://www.caughtoffside.com/2026/12/23/fabrizio-romano-names-lamine-camara-as-liverpool-target-for-2027",
+        "last_score": 48,
+        "last_reason": "Routine transfer monitoring and speculation regarding Lamine Camara without an official bid or confirmed agreement."
       }
     },
     "blacklist": {
@@ -20482,6 +20496,18 @@
         "link": "https://frenchfootballweekly.com/2026/12/23/chelsea-estevaos-surreal-contract-clause-which-questions-his-playing-time",
         "rejections": 2,
         "reason": "Vague speculation regarding a contract clause and playing time without official confirmation."
+      },
+      "url:https://www.football365.com/news/tottenham-reach-decision-selling-gallagher-spurs-star-set-exit-brutal-garnacho-treatment": {
+        "title": "Tottenham reach decision on selling Gallagher as Spurs star set for exit via brutal Garnacho treatment",
+        "link": "https://www.football365.com/news/tottenham-reach-decision-selling-gallagher-spurs-star-set-exit-brutal-garnacho-treatment",
+        "rejections": 2,
+        "reason": "Vague transfer speculation and sensationalized phrasing regarding Conor Gallagher and Pape Sarr without concrete bids or club statements."
+      },
+      "title:tottenham reach decision on selling gallagher as spurs star set for exit via brutal garnacho treatment": {
+        "title": "Tottenham reach decision on selling Gallagher as Spurs star set for exit via brutal Garnacho treatment",
+        "link": "https://www.football365.com/news/tottenham-reach-decision-selling-gallagher-spurs-star-set-exit-brutal-garnacho-treatment",
+        "rejections": 2,
+        "reason": "Vague transfer speculation and sensationalized phrasing regarding Conor Gallagher and Pape Sarr without concrete bids or club statements."
       }
     }
   },
