@@ -14051,18 +14051,18 @@
         "last_reason": "This is a generic opinion piece and commentary about a manager rather than a hard news development."
       },
       "url:https://www.football365.com/news/roy-keane-blasts-man-utd-star-giving-two-fingers-club": {
-        "count": 1,
+        "count": 2,
         "title": "Roy Keane blasts Man Utd star for ‘giving two fingers to the club’ as he makes brutal ‘no chance’ claim",
         "link": "https://www.football365.com/news/roy-keane-blasts-man-utd-star-giving-two-fingers-club",
-        "last_score": 53,
-        "last_reason": "This report consists of pundit commentary and opinion on past events rather than an official club decision or disciplinary action."
+        "last_score": 48,
+        "last_reason": "This is a routine pundit opinion and criticism of a player's lifestyle rather than a significant club decision, transfer, or official news event."
       },
       "title:roy keane blasts man utd star for giving two fingers to the club as he makes brutal no chance claim": {
-        "count": 1,
+        "count": 2,
         "title": "Roy Keane blasts Man Utd star for ‘giving two fingers to the club’ as he makes brutal ‘no chance’ claim",
         "link": "https://www.football365.com/news/roy-keane-blasts-man-utd-star-giving-two-fingers-club",
-        "last_score": 53,
-        "last_reason": "This report consists of pundit commentary and opinion on past events rather than an official club decision or disciplinary action."
+        "last_score": 48,
+        "last_reason": "This is a routine pundit opinion and criticism of a player's lifestyle rather than a significant club decision, transfer, or official news event."
       }
     },
     "blacklist": {
@@ -19609,6 +19609,18 @@
         "link": "https://www.football365.com/news/mikel-arteta-cult-leader-silvio-dante-mailbox",
         "rejections": 2,
         "reason": "This is a generic opinion piece and commentary about a manager rather than a hard news development."
+      },
+      "url:https://www.football365.com/news/roy-keane-blasts-man-utd-star-giving-two-fingers-club": {
+        "title": "Roy Keane blasts Man Utd star for ‘giving two fingers to the club’ as he makes brutal ‘no chance’ claim",
+        "link": "https://www.football365.com/news/roy-keane-blasts-man-utd-star-giving-two-fingers-club",
+        "rejections": 2,
+        "reason": "This is a routine pundit opinion and criticism of a player's lifestyle rather than a significant club decision, transfer, or official news event."
+      },
+      "title:roy keane blasts man utd star for giving two fingers to the club as he makes brutal no chance claim": {
+        "title": "Roy Keane blasts Man Utd star for ‘giving two fingers to the club’ as he makes brutal ‘no chance’ claim",
+        "link": "https://www.football365.com/news/roy-keane-blasts-man-utd-star-giving-two-fingers-club",
+        "rejections": 2,
+        "reason": "This is a routine pundit opinion and criticism of a player's lifestyle rather than a significant club decision, transfer, or official news event."
       }
     }
   },
