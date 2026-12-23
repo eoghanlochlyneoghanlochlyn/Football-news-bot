@@ -1,18 +1,4 @@
 {
-  "https://www.caughtoffside.com/2026/12/16/james-mcconnell-victor-munoz-liverpool-bournemouth-bbc-reaction": {
-    "title": "‘That is brilliant’: BBC reporter blown away by what two Liverpool players did against Bournemouth in the first half",
-    "normalized_title": "that is brilliant bbc reporter blown away by what two liverpool players did against bournemouth in the first half",
-    "source": "CaughtOffside",
-    "published": "2026-12-16T21:01:38+00:00",
-    "sent_at": "2026-12-16T21:05:50.847905+00:00"
-  },
-  "https://football-italia.net/napoli-new-injury-giovane-stretchered-off": {
-    "title": "Napoli suffer new injury setback as Giovane stretchered off",
-    "normalized_title": "napoli suffer new injury setback as giovane stretchered off",
-    "source": "Football Italia",
-    "published": "2026-12-16T21:02:59+00:00",
-    "sent_at": "2026-12-16T21:06:00.077251+00:00"
-  },
   "https://frenchfootballweekly.com/2026/12/16/ipswich-former-strasbourg-coach-gary-oneil-already-on-the-edge-of-the-precipice": {
     "title": "Ipswich: former Strasbourg coach Gary O’Neil already on the edge of the precipice",
     "normalized_title": "ipswich former strasbourg coach gary oneil already on the edge of the precipice",
@@ -14912,18 +14898,18 @@
         "last_reason": "Routine transfer speculation regarding ongoing talks between Udinese and Wolverhampton Wanderers with no completed deal."
       },
       "url:https://www.cbssports.com/soccer/news/nwsl-holiday-wish-list-what-league-find-under-tree": {
-        "count": 1,
+        "count": 2,
         "title": "NWSL holiday wish list: What the league should be hoping to find under the tree",
         "link": "https://www.cbssports.com/soccer/news/nwsl-holiday-wish-list-what-league-find-under-tree",
-        "last_score": 10,
-        "last_reason": "Holiday wish list and promotional content with no concrete news value."
+        "last_score": 20,
+        "last_reason": "Routine holiday wish list and promotional content for NWSL."
       },
       "title:nwsl holiday wish list what the league should be hoping to find under the tree": {
-        "count": 1,
+        "count": 2,
         "title": "NWSL holiday wish list: What the league should be hoping to find under the tree",
         "link": "https://www.cbssports.com/soccer/news/nwsl-holiday-wish-list-what-league-find-under-tree",
-        "last_score": 10,
-        "last_reason": "Holiday wish list and promotional content with no concrete news value."
+        "last_score": 20,
+        "last_reason": "Routine holiday wish list and promotional content for NWSL."
       },
       "url:https://www.caughtoffside.com/2026/12/23/patrice-evra-victor-osimhen-manchester-united-transfer-rejection": {
         "count": 1,
@@ -14940,18 +14926,32 @@
         "last_reason": "Recounts past podcast anecdotes and retrospective comments about a missed transfer opportunity rather than a current deal."
       },
       "url:https://as.com/futbol/videos/bellingham-no-duda-ni-un-segundo-al-elegir-al-mejor-jugador-con-el-que-ha-jugado-f202612-v": {
-        "count": 1,
+        "count": 2,
         "title": "Bellingham no duda ni un segundo al elegir al mejor jugador con el que ha jugado",
         "link": "https://as.com/futbol/videos/bellingham-no-duda-ni-un-segundo-al-elegir-al-mejor-jugador-con-el-que-ha-jugado-f202612-v",
-        "last_score": 15,
-        "last_reason": "Routine player quote/trivia about his best teammate, lacking significant news value."
+        "last_score": 25,
+        "last_reason": "Generic opinion piece about a player's choice of best teammate."
       },
       "title:bellingham no duda ni un segundo al elegir al mejor jugador con el que ha jugado": {
-        "count": 1,
+        "count": 2,
         "title": "Bellingham no duda ni un segundo al elegir al mejor jugador con el que ha jugado",
         "link": "https://as.com/futbol/videos/bellingham-no-duda-ni-un-segundo-al-elegir-al-mejor-jugador-con-el-que-ha-jugado-f202612-v",
-        "last_score": 15,
-        "last_reason": "Routine player quote/trivia about his best teammate, lacking significant news value."
+        "last_score": 25,
+        "last_reason": "Generic opinion piece about a player's choice of best teammate."
+      },
+      "url:https://bulinews.com/bremen-boss-thioune-defends-estonian-player-the-year-hein-after-mistakes-against-bayern": {
+        "count": 1,
+        "title": "Bremen boss Thioune defends “Estonian Player of the Year” Hein after mistakes against Bayern",
+        "link": "https://bulinews.com/bremen-boss-thioune-defends-estonian-player-the-year-hein-after-mistakes-against-bayern",
+        "last_score": 38,
+        "last_reason": "Routine award announcement and manager defense after a match."
+      },
+      "title:bremen boss thioune defends estonian player of the year hein after mistakes against bayern": {
+        "count": 1,
+        "title": "Bremen boss Thioune defends “Estonian Player of the Year” Hein after mistakes against Bayern",
+        "link": "https://bulinews.com/bremen-boss-thioune-defends-estonian-player-the-year-hein-after-mistakes-against-bayern",
+        "last_score": 38,
+        "last_reason": "Routine award announcement and manager defense after a match."
       }
     },
     "blacklist": {
@@ -22166,6 +22166,30 @@
         "link": "https://www.footballfancast.com/arsenal-ready-to-launch-move-to-sign-alex-scott-guimaraes-upgrade",
         "rejections": 2,
         "reason": "Speculative transfer rumor regarding a readiness to launch a move, lacking definitive negotiations or bids."
+      },
+      "url:https://www.cbssports.com/soccer/news/nwsl-holiday-wish-list-what-league-find-under-tree": {
+        "title": "NWSL holiday wish list: What the league should be hoping to find under the tree",
+        "link": "https://www.cbssports.com/soccer/news/nwsl-holiday-wish-list-what-league-find-under-tree",
+        "rejections": 2,
+        "reason": "Routine holiday wish list and promotional content for NWSL."
+      },
+      "title:nwsl holiday wish list what the league should be hoping to find under the tree": {
+        "title": "NWSL holiday wish list: What the league should be hoping to find under the tree",
+        "link": "https://www.cbssports.com/soccer/news/nwsl-holiday-wish-list-what-league-find-under-tree",
+        "rejections": 2,
+        "reason": "Routine holiday wish list and promotional content for NWSL."
+      },
+      "url:https://as.com/futbol/videos/bellingham-no-duda-ni-un-segundo-al-elegir-al-mejor-jugador-con-el-que-ha-jugado-f202612-v": {
+        "title": "Bellingham no duda ni un segundo al elegir al mejor jugador con el que ha jugado",
+        "link": "https://as.com/futbol/videos/bellingham-no-duda-ni-un-segundo-al-elegir-al-mejor-jugador-con-el-que-ha-jugado-f202612-v",
+        "rejections": 2,
+        "reason": "Generic opinion piece about a player's choice of best teammate."
+      },
+      "title:bellingham no duda ni un segundo al elegir al mejor jugador con el que ha jugado": {
+        "title": "Bellingham no duda ni un segundo al elegir al mejor jugador con el que ha jugado",
+        "link": "https://as.com/futbol/videos/bellingham-no-duda-ni-un-segundo-al-elegir-al-mejor-jugador-con-el-que-ha-jugado-f202612-v",
+        "rejections": 2,
+        "reason": "Generic opinion piece about a player's choice of best teammate."
       }
     }
   },
@@ -23358,5 +23382,19 @@
     "source": "Football365",
     "published": "2026-12-23T20:06:38+00:00",
     "sent_at": "2026-12-23T20:11:22.526784+00:00"
+  },
+  "https://www.caughtoffside.com/2026/12/23/patrice-evra-victor-osimhen-manchester-united-transfer-rejection": {
+    "title": "Patrice Evra reveals Man United turned down chance to sign 183-goal striker who dreamed of playing for them",
+    "normalized_title": "patrice evra reveals man united turned down chance to sign 183-goal striker who dreamed of playing for them",
+    "source": "CaughtOffside",
+    "published": "2026-12-23T20:54:14+00:00",
+    "sent_at": "2026-12-23T21:06:24.420344+00:00"
+  },
+  "https://football-italia.net/report-rrahmani-besiktas-milan-inter-offers": {
+    "title": "Report Rrahmani keeps Besiktas waiting, hope for Milan and Inter offers",
+    "normalized_title": "report rrahmani keeps besiktas waiting hope for milan and inter offers",
+    "source": "Football Italia",
+    "published": "2026-12-23T21:03:02+00:00",
+    "sent_at": "2026-12-23T21:06:35.108440+00:00"
   }
 }
