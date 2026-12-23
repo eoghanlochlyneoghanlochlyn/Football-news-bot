@@ -1,18 +1,4 @@
 {
-  "https://frenchfootballweekly.com/2026/12/16/league-cup-cherki-scores-points-with-manchester-city": {
-    "title": "League Cup: Cherki scores points with Manchester City",
-    "normalized_title": "league cup cherki scores points with manchester city",
-    "source": "French Football Weekly",
-    "published": "2026-12-16T10:20:22+00:00",
-    "sent_at": "2026-12-16T10:21:12.644277+00:00"
-  },
-  "https://football-italia.net/de-laurentiis-calls-allegri-napoli-3-signings": {
-    "title": "De Laurentiis calls Allegri as Napoli coach asks for three January signings",
-    "normalized_title": "de laurentiis calls allegri as napoli coach asks for three january signings",
-    "source": "Football Italia",
-    "published": "2026-12-16T10:20:40+00:00",
-    "sent_at": "2026-12-16T10:21:40.490909+00:00"
-  },
   "https://www.caughtoffside.com/2026/12/16/chelsea-unlikely-to-sign-midfielders-in-january": {
     "title": "Chelsea make risky transfer decision ahead of January",
     "normalized_title": "chelsea make risky transfer decision ahead of january",
@@ -14093,18 +14079,32 @@
         "last_reason": "Routine transfer speculation and willingness to sell players for a potential signing without a confirmed bid or agreement."
       },
       "url:https://frenchfootballweekly.com/2026/12/23/ginola-houllier-the-truth-restored-33-years-later": {
-        "count": 1,
+        "count": 2,
         "title": "Ginola-Houllier, the truth restored 33 years later!",
         "link": "https://frenchfootballweekly.com/2026/12/23/ginola-houllier-the-truth-restored-33-years-later",
-        "last_score": 35,
-        "last_reason": "Refers to historical comments about an event 33 years ago, lacking current match news, transfers, or significant administrative developments."
+        "last_score": 30,
+        "last_reason": "Historical retrospective commentary from Laurent Blanc on a match from 1993, lacking current actionable news value."
       },
       "title:ginola-houllier the truth restored 33 years later": {
-        "count": 1,
+        "count": 2,
         "title": "Ginola-Houllier, the truth restored 33 years later!",
         "link": "https://frenchfootballweekly.com/2026/12/23/ginola-houllier-the-truth-restored-33-years-later",
-        "last_score": 35,
-        "last_reason": "Refers to historical comments about an event 33 years ago, lacking current match news, transfers, or significant administrative developments."
+        "last_score": 30,
+        "last_reason": "Historical retrospective commentary from Laurent Blanc on a match from 1993, lacking current actionable news value."
+      },
+      "url:https://football-italia.net/lazio-squad-value-rises-by-125m-supercoppa": {
+        "count": 1,
+        "title": "Lazio squad value rises by €125m after Supercoppa Italiana victory over Inter",
+        "link": "https://football-italia.net/lazio-squad-value-rises-by-125m-supercoppa",
+        "last_score": 53,
+        "last_reason": "Reports on general squad market valuation updates by Transfermarkt rather than a concrete transfer, match development, or club decision."
+      },
+      "title:lazio squad value rises by €125m after supercoppa italiana victory over inter": {
+        "count": 1,
+        "title": "Lazio squad value rises by €125m after Supercoppa Italiana victory over Inter",
+        "link": "https://football-italia.net/lazio-squad-value-rises-by-125m-supercoppa",
+        "last_score": 53,
+        "last_reason": "Reports on general squad market valuation updates by Transfermarkt rather than a concrete transfer, match development, or club decision."
       }
     },
     "blacklist": {
@@ -19915,6 +19915,18 @@
         "link": "https://www.football365.com/news/arsenal-now-willing-huge-sacrifice-sign-100m-star-ahead-liverpool-chelsea",
         "rejections": 2,
         "reason": "Routine transfer speculation and willingness to sell players for a potential signing without a confirmed bid or agreement."
+      },
+      "url:https://frenchfootballweekly.com/2026/12/23/ginola-houllier-the-truth-restored-33-years-later": {
+        "title": "Ginola-Houllier, the truth restored 33 years later!",
+        "link": "https://frenchfootballweekly.com/2026/12/23/ginola-houllier-the-truth-restored-33-years-later",
+        "rejections": 2,
+        "reason": "Historical retrospective commentary from Laurent Blanc on a match from 1993, lacking current actionable news value."
+      },
+      "title:ginola-houllier the truth restored 33 years later": {
+        "title": "Ginola-Houllier, the truth restored 33 years later!",
+        "link": "https://frenchfootballweekly.com/2026/12/23/ginola-houllier-the-truth-restored-33-years-later",
+        "rejections": 2,
+        "reason": "Historical retrospective commentary from Laurent Blanc on a match from 1993, lacking current actionable news value."
       }
     }
   },
