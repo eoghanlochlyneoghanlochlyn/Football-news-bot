@@ -1,25 +1,4 @@
 {
-  "https://football-italia.net/coppa-italia-napoli-fiorentina-line-ups-tv": {
-    "title": "Coppa Italia: Napoli vs. Fiorentina – probable line-ups, where to watch on TV",
-    "normalized_title": "coppa italia napoli vs fiorentina – probable line-ups where to watch on tv",
-    "source": "Football Italia",
-    "published": "2026-12-16T09:26:02+00:00",
-    "sent_at": "2026-12-16T09:31:23.600949+00:00"
-  },
-  "https://www.fourfourtwo.com/quiz/quickfire-quiz-268": {
-    "title": "Quickfire Quiz 268: Can you answer 10 questions in 90 seconds?",
-    "normalized_title": "quickfire quiz 268 can you answer 10 questions in 90 seconds",
-    "source": "FourFourTwo",
-    "published": "2026-12-16T09:26:35+00:00",
-    "sent_at": "2026-12-16T09:35:51.995390+00:00"
-  },
-  "https://www.fourfourtwo.com/quiz/quiz-can-you-name-the-10-most-booked-players-in-the-premier-league": {
-    "title": "Quiz! Can you name the 10 most-booked players in the Premier League?",
-    "normalized_title": "quiz can you name the 10 most-booked players in the premier league",
-    "source": "FourFourTwo",
-    "published": "2026-12-16T09:26:41+00:00",
-    "sent_at": "2026-12-16T09:36:02.876007+00:00"
-  },
   "https://bulinews.com/fullkrug-makes-feelings-clear-potential-permanent-move-werder-west-ham": {
     "title": "Füllkrug makes feelings clear on potential permanent move to Werder from West Ham",
     "normalized_title": "füllkrug makes feelings clear on potential permanent move to werder from west ham",
@@ -14072,18 +14051,18 @@
         "last_reason": "The summary mentions a trophy win but lacks concrete details about the Ousmane Dembele case, making it too vague to meet the publication threshold."
       },
       "url:https://www.football365.com/news/ipswich-towns-anthony-barry-appointment-is-no-surprise-to-anyone-in-ipswich": {
-        "count": 1,
+        "count": 2,
         "title": "Ipswich Town’s Anthony Barry appointment is no surprise to anyone in Ipswich",
         "link": "https://www.football365.com/news/ipswich-towns-anthony-barry-appointment-is-no-surprise-to-anyone-in-ipswich",
         "last_score": 60,
-        "last_reason": "Speculative report about Ipswich Town looking set to name a manager, lacking an official confirmation."
+        "last_reason": "Speculative opinion piece discussing a potential managerial appointment without official confirmation."
       },
       "title:ipswich towns anthony barry appointment is no surprise to anyone in ipswich": {
-        "count": 1,
+        "count": 2,
         "title": "Ipswich Town’s Anthony Barry appointment is no surprise to anyone in Ipswich",
         "link": "https://www.football365.com/news/ipswich-towns-anthony-barry-appointment-is-no-surprise-to-anyone-in-ipswich",
         "last_score": 60,
-        "last_reason": "Speculative report about Ipswich Town looking set to name a manager, lacking an official confirmation."
+        "last_reason": "Speculative opinion piece discussing a potential managerial appointment without official confirmation."
       }
     },
     "blacklist": {
@@ -19786,6 +19765,18 @@
         "link": "https://frenchfootballweekly.com/2026/12/23/psg-the-thorny-case-of-ousmane-dembele-questions",
         "rejections": 2,
         "reason": "The summary mentions a trophy win but lacks concrete details about the Ousmane Dembele case, making it too vague to meet the publication threshold."
+      },
+      "url:https://www.football365.com/news/ipswich-towns-anthony-barry-appointment-is-no-surprise-to-anyone-in-ipswich": {
+        "title": "Ipswich Town’s Anthony Barry appointment is no surprise to anyone in Ipswich",
+        "link": "https://www.football365.com/news/ipswich-towns-anthony-barry-appointment-is-no-surprise-to-anyone-in-ipswich",
+        "rejections": 2,
+        "reason": "Speculative opinion piece discussing a potential managerial appointment without official confirmation."
+      },
+      "title:ipswich towns anthony barry appointment is no surprise to anyone in ipswich": {
+        "title": "Ipswich Town’s Anthony Barry appointment is no surprise to anyone in Ipswich",
+        "link": "https://www.football365.com/news/ipswich-towns-anthony-barry-appointment-is-no-surprise-to-anyone-in-ipswich",
+        "rejections": 2,
+        "reason": "Speculative opinion piece discussing a potential managerial appointment without official confirmation."
       }
     }
   },
