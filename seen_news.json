@@ -1,11 +1,4 @@
 {
-  "https://bulinews.com/fullkrug-makes-feelings-clear-potential-permanent-move-werder-west-ham": {
-    "title": "Füllkrug makes feelings clear on potential permanent move to Werder from West Ham",
-    "normalized_title": "füllkrug makes feelings clear on potential permanent move to werder from west ham",
-    "source": "Bulinews",
-    "published": "2026-12-16T09:31:00+00:00",
-    "sent_at": "2026-12-16T09:36:10.219139+00:00"
-  },
   "https://www.caughtoffside.com/2026/12/16/man-united-eye-archie-brown-transfer": {
     "title": "Man United step up interest in €25m star also eyed by Arsenal, Liverpool & Chelsea",
     "normalized_title": "man united step up interest in €25m star also eyed by arsenal liverpool & chelsea",
@@ -14063,6 +14056,48 @@
         "link": "https://www.football365.com/news/ipswich-towns-anthony-barry-appointment-is-no-surprise-to-anyone-in-ipswich",
         "last_score": 60,
         "last_reason": "Speculative opinion piece discussing a potential managerial appointment without official confirmation."
+      },
+      "url:https://www.transfermarkt.co.uk/premier-league-transfer-latest-sunderland-want-amad-man-utd-interested-in-balogun/view/news/488436": {
+        "count": 1,
+        "title": "Premier League transfer LATEST: Sunderland want Amad Diallo, Man United interested in Folarin Balogun",
+        "link": "https://www.transfermarkt.co.uk/premier-league-transfer-latest-sunderland-want-amad-man-utd-interested-in-balogun/view/news/488436",
+        "last_score": 58,
+        "last_reason": "Routine transfer speculation and recycled rumours without confirmed bids or official agreements."
+      },
+      "title:premier league transfer latest sunderland want amad diallo man united interested in folarin balogun": {
+        "count": 1,
+        "title": "Premier League transfer LATEST: Sunderland want Amad Diallo, Man United interested in Folarin Balogun",
+        "link": "https://www.transfermarkt.co.uk/premier-league-transfer-latest-sunderland-want-amad-man-utd-interested-in-balogun/view/news/488436",
+        "last_score": 58,
+        "last_reason": "Routine transfer speculation and recycled rumours without confirmed bids or official agreements."
+      },
+      "url:https://www.fourfourtwo.com/products-kit/its-like-putting-real-madrid-into-the-albanian-third-division-how-football-video-games-lost-their-soul": {
+        "count": 1,
+        "title": "“It’s like putting Real Madrid into the Albanian third division” How football video games lost their soul",
+        "link": "https://www.fourfourtwo.com/products-kit/its-like-putting-real-madrid-into-the-albanian-third-division-how-football-video-games-lost-their-soul",
+        "last_score": 18,
+        "last_reason": "Generic opinion and retrospective article about football video games."
+      },
+      "title:its like putting real madrid into the albanian third division how football video games lost their soul": {
+        "count": 1,
+        "title": "“It’s like putting Real Madrid into the Albanian third division” How football video games lost their soul",
+        "link": "https://www.fourfourtwo.com/products-kit/its-like-putting-real-madrid-into-the-albanian-third-division-how-football-video-games-lost-their-soul",
+        "last_score": 18,
+        "last_reason": "Generic opinion and retrospective article about football video games."
+      },
+      "url:https://www.football365.com/news/man-city-ffp-city-backed-breaching-unjust-rules-real-reason-hysterical-outrage-revealed": {
+        "count": 1,
+        "title": "Man City FFP: City backed for breaching ‘unjust rules’ as real reason for ‘hysterical outrage’ revealed",
+        "link": "https://www.football365.com/news/man-city-ffp-city-backed-breaching-unjust-rules-real-reason-hysterical-outrage-revealed",
+        "last_score": 48,
+        "last_reason": "Generic commentary and opinion on Manchester City's financial fair play situation rather than a new official development."
+      },
+      "title:man city ffp city backed for breaching unjust rules as real reason for hysterical outrage revealed": {
+        "count": 1,
+        "title": "Man City FFP: City backed for breaching ‘unjust rules’ as real reason for ‘hysterical outrage’ revealed",
+        "link": "https://www.football365.com/news/man-city-ffp-city-backed-breaching-unjust-rules-real-reason-hysterical-outrage-revealed",
+        "last_score": 48,
+        "last_reason": "Generic commentary and opinion on Manchester City's financial fair play situation rather than a new official development."
       }
     },
     "blacklist": {
@@ -20654,5 +20689,12 @@
     "source": "Football Italia",
     "published": "2026-12-23T08:52:39+00:00",
     "sent_at": "2026-12-23T09:06:06.821923+00:00"
+  },
+  "https://football-italia.net/how-lazio-celebrated-supercoppa-victory": {
+    "title": "How Lazio celebrated Supercoppa Italiana triumph: Zaccagni takes the trophy to bed",
+    "normalized_title": "how lazio celebrated supercoppa italiana triumph zaccagni takes the trophy to bed",
+    "source": "Football Italia",
+    "published": "2026-12-23T09:22:21+00:00",
+    "sent_at": "2026-12-23T09:41:07.399209+00:00"
   }
 }
