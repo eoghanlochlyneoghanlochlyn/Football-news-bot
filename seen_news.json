@@ -14268,18 +14268,32 @@
         "last_reason": "Pundit opinions and commentary on team selection are excluded as generic opinion."
       },
       "url:https://football-italia.net/lazio-fans-welcome-team-back-home-supercoppa": {
-        "count": 1,
+        "count": 2,
         "title": "Lazio fans welcome team back home after Supercoppa triumph",
         "link": "https://football-italia.net/lazio-fans-welcome-team-back-home-supercoppa",
-        "last_score": 65,
-        "last_reason": "Describes fan reception after winning the Supercoppa, which lacks major sporting significance or decisive news."
+        "last_score": 60,
+        "last_reason": "Routine fan greeting after winning the Supercoppa Italiana, lacking significant hard news value."
       },
       "title:lazio fans welcome team back home after supercoppa triumph": {
-        "count": 1,
+        "count": 2,
         "title": "Lazio fans welcome team back home after Supercoppa triumph",
         "link": "https://football-italia.net/lazio-fans-welcome-team-back-home-supercoppa",
-        "last_score": 65,
-        "last_reason": "Describes fan reception after winning the Supercoppa, which lacks major sporting significance or decisive news."
+        "last_score": 60,
+        "last_reason": "Routine fan greeting after winning the Supercoppa Italiana, lacking significant hard news value."
+      },
+      "url:https://bulinews.com/shines-light-rummenigge-rift-eberl-over-contract": {
+        "count": 1,
+        "title": "Report shines light on Rummenigge's rift with Eberl over Bayern contract extension",
+        "link": "https://bulinews.com/shines-light-rummenigge-rift-eberl-over-contract",
+        "last_score": 58,
+        "last_reason": "Tabloid report on internal boardroom tensions without official confirmation or decisive action."
+      },
+      "title:report shines light on rummenigges rift with eberl over bayern contract extension": {
+        "count": 1,
+        "title": "Report shines light on Rummenigge's rift with Eberl over Bayern contract extension",
+        "link": "https://bulinews.com/shines-light-rummenigge-rift-eberl-over-contract",
+        "last_score": 58,
+        "last_reason": "Tabloid report on internal boardroom tensions without official confirmation or decisive action."
       }
     },
     "blacklist": {
@@ -20630,6 +20644,18 @@
         "link": "https://www.football365.com/news/shearer-richards-name-man-utd-star-must-not-play-during-relegation-fight",
         "rejections": 2,
         "reason": "Pundit opinions and commentary on team selection are excluded as generic opinion."
+      },
+      "url:https://football-italia.net/lazio-fans-welcome-team-back-home-supercoppa": {
+        "title": "Lazio fans welcome team back home after Supercoppa triumph",
+        "link": "https://football-italia.net/lazio-fans-welcome-team-back-home-supercoppa",
+        "rejections": 2,
+        "reason": "Routine fan greeting after winning the Supercoppa Italiana, lacking significant hard news value."
+      },
+      "title:lazio fans welcome team back home after supercoppa triumph": {
+        "title": "Lazio fans welcome team back home after Supercoppa triumph",
+        "link": "https://football-italia.net/lazio-fans-welcome-team-back-home-supercoppa",
+        "rejections": 2,
+        "reason": "Routine fan greeting after winning the Supercoppa Italiana, lacking significant hard news value."
       }
     }
   },
