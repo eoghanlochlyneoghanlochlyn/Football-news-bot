@@ -1,11 +1,4 @@
 {
-  "https://football-italia.net/francisco-conceicao-60m-asking-price-juventus": {
-    "title": "Report Francisco Conceicao given €60m asking price by Juventus",
-    "normalized_title": "report francisco conceicao given €60m asking price by juventus",
-    "source": "Football Italia",
-    "published": "2026-12-16T18:46:19+00:00",
-    "sent_at": "2026-12-16T18:51:04.781528+00:00"
-  },
   "https://football-italia.net/coppa-italia-r16-liveblog-napoli-vs-fiorentina": {
     "title": "Coppa Italia R16 Liveblog: Napoli vs. Fiorentina",
     "normalized_title": "coppa italia r16 liveblog napoli vs fiorentina",
@@ -14702,46 +14695,46 @@
         "last_reason": "Routine transfer speculation regarding Manchester United planning a potential future move for a player."
       },
       "url:https://bulinews.com/wages-won-prevent-leipzig-signing-nkunku-ayanoui": {
-        "count": 1,
+        "count": 2,
         "title": "Wages won't prevent RB Leipzig from signing Nkunku or El Ayanoui",
         "link": "https://bulinews.com/wages-won-prevent-leipzig-signing-nkunku-ayanoui",
-        "last_score": 40,
-        "last_reason": "Vague transfer commentary about player affordability without any formal bid or agreement."
+        "last_score": 50,
+        "last_reason": "The report discusses the affordability of potential permanent transfers but lacks a confirmed bid, agreement, or decisive negotiation."
       },
       "title:wages wont prevent rb leipzig from signing nkunku or el ayanoui": {
-        "count": 1,
+        "count": 2,
         "title": "Wages won't prevent RB Leipzig from signing Nkunku or El Ayanoui",
         "link": "https://bulinews.com/wages-won-prevent-leipzig-signing-nkunku-ayanoui",
-        "last_score": 40,
-        "last_reason": "Vague transfer commentary about player affordability without any formal bid or agreement."
+        "last_score": 50,
+        "last_reason": "The report discusses the affordability of potential permanent transfers but lacks a confirmed bid, agreement, or decisive negotiation."
       },
       "url:https://www.caughtoffside.com/2026/12/23/roberto-de-zerbi-james-maddison-alternatives-luca-williams-barnett": {
-        "count": 1,
+        "count": 2,
         "title": "Roberto De Zerbi names four potential replacements for James Maddison but rules out one Tottenham youngster",
         "link": "https://www.caughtoffside.com/2026/12/23/roberto-de-zerbi-james-maddison-alternatives-luca-williams-barnett",
-        "last_score": 35,
-        "last_reason": "Routine press conference quotes from a manager discussing tactical options and covering player deployment."
+        "last_score": 40,
+        "last_reason": "Managerial comments on tactical options and squad depth in the absence of an injured player constitute routine press conference quotes."
       },
       "title:roberto de zerbi names four potential replacements for james maddison but rules out one tottenham youngster": {
-        "count": 1,
+        "count": 2,
         "title": "Roberto De Zerbi names four potential replacements for James Maddison but rules out one Tottenham youngster",
         "link": "https://www.caughtoffside.com/2026/12/23/roberto-de-zerbi-james-maddison-alternatives-luca-williams-barnett",
-        "last_score": 35,
-        "last_reason": "Routine press conference quotes from a manager discussing tactical options and covering player deployment."
+        "last_score": 40,
+        "last_reason": "Managerial comments on tactical options and squad depth in the absence of an injured player constitute routine press conference quotes."
       },
       "url:https://www.football365.com/news/man-utd-romano-shock-mourinho-message-signing-perfect-real-madrid-star-january": {
-        "count": 1,
+        "count": 2,
         "title": "Man Utd: Romano delivers shock Mourinho ‘message’ on signing ‘perfect’ Real Madrid star in January",
         "link": "https://www.football365.com/news/man-utd-romano-shock-mourinho-message-signing-perfect-real-madrid-star-january",
-        "last_score": 48,
-        "last_reason": "Recycled transfer speculation and third-party relayed messages regarding potential moves."
+        "last_score": 53,
+        "last_reason": "Routine transfer speculation regarding Manchester United and a Real Madrid player based on relayed messages and interest."
       },
       "title:man utd romano delivers shock mourinho message on signing perfect real madrid star in january": {
-        "count": 1,
+        "count": 2,
         "title": "Man Utd: Romano delivers shock Mourinho ‘message’ on signing ‘perfect’ Real Madrid star in January",
         "link": "https://www.football365.com/news/man-utd-romano-shock-mourinho-message-signing-perfect-real-madrid-star-january",
-        "last_score": 48,
-        "last_reason": "Recycled transfer speculation and third-party relayed messages regarding potential moves."
+        "last_score": 53,
+        "last_reason": "Routine transfer speculation regarding Manchester United and a Real Madrid player based on relayed messages and interest."
       }
     },
     "blacklist": {
@@ -21692,6 +21685,42 @@
         "link": "https://www.footballfancast.com/man-utd-planning-january-transfer-move-for-nico-paz-news",
         "rejections": 2,
         "reason": "Routine transfer speculation regarding Manchester United planning a potential future move for a player."
+      },
+      "url:https://bulinews.com/wages-won-prevent-leipzig-signing-nkunku-ayanoui": {
+        "title": "Wages won't prevent RB Leipzig from signing Nkunku or El Ayanoui",
+        "link": "https://bulinews.com/wages-won-prevent-leipzig-signing-nkunku-ayanoui",
+        "rejections": 2,
+        "reason": "The report discusses the affordability of potential permanent transfers but lacks a confirmed bid, agreement, or decisive negotiation."
+      },
+      "title:wages wont prevent rb leipzig from signing nkunku or el ayanoui": {
+        "title": "Wages won't prevent RB Leipzig from signing Nkunku or El Ayanoui",
+        "link": "https://bulinews.com/wages-won-prevent-leipzig-signing-nkunku-ayanoui",
+        "rejections": 2,
+        "reason": "The report discusses the affordability of potential permanent transfers but lacks a confirmed bid, agreement, or decisive negotiation."
+      },
+      "url:https://www.caughtoffside.com/2026/12/23/roberto-de-zerbi-james-maddison-alternatives-luca-williams-barnett": {
+        "title": "Roberto De Zerbi names four potential replacements for James Maddison but rules out one Tottenham youngster",
+        "link": "https://www.caughtoffside.com/2026/12/23/roberto-de-zerbi-james-maddison-alternatives-luca-williams-barnett",
+        "rejections": 2,
+        "reason": "Managerial comments on tactical options and squad depth in the absence of an injured player constitute routine press conference quotes."
+      },
+      "title:roberto de zerbi names four potential replacements for james maddison but rules out one tottenham youngster": {
+        "title": "Roberto De Zerbi names four potential replacements for James Maddison but rules out one Tottenham youngster",
+        "link": "https://www.caughtoffside.com/2026/12/23/roberto-de-zerbi-james-maddison-alternatives-luca-williams-barnett",
+        "rejections": 2,
+        "reason": "Managerial comments on tactical options and squad depth in the absence of an injured player constitute routine press conference quotes."
+      },
+      "url:https://www.football365.com/news/man-utd-romano-shock-mourinho-message-signing-perfect-real-madrid-star-january": {
+        "title": "Man Utd: Romano delivers shock Mourinho ‘message’ on signing ‘perfect’ Real Madrid star in January",
+        "link": "https://www.football365.com/news/man-utd-romano-shock-mourinho-message-signing-perfect-real-madrid-star-january",
+        "rejections": 2,
+        "reason": "Routine transfer speculation regarding Manchester United and a Real Madrid player based on relayed messages and interest."
+      },
+      "title:man utd romano delivers shock mourinho message on signing perfect real madrid star in january": {
+        "title": "Man Utd: Romano delivers shock Mourinho ‘message’ on signing ‘perfect’ Real Madrid star in January",
+        "link": "https://www.football365.com/news/man-utd-romano-shock-mourinho-message-signing-perfect-real-madrid-star-january",
+        "rejections": 2,
+        "reason": "Routine transfer speculation regarding Manchester United and a Real Madrid player based on relayed messages and interest."
       }
     }
   },
