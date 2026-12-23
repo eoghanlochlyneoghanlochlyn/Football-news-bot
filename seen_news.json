@@ -1,25 +1,4 @@
 {
-  "https://www.football365.com/news/the-player-every-premier-league-club-should-sell-to-relegate-manchester-united": {
-    "title": "Van Dijk, Solanke, Emi Martinez – the player every club SHOULD sell to Man Utd to relegate them",
-    "normalized_title": "van dijk solanke emi martinez – the player every club should sell to man utd to relegate them",
-    "source": "Football365",
-    "published": "2026-12-16T07:08:54+00:00",
-    "sent_at": "2026-12-16T07:11:07.050452+00:00"
-  },
-  "https://www.football365.com/news/players-need-escape-premier-league-success-europe": {
-    "title": "Man Utd and Arsenal misfit pairs among 10 who need to escape Premier League",
-    "normalized_title": "man utd and arsenal misfit pairs among 10 who need to escape premier league",
-    "source": "Football365",
-    "published": "2026-12-16T07:13:36+00:00",
-    "sent_at": "2026-12-16T07:15:55.283644+00:00"
-  },
-  "https://www.footballfancast.com/chelsea-readying-move-to-sign-the-perfect-emegha-replacement": {
-    "title": "Chelsea readying move to sign the perfect Emegha replacement",
-    "normalized_title": "chelsea readying move to sign the perfect emegha replacement",
-    "source": "FootballFanCast",
-    "published": "2026-12-16T07:15:12+00:00",
-    "sent_at": "2026-12-16T07:16:01.976931+00:00"
-  },
   "https://thehardtackle.com/transfer-news/2026/12/16/newcastle-united-vying-for-anis-hadj-moussa-besiktas-lead-race": {
     "title": "Newcastle United vying for Anis Hadj Moussa, Besiktas lead race",
     "normalized_title": "newcastle united vying for anis hadj moussa besiktas lead race",
@@ -13890,32 +13869,60 @@
         "last_reason": "Routine transfer speculation regarding a potential future move without a confirmed bid or agreement."
       },
       "url:https://thehardtackle.com/transfer-news/2026/12/23/manchester-city-ready-to-pay-e10-million-to-sign-holmes-junior": {
-        "count": 1,
+        "count": 2,
         "title": "Manchester City ready to pay €10 million to sign Holmes Junior",
         "link": "https://thehardtackle.com/transfer-news/2026/12/23/manchester-city-ready-to-pay-e10-million-to-sign-holmes-junior",
-        "last_score": 63,
-        "last_reason": "Routine transfer speculation about a future move without a confirmed bid or agreement."
+        "last_score": 58,
+        "last_reason": "Routine transfer speculation regarding future interest in a young player without a confirmed bid or agreement."
       },
       "title:manchester city ready to pay €10 million to sign holmes junior": {
-        "count": 1,
+        "count": 2,
         "title": "Manchester City ready to pay €10 million to sign Holmes Junior",
         "link": "https://thehardtackle.com/transfer-news/2026/12/23/manchester-city-ready-to-pay-e10-million-to-sign-holmes-junior",
-        "last_score": 63,
-        "last_reason": "Routine transfer speculation about a future move without a confirmed bid or agreement."
+        "last_score": 58,
+        "last_reason": "Routine transfer speculation regarding future interest in a young player without a confirmed bid or agreement."
       },
       "url:https://www.footballfancast.com/liverpool-open-talks-to-sign-lamine-camara-szoboszlai-replacement": {
-        "count": 1,
+        "count": 2,
         "title": "Liverpool in talks to sign big-money Szoboszlai replacement",
         "link": "https://www.footballfancast.com/liverpool-open-talks-to-sign-lamine-camara-szoboszlai-replacement",
         "last_score": 48,
-        "last_reason": "Vague transfer speculation and generic midfield replacement rumours lacking concrete facts."
+        "last_reason": "Vague transfer speculation lacking concrete bid or agreement details."
       },
       "title:liverpool in talks to sign big-money szoboszlai replacement": {
-        "count": 1,
+        "count": 2,
         "title": "Liverpool in talks to sign big-money Szoboszlai replacement",
         "link": "https://www.footballfancast.com/liverpool-open-talks-to-sign-lamine-camara-szoboszlai-replacement",
         "last_score": 48,
-        "last_reason": "Vague transfer speculation and generic midfield replacement rumours lacking concrete facts."
+        "last_reason": "Vague transfer speculation lacking concrete bid or agreement details."
+      },
+      "url:https://www.footballfancast.com/chelsea-eyeing-move-to-sign-moises-caicedos-perfect-cm-partner": {
+        "count": 1,
+        "title": "Chelsea eyeing move to sign Moises Caicedo's perfect CM partner",
+        "link": "https://www.footballfancast.com/chelsea-eyeing-move-to-sign-moises-caicedos-perfect-cm-partner",
+        "last_score": 43,
+        "last_reason": "Generic speculation and opinion piece about potential Chelsea midfield targets without concrete negotiations."
+      },
+      "title:chelsea eyeing move to sign moises caicedos perfect cm partner": {
+        "count": 1,
+        "title": "Chelsea eyeing move to sign Moises Caicedo's perfect CM partner",
+        "link": "https://www.footballfancast.com/chelsea-eyeing-move-to-sign-moises-caicedos-perfect-cm-partner",
+        "last_score": 43,
+        "last_reason": "Generic speculation and opinion piece about potential Chelsea midfield targets without concrete negotiations."
+      },
+      "url:https://www.footballfancast.com/more-exciting-than-williams-barnett-spurs-held-talks-to-sign-yildiz": {
+        "count": 1,
+        "title": "More exciting than Williams-Barnett: Spurs have held talks to sign £125m star",
+        "link": "https://www.footballfancast.com/more-exciting-than-williams-barnett-spurs-held-talks-to-sign-yildiz",
+        "last_score": 45,
+        "last_reason": "Vague transfer speculation about preliminary talks for an unnamed star player."
+      },
+      "title:more exciting than williams-barnett spurs have held talks to sign £125m star": {
+        "count": 1,
+        "title": "More exciting than Williams-Barnett: Spurs have held talks to sign £125m star",
+        "link": "https://www.footballfancast.com/more-exciting-than-williams-barnett-spurs-held-talks-to-sign-yildiz",
+        "last_score": 45,
+        "last_reason": "Vague transfer speculation about preliminary talks for an unnamed star player."
       }
     },
     "blacklist": {
@@ -19270,6 +19277,30 @@
         "link": "https://thehardtackle.com/transfer-news/2026/12/23/manchester-united-line-up-january-move-for-nathan-ngoy",
         "rejections": 2,
         "reason": "Routine transfer speculation regarding a potential future move without a confirmed bid or agreement."
+      },
+      "url:https://thehardtackle.com/transfer-news/2026/12/23/manchester-city-ready-to-pay-e10-million-to-sign-holmes-junior": {
+        "title": "Manchester City ready to pay €10 million to sign Holmes Junior",
+        "link": "https://thehardtackle.com/transfer-news/2026/12/23/manchester-city-ready-to-pay-e10-million-to-sign-holmes-junior",
+        "rejections": 2,
+        "reason": "Routine transfer speculation regarding future interest in a young player without a confirmed bid or agreement."
+      },
+      "title:manchester city ready to pay €10 million to sign holmes junior": {
+        "title": "Manchester City ready to pay €10 million to sign Holmes Junior",
+        "link": "https://thehardtackle.com/transfer-news/2026/12/23/manchester-city-ready-to-pay-e10-million-to-sign-holmes-junior",
+        "rejections": 2,
+        "reason": "Routine transfer speculation regarding future interest in a young player without a confirmed bid or agreement."
+      },
+      "url:https://www.footballfancast.com/liverpool-open-talks-to-sign-lamine-camara-szoboszlai-replacement": {
+        "title": "Liverpool in talks to sign big-money Szoboszlai replacement",
+        "link": "https://www.footballfancast.com/liverpool-open-talks-to-sign-lamine-camara-szoboszlai-replacement",
+        "rejections": 2,
+        "reason": "Vague transfer speculation lacking concrete bid or agreement details."
+      },
+      "title:liverpool in talks to sign big-money szoboszlai replacement": {
+        "title": "Liverpool in talks to sign big-money Szoboszlai replacement",
+        "link": "https://www.footballfancast.com/liverpool-open-talks-to-sign-lamine-camara-szoboszlai-replacement",
+        "rejections": 2,
+        "reason": "Vague transfer speculation lacking concrete bid or agreement details."
       }
     }
   },
@@ -20119,5 +20150,12 @@
     "source": "The Hard Tackle",
     "published": "2026-12-23T05:52:49+00:00",
     "sent_at": "2026-12-23T06:26:11.470024+00:00"
+  },
+  "https://www.caughtoffside.com/2026/12/23/pochettino-sends-urgent-message-to-man-united-owners": {
+    "title": "“We don’t have too much time”: Pochettino sends urgent message to Man United",
+    "normalized_title": "we dont have too much time pochettino sends urgent message to man united",
+    "source": "CaughtOffside",
+    "published": "2026-12-23T07:13:24+00:00",
+    "sent_at": "2026-12-23T07:16:31.851031+00:00"
   }
 }
