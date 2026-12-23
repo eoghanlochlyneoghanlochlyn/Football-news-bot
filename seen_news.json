@@ -14128,18 +14128,32 @@
         "last_reason": "Routine update on a player's ongoing recovery from a long-term injury without an immediate return date or official contract announcement."
       },
       "url:https://as.com/futbol/internacional/queiroz-lo-ocurrido-con-cristiano-es-una-mancha-en-su-carrera-f202612-n": {
-        "count": 1,
+        "count": 2,
         "title": "Queiroz: “Lo ocurrido con Cristiano es una mancha en su carrera”",
         "link": "https://as.com/futbol/internacional/queiroz-lo-ocurrido-con-cristiano-es-una-mancha-en-su-carrera-f202612-n",
-        "last_score": 65,
-        "last_reason": "Comments and reflections from Carlos Queiroz regarding past events and Cristiano Ronaldo's national team departure, constituting recycled interview commentary rather than breaking news."
+        "last_score": 62,
+        "last_reason": "Reflects past retrospective comments and opinions from a former manager regarding Cristiano Ronaldo's national team departure rather than breaking news."
       },
       "title:queiroz lo ocurrido con cristiano es una mancha en su carrera": {
-        "count": 1,
+        "count": 2,
         "title": "Queiroz: “Lo ocurrido con Cristiano es una mancha en su carrera”",
         "link": "https://as.com/futbol/internacional/queiroz-lo-ocurrido-con-cristiano-es-una-mancha-en-su-carrera-f202612-n",
-        "last_score": 65,
-        "last_reason": "Comments and reflections from Carlos Queiroz regarding past events and Cristiano Ronaldo's national team departure, constituting recycled interview commentary rather than breaking news."
+        "last_score": 62,
+        "last_reason": "Reflects past retrospective comments and opinions from a former manager regarding Cristiano Ronaldo's national team departure rather than breaking news."
+      },
+      "url:https://football-italia.net/caused-of-touchline-drama-inter-lazio-supercup": {
+        "count": 1,
+        "title": "What caused the touchline drama in 87th minute of Lazio’s Super Cup victory over Inter",
+        "link": "https://football-italia.net/caused-of-touchline-drama-inter-lazio-supercup",
+        "last_score": 68,
+        "last_reason": "Describes a minor touchline scuffle at the end of a match, which is routine match incident reporting rather than major news."
+      },
+      "title:what caused the touchline drama in 87th minute of lazios super cup victory over inter": {
+        "count": 1,
+        "title": "What caused the touchline drama in 87th minute of Lazio’s Super Cup victory over Inter",
+        "link": "https://football-italia.net/caused-of-touchline-drama-inter-lazio-supercup",
+        "last_score": 68,
+        "last_reason": "Describes a minor touchline scuffle at the end of a match, which is routine match incident reporting rather than major news."
       }
     },
     "blacklist": {
@@ -20118,6 +20132,18 @@
         "link": "https://as.com/futbol/primera/la-renovacion-de-rodrygo-no-corre-prisa-f202612-n",
         "rejections": 2,
         "reason": "Routine update on a player's ongoing recovery from a long-term injury without an immediate return date or official contract announcement."
+      },
+      "url:https://as.com/futbol/internacional/queiroz-lo-ocurrido-con-cristiano-es-una-mancha-en-su-carrera-f202612-n": {
+        "title": "Queiroz: “Lo ocurrido con Cristiano es una mancha en su carrera”",
+        "link": "https://as.com/futbol/internacional/queiroz-lo-ocurrido-con-cristiano-es-una-mancha-en-su-carrera-f202612-n",
+        "rejections": 2,
+        "reason": "Reflects past retrospective comments and opinions from a former manager regarding Cristiano Ronaldo's national team departure rather than breaking news."
+      },
+      "title:queiroz lo ocurrido con cristiano es una mancha en su carrera": {
+        "title": "Queiroz: “Lo ocurrido con Cristiano es una mancha en su carrera”",
+        "link": "https://as.com/futbol/internacional/queiroz-lo-ocurrido-con-cristiano-es-una-mancha-en-su-carrera-f202612-n",
+        "rejections": 2,
+        "reason": "Reflects past retrospective comments and opinions from a former manager regarding Cristiano Ronaldo's national team departure rather than breaking news."
       }
     }
   },
