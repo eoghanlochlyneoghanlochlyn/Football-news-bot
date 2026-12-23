@@ -14121,18 +14121,18 @@
         "last_reason": "Routine transfer speculation regarding player preferences and potential January exits."
       },
       "url:https://www.football365.com/news/alan-shearer-claims-man-utd-going-down-one-condition": {
-        "count": 1,
+        "count": 2,
         "title": "Alan Shearer claims Man Utd ‘going down’ on one condition as he makes ‘hugely embarrassing’ claim",
         "link": "https://www.football365.com/news/alan-shearer-claims-man-utd-going-down-one-condition",
-        "last_score": 48,
-        "last_reason": "Generic pundit opinion and commentary rather than a concrete news event."
+        "last_score": 38,
+        "last_reason": "Presents generic pundit opinion and commentary rather than factual club news."
       },
       "title:alan shearer claims man utd going down on one condition as he makes hugely embarrassing claim": {
-        "count": 1,
+        "count": 2,
         "title": "Alan Shearer claims Man Utd ‘going down’ on one condition as he makes ‘hugely embarrassing’ claim",
         "link": "https://www.football365.com/news/alan-shearer-claims-man-utd-going-down-one-condition",
-        "last_score": 48,
-        "last_reason": "Generic pundit opinion and commentary rather than a concrete news event."
+        "last_score": 38,
+        "last_reason": "Presents generic pundit opinion and commentary rather than factual club news."
       }
     },
     "blacklist": {
@@ -20087,6 +20087,18 @@
         "link": "https://www.caughtoffside.com/2026/12/23/five-clubs-monitoring-man-united-defender-january-shake-up",
         "rejections": 2,
         "reason": "Routine transfer speculation and preliminary discussions regarding potential January window moves."
+      },
+      "url:https://www.football365.com/news/alan-shearer-claims-man-utd-going-down-one-condition": {
+        "title": "Alan Shearer claims Man Utd ‘going down’ on one condition as he makes ‘hugely embarrassing’ claim",
+        "link": "https://www.football365.com/news/alan-shearer-claims-man-utd-going-down-one-condition",
+        "rejections": 2,
+        "reason": "Presents generic pundit opinion and commentary rather than factual club news."
+      },
+      "title:alan shearer claims man utd going down on one condition as he makes hugely embarrassing claim": {
+        "title": "Alan Shearer claims Man Utd ‘going down’ on one condition as he makes ‘hugely embarrassing’ claim",
+        "link": "https://www.football365.com/news/alan-shearer-claims-man-utd-going-down-one-condition",
+        "rejections": 2,
+        "reason": "Presents generic pundit opinion and commentary rather than factual club news."
       }
     }
   },
