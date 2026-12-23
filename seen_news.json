@@ -14765,18 +14765,18 @@
         "last_reason": "Discusses a scheduled meeting regarding a loanee's struggles and future, lacking a definitive club decision or transfer action."
       },
       "url:https://frenchfootballweekly.com/2026/12/23/mercato-erling-haaland-has-reached-an-agreement-with-real-madrid": {
-        "count": 1,
+        "count": 2,
         "title": "Mercato: Erling Haaland has reached an agreement with Real Madrid…",
         "link": "https://frenchfootballweekly.com/2026/12/23/mercato-erling-haaland-has-reached-an-agreement-with-real-madrid",
-        "last_score": 58,
-        "last_reason": "Vague transfer speculation regarding Erling Haaland without official confirmation or a concrete completed agreement."
+        "last_score": 48,
+        "last_reason": "Vague speculation and unverified claims about a future agreement without concrete official confirmation."
       },
       "title:mercato erling haaland has reached an agreement with real madrid…": {
-        "count": 1,
+        "count": 2,
         "title": "Mercato: Erling Haaland has reached an agreement with Real Madrid…",
         "link": "https://frenchfootballweekly.com/2026/12/23/mercato-erling-haaland-has-reached-an-agreement-with-real-madrid",
-        "last_score": 58,
-        "last_reason": "Vague transfer speculation regarding Erling Haaland without official confirmation or a concrete completed agreement."
+        "last_score": 48,
+        "last_reason": "Vague speculation and unverified claims about a future agreement without concrete official confirmation."
       }
     },
     "blacklist": {
@@ -21811,6 +21811,18 @@
         "link": "https://football-italia.net/mastantuono-worry-fiorentina-real-madrid",
         "rejections": 2,
         "reason": "Discusses a scheduled meeting regarding a loanee's struggles and future, lacking a definitive club decision or transfer action."
+      },
+      "url:https://frenchfootballweekly.com/2026/12/23/mercato-erling-haaland-has-reached-an-agreement-with-real-madrid": {
+        "title": "Mercato: Erling Haaland has reached an agreement with Real Madrid…",
+        "link": "https://frenchfootballweekly.com/2026/12/23/mercato-erling-haaland-has-reached-an-agreement-with-real-madrid",
+        "rejections": 2,
+        "reason": "Vague speculation and unverified claims about a future agreement without concrete official confirmation."
+      },
+      "title:mercato erling haaland has reached an agreement with real madrid…": {
+        "title": "Mercato: Erling Haaland has reached an agreement with Real Madrid…",
+        "link": "https://frenchfootballweekly.com/2026/12/23/mercato-erling-haaland-has-reached-an-agreement-with-real-madrid",
+        "rejections": 2,
+        "reason": "Vague speculation and unverified claims about a future agreement without concrete official confirmation."
       }
     }
   },
