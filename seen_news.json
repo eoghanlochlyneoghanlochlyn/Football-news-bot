@@ -14030,18 +14030,18 @@
         "last_reason": "Opinion and commentary on Manchester City's financial regulations rather than a new legal or governance ruling."
       },
       "url:https://football-italia.net/how-lazio-celebrated-supercoppa-victory": {
-        "count": 1,
+        "count": 2,
         "title": "How Lazio celebrated Supercoppa Italiana triumph: Zaccagni takes the trophy to bed",
         "link": "https://football-italia.net/how-lazio-celebrated-supercoppa-victory",
-        "last_score": 60,
-        "last_reason": "Routine post-match celebration and holiday schedule news following the Supercoppa Italiana."
+        "last_score": 45,
+        "last_reason": "Reports routine post-match celebrations and squad holiday details rather than a major sporting news event."
       },
       "title:how lazio celebrated supercoppa italiana triumph zaccagni takes the trophy to bed": {
-        "count": 1,
+        "count": 2,
         "title": "How Lazio celebrated Supercoppa Italiana triumph: Zaccagni takes the trophy to bed",
         "link": "https://football-italia.net/how-lazio-celebrated-supercoppa-victory",
-        "last_score": 60,
-        "last_reason": "Routine post-match celebration and holiday schedule news following the Supercoppa Italiana."
+        "last_score": 45,
+        "last_reason": "Reports routine post-match celebrations and squad holiday details rather than a major sporting news event."
       },
       "url:https://as.com/futbol/sorpresas-en-el-vestuario-cule-f202612-n": {
         "count": 2,
@@ -14072,18 +14072,46 @@
         "last_reason": "Routine post-match manager comments on a player's missed chances, lacking a major news development."
       },
       "url:https://as.com/futbol/primera/crees-que-el-madrid-o-el-barca-deberian-reforzarse-en-el-mercado-de-invierno-f202612-n": {
-        "count": 1,
+        "count": 2,
         "title": "¿Crees que el Madrid o el Barça deberían reforzarse en el mercado de invierno?",
         "link": "https://as.com/futbol/primera/crees-que-el-madrid-o-el-barca-deberian-reforzarse-en-el-mercado-de-invierno-f202612-n",
-        "last_score": 28,
-        "last_reason": "Poll/survey asking readers if Real Madrid or Barcelona should reinforce in the winter transfer window, lacking a hard news event."
+        "last_score": 18,
+        "last_reason": "This is a fan poll about winter transfer window speculations."
       },
       "title:¿crees que el madrid o el barça deberían reforzarse en el mercado de invierno": {
-        "count": 1,
+        "count": 2,
         "title": "¿Crees que el Madrid o el Barça deberían reforzarse en el mercado de invierno?",
         "link": "https://as.com/futbol/primera/crees-que-el-madrid-o-el-barca-deberian-reforzarse-en-el-mercado-de-invierno-f202612-n",
-        "last_score": 28,
-        "last_reason": "Poll/survey asking readers if Real Madrid or Barcelona should reinforce in the winter transfer window, lacking a hard news event."
+        "last_score": 18,
+        "last_reason": "This is a fan poll about winter transfer window speculations."
+      },
+      "url:https://football-italia.net/chivu-not-at-immediate-risk-supercoppa-loss": {
+        "count": 1,
+        "title": "Chivu not at immediate risk despite Supercoppa disappointment against Lazio",
+        "link": "https://football-italia.net/chivu-not-at-immediate-risk-supercoppa-loss",
+        "last_score": 68,
+        "last_reason": "Reports that a manager's job is secure after a defeat, which lacks the threshold of a definitive club decision or structural change."
+      },
+      "title:chivu not at immediate risk despite supercoppa disappointment against lazio": {
+        "count": 1,
+        "title": "Chivu not at immediate risk despite Supercoppa disappointment against Lazio",
+        "link": "https://football-italia.net/chivu-not-at-immediate-risk-supercoppa-loss",
+        "last_score": 68,
+        "last_reason": "Reports that a manager's job is secure after a defeat, which lacks the threshold of a definitive club decision or structural change."
+      },
+      "url:https://www.football365.com/news/arsenal-now-willing-huge-sacrifice-sign-100m-star-ahead-liverpool-chelsea": {
+        "count": 1,
+        "title": "Arsenal now willing to make huge sacrifice to sign £100m star ahead of Liverpool, Chelsea in January",
+        "link": "https://www.football365.com/news/arsenal-now-willing-huge-sacrifice-sign-100m-star-ahead-liverpool-chelsea",
+        "last_score": 58,
+        "last_reason": "Speculative transfer report regarding a potential future sale and signing without concrete bids or agreements."
+      },
+      "title:arsenal now willing to make huge sacrifice to sign £100m star ahead of liverpool chelsea in january": {
+        "count": 1,
+        "title": "Arsenal now willing to make huge sacrifice to sign £100m star ahead of Liverpool, Chelsea in January",
+        "link": "https://www.football365.com/news/arsenal-now-willing-huge-sacrifice-sign-100m-star-ahead-liverpool-chelsea",
+        "last_score": 58,
+        "last_reason": "Speculative transfer report regarding a potential future sale and signing without concrete bids or agreements."
       }
     },
     "blacklist": {
@@ -19858,6 +19886,30 @@
         "link": "https://as.com/futbol/sorpresas-en-el-vestuario-cule-f202612-n",
         "rejections": 2,
         "reason": "Routine holiday update about Barcelona squad members dispersing for the winter break."
+      },
+      "url:https://football-italia.net/how-lazio-celebrated-supercoppa-victory": {
+        "title": "How Lazio celebrated Supercoppa Italiana triumph: Zaccagni takes the trophy to bed",
+        "link": "https://football-italia.net/how-lazio-celebrated-supercoppa-victory",
+        "rejections": 2,
+        "reason": "Reports routine post-match celebrations and squad holiday details rather than a major sporting news event."
+      },
+      "title:how lazio celebrated supercoppa italiana triumph zaccagni takes the trophy to bed": {
+        "title": "How Lazio celebrated Supercoppa Italiana triumph: Zaccagni takes the trophy to bed",
+        "link": "https://football-italia.net/how-lazio-celebrated-supercoppa-victory",
+        "rejections": 2,
+        "reason": "Reports routine post-match celebrations and squad holiday details rather than a major sporting news event."
+      },
+      "url:https://as.com/futbol/primera/crees-que-el-madrid-o-el-barca-deberian-reforzarse-en-el-mercado-de-invierno-f202612-n": {
+        "title": "¿Crees que el Madrid o el Barça deberían reforzarse en el mercado de invierno?",
+        "link": "https://as.com/futbol/primera/crees-que-el-madrid-o-el-barca-deberian-reforzarse-en-el-mercado-de-invierno-f202612-n",
+        "rejections": 2,
+        "reason": "This is a fan poll about winter transfer window speculations."
+      },
+      "title:¿crees que el madrid o el barça deberían reforzarse en el mercado de invierno": {
+        "title": "¿Crees que el Madrid o el Barça deberían reforzarse en el mercado de invierno?",
+        "link": "https://as.com/futbol/primera/crees-que-el-madrid-o-el-barca-deberian-reforzarse-en-el-mercado-de-invierno-f202612-n",
+        "rejections": 2,
+        "reason": "This is a fan poll about winter transfer window speculations."
       }
     }
   },
