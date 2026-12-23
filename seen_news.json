@@ -1,11 +1,4 @@
 {
-  "https://www.footballfancast.com/man-utd-opened-talks-to-sign-malen-embarrass-zirkzee": {
-    "title": "Man Utd have opened talks to sign 19-goal star who'd embarrass Zirkzee",
-    "normalized_title": "man utd have opened talks to sign 19-goal star whod embarrass zirkzee",
-    "source": "FootballFanCast",
-    "published": "2026-12-16T20:40:12+00:00",
-    "sent_at": "2026-12-16T20:40:48.531962+00:00"
-  },
   "https://www.caughtoffside.com/2026/12/16/alejandro-balde-liverpool-transfer-barcelona-future-comments": {
     "title": "“Whatever happens, happens”: Liverpool-linked defender’s latest comments will excite Reds fans",
     "normalized_title": "whatever happens happens liverpool-linked defenders latest comments will excite reds fans",
@@ -14849,18 +14842,32 @@
         "last_reason": "The summary lacks specific details regarding Mauricio Pochettino's rules and does not meet the necessary threshold of substantial club news."
       },
       "url:https://football-italia.net/de-roon-eager-to-extend-roma-contract-2027": {
-        "count": 1,
+        "count": 2,
         "title": "De Roon eager to extend Roma contract beyond 2027",
         "link": "https://football-italia.net/de-roon-eager-to-extend-roma-contract-2027",
         "last_score": 65,
-        "last_reason": "Player quotes expressing a willingness to negotiate a contract extension in the future are routine and do not represent a completed deal or active decisive negotiation."
+        "last_reason": "Based on player quotes expressing a desire to potentially negotiate a contract extension in the future, lacking a concrete ongoing negotiation or official club decision."
       },
       "title:de roon eager to extend roma contract beyond 2027": {
-        "count": 1,
+        "count": 2,
         "title": "De Roon eager to extend Roma contract beyond 2027",
         "link": "https://football-italia.net/de-roon-eager-to-extend-roma-contract-2027",
         "last_score": 65,
-        "last_reason": "Player quotes expressing a willingness to negotiate a contract extension in the future are routine and do not represent a completed deal or active decisive negotiation."
+        "last_reason": "Based on player quotes expressing a desire to potentially negotiate a contract extension in the future, lacking a concrete ongoing negotiation or official club decision."
+      },
+      "url:https://www.footballfancast.com/he-is-like-jacquet-liverpool-ready-to-beat-man-utd-to-facundo-herrera": {
+        "count": 1,
+        "title": "He's like Jacquet: Liverpool ready to beat Man Utd to sign new defender",
+        "link": "https://www.footballfancast.com/he-is-like-jacquet-liverpool-ready-to-beat-man-utd-to-facundo-herrera",
+        "last_score": 48,
+        "last_reason": "Vague transfer speculation regarding Liverpool and Manchester United competing for an unnamed or speculative defender, lacking concrete offers or decisive negotiations."
+      },
+      "title:hes like jacquet liverpool ready to beat man utd to sign new defender": {
+        "count": 1,
+        "title": "He's like Jacquet: Liverpool ready to beat Man Utd to sign new defender",
+        "link": "https://www.footballfancast.com/he-is-like-jacquet-liverpool-ready-to-beat-man-utd-to-facundo-herrera",
+        "last_score": 48,
+        "last_reason": "Vague transfer speculation regarding Liverpool and Manchester United competing for an unnamed or speculative defender, lacking concrete offers or decisive negotiations."
       }
     },
     "blacklist": {
@@ -22003,6 +22010,18 @@
         "link": "https://frenchfootballweekly.com/2026/12/23/mauricio-pochettino-imposed-8-new-iron-rules-on-manchester-united",
         "rejections": 2,
         "reason": "The summary lacks specific details regarding Mauricio Pochettino's rules and does not meet the necessary threshold of substantial club news."
+      },
+      "url:https://football-italia.net/de-roon-eager-to-extend-roma-contract-2027": {
+        "title": "De Roon eager to extend Roma contract beyond 2027",
+        "link": "https://football-italia.net/de-roon-eager-to-extend-roma-contract-2027",
+        "rejections": 2,
+        "reason": "Based on player quotes expressing a desire to potentially negotiate a contract extension in the future, lacking a concrete ongoing negotiation or official club decision."
+      },
+      "title:de roon eager to extend roma contract beyond 2027": {
+        "title": "De Roon eager to extend Roma contract beyond 2027",
+        "link": "https://football-italia.net/de-roon-eager-to-extend-roma-contract-2027",
+        "rejections": 2,
+        "reason": "Based on player quotes expressing a desire to potentially negotiate a contract extension in the future, lacking a concrete ongoing negotiation or official club decision."
       }
     }
   },
