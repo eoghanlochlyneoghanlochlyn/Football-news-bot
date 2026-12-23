@@ -13848,18 +13848,32 @@
         "last_reason": "The item only discusses routine transfer speculation and interest without any official bids, negotiations, or completed deals."
       },
       "url:https://www.footballfancast.com/man-utd-readying-move-to-sign-antonee-robinson-better-than-dalot": {
-        "count": 1,
+        "count": 2,
         "title": "Better than Dalot: Man Utd ready to sign Premier League full-back in January",
         "link": "https://www.footballfancast.com/man-utd-readying-move-to-sign-antonee-robinson-better-than-dalot",
-        "last_score": 43,
-        "last_reason": "Routine transfer speculation and vague interest without a confirmed bid or decisive negotiation."
+        "last_score": 48,
+        "last_reason": "Routine transfer speculation about potential January targets without a confirmed bid, agreement, or decisive negotiation."
       },
       "title:better than dalot man utd ready to sign premier league full-back in january": {
-        "count": 1,
+        "count": 2,
         "title": "Better than Dalot: Man Utd ready to sign Premier League full-back in January",
         "link": "https://www.footballfancast.com/man-utd-readying-move-to-sign-antonee-robinson-better-than-dalot",
-        "last_score": 43,
-        "last_reason": "Routine transfer speculation and vague interest without a confirmed bid or decisive negotiation."
+        "last_score": 48,
+        "last_reason": "Routine transfer speculation about potential January targets without a confirmed bid, agreement, or decisive negotiation."
+      },
+      "url:https://www.footballfancast.com/better-move-than-nusa-arsenal-lining-up-kroupi-transfer": {
+        "count": 1,
+        "title": "Better move than Nusa: Arsenal lining up transfer to sign £100m star",
+        "link": "https://www.footballfancast.com/better-move-than-nusa-arsenal-lining-up-kroupi-transfer",
+        "last_score": 48,
+        "last_reason": "Speculative transfer linking Arsenal to a player without a confirmed bid, signed contract, or advanced negotiation."
+      },
+      "title:better move than nusa arsenal lining up transfer to sign £100m star": {
+        "count": 1,
+        "title": "Better move than Nusa: Arsenal lining up transfer to sign £100m star",
+        "link": "https://www.footballfancast.com/better-move-than-nusa-arsenal-lining-up-kroupi-transfer",
+        "last_score": 48,
+        "last_reason": "Speculative transfer linking Arsenal to a player without a confirmed bid, signed contract, or advanced negotiation."
       }
     },
     "blacklist": {
@@ -19106,6 +19120,18 @@
         "link": "https://frenchfootballweekly.com/2026/12/22/mercato-psgs-interest-in-michael-olise-is-only-being-confirmed",
         "rejections": 2,
         "reason": "The item only discusses routine transfer speculation and interest without any official bids, negotiations, or completed deals."
+      },
+      "url:https://www.footballfancast.com/man-utd-readying-move-to-sign-antonee-robinson-better-than-dalot": {
+        "title": "Better than Dalot: Man Utd ready to sign Premier League full-back in January",
+        "link": "https://www.footballfancast.com/man-utd-readying-move-to-sign-antonee-robinson-better-than-dalot",
+        "rejections": 2,
+        "reason": "Routine transfer speculation about potential January targets without a confirmed bid, agreement, or decisive negotiation."
+      },
+      "title:better than dalot man utd ready to sign premier league full-back in january": {
+        "title": "Better than Dalot: Man Utd ready to sign Premier League full-back in January",
+        "link": "https://www.footballfancast.com/man-utd-readying-move-to-sign-antonee-robinson-better-than-dalot",
+        "rejections": 2,
+        "reason": "Routine transfer speculation about potential January targets without a confirmed bid, agreement, or decisive negotiation."
       }
     }
   },
