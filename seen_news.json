@@ -1,18 +1,4 @@
 {
-  "https://www.caughtoffside.com/2026/12/17/man-united-discussing-mohamed-simakan-transfer": {
-    "title": "Talks held: Man United progressing in bid to sign £45m star for January",
-    "normalized_title": "talks held man united progressing in bid to sign £45m star for january",
-    "source": "CaughtOffside",
-    "published": "2026-12-17T11:32:37+00:00",
-    "sent_at": "2026-12-17T11:36:22.688595+00:00"
-  },
-  "https://www.footballfancast.com/manu-kone-chelsea-transfer-news-roma": {
-    "title": "£84m star close to joining Chelsea after constant talks with his camp",
-    "normalized_title": "£84m star close to joining chelsea after constant talks with his camp",
-    "source": "FootballFanCast",
-    "published": "2026-12-17T11:40:12+00:00",
-    "sent_at": "2026-12-17T11:41:00.691505+00:00"
-  },
   "https://www.football365.com/news/man-city-sheikh-mansour-post-2018-ifr-investigation-pressure-pl-chiefs": {
     "title": "Man City FFP: Sheikh Mansour removal to come via post-2018 IFR ‘investigation’ amid pressure from PL chiefs",
     "normalized_title": "man city ffp sheikh mansour removal to come via post-2018 ifr investigation amid pressure from pl chiefs",
@@ -15386,6 +15372,34 @@
         "link": "https://football-italia.net/vieri-highlights-inter-2-biggest-problems",
         "last_score": 40,
         "last_reason": "Generic opinion and tactical analysis from a former player, lacking actionable news value."
+      },
+      "url:https://www.football365.com/news/liverpool-harvey-elliott-decision-terminate-valencia-loan": {
+        "count": 1,
+        "title": "Liverpool: Harvey Elliott makes decision on terminating his Valencia loan spell",
+        "link": "https://www.football365.com/news/liverpool-harvey-elliott-decision-terminate-valencia-loan",
+        "last_score": 68,
+        "last_reason": "Speculative report about a player wanting to terminate a loan spell without confirmation from clubs."
+      },
+      "title:liverpool harvey elliott makes decision on terminating his valencia loan spell": {
+        "count": 1,
+        "title": "Liverpool: Harvey Elliott makes decision on terminating his Valencia loan spell",
+        "link": "https://www.football365.com/news/liverpool-harvey-elliott-decision-terminate-valencia-loan",
+        "last_score": 68,
+        "last_reason": "Speculative report about a player wanting to terminate a loan spell without confirmation from clubs."
+      },
+      "url:https://www.footballfancast.com/everton-tottenham-transfers-conor-gallagher-january": {
+        "count": 1,
+        "title": "Everton offered Tottenham player as Spurs green-light 'shock' January exit",
+        "link": "https://www.footballfancast.com/everton-tottenham-transfers-conor-gallagher-january",
+        "last_score": 50,
+        "last_reason": "Vague transfer speculation and offering rumour without concrete details or official confirmation."
+      },
+      "title:everton offered tottenham player as spurs green-light shock january exit": {
+        "count": 1,
+        "title": "Everton offered Tottenham player as Spurs green-light 'shock' January exit",
+        "link": "https://www.footballfancast.com/everton-tottenham-transfers-conor-gallagher-january",
+        "last_score": 50,
+        "last_reason": "Vague transfer speculation and offering rumour without concrete details or official confirmation."
       }
     },
     "blacklist": {
