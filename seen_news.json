@@ -15640,18 +15640,18 @@
         "last_reason": "This is a promotional summary for a general podcast/show rather than a specific, important news event or development."
       },
       "url:https://frenchfootballweekly.com/2026/12/24/dunkirk-khalil-ayari-the-psg-nugget-who-attracts-europe": {
-        "count": 1,
+        "count": 2,
         "title": "Dunkirk: Khalil Ayari, the PSG nugget who attracts Europe",
         "link": "https://frenchfootballweekly.com/2026/12/24/dunkirk-khalil-ayari-the-psg-nugget-who-attracts-europe",
         "last_score": 53,
-        "last_reason": "The article discusses vague interest from other clubs in a young player without any concrete transfer bid, negotiation, or official club decision."
+        "last_reason": "The article discusses vague interest from other clubs in a youth player without any concrete bids, negotiations, or official transfer actions."
       },
       "title:dunkirk khalil ayari the psg nugget who attracts europe": {
-        "count": 1,
+        "count": 2,
         "title": "Dunkirk: Khalil Ayari, the PSG nugget who attracts Europe",
         "link": "https://frenchfootballweekly.com/2026/12/24/dunkirk-khalil-ayari-the-psg-nugget-who-attracts-europe",
         "last_score": 53,
-        "last_reason": "The article discusses vague interest from other clubs in a young player without any concrete transfer bid, negotiation, or official club decision."
+        "last_reason": "The article discusses vague interest from other clubs in a youth player without any concrete bids, negotiations, or official transfer actions."
       }
     },
     "blacklist": {
@@ -24786,6 +24786,18 @@
         "link": "https://as.com/us/videos/as-mundial/as-mundial-24-de-diciembre-ridiculo-ranking-de-futbolistas-en-2026-f202612-v",
         "rejections": 2,
         "reason": "This is a promotional summary for a general podcast/show rather than a specific, important news event or development."
+      },
+      "url:https://frenchfootballweekly.com/2026/12/24/dunkirk-khalil-ayari-the-psg-nugget-who-attracts-europe": {
+        "title": "Dunkirk: Khalil Ayari, the PSG nugget who attracts Europe",
+        "link": "https://frenchfootballweekly.com/2026/12/24/dunkirk-khalil-ayari-the-psg-nugget-who-attracts-europe",
+        "rejections": 2,
+        "reason": "The article discusses vague interest from other clubs in a youth player without any concrete bids, negotiations, or official transfer actions."
+      },
+      "title:dunkirk khalil ayari the psg nugget who attracts europe": {
+        "title": "Dunkirk: Khalil Ayari, the PSG nugget who attracts Europe",
+        "link": "https://frenchfootballweekly.com/2026/12/24/dunkirk-khalil-ayari-the-psg-nugget-who-attracts-europe",
+        "rejections": 2,
+        "reason": "The article discusses vague interest from other clubs in a youth player without any concrete bids, negotiations, or official transfer actions."
       }
     }
   },
