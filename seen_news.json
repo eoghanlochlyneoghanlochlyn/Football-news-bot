@@ -1,18 +1,4 @@
 {
-  "https://www.caughtoffside.com/2026/12/17/done-deal-journo-confirms-arsenal-agree-deal-versatile-defender": {
-    "title": "Done deal: Journo confirms Arsenal agree deal with versatile defender until 2032",
-    "normalized_title": "done deal journo confirms arsenal agree deal with versatile defender until 2032",
-    "source": "CaughtOffside",
-    "published": "2026-12-17T10:21:54+00:00",
-    "sent_at": "2026-12-17T10:26:13.484764+00:00"
-  },
-  "https://www.caughtoffside.com/2026/12/17/arsenal-tipped-to-seal-nusa-scott-and-kroupi-transfers": {
-    "title": "Arsenal could sign three huge names over next two transfer windows, says top journalist",
-    "normalized_title": "arsenal could sign three huge names over next two transfer windows says top journalist",
-    "source": "CaughtOffside",
-    "published": "2026-12-17T10:25:06+00:00",
-    "sent_at": "2026-12-17T10:26:33.189505+00:00"
-  },
   "https://football-italia.net/report-jorginho-handed-four-month-doping-ban": {
     "title": "Report: Jorginho handed four-month ban after failing anti-doping test",
     "normalized_title": "report jorginho handed four-month ban after failing anti-doping test",
@@ -15367,18 +15353,32 @@
         "last_reason": "The summary is too vague and lacks specific, verifiable factual details about a significant club or player development."
       },
       "url:https://www.101greatgoals.com/match-previews/tottenham-v-bournemouth-preview-expected-line-ups-stats-and-where-to-watch": {
-        "count": 1,
+        "count": 2,
         "title": "Tottenham v Bournemouth: Preview, expected line-ups, stats and where to watch",
         "link": "https://www.101greatgoals.com/match-previews/tottenham-v-bournemouth-preview-expected-line-ups-stats-and-where-to-watch",
-        "last_score": 10,
-        "last_reason": "This is a routine match preview containing expected line-ups and where-to-watch information, which is explicitly excluded from publication."
+        "last_score": 20,
+        "last_reason": "Routine match preview, expected line-ups, and where-to-watch guide, which are explicitly excluded."
       },
       "title:tottenham v bournemouth preview expected line-ups stats and where to watch": {
-        "count": 1,
+        "count": 2,
         "title": "Tottenham v Bournemouth: Preview, expected line-ups, stats and where to watch",
         "link": "https://www.101greatgoals.com/match-previews/tottenham-v-bournemouth-preview-expected-line-ups-stats-and-where-to-watch",
-        "last_score": 10,
-        "last_reason": "This is a routine match preview containing expected line-ups and where-to-watch information, which is explicitly excluded from publication."
+        "last_score": 20,
+        "last_reason": "Routine match preview, expected line-ups, and where-to-watch guide, which are explicitly excluded."
+      },
+      "url:https://as.com/futbol/primera/olise-fichara-por-el-madrid-f202612-n": {
+        "count": 1,
+        "title": "“Olise fichará por el Madrid”",
+        "link": "https://as.com/futbol/primera/olise-fichara-por-el-madrid-f202612-n",
+        "last_score": 45,
+        "last_reason": "Speculative long-term transfer rumour about a potential move in 2027 or 2028 without a confirmed agreement or official bid."
+      },
+      "title:olise fichará por el madrid": {
+        "count": 1,
+        "title": "“Olise fichará por el Madrid”",
+        "link": "https://as.com/futbol/primera/olise-fichara-por-el-madrid-f202612-n",
+        "last_score": 45,
+        "last_reason": "Speculative long-term transfer rumour about a potential move in 2027 or 2028 without a confirmed agreement or official bid."
       }
     },
     "blacklist": {
@@ -23553,6 +23553,18 @@
         "link": "https://frenchfootballweekly.com/2026/12/24/manchester-city-rayan-cherkis-crazy-response-to-enzo-maresca",
         "rejections": 2,
         "reason": "The summary is too vague and lacks specific, verifiable factual details about a significant club or player development."
+      },
+      "url:https://www.101greatgoals.com/match-previews/tottenham-v-bournemouth-preview-expected-line-ups-stats-and-where-to-watch": {
+        "title": "Tottenham v Bournemouth: Preview, expected line-ups, stats and where to watch",
+        "link": "https://www.101greatgoals.com/match-previews/tottenham-v-bournemouth-preview-expected-line-ups-stats-and-where-to-watch",
+        "rejections": 2,
+        "reason": "Routine match preview, expected line-ups, and where-to-watch guide, which are explicitly excluded."
+      },
+      "title:tottenham v bournemouth preview expected line-ups stats and where to watch": {
+        "title": "Tottenham v Bournemouth: Preview, expected line-ups, stats and where to watch",
+        "link": "https://www.101greatgoals.com/match-previews/tottenham-v-bournemouth-preview-expected-line-ups-stats-and-where-to-watch",
+        "rejections": 2,
+        "reason": "Routine match preview, expected line-ups, and where-to-watch guide, which are explicitly excluded."
       }
     }
   },
@@ -24906,5 +24918,12 @@
     "source": "AS - Barcelona",
     "published": "2026-12-24T09:58:34+00:00",
     "sent_at": "2026-12-24T10:16:16.875326+00:00"
+  },
+  "https://football-italia.net/de-bruyne-new-chapter-away-from-napoli": {
+    "title": "De Bruyne already begins new chapter away from Napoli",
+    "normalized_title": "de bruyne already begins new chapter away from napoli",
+    "source": "Football Italia",
+    "published": "2026-12-24T10:30:00+00:00",
+    "sent_at": "2026-12-24T10:31:23.747803+00:00"
   }
 }
