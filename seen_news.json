@@ -1,11 +1,4 @@
 {
-  "https://frenchfootballweekly.com/2026/12/17/annoyed-bayern-munich-set-the-sale-price-of-lennart-karl": {
-    "title": "Annoyed, Bayern Munich set the sale price of Lennart Karl!",
-    "normalized_title": "annoyed bayern munich set the sale price of lennart karl",
-    "source": "French Football Weekly",
-    "published": "2026-12-17T15:20:21+00:00",
-    "sent_at": "2026-12-17T15:21:26.997446+00:00"
-  },
   "https://www.football365.com/news/tottenham-pushing-very-dangerous-leonel-flores": {
     "title": "Tottenham pushing for ‘very dangerous’ Argentina forward as team-mate expects transfer",
     "normalized_title": "tottenham pushing for very dangerous argentina forward as team-mate expects transfer",
@@ -15423,18 +15416,32 @@
         "last_reason": "Primarily features former player commentary and general transfer speculation rather than a direct club announcement on a new signing."
       },
       "url:https://frenchfootballweekly.com/2026/12/24/fiorentina-its-already-turning-into-a-nightmare-for-franco-mastantuono": {
-        "count": 1,
+        "count": 2,
         "title": "Fiorentina: it’s already turning into a nightmare for Franco Mastantuono!",
         "link": "https://frenchfootballweekly.com/2026/12/24/fiorentina-its-already-turning-into-a-nightmare-for-franco-mastantuono",
         "last_score": 40,
-        "last_reason": "Generic opinion piece and editorial commentary about a player's difficult period rather than hard news."
+        "last_reason": "Opinion-style commentary lacking concrete news value or official club decisions."
       },
       "title:fiorentina its already turning into a nightmare for franco mastantuono": {
-        "count": 1,
+        "count": 2,
         "title": "Fiorentina: it’s already turning into a nightmare for Franco Mastantuono!",
         "link": "https://frenchfootballweekly.com/2026/12/24/fiorentina-its-already-turning-into-a-nightmare-for-franco-mastantuono",
         "last_score": 40,
-        "last_reason": "Generic opinion piece and editorial commentary about a player's difficult period rather than hard news."
+        "last_reason": "Opinion-style commentary lacking concrete news value or official club decisions."
+      },
+      "url:https://www.football365.com/news/aston-villa-price-emi-buendia-unai-emery": {
+        "count": 1,
+        "title": "Aston Villa name price for Emi Buendia as two January signings eyed by Emery",
+        "link": "https://www.football365.com/news/aston-villa-price-emi-buendia-unai-emery",
+        "last_score": 50,
+        "last_reason": "Vague reports about naming a price and potential future targets without definitive transfer developments."
+      },
+      "title:aston villa name price for emi buendia as two january signings eyed by emery": {
+        "count": 1,
+        "title": "Aston Villa name price for Emi Buendia as two January signings eyed by Emery",
+        "link": "https://www.football365.com/news/aston-villa-price-emi-buendia-unai-emery",
+        "last_score": 50,
+        "last_reason": "Vague reports about naming a price and potential future targets without definitive transfer developments."
       }
     },
     "blacklist": {
@@ -24125,6 +24132,18 @@
         "link": "https://football-italia.net/tassotti-warns-milan-next-signing-tomori",
         "rejections": 2,
         "reason": "Primarily features former player commentary and general transfer speculation rather than a direct club announcement on a new signing."
+      },
+      "url:https://frenchfootballweekly.com/2026/12/24/fiorentina-its-already-turning-into-a-nightmare-for-franco-mastantuono": {
+        "title": "Fiorentina: it’s already turning into a nightmare for Franco Mastantuono!",
+        "link": "https://frenchfootballweekly.com/2026/12/24/fiorentina-its-already-turning-into-a-nightmare-for-franco-mastantuono",
+        "rejections": 2,
+        "reason": "Opinion-style commentary lacking concrete news value or official club decisions."
+      },
+      "title:fiorentina its already turning into a nightmare for franco mastantuono": {
+        "title": "Fiorentina: it’s already turning into a nightmare for Franco Mastantuono!",
+        "link": "https://frenchfootballweekly.com/2026/12/24/fiorentina-its-already-turning-into-a-nightmare-for-franco-mastantuono",
+        "rejections": 2,
+        "reason": "Opinion-style commentary lacking concrete news value or official club decisions."
       }
     }
   },
