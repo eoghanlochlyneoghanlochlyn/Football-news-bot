@@ -1,11 +1,4 @@
 {
-  "https://www.football365.com/news/man-utd-liverpool-january-transfer-success-avoid-relegation-mediawatch": {
-    "title": "Man Utd told to simply repeat Liverpool January transfer success in clear path to avoiding relegation",
-    "normalized_title": "man utd told to simply repeat liverpool january transfer success in clear path to avoiding relegation",
-    "source": "Football365",
-    "published": "2026-12-17T12:13:49+00:00",
-    "sent_at": "2026-12-17T12:15:59.895239+00:00"
-  },
   "https://www.football365.com/news/man-utd-jacobs-red-devils-interest-chelsea-star-key-january-move": {
     "title": "Man Utd: Jacobs confirms Red Devils interest in Chelsea star as key to January move revealed",
     "normalized_title": "man utd jacobs confirms red devils interest in chelsea star as key to january move revealed",
@@ -15395,18 +15388,32 @@
         "last_reason": "Generic opinion piece and listicle without meaningful breaking news."
       },
       "url:https://bulinews.com/hannover-chief-ends-selke-transfer-speculation-not-option-for": {
-        "count": 1,
+        "count": 2,
         "title": "Hannover chief ends Selke transfer speculation – “He's not an option for us\"",
         "link": "https://bulinews.com/hannover-chief-ends-selke-transfer-speculation-not-option-for",
-        "last_score": 45,
-        "last_reason": "Routine denial of transfer speculation regarding Davie Selke."
+        "last_score": 40,
+        "last_reason": "Denial of transfer speculation, does not represent a concrete completed transfer or formal bid."
       },
       "title:hannover chief ends selke transfer speculation – hes not an option for us": {
-        "count": 1,
+        "count": 2,
         "title": "Hannover chief ends Selke transfer speculation – “He's not an option for us\"",
         "link": "https://bulinews.com/hannover-chief-ends-selke-transfer-speculation-not-option-for",
-        "last_score": 45,
-        "last_reason": "Routine denial of transfer speculation regarding Davie Selke."
+        "last_score": 40,
+        "last_reason": "Denial of transfer speculation, does not represent a concrete completed transfer or formal bid."
+      },
+      "url:https://frenchfootballweekly.com/2026/12/24/psg-hard-blow-for-alessandro-longoni": {
+        "count": 1,
+        "title": "PSG: hard blow for Alessandro Longoni",
+        "link": "https://frenchfootballweekly.com/2026/12/24/psg-hard-blow-for-alessandro-longoni",
+        "last_score": 53,
+        "last_reason": "Summary is vague and incomplete regarding Alessandro Longoni's situation at PSG."
+      },
+      "title:psg hard blow for alessandro longoni": {
+        "count": 1,
+        "title": "PSG: hard blow for Alessandro Longoni",
+        "link": "https://frenchfootballweekly.com/2026/12/24/psg-hard-blow-for-alessandro-longoni",
+        "last_score": 53,
+        "last_reason": "Summary is vague and incomplete regarding Alessandro Longoni's situation at PSG."
       }
     },
     "blacklist": {
@@ -23809,6 +23816,18 @@
         "link": "https://www.football365.com/news/beckham-ferguson-agreement-world-seventh-best-goalkeeper-mediawatch",
         "rejections": 2,
         "reason": "Generic opinion piece and listicle without meaningful breaking news."
+      },
+      "url:https://bulinews.com/hannover-chief-ends-selke-transfer-speculation-not-option-for": {
+        "title": "Hannover chief ends Selke transfer speculation – “He's not an option for us\"",
+        "link": "https://bulinews.com/hannover-chief-ends-selke-transfer-speculation-not-option-for",
+        "rejections": 2,
+        "reason": "Denial of transfer speculation, does not represent a concrete completed transfer or formal bid."
+      },
+      "title:hannover chief ends selke transfer speculation – hes not an option for us": {
+        "title": "Hannover chief ends Selke transfer speculation – “He's not an option for us\"",
+        "link": "https://bulinews.com/hannover-chief-ends-selke-transfer-speculation-not-option-for",
+        "rejections": 2,
+        "reason": "Denial of transfer speculation, does not represent a concrete completed transfer or formal bid."
       }
     }
   },
