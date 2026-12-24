@@ -15435,6 +15435,20 @@
         "link": "https://bulinews.com/arsenal-reignite-vini-junior-interest-after-leipzig-shut-door-nusa-january-exit",
         "last_score": 48,
         "last_reason": "Routine transfer speculation regarding vague interest without concrete bids or official negotiations."
+      },
+      "url:https://www.football365.com/news/man-utd-pochettino-resigns-allardyce-takes-over": {
+        "count": 1,
+        "title": "Pochettino ‘will walk away’ from Man Utd as Allardyce is tipped to take over",
+        "link": "https://www.football365.com/news/man-utd-pochettino-resigns-allardyce-takes-over",
+        "last_score": 48,
+        "last_reason": "Speculative punditry and opinion piece regarding Manchester United without a concrete club decision or official action."
+      },
+      "title:pochettino will walk away from man utd as allardyce is tipped to take over": {
+        "count": 1,
+        "title": "Pochettino ‘will walk away’ from Man Utd as Allardyce is tipped to take over",
+        "link": "https://www.football365.com/news/man-utd-pochettino-resigns-allardyce-takes-over",
+        "last_score": 48,
+        "last_reason": "Speculative punditry and opinion piece regarding Manchester United without a concrete club decision or official action."
       }
     },
     "blacklist": {
@@ -25545,5 +25559,12 @@
     "source": "CaughtOffside",
     "published": "2026-12-24T14:42:11+00:00",
     "sent_at": "2026-12-24T14:46:11.958317+00:00"
+  },
+  "https://football-italia.net/tassotti-warns-milan-next-signing-tomori": {
+    "title": "Tassotti warns Milan’s next signing about competition with Tomori",
+    "normalized_title": "tassotti warns milans next signing about competition with tomori",
+    "source": "Football Italia",
+    "published": "2026-12-24T15:00:00+00:00",
+    "sent_at": "2026-12-24T15:01:43.590813+00:00"
   }
 }
