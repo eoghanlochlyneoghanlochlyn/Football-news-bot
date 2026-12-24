@@ -15381,18 +15381,60 @@
         "last_reason": "Routine report on Al Nassr winning the Saudi Super Cup, lacking high-priority distinctiveness or strategic club news value."
       },
       "url:https://www.caughtoffside.com/2026/12/24/alan-shearer-only-way-man-united-can-avoid-relegation": {
-        "count": 1,
+        "count": 2,
         "title": "Alan Shearer explains the only way Man United can avoid relegation this season",
         "link": "https://www.caughtoffside.com/2026/12/24/alan-shearer-only-way-man-united-can-avoid-relegation",
-        "last_score": 58,
-        "last_reason": "Generic pundit opinion and commentary from Alan Shearer about Manchester United's relegation risk."
+        "last_score": 53,
+        "last_reason": "Pundit opinion and commentary by Alan Shearer on Manchester United's relegation risk."
       },
       "title:alan shearer explains the only way man united can avoid relegation this season": {
-        "count": 1,
+        "count": 2,
         "title": "Alan Shearer explains the only way Man United can avoid relegation this season",
         "link": "https://www.caughtoffside.com/2026/12/24/alan-shearer-only-way-man-united-can-avoid-relegation",
-        "last_score": 58,
-        "last_reason": "Generic pundit opinion and commentary from Alan Shearer about Manchester United's relegation risk."
+        "last_score": 53,
+        "last_reason": "Pundit opinion and commentary by Alan Shearer on Manchester United's relegation risk."
+      },
+      "url:https://frenchfootballweekly.com/2026/12/24/e167-million-for-real-and-barca-e42-million-for-oviedo-la-liga-reveals-the-shocking-amounts-of-its-tv-rights": {
+        "count": 1,
+        "title": "€167 million for Real and Barça, €42 million for Oviedo, La Liga reveals the shocking amounts of its TV rights",
+        "link": "https://frenchfootballweekly.com/2026/12/24/e167-million-for-real-and-barca-e42-million-for-oviedo-la-liga-reveals-the-shocking-amounts-of-its-tv-rights",
+        "last_score": 68,
+        "last_reason": "The summary is too brief and lacks substantial details about the La Liga TV rights agreement."
+      },
+      "title:€167 million for real and barça €42 million for oviedo la liga reveals the shocking amounts of its tv rights": {
+        "count": 1,
+        "title": "€167 million for Real and Barça, €42 million for Oviedo, La Liga reveals the shocking amounts of its TV rights",
+        "link": "https://frenchfootballweekly.com/2026/12/24/e167-million-for-real-and-barca-e42-million-for-oviedo-la-liga-reveals-the-shocking-amounts-of-its-tv-rights",
+        "last_score": 68,
+        "last_reason": "The summary is too brief and lacks substantial details about the La Liga TV rights agreement."
+      },
+      "url:https://as.com/futbol/primera/futuro-incierto-para-hamza-abdelkarim-f202612-n": {
+        "count": 1,
+        "title": "Futuro incierto para Hamza Abdelkarim",
+        "link": "https://as.com/futbol/primera/futuro-incierto-para-hamza-abdelkarim-f202612-n",
+        "last_score": 50,
+        "last_reason": "Speculative report regarding potential loan exit for Barcelona youngster Hamza Abdelkarim due to lack of minutes."
+      },
+      "title:futuro incierto para hamza abdelkarim": {
+        "count": 1,
+        "title": "Futuro incierto para Hamza Abdelkarim",
+        "link": "https://as.com/futbol/primera/futuro-incierto-para-hamza-abdelkarim-f202612-n",
+        "last_score": 50,
+        "last_reason": "Speculative report regarding potential loan exit for Barcelona youngster Hamza Abdelkarim due to lack of minutes."
+      },
+      "url:https://as.com/futbol/videos/asi-se-disfruta-de-la-navidad-el-baile-viral-de-diomande-en-sus-vacaciones-f202612-v": {
+        "count": 1,
+        "title": "Así se disfruta de la Navidad: el baile viral de Diomande en sus vacaciones",
+        "link": "https://as.com/futbol/videos/asi-se-disfruta-de-la-navidad-el-baile-viral-de-diomande-en-sus-vacaciones-f202612-v",
+        "last_score": 20,
+        "last_reason": "Trivial holiday viral video story about a Real Madrid player."
+      },
+      "title:así se disfruta de la navidad el baile viral de diomande en sus vacaciones": {
+        "count": 1,
+        "title": "Así se disfruta de la Navidad: el baile viral de Diomande en sus vacaciones",
+        "link": "https://as.com/futbol/videos/asi-se-disfruta-de-la-navidad-el-baile-viral-de-diomande-en-sus-vacaciones-f202612-v",
+        "last_score": 20,
+        "last_reason": "Trivial holiday viral video story about a Real Madrid player."
       }
     },
     "blacklist": {
@@ -23471,6 +23513,18 @@
         "link": "https://as.com/futbol/internacional/al-nassr-se-rinde-al-madrid-la-grandeza-no-conoce-colores-f202612-n",
         "rejections": 2,
         "reason": "Routine report on Al Nassr winning the Saudi Super Cup, lacking high-priority distinctiveness or strategic club news value."
+      },
+      "url:https://www.caughtoffside.com/2026/12/24/alan-shearer-only-way-man-united-can-avoid-relegation": {
+        "title": "Alan Shearer explains the only way Man United can avoid relegation this season",
+        "link": "https://www.caughtoffside.com/2026/12/24/alan-shearer-only-way-man-united-can-avoid-relegation",
+        "rejections": 2,
+        "reason": "Pundit opinion and commentary by Alan Shearer on Manchester United's relegation risk."
+      },
+      "title:alan shearer explains the only way man united can avoid relegation this season": {
+        "title": "Alan Shearer explains the only way Man United can avoid relegation this season",
+        "link": "https://www.caughtoffside.com/2026/12/24/alan-shearer-only-way-man-united-can-avoid-relegation",
+        "rejections": 2,
+        "reason": "Pundit opinion and commentary by Alan Shearer on Manchester United's relegation risk."
       }
     }
   },
