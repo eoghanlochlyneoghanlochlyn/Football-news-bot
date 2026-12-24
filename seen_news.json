@@ -1,18 +1,4 @@
 {
-  "https://as.com/futbol/copa_del_rey/real-avila-real-madrid-copa-del-rey-hoy-en-vivo-f202612-d": {
-    "title": "Real Ávila-Real Madrid: Copa del Rey, hoy en vivo",
-    "normalized_title": "real ávila-real madrid copa del rey hoy en vivo",
-    "source": "AS - Real Madrid",
-    "published": "2026-12-17T16:03:36+00:00",
-    "sent_at": "2026-12-17T16:11:32.648021+00:00"
-  },
-  "https://bulinews.com/leverkusen-issue-statement-after-incidents-involving-ikta-supporters": {
-    "title": "Leverkusen issue statement after incidents involving Beşiktaş supporters",
-    "normalized_title": "leverkusen issue statement after incidents involving beşiktaş supporters",
-    "source": "Bulinews",
-    "published": "2026-12-17T16:09:00+00:00",
-    "sent_at": "2026-12-17T16:11:47.202765+00:00"
-  },
   "https://thehardtackle.com/transfer-news/2026/12/17/barcelona-manchester-united-in-transfer-tussle-to-sign-goncalo-inacio-price-revealed": {
     "title": "Barcelona, Manchester United in transfer tussle to sign Goncalo Inacio, price revealed",
     "normalized_title": "barcelona manchester united in transfer tussle to sign goncalo inacio price revealed",
@@ -15423,18 +15409,18 @@
         "last_reason": "Statistical comparison and opinion piece regarding Kylian Mbappé's current goalscoring pace compared to Cristiano Ronaldo, lacking a distinct milestone or breaking news event."
       },
       "url:https://as.com/us/videos/pedri-no-deja-de-sorprender-el-truco-del-jugador-del-barcelona-con-una-esfera-de-navidad-que-se-hizo-viral-f202612-v": {
-        "count": 1,
+        "count": 2,
         "title": "¡Pedri no deja de sorprender! El truco del jugador del Barcelona con una esfera de Navidad que se hizo viral",
         "link": "https://as.com/us/videos/pedri-no-deja-de-sorprender-el-truco-del-jugador-del-barcelona-con-una-esfera-de-navidad-que-se-hizo-viral-f202612-v",
         "last_score": 28,
-        "last_reason": "Viral social media video of a player playing with a Christmas decoration is trivial and does not meet news value thresholds."
+        "last_reason": "Generic social media viral video of a player doing tricks with a Christmas ornament, lacking news value."
       },
       "title:¡pedri no deja de sorprender el truco del jugador del barcelona con una esfera de navidad que se hizo viral": {
-        "count": 1,
+        "count": 2,
         "title": "¡Pedri no deja de sorprender! El truco del jugador del Barcelona con una esfera de Navidad que se hizo viral",
         "link": "https://as.com/us/videos/pedri-no-deja-de-sorprender-el-truco-del-jugador-del-barcelona-con-una-esfera-de-navidad-que-se-hizo-viral-f202612-v",
         "last_score": 28,
-        "last_reason": "Viral social media video of a player playing with a Christmas decoration is trivial and does not meet news value thresholds."
+        "last_reason": "Generic social media viral video of a player doing tricks with a Christmas ornament, lacking news value."
       },
       "url:https://thehardtackle.com/opinion/haaland-and-more-tht-fpl-captaincy-pick-tips-gameweek-17": {
         "count": 2,
@@ -15493,18 +15479,18 @@
         "last_reason": "Vague speculation about unnamed Arsenal chiefs discussing an unspecified Brazil superstar without concrete bids or negotiations."
       },
       "url:https://www.football365.com/news/david-beckham-wealthy-friends-man-utd-takeover": {
-        "count": 1,
+        "count": 2,
         "title": "David Beckham and ‘wealthy friends’ tipped for Man Utd takeover as expert explains ‘feasible’ move",
         "link": "https://www.football365.com/news/david-beckham-wealthy-friends-man-utd-takeover",
         "last_score": 43,
-        "last_reason": "Speculative expert commentary on a hypothetical takeover scenario rather than a concrete development."
+        "last_reason": "Speculative and opinion-based analysis from a finance expert regarding a hypothetical future takeover by David Beckham."
       },
       "title:david beckham and wealthy friends tipped for man utd takeover as expert explains feasible move": {
-        "count": 1,
+        "count": 2,
         "title": "David Beckham and ‘wealthy friends’ tipped for Man Utd takeover as expert explains ‘feasible’ move",
         "link": "https://www.football365.com/news/david-beckham-wealthy-friends-man-utd-takeover",
         "last_score": 43,
-        "last_reason": "Speculative expert commentary on a hypothetical takeover scenario rather than a concrete development."
+        "last_reason": "Speculative and opinion-based analysis from a finance expert regarding a hypothetical future takeover by David Beckham."
       }
     },
     "blacklist": {
@@ -24291,6 +24277,30 @@
         "link": "https://www.footballfancast.com/insider-leading-arsenal-chiefs-have-spoke-about-signing-vinicius-jr",
         "rejections": 2,
         "reason": "Vague speculation about unnamed Arsenal chiefs discussing an unspecified Brazil superstar without concrete bids or negotiations."
+      },
+      "url:https://as.com/us/videos/pedri-no-deja-de-sorprender-el-truco-del-jugador-del-barcelona-con-una-esfera-de-navidad-que-se-hizo-viral-f202612-v": {
+        "title": "¡Pedri no deja de sorprender! El truco del jugador del Barcelona con una esfera de Navidad que se hizo viral",
+        "link": "https://as.com/us/videos/pedri-no-deja-de-sorprender-el-truco-del-jugador-del-barcelona-con-una-esfera-de-navidad-que-se-hizo-viral-f202612-v",
+        "rejections": 2,
+        "reason": "Generic social media viral video of a player doing tricks with a Christmas ornament, lacking news value."
+      },
+      "title:¡pedri no deja de sorprender el truco del jugador del barcelona con una esfera de navidad que se hizo viral": {
+        "title": "¡Pedri no deja de sorprender! El truco del jugador del Barcelona con una esfera de Navidad que se hizo viral",
+        "link": "https://as.com/us/videos/pedri-no-deja-de-sorprender-el-truco-del-jugador-del-barcelona-con-una-esfera-de-navidad-que-se-hizo-viral-f202612-v",
+        "rejections": 2,
+        "reason": "Generic social media viral video of a player doing tricks with a Christmas ornament, lacking news value."
+      },
+      "url:https://www.football365.com/news/david-beckham-wealthy-friends-man-utd-takeover": {
+        "title": "David Beckham and ‘wealthy friends’ tipped for Man Utd takeover as expert explains ‘feasible’ move",
+        "link": "https://www.football365.com/news/david-beckham-wealthy-friends-man-utd-takeover",
+        "rejections": 2,
+        "reason": "Speculative and opinion-based analysis from a finance expert regarding a hypothetical future takeover by David Beckham."
+      },
+      "title:david beckham and wealthy friends tipped for man utd takeover as expert explains feasible move": {
+        "title": "David Beckham and ‘wealthy friends’ tipped for Man Utd takeover as expert explains ‘feasible’ move",
+        "link": "https://www.football365.com/news/david-beckham-wealthy-friends-man-utd-takeover",
+        "rejections": 2,
+        "reason": "Speculative and opinion-based analysis from a finance expert regarding a hypothetical future takeover by David Beckham."
       }
     }
   },
