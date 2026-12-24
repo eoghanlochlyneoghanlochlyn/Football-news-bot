@@ -1,25 +1,4 @@
 {
-  "https://www.football365.com/news/man-utd-jacobs-red-devils-interest-chelsea-star-key-january-move": {
-    "title": "Man Utd: Jacobs confirms Red Devils interest in Chelsea star as key to January move revealed",
-    "normalized_title": "man utd jacobs confirms red devils interest in chelsea star as key to january move revealed",
-    "source": "Football365",
-    "published": "2026-12-17T12:18:28+00:00",
-    "sent_at": "2026-12-17T12:21:29.268550+00:00"
-  },
-  "https://frenchfootballweekly.com/2026/12/17/french-team-didier-deschamps-empties-his-bag-on-zinedine-zidane": {
-    "title": "French team: Didier Deschamps empties his bag on Zinédine Zidane",
-    "normalized_title": "french team didier deschamps empties his bag on zinédine zidane",
-    "source": "French Football Weekly",
-    "published": "2026-12-17T12:20:23+00:00",
-    "sent_at": "2026-12-17T12:21:38.107384+00:00"
-  },
-  "https://www.bbc.co.uk/sport/football/articles/cqevrr0mgnj7o": {
-    "title": "Fletcher has 'lot of potential' despite lack of United minutes",
-    "normalized_title": "fletcher has lot of potential despite lack of united minutes",
-    "source": "BBC Sport",
-    "published": "2026-12-17T12:03:43+00:00",
-    "sent_at": "2026-12-17T12:25:45.029063+00:00"
-  },
   "https://football-italia.net/report-man-united-express-interest-provstgaard": {
     "title": "Report: Manchester United express interest in €40m Provstgaard deal with Lazio",
     "normalized_title": "report manchester united express interest in €40m provstgaard deal with lazio",
@@ -15402,18 +15381,18 @@
         "last_reason": "Denial of transfer speculation, does not represent a concrete completed transfer or formal bid."
       },
       "url:https://frenchfootballweekly.com/2026/12/24/psg-hard-blow-for-alessandro-longoni": {
-        "count": 1,
+        "count": 2,
         "title": "PSG: hard blow for Alessandro Longoni",
         "link": "https://frenchfootballweekly.com/2026/12/24/psg-hard-blow-for-alessandro-longoni",
-        "last_score": 53,
-        "last_reason": "Summary is vague and incomplete regarding Alessandro Longoni's situation at PSG."
+        "last_score": 68,
+        "last_reason": "Vague summary mentioning a setback for young player Alessandro Longoni without specifying an injury or definitive news."
       },
       "title:psg hard blow for alessandro longoni": {
-        "count": 1,
+        "count": 2,
         "title": "PSG: hard blow for Alessandro Longoni",
         "link": "https://frenchfootballweekly.com/2026/12/24/psg-hard-blow-for-alessandro-longoni",
-        "last_score": 53,
-        "last_reason": "Summary is vague and incomplete regarding Alessandro Longoni's situation at PSG."
+        "last_score": 68,
+        "last_reason": "Vague summary mentioning a setback for young player Alessandro Longoni without specifying an injury or definitive news."
       }
     },
     "blacklist": {
@@ -23828,6 +23807,18 @@
         "link": "https://bulinews.com/hannover-chief-ends-selke-transfer-speculation-not-option-for",
         "rejections": 2,
         "reason": "Denial of transfer speculation, does not represent a concrete completed transfer or formal bid."
+      },
+      "url:https://frenchfootballweekly.com/2026/12/24/psg-hard-blow-for-alessandro-longoni": {
+        "title": "PSG: hard blow for Alessandro Longoni",
+        "link": "https://frenchfootballweekly.com/2026/12/24/psg-hard-blow-for-alessandro-longoni",
+        "rejections": 2,
+        "reason": "Vague summary mentioning a setback for young player Alessandro Longoni without specifying an injury or definitive news."
+      },
+      "title:psg hard blow for alessandro longoni": {
+        "title": "PSG: hard blow for Alessandro Longoni",
+        "link": "https://frenchfootballweekly.com/2026/12/24/psg-hard-blow-for-alessandro-longoni",
+        "rejections": 2,
+        "reason": "Vague summary mentioning a setback for young player Alessandro Longoni without specifying an injury or definitive news."
       }
     }
   },
