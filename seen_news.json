@@ -1,25 +1,4 @@
 {
-  "https://thehardtackle.com/transfer-news/2026/12/17/bayern-munich-rule-out-january-move-for-kai-havertz-could-return-in-the-summer-as-player-stance-revealed": {
-    "title": "Bayern Munich rule out January move for Kai Havertz, could return in the summer as player stance revealed",
-    "normalized_title": "bayern munich rule out january move for kai havertz could return in the summer as player stance revealed",
-    "source": "The Hard Tackle",
-    "published": "2026-12-17T08:09:16+00:00",
-    "sent_at": "2026-12-17T08:46:11.954742+00:00"
-  },
-  "https://www.bbc.co.uk/sport/football/articles/cqvg2jnmw42no": {
-    "title": "The evolution of Arsenal - what is the next step for Arteta?",
-    "normalized_title": "the evolution of arsenal - what is the next step for arteta",
-    "source": "BBC Sport",
-    "published": "2026-12-17T08:43:19+00:00",
-    "sent_at": "2026-12-17T08:46:23.279918+00:00"
-  },
-  "https://www.football365.com/news/arsenal-tzolis-buying-a-penalty-saka-miss-mailbox": {
-    "title": "Arsenal winger lauded for ‘buying a penalty’ but Saka is massive miss",
-    "normalized_title": "arsenal winger lauded for buying a penalty but saka is massive miss",
-    "source": "Football365",
-    "published": "2026-12-17T08:48:56+00:00",
-    "sent_at": "2026-12-17T08:51:03.040799+00:00"
-  },
   "https://www.transfermarkt.co.uk/premier-league-transfer-latest-man-utd-want-schlotterbeck-liverpool-consider-camara-move/view/news/488436": {
     "title": "Premier League transfer LATEST: Man United want Nico Schlotterbeck, Liverpool consider Lamine Camara move",
     "normalized_title": "premier league transfer latest man united want nico schlotterbeck liverpool consider lamine camara move",
@@ -15351,6 +15330,34 @@
         "link": "https://football-italia.net/todays-papers-ringhio-star-inter-darkest-hour",
         "last_score": 55,
         "last_reason": "The text contains a compilation of various newspaper headlines and routine transfer rumors/speculation without confirmed official agreements."
+      },
+      "url:https://www.caughtoffside.com/2026/12/24/pundit-makes-bold-premier-league-claim-erling-haaland-transfer": {
+        "count": 1,
+        "title": "Pundit makes bold Premier League claim amid Erling Haaland transfer speculation",
+        "link": "https://www.caughtoffside.com/2026/12/24/pundit-makes-bold-premier-league-claim-erling-haaland-transfer",
+        "last_score": 20,
+        "last_reason": "Generic pundit opinion and speculation regarding a hypothetical transfer."
+      },
+      "title:pundit makes bold premier league claim amid erling haaland transfer speculation": {
+        "count": 1,
+        "title": "Pundit makes bold Premier League claim amid Erling Haaland transfer speculation",
+        "link": "https://www.caughtoffside.com/2026/12/24/pundit-makes-bold-premier-league-claim-erling-haaland-transfer",
+        "last_score": 20,
+        "last_reason": "Generic pundit opinion and speculation regarding a hypothetical transfer."
+      },
+      "url:https://www.football365.com/news/man-utd-real-madrid-reach-decision-sell-militao-january": {
+        "count": 1,
+        "title": "Real Madrid reach decision on selling Militao to Man Utd in the January transfer window",
+        "link": "https://www.football365.com/news/man-utd-real-madrid-reach-decision-sell-militao-january",
+        "last_score": 53,
+        "last_reason": "Summary is too vague and lacks specific details about the decision regarding Militao."
+      },
+      "title:real madrid reach decision on selling militao to man utd in the january transfer window": {
+        "count": 1,
+        "title": "Real Madrid reach decision on selling Militao to Man Utd in the January transfer window",
+        "link": "https://www.football365.com/news/man-utd-real-madrid-reach-decision-sell-militao-january",
+        "last_score": 53,
+        "last_reason": "Summary is too vague and lacks specific details about the decision regarding Militao."
       }
     },
     "blacklist": {
