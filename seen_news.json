@@ -1,11 +1,4 @@
 {
-  "https://www.worldsoccer.com/latest-issue/magazine/out-now-world-soccer-january-2027-419690": {
-    "title": "Out now: World Soccer January 2027",
-    "normalized_title": "out now world soccer january 2027",
-    "source": "World Soccer",
-    "published": "2026-12-17T11:28:35+00:00",
-    "sent_at": "2026-12-17T11:35:49.762539+00:00"
-  },
   "https://www.caughtoffside.com/2026/12/17/man-united-discussing-mohamed-simakan-transfer": {
     "title": "Talks held: Man United progressing in bid to sign £45m star for January",
     "normalized_title": "talks held man united progressing in bid to sign £45m star for january",
@@ -15381,18 +15374,18 @@
         "last_reason": "Routine player reaction to media accusations and national team call-ups, lacking significant news value."
       },
       "url:https://football-italia.net/vieri-highlights-inter-2-biggest-problems": {
-        "count": 1,
+        "count": 2,
         "title": "Vieri highlights Inter’s two biggest problems",
         "link": "https://football-italia.net/vieri-highlights-inter-2-biggest-problems",
-        "last_score": 30,
-        "last_reason": "Generic pundit opinion and analysis from Christian Vieri regarding Inter's current form and problems."
+        "last_score": 40,
+        "last_reason": "Generic opinion and tactical analysis from a former player, lacking actionable news value."
       },
       "title:vieri highlights inters two biggest problems": {
-        "count": 1,
+        "count": 2,
         "title": "Vieri highlights Inter’s two biggest problems",
         "link": "https://football-italia.net/vieri-highlights-inter-2-biggest-problems",
-        "last_score": 30,
-        "last_reason": "Generic pundit opinion and analysis from Christian Vieri regarding Inter's current form and problems."
+        "last_score": 40,
+        "last_reason": "Generic opinion and tactical analysis from a former player, lacking actionable news value."
       }
     },
     "blacklist": {
@@ -23711,6 +23704,18 @@
         "link": "https://frenchfootballweekly.com/2026/12/24/french-team-guillaume-restes-responds-to-accusations-of-favoritism-with-fabien-barthez",
         "rejections": 2,
         "reason": "Routine player reaction to media accusations and national team call-ups, lacking significant news value."
+      },
+      "url:https://football-italia.net/vieri-highlights-inter-2-biggest-problems": {
+        "title": "Vieri highlights Inter’s two biggest problems",
+        "link": "https://football-italia.net/vieri-highlights-inter-2-biggest-problems",
+        "rejections": 2,
+        "reason": "Generic opinion and tactical analysis from a former player, lacking actionable news value."
+      },
+      "title:vieri highlights inters two biggest problems": {
+        "title": "Vieri highlights Inter’s two biggest problems",
+        "link": "https://football-italia.net/vieri-highlights-inter-2-biggest-problems",
+        "rejections": 2,
+        "reason": "Generic opinion and tactical analysis from a former player, lacking actionable news value."
       }
     }
   },
@@ -25085,5 +25090,12 @@
     "source": "CaughtOffside",
     "published": "2026-12-24T11:13:05+00:00",
     "sent_at": "2026-12-24T11:16:09.594190+00:00"
+  },
+  "https://bulinews.com/official-club-captain-schuhen-signs-contract-extension-darmstadt-98": {
+    "title": "Official: Club captain Schuhen signs contract extension at SV Darmstadt 98",
+    "normalized_title": "official club captain schuhen signs contract extension at sv darmstadt 98",
+    "source": "Bulinews",
+    "published": "2026-12-24T11:34:00+00:00",
+    "sent_at": "2026-12-24T11:36:02.130204+00:00"
   }
 }
