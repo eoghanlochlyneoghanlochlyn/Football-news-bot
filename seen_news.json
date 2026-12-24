@@ -15381,32 +15381,32 @@
         "last_reason": "The item consists of pundit commentary, general praise, and personal anecdotes about a coach rather than an official club decision or breaking news event."
       },
       "url:https://thehardtackle.com/reactions/chelsea-urged-to-re-sign-ethan-ampadu-to-address-problem-area": {
-        "count": 1,
+        "count": 2,
         "title": "Chelsea urged to re-sign Ethan Ampadu to address problem area",
         "link": "https://thehardtackle.com/reactions/chelsea-urged-to-re-sign-ethan-ampadu-to-address-problem-area",
-        "last_score": 28,
-        "last_reason": "The item is a pundit's opinion and speculative suggestion ('urged to re-sign') rather than a confirmed transfer or concrete club negotiation."
+        "last_score": 38,
+        "last_reason": "The article is based on a pundit's personal opinion and recommendation rather than a genuine transfer development or official negotiation."
       },
       "title:chelsea urged to re-sign ethan ampadu to address problem area": {
-        "count": 1,
+        "count": 2,
         "title": "Chelsea urged to re-sign Ethan Ampadu to address problem area",
         "link": "https://thehardtackle.com/reactions/chelsea-urged-to-re-sign-ethan-ampadu-to-address-problem-area",
-        "last_score": 28,
-        "last_reason": "The item is a pundit's opinion and speculative suggestion ('urged to re-sign') rather than a confirmed transfer or concrete club negotiation."
+        "last_score": 38,
+        "last_reason": "The article is based on a pundit's personal opinion and recommendation rather than a genuine transfer development or official negotiation."
       },
       "url:https://www.fourfourtwo.com/person/coaches-managers/im-not-a-bad-boy-people-can-say-what-they-like-about-me-ive-screwed-up-sometimes-but-ive-never-hurt-anybody-radja-nainggolan-rejects-his-bad-boy-image-and-reflects-on-indonesia-homecoming": {
-        "count": 1,
+        "count": 2,
         "title": "'I'm not a bad boy. People can say what they like about me. I’ve screwed up sometimes, but I’ve never hurt anybody' Radja Nainggolan rejects his 'bad boy' image and reflects on Indonesia homecoming",
         "link": "https://www.fourfourtwo.com/person/coaches-managers/im-not-a-bad-boy-people-can-say-what-they-like-about-me-ive-screwed-up-sometimes-but-ive-never-hurt-anybody-radja-nainggolan-rejects-his-bad-boy-image-and-reflects-on-indonesia-homecoming",
-        "last_score": 25,
-        "last_reason": "The item is a retrospective profile and interview reflecting on a past career phase and personal image, lacking major breaking news value."
+        "last_score": 35,
+        "last_reason": "The article is a retrospective interview reflecting on a past career move and personal image, lacking immediate news value or significant new developments."
       },
       "title:im not a bad boy people can say what they like about me ive screwed up sometimes but ive never hurt anybody radja nainggolan rejects his bad boy image and reflects on indonesia homecoming": {
-        "count": 1,
+        "count": 2,
         "title": "'I'm not a bad boy. People can say what they like about me. I’ve screwed up sometimes, but I’ve never hurt anybody' Radja Nainggolan rejects his 'bad boy' image and reflects on Indonesia homecoming",
         "link": "https://www.fourfourtwo.com/person/coaches-managers/im-not-a-bad-boy-people-can-say-what-they-like-about-me-ive-screwed-up-sometimes-but-ive-never-hurt-anybody-radja-nainggolan-rejects-his-bad-boy-image-and-reflects-on-indonesia-homecoming",
-        "last_score": 25,
-        "last_reason": "The item is a retrospective profile and interview reflecting on a past career phase and personal image, lacking major breaking news value."
+        "last_score": 35,
+        "last_reason": "The article is a retrospective interview reflecting on a past career move and personal image, lacking immediate news value or significant new developments."
       }
     },
     "blacklist": {
@@ -23893,6 +23893,30 @@
         "link": "https://football-italia.net/vieri-not-easy-gattuso-italy-disappoint-10",
         "rejections": 2,
         "reason": "The item consists of pundit commentary, general praise, and personal anecdotes about a coach rather than an official club decision or breaking news event."
+      },
+      "url:https://thehardtackle.com/reactions/chelsea-urged-to-re-sign-ethan-ampadu-to-address-problem-area": {
+        "title": "Chelsea urged to re-sign Ethan Ampadu to address problem area",
+        "link": "https://thehardtackle.com/reactions/chelsea-urged-to-re-sign-ethan-ampadu-to-address-problem-area",
+        "rejections": 2,
+        "reason": "The article is based on a pundit's personal opinion and recommendation rather than a genuine transfer development or official negotiation."
+      },
+      "title:chelsea urged to re-sign ethan ampadu to address problem area": {
+        "title": "Chelsea urged to re-sign Ethan Ampadu to address problem area",
+        "link": "https://thehardtackle.com/reactions/chelsea-urged-to-re-sign-ethan-ampadu-to-address-problem-area",
+        "rejections": 2,
+        "reason": "The article is based on a pundit's personal opinion and recommendation rather than a genuine transfer development or official negotiation."
+      },
+      "url:https://www.fourfourtwo.com/person/coaches-managers/im-not-a-bad-boy-people-can-say-what-they-like-about-me-ive-screwed-up-sometimes-but-ive-never-hurt-anybody-radja-nainggolan-rejects-his-bad-boy-image-and-reflects-on-indonesia-homecoming": {
+        "title": "'I'm not a bad boy. People can say what they like about me. I’ve screwed up sometimes, but I’ve never hurt anybody' Radja Nainggolan rejects his 'bad boy' image and reflects on Indonesia homecoming",
+        "link": "https://www.fourfourtwo.com/person/coaches-managers/im-not-a-bad-boy-people-can-say-what-they-like-about-me-ive-screwed-up-sometimes-but-ive-never-hurt-anybody-radja-nainggolan-rejects-his-bad-boy-image-and-reflects-on-indonesia-homecoming",
+        "rejections": 2,
+        "reason": "The article is a retrospective interview reflecting on a past career move and personal image, lacking immediate news value or significant new developments."
+      },
+      "title:im not a bad boy people can say what they like about me ive screwed up sometimes but ive never hurt anybody radja nainggolan rejects his bad boy image and reflects on indonesia homecoming": {
+        "title": "'I'm not a bad boy. People can say what they like about me. I’ve screwed up sometimes, but I’ve never hurt anybody' Radja Nainggolan rejects his 'bad boy' image and reflects on Indonesia homecoming",
+        "link": "https://www.fourfourtwo.com/person/coaches-managers/im-not-a-bad-boy-people-can-say-what-they-like-about-me-ive-screwed-up-sometimes-but-ive-never-hurt-anybody-radja-nainggolan-rejects-his-bad-boy-image-and-reflects-on-indonesia-homecoming",
+        "rejections": 2,
+        "reason": "The article is a retrospective interview reflecting on a past career move and personal image, lacking immediate news value or significant new developments."
       }
     }
   },
