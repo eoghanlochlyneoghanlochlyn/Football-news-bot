@@ -15115,32 +15115,32 @@
         "last_reason": "Speculative transfer report lacking a confirmed bid or official agreement."
       },
       "url:https://thehardtackle.com/transfer-news/2026/12/24/west-ham-united-in-transfer-tussle-to-sign-benjamin-fredrick": {
-        "count": 1,
+        "count": 2,
         "title": "West Ham United in transfer tussle to sign Benjamin Fredrick",
         "link": "https://thehardtackle.com/transfer-news/2026/12/24/west-ham-united-in-transfer-tussle-to-sign-benjamin-fredrick",
-        "last_score": 50,
-        "last_reason": "Routine transfer speculation regarding winter window interest."
+        "last_score": 45,
+        "last_reason": "This is routine transfer speculation about future interest without any confirmed bid, negotiations, or signed contract."
       },
       "title:west ham united in transfer tussle to sign benjamin fredrick": {
-        "count": 1,
+        "count": 2,
         "title": "West Ham United in transfer tussle to sign Benjamin Fredrick",
         "link": "https://thehardtackle.com/transfer-news/2026/12/24/west-ham-united-in-transfer-tussle-to-sign-benjamin-fredrick",
-        "last_score": 50,
-        "last_reason": "Routine transfer speculation regarding winter window interest."
+        "last_score": 45,
+        "last_reason": "This is routine transfer speculation about future interest without any confirmed bid, negotiations, or signed contract."
       },
       "url:https://frenchfootballweekly.com/2026/12/24/cristiano-ronaldo-the-big-worry-2": {
-        "count": 1,
+        "count": 2,
         "title": "Cristiano Ronaldo, the big worry",
         "link": "https://frenchfootballweekly.com/2026/12/24/cristiano-ronaldo-the-big-worry-2",
-        "last_score": 58,
-        "last_reason": "Vague opinion piece lacking concrete newsworthy developments despite mentioning Cristiano Ronaldo."
+        "last_score": 43,
+        "last_reason": "The summary is vague, lacks concrete news value, and reads more like generic opinion or commentary rather than a significant event."
       },
       "title:cristiano ronaldo the big worry": {
-        "count": 1,
+        "count": 2,
         "title": "Cristiano Ronaldo, the big worry",
         "link": "https://frenchfootballweekly.com/2026/12/24/cristiano-ronaldo-the-big-worry-2",
-        "last_score": 58,
-        "last_reason": "Vague opinion piece lacking concrete newsworthy developments despite mentioning Cristiano Ronaldo."
+        "last_score": 43,
+        "last_reason": "The summary is vague, lacks concrete news value, and reads more like generic opinion or commentary rather than a significant event."
       }
     },
     "blacklist": {
@@ -22655,6 +22655,30 @@
         "link": "https://www.footballfancast.com/arsenal-given-green-light-to-sign-tzolis-upgrade-kevin-schade",
         "rejections": 2,
         "reason": "Speculative transfer report lacking a confirmed bid or official agreement."
+      },
+      "url:https://thehardtackle.com/transfer-news/2026/12/24/west-ham-united-in-transfer-tussle-to-sign-benjamin-fredrick": {
+        "title": "West Ham United in transfer tussle to sign Benjamin Fredrick",
+        "link": "https://thehardtackle.com/transfer-news/2026/12/24/west-ham-united-in-transfer-tussle-to-sign-benjamin-fredrick",
+        "rejections": 2,
+        "reason": "This is routine transfer speculation about future interest without any confirmed bid, negotiations, or signed contract."
+      },
+      "title:west ham united in transfer tussle to sign benjamin fredrick": {
+        "title": "West Ham United in transfer tussle to sign Benjamin Fredrick",
+        "link": "https://thehardtackle.com/transfer-news/2026/12/24/west-ham-united-in-transfer-tussle-to-sign-benjamin-fredrick",
+        "rejections": 2,
+        "reason": "This is routine transfer speculation about future interest without any confirmed bid, negotiations, or signed contract."
+      },
+      "url:https://frenchfootballweekly.com/2026/12/24/cristiano-ronaldo-the-big-worry-2": {
+        "title": "Cristiano Ronaldo, the big worry",
+        "link": "https://frenchfootballweekly.com/2026/12/24/cristiano-ronaldo-the-big-worry-2",
+        "rejections": 2,
+        "reason": "The summary is vague, lacks concrete news value, and reads more like generic opinion or commentary rather than a significant event."
+      },
+      "title:cristiano ronaldo the big worry": {
+        "title": "Cristiano Ronaldo, the big worry",
+        "link": "https://frenchfootballweekly.com/2026/12/24/cristiano-ronaldo-the-big-worry-2",
+        "rejections": 2,
+        "reason": "The summary is vague, lacks concrete news value, and reads more like generic opinion or commentary rather than a significant event."
       }
     }
   },
