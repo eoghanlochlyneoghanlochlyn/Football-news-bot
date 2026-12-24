@@ -1,11 +1,4 @@
 {
-  "https://www.caughtoffside.com/2026/12/17/florian-wirtz-reaction-trey-nyoni-goal-liverpool-bournemouth": {
-    "title": "Watch: Florian Wirtz’s priceless reaction to Trey Nyoni’s outrageous solo goal against Bournemouth",
-    "normalized_title": "watch florian wirtzs priceless reaction to trey nyonis outrageous solo goal against bournemouth",
-    "source": "CaughtOffside",
-    "published": "2026-12-17T13:24:55+00:00",
-    "sent_at": "2026-12-17T13:25:54.418012+00:00"
-  },
   "https://www.caughtoffside.com/2026/12/17/malo-gusto-transfer-man-united": {
     "title": "Journalist claims Man United ready to “advance” on Chelsea transfer raid if £70m price comes down",
     "normalized_title": "journalist claims man united ready to advance on chelsea transfer raid if £70m price comes down",
@@ -15381,18 +15374,32 @@
         "last_reason": "The article is a retrospective interview reflecting on a past career move and personal image, lacking immediate news value or significant new developments."
       },
       "url:https://frenchfootballweekly.com/2026/12/24/nasser-al-khelaifi-professional-tennis-player-what-was-his-level": {
-        "count": 1,
+        "count": 2,
         "title": "Nasser al-Khelaïfi professional tennis player, what was his level?",
         "link": "https://frenchfootballweekly.com/2026/12/24/nasser-al-khelaifi-professional-tennis-player-what-was-his-level",
         "last_score": 30,
-        "last_reason": "Generic informational content about a club president's past tennis career, lacking current football news value."
+        "last_reason": "Trivial retrospective trivia about Nasser al-Khelaïfi's past tennis career, lacking current news significance."
       },
       "title:nasser al-khelaïfi professional tennis player what was his level": {
-        "count": 1,
+        "count": 2,
         "title": "Nasser al-Khelaïfi professional tennis player, what was his level?",
         "link": "https://frenchfootballweekly.com/2026/12/24/nasser-al-khelaifi-professional-tennis-player-what-was-his-level",
         "last_score": 30,
-        "last_reason": "Generic informational content about a club president's past tennis career, lacking current football news value."
+        "last_reason": "Trivial retrospective trivia about Nasser al-Khelaïfi's past tennis career, lacking current news significance."
+      },
+      "url:https://www.football365.com/news/romano-reveals-busy-man-utd-striker-search-update-on-two-stars-my-understanding-is": {
+        "count": 1,
+        "title": "Romano reveals ‘busy’ Man Utd striker search update on two stars: ‘My understanding is’",
+        "link": "https://www.football365.com/news/romano-reveals-busy-man-utd-striker-search-update-on-two-stars-my-understanding-is",
+        "last_score": 58,
+        "last_reason": "Routine transfer speculation and updates on striker searches without a completed deal or decisive negotiation."
+      },
+      "title:romano reveals busy man utd striker search update on two stars my understanding is": {
+        "count": 1,
+        "title": "Romano reveals ‘busy’ Man Utd striker search update on two stars: ‘My understanding is’",
+        "link": "https://www.football365.com/news/romano-reveals-busy-man-utd-striker-search-update-on-two-stars-my-understanding-is",
+        "last_score": 58,
+        "last_reason": "Routine transfer speculation and updates on striker searches without a completed deal or decisive negotiation."
       }
     },
     "blacklist": {
@@ -23903,6 +23910,18 @@
         "link": "https://www.fourfourtwo.com/person/coaches-managers/im-not-a-bad-boy-people-can-say-what-they-like-about-me-ive-screwed-up-sometimes-but-ive-never-hurt-anybody-radja-nainggolan-rejects-his-bad-boy-image-and-reflects-on-indonesia-homecoming",
         "rejections": 2,
         "reason": "The article is a retrospective interview reflecting on a past career move and personal image, lacking immediate news value or significant new developments."
+      },
+      "url:https://frenchfootballweekly.com/2026/12/24/nasser-al-khelaifi-professional-tennis-player-what-was-his-level": {
+        "title": "Nasser al-Khelaïfi professional tennis player, what was his level?",
+        "link": "https://frenchfootballweekly.com/2026/12/24/nasser-al-khelaifi-professional-tennis-player-what-was-his-level",
+        "rejections": 2,
+        "reason": "Trivial retrospective trivia about Nasser al-Khelaïfi's past tennis career, lacking current news significance."
+      },
+      "title:nasser al-khelaïfi professional tennis player what was his level": {
+        "title": "Nasser al-Khelaïfi professional tennis player, what was his level?",
+        "link": "https://frenchfootballweekly.com/2026/12/24/nasser-al-khelaifi-professional-tennis-player-what-was-his-level",
+        "rejections": 2,
+        "reason": "Trivial retrospective trivia about Nasser al-Khelaïfi's past tennis career, lacking current news significance."
       }
     }
   },
