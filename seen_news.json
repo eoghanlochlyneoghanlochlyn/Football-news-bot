@@ -1,11 +1,4 @@
 {
-  "https://www.cbssports.com/soccer/news/uswnt-names-roster-for-january-camp-friendly-vs-panama-trinity-rodman-back-in-fold-after-injury": {
-    "title": "USWNT names roster for January camp, friendly vs. Panama: Trinity Rodman back in fold after injury",
-    "normalized_title": "uswnt names roster for january camp friendly vs panama trinity rodman back in fold after injury",
-    "source": "CBS Sports",
-    "published": "2026-12-17T16:00:17+00:00",
-    "sent_at": "2026-12-17T16:51:19.275275+00:00"
-  },
   "https://bulinews.com/five-things-look-out-for-2-bundesliga-matchday-16": {
     "title": "Five things to look out for on 2. Bundesliga Matchday 16",
     "normalized_title": "five things to look out for on 2 bundesliga matchday 16",
@@ -15521,18 +15514,18 @@
         "last_reason": "Vague and speculative report about a player being offered to a club by agents without concrete negotiations or agreements."
       },
       "url:https://football-italia.net/atalanta-ask-price-juventus-target-bernasconi": {
-        "count": 1,
+        "count": 2,
         "title": "Atalanta set asking price for Juventus target Bernasconi",
         "link": "https://football-italia.net/atalanta-ask-price-juventus-target-bernasconi",
         "last_score": 68,
-        "last_reason": "Routine transfer speculation regarding ongoing interest and price tags without a confirmed bid or agreement."
+        "last_reason": "This is routine transfer speculation and informal talks regarding a potential price tag rather than a completed or decisive negotiation."
       },
       "title:atalanta set asking price for juventus target bernasconi": {
-        "count": 1,
+        "count": 2,
         "title": "Atalanta set asking price for Juventus target Bernasconi",
         "link": "https://football-italia.net/atalanta-ask-price-juventus-target-bernasconi",
         "last_score": 68,
-        "last_reason": "Routine transfer speculation regarding ongoing interest and price tags without a confirmed bid or agreement."
+        "last_reason": "This is routine transfer speculation and informal talks regarding a potential price tag rather than a completed or decisive negotiation."
       },
       "url:https://www.football365.com/news/liverpool-brighton-star-yankuba-minteh": {
         "count": 2,
@@ -24441,6 +24434,18 @@
         "link": "https://www.football365.com/news/liverpool-brighton-star-yankuba-minteh",
         "rejections": 2,
         "reason": "Vague routine transfer tracking and speculation without a confirmed bid or agreement."
+      },
+      "url:https://football-italia.net/atalanta-ask-price-juventus-target-bernasconi": {
+        "title": "Atalanta set asking price for Juventus target Bernasconi",
+        "link": "https://football-italia.net/atalanta-ask-price-juventus-target-bernasconi",
+        "rejections": 2,
+        "reason": "This is routine transfer speculation and informal talks regarding a potential price tag rather than a completed or decisive negotiation."
+      },
+      "title:atalanta set asking price for juventus target bernasconi": {
+        "title": "Atalanta set asking price for Juventus target Bernasconi",
+        "link": "https://football-italia.net/atalanta-ask-price-juventus-target-bernasconi",
+        "rejections": 2,
+        "reason": "This is routine transfer speculation and informal talks regarding a potential price tag rather than a completed or decisive negotiation."
       }
     }
   },
