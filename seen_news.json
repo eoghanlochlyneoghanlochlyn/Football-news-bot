@@ -1,11 +1,4 @@
 {
-  "https://www.football365.com/news/man-utd-transfer-45m-al-nassr-star-reaches-decision-on-signing-as-vivell-holds-talks": {
-    "title": "Man Utd transfer: £45m Al-Nassr star reaches decision on signing as Vivell holds talks",
-    "normalized_title": "man utd transfer £45m al-nassr star reaches decision on signing as vivell holds talks",
-    "source": "Football365",
-    "published": "2026-12-17T12:36:41+00:00",
-    "sent_at": "2026-12-17T12:40:55.985843+00:00"
-  },
   "https://bulinews.com/younes-ebnoutalib-leave-eintracht-frankfurt-january-after-all": {
     "title": "Younes Ebnoutalib to leave Eintracht Frankfurt in January after all?",
     "normalized_title": "younes ebnoutalib to leave eintracht frankfurt in january after all",
@@ -15372,6 +15365,20 @@
         "link": "https://www.football365.com/news/liverpool-romano-message-rio-ngumoha-bayern-munich-sign",
         "last_score": 48,
         "last_reason": "Relies on vague transfer speculation and recycled remarks regarding Rio Ngumoha's future without a confirmed development."
+      },
+      "url:https://football-italia.net/report-inter-donnarumma-man-city-exit-2027": {
+        "count": 1,
+        "title": "Report Inter plot Donnarumma move as Man City exit expected in 2027",
+        "link": "https://football-italia.net/report-inter-donnarumma-man-city-exit-2027",
+        "last_score": 58,
+        "last_reason": "Routine long-term transfer speculation about a potential move in the summer of 2027 without official or decisive negotiations."
+      },
+      "title:report inter plot donnarumma move as man city exit expected in 2027": {
+        "count": 1,
+        "title": "Report Inter plot Donnarumma move as Man City exit expected in 2027",
+        "link": "https://football-italia.net/report-inter-donnarumma-man-city-exit-2027",
+        "last_score": 58,
+        "last_reason": "Routine long-term transfer speculation about a potential move in the summer of 2027 without official or decisive negotiations."
       }
     },
     "blacklist": {
