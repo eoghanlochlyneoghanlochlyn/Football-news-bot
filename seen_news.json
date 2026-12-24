@@ -1,25 +1,4 @@
 {
-  "https://www.fourfourtwo.com/person/kate-scott-can-save-match-of-the-day-shes-second-to-none-malik-scott-backs-champions-league-host-to-transform-flagship-bbc-show": {
-    "title": "“Kate Scott can save Match of the Day, she’s second to none” Malik Scott backs Champions League host to transform flagship BBC show",
-    "normalized_title": "kate scott can save match of the day shes second to none malik scott backs champions league host to transform flagship bbc show",
-    "source": "FourFourTwo",
-    "published": "2026-12-17T16:52:42+00:00",
-    "sent_at": "2026-12-17T17:01:25.399240+00:00"
-  },
-  "https://football-italia.net/inter-ince-arrested-assaulting-police-officer": {
-    "title": "Former Inter star Ince arrested for assaulting police officer and resisting arrest",
-    "normalized_title": "former inter star ince arrested for assaulting police officer and resisting arrest",
-    "source": "Football Italia",
-    "published": "2026-12-17T16:55:50+00:00",
-    "sent_at": "2026-12-17T17:05:49.676922+00:00"
-  },
-  "https://www.fourfourtwo.com/competition/fourfourtwo-awards-2026-emerging-club-of-the-year-london-city-lionesses": {
-    "title": "FourFourTwo Awards 2026: Emerging Club of the Year – London City Lionesses",
-    "normalized_title": "fourfourtwo awards 2026 emerging club of the year – london city lionesses",
-    "source": "FourFourTwo",
-    "published": "2026-12-17T16:56:38+00:00",
-    "sent_at": "2026-12-17T17:06:01.266486+00:00"
-  },
   "https://football-italia.net/mctominay-viery-3-match-ban-coppa-italia-brawl": {
     "title": "McTominay and Viery handed 3-match bans for Coppa Italia brawl",
     "normalized_title": "mctominay and viery handed 3-match bans for coppa italia brawl",
@@ -15540,6 +15519,34 @@
         "link": "https://football-italia.net/tottenham-linked-varela-2-serie-a-lead-race",
         "last_score": 50,
         "last_reason": "Routine transfer speculation and links regarding Gustavo Varela without a finalized agreement."
+      },
+      "url:https://www.fourfourtwo.com/person/coaches-managers/of-course-theres-a-rivalry-and-we-werent-friends-but-winning-doesnt-make-you-better-than-everyone-else-marcelo-offers-refreshing-view-of-real-madrid-barcelona-animosity-and-famous-bernabeu-guard-of-honour": {
+        "count": 1,
+        "title": "“Of course there’s a rivalry, and we weren’t friends but winning doesn’t make you better than everyone else” Marcelo offers refreshing view of Real Madrid-Barcelona animosity and famous Bernabeu guard of honour",
+        "link": "https://www.fourfourtwo.com/person/coaches-managers/of-course-theres-a-rivalry-and-we-werent-friends-but-winning-doesnt-make-you-better-than-everyone-else-marcelo-offers-refreshing-view-of-real-madrid-barcelona-animosity-and-famous-bernabeu-guard-of-honour",
+        "last_score": 38,
+        "last_reason": "Generic player interview and nostalgic reflections, lacking hard news value."
+      },
+      "title:of course theres a rivalry and we werent friends but winning doesnt make you better than everyone else marcelo offers refreshing view of real madrid-barcelona animosity and famous bernabeu guard of honour": {
+        "count": 1,
+        "title": "“Of course there’s a rivalry, and we weren’t friends but winning doesn’t make you better than everyone else” Marcelo offers refreshing view of Real Madrid-Barcelona animosity and famous Bernabeu guard of honour",
+        "link": "https://www.fourfourtwo.com/person/coaches-managers/of-course-theres-a-rivalry-and-we-werent-friends-but-winning-doesnt-make-you-better-than-everyone-else-marcelo-offers-refreshing-view-of-real-madrid-barcelona-animosity-and-famous-bernabeu-guard-of-honour",
+        "last_score": 38,
+        "last_reason": "Generic player interview and nostalgic reflections, lacking hard news value."
+      },
+      "url:https://www.footballfancast.com/fabrizio-romano-mateta-very-keen-to-join-man-united-after-talks": {
+        "count": 1,
+        "title": "Fabrizio Romano: 29-year-old very keen to join Man United after talks",
+        "link": "https://www.footballfancast.com/fabrizio-romano-mateta-very-keen-to-join-man-united-after-talks",
+        "last_score": 43,
+        "last_reason": "Vague transfer speculation and recycled rumors about an unnamed attacking target keen to join Manchester United."
+      },
+      "title:fabrizio romano 29-year-old very keen to join man united after talks": {
+        "count": 1,
+        "title": "Fabrizio Romano: 29-year-old very keen to join Man United after talks",
+        "link": "https://www.footballfancast.com/fabrizio-romano-mateta-very-keen-to-join-man-united-after-talks",
+        "last_score": 43,
+        "last_reason": "Vague transfer speculation and recycled rumors about an unnamed attacking target keen to join Manchester United."
       }
     },
     "blacklist": {
@@ -25932,5 +25939,19 @@
     "source": "Bulinews",
     "published": "2026-12-24T16:09:00+00:00",
     "sent_at": "2026-12-24T16:11:12.781740+00:00"
+  },
+  "https://thehardtackle.com/transfer-news/2026/12/24/crystal-palace-set-to-open-talks-to-sign-baris-alper-yilmaz": {
+    "title": "Crystal Palace set to open talks to sign Baris Alper Yilmaz",
+    "normalized_title": "crystal palace set to open talks to sign baris alper yilmaz",
+    "source": "The Hard Tackle",
+    "published": "2026-12-24T16:30:13+00:00",
+    "sent_at": "2026-12-24T17:06:40.000434+00:00"
+  },
+  "https://football-italia.net/tottenham-linked-varela-2-serie-a-lead-race": {
+    "title": "Tottenham linked with Varela, but two Serie A clubs lead race",
+    "normalized_title": "tottenham linked with varela but two serie a clubs lead race",
+    "source": "Football Italia",
+    "published": "2026-12-24T17:00:00+00:00",
+    "sent_at": "2026-12-24T17:07:10.356218+00:00"
   }
 }
