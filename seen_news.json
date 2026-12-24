@@ -1,11 +1,4 @@
 {
-  "https://www.transfermarkt.co.uk/premier-league-transfer-latest-man-utd-want-schlotterbeck-liverpool-consider-camara-move/view/news/488436": {
-    "title": "Premier League transfer LATEST: Man United want Nico Schlotterbeck, Liverpool consider Lamine Camara move",
-    "normalized_title": "premier league transfer latest man united want nico schlotterbeck liverpool consider lamine camara move",
-    "source": "Transfermarkt",
-    "published": "2026-12-17T08:54:12+00:00",
-    "sent_at": "2026-12-17T08:56:06.100186+00:00"
-  },
   "https://football-italia.net/todays-papers-napoli-out-mctominay-fury": {
     "title": "Today’s Papers: Napoli out of the cup, McTominay fury",
     "normalized_title": "todays papers napoli out of the cup mctominay fury",
@@ -15358,6 +15351,34 @@
         "link": "https://www.football365.com/news/man-utd-real-madrid-reach-decision-sell-militao-january",
         "last_score": 48,
         "last_reason": "Summary is too vague and lacks specific details on Real Madrid's decision regarding Eder Militao."
+      },
+      "url:https://www.caughtoffside.com/2026/12/24/fabrizio-romano-reveals-man-united-prolific-striker": {
+        "count": 1,
+        "title": "Fabrizio Romano reveals Man United have discussed move for prolific striker",
+        "link": "https://www.caughtoffside.com/2026/12/24/fabrizio-romano-reveals-man-united-prolific-striker",
+        "last_score": 68,
+        "last_reason": "Internal discussions about a potential transfer without active negotiations or bids."
+      },
+      "title:fabrizio romano reveals man united have discussed move for prolific striker": {
+        "count": 1,
+        "title": "Fabrizio Romano reveals Man United have discussed move for prolific striker",
+        "link": "https://www.caughtoffside.com/2026/12/24/fabrizio-romano-reveals-man-united-prolific-striker",
+        "last_score": 68,
+        "last_reason": "Internal discussions about a potential transfer without active negotiations or bids."
+      },
+      "url:https://football-italia.net/napoli-transfer-strategy-change-de-laurentiis": {
+        "count": 1,
+        "title": "How Napoli transfer strategy might change after De Laurentiis’ outburst",
+        "link": "https://football-italia.net/napoli-transfer-strategy-change-de-laurentiis",
+        "last_score": 50,
+        "last_reason": "Presidential comments confirming the current coach will not be sacked, lacking a definitive club governance or strategic decision change."
+      },
+      "title:how napoli transfer strategy might change after de laurentiis outburst": {
+        "count": 1,
+        "title": "How Napoli transfer strategy might change after De Laurentiis’ outburst",
+        "link": "https://football-italia.net/napoli-transfer-strategy-change-de-laurentiis",
+        "last_score": 50,
+        "last_reason": "Presidential comments confirming the current coach will not be sacked, lacking a definitive club governance or strategic decision change."
       }
     },
     "blacklist": {
