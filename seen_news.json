@@ -1,18 +1,4 @@
 {
-  "https://frenchfootballweekly.com/2026/12/17/psg-is-historic": {
-    "title": "PSG is historic",
-    "normalized_title": "psg is historic",
-    "source": "French Football Weekly",
-    "published": "2026-12-17T14:20:20+00:00",
-    "sent_at": "2026-12-17T14:22:02.984631+00:00"
-  },
-  "https://bulinews.com/bayern-star-trio-doubt-for-werder-bremen-clash": {
-    "title": "Bayern star trio in doubt for Werder Bremen clash",
-    "normalized_title": "bayern star trio in doubt for werder bremen clash",
-    "source": "Bulinews",
-    "published": "2026-12-17T14:23:00+00:00",
-    "sent_at": "2026-12-17T14:25:57.617709+00:00"
-  },
   "https://www.caughtoffside.com/2026/12/17/chelsea-como-jacobo-ramon-transfer": {
     "title": "Club-to-club talks held as Chelsea work on signing €50m-rated Arsenal & Man Utd target",
     "normalized_title": "club-to-club talks held as chelsea work on signing €50m-rated arsenal & man utd target",
@@ -15444,46 +15430,60 @@
         "last_reason": "Speculative report regarding Chelsea's potential pursuit of a defender."
       },
       "url:https://as.com/futbol/fotorrelato/cuales-fueron-los-fichajes-de-invierno-mas-destacados-del-real-madrid-f202612-f": {
-        "count": 1,
+        "count": 2,
         "title": "¿Cuáles fueron los fichajes de invierno más destacados del Real Madrid?",
         "link": "https://as.com/futbol/fotorrelato/cuales-fueron-los-fichajes-de-invierno-mas-destacados-del-real-madrid-f202612-f",
         "last_score": 38,
-        "last_reason": "Evergreen retrospective article about past winter signings rather than breaking news."
+        "last_reason": "Evergreen retrospective article about past winter signings rather than current news."
       },
       "title:¿cuáles fueron los fichajes de invierno más destacados del real madrid": {
-        "count": 1,
+        "count": 2,
         "title": "¿Cuáles fueron los fichajes de invierno más destacados del Real Madrid?",
         "link": "https://as.com/futbol/fotorrelato/cuales-fueron-los-fichajes-de-invierno-mas-destacados-del-real-madrid-f202612-f",
         "last_score": 38,
-        "last_reason": "Evergreen retrospective article about past winter signings rather than breaking news."
+        "last_reason": "Evergreen retrospective article about past winter signings rather than current news."
       },
       "url:https://as.com/futbol/videos/el-regalo-navideno-que-recibio-cada-jugador-del-madrid-lo-de-mbappe-es-tremendo-f202612-v": {
-        "count": 1,
+        "count": 2,
         "title": "El regalo navideño que recibió cada jugador del Madrid: lo de Mbappé es tremendo",
         "link": "https://as.com/futbol/videos/el-regalo-navideno-que-recibio-cada-jugador-del-madrid-lo-de-mbappe-es-tremendo-f202612-v",
         "last_score": 20,
-        "last_reason": "Trivial promotional social media video content regarding Christmas gifts."
+        "last_reason": "Trivial promotional social media video content about Real Madrid players receiving Christmas gifts."
       },
       "title:el regalo navideño que recibió cada jugador del madrid lo de mbappé es tremendo": {
-        "count": 1,
+        "count": 2,
         "title": "El regalo navideño que recibió cada jugador del Madrid: lo de Mbappé es tremendo",
         "link": "https://as.com/futbol/videos/el-regalo-navideno-que-recibio-cada-jugador-del-madrid-lo-de-mbappe-es-tremendo-f202612-v",
         "last_score": 20,
-        "last_reason": "Trivial promotional social media video content regarding Christmas gifts."
+        "last_reason": "Trivial promotional social media video content about Real Madrid players receiving Christmas gifts."
       },
       "url:https://frenchfootballweekly.com/2026/12/24/rb-leipzig-nkunku-impossible-to-remember": {
-        "count": 1,
+        "count": 2,
         "title": "RB Leipzig: Nkunku impossible to remember?",
         "link": "https://frenchfootballweekly.com/2026/12/24/rb-leipzig-nkunku-impossible-to-remember",
         "last_score": 40,
-        "last_reason": "General player performance commentary following a weekend match rather than a major news development."
+        "last_reason": "Routine player performance highlight and statistics recap following a match weekend."
       },
       "title:rb leipzig nkunku impossible to remember": {
-        "count": 1,
+        "count": 2,
         "title": "RB Leipzig: Nkunku impossible to remember?",
         "link": "https://frenchfootballweekly.com/2026/12/24/rb-leipzig-nkunku-impossible-to-remember",
         "last_score": 40,
-        "last_reason": "General player performance commentary following a weekend match rather than a major news development."
+        "last_reason": "Routine player performance highlight and statistics recap following a match weekend."
+      },
+      "url:https://www.caughtoffside.com/2026/12/24/alejandro-balde-liverpool-preferred-destination-barcelona-transfer": {
+        "count": 1,
+        "title": "Liverpool handed major transfer boost as €40m star decides he wants Anfield move",
+        "link": "https://www.caughtoffside.com/2026/12/24/alejandro-balde-liverpool-preferred-destination-barcelona-transfer",
+        "last_score": 68,
+        "last_reason": "Unsubstantiated transfer preference reports and speculation regarding Alejandro Balde moving to Liverpool."
+      },
+      "title:liverpool handed major transfer boost as €40m star decides he wants anfield move": {
+        "count": 1,
+        "title": "Liverpool handed major transfer boost as €40m star decides he wants Anfield move",
+        "link": "https://www.caughtoffside.com/2026/12/24/alejandro-balde-liverpool-preferred-destination-barcelona-transfer",
+        "last_score": 68,
+        "last_reason": "Unsubstantiated transfer preference reports and speculation regarding Alejandro Balde moving to Liverpool."
       }
     },
     "blacklist": {
@@ -24090,6 +24090,42 @@
         "link": "https://www.football365.com/news/chelsea-pushing-former-liverpool-defender-jarell-quansah-concerns-wesley-fofana",
         "rejections": 2,
         "reason": "Speculative report regarding Chelsea's potential pursuit of a defender."
+      },
+      "url:https://as.com/futbol/fotorrelato/cuales-fueron-los-fichajes-de-invierno-mas-destacados-del-real-madrid-f202612-f": {
+        "title": "¿Cuáles fueron los fichajes de invierno más destacados del Real Madrid?",
+        "link": "https://as.com/futbol/fotorrelato/cuales-fueron-los-fichajes-de-invierno-mas-destacados-del-real-madrid-f202612-f",
+        "rejections": 2,
+        "reason": "Evergreen retrospective article about past winter signings rather than current news."
+      },
+      "title:¿cuáles fueron los fichajes de invierno más destacados del real madrid": {
+        "title": "¿Cuáles fueron los fichajes de invierno más destacados del Real Madrid?",
+        "link": "https://as.com/futbol/fotorrelato/cuales-fueron-los-fichajes-de-invierno-mas-destacados-del-real-madrid-f202612-f",
+        "rejections": 2,
+        "reason": "Evergreen retrospective article about past winter signings rather than current news."
+      },
+      "url:https://as.com/futbol/videos/el-regalo-navideno-que-recibio-cada-jugador-del-madrid-lo-de-mbappe-es-tremendo-f202612-v": {
+        "title": "El regalo navideño que recibió cada jugador del Madrid: lo de Mbappé es tremendo",
+        "link": "https://as.com/futbol/videos/el-regalo-navideno-que-recibio-cada-jugador-del-madrid-lo-de-mbappe-es-tremendo-f202612-v",
+        "rejections": 2,
+        "reason": "Trivial promotional social media video content about Real Madrid players receiving Christmas gifts."
+      },
+      "title:el regalo navideño que recibió cada jugador del madrid lo de mbappé es tremendo": {
+        "title": "El regalo navideño que recibió cada jugador del Madrid: lo de Mbappé es tremendo",
+        "link": "https://as.com/futbol/videos/el-regalo-navideno-que-recibio-cada-jugador-del-madrid-lo-de-mbappe-es-tremendo-f202612-v",
+        "rejections": 2,
+        "reason": "Trivial promotional social media video content about Real Madrid players receiving Christmas gifts."
+      },
+      "url:https://frenchfootballweekly.com/2026/12/24/rb-leipzig-nkunku-impossible-to-remember": {
+        "title": "RB Leipzig: Nkunku impossible to remember?",
+        "link": "https://frenchfootballweekly.com/2026/12/24/rb-leipzig-nkunku-impossible-to-remember",
+        "rejections": 2,
+        "reason": "Routine player performance highlight and statistics recap following a match weekend."
+      },
+      "title:rb leipzig nkunku impossible to remember": {
+        "title": "RB Leipzig: Nkunku impossible to remember?",
+        "link": "https://frenchfootballweekly.com/2026/12/24/rb-leipzig-nkunku-impossible-to-remember",
+        "rejections": 2,
+        "reason": "Routine player performance highlight and statistics recap following a match weekend."
       }
     }
   },
