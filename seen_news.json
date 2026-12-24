@@ -15367,32 +15367,46 @@
         "last_reason": "Generic opinion and tactical analysis piece discussing training methods and comebacks."
       },
       "url:https://www.football365.com/news/man-utd-chances-signing-mateta-january-revealed-crystal-palace-continue-resist": {
-        "count": 1,
+        "count": 2,
         "title": "Man Utd chances of securing Mateta signing in January revealed as Crystal Palace resist",
         "link": "https://www.football365.com/news/man-utd-chances-signing-mateta-january-revealed-crystal-palace-continue-resist",
-        "last_score": 53,
-        "last_reason": "Speculative transfer report regarding interest without a confirmed bid or agreement."
+        "last_score": 58,
+        "last_reason": "Routine transfer speculation regarding Mateta pushing for an exit with Crystal Palace resisting."
       },
       "title:man utd chances of securing mateta signing in january revealed as crystal palace resist": {
-        "count": 1,
+        "count": 2,
         "title": "Man Utd chances of securing Mateta signing in January revealed as Crystal Palace resist",
         "link": "https://www.football365.com/news/man-utd-chances-signing-mateta-january-revealed-crystal-palace-continue-resist",
-        "last_score": 53,
-        "last_reason": "Speculative transfer report regarding interest without a confirmed bid or agreement."
+        "last_score": 58,
+        "last_reason": "Routine transfer speculation regarding Mateta pushing for an exit with Crystal Palace resisting."
       },
       "url:https://www.football365.com/news/beckham-ferguson-agreement-world-seventh-best-goalkeeper-mediawatch": {
-        "count": 1,
+        "count": 2,
         "title": "Beckham and Ferguson in Man Utd agreement as 40-year-old journeyman named world’s seventh-best keeper",
         "link": "https://www.football365.com/news/beckham-ferguson-agreement-world-seventh-best-goalkeeper-mediawatch",
-        "last_score": 23,
-        "last_reason": "Clickbait headline combining unrelated topics with low news value."
+        "last_score": 28,
+        "last_reason": "Generic opinion piece and listicle without meaningful breaking news."
       },
       "title:beckham and ferguson in man utd agreement as 40-year-old journeyman named worlds seventh-best keeper": {
-        "count": 1,
+        "count": 2,
         "title": "Beckham and Ferguson in Man Utd agreement as 40-year-old journeyman named world’s seventh-best keeper",
         "link": "https://www.football365.com/news/beckham-ferguson-agreement-world-seventh-best-goalkeeper-mediawatch",
-        "last_score": 23,
-        "last_reason": "Clickbait headline combining unrelated topics with low news value."
+        "last_score": 28,
+        "last_reason": "Generic opinion piece and listicle without meaningful breaking news."
+      },
+      "url:https://bulinews.com/hannover-chief-ends-selke-transfer-speculation-not-option-for": {
+        "count": 1,
+        "title": "Hannover chief ends Selke transfer speculation – “He's not an option for us\"",
+        "link": "https://bulinews.com/hannover-chief-ends-selke-transfer-speculation-not-option-for",
+        "last_score": 45,
+        "last_reason": "Routine denial of transfer speculation regarding Davie Selke."
+      },
+      "title:hannover chief ends selke transfer speculation – hes not an option for us": {
+        "count": 1,
+        "title": "Hannover chief ends Selke transfer speculation – “He's not an option for us\"",
+        "link": "https://bulinews.com/hannover-chief-ends-selke-transfer-speculation-not-option-for",
+        "last_score": 45,
+        "last_reason": "Routine denial of transfer speculation regarding Davie Selke."
       }
     },
     "blacklist": {
@@ -23771,6 +23785,30 @@
         "link": "https://as.com/futbol/las-remontadas-y-arrasar-con-10-no-solo-es-por-juanito-y-suerte-f202612-n",
         "rejections": 2,
         "reason": "Generic opinion and tactical analysis piece discussing training methods and comebacks."
+      },
+      "url:https://www.football365.com/news/man-utd-chances-signing-mateta-january-revealed-crystal-palace-continue-resist": {
+        "title": "Man Utd chances of securing Mateta signing in January revealed as Crystal Palace resist",
+        "link": "https://www.football365.com/news/man-utd-chances-signing-mateta-january-revealed-crystal-palace-continue-resist",
+        "rejections": 2,
+        "reason": "Routine transfer speculation regarding Mateta pushing for an exit with Crystal Palace resisting."
+      },
+      "title:man utd chances of securing mateta signing in january revealed as crystal palace resist": {
+        "title": "Man Utd chances of securing Mateta signing in January revealed as Crystal Palace resist",
+        "link": "https://www.football365.com/news/man-utd-chances-signing-mateta-january-revealed-crystal-palace-continue-resist",
+        "rejections": 2,
+        "reason": "Routine transfer speculation regarding Mateta pushing for an exit with Crystal Palace resisting."
+      },
+      "url:https://www.football365.com/news/beckham-ferguson-agreement-world-seventh-best-goalkeeper-mediawatch": {
+        "title": "Beckham and Ferguson in Man Utd agreement as 40-year-old journeyman named world’s seventh-best keeper",
+        "link": "https://www.football365.com/news/beckham-ferguson-agreement-world-seventh-best-goalkeeper-mediawatch",
+        "rejections": 2,
+        "reason": "Generic opinion piece and listicle without meaningful breaking news."
+      },
+      "title:beckham and ferguson in man utd agreement as 40-year-old journeyman named worlds seventh-best keeper": {
+        "title": "Beckham and Ferguson in Man Utd agreement as 40-year-old journeyman named world’s seventh-best keeper",
+        "link": "https://www.football365.com/news/beckham-ferguson-agreement-world-seventh-best-goalkeeper-mediawatch",
+        "rejections": 2,
+        "reason": "Generic opinion piece and listicle without meaningful breaking news."
       }
     }
   },
