@@ -1,25 +1,4 @@
 {
-  "https://football-italia.net/football-italia-show-italy-team-week-no-pio": {
-    "title": "Football Italia Show: Italy Team of The Week – No Pio no party?",
-    "normalized_title": "football italia show italy team of the week – no pio no party",
-    "source": "Football Italia",
-    "published": "2026-12-17T17:15:55+00:00",
-    "sent_at": "2026-12-17T17:20:55.689488+00:00"
-  },
-  "https://www.footballfancast.com/richarlison-tottenham-exit-decision-u-turn-training-ground-talks-vasco": {
-    "title": "Player makes Tottenham exit decision with major U-turn made after training ground talks",
-    "normalized_title": "player makes tottenham exit decision with major u-turn made after training ground talks",
-    "source": "FootballFanCast",
-    "published": "2026-12-17T17:20:12+00:00",
-    "sent_at": "2026-12-17T17:21:26.992175+00:00"
-  },
-  "https://frenchfootballweekly.com/2026/12/17/those-close-to-vinicius-junior-ask-him-to-leave-real-madrid-as-quickly-as-possible": {
-    "title": "Those close to Vinícius Júnior ask him to leave Real Madrid as quickly as possible!",
-    "normalized_title": "those close to vinícius júnior ask him to leave real madrid as quickly as possible",
-    "source": "French Football Weekly",
-    "published": "2026-12-17T17:20:21+00:00",
-    "sent_at": "2026-12-17T17:21:36.264806+00:00"
-  },
   "https://www.football365.com/news/arsenal-reach-agreement-antonio-nusa-january-transfer-completed-one-condition": {
     "title": "Arsenal ‘reach agreement’ for Antonio Nusa with January transfer to be completed on one condition",
     "normalized_title": "arsenal reach agreement for antonio nusa with january transfer to be completed on one condition",
@@ -15486,18 +15465,18 @@
         "last_reason": "Vague routine transfer tracking and speculation without a confirmed bid or agreement."
       },
       "url:https://football-italia.net/tottenham-linked-varela-2-serie-a-lead-race": {
-        "count": 1,
+        "count": 2,
         "title": "Tottenham linked with Varela, but two Serie A clubs lead race",
         "link": "https://football-italia.net/tottenham-linked-varela-2-serie-a-lead-race",
-        "last_score": 50,
-        "last_reason": "Routine transfer speculation and links regarding Gustavo Varela without a finalized agreement."
+        "last_score": 70,
+        "last_reason": "Routine transfer speculation and race tracking regarding Gustavo Varela without a final confirmed agreement."
       },
       "title:tottenham linked with varela but two serie a clubs lead race": {
-        "count": 1,
+        "count": 2,
         "title": "Tottenham linked with Varela, but two Serie A clubs lead race",
         "link": "https://football-italia.net/tottenham-linked-varela-2-serie-a-lead-race",
-        "last_score": 50,
-        "last_reason": "Routine transfer speculation and links regarding Gustavo Varela without a finalized agreement."
+        "last_score": 70,
+        "last_reason": "Routine transfer speculation and race tracking regarding Gustavo Varela without a final confirmed agreement."
       },
       "url:https://www.fourfourtwo.com/person/coaches-managers/of-course-theres-a-rivalry-and-we-werent-friends-but-winning-doesnt-make-you-better-than-everyone-else-marcelo-offers-refreshing-view-of-real-madrid-barcelona-animosity-and-famous-bernabeu-guard-of-honour": {
         "count": 2,
@@ -15542,60 +15521,60 @@
         "last_reason": "Routine opening of talks and negotiations without a completed deal."
       },
       "url:https://www.footballfancast.com/sky-sports-tottenham-transfers-january-eli-junior-kroupi": {
-        "count": 1,
+        "count": 2,
         "title": "Sky Sports: Tottenham could make January move for £120m Premier League star",
         "link": "https://www.footballfancast.com/sky-sports-tottenham-transfers-january-eli-junior-kroupi",
         "last_score": 50,
-        "last_reason": "Vague speculative report about potential future moves without concrete bids or negotiations."
+        "last_reason": "Vague transfer speculation about a potential future move using speculative language ('could make')."
       },
       "title:sky sports tottenham could make january move for £120m premier league star": {
-        "count": 1,
+        "count": 2,
         "title": "Sky Sports: Tottenham could make January move for £120m Premier League star",
         "link": "https://www.footballfancast.com/sky-sports-tottenham-transfers-january-eli-junior-kroupi",
         "last_score": 50,
-        "last_reason": "Vague speculative report about potential future moves without concrete bids or negotiations."
+        "last_reason": "Vague transfer speculation about a potential future move using speculative language ('could make')."
       },
       "url:https://www.footballfancast.com/leeds-held-talks-to-sign-gallagher-explode-alongside-calvert-lewin": {
-        "count": 1,
+        "count": 2,
         "title": "Leeds have held talks to sign star who'd explode alongside Calvert-Lewin",
         "link": "https://www.footballfancast.com/leeds-held-talks-to-sign-gallagher-explode-alongside-calvert-lewin",
         "last_score": 45,
-        "last_reason": "Speculative transfer link and clickbait headline lacking specific named targets or formal offers."
+        "last_reason": "Vague exploratory talks report without concrete bids or official status."
       },
       "title:leeds have held talks to sign star whod explode alongside calvert-lewin": {
-        "count": 1,
+        "count": 2,
         "title": "Leeds have held talks to sign star who'd explode alongside Calvert-Lewin",
         "link": "https://www.footballfancast.com/leeds-held-talks-to-sign-gallagher-explode-alongside-calvert-lewin",
         "last_score": 45,
-        "last_reason": "Speculative transfer link and clickbait headline lacking specific named targets or formal offers."
+        "last_reason": "Vague exploratory talks report without concrete bids or official status."
       },
       "url:https://www.footballfancast.com/west-ham-get-green-light-to-sign-nwaneri-bowen-successor": {
-        "count": 1,
+        "count": 2,
         "title": "West Ham get green light to sign £50m-rated Bowen successor on loan",
         "link": "https://www.footballfancast.com/west-ham-get-green-light-to-sign-nwaneri-bowen-successor",
         "last_score": 45,
-        "last_reason": "Vague transfer speculation regarding a loan move without confirmed official negotiations or bids."
+        "last_reason": "Speculative loan report with vague backing ('green light')."
       },
       "title:west ham get green light to sign £50m-rated bowen successor on loan": {
-        "count": 1,
+        "count": 2,
         "title": "West Ham get green light to sign £50m-rated Bowen successor on loan",
         "link": "https://www.footballfancast.com/west-ham-get-green-light-to-sign-nwaneri-bowen-successor",
         "last_score": 45,
-        "last_reason": "Vague transfer speculation regarding a loan move without confirmed official negotiations or bids."
+        "last_reason": "Speculative loan report with vague backing ('green light')."
       },
       "url:https://www.football365.com/news/arsenal-rocked-more-likely-transfer-eli-junior-kroupi": {
-        "count": 1,
+        "count": 2,
         "title": "Arsenal rocked as insider reveals ‘more likely’ route for £100m attacker",
         "link": "https://www.football365.com/news/arsenal-rocked-more-likely-transfer-eli-junior-kroupi",
         "last_score": 48,
-        "last_reason": "Speculative insider opinion on a target's preferred destination rather than concrete transfer news."
+        "last_reason": "Speculative insider report regarding a target's likely destination."
       },
       "title:arsenal rocked as insider reveals more likely route for £100m attacker": {
-        "count": 1,
+        "count": 2,
         "title": "Arsenal rocked as insider reveals ‘more likely’ route for £100m attacker",
         "link": "https://www.football365.com/news/arsenal-rocked-more-likely-transfer-eli-junior-kroupi",
         "last_score": 48,
-        "last_reason": "Speculative insider opinion on a target's preferred destination rather than concrete transfer news."
+        "last_reason": "Speculative insider report regarding a target's likely destination."
       }
     },
     "blacklist": {
@@ -24526,6 +24505,66 @@
         "link": "https://www.footballfancast.com/fabrizio-romano-mateta-very-keen-to-join-man-united-after-talks",
         "rejections": 2,
         "reason": "Vague transfer interest and speculation without naming the specific player or finalized agreement."
+      },
+      "url:https://football-italia.net/tottenham-linked-varela-2-serie-a-lead-race": {
+        "title": "Tottenham linked with Varela, but two Serie A clubs lead race",
+        "link": "https://football-italia.net/tottenham-linked-varela-2-serie-a-lead-race",
+        "rejections": 2,
+        "reason": "Routine transfer speculation and race tracking regarding Gustavo Varela without a final confirmed agreement."
+      },
+      "title:tottenham linked with varela but two serie a clubs lead race": {
+        "title": "Tottenham linked with Varela, but two Serie A clubs lead race",
+        "link": "https://football-italia.net/tottenham-linked-varela-2-serie-a-lead-race",
+        "rejections": 2,
+        "reason": "Routine transfer speculation and race tracking regarding Gustavo Varela without a final confirmed agreement."
+      },
+      "url:https://www.footballfancast.com/sky-sports-tottenham-transfers-january-eli-junior-kroupi": {
+        "title": "Sky Sports: Tottenham could make January move for £120m Premier League star",
+        "link": "https://www.footballfancast.com/sky-sports-tottenham-transfers-january-eli-junior-kroupi",
+        "rejections": 2,
+        "reason": "Vague transfer speculation about a potential future move using speculative language ('could make')."
+      },
+      "title:sky sports tottenham could make january move for £120m premier league star": {
+        "title": "Sky Sports: Tottenham could make January move for £120m Premier League star",
+        "link": "https://www.footballfancast.com/sky-sports-tottenham-transfers-january-eli-junior-kroupi",
+        "rejections": 2,
+        "reason": "Vague transfer speculation about a potential future move using speculative language ('could make')."
+      },
+      "url:https://www.footballfancast.com/leeds-held-talks-to-sign-gallagher-explode-alongside-calvert-lewin": {
+        "title": "Leeds have held talks to sign star who'd explode alongside Calvert-Lewin",
+        "link": "https://www.footballfancast.com/leeds-held-talks-to-sign-gallagher-explode-alongside-calvert-lewin",
+        "rejections": 2,
+        "reason": "Vague exploratory talks report without concrete bids or official status."
+      },
+      "title:leeds have held talks to sign star whod explode alongside calvert-lewin": {
+        "title": "Leeds have held talks to sign star who'd explode alongside Calvert-Lewin",
+        "link": "https://www.footballfancast.com/leeds-held-talks-to-sign-gallagher-explode-alongside-calvert-lewin",
+        "rejections": 2,
+        "reason": "Vague exploratory talks report without concrete bids or official status."
+      },
+      "url:https://www.footballfancast.com/west-ham-get-green-light-to-sign-nwaneri-bowen-successor": {
+        "title": "West Ham get green light to sign £50m-rated Bowen successor on loan",
+        "link": "https://www.footballfancast.com/west-ham-get-green-light-to-sign-nwaneri-bowen-successor",
+        "rejections": 2,
+        "reason": "Speculative loan report with vague backing ('green light')."
+      },
+      "title:west ham get green light to sign £50m-rated bowen successor on loan": {
+        "title": "West Ham get green light to sign £50m-rated Bowen successor on loan",
+        "link": "https://www.footballfancast.com/west-ham-get-green-light-to-sign-nwaneri-bowen-successor",
+        "rejections": 2,
+        "reason": "Speculative loan report with vague backing ('green light')."
+      },
+      "url:https://www.football365.com/news/arsenal-rocked-more-likely-transfer-eli-junior-kroupi": {
+        "title": "Arsenal rocked as insider reveals ‘more likely’ route for £100m attacker",
+        "link": "https://www.football365.com/news/arsenal-rocked-more-likely-transfer-eli-junior-kroupi",
+        "rejections": 2,
+        "reason": "Speculative insider report regarding a target's likely destination."
+      },
+      "title:arsenal rocked as insider reveals more likely route for £100m attacker": {
+        "title": "Arsenal rocked as insider reveals ‘more likely’ route for £100m attacker",
+        "link": "https://www.football365.com/news/arsenal-rocked-more-likely-transfer-eli-junior-kroupi",
+        "rejections": 2,
+        "reason": "Speculative insider report regarding a target's likely destination."
       }
     }
   },
@@ -26026,5 +26065,12 @@
     "source": "Football Italia",
     "published": "2026-12-24T17:00:00+00:00",
     "sent_at": "2026-12-24T17:07:10.356218+00:00"
+  },
+  "https://frenchfootballweekly.com/2026/12/24/arsenal-announce-timber-extension": {
+    "title": "Arsenal announce Timber extension",
+    "normalized_title": "arsenal announce timber extension",
+    "source": "French Football Weekly",
+    "published": "2026-12-24T17:20:21+00:00",
+    "sent_at": "2026-12-24T17:22:03.019158+00:00"
   }
 }
