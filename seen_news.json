@@ -1,11 +1,4 @@
 {
-  "https://frenchfootballweekly.com/2026/12/17/ligue-1-psg-wins-without-forcing-against-the-pfc": {
-    "title": "Ligue 1: PSG wins without forcing against the PFC",
-    "normalized_title": "ligue 1 psg wins without forcing against the pfc",
-    "source": "French Football Weekly",
-    "published": "2026-12-17T13:20:23+00:00",
-    "sent_at": "2026-12-17T13:21:01.173795+00:00"
-  },
   "https://www.caughtoffside.com/2026/12/17/florian-wirtz-reaction-trey-nyoni-goal-liverpool-bournemouth": {
     "title": "Watch: Florian Wirtz’s priceless reaction to Trey Nyoni’s outrageous solo goal against Bournemouth",
     "normalized_title": "watch florian wirtzs priceless reaction to trey nyonis outrageous solo goal against bournemouth",
@@ -15386,6 +15379,20 @@
         "link": "https://www.fourfourtwo.com/person/coaches-managers/im-not-a-bad-boy-people-can-say-what-they-like-about-me-ive-screwed-up-sometimes-but-ive-never-hurt-anybody-radja-nainggolan-rejects-his-bad-boy-image-and-reflects-on-indonesia-homecoming",
         "last_score": 35,
         "last_reason": "The article is a retrospective interview reflecting on a past career move and personal image, lacking immediate news value or significant new developments."
+      },
+      "url:https://frenchfootballweekly.com/2026/12/24/nasser-al-khelaifi-professional-tennis-player-what-was-his-level": {
+        "count": 1,
+        "title": "Nasser al-Khelaïfi professional tennis player, what was his level?",
+        "link": "https://frenchfootballweekly.com/2026/12/24/nasser-al-khelaifi-professional-tennis-player-what-was-his-level",
+        "last_score": 30,
+        "last_reason": "Generic informational content about a club president's past tennis career, lacking current football news value."
+      },
+      "title:nasser al-khelaïfi professional tennis player what was his level": {
+        "count": 1,
+        "title": "Nasser al-Khelaïfi professional tennis player, what was his level?",
+        "link": "https://frenchfootballweekly.com/2026/12/24/nasser-al-khelaifi-professional-tennis-player-what-was-his-level",
+        "last_score": 30,
+        "last_reason": "Generic informational content about a club president's past tennis career, lacking current football news value."
       }
     },
     "blacklist": {
@@ -25305,5 +25312,12 @@
     "source": "BBC Sport",
     "published": "2026-12-24T13:10:57+00:00",
     "sent_at": "2026-12-24T13:16:15.047767+00:00"
+  },
+  "https://www.bbc.co.uk/sport/football/articles/c674480gm220o": {
+    "title": "Barry to remain with England as Ipswich move off",
+    "normalized_title": "barry to remain with england as ipswich move off",
+    "source": "BBC Sport",
+    "published": "2026-12-24T12:59:24+00:00",
+    "sent_at": "2026-12-24T13:21:08.094272+00:00"
   }
 }
