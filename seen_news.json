@@ -14926,32 +14926,32 @@
         "last_reason": "This is an anecdotal and historical trivia piece rather than a genuine, important football news story."
       },
       "url:https://as.com/futbol/femenino/subidon-del-madrid-de-quesada-f202612-n": {
-        "count": 1,
+        "count": 2,
         "title": "Subidón del Madrid de Quesada",
         "link": "https://as.com/futbol/femenino/subidon-del-madrid-de-quesada-f202612-n",
-        "last_score": 45,
-        "last_reason": "Generic tactical and statistical analysis of a team's performance, lacking a major discrete news event."
+        "last_score": 50,
+        "last_reason": "Generates tactical and statistical analysis of a team's performance, which falls under generic opinion/analysis."
       },
       "title:subidón del madrid de quesada": {
-        "count": 1,
+        "count": 2,
         "title": "Subidón del Madrid de Quesada",
         "link": "https://as.com/futbol/femenino/subidon-del-madrid-de-quesada-f202612-n",
-        "last_score": 45,
-        "last_reason": "Generic tactical and statistical analysis of a team's performance, lacking a major discrete news event."
+        "last_score": 50,
+        "last_reason": "Generates tactical and statistical analysis of a team's performance, which falls under generic opinion/analysis."
       },
       "url:https://frenchfootballweekly.com/2026/12/23/borussia-dortmund-is-doing-everything-to-cool-psg-this-winter": {
-        "count": 1,
+        "count": 2,
         "title": "Borussia Dortmund is doing everything to cool PSG this winter!",
         "link": "https://frenchfootballweekly.com/2026/12/23/borussia-dortmund-is-doing-everything-to-cool-psg-this-winter",
-        "last_score": 58,
-        "last_reason": "Vague transfer speculation about a potential winter move without confirmed bids or concrete agreements."
+        "last_score": 53,
+        "last_reason": "Vague transfer speculation about potential winter window moves without confirmed bids or concrete agreements."
       },
       "title:borussia dortmund is doing everything to cool psg this winter": {
-        "count": 1,
+        "count": 2,
         "title": "Borussia Dortmund is doing everything to cool PSG this winter!",
         "link": "https://frenchfootballweekly.com/2026/12/23/borussia-dortmund-is-doing-everything-to-cool-psg-this-winter",
-        "last_score": 58,
-        "last_reason": "Vague transfer speculation about a potential winter move without confirmed bids or concrete agreements."
+        "last_score": 53,
+        "last_reason": "Vague transfer speculation about potential winter window moves without confirmed bids or concrete agreements."
       }
     },
     "blacklist": {
@@ -22298,6 +22298,30 @@
         "link": "https://frenchfootballweekly.com/2026/12/23/clint-eastwood-when-the-actor-was-bad-luck-for-ol",
         "rejections": 2,
         "reason": "This is an anecdotal and historical trivia piece rather than a genuine, important football news story."
+      },
+      "url:https://as.com/futbol/femenino/subidon-del-madrid-de-quesada-f202612-n": {
+        "title": "Subidón del Madrid de Quesada",
+        "link": "https://as.com/futbol/femenino/subidon-del-madrid-de-quesada-f202612-n",
+        "rejections": 2,
+        "reason": "Generates tactical and statistical analysis of a team's performance, which falls under generic opinion/analysis."
+      },
+      "title:subidón del madrid de quesada": {
+        "title": "Subidón del Madrid de Quesada",
+        "link": "https://as.com/futbol/femenino/subidon-del-madrid-de-quesada-f202612-n",
+        "rejections": 2,
+        "reason": "Generates tactical and statistical analysis of a team's performance, which falls under generic opinion/analysis."
+      },
+      "url:https://frenchfootballweekly.com/2026/12/23/borussia-dortmund-is-doing-everything-to-cool-psg-this-winter": {
+        "title": "Borussia Dortmund is doing everything to cool PSG this winter!",
+        "link": "https://frenchfootballweekly.com/2026/12/23/borussia-dortmund-is-doing-everything-to-cool-psg-this-winter",
+        "rejections": 2,
+        "reason": "Vague transfer speculation about potential winter window moves without confirmed bids or concrete agreements."
+      },
+      "title:borussia dortmund is doing everything to cool psg this winter": {
+        "title": "Borussia Dortmund is doing everything to cool PSG this winter!",
+        "link": "https://frenchfootballweekly.com/2026/12/23/borussia-dortmund-is-doing-everything-to-cool-psg-this-winter",
+        "rejections": 2,
+        "reason": "Vague transfer speculation about potential winter window moves without confirmed bids or concrete agreements."
       }
     }
   },
