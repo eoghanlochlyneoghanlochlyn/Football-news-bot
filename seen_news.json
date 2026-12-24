@@ -1,11 +1,4 @@
 {
-  "https://www.caughtoffside.com/2026/12/17/arsenal-star-is-not-the-main-man-suggests-talksport-pundit": {
-    "title": "Arsenal star is “not the main man” at the club, suggests talkSPORT pundit",
-    "normalized_title": "arsenal star is not the main man at the club suggests talksport pundit",
-    "source": "CaughtOffside",
-    "published": "2026-12-17T07:04:59+00:00",
-    "sent_at": "2026-12-17T07:06:16.686839+00:00"
-  },
   "https://www.footballfancast.com/why-dele-alli-has-been-blown-away-by-one-spurs-player": {
     "title": "Why Dele Alli has been blown away by the new Heung-min Son at Spurs",
     "normalized_title": "why dele alli has been blown away by the new heung-min son at spurs",
@@ -15157,18 +15150,60 @@
         "last_reason": "Unsubstantiated transfer rumour about a manager wanting to sign a specific player."
       },
       "url:https://www.fourfourtwo.com/competition/five-things-you-didnt-know-about-the-famous-boxing-day-1963-results": {
-        "count": 1,
+        "count": 2,
         "title": "Five things you didn’t know about the Boxing Day 1963 scores",
         "link": "https://www.fourfourtwo.com/competition/five-things-you-didnt-know-about-the-famous-boxing-day-1963-results",
         "last_score": 20,
-        "last_reason": "Historical trivia piece about past match results, not current important news."
+        "last_reason": "The article is an evergreen feature/trivia piece about historical Boxing Day results from 1963 and does not constitute breaking news."
       },
       "title:five things you didnt know about the boxing day 1963 scores": {
-        "count": 1,
+        "count": 2,
         "title": "Five things you didn’t know about the Boxing Day 1963 scores",
         "link": "https://www.fourfourtwo.com/competition/five-things-you-didnt-know-about-the-famous-boxing-day-1963-results",
         "last_score": 20,
-        "last_reason": "Historical trivia piece about past match results, not current important news."
+        "last_reason": "The article is an evergreen feature/trivia piece about historical Boxing Day results from 1963 and does not constitute breaking news."
+      },
+      "url:https://www.football365.com/news/haaland-fraud-chelsea-title-tilt-carrick-doomed-revisiting-kneejerk-reactions": {
+        "count": 1,
+        "title": "Haaland fraudulence, Chelsea title tilts and Carrick doomed: revisiting August’s kneejerk reactions",
+        "link": "https://www.football365.com/news/haaland-fraud-chelsea-title-tilt-carrick-doomed-revisiting-kneejerk-reactions",
+        "last_score": 23,
+        "last_reason": "The article is a retrospective opinion and review piece on pre-season knee-jerk reactions, lacking current hard news."
+      },
+      "title:haaland fraudulence chelsea title tilts and carrick doomed revisiting augusts kneejerk reactions": {
+        "count": 1,
+        "title": "Haaland fraudulence, Chelsea title tilts and Carrick doomed: revisiting August’s kneejerk reactions",
+        "link": "https://www.football365.com/news/haaland-fraud-chelsea-title-tilt-carrick-doomed-revisiting-kneejerk-reactions",
+        "last_score": 23,
+        "last_reason": "The article is a retrospective opinion and review piece on pre-season knee-jerk reactions, lacking current hard news."
+      },
+      "url:https://www.footballfancast.com/liverpool-receive-green-light-to-sign-new-alexander-arnold-alejandro-balde": {
+        "count": 1,
+        "title": "Liverpool receive green light to sign their new Trent Alexander-Arnold",
+        "link": "https://www.footballfancast.com/liverpool-receive-green-light-to-sign-new-alexander-arnold-alejandro-balde",
+        "last_score": 38,
+        "last_reason": "The headline is speculative clickbait about general encouragement to sign a player, with no concrete bids, negotiations, or official developments."
+      },
+      "title:liverpool receive green light to sign their new trent alexander-arnold": {
+        "count": 1,
+        "title": "Liverpool receive green light to sign their new Trent Alexander-Arnold",
+        "link": "https://www.footballfancast.com/liverpool-receive-green-light-to-sign-new-alexander-arnold-alejandro-balde",
+        "last_score": 38,
+        "last_reason": "The headline is speculative clickbait about general encouragement to sign a player, with no concrete bids, negotiations, or official developments."
+      },
+      "url:https://www.footballfancast.com/chelsea-enter-talks-to-sign-alonsos-own-enzo-fernandez": {
+        "count": 1,
+        "title": "£84m release clause: Chelsea enter talks to sign Alonso's own Enzo Fernandez",
+        "link": "https://www.footballfancast.com/chelsea-enter-talks-to-sign-alonsos-own-enzo-fernandez",
+        "last_score": 48,
+        "last_reason": "The article discusses early talks and release clauses for a potential transfer, but lacks concrete confirmation of a bid or decisive negotiation."
+      },
+      "title:£84m release clause chelsea enter talks to sign alonsos own enzo fernandez": {
+        "count": 1,
+        "title": "£84m release clause: Chelsea enter talks to sign Alonso's own Enzo Fernandez",
+        "link": "https://www.footballfancast.com/chelsea-enter-talks-to-sign-alonsos-own-enzo-fernandez",
+        "last_score": 48,
+        "last_reason": "The article discusses early talks and release clauses for a potential transfer, but lacks concrete confirmation of a bid or decisive negotiation."
       }
     },
     "blacklist": {
@@ -22803,6 +22838,18 @@
         "link": "https://thehardtackle.com/transfer-news/2026/12/24/mauricio-pochettino-wants-manchester-united-to-sign-ivan-toney",
         "rejections": 2,
         "reason": "Unsubstantiated transfer rumour about a manager wanting to sign a specific player."
+      },
+      "url:https://www.fourfourtwo.com/competition/five-things-you-didnt-know-about-the-famous-boxing-day-1963-results": {
+        "title": "Five things you didn’t know about the Boxing Day 1963 scores",
+        "link": "https://www.fourfourtwo.com/competition/five-things-you-didnt-know-about-the-famous-boxing-day-1963-results",
+        "rejections": 2,
+        "reason": "The article is an evergreen feature/trivia piece about historical Boxing Day results from 1963 and does not constitute breaking news."
+      },
+      "title:five things you didnt know about the boxing day 1963 scores": {
+        "title": "Five things you didn’t know about the Boxing Day 1963 scores",
+        "link": "https://www.fourfourtwo.com/competition/five-things-you-didnt-know-about-the-famous-boxing-day-1963-results",
+        "rejections": 2,
+        "reason": "The article is an evergreen feature/trivia piece about historical Boxing Day results from 1963 and does not constitute breaking news."
       }
     }
   },
