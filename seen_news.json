@@ -15003,18 +15003,32 @@
         "last_reason": "Generic promotional comment and club president's general sentiment without any concrete news value."
       },
       "url:https://thehardtackle.com/transfer-news/2026/12/24/manchester-united-line-up-surprise-january-move-for-darwin-nunez": {
-        "count": 1,
+        "count": 2,
         "title": "Manchester United line up surprise January move for Darwin Nunez",
         "link": "https://thehardtackle.com/transfer-news/2026/12/24/manchester-united-line-up-surprise-january-move-for-darwin-nunez",
-        "last_score": 43,
-        "last_reason": "This is routine transfer speculation and recycled rumours from a minor source, which fails to meet the publication threshold."
+        "last_score": 48,
+        "last_reason": "This represents vague transfer speculation and a rumored upcoming window move, lacking any concrete confirmation or advanced negotiations."
       },
       "title:manchester united line up surprise january move for darwin nunez": {
-        "count": 1,
+        "count": 2,
         "title": "Manchester United line up surprise January move for Darwin Nunez",
         "link": "https://thehardtackle.com/transfer-news/2026/12/24/manchester-united-line-up-surprise-january-move-for-darwin-nunez",
-        "last_score": 43,
-        "last_reason": "This is routine transfer speculation and recycled rumours from a minor source, which fails to meet the publication threshold."
+        "last_score": 48,
+        "last_reason": "This represents vague transfer speculation and a rumored upcoming window move, lacking any concrete confirmation or advanced negotiations."
+      },
+      "url:https://thehardtackle.com/transfer-news/2026/12/24/manchester-city-front-runners-to-sign-holmes-junior-amid-barcelona-links": {
+        "count": 1,
+        "title": "Manchester City front-runners to sign Holmes Junior amid Barcelona links",
+        "link": "https://thehardtackle.com/transfer-news/2026/12/24/manchester-city-front-runners-to-sign-holmes-junior-amid-barcelona-links",
+        "last_score": 53,
+        "last_reason": "This is routine transfer speculation about a race for a player's signature without any official bids, agreements, or completed contract news."
+      },
+      "title:manchester city front-runners to sign holmes junior amid barcelona links": {
+        "count": 1,
+        "title": "Manchester City front-runners to sign Holmes Junior amid Barcelona links",
+        "link": "https://thehardtackle.com/transfer-news/2026/12/24/manchester-city-front-runners-to-sign-holmes-junior-amid-barcelona-links",
+        "last_score": 53,
+        "last_reason": "This is routine transfer speculation about a race for a player's signature without any official bids, agreements, or completed contract news."
       }
     },
     "blacklist": {
@@ -22433,6 +22447,18 @@
         "link": "https://frenchfootballweekly.com/2026/12/24/psg-nasser-al-khelaifi-is-still-hungry-for-trophies",
         "rejections": 2,
         "reason": "Generic promotional comment and club president's general sentiment without any concrete news value."
+      },
+      "url:https://thehardtackle.com/transfer-news/2026/12/24/manchester-united-line-up-surprise-january-move-for-darwin-nunez": {
+        "title": "Manchester United line up surprise January move for Darwin Nunez",
+        "link": "https://thehardtackle.com/transfer-news/2026/12/24/manchester-united-line-up-surprise-january-move-for-darwin-nunez",
+        "rejections": 2,
+        "reason": "This represents vague transfer speculation and a rumored upcoming window move, lacking any concrete confirmation or advanced negotiations."
+      },
+      "title:manchester united line up surprise january move for darwin nunez": {
+        "title": "Manchester United line up surprise January move for Darwin Nunez",
+        "link": "https://thehardtackle.com/transfer-news/2026/12/24/manchester-united-line-up-surprise-january-move-for-darwin-nunez",
+        "rejections": 2,
+        "reason": "This represents vague transfer speculation and a rumored upcoming window move, lacking any concrete confirmation or advanced negotiations."
       }
     }
   },
