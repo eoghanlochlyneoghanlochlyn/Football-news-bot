@@ -15556,32 +15556,46 @@
         "last_reason": "Holiday greeting message from the publication with no actual news value."
       },
       "url:https://as.com/opinion/el-reto-de-la-excelencia-f202612-n": {
-        "count": 1,
+        "count": 2,
         "title": "El reto de la excelencia",
         "link": "https://as.com/opinion/el-reto-de-la-excelencia-f202612-n",
-        "last_score": 40,
-        "last_reason": "Generic editorial opinion piece about Barcelona's season objectives and need to win the Champions League."
+        "last_score": 35,
+        "last_reason": "Generic opinion piece and analysis about Barcelona's season goals without a specific major news event."
       },
       "title:el reto de la excelencia": {
-        "count": 1,
+        "count": 2,
         "title": "El reto de la excelencia",
         "link": "https://as.com/opinion/el-reto-de-la-excelencia-f202612-n",
-        "last_score": 40,
-        "last_reason": "Generic editorial opinion piece about Barcelona's season objectives and need to win the Champions League."
+        "last_score": 35,
+        "last_reason": "Generic opinion piece and analysis about Barcelona's season goals without a specific major news event."
       },
       "url:https://as.com/futbol/primera/zabiri-y-aubameyang-los-arquitectos-del-gol-f202612-n": {
-        "count": 1,
+        "count": 2,
         "title": "Zabiri y Aubameyang, los arquitectos del gol",
         "link": "https://as.com/futbol/primera/zabiri-y-aubameyang-los-arquitectos-del-gol-f202612-n",
-        "last_score": 35,
-        "last_reason": "General statistical review and opinion on summer transfer performance in LaLiga, lacking concrete new transfer news."
+        "last_score": 40,
+        "last_reason": "General statistical review and balance of past summer transfer window performance rather than a specific major transfer development."
       },
       "title:zabiri y aubameyang los arquitectos del gol": {
-        "count": 1,
+        "count": 2,
         "title": "Zabiri y Aubameyang, los arquitectos del gol",
         "link": "https://as.com/futbol/primera/zabiri-y-aubameyang-los-arquitectos-del-gol-f202612-n",
-        "last_score": 35,
-        "last_reason": "General statistical review and opinion on summer transfer performance in LaLiga, lacking concrete new transfer news."
+        "last_score": 40,
+        "last_reason": "General statistical review and balance of past summer transfer window performance rather than a specific major transfer development."
+      },
+      "url:https://www.football365.com/news/man-utd-even-loan-ollie-watkins-evade-them-11-targets": {
+        "count": 1,
+        "title": "Man Utd told ‘even on loan’ 16-goal striker might evade them as 11 targets named",
+        "link": "https://www.football365.com/news/man-utd-even-loan-ollie-watkins-evade-them-11-targets",
+        "last_score": 53,
+        "last_reason": "Speculative report about multiple targets and a loan possibility without concrete confirmed negotiations or bids."
+      },
+      "title:man utd told even on loan 16-goal striker might evade them as 11 targets named": {
+        "count": 1,
+        "title": "Man Utd told ‘even on loan’ 16-goal striker might evade them as 11 targets named",
+        "link": "https://www.football365.com/news/man-utd-even-loan-ollie-watkins-evade-them-11-targets",
+        "last_score": 53,
+        "last_reason": "Speculative report about multiple targets and a loan possibility without concrete confirmed negotiations or bids."
       }
     },
     "blacklist": {
@@ -24620,6 +24634,30 @@
         "link": "https://football-italia.net/merry-christmas-from-football-italia-2026",
         "rejections": 2,
         "reason": "Holiday greeting message from the publication with no actual news value."
+      },
+      "url:https://as.com/opinion/el-reto-de-la-excelencia-f202612-n": {
+        "title": "El reto de la excelencia",
+        "link": "https://as.com/opinion/el-reto-de-la-excelencia-f202612-n",
+        "rejections": 2,
+        "reason": "Generic opinion piece and analysis about Barcelona's season goals without a specific major news event."
+      },
+      "title:el reto de la excelencia": {
+        "title": "El reto de la excelencia",
+        "link": "https://as.com/opinion/el-reto-de-la-excelencia-f202612-n",
+        "rejections": 2,
+        "reason": "Generic opinion piece and analysis about Barcelona's season goals without a specific major news event."
+      },
+      "url:https://as.com/futbol/primera/zabiri-y-aubameyang-los-arquitectos-del-gol-f202612-n": {
+        "title": "Zabiri y Aubameyang, los arquitectos del gol",
+        "link": "https://as.com/futbol/primera/zabiri-y-aubameyang-los-arquitectos-del-gol-f202612-n",
+        "rejections": 2,
+        "reason": "General statistical review and balance of past summer transfer window performance rather than a specific major transfer development."
+      },
+      "title:zabiri y aubameyang los arquitectos del gol": {
+        "title": "Zabiri y Aubameyang, los arquitectos del gol",
+        "link": "https://as.com/futbol/primera/zabiri-y-aubameyang-los-arquitectos-del-gol-f202612-n",
+        "rejections": 2,
+        "reason": "General statistical review and balance of past summer transfer window performance rather than a specific major transfer development."
       }
     }
   },
@@ -26127,5 +26165,12 @@
     "source": "French Football Weekly",
     "published": "2026-12-24T17:20:21+00:00",
     "sent_at": "2026-12-24T17:22:03.019158+00:00"
+  },
+  "https://www.footballfancast.com/fabrizio-romano-everton-january-bid-luis-suarez-sporting-cp": {
+    "title": "Fabrizio Romano: Everton make January bid for club captain with response given",
+    "normalized_title": "fabrizio romano everton make january bid for club captain with response given",
+    "source": "FootballFanCast",
+    "published": "2026-12-24T18:20:12+00:00",
+    "sent_at": "2026-12-24T18:21:12.292516+00:00"
   }
 }
