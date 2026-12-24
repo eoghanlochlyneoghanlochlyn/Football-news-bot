@@ -15479,18 +15479,32 @@
         "last_reason": "Match predictions and previews are explicitly excluded from publication."
       },
       "url:https://www.footballfancast.com/insider-leading-arsenal-chiefs-have-spoke-about-signing-vinicius-jr": {
-        "count": 1,
+        "count": 2,
         "title": "Insider says leading Arsenal chiefs have spoke about signing Brazil superstar",
         "link": "https://www.footballfancast.com/insider-leading-arsenal-chiefs-have-spoke-about-signing-vinicius-jr",
-        "last_score": 38,
-        "last_reason": "Vague transfer speculation and recycled rumors about Arsenal discussing an unnamed Brazil superstar without solid evidence or official bids."
+        "last_score": 48,
+        "last_reason": "Vague speculation about unnamed Arsenal chiefs discussing an unspecified Brazil superstar without concrete bids or negotiations."
       },
       "title:insider says leading arsenal chiefs have spoke about signing brazil superstar": {
-        "count": 1,
+        "count": 2,
         "title": "Insider says leading Arsenal chiefs have spoke about signing Brazil superstar",
         "link": "https://www.footballfancast.com/insider-leading-arsenal-chiefs-have-spoke-about-signing-vinicius-jr",
-        "last_score": 38,
-        "last_reason": "Vague transfer speculation and recycled rumors about Arsenal discussing an unnamed Brazil superstar without solid evidence or official bids."
+        "last_score": 48,
+        "last_reason": "Vague speculation about unnamed Arsenal chiefs discussing an unspecified Brazil superstar without concrete bids or negotiations."
+      },
+      "url:https://www.football365.com/news/david-beckham-wealthy-friends-man-utd-takeover": {
+        "count": 1,
+        "title": "David Beckham and ‘wealthy friends’ tipped for Man Utd takeover as expert explains ‘feasible’ move",
+        "link": "https://www.football365.com/news/david-beckham-wealthy-friends-man-utd-takeover",
+        "last_score": 43,
+        "last_reason": "Speculative expert commentary on a hypothetical takeover scenario rather than a concrete development."
+      },
+      "title:david beckham and wealthy friends tipped for man utd takeover as expert explains feasible move": {
+        "count": 1,
+        "title": "David Beckham and ‘wealthy friends’ tipped for Man Utd takeover as expert explains ‘feasible’ move",
+        "link": "https://www.football365.com/news/david-beckham-wealthy-friends-man-utd-takeover",
+        "last_score": 43,
+        "last_reason": "Speculative expert commentary on a hypothetical takeover scenario rather than a concrete development."
       }
     },
     "blacklist": {
@@ -24265,6 +24279,18 @@
         "link": "https://thehardtackle.com/transfer-news/2026/12/24/manchester-united-rule-out-raul-asencio-move",
         "rejections": 2,
         "reason": "Routine transfer speculation regarding Manchester United abandoning a potential move for a Real Madrid defender, lacking concrete bid or agreement details."
+      },
+      "url:https://www.footballfancast.com/insider-leading-arsenal-chiefs-have-spoke-about-signing-vinicius-jr": {
+        "title": "Insider says leading Arsenal chiefs have spoke about signing Brazil superstar",
+        "link": "https://www.footballfancast.com/insider-leading-arsenal-chiefs-have-spoke-about-signing-vinicius-jr",
+        "rejections": 2,
+        "reason": "Vague speculation about unnamed Arsenal chiefs discussing an unspecified Brazil superstar without concrete bids or negotiations."
+      },
+      "title:insider says leading arsenal chiefs have spoke about signing brazil superstar": {
+        "title": "Insider says leading Arsenal chiefs have spoke about signing Brazil superstar",
+        "link": "https://www.footballfancast.com/insider-leading-arsenal-chiefs-have-spoke-about-signing-vinicius-jr",
+        "rejections": 2,
+        "reason": "Vague speculation about unnamed Arsenal chiefs discussing an unspecified Brazil superstar without concrete bids or negotiations."
       }
     }
   },
@@ -25744,5 +25770,12 @@
     "source": "Football Italia",
     "published": "2026-12-24T16:00:00+00:00",
     "sent_at": "2026-12-24T16:01:45.423291+00:00"
+  },
+  "https://bulinews.com/bayern-produce-loan-offer-santos-daiber-espanyol": {
+    "title": "Bayern produce loan offer of Santos Daiber to Espanyol",
+    "normalized_title": "bayern produce loan offer of santos daiber to espanyol",
+    "source": "Bulinews",
+    "published": "2026-12-24T16:09:00+00:00",
+    "sent_at": "2026-12-24T16:11:12.781740+00:00"
   }
 }
