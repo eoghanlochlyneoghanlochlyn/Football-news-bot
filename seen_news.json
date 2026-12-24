@@ -1,11 +1,4 @@
 {
-  "https://football-italia.net/chivu-inter-obliged-to-compete-bastoni-is-back": {
-    "title": "Chivu: ‘Inter obliged to compete, Bastoni is back, Bisseck made a serious mistake’",
-    "normalized_title": "chivu inter obliged to compete bastoni is back bisseck made a serious mistake",
-    "source": "Football Italia",
-    "published": "2026-12-17T14:22:00+00:00",
-    "sent_at": "2026-12-17T14:36:00.805011+00:00"
-  },
   "https://www.football365.com/news/tottenham-decision-samu-aghehowa-porto-stance": {
     "title": "Tottenham reach decision on signing Samu Aghehowa as Porto transfer stance is revealed",
     "normalized_title": "tottenham reach decision on signing samu aghehowa as porto transfer stance is revealed",
@@ -15470,6 +15463,20 @@
         "link": "https://www.caughtoffside.com/2026/12/24/alejandro-balde-liverpool-preferred-destination-barcelona-transfer",
         "last_score": 68,
         "last_reason": "Unsubstantiated transfer preference reports and speculation regarding Alejandro Balde moving to Liverpool."
+      },
+      "url:https://bulinews.com/arsenal-reignite-vini-junior-interest-after-leipzig-shut-door-nusa-january-exit": {
+        "count": 1,
+        "title": "Arsenal reignite Viní Júnior interest after RB Leipzig shut door on Nusa’s January exit",
+        "link": "https://bulinews.com/arsenal-reignite-vini-junior-interest-after-leipzig-shut-door-nusa-january-exit",
+        "last_score": 48,
+        "last_reason": "Routine transfer speculation regarding Arsenal's interest in Vinícius Júnior without any official bids or confirmed negotiations."
+      },
+      "title:arsenal reignite viní júnior interest after rb leipzig shut door on nusas january exit": {
+        "count": 1,
+        "title": "Arsenal reignite Viní Júnior interest after RB Leipzig shut door on Nusa’s January exit",
+        "link": "https://bulinews.com/arsenal-reignite-vini-junior-interest-after-leipzig-shut-door-nusa-january-exit",
+        "last_score": 48,
+        "last_reason": "Routine transfer speculation regarding Arsenal's interest in Vinícius Júnior without any official bids or confirmed negotiations."
       }
     },
     "blacklist": {
