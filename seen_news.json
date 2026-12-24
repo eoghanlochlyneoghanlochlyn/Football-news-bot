@@ -15206,32 +15206,60 @@
         "last_reason": "This is a routine match preview, expected line-ups, and where-to-watch guide."
       },
       "url:https://www.fourfourtwo.com/quiz/quiz-can-you-name-every-team-in-japans-j1-league": {
-        "count": 1,
+        "count": 2,
         "title": "Quiz! Can you name every team in Japan's J1 League?",
         "link": "https://www.fourfourtwo.com/quiz/quiz-can-you-name-every-team-in-japans-j1-league",
         "last_score": 10,
-        "last_reason": "This is a routine trivia quiz about the J1 League, which does not meet the publication threshold."
+        "last_reason": "This is a routine football quiz and does not contain any news value."
       },
       "title:quiz can you name every team in japans j1 league": {
-        "count": 1,
+        "count": 2,
         "title": "Quiz! Can you name every team in Japan's J1 League?",
         "link": "https://www.fourfourtwo.com/quiz/quiz-can-you-name-every-team-in-japans-j1-league",
         "last_score": 10,
-        "last_reason": "This is a routine trivia quiz about the J1 League, which does not meet the publication threshold."
+        "last_reason": "This is a routine football quiz and does not contain any news value."
       },
       "url:https://www.transfermarkt.co.uk/oliver-boast-the-next-harry-kane-record-scorer-speaks-exclusively-to-transfermarkt/view/news/492629": {
-        "count": 1,
+        "count": 2,
         "title": "Oliver Boast exclusive interview: The next Harry Kane? Record goalscorer wants to 'develop his own identity'",
         "link": "https://www.transfermarkt.co.uk/oliver-boast-the-next-harry-kane-record-scorer-speaks-exclusively-to-transfermarkt/view/news/492629",
-        "last_score": 20,
-        "last_reason": "This is a routine exclusive player interview, which falls under promotional or general feature content."
+        "last_score": 10,
+        "last_reason": "This is a routine player interview and does not constitute a major news event."
       },
       "title:oliver boast exclusive interview the next harry kane record goalscorer wants to develop his own identity": {
-        "count": 1,
+        "count": 2,
         "title": "Oliver Boast exclusive interview: The next Harry Kane? Record goalscorer wants to 'develop his own identity'",
         "link": "https://www.transfermarkt.co.uk/oliver-boast-the-next-harry-kane-record-scorer-speaks-exclusively-to-transfermarkt/view/news/492629",
-        "last_score": 20,
-        "last_reason": "This is a routine exclusive player interview, which falls under promotional or general feature content."
+        "last_score": 10,
+        "last_reason": "This is a routine player interview and does not constitute a major news event."
+      },
+      "url:https://www.footballfancast.com/forget-scarles-west-ham-now-want-to-sign-harry-amass": {
+        "count": 1,
+        "title": "Forget Scarles: West Ham want to sign \"one of Europe’s most exciting full-backs\"",
+        "link": "https://www.footballfancast.com/forget-scarles-west-ham-now-want-to-sign-harry-amass",
+        "last_score": 30,
+        "last_reason": "Speculative transfer interest without concrete bids or negotiations."
+      },
+      "title:forget scarles west ham want to sign one of europes most exciting full-backs": {
+        "count": 1,
+        "title": "Forget Scarles: West Ham want to sign \"one of Europe’s most exciting full-backs\"",
+        "link": "https://www.footballfancast.com/forget-scarles-west-ham-now-want-to-sign-harry-amass",
+        "last_score": 30,
+        "last_reason": "Speculative transfer interest without concrete bids or negotiations."
+      },
+      "url:https://www.footballfancast.com/newcastle-can-sign-better-striker-fernandez-pardo-lankshear-january": {
+        "count": 1,
+        "title": "How Newcastle can sign a better striker than Fernandez-Pardo in January",
+        "link": "https://www.footballfancast.com/newcastle-can-sign-better-striker-fernandez-pardo-lankshear-january",
+        "last_score": 25,
+        "last_reason": "Opinion and speculation piece on potential striker signings without concrete news."
+      },
+      "title:how newcastle can sign a better striker than fernandez-pardo in january": {
+        "count": 1,
+        "title": "How Newcastle can sign a better striker than Fernandez-Pardo in January",
+        "link": "https://www.footballfancast.com/newcastle-can-sign-better-striker-fernandez-pardo-lankshear-january",
+        "last_score": 25,
+        "last_reason": "Opinion and speculation piece on potential striker signings without concrete news."
       }
     },
     "blacklist": {
@@ -22998,6 +23026,30 @@
         "link": "https://www.101greatgoals.com/match-previews/premier-league-matches/hull-city-v-liverpool-preview-expected-line-ups-stream-where-to-watch",
         "rejections": 2,
         "reason": "This is a routine match preview, expected line-ups, and where-to-watch guide."
+      },
+      "url:https://www.fourfourtwo.com/quiz/quiz-can-you-name-every-team-in-japans-j1-league": {
+        "title": "Quiz! Can you name every team in Japan's J1 League?",
+        "link": "https://www.fourfourtwo.com/quiz/quiz-can-you-name-every-team-in-japans-j1-league",
+        "rejections": 2,
+        "reason": "This is a routine football quiz and does not contain any news value."
+      },
+      "title:quiz can you name every team in japans j1 league": {
+        "title": "Quiz! Can you name every team in Japan's J1 League?",
+        "link": "https://www.fourfourtwo.com/quiz/quiz-can-you-name-every-team-in-japans-j1-league",
+        "rejections": 2,
+        "reason": "This is a routine football quiz and does not contain any news value."
+      },
+      "url:https://www.transfermarkt.co.uk/oliver-boast-the-next-harry-kane-record-scorer-speaks-exclusively-to-transfermarkt/view/news/492629": {
+        "title": "Oliver Boast exclusive interview: The next Harry Kane? Record goalscorer wants to 'develop his own identity'",
+        "link": "https://www.transfermarkt.co.uk/oliver-boast-the-next-harry-kane-record-scorer-speaks-exclusively-to-transfermarkt/view/news/492629",
+        "rejections": 2,
+        "reason": "This is a routine player interview and does not constitute a major news event."
+      },
+      "title:oliver boast exclusive interview the next harry kane record goalscorer wants to develop his own identity": {
+        "title": "Oliver Boast exclusive interview: The next Harry Kane? Record goalscorer wants to 'develop his own identity'",
+        "link": "https://www.transfermarkt.co.uk/oliver-boast-the-next-harry-kane-record-scorer-speaks-exclusively-to-transfermarkt/view/news/492629",
+        "rejections": 2,
+        "reason": "This is a routine player interview and does not constitute a major news event."
       }
     }
   },
