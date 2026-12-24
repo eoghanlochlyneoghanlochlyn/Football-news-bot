@@ -1,11 +1,4 @@
 {
-  "https://www.bbc.co.uk/sport/football/articles/cm20qyn31l4zo": {
-    "title": "Will Sheikh Mansour be forced to sell Man City?",
-    "normalized_title": "will sheikh mansour be forced to sell man city",
-    "source": "BBC Sport",
-    "published": "2026-12-17T09:55:54+00:00",
-    "sent_at": "2026-12-17T10:01:09.410687+00:00"
-  },
   "https://bulinews.com/freund-keeps-door-open-january-transfers-but-insists-bayern-not-rush-decisions": {
     "title": "Freund keeps door open to January transfers but insists Bayern will not rush decisions",
     "normalized_title": "freund keeps door open to january transfers but insists bayern will not rush decisions",
@@ -15393,6 +15386,20 @@
         "link": "https://www.football365.com/news/liverpool-man-utd-want-arsenal-star-as-arteta-reaches-verdict-on-january-transfer",
         "last_score": 53,
         "last_reason": "Vague transfer interest linking an Arsenal defender to Liverpool and Manchester United without concrete bids or advanced negotiations."
+      },
+      "url:https://www.football365.com/news/tottenham-gifted-chance-sign-top-brazilian-talent-loved-by-ancelotti-january-swoop": {
+        "count": 1,
+        "title": "Tottenham gifted chance to sign top Brazilian talent loved by Ancelotti in January",
+        "link": "https://www.football365.com/news/tottenham-gifted-chance-sign-top-brazilian-talent-loved-by-ancelotti-january-swoop",
+        "last_score": 30,
+        "last_reason": "Vague transfer speculation about a potential January signing without concrete bids or advanced negotiations."
+      },
+      "title:tottenham gifted chance to sign top brazilian talent loved by ancelotti in january": {
+        "count": 1,
+        "title": "Tottenham gifted chance to sign top Brazilian talent loved by Ancelotti in January",
+        "link": "https://www.football365.com/news/tottenham-gifted-chance-sign-top-brazilian-talent-loved-by-ancelotti-january-swoop",
+        "last_score": 30,
+        "last_reason": "Vague transfer speculation about a potential January signing without concrete bids or advanced negotiations."
       }
     },
     "blacklist": {
@@ -24882,5 +24889,12 @@
     "source": "Football Italia",
     "published": "2026-12-24T09:30:31+00:00",
     "sent_at": "2026-12-24T09:32:04.997725+00:00"
+  },
+  "https://football-italia.net/milan-ready-send-first-offer-for-tiago-gabriel": {
+    "title": "Milan ready to send first offer for Tiago Gabriel",
+    "normalized_title": "milan ready to send first offer for tiago gabriel",
+    "source": "Football Italia",
+    "published": "2026-12-24T10:00:00+00:00",
+    "sent_at": "2026-12-24T10:01:45.890010+00:00"
   }
 }
