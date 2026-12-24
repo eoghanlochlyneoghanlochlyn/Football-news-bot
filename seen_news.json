@@ -15346,32 +15346,32 @@
         "last_reason": "Routine match preview, expected line-ups and where-to-watch guide."
       },
       "url:https://as.com/futbol/primera/el-mejor-flick-por-navidad-f202612-n": {
-        "count": 1,
+        "count": 2,
         "title": "El mejor Flick por Navidad",
         "link": "https://as.com/futbol/primera/el-mejor-flick-por-navidad-f202612-n",
         "last_score": 40,
-        "last_reason": "Generic editorial review and performance analysis of Barcelona under Hansi Flick without a concrete breaking news event."
+        "last_reason": "The article is a general opinion piece and routine performance review of Barcelona under Hansi Flick before the winter break, containing no major breaking news."
       },
       "title:el mejor flick por navidad": {
-        "count": 1,
+        "count": 2,
         "title": "El mejor Flick por Navidad",
         "link": "https://as.com/futbol/primera/el-mejor-flick-por-navidad-f202612-n",
         "last_score": 40,
-        "last_reason": "Generic editorial review and performance analysis of Barcelona under Hansi Flick without a concrete breaking news event."
+        "last_reason": "The article is a general opinion piece and routine performance review of Barcelona under Hansi Flick before the winter break, containing no major breaking news."
       },
       "url:https://football-italia.net/todays-papers-ringhio-star-inter-darkest-hour": {
-        "count": 1,
+        "count": 2,
         "title": "Today’s Papers – Ringhio star, Inter’s darkest hour",
         "link": "https://football-italia.net/todays-papers-ringhio-star-inter-darkest-hour",
-        "last_score": 45,
-        "last_reason": "Compilation of general newspaper headlines and routine transfer speculation without confirmed deals."
+        "last_score": 55,
+        "last_reason": "The text contains a compilation of various newspaper headlines and routine transfer rumors/speculation without confirmed official agreements."
       },
       "title:todays papers – ringhio star inters darkest hour": {
-        "count": 1,
+        "count": 2,
         "title": "Today’s Papers – Ringhio star, Inter’s darkest hour",
         "link": "https://football-italia.net/todays-papers-ringhio-star-inter-darkest-hour",
-        "last_score": 45,
-        "last_reason": "Compilation of general newspaper headlines and routine transfer speculation without confirmed deals."
+        "last_score": 55,
+        "last_reason": "The text contains a compilation of various newspaper headlines and routine transfer rumors/speculation without confirmed official agreements."
       }
     },
     "blacklist": {
@@ -23306,6 +23306,30 @@
         "link": "https://www.101greatgoals.com/match-previews/premier-league-matches/newcastle-v-manchester-city-preview-expected-line-ups-stats-stream-where-to-watch",
         "rejections": 2,
         "reason": "Routine match preview, expected line-ups and where-to-watch guide."
+      },
+      "url:https://as.com/futbol/primera/el-mejor-flick-por-navidad-f202612-n": {
+        "title": "El mejor Flick por Navidad",
+        "link": "https://as.com/futbol/primera/el-mejor-flick-por-navidad-f202612-n",
+        "rejections": 2,
+        "reason": "The article is a general opinion piece and routine performance review of Barcelona under Hansi Flick before the winter break, containing no major breaking news."
+      },
+      "title:el mejor flick por navidad": {
+        "title": "El mejor Flick por Navidad",
+        "link": "https://as.com/futbol/primera/el-mejor-flick-por-navidad-f202612-n",
+        "rejections": 2,
+        "reason": "The article is a general opinion piece and routine performance review of Barcelona under Hansi Flick before the winter break, containing no major breaking news."
+      },
+      "url:https://football-italia.net/todays-papers-ringhio-star-inter-darkest-hour": {
+        "title": "Today’s Papers – Ringhio star, Inter’s darkest hour",
+        "link": "https://football-italia.net/todays-papers-ringhio-star-inter-darkest-hour",
+        "rejections": 2,
+        "reason": "The text contains a compilation of various newspaper headlines and routine transfer rumors/speculation without confirmed official agreements."
+      },
+      "title:todays papers – ringhio star inters darkest hour": {
+        "title": "Today’s Papers – Ringhio star, Inter’s darkest hour",
+        "link": "https://football-italia.net/todays-papers-ringhio-star-inter-darkest-hour",
+        "rejections": 2,
+        "reason": "The text contains a compilation of various newspaper headlines and routine transfer rumors/speculation without confirmed official agreements."
       }
     }
   },
