@@ -1,11 +1,4 @@
 {
-  "https://www.101greatgoals.com/football/cristiano-ronaldo-urged-to-apologise-after-labelling-steward-small-and-fat": {
-    "title": "Cristiano Ronaldo urged to apologise after labelling steward ‘small and fat’",
-    "normalized_title": "cristiano ronaldo urged to apologise after labelling steward small and fat",
-    "source": "101 Great Goals",
-    "published": "2026-12-17T10:51:01+00:00",
-    "sent_at": "2026-12-17T10:56:05.879651+00:00"
-  },
   "https://football-italia.net/viery-makes-peace-with-mctominay-cup-clash": {
     "title": "Viery makes peace with McTominay after violent Coppa Italia clash",
     "normalized_title": "viery makes peace with mctominay after violent coppa italia clash",
@@ -15358,6 +15351,20 @@
         "link": "https://as.com/actualidad/sociedad/fantasia-en-el-bernabeu-f202612-n",
         "last_score": 20,
         "last_reason": "Promotional or lifestyle piece about an event at the Santiago Bernabéu stadium rather than football news."
+      },
+      "url:https://www.fourfourtwo.com/competition/buy-hold-sell-or-avoid-fpl-expert-reveals-festive-transfers-cheat-sheet-ahead-of-christmas-fixtures": {
+        "count": 1,
+        "title": "Buy, Hold, Sell - or AVOID: FPL expert reveals festive transfers cheat sheet ahead of Christmas fixtures",
+        "link": "https://www.fourfourtwo.com/competition/buy-hold-sell-or-avoid-fpl-expert-reveals-festive-transfers-cheat-sheet-ahead-of-christmas-fixtures",
+        "last_score": 15,
+        "last_reason": "Fantasy Premier League guide and tactical advice, which falls under routine content and explicitly excluded fantasy football coverage."
+      },
+      "title:buy hold sell - or avoid fpl expert reveals festive transfers cheat sheet ahead of christmas fixtures": {
+        "count": 1,
+        "title": "Buy, Hold, Sell - or AVOID: FPL expert reveals festive transfers cheat sheet ahead of Christmas fixtures",
+        "link": "https://www.fourfourtwo.com/competition/buy-hold-sell-or-avoid-fpl-expert-reveals-festive-transfers-cheat-sheet-ahead-of-christmas-fixtures",
+        "last_score": 15,
+        "last_reason": "Fantasy Premier League guide and tactical advice, which falls under routine content and explicitly excluded fantasy football coverage."
       }
     },
     "blacklist": {
