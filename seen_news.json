@@ -1,11 +1,4 @@
 {
-  "https://www.transfermarkt.co.uk/kroupi-2nd-jacquet-7th-the-top-10-most-valuable-u21-players-in-the-premier-league/view/news/488435": {
-    "title": "Top 10 most valuable wonderkids in the Premier League",
-    "normalized_title": "top 10 most valuable wonderkids in the premier league",
-    "source": "Transfermarkt",
-    "published": "2026-12-17T15:40:49+00:00",
-    "sent_at": "2026-12-17T15:46:13.546460+00:00"
-  },
   "https://football-italia.net/locatelli-speaks-in-depth-on-knee-injury": {
     "title": "Locatelli speaks in-depth on knee injury and predicts return date",
     "normalized_title": "locatelli speaks in-depth on knee injury and predicts return date",
@@ -15442,6 +15435,20 @@
         "link": "https://as.com/futbol/primera/mbappe-va-a-por-cristiano-f202612-n",
         "last_score": 45,
         "last_reason": "Statistical comparison and opinion piece regarding Kylian Mbappé's current goalscoring pace compared to Cristiano Ronaldo, lacking a distinct milestone or breaking news event."
+      },
+      "url:https://as.com/us/videos/pedri-no-deja-de-sorprender-el-truco-del-jugador-del-barcelona-con-una-esfera-de-navidad-que-se-hizo-viral-f202612-v": {
+        "count": 1,
+        "title": "¡Pedri no deja de sorprender! El truco del jugador del Barcelona con una esfera de Navidad que se hizo viral",
+        "link": "https://as.com/us/videos/pedri-no-deja-de-sorprender-el-truco-del-jugador-del-barcelona-con-una-esfera-de-navidad-que-se-hizo-viral-f202612-v",
+        "last_score": 28,
+        "last_reason": "Viral social media video of a player playing with a Christmas decoration is trivial and does not meet news value thresholds."
+      },
+      "title:¡pedri no deja de sorprender el truco del jugador del barcelona con una esfera de navidad que se hizo viral": {
+        "count": 1,
+        "title": "¡Pedri no deja de sorprender! El truco del jugador del Barcelona con una esfera de Navidad que se hizo viral",
+        "link": "https://as.com/us/videos/pedri-no-deja-de-sorprender-el-truco-del-jugador-del-barcelona-con-una-esfera-de-navidad-que-se-hizo-viral-f202612-v",
+        "last_score": 28,
+        "last_reason": "Viral social media video of a player playing with a Christmas decoration is trivial and does not meet news value thresholds."
       }
     },
     "blacklist": {
