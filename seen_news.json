@@ -15437,18 +15437,18 @@
         "last_reason": "Viral social media video of a player playing with a Christmas decoration is trivial and does not meet news value thresholds."
       },
       "url:https://thehardtackle.com/opinion/haaland-and-more-tht-fpl-captaincy-pick-tips-gameweek-17": {
-        "count": 1,
+        "count": 2,
         "title": "Haaland and more – THT FPL Captaincy Pick Tips: Gameweek 17",
         "link": "https://thehardtackle.com/opinion/haaland-and-more-tht-fpl-captaincy-pick-tips-gameweek-17",
         "last_score": 10,
-        "last_reason": "Fantasy football captaincy tips and picks, which is prohibited content."
+        "last_reason": "Fantasy football captaincy tips and predictions do not meet the publication criteria."
       },
       "title:haaland and more – tht fpl captaincy pick tips gameweek 17": {
-        "count": 1,
+        "count": 2,
         "title": "Haaland and more – THT FPL Captaincy Pick Tips: Gameweek 17",
         "link": "https://thehardtackle.com/opinion/haaland-and-more-tht-fpl-captaincy-pick-tips-gameweek-17",
         "last_score": 10,
-        "last_reason": "Fantasy football captaincy tips and picks, which is prohibited content."
+        "last_reason": "Fantasy football captaincy tips and predictions do not meet the publication criteria."
       },
       "url:https://thehardtackle.com/transfer-news/2026/12/24/manchester-united-rule-out-raul-asencio-move": {
         "count": 1,
@@ -15465,18 +15465,18 @@
         "last_reason": "Routine transfer speculation regarding Manchester United abandoning a potential move."
       },
       "url:https://www.football365.com/match-preview/coventry-vs-chelsea-prediction-returning-stars-to-give-visitors-all-three-points": {
-        "count": 1,
+        "count": 2,
         "title": "Coventry vs Chelsea prediction: Returning stars to give visitors all three points",
         "link": "https://www.football365.com/match-preview/coventry-vs-chelsea-prediction-returning-stars-to-give-visitors-all-three-points",
-        "last_score": 23,
-        "last_reason": "Match prediction and preview article, which is excluded from publication."
+        "last_score": 18,
+        "last_reason": "Match predictions and previews are explicitly excluded from publication."
       },
       "title:coventry vs chelsea prediction returning stars to give visitors all three points": {
-        "count": 1,
+        "count": 2,
         "title": "Coventry vs Chelsea prediction: Returning stars to give visitors all three points",
         "link": "https://www.football365.com/match-preview/coventry-vs-chelsea-prediction-returning-stars-to-give-visitors-all-three-points",
-        "last_score": 23,
-        "last_reason": "Match prediction and preview article, which is excluded from publication."
+        "last_score": 18,
+        "last_reason": "Match predictions and previews are explicitly excluded from publication."
       }
     },
     "blacklist": {
@@ -24215,6 +24215,30 @@
         "link": "https://as.com/futbol/primera/mbappe-va-a-por-cristiano-f202612-n",
         "rejections": 2,
         "reason": "Statistical comparison and opinion piece regarding Kylian Mbappé's current goalscoring pace compared to Cristiano Ronaldo, lacking a distinct milestone or breaking news event."
+      },
+      "url:https://thehardtackle.com/opinion/haaland-and-more-tht-fpl-captaincy-pick-tips-gameweek-17": {
+        "title": "Haaland and more – THT FPL Captaincy Pick Tips: Gameweek 17",
+        "link": "https://thehardtackle.com/opinion/haaland-and-more-tht-fpl-captaincy-pick-tips-gameweek-17",
+        "rejections": 2,
+        "reason": "Fantasy football captaincy tips and predictions do not meet the publication criteria."
+      },
+      "title:haaland and more – tht fpl captaincy pick tips gameweek 17": {
+        "title": "Haaland and more – THT FPL Captaincy Pick Tips: Gameweek 17",
+        "link": "https://thehardtackle.com/opinion/haaland-and-more-tht-fpl-captaincy-pick-tips-gameweek-17",
+        "rejections": 2,
+        "reason": "Fantasy football captaincy tips and predictions do not meet the publication criteria."
+      },
+      "url:https://www.football365.com/match-preview/coventry-vs-chelsea-prediction-returning-stars-to-give-visitors-all-three-points": {
+        "title": "Coventry vs Chelsea prediction: Returning stars to give visitors all three points",
+        "link": "https://www.football365.com/match-preview/coventry-vs-chelsea-prediction-returning-stars-to-give-visitors-all-three-points",
+        "rejections": 2,
+        "reason": "Match predictions and previews are explicitly excluded from publication."
+      },
+      "title:coventry vs chelsea prediction returning stars to give visitors all three points": {
+        "title": "Coventry vs Chelsea prediction: Returning stars to give visitors all three points",
+        "link": "https://www.football365.com/match-preview/coventry-vs-chelsea-prediction-returning-stars-to-give-visitors-all-three-points",
+        "rejections": 2,
+        "reason": "Match predictions and previews are explicitly excluded from publication."
       }
     }
   },
@@ -25687,5 +25711,12 @@
     "source": "Football Italia",
     "published": "2026-12-24T15:38:07+00:00",
     "sent_at": "2026-12-24T15:46:16.155073+00:00"
+  },
+  "https://football-italia.net/atalanta-ask-price-juventus-target-bernasconi": {
+    "title": "Atalanta set asking price for Juventus target Bernasconi",
+    "normalized_title": "atalanta set asking price for juventus target bernasconi",
+    "source": "Football Italia",
+    "published": "2026-12-24T16:00:00+00:00",
+    "sent_at": "2026-12-24T16:01:45.423291+00:00"
   }
 }
