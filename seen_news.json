@@ -1,25 +1,4 @@
 {
-  "https://www.football365.com/news/man-utd-decision-signing-balogun-january-romano-confirms-monaco-open-doors": {
-    "title": "Man Utd reach decision on signing Folarin Balogun in January after Romano confirms Monaco ‘open doors’",
-    "normalized_title": "man utd reach decision on signing folarin balogun in january after romano confirms monaco open doors",
-    "source": "Football365",
-    "published": "2026-12-17T07:36:21+00:00",
-    "sent_at": "2026-12-17T07:41:58.969446+00:00"
-  },
-  "https://www.caughtoffside.com/2026/12/17/four-european-clubs-track-chelsea-teenager-displays": {
-    "title": "Four European clubs track Chelsea teenager after standout World Cup displays",
-    "normalized_title": "four european clubs track chelsea teenager after standout world cup displays",
-    "source": "CaughtOffside",
-    "published": "2026-12-17T07:37:33+00:00",
-    "sent_at": "2026-12-17T07:42:11.464782+00:00"
-  },
-  "https://www.football365.com/news/man-utd-rooney-tarkowski-everton-save-relegation": {
-    "title": "Man Utd transfer: Rooney names Prem captain who can save Red Devils from relegation",
-    "normalized_title": "man utd transfer rooney names prem captain who can save red devils from relegation",
-    "source": "Football365",
-    "published": "2026-12-17T07:38:23+00:00",
-    "sent_at": "2026-12-17T07:42:27.958703+00:00"
-  },
   "https://bulinews.com/bayern-munich-werder-bremen-preview-two-german-giants-need-result": {
     "title": "Bayern Munich vs Werder Bremen preview: Two German giants in need of a result",
     "normalized_title": "bayern munich vs werder bremen preview two german giants in need of a result",
@@ -15213,18 +15192,18 @@
         "last_reason": "Rundown of player discontent based on reports without a confirmed transfer bid, official decision or club statement."
       },
       "url:https://www.football365.com/news/liverpool-tipped-joe-willock-newcastle-transfer-january": {
-        "count": 1,
+        "count": 2,
         "title": "Liverpool tipped to make ‘right move for all parties’ from PL rivals in January",
         "link": "https://www.football365.com/news/liverpool-tipped-joe-willock-newcastle-transfer-january",
-        "last_score": 48,
-        "last_reason": "Pure speculation and opinion from a former executive regarding a potential January transfer move."
+        "last_score": 38,
+        "last_reason": "Routine transfer speculation and opinion from a former executive without concrete bids or negotiations."
       },
       "title:liverpool tipped to make right move for all parties from pl rivals in january": {
-        "count": 1,
+        "count": 2,
         "title": "Liverpool tipped to make ‘right move for all parties’ from PL rivals in January",
         "link": "https://www.football365.com/news/liverpool-tipped-joe-willock-newcastle-transfer-january",
-        "last_score": 48,
-        "last_reason": "Pure speculation and opinion from a former executive regarding a potential January transfer move."
+        "last_score": 38,
+        "last_reason": "Routine transfer speculation and opinion from a former executive without concrete bids or negotiations."
       }
     },
     "blacklist": {
@@ -22955,6 +22934,18 @@
         "link": "https://www.football365.com/news/man-utd-32-january-signings-ranked",
         "rejections": 2,
         "reason": "Routine ranking/list article without a meaningful breaking news event."
+      },
+      "url:https://www.football365.com/news/liverpool-tipped-joe-willock-newcastle-transfer-january": {
+        "title": "Liverpool tipped to make ‘right move for all parties’ from PL rivals in January",
+        "link": "https://www.football365.com/news/liverpool-tipped-joe-willock-newcastle-transfer-january",
+        "rejections": 2,
+        "reason": "Routine transfer speculation and opinion from a former executive without concrete bids or negotiations."
+      },
+      "title:liverpool tipped to make right move for all parties from pl rivals in january": {
+        "title": "Liverpool tipped to make ‘right move for all parties’ from PL rivals in January",
+        "link": "https://www.football365.com/news/liverpool-tipped-joe-willock-newcastle-transfer-january",
+        "rejections": 2,
+        "reason": "Routine transfer speculation and opinion from a former executive without concrete bids or negotiations."
       }
     }
   },
