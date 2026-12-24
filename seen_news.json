@@ -15514,18 +15514,32 @@
         "last_reason": "Routine match preview and how-to-watch guide for lower-tier English fixtures."
       },
       "url:https://bulinews.com/that-dream-bayern-ceo-dreesen-aims-for-100-000-capacity-allianz-arena": {
-        "count": 1,
+        "count": 2,
         "title": "\"That's my dream\" – Bayern CEO Dreesen aims for 100,000 capacity Allianz Arena",
         "link": "https://bulinews.com/that-dream-bayern-ceo-dreesen-aims-for-100-000-capacity-allianz-arena",
         "last_score": 53,
-        "last_reason": "Generic executive comment about a long-term stadium expansion dream with no concrete plans or decisions."
+        "last_reason": "A general statement of a long-term executive dream regarding stadium expansion rather than a concrete club decision or development."
       },
       "title:thats my dream – bayern ceo dreesen aims for 100000 capacity allianz arena": {
-        "count": 1,
+        "count": 2,
         "title": "\"That's my dream\" – Bayern CEO Dreesen aims for 100,000 capacity Allianz Arena",
         "link": "https://bulinews.com/that-dream-bayern-ceo-dreesen-aims-for-100-000-capacity-allianz-arena",
         "last_score": 53,
-        "last_reason": "Generic executive comment about a long-term stadium expansion dream with no concrete plans or decisions."
+        "last_reason": "A general statement of a long-term executive dream regarding stadium expansion rather than a concrete club decision or development."
+      },
+      "url:https://www.footballfancast.com/sunderland-offered-conor-gallagher-agents-work-to-find-him-new-club": {
+        "count": 1,
+        "title": "Sunderland offered former Crystal Palace star as agents work to find him new club",
+        "link": "https://www.footballfancast.com/sunderland-offered-conor-gallagher-agents-work-to-find-him-new-club",
+        "last_score": 40,
+        "last_reason": "Vague speculation and routine agent offering without concrete negotiations or a completed deal."
+      },
+      "title:sunderland offered former crystal palace star as agents work to find him new club": {
+        "count": 1,
+        "title": "Sunderland offered former Crystal Palace star as agents work to find him new club",
+        "link": "https://www.footballfancast.com/sunderland-offered-conor-gallagher-agents-work-to-find-him-new-club",
+        "last_score": 40,
+        "last_reason": "Vague speculation and routine agent offering without concrete negotiations or a completed deal."
       }
     },
     "blacklist": {
@@ -24384,6 +24398,18 @@
         "link": "https://www.cbssports.com/soccer/news/efl-boxing-day-preview-notable-storylines-how-to-watch-to-watch-championship",
         "rejections": 2,
         "reason": "Routine match preview and how-to-watch guide for lower-tier English fixtures."
+      },
+      "url:https://bulinews.com/that-dream-bayern-ceo-dreesen-aims-for-100-000-capacity-allianz-arena": {
+        "title": "\"That's my dream\" – Bayern CEO Dreesen aims for 100,000 capacity Allianz Arena",
+        "link": "https://bulinews.com/that-dream-bayern-ceo-dreesen-aims-for-100-000-capacity-allianz-arena",
+        "rejections": 2,
+        "reason": "A general statement of a long-term executive dream regarding stadium expansion rather than a concrete club decision or development."
+      },
+      "title:thats my dream – bayern ceo dreesen aims for 100000 capacity allianz arena": {
+        "title": "\"That's my dream\" – Bayern CEO Dreesen aims for 100,000 capacity Allianz Arena",
+        "link": "https://bulinews.com/that-dream-bayern-ceo-dreesen-aims-for-100-000-capacity-allianz-arena",
+        "rejections": 2,
+        "reason": "A general statement of a long-term executive dream regarding stadium expansion rather than a concrete club decision or development."
       }
     }
   },
