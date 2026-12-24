@@ -1,18 +1,4 @@
 {
-  "https://thehardtackle.com/transfer-news/2026/12/17/barcelona-manchester-united-in-transfer-tussle-to-sign-goncalo-inacio-price-revealed": {
-    "title": "Barcelona, Manchester United in transfer tussle to sign Goncalo Inacio, price revealed",
-    "normalized_title": "barcelona manchester united in transfer tussle to sign goncalo inacio price revealed",
-    "source": "The Hard Tackle",
-    "published": "2026-12-17T15:58:38+00:00",
-    "sent_at": "2026-12-17T16:25:53.429405+00:00"
-  },
-  "https://frenchfootballweekly.com/2026/12/17/juventus-luciano-spalletti-on-an-ejection-seat": {
-    "title": "Juventus: Luciano Spalletti on an ejection seat",
-    "normalized_title": "juventus luciano spalletti on an ejection seat",
-    "source": "French Football Weekly",
-    "published": "2026-12-17T16:20:21+00:00",
-    "sent_at": "2026-12-17T16:26:08.648559+00:00"
-  },
   "https://bulinews.com/bayern-chiefs-coy-discussing-potential-short-term-lewandowski-loan": {
     "title": "Bayern chiefs coy on discussing potential short-term Lewandowski loan",
     "normalized_title": "bayern chiefs coy on discussing potential short-term lewandowski loan",
@@ -15493,46 +15479,60 @@
         "last_reason": "Speculative and opinion-based analysis from a finance expert regarding a hypothetical future takeover by David Beckham."
       },
       "url:https://bulinews.com/bayern-produce-loan-offer-santos-daiber-espanyol": {
-        "count": 1,
+        "count": 2,
         "title": "Bayern produce loan offer of Santos Daiber to Espanyol",
         "link": "https://bulinews.com/bayern-produce-loan-offer-santos-daiber-espanyol",
         "last_score": 68,
-        "last_reason": "A routine loan proposal for a young player without a finalized agreement."
+        "last_reason": "Speculative loan option for a youth player who is unlikely to get first team minutes."
       },
       "title:bayern produce loan offer of santos daiber to espanyol": {
-        "count": 1,
+        "count": 2,
         "title": "Bayern produce loan offer of Santos Daiber to Espanyol",
         "link": "https://bulinews.com/bayern-produce-loan-offer-santos-daiber-espanyol",
         "last_score": 68,
-        "last_reason": "A routine loan proposal for a young player without a finalized agreement."
+        "last_reason": "Speculative loan option for a youth player who is unlikely to get first team minutes."
       },
       "url:https://www.football365.com/news/big-christmas-weekend-man-utd-v-nottingham-forest-arsenal-matthias-jaissle-ilyas-ansah": {
-        "count": 1,
+        "count": 2,
         "title": "Big Christmas Weekend: Man Utd v Nottingham Forest, Arsenal, Matthias Jaissle, Ilyas Ansah",
         "link": "https://www.football365.com/news/big-christmas-weekend-man-utd-v-nottingham-forest-arsenal-matthias-jaissle-ilyas-ansah",
-        "last_score": 38,
-        "last_reason": "Generic festive weekend preview and commentary rather than hard news."
+        "last_score": 18,
+        "last_reason": "Routine weekend fixture preview and general commentary."
       },
       "title:big christmas weekend man utd v nottingham forest arsenal matthias jaissle ilyas ansah": {
-        "count": 1,
+        "count": 2,
         "title": "Big Christmas Weekend: Man Utd v Nottingham Forest, Arsenal, Matthias Jaissle, Ilyas Ansah",
         "link": "https://www.football365.com/news/big-christmas-weekend-man-utd-v-nottingham-forest-arsenal-matthias-jaissle-ilyas-ansah",
-        "last_score": 38,
-        "last_reason": "Generic festive weekend preview and commentary rather than hard news."
+        "last_score": 18,
+        "last_reason": "Routine weekend fixture preview and general commentary."
       },
       "url:https://frenchfootballweekly.com/2026/12/24/representatives-of-real-madrid-visited-china": {
-        "count": 1,
+        "count": 2,
         "title": "Representatives of Real Madrid visited China",
         "link": "https://frenchfootballweekly.com/2026/12/24/representatives-of-real-madrid-visited-china",
-        "last_score": 48,
-        "last_reason": "Vague summary regarding a trip to China without substantial verifiable details on a major club decision."
+        "last_score": 38,
+        "last_reason": "Vague report about representatives of Real Madrid visiting China without concrete club actions or decisive news."
       },
       "title:representatives of real madrid visited china": {
-        "count": 1,
+        "count": 2,
         "title": "Representatives of Real Madrid visited China",
         "link": "https://frenchfootballweekly.com/2026/12/24/representatives-of-real-madrid-visited-china",
-        "last_score": 48,
-        "last_reason": "Vague summary regarding a trip to China without substantial verifiable details on a major club decision."
+        "last_score": 38,
+        "last_reason": "Vague report about representatives of Real Madrid visiting China without concrete club actions or decisive news."
+      },
+      "url:https://www.cbssports.com/soccer/news/efl-boxing-day-preview-notable-storylines-how-to-watch-to-watch-championship": {
+        "count": 1,
+        "title": "EFL Boxing Day preview: Notable storylines, how to watch to watch the Championship",
+        "link": "https://www.cbssports.com/soccer/news/efl-boxing-day-preview-notable-storylines-how-to-watch-to-watch-championship",
+        "last_score": 10,
+        "last_reason": "Routine match preview and how-to-watch guide for the EFL, which is excluded from publication."
+      },
+      "title:efl boxing day preview notable storylines how to watch to watch the championship": {
+        "count": 1,
+        "title": "EFL Boxing Day preview: Notable storylines, how to watch to watch the Championship",
+        "link": "https://www.cbssports.com/soccer/news/efl-boxing-day-preview-notable-storylines-how-to-watch-to-watch-championship",
+        "last_score": 10,
+        "last_reason": "Routine match preview and how-to-watch guide for the EFL, which is excluded from publication."
       }
     },
     "blacklist": {
@@ -24343,6 +24343,42 @@
         "link": "https://www.football365.com/news/david-beckham-wealthy-friends-man-utd-takeover",
         "rejections": 2,
         "reason": "Speculative and opinion-based analysis from a finance expert regarding a hypothetical future takeover by David Beckham."
+      },
+      "url:https://bulinews.com/bayern-produce-loan-offer-santos-daiber-espanyol": {
+        "title": "Bayern produce loan offer of Santos Daiber to Espanyol",
+        "link": "https://bulinews.com/bayern-produce-loan-offer-santos-daiber-espanyol",
+        "rejections": 2,
+        "reason": "Speculative loan option for a youth player who is unlikely to get first team minutes."
+      },
+      "title:bayern produce loan offer of santos daiber to espanyol": {
+        "title": "Bayern produce loan offer of Santos Daiber to Espanyol",
+        "link": "https://bulinews.com/bayern-produce-loan-offer-santos-daiber-espanyol",
+        "rejections": 2,
+        "reason": "Speculative loan option for a youth player who is unlikely to get first team minutes."
+      },
+      "url:https://www.football365.com/news/big-christmas-weekend-man-utd-v-nottingham-forest-arsenal-matthias-jaissle-ilyas-ansah": {
+        "title": "Big Christmas Weekend: Man Utd v Nottingham Forest, Arsenal, Matthias Jaissle, Ilyas Ansah",
+        "link": "https://www.football365.com/news/big-christmas-weekend-man-utd-v-nottingham-forest-arsenal-matthias-jaissle-ilyas-ansah",
+        "rejections": 2,
+        "reason": "Routine weekend fixture preview and general commentary."
+      },
+      "title:big christmas weekend man utd v nottingham forest arsenal matthias jaissle ilyas ansah": {
+        "title": "Big Christmas Weekend: Man Utd v Nottingham Forest, Arsenal, Matthias Jaissle, Ilyas Ansah",
+        "link": "https://www.football365.com/news/big-christmas-weekend-man-utd-v-nottingham-forest-arsenal-matthias-jaissle-ilyas-ansah",
+        "rejections": 2,
+        "reason": "Routine weekend fixture preview and general commentary."
+      },
+      "url:https://frenchfootballweekly.com/2026/12/24/representatives-of-real-madrid-visited-china": {
+        "title": "Representatives of Real Madrid visited China",
+        "link": "https://frenchfootballweekly.com/2026/12/24/representatives-of-real-madrid-visited-china",
+        "rejections": 2,
+        "reason": "Vague report about representatives of Real Madrid visiting China without concrete club actions or decisive news."
+      },
+      "title:representatives of real madrid visited china": {
+        "title": "Representatives of Real Madrid visited China",
+        "link": "https://frenchfootballweekly.com/2026/12/24/representatives-of-real-madrid-visited-china",
+        "rejections": 2,
+        "reason": "Vague report about representatives of Real Madrid visiting China without concrete club actions or decisive news."
       }
     }
   },
