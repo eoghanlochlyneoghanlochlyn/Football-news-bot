@@ -1,11 +1,4 @@
 {
-  "https://as.com/futbol/videos/la-promesa-de-un-jugador-del-avila-a-su-hermana-si-ganan-al-real-madrid-no-te-lo-esperas-de-un-jugador-2-rfef-f202612-v": {
-    "title": "La promesa de un jugador del Ávila a su hermana si ganan al Real Madrid: no te lo esperas de un jugador 2ª RFEF",
-    "normalized_title": "la promesa de un jugador del ávila a su hermana si ganan al real madrid no te lo esperas de un jugador 2ª rfef",
-    "source": "AS - Real Madrid",
-    "published": "2026-12-17T18:21:49+00:00",
-    "sent_at": "2026-12-17T18:25:59.419179+00:00"
-  },
   "https://www.football365.com/match-preview/brentford-vs-newcastle-prediction-top-flights-most-goal-laden-fixture-to-deliver-again": {
     "title": "Brentford vs Newcastle prediction: Top flight’s most goal-laden fixture to deliver again",
     "normalized_title": "brentford vs newcastle prediction top flights most goal-laden fixture to deliver again",
@@ -15577,18 +15570,18 @@
         "last_reason": "The item discusses speculative transfer targets and opinions rather than a confirmed bid, signed contract, or decisive negotiation."
       },
       "url:https://as.com/futbol/primera/ahora-estoy-comodo-donde-me-quieren-y-me-valoran-luego-f202612-n": {
-        "count": 1,
+        "count": 2,
         "title": "“Ahora estoy cómodo, donde me quieren y me valoran; luego...”",
         "link": "https://as.com/futbol/primera/ahora-estoy-comodo-donde-me-quieren-y-me-valoran-luego-f202612-n",
-        "last_score": 35,
-        "last_reason": "The article is a routine festive interview rather than an official transfer, major club decision, or significant news event."
+        "last_score": 40,
+        "last_reason": "The article is a routine player interview and feature rather than a confirmed transfer or decisive negotiation."
       },
       "title:ahora estoy cómodo donde me quieren y me valoran luego": {
-        "count": 1,
+        "count": 2,
         "title": "“Ahora estoy cómodo, donde me quieren y me valoran; luego...”",
         "link": "https://as.com/futbol/primera/ahora-estoy-comodo-donde-me-quieren-y-me-valoran-luego-f202612-n",
-        "last_score": 35,
-        "last_reason": "The article is a routine festive interview rather than an official transfer, major club decision, or significant news event."
+        "last_score": 40,
+        "last_reason": "The article is a routine player interview and feature rather than a confirmed transfer or decisive negotiation."
       }
     },
     "blacklist": {
@@ -24663,6 +24656,18 @@
         "link": "https://www.football365.com/news/man-utd-even-loan-ollie-watkins-evade-them-11-targets",
         "rejections": 2,
         "reason": "The item discusses speculative transfer targets and opinions rather than a confirmed bid, signed contract, or decisive negotiation."
+      },
+      "url:https://as.com/futbol/primera/ahora-estoy-comodo-donde-me-quieren-y-me-valoran-luego-f202612-n": {
+        "title": "“Ahora estoy cómodo, donde me quieren y me valoran; luego...”",
+        "link": "https://as.com/futbol/primera/ahora-estoy-comodo-donde-me-quieren-y-me-valoran-luego-f202612-n",
+        "rejections": 2,
+        "reason": "The article is a routine player interview and feature rather than a confirmed transfer or decisive negotiation."
+      },
+      "title:ahora estoy cómodo donde me quieren y me valoran luego": {
+        "title": "“Ahora estoy cómodo, donde me quieren y me valoran; luego...”",
+        "link": "https://as.com/futbol/primera/ahora-estoy-comodo-donde-me-quieren-y-me-valoran-luego-f202612-n",
+        "rejections": 2,
+        "reason": "The article is a routine player interview and feature rather than a confirmed transfer or decisive negotiation."
       }
     }
   },
