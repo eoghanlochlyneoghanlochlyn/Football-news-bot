@@ -1,11 +1,4 @@
 {
-  "https://thehardtackle.com/transfer-news/2026/12/17/liverpool-manchester-united-vying-for-thom-van-bergen": {
-    "title": "Liverpool, Manchester United vying for Thom van Bergen",
-    "normalized_title": "liverpool manchester united vying for thom van bergen",
-    "source": "The Hard Tackle",
-    "published": "2026-12-17T07:18:10+00:00",
-    "sent_at": "2026-12-17T08:15:51.648892+00:00"
-  },
   "https://www.caughtoffside.com/2026/12/17/just-in-tottenham-forward-faces-fresh-uncertainty": {
     "title": "Just in: Tottenham forward faces fresh uncertainty as familiar suitor moves on",
     "normalized_title": "just in tottenham forward faces fresh uncertainty as familiar suitor moves on",
@@ -15164,18 +15157,18 @@
         "last_reason": "Routine transfer speculation and opinion from a former executive without concrete bids or negotiations."
       },
       "url:https://www.caughtoffside.com/2026/12/24/from-italy-tottenham-defenders-agent-set-for-talks": {
-        "count": 1,
+        "count": 2,
         "title": "From Italy: Tottenham defender’s agent set for talks over January transfer",
         "link": "https://www.caughtoffside.com/2026/12/24/from-italy-tottenham-defenders-agent-set-for-talks",
-        "last_score": 65,
-        "last_reason": "Routine transfer speculation regarding potential agent talks and a possible future move without a confirmed bid or agreement."
+        "last_score": 70,
+        "last_reason": "Speculation and upcoming agent talks regarding a potential January transfer move for Destiny Udogie without a completed deal or bid."
       },
       "title:from italy tottenham defenders agent set for talks over january transfer": {
-        "count": 1,
+        "count": 2,
         "title": "From Italy: Tottenham defender’s agent set for talks over January transfer",
         "link": "https://www.caughtoffside.com/2026/12/24/from-italy-tottenham-defenders-agent-set-for-talks",
-        "last_score": 65,
-        "last_reason": "Routine transfer speculation regarding potential agent talks and a possible future move without a confirmed bid or agreement."
+        "last_score": 70,
+        "last_reason": "Speculation and upcoming agent talks regarding a potential January transfer move for Destiny Udogie without a completed deal or bid."
       },
       "url:https://www.caughtoffside.com/2026/12/24/man-united-told-to-sign-dynamic-midfielder-wanted-by-chelsea": {
         "count": 2,
@@ -15234,32 +15227,46 @@
         "last_reason": "This is a routine player interview and does not constitute a major news event."
       },
       "url:https://www.footballfancast.com/forget-scarles-west-ham-now-want-to-sign-harry-amass": {
-        "count": 1,
+        "count": 2,
         "title": "Forget Scarles: West Ham want to sign \"one of Europe’s most exciting full-backs\"",
         "link": "https://www.footballfancast.com/forget-scarles-west-ham-now-want-to-sign-harry-amass",
-        "last_score": 30,
-        "last_reason": "Speculative transfer interest without concrete bids or negotiations."
+        "last_score": 40,
+        "last_reason": "Vague transfer speculation linking West Ham to an unnamed full-back."
       },
       "title:forget scarles west ham want to sign one of europes most exciting full-backs": {
-        "count": 1,
+        "count": 2,
         "title": "Forget Scarles: West Ham want to sign \"one of Europe’s most exciting full-backs\"",
         "link": "https://www.footballfancast.com/forget-scarles-west-ham-now-want-to-sign-harry-amass",
-        "last_score": 30,
-        "last_reason": "Speculative transfer interest without concrete bids or negotiations."
+        "last_score": 40,
+        "last_reason": "Vague transfer speculation linking West Ham to an unnamed full-back."
       },
       "url:https://www.footballfancast.com/newcastle-can-sign-better-striker-fernandez-pardo-lankshear-january": {
-        "count": 1,
+        "count": 2,
         "title": "How Newcastle can sign a better striker than Fernandez-Pardo in January",
         "link": "https://www.footballfancast.com/newcastle-can-sign-better-striker-fernandez-pardo-lankshear-january",
-        "last_score": 25,
-        "last_reason": "Opinion and speculation piece on potential striker signings without concrete news."
+        "last_score": 35,
+        "last_reason": "Speculative opinion piece regarding Newcastle's potential striker targets."
       },
       "title:how newcastle can sign a better striker than fernandez-pardo in january": {
-        "count": 1,
+        "count": 2,
         "title": "How Newcastle can sign a better striker than Fernandez-Pardo in January",
         "link": "https://www.footballfancast.com/newcastle-can-sign-better-striker-fernandez-pardo-lankshear-january",
-        "last_score": 25,
-        "last_reason": "Opinion and speculation piece on potential striker signings without concrete news."
+        "last_score": 35,
+        "last_reason": "Speculative opinion piece regarding Newcastle's potential striker targets."
+      },
+      "url:https://www.football365.com/news/man-utd-transfer-romano-balogun-update": {
+        "count": 1,
+        "title": "Romano delivers huge Balogun to Man Utd transfer update: ‘The feeling is’",
+        "link": "https://www.football365.com/news/man-utd-transfer-romano-balogun-update",
+        "last_score": 58,
+        "last_reason": "Recycled transfer speculation and opinion regarding Folarin Balogun's availability at Monaco."
+      },
+      "title:romano delivers huge balogun to man utd transfer update the feeling is": {
+        "count": 1,
+        "title": "Romano delivers huge Balogun to Man Utd transfer update: ‘The feeling is’",
+        "link": "https://www.football365.com/news/man-utd-transfer-romano-balogun-update",
+        "last_score": 58,
+        "last_reason": "Recycled transfer speculation and opinion regarding Folarin Balogun's availability at Monaco."
       }
     },
     "blacklist": {
@@ -23050,6 +23057,42 @@
         "link": "https://www.transfermarkt.co.uk/oliver-boast-the-next-harry-kane-record-scorer-speaks-exclusively-to-transfermarkt/view/news/492629",
         "rejections": 2,
         "reason": "This is a routine player interview and does not constitute a major news event."
+      },
+      "url:https://www.caughtoffside.com/2026/12/24/from-italy-tottenham-defenders-agent-set-for-talks": {
+        "title": "From Italy: Tottenham defender’s agent set for talks over January transfer",
+        "link": "https://www.caughtoffside.com/2026/12/24/from-italy-tottenham-defenders-agent-set-for-talks",
+        "rejections": 2,
+        "reason": "Speculation and upcoming agent talks regarding a potential January transfer move for Destiny Udogie without a completed deal or bid."
+      },
+      "title:from italy tottenham defenders agent set for talks over january transfer": {
+        "title": "From Italy: Tottenham defender’s agent set for talks over January transfer",
+        "link": "https://www.caughtoffside.com/2026/12/24/from-italy-tottenham-defenders-agent-set-for-talks",
+        "rejections": 2,
+        "reason": "Speculation and upcoming agent talks regarding a potential January transfer move for Destiny Udogie without a completed deal or bid."
+      },
+      "url:https://www.footballfancast.com/forget-scarles-west-ham-now-want-to-sign-harry-amass": {
+        "title": "Forget Scarles: West Ham want to sign \"one of Europe’s most exciting full-backs\"",
+        "link": "https://www.footballfancast.com/forget-scarles-west-ham-now-want-to-sign-harry-amass",
+        "rejections": 2,
+        "reason": "Vague transfer speculation linking West Ham to an unnamed full-back."
+      },
+      "title:forget scarles west ham want to sign one of europes most exciting full-backs": {
+        "title": "Forget Scarles: West Ham want to sign \"one of Europe’s most exciting full-backs\"",
+        "link": "https://www.footballfancast.com/forget-scarles-west-ham-now-want-to-sign-harry-amass",
+        "rejections": 2,
+        "reason": "Vague transfer speculation linking West Ham to an unnamed full-back."
+      },
+      "url:https://www.footballfancast.com/newcastle-can-sign-better-striker-fernandez-pardo-lankshear-january": {
+        "title": "How Newcastle can sign a better striker than Fernandez-Pardo in January",
+        "link": "https://www.footballfancast.com/newcastle-can-sign-better-striker-fernandez-pardo-lankshear-january",
+        "rejections": 2,
+        "reason": "Speculative opinion piece regarding Newcastle's potential striker targets."
+      },
+      "title:how newcastle can sign a better striker than fernandez-pardo in january": {
+        "title": "How Newcastle can sign a better striker than Fernandez-Pardo in January",
+        "link": "https://www.footballfancast.com/newcastle-can-sign-better-striker-fernandez-pardo-lankshear-january",
+        "rejections": 2,
+        "reason": "Speculative opinion piece regarding Newcastle's potential striker targets."
       }
     }
   },
@@ -24319,5 +24362,12 @@
     "source": "Football365",
     "published": "2026-12-24T08:02:39+00:00",
     "sent_at": "2026-12-24T08:05:59.029102+00:00"
+  },
+  "https://bulinews.com/ricken-gadou": {
+    "title": "Dortmund send clear message to clubs interested in key defender",
+    "normalized_title": "dortmund send clear message to clubs interested in key defender",
+    "source": "Bulinews",
+    "published": "2026-12-24T08:12:00+00:00",
+    "sent_at": "2026-12-24T08:16:01.283651+00:00"
   }
 }
