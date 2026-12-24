@@ -15206,18 +15206,18 @@
         "last_reason": "General commentary and opinion on educational policy, lacking immediate football news value."
       },
       "url:https://www.football365.com/news/man-utd-32-january-signings-ranked": {
-        "count": 1,
+        "count": 2,
         "title": "Ranking Man Utd’s 32 January signings from Alexis Sanchez to Bruno Fernandes",
         "link": "https://www.football365.com/news/man-utd-32-january-signings-ranked",
         "last_score": 20,
-        "last_reason": "Generic ranking listicle with no significant news event or verified transfer developments."
+        "last_reason": "Routine ranking/list article without a meaningful breaking news event."
       },
       "title:ranking man utds 32 january signings from alexis sanchez to bruno fernandes": {
-        "count": 1,
+        "count": 2,
         "title": "Ranking Man Utd’s 32 January signings from Alexis Sanchez to Bruno Fernandes",
         "link": "https://www.football365.com/news/man-utd-32-january-signings-ranked",
         "last_score": 20,
-        "last_reason": "Generic ranking listicle with no significant news event or verified transfer developments."
+        "last_reason": "Routine ranking/list article without a meaningful breaking news event."
       }
     },
     "blacklist": {
@@ -22936,6 +22936,18 @@
         "link": "https://frenchfootballweekly.com/2026/12/24/germany-klopp-wants-more-sports-hours-in-german-schools",
         "rejections": 2,
         "reason": "General commentary and opinion on educational policy, lacking immediate football news value."
+      },
+      "url:https://www.football365.com/news/man-utd-32-january-signings-ranked": {
+        "title": "Ranking Man Utd’s 32 January signings from Alexis Sanchez to Bruno Fernandes",
+        "link": "https://www.football365.com/news/man-utd-32-january-signings-ranked",
+        "rejections": 2,
+        "reason": "Routine ranking/list article without a meaningful breaking news event."
+      },
+      "title:ranking man utds 32 january signings from alexis sanchez to bruno fernandes": {
+        "title": "Ranking Man Utd’s 32 January signings from Alexis Sanchez to Bruno Fernandes",
+        "link": "https://www.football365.com/news/man-utd-32-january-signings-ranked",
+        "rejections": 2,
+        "reason": "Routine ranking/list article without a meaningful breaking news event."
       }
     }
   },
@@ -24184,5 +24196,12 @@
     "source": "CaughtOffside",
     "published": "2026-12-24T07:01:08+00:00",
     "sent_at": "2026-12-24T07:06:01.892303+00:00"
+  },
+  "https://as.com/futbol/internacional/hay-caso-mastantuono-f202612-n": {
+    "title": "Hay caso Mastantuono",
+    "normalized_title": "hay caso mastantuono",
+    "source": "AS - Real Madrid",
+    "published": "2026-12-24T07:30:03+00:00",
+    "sent_at": "2026-12-24T07:31:24.486310+00:00"
   }
 }
