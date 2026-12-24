@@ -1,32 +1,4 @@
 {
-  "https://www.bbc.co.uk/sport/football/articles/ck9870ey46d1o": {
-    "title": "Sutton's predictions v Mr Blobby & The Wild Things",
-    "normalized_title": "suttons predictions v mr blobby & the wild things",
-    "source": "BBC Sport",
-    "published": "2026-12-17T17:35:39+00:00",
-    "sent_at": "2026-12-17T17:40:57.641794+00:00"
-  },
-  "https://football-italia.net/conte-criticism-made-me-want-to-die-juventus": {
-    "title": "Conte reveals criticism that ‘made me want to die’ at Juventus",
-    "normalized_title": "conte reveals criticism that made me want to die at juventus",
-    "source": "Football Italia",
-    "published": "2026-12-17T17:36:07+00:00",
-    "sent_at": "2026-12-17T17:41:12.879659+00:00"
-  },
-  "https://bulinews.com/arsenal-reach-agreement-leipzig-star-nusa-over-potential-winter-move": {
-    "title": "Arsenal reach agreement with RB Leipzig star Nusa over potential winter move",
-    "normalized_title": "arsenal reach agreement with rb leipzig star nusa over potential winter move",
-    "source": "Bulinews",
-    "published": "2026-12-17T17:37:00+00:00",
-    "sent_at": "2026-12-17T17:41:31.367222+00:00"
-  },
-  "https://www.footballfancast.com/man-united-transfers-mauricio-pochettino-ivan-toney-january": {
-    "title": "£400k-per-week star ready to consider Man Utd proposal as Pochettino sets out key plan",
-    "normalized_title": "£400k-per-week star ready to consider man utd proposal as pochettino sets out key plan",
-    "source": "FootballFanCast",
-    "published": "2026-12-17T17:40:12+00:00",
-    "sent_at": "2026-12-17T17:41:38.205881+00:00"
-  },
   "https://www.cbssports.com/soccer/news/whats-next-for-endrick-why-young-star-wants-to-leave-real-madrid-and-where-ac-milan-fit-in": {
     "title": "What's next for Endrick? Why young star wants to leave Real Madrid and where AC Milan fit in",
     "normalized_title": "whats next for endrick why young star wants to leave real madrid and where ac milan fit in",
@@ -15570,18 +15542,18 @@
         "last_reason": "Speculative insider report regarding a target's likely destination."
       },
       "url:https://www.footballfancast.com/newcastle-transfers-ruben-vargas-switzerland": {
-        "count": 1,
+        "count": 2,
         "title": "Newcastle make contact over signing Switzerland star as 'important' January bid mooted",
         "link": "https://www.footballfancast.com/newcastle-transfers-ruben-vargas-switzerland",
-        "last_score": 45,
-        "last_reason": "Vague transfer speculation about an early enquiry without a confirmed bid or decisive negotiation."
+        "last_score": 40,
+        "last_reason": "Routine transfer speculation regarding early inquiries and mooted bids without concrete negotiations."
       },
       "title:newcastle make contact over signing switzerland star as important january bid mooted": {
-        "count": 1,
+        "count": 2,
         "title": "Newcastle make contact over signing Switzerland star as 'important' January bid mooted",
         "link": "https://www.footballfancast.com/newcastle-transfers-ruben-vargas-switzerland",
-        "last_score": 45,
-        "last_reason": "Vague transfer speculation about an early enquiry without a confirmed bid or decisive negotiation."
+        "last_score": 40,
+        "last_reason": "Routine transfer speculation regarding early inquiries and mooted bids without concrete negotiations."
       }
     },
     "blacklist": {
@@ -24584,6 +24556,18 @@
         "link": "https://thehardtackle.com/transfer-news/2026/12/24/crystal-palace-set-to-open-talks-to-sign-baris-alper-yilmaz",
         "rejections": 2,
         "reason": "Opening talks and sending negotiators is routine transfer speculation and preliminary interest without a completed deal."
+      },
+      "url:https://www.footballfancast.com/newcastle-transfers-ruben-vargas-switzerland": {
+        "title": "Newcastle make contact over signing Switzerland star as 'important' January bid mooted",
+        "link": "https://www.footballfancast.com/newcastle-transfers-ruben-vargas-switzerland",
+        "rejections": 2,
+        "reason": "Routine transfer speculation regarding early inquiries and mooted bids without concrete negotiations."
+      },
+      "title:newcastle make contact over signing switzerland star as important january bid mooted": {
+        "title": "Newcastle make contact over signing Switzerland star as 'important' January bid mooted",
+        "link": "https://www.footballfancast.com/newcastle-transfers-ruben-vargas-switzerland",
+        "rejections": 2,
+        "reason": "Routine transfer speculation regarding early inquiries and mooted bids without concrete negotiations."
       }
     }
   },
