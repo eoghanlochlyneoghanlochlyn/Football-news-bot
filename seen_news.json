@@ -15535,18 +15535,18 @@
         "last_reason": "Routine transfer speculation regarding ongoing interest and price tags without a confirmed bid or agreement."
       },
       "url:https://www.football365.com/news/liverpool-brighton-star-yankuba-minteh": {
-        "count": 1,
+        "count": 2,
         "title": "Liverpool ‘still’ want Brighton star Yankuba Minteh as Reds attacker looks to escape in January",
         "link": "https://www.football365.com/news/liverpool-brighton-star-yankuba-minteh",
-        "last_score": 58,
-        "last_reason": "Speculative transfer interest without any official bid, agreement, or decisive negotiation."
+        "last_score": 53,
+        "last_reason": "Vague routine transfer tracking and speculation without a confirmed bid or agreement."
       },
       "title:liverpool still want brighton star yankuba minteh as reds attacker looks to escape in january": {
-        "count": 1,
+        "count": 2,
         "title": "Liverpool ‘still’ want Brighton star Yankuba Minteh as Reds attacker looks to escape in January",
         "link": "https://www.football365.com/news/liverpool-brighton-star-yankuba-minteh",
-        "last_score": 58,
-        "last_reason": "Speculative transfer interest without any official bid, agreement, or decisive negotiation."
+        "last_score": 53,
+        "last_reason": "Vague routine transfer tracking and speculation without a confirmed bid or agreement."
       }
     },
     "blacklist": {
@@ -24429,6 +24429,18 @@
         "link": "https://www.footballfancast.com/sunderland-offered-conor-gallagher-agents-work-to-find-him-new-club",
         "rejections": 2,
         "reason": "Vague and speculative report about a player being offered to a club by agents without concrete negotiations or agreements."
+      },
+      "url:https://www.football365.com/news/liverpool-brighton-star-yankuba-minteh": {
+        "title": "Liverpool ‘still’ want Brighton star Yankuba Minteh as Reds attacker looks to escape in January",
+        "link": "https://www.football365.com/news/liverpool-brighton-star-yankuba-minteh",
+        "rejections": 2,
+        "reason": "Vague routine transfer tracking and speculation without a confirmed bid or agreement."
+      },
+      "title:liverpool still want brighton star yankuba minteh as reds attacker looks to escape in january": {
+        "title": "Liverpool ‘still’ want Brighton star Yankuba Minteh as Reds attacker looks to escape in January",
+        "link": "https://www.football365.com/news/liverpool-brighton-star-yankuba-minteh",
+        "rejections": 2,
+        "reason": "Vague routine transfer tracking and speculation without a confirmed bid or agreement."
       }
     }
   },
