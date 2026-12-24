@@ -1,18 +1,4 @@
 {
-  "https://as.com/futbol/primera/puigdemont-homenaje-a-maragall-y-marc-marquez-en-el-barca-real-sociedad-f202612-n": {
-    "title": "Puigdemont, homenaje a Maragall y Marc Márquez en el Barça-Real Sociedad",
-    "normalized_title": "puigdemont homenaje a maragall y marc márquez en el barça-real sociedad",
-    "source": "AS - Barcelona",
-    "published": "2026-12-17T15:36:01+00:00",
-    "sent_at": "2026-12-17T15:41:33.202592+00:00"
-  },
-  "https://www.cbssports.com/soccer/news/marko-mitrovics-youth-movement-pushes-new-england-revolution-to-brink-of-first-mls-cup": {
-    "title": "Marko Mitrovic's youth movement pushes New England Revolution to brink of first MLS Cup",
-    "normalized_title": "marko mitrovics youth movement pushes new england revolution to brink of first mls cup",
-    "source": "CBS Sports",
-    "published": "2026-12-17T15:29:49+00:00",
-    "sent_at": "2026-12-17T15:46:00.333162+00:00"
-  },
   "https://www.transfermarkt.co.uk/kroupi-2nd-jacquet-7th-the-top-10-most-valuable-u21-players-in-the-premier-league/view/news/488435": {
     "title": "Top 10 most valuable wonderkids in the Premier League",
     "normalized_title": "top 10 most valuable wonderkids in the premier league",
@@ -15430,32 +15416,32 @@
         "last_reason": "Routine transfer speculation regarding AS Roma's interest in a loan move for Manchester United's Patrick Dorgu without a finalized deal."
       },
       "url:https://www.football365.com/news/man-utd-dougie-freedman-next-director-of-football-sir-alex-ferguson-target-leaves-saudi": {
-        "count": 1,
+        "count": 2,
         "title": "Man Utd gifted deal Ferguson will love as top target leaves Saudi Arabia",
         "link": "https://www.football365.com/news/man-utd-dougie-freedman-next-director-of-football-sir-alex-ferguson-target-leaves-saudi",
-        "last_score": 38,
-        "last_reason": "Vague clickbait headline and summary lacking concrete details or official confirmation regarding a transfer target."
+        "last_score": 48,
+        "last_reason": "Vague speculative report about a potential transfer opportunity without concrete details or official confirmation."
       },
       "title:man utd gifted deal ferguson will love as top target leaves saudi arabia": {
-        "count": 1,
+        "count": 2,
         "title": "Man Utd gifted deal Ferguson will love as top target leaves Saudi Arabia",
         "link": "https://www.football365.com/news/man-utd-dougie-freedman-next-director-of-football-sir-alex-ferguson-target-leaves-saudi",
-        "last_score": 38,
-        "last_reason": "Vague clickbait headline and summary lacking concrete details or official confirmation regarding a transfer target."
+        "last_score": 48,
+        "last_reason": "Vague speculative report about a potential transfer opportunity without concrete details or official confirmation."
       },
       "url:https://as.com/futbol/primera/mbappe-va-a-por-cristiano-f202612-n": {
-        "count": 1,
+        "count": 2,
         "title": "Mbappé va a por Cristiano",
         "link": "https://as.com/futbol/primera/mbappe-va-a-por-cristiano-f202612-n",
-        "last_score": 40,
-        "last_reason": "Statistical comparison and opinion-style feature analyzing Kylian Mbappé's current goalscoring pace relative to Cristiano Ronaldo, lacking a distinct standalone news event."
+        "last_score": 45,
+        "last_reason": "Statistical comparison and opinion piece regarding Kylian Mbappé's current goalscoring pace compared to Cristiano Ronaldo, lacking a distinct milestone or breaking news event."
       },
       "title:mbappé va a por cristiano": {
-        "count": 1,
+        "count": 2,
         "title": "Mbappé va a por Cristiano",
         "link": "https://as.com/futbol/primera/mbappe-va-a-por-cristiano-f202612-n",
-        "last_score": 40,
-        "last_reason": "Statistical comparison and opinion-style feature analyzing Kylian Mbappé's current goalscoring pace relative to Cristiano Ronaldo, lacking a distinct standalone news event."
+        "last_score": 45,
+        "last_reason": "Statistical comparison and opinion piece regarding Kylian Mbappé's current goalscoring pace compared to Cristiano Ronaldo, lacking a distinct milestone or breaking news event."
       }
     },
     "blacklist": {
@@ -24170,6 +24156,30 @@
         "link": "https://www.football365.com/news/aston-villa-price-emi-buendia-unai-emery",
         "rejections": 2,
         "reason": "Routine transfer speculation regarding a player's price tag and general January window plans without a concrete bid."
+      },
+      "url:https://www.football365.com/news/man-utd-dougie-freedman-next-director-of-football-sir-alex-ferguson-target-leaves-saudi": {
+        "title": "Man Utd gifted deal Ferguson will love as top target leaves Saudi Arabia",
+        "link": "https://www.football365.com/news/man-utd-dougie-freedman-next-director-of-football-sir-alex-ferguson-target-leaves-saudi",
+        "rejections": 2,
+        "reason": "Vague speculative report about a potential transfer opportunity without concrete details or official confirmation."
+      },
+      "title:man utd gifted deal ferguson will love as top target leaves saudi arabia": {
+        "title": "Man Utd gifted deal Ferguson will love as top target leaves Saudi Arabia",
+        "link": "https://www.football365.com/news/man-utd-dougie-freedman-next-director-of-football-sir-alex-ferguson-target-leaves-saudi",
+        "rejections": 2,
+        "reason": "Vague speculative report about a potential transfer opportunity without concrete details or official confirmation."
+      },
+      "url:https://as.com/futbol/primera/mbappe-va-a-por-cristiano-f202612-n": {
+        "title": "Mbappé va a por Cristiano",
+        "link": "https://as.com/futbol/primera/mbappe-va-a-por-cristiano-f202612-n",
+        "rejections": 2,
+        "reason": "Statistical comparison and opinion piece regarding Kylian Mbappé's current goalscoring pace compared to Cristiano Ronaldo, lacking a distinct milestone or breaking news event."
+      },
+      "title:mbappé va a por cristiano": {
+        "title": "Mbappé va a por Cristiano",
+        "link": "https://as.com/futbol/primera/mbappe-va-a-por-cristiano-f202612-n",
+        "rejections": 2,
+        "reason": "Statistical comparison and opinion piece regarding Kylian Mbappé's current goalscoring pace compared to Cristiano Ronaldo, lacking a distinct milestone or breaking news event."
       }
     }
   },
@@ -25635,5 +25645,12 @@
     "source": "CaughtOffside",
     "published": "2026-12-24T15:13:56+00:00",
     "sent_at": "2026-12-24T15:16:06.247056+00:00"
+  },
+  "https://football-italia.net/mancinis-italy-assistant-bonucci-offered-lecce": {
+    "title": "Mancini’s Italy assistant Bonucci offered Lecce job",
+    "normalized_title": "mancinis italy assistant bonucci offered lecce job",
+    "source": "Football Italia",
+    "published": "2026-12-24T15:38:07+00:00",
+    "sent_at": "2026-12-24T15:46:16.155073+00:00"
   }
 }
