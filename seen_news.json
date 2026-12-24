@@ -1,25 +1,4 @@
 {
-  "https://football-italia.net/capello-believes-lazio-will-go-all-the-way": {
-    "title": "Capello believes Lazio will go all the way and names Gattuso’s standout player",
-    "normalized_title": "capello believes lazio will go all the way and names gattusos standout player",
-    "source": "Football Italia",
-    "published": "2026-12-17T09:38:55+00:00",
-    "sent_at": "2026-12-17T09:51:21.633896+00:00"
-  },
-  "https://www.101greatgoals.com/football/tip-of-the-day-tasty-toffees-and-portuguese-delight": {
-    "title": "Tip of the Day: Tasty Toffees and Portuguese delight",
-    "normalized_title": "tip of the day tasty toffees and portuguese delight",
-    "source": "101 Great Goals",
-    "published": "2026-12-17T09:47:43+00:00",
-    "sent_at": "2026-12-17T09:51:28.837575+00:00"
-  },
-  "https://www.football365.com/news/liverpool-special-players-trey-nyoni-steven-gerrard-jamie-redknapp-love": {
-    "title": "Liverpool told they have ‘one of the special players’ who Gerrard and Redknapp love",
-    "normalized_title": "liverpool told they have one of the special players who gerrard and redknapp love",
-    "source": "Football365",
-    "published": "2026-12-17T09:49:52+00:00",
-    "sent_at": "2026-12-17T09:51:37.664925+00:00"
-  },
   "https://www.bbc.co.uk/sport/football/articles/cm20qyn31l4zo": {
     "title": "Will Sheikh Mansour be forced to sell Man City?",
     "normalized_title": "will sheikh mansour be forced to sell man city",
@@ -15234,18 +15213,18 @@
         "last_reason": "Internal discussions without active negotiations or formal bids do not meet the threshold for a major transfer development."
       },
       "url:https://football-italia.net/napoli-transfer-strategy-change-de-laurentiis": {
-        "count": 1,
+        "count": 2,
         "title": "How Napoli transfer strategy might change after De Laurentiis’ outburst",
         "link": "https://football-italia.net/napoli-transfer-strategy-change-de-laurentiis",
-        "last_score": 50,
-        "last_reason": "Presidential comments confirming the current coach will not be sacked, lacking a definitive club governance or strategic decision change."
+        "last_score": 65,
+        "last_reason": "The report discusses a club president's public outburst and confirmation of backing the coach, but lacks concrete formal decisions regarding squad or management changes."
       },
       "title:how napoli transfer strategy might change after de laurentiis outburst": {
-        "count": 1,
+        "count": 2,
         "title": "How Napoli transfer strategy might change after De Laurentiis’ outburst",
         "link": "https://football-italia.net/napoli-transfer-strategy-change-de-laurentiis",
-        "last_score": 50,
-        "last_reason": "Presidential comments confirming the current coach will not be sacked, lacking a definitive club governance or strategic decision change."
+        "last_score": 65,
+        "last_reason": "The report discusses a club president's public outburst and confirmation of backing the coach, but lacks concrete formal decisions regarding squad or management changes."
       },
       "url:https://www.101greatgoals.com/news/tip-of-the-day-spurs-celtics-nuggets-christmas-nba-treble": {
         "count": 2,
@@ -23552,6 +23531,18 @@
         "link": "https://www.football365.com/news/liverpool-man-utd-want-arsenal-star-as-arteta-reaches-verdict-on-january-transfer",
         "rejections": 2,
         "reason": "Vague transfer interest linking an Arsenal defender to Liverpool and Manchester United without concrete bids or advanced negotiations."
+      },
+      "url:https://football-italia.net/napoli-transfer-strategy-change-de-laurentiis": {
+        "title": "How Napoli transfer strategy might change after De Laurentiis’ outburst",
+        "link": "https://football-italia.net/napoli-transfer-strategy-change-de-laurentiis",
+        "rejections": 2,
+        "reason": "The report discusses a club president's public outburst and confirmation of backing the coach, but lacks concrete formal decisions regarding squad or management changes."
+      },
+      "title:how napoli transfer strategy might change after de laurentiis outburst": {
+        "title": "How Napoli transfer strategy might change after De Laurentiis’ outburst",
+        "link": "https://football-italia.net/napoli-transfer-strategy-change-de-laurentiis",
+        "rejections": 2,
+        "reason": "The report discusses a club president's public outburst and confirmation of backing the coach, but lacks concrete formal decisions regarding squad or management changes."
       }
     }
   },
