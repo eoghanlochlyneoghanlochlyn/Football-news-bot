@@ -15031,18 +15031,32 @@
         "last_reason": "The report discusses routine transfer speculation and vague interest regarding a player transfer without a confirmed bid, signed contract, or decisive negotiation."
       },
       "url:https://www.caughtoffside.com/2026/12/24/mikel-arteta-breaks-silence-on-kai-havertz-future-interest": {
-        "count": 1,
+        "count": 2,
         "title": "Mikel Arteta breaks silence on Kai Havertz future amid Bayern Munich interest",
         "link": "https://www.caughtoffside.com/2026/12/24/mikel-arteta-breaks-silence-on-kai-havertz-future-interest",
         "last_score": 63,
-        "last_reason": "Routine manager comments addressing general transfer speculation and contract status without any definitive transfer news or decisive negotiation."
+        "last_reason": "The story only contains routine manager comments expressing happiness with a player and generic remarks about a contract situation, lacking any official transfer, bid, or decisive negotiation."
       },
       "title:mikel arteta breaks silence on kai havertz future amid bayern munich interest": {
-        "count": 1,
+        "count": 2,
         "title": "Mikel Arteta breaks silence on Kai Havertz future amid Bayern Munich interest",
         "link": "https://www.caughtoffside.com/2026/12/24/mikel-arteta-breaks-silence-on-kai-havertz-future-interest",
         "last_score": 63,
-        "last_reason": "Routine manager comments addressing general transfer speculation and contract status without any definitive transfer news or decisive negotiation."
+        "last_reason": "The story only contains routine manager comments expressing happiness with a player and generic remarks about a contract situation, lacking any official transfer, bid, or decisive negotiation."
+      },
+      "url:https://www.fourfourtwo.com/quiz/quickfire-quiz-274": {
+        "count": 1,
+        "title": "Quickfire Quiz 274: Can you answer 10 questions in 90 seconds?",
+        "link": "https://www.fourfourtwo.com/quiz/quickfire-quiz-274",
+        "last_score": 10,
+        "last_reason": "The item is a trivia quiz, which is explicitly excluded from publication."
+      },
+      "title:quickfire quiz 274 can you answer 10 questions in 90 seconds": {
+        "count": 1,
+        "title": "Quickfire Quiz 274: Can you answer 10 questions in 90 seconds?",
+        "link": "https://www.fourfourtwo.com/quiz/quickfire-quiz-274",
+        "last_score": 10,
+        "last_reason": "The item is a trivia quiz, which is explicitly excluded from publication."
       }
     },
     "blacklist": {
@@ -22485,6 +22499,18 @@
         "link": "https://thehardtackle.com/transfer-news/2026/12/24/manchester-city-front-runners-to-sign-holmes-junior-amid-barcelona-links",
         "rejections": 2,
         "reason": "The report discusses routine transfer speculation and vague interest regarding a player transfer without a confirmed bid, signed contract, or decisive negotiation."
+      },
+      "url:https://www.caughtoffside.com/2026/12/24/mikel-arteta-breaks-silence-on-kai-havertz-future-interest": {
+        "title": "Mikel Arteta breaks silence on Kai Havertz future amid Bayern Munich interest",
+        "link": "https://www.caughtoffside.com/2026/12/24/mikel-arteta-breaks-silence-on-kai-havertz-future-interest",
+        "rejections": 2,
+        "reason": "The story only contains routine manager comments expressing happiness with a player and generic remarks about a contract situation, lacking any official transfer, bid, or decisive negotiation."
+      },
+      "title:mikel arteta breaks silence on kai havertz future amid bayern munich interest": {
+        "title": "Mikel Arteta breaks silence on Kai Havertz future amid Bayern Munich interest",
+        "link": "https://www.caughtoffside.com/2026/12/24/mikel-arteta-breaks-silence-on-kai-havertz-future-interest",
+        "rejections": 2,
+        "reason": "The story only contains routine manager comments expressing happiness with a player and generic remarks about a contract situation, lacking any official transfer, bid, or decisive negotiation."
       }
     }
   },
