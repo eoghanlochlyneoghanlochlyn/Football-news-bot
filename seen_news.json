@@ -15409,18 +15409,60 @@
         "last_reason": "Routine match predictions and expert punditry content which is explicitly excluded."
       },
       "url:https://www.football365.com/news/man-utd-transfer-news-fabrizio-romano-january-budget-update-zirkzee-dorgu-exits": {
-        "count": 1,
+        "count": 2,
         "title": "Man Utd: Fabrizio Romano drops positive update on January budget amid double exit truth",
         "link": "https://www.football365.com/news/man-utd-transfer-news-fabrizio-romano-january-budget-update-zirkzee-dorgu-exits",
-        "last_score": 68,
-        "last_reason": "Routine transfer speculation regarding January budgets and potential player sales."
+        "last_score": 58,
+        "last_reason": "Routine speculation and updates regarding a January budget and potential sales."
       },
       "title:man utd fabrizio romano drops positive update on january budget amid double exit truth": {
-        "count": 1,
+        "count": 2,
         "title": "Man Utd: Fabrizio Romano drops positive update on January budget amid double exit truth",
         "link": "https://www.football365.com/news/man-utd-transfer-news-fabrizio-romano-january-budget-update-zirkzee-dorgu-exits",
+        "last_score": 58,
+        "last_reason": "Routine speculation and updates regarding a January budget and potential sales."
+      },
+      "url:https://football-italia.net/inter-simakan-atletico-madrid-le-normand-2027": {
+        "count": 1,
+        "title": "Inter target Simakan as Atletico Madrid open door to Le Normand exit",
+        "link": "https://football-italia.net/inter-simakan-atletico-madrid-le-normand-2027",
         "last_score": 68,
-        "last_reason": "Routine transfer speculation regarding January budgets and potential player sales."
+        "last_reason": "Reports of general interest and exploratory contact without a confirmed bid or decisive negotiation."
+      },
+      "title:inter target simakan as atletico madrid open door to le normand exit": {
+        "count": 1,
+        "title": "Inter target Simakan as Atletico Madrid open door to Le Normand exit",
+        "link": "https://football-italia.net/inter-simakan-atletico-madrid-le-normand-2027",
+        "last_score": 68,
+        "last_reason": "Reports of general interest and exploratory contact without a confirmed bid or decisive negotiation."
+      },
+      "url:https://www.football365.com/news/liverpool-man-utd-balde-barcelona-chooses-offer": {
+        "count": 1,
+        "title": "Liverpool or Man Utd? La Liga star ‘chooses’ between PL duo after ‘offer’",
+        "link": "https://www.football365.com/news/liverpool-man-utd-balde-barcelona-chooses-offer",
+        "last_score": 53,
+        "last_reason": "Vague transfer speculation about a player choice between clubs without official confirmation."
+      },
+      "title:liverpool or man utd la liga star chooses between pl duo after offer": {
+        "count": 1,
+        "title": "Liverpool or Man Utd? La Liga star ‘chooses’ between PL duo after ‘offer’",
+        "link": "https://www.football365.com/news/liverpool-man-utd-balde-barcelona-chooses-offer",
+        "last_score": 53,
+        "last_reason": "Vague transfer speculation about a player choice between clubs without official confirmation."
+      },
+      "url:https://www.football365.com/news/chelsea-pushing-former-liverpool-defender-jarell-quansah-concerns-wesley-fofana": {
+        "count": 1,
+        "title": "Chelsea pushing for former Liverpool star as ‘concerns’ over Blues defender revealed",
+        "link": "https://www.football365.com/news/chelsea-pushing-former-liverpool-defender-jarell-quansah-concerns-wesley-fofana",
+        "last_score": 58,
+        "last_reason": "Unconfirmed tracking of interest and routine transfer speculation regarding January targets."
+      },
+      "title:chelsea pushing for former liverpool star as concerns over blues defender revealed": {
+        "count": 1,
+        "title": "Chelsea pushing for former Liverpool star as ‘concerns’ over Blues defender revealed",
+        "link": "https://www.football365.com/news/chelsea-pushing-former-liverpool-defender-jarell-quansah-concerns-wesley-fofana",
+        "last_score": 58,
+        "last_reason": "Unconfirmed tracking of interest and routine transfer speculation regarding January targets."
       }
     },
     "blacklist": {
@@ -23991,6 +24033,18 @@
         "link": "https://www.bbc.co.uk/sport/football/articles/cme33101z2pzo",
         "rejections": 2,
         "reason": "Routine match predictions and expert punditry content which is explicitly excluded."
+      },
+      "url:https://www.football365.com/news/man-utd-transfer-news-fabrizio-romano-january-budget-update-zirkzee-dorgu-exits": {
+        "title": "Man Utd: Fabrizio Romano drops positive update on January budget amid double exit truth",
+        "link": "https://www.football365.com/news/man-utd-transfer-news-fabrizio-romano-january-budget-update-zirkzee-dorgu-exits",
+        "rejections": 2,
+        "reason": "Routine speculation and updates regarding a January budget and potential sales."
+      },
+      "title:man utd fabrizio romano drops positive update on january budget amid double exit truth": {
+        "title": "Man Utd: Fabrizio Romano drops positive update on January budget amid double exit truth",
+        "link": "https://www.football365.com/news/man-utd-transfer-news-fabrizio-romano-january-budget-update-zirkzee-dorgu-exits",
+        "rejections": 2,
+        "reason": "Routine speculation and updates regarding a January budget and potential sales."
       }
     }
   },
