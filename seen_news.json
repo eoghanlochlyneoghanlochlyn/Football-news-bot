@@ -1,18 +1,4 @@
 {
-  "https://football-italia.net/viery-makes-peace-with-mctominay-cup-clash": {
-    "title": "Viery makes peace with McTominay after violent Coppa Italia clash",
-    "normalized_title": "viery makes peace with mctominay after violent coppa italia clash",
-    "source": "Football Italia",
-    "published": "2026-12-17T10:53:12+00:00",
-    "sent_at": "2026-12-17T11:01:40.057549+00:00"
-  },
-  "https://www.bbc.co.uk/sport/football/articles/cp30ggvqj0do": {
-    "title": "How to follow the Premier League on the BBC this weekend",
-    "normalized_title": "how to follow the premier league on the bbc this weekend",
-    "source": "BBC Sport",
-    "published": "2026-12-17T10:57:33+00:00",
-    "sent_at": "2026-12-17T11:01:47.877808+00:00"
-  },
   "https://www.fourfourtwo.com/person/player/harry-mckirdy-interview-i-saw-the-ref-at-the-train-station-in-his-school-shoes-chased-him-down-platform-four-and-exploded-at-him-viral-undr-the-cosh-podcast-guest-describes-shocking-career-moment": {
     "title": "Harry McKirdy interview: “I saw the ref at the train station in his school shoes, chased him down platform four and exploded at him!” Viral Undr The Cosh podcast guest describes shocking career moment",
     "normalized_title": "harry mckirdy interview i saw the ref at the train station in his school shoes chased him down platform four and exploded at him viral undr the cosh podcast guest describes shocking career moment",
@@ -15353,18 +15339,32 @@
         "last_reason": "Promotional or lifestyle piece about an event at the Santiago Bernabéu stadium rather than football news."
       },
       "url:https://www.fourfourtwo.com/competition/buy-hold-sell-or-avoid-fpl-expert-reveals-festive-transfers-cheat-sheet-ahead-of-christmas-fixtures": {
-        "count": 1,
+        "count": 2,
         "title": "Buy, Hold, Sell - or AVOID: FPL expert reveals festive transfers cheat sheet ahead of Christmas fixtures",
         "link": "https://www.fourfourtwo.com/competition/buy-hold-sell-or-avoid-fpl-expert-reveals-festive-transfers-cheat-sheet-ahead-of-christmas-fixtures",
         "last_score": 15,
-        "last_reason": "Fantasy Premier League guide and tactical advice, which falls under routine content and explicitly excluded fantasy football coverage."
+        "last_reason": "Fantasy football expert guide and transfer advice for a game, not real-world football news."
       },
       "title:buy hold sell - or avoid fpl expert reveals festive transfers cheat sheet ahead of christmas fixtures": {
-        "count": 1,
+        "count": 2,
         "title": "Buy, Hold, Sell - or AVOID: FPL expert reveals festive transfers cheat sheet ahead of Christmas fixtures",
         "link": "https://www.fourfourtwo.com/competition/buy-hold-sell-or-avoid-fpl-expert-reveals-festive-transfers-cheat-sheet-ahead-of-christmas-fixtures",
         "last_score": 15,
-        "last_reason": "Fantasy Premier League guide and tactical advice, which falls under routine content and explicitly excluded fantasy football coverage."
+        "last_reason": "Fantasy football expert guide and transfer advice for a game, not real-world football news."
+      },
+      "url:https://www.fourfourtwo.com/products-kit/this-shirt-is-like-a-favourite-film-each-time-you-watch-it-or-take-a-look-you-notice-something-you-hadnt-seen-before-luton-town-home-1979-80-the-shirts-a-bit-special-6": {
+        "count": 1,
+        "title": "\"This shirt is like a favourite film – each time you watch it or take a look you notice something you hadn’t seen before\" Luton Town Home 1979-80 – The Shirt's A Bit Special #6",
+        "link": "https://www.fourfourtwo.com/products-kit/this-shirt-is-like-a-favourite-film-each-time-you-watch-it-or-take-a-look-you-notice-something-you-hadnt-seen-before-luton-town-home-1979-80-the-shirts-a-bit-special-6",
+        "last_score": 10,
+        "last_reason": "Retro football shirt retrospective article, which falls under promotional or evergreen content rather than current news."
+      },
+      "title:this shirt is like a favourite film – each time you watch it or take a look you notice something you hadnt seen before luton town home 1979-80 – the shirts a bit special #6": {
+        "count": 1,
+        "title": "\"This shirt is like a favourite film – each time you watch it or take a look you notice something you hadn’t seen before\" Luton Town Home 1979-80 – The Shirt's A Bit Special #6",
+        "link": "https://www.fourfourtwo.com/products-kit/this-shirt-is-like-a-favourite-film-each-time-you-watch-it-or-take-a-look-you-notice-something-you-hadnt-seen-before-luton-town-home-1979-80-the-shirts-a-bit-special-6",
+        "last_score": 10,
+        "last_reason": "Retro football shirt retrospective article, which falls under promotional or evergreen content rather than current news."
       }
     },
     "blacklist": {
@@ -23611,6 +23611,18 @@
         "link": "https://as.com/actualidad/sociedad/fantasia-en-el-bernabeu-f202612-n",
         "rejections": 2,
         "reason": "Promotional or lifestyle piece about an event at the Santiago Bernabéu stadium rather than football news."
+      },
+      "url:https://www.fourfourtwo.com/competition/buy-hold-sell-or-avoid-fpl-expert-reveals-festive-transfers-cheat-sheet-ahead-of-christmas-fixtures": {
+        "title": "Buy, Hold, Sell - or AVOID: FPL expert reveals festive transfers cheat sheet ahead of Christmas fixtures",
+        "link": "https://www.fourfourtwo.com/competition/buy-hold-sell-or-avoid-fpl-expert-reveals-festive-transfers-cheat-sheet-ahead-of-christmas-fixtures",
+        "rejections": 2,
+        "reason": "Fantasy football expert guide and transfer advice for a game, not real-world football news."
+      },
+      "title:buy hold sell - or avoid fpl expert reveals festive transfers cheat sheet ahead of christmas fixtures": {
+        "title": "Buy, Hold, Sell - or AVOID: FPL expert reveals festive transfers cheat sheet ahead of Christmas fixtures",
+        "link": "https://www.fourfourtwo.com/competition/buy-hold-sell-or-avoid-fpl-expert-reveals-festive-transfers-cheat-sheet-ahead-of-christmas-fixtures",
+        "rejections": 2,
+        "reason": "Fantasy football expert guide and transfer advice for a game, not real-world football news."
       }
     }
   },
