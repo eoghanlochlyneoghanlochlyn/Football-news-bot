@@ -15360,18 +15360,18 @@
         "last_reason": "Vague summary mentioning a setback for young player Alessandro Longoni without specifying an injury or definitive news."
       },
       "url:https://www.football365.com/news/liverpool-romano-message-rio-ngumoha-bayern-munich-sign": {
-        "count": 1,
+        "count": 2,
         "title": "Romano reveals Liverpool ‘message’ over Rio Ngomoha future as Bayern ‘try sign the player’",
         "link": "https://www.football365.com/news/liverpool-romano-message-rio-ngumoha-bayern-munich-sign",
-        "last_score": 53,
-        "last_reason": "Routine transfer speculation and reported messages without a confirmed agreement or official club decision."
+        "last_score": 48,
+        "last_reason": "Relies on vague transfer speculation and recycled remarks regarding Rio Ngumoha's future without a confirmed development."
       },
       "title:romano reveals liverpool message over rio ngomoha future as bayern try sign the player": {
-        "count": 1,
+        "count": 2,
         "title": "Romano reveals Liverpool ‘message’ over Rio Ngomoha future as Bayern ‘try sign the player’",
         "link": "https://www.football365.com/news/liverpool-romano-message-rio-ngumoha-bayern-munich-sign",
-        "last_score": 53,
-        "last_reason": "Routine transfer speculation and reported messages without a confirmed agreement or official club decision."
+        "last_score": 48,
+        "last_reason": "Relies on vague transfer speculation and recycled remarks regarding Rio Ngumoha's future without a confirmed development."
       }
     },
     "blacklist": {
@@ -23798,6 +23798,18 @@
         "link": "https://frenchfootballweekly.com/2026/12/24/psg-hard-blow-for-alessandro-longoni",
         "rejections": 2,
         "reason": "Vague summary mentioning a setback for young player Alessandro Longoni without specifying an injury or definitive news."
+      },
+      "url:https://www.football365.com/news/liverpool-romano-message-rio-ngumoha-bayern-munich-sign": {
+        "title": "Romano reveals Liverpool ‘message’ over Rio Ngomoha future as Bayern ‘try sign the player’",
+        "link": "https://www.football365.com/news/liverpool-romano-message-rio-ngumoha-bayern-munich-sign",
+        "rejections": 2,
+        "reason": "Relies on vague transfer speculation and recycled remarks regarding Rio Ngumoha's future without a confirmed development."
+      },
+      "title:romano reveals liverpool message over rio ngomoha future as bayern try sign the player": {
+        "title": "Romano reveals Liverpool ‘message’ over Rio Ngomoha future as Bayern ‘try sign the player’",
+        "link": "https://www.football365.com/news/liverpool-romano-message-rio-ngumoha-bayern-munich-sign",
+        "rejections": 2,
+        "reason": "Relies on vague transfer speculation and recycled remarks regarding Rio Ngumoha's future without a confirmed development."
       }
     }
   },
