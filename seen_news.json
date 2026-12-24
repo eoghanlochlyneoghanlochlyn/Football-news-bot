@@ -1,11 +1,4 @@
 {
-  "https://football-italia.net/galliani-has-full-faith-in-italy-coach-mancini": {
-    "title": "Galliani has ‘full faith’ in Italy coach Mancini and aims for EURO 2028 victory",
-    "normalized_title": "galliani has full faith in italy coach mancini and aims for euro 2028 victory",
-    "source": "Football Italia",
-    "published": "2026-12-17T16:35:29+00:00",
-    "sent_at": "2026-12-17T16:36:01.706060+00:00"
-  },
   "https://www.caughtoffside.com/2026/12/17/tottenham-omar-marmoush-permanent-transfer-condition-matt-law": {
     "title": "Matt Law reveals the only condition Tottenham need to meet to complete £60m signing of 37-goal striker",
     "normalized_title": "matt law reveals the only condition tottenham need to meet to complete £60m signing of 37-goal striker",
@@ -15519,6 +15512,20 @@
         "link": "https://www.cbssports.com/soccer/news/efl-boxing-day-preview-notable-storylines-how-to-watch-to-watch-championship",
         "last_score": 10,
         "last_reason": "Routine match preview and how-to-watch guide for lower-tier English fixtures."
+      },
+      "url:https://bulinews.com/that-dream-bayern-ceo-dreesen-aims-for-100-000-capacity-allianz-arena": {
+        "count": 1,
+        "title": "\"That's my dream\" – Bayern CEO Dreesen aims for 100,000 capacity Allianz Arena",
+        "link": "https://bulinews.com/that-dream-bayern-ceo-dreesen-aims-for-100-000-capacity-allianz-arena",
+        "last_score": 53,
+        "last_reason": "Generic executive comment about a long-term stadium expansion dream with no concrete plans or decisions."
+      },
+      "title:thats my dream – bayern ceo dreesen aims for 100000 capacity allianz arena": {
+        "count": 1,
+        "title": "\"That's my dream\" – Bayern CEO Dreesen aims for 100,000 capacity Allianz Arena",
+        "link": "https://bulinews.com/that-dream-bayern-ceo-dreesen-aims-for-100-000-capacity-allianz-arena",
+        "last_score": 53,
+        "last_reason": "Generic executive comment about a long-term stadium expansion dream with no concrete plans or decisions."
       }
     },
     "blacklist": {
