@@ -1,11 +1,4 @@
 {
-  "https://www.football365.com/news/erling-haaland-man-city-excited-barcelona-transfer-three-important-factors": {
-    "title": "Erling Haaland ‘excited’ for potential Barcelona move as ‘three important factors’ are revealed",
-    "normalized_title": "erling haaland excited for potential barcelona move as three important factors are revealed",
-    "source": "Football365",
-    "published": "2026-12-17T11:06:36+00:00",
-    "sent_at": "2026-12-17T11:11:10.807708+00:00"
-  },
   "https://www.footballfancast.com/exclusive-william-gallas-questions-arsenal-star-gyokeres": {
     "title": "Exclusive: William Gallas questions £63m Arsenal signing",
     "normalized_title": "exclusive william gallas questions £63m arsenal signing",
@@ -15353,32 +15346,32 @@
         "last_reason": "This is a nostalgic feature article about a historical retro football shirt, which does not constitute current hard news."
       },
       "url:https://www.football365.com/news/man-city-ffp-appeal-decision-update-punishment-claim": {
-        "count": 1,
+        "count": 2,
         "title": "Man City FFP: Expert gives appeal decision update after incredible City punishment claim is made",
         "link": "https://www.football365.com/news/man-city-ffp-appeal-decision-update-punishment-claim",
         "last_score": 53,
-        "last_reason": "Vague speculative update on an ongoing legal/disciplinary appeal process without delivering concrete new outcomes."
+        "last_reason": "Vague update regarding an appeal process without decisive new legal or financial rulings."
       },
       "title:man city ffp expert gives appeal decision update after incredible city punishment claim is made": {
-        "count": 1,
+        "count": 2,
         "title": "Man City FFP: Expert gives appeal decision update after incredible City punishment claim is made",
         "link": "https://www.football365.com/news/man-city-ffp-appeal-decision-update-punishment-claim",
         "last_score": 53,
-        "last_reason": "Vague speculative update on an ongoing legal/disciplinary appeal process without delivering concrete new outcomes."
+        "last_reason": "Vague update regarding an appeal process without decisive new legal or financial rulings."
       },
       "url:https://bulinews.com/tried-motivate-wirtz-credits-klopp-for-strong-premier-league-form": {
-        "count": 1,
+        "count": 2,
         "title": "\"He tried to motivate me\" – Wirtz credits Klopp for strong Premier League form",
         "link": "https://bulinews.com/tried-motivate-wirtz-credits-klopp-for-strong-premier-league-form",
         "last_score": 30,
-        "last_reason": "Routine player interview quotes regarding past motivation and monthly awards rather than breaking news."
+        "last_reason": "Routine player interview and reflections on a monthly award."
       },
       "title:he tried to motivate me – wirtz credits klopp for strong premier league form": {
-        "count": 1,
+        "count": 2,
         "title": "\"He tried to motivate me\" – Wirtz credits Klopp for strong Premier League form",
         "link": "https://bulinews.com/tried-motivate-wirtz-credits-klopp-for-strong-premier-league-form",
         "last_score": 30,
-        "last_reason": "Routine player interview quotes regarding past motivation and monthly awards rather than breaking news."
+        "last_reason": "Routine player interview and reflections on a monthly award."
       }
     },
     "blacklist": {
@@ -23649,6 +23642,30 @@
         "link": "https://www.fourfourtwo.com/products-kit/this-shirt-is-like-a-favourite-film-each-time-you-watch-it-or-take-a-look-you-notice-something-you-hadnt-seen-before-luton-town-home-1979-80-the-shirts-a-bit-special-6",
         "rejections": 2,
         "reason": "This is a nostalgic feature article about a historical retro football shirt, which does not constitute current hard news."
+      },
+      "url:https://www.football365.com/news/man-city-ffp-appeal-decision-update-punishment-claim": {
+        "title": "Man City FFP: Expert gives appeal decision update after incredible City punishment claim is made",
+        "link": "https://www.football365.com/news/man-city-ffp-appeal-decision-update-punishment-claim",
+        "rejections": 2,
+        "reason": "Vague update regarding an appeal process without decisive new legal or financial rulings."
+      },
+      "title:man city ffp expert gives appeal decision update after incredible city punishment claim is made": {
+        "title": "Man City FFP: Expert gives appeal decision update after incredible City punishment claim is made",
+        "link": "https://www.football365.com/news/man-city-ffp-appeal-decision-update-punishment-claim",
+        "rejections": 2,
+        "reason": "Vague update regarding an appeal process without decisive new legal or financial rulings."
+      },
+      "url:https://bulinews.com/tried-motivate-wirtz-credits-klopp-for-strong-premier-league-form": {
+        "title": "\"He tried to motivate me\" – Wirtz credits Klopp for strong Premier League form",
+        "link": "https://bulinews.com/tried-motivate-wirtz-credits-klopp-for-strong-premier-league-form",
+        "rejections": 2,
+        "reason": "Routine player interview and reflections on a monthly award."
+      },
+      "title:he tried to motivate me – wirtz credits klopp for strong premier league form": {
+        "title": "\"He tried to motivate me\" – Wirtz credits Klopp for strong Premier League form",
+        "link": "https://bulinews.com/tried-motivate-wirtz-credits-klopp-for-strong-premier-league-form",
+        "rejections": 2,
+        "reason": "Routine player interview and reflections on a monthly award."
       }
     }
   },
@@ -25016,5 +25033,12 @@
     "source": "Football Italia",
     "published": "2026-12-24T10:50:12+00:00",
     "sent_at": "2026-12-24T10:51:20.262584+00:00"
+  },
+  "https://www.caughtoffside.com/2026/12/24/just-in-liverpool-step-up-recruitment-overhaul-spaniard": {
+    "title": "Just in: Liverpool step up recruitment overhaul with move for highly rated Spaniard",
+    "normalized_title": "just in liverpool step up recruitment overhaul with move for highly rated spaniard",
+    "source": "CaughtOffside",
+    "published": "2026-12-24T11:13:05+00:00",
+    "sent_at": "2026-12-24T11:16:09.594190+00:00"
   }
 }
