@@ -15157,18 +15157,46 @@
         "last_reason": "This is a call for user stories and a retrospective feature, not a significant news event or important football development."
       },
       "url:https://www.caughtoffside.com/2026/12/24/report-man-united-target-23-year-old-defender-crisis": {
-        "count": 1,
+        "count": 2,
         "title": "Report: Man United target 23-year-old defender to address defensive crisis",
         "link": "https://www.caughtoffside.com/2026/12/24/report-man-united-target-23-year-old-defender-crisis",
         "last_score": 63,
-        "last_reason": "Routine transfer speculation regarding general interest without a confirmed bid, agreement, or decisive negotiation."
+        "last_reason": "Routine transfer speculation regarding general interest and scouting without any confirmed bid or decisive negotiation."
       },
       "title:report man united target 23-year-old defender to address defensive crisis": {
-        "count": 1,
+        "count": 2,
         "title": "Report: Man United target 23-year-old defender to address defensive crisis",
         "link": "https://www.caughtoffside.com/2026/12/24/report-man-united-target-23-year-old-defender-crisis",
         "last_score": 63,
-        "last_reason": "Routine transfer speculation regarding general interest without a confirmed bid, agreement, or decisive negotiation."
+        "last_reason": "Routine transfer speculation regarding general interest and scouting without any confirmed bid or decisive negotiation."
+      },
+      "url:https://www.football365.com/news/pochettino-and-iraola-should-get-same-patience-as-winning-bell-end": {
+        "count": 1,
+        "title": "Pochettino and Iraola should get same patience as ‘winning bell-end’",
+        "link": "https://www.football365.com/news/pochettino-and-iraola-should-get-same-patience-as-winning-bell-end",
+        "last_score": 20,
+        "last_reason": "Generic opinion piece comparing managerial patience and does not contain significant news."
+      },
+      "title:pochettino and iraola should get same patience as winning bell-end": {
+        "count": 1,
+        "title": "Pochettino and Iraola should get same patience as ‘winning bell-end’",
+        "link": "https://www.football365.com/news/pochettino-and-iraola-should-get-same-patience-as-winning-bell-end",
+        "last_score": 20,
+        "last_reason": "Generic opinion piece comparing managerial patience and does not contain significant news."
+      },
+      "url:https://www.caughtoffside.com/2026/12/24/romano-delivers-blow-to-liverpools-january-transfer-hopes": {
+        "count": 1,
+        "title": "“Only one team in his head” – Romano delivers blow to Liverpool’s January transfer hopes",
+        "link": "https://www.caughtoffside.com/2026/12/24/romano-delivers-blow-to-liverpools-january-transfer-hopes",
+        "last_score": 65,
+        "last_reason": "Recycled transfer speculation and reports of player preference without an official agreement or completed transfer."
+      },
+      "title:only one team in his head – romano delivers blow to liverpools january transfer hopes": {
+        "count": 1,
+        "title": "“Only one team in his head” – Romano delivers blow to Liverpool’s January transfer hopes",
+        "link": "https://www.caughtoffside.com/2026/12/24/romano-delivers-blow-to-liverpools-january-transfer-hopes",
+        "last_score": 65,
+        "last_reason": "Recycled transfer speculation and reports of player preference without an official agreement or completed transfer."
       }
     },
     "blacklist": {
@@ -22719,6 +22747,18 @@
         "link": "https://www.bbc.co.uk/sport/football/articles/c5vg21m8emlro",
         "rejections": 2,
         "reason": "This is a call for user stories and a retrospective feature, not a significant news event or important football development."
+      },
+      "url:https://www.caughtoffside.com/2026/12/24/report-man-united-target-23-year-old-defender-crisis": {
+        "title": "Report: Man United target 23-year-old defender to address defensive crisis",
+        "link": "https://www.caughtoffside.com/2026/12/24/report-man-united-target-23-year-old-defender-crisis",
+        "rejections": 2,
+        "reason": "Routine transfer speculation regarding general interest and scouting without any confirmed bid or decisive negotiation."
+      },
+      "title:report man united target 23-year-old defender to address defensive crisis": {
+        "title": "Report: Man United target 23-year-old defender to address defensive crisis",
+        "link": "https://www.caughtoffside.com/2026/12/24/report-man-united-target-23-year-old-defender-crisis",
+        "rejections": 2,
+        "reason": "Routine transfer speculation regarding general interest and scouting without any confirmed bid or decisive negotiation."
       }
     }
   },
