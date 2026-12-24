@@ -1,25 +1,4 @@
 {
-  "https://as.com/futbol/primera/nuevo-robo-en-la-casa-de-kounde-f202612-n": {
-    "title": "Nuevo robo en la casa de Koundé",
-    "normalized_title": "nuevo robo en la casa de koundé",
-    "source": "AS - Barcelona",
-    "published": "2026-12-17T11:53:43+00:00",
-    "sent_at": "2026-12-17T12:50:55.948690+00:00"
-  },
-  "https://as.com/futbol/copa_del_rey/equipos-clasificados-para-octavos-de-la-copa-del-rey-condicionantes-y-a-quien-se-puede-enfrentar-cada-equipo-f202612-n-2": {
-    "title": "Equipos clasificados para octavos de la Copa del Rey: condicionantes y a quién se puede enfrentar cada equipo",
-    "normalized_title": "equipos clasificados para octavos de la copa del rey condicionantes y a quién se puede enfrentar cada equipo",
-    "source": "AS - Real Madrid",
-    "published": "2026-12-17T12:10:19+00:00",
-    "sent_at": "2026-12-17T12:51:04.546458+00:00"
-  },
-  "https://www.101greatgoals.com/football/premier-league/exclusive-teddy-sheringham-backs-pochettino-to-save-man-united-fears-carnage-arsenal": {
-    "title": "EXCLUSIVE: Sheringham backs Pochettino to save Man United but fears ‘carnage’ at Arsenal on Sunday",
-    "normalized_title": "exclusive sheringham backs pochettino to save man united but fears carnage at arsenal on sunday",
-    "source": "101 Great Goals",
-    "published": "2026-12-17T12:47:51+00:00",
-    "sent_at": "2026-12-17T12:51:11.304223+00:00"
-  },
   "https://football-italia.net/allegri-job-back-under-threat-coppa-italia": {
     "title": "Allegri job back under threat after Napoli’s Coppa Italia elimination by Fiorentina",
     "normalized_title": "allegri job back under threat after napolis coppa italia elimination by fiorentina",
@@ -15374,18 +15353,32 @@
         "last_reason": "Speculative long-term summer 2027 transfer planning and general interest rather than a confirmed bid or decisive negotiation."
       },
       "url:https://thehardtackle.com/transfer-news/2026/12/24/manchester-united-make-approach-for-gleison-bremer-move-price-revealed": {
-        "count": 1,
+        "count": 2,
         "title": "Manchester United make approach for Gleison Bremer move, price revealed",
         "link": "https://thehardtackle.com/transfer-news/2026/12/24/manchester-united-make-approach-for-gleison-bremer-move-price-revealed",
-        "last_score": 63,
-        "last_reason": "Vague transfer speculation about an approach without concrete agreement or decisive negotiation details."
+        "last_score": 68,
+        "last_reason": "Routine transfer speculation regarding a potential approach for Gleison Bremer without a confirmed bid or agreement."
       },
       "title:manchester united make approach for gleison bremer move price revealed": {
-        "count": 1,
+        "count": 2,
         "title": "Manchester United make approach for Gleison Bremer move, price revealed",
         "link": "https://thehardtackle.com/transfer-news/2026/12/24/manchester-united-make-approach-for-gleison-bremer-move-price-revealed",
-        "last_score": 63,
-        "last_reason": "Vague transfer speculation about an approach without concrete agreement or decisive negotiation details."
+        "last_score": 68,
+        "last_reason": "Routine transfer speculation regarding a potential approach for Gleison Bremer without a confirmed bid or agreement."
+      },
+      "url:https://thehardtackle.com/reactions/andoni-iraola-reveals-rio-ngumoha-mindset-amid-bayern-munich-links": {
+        "count": 1,
+        "title": "Andoni Iraola reveals Rio Ngumoha mindset amid Bayern Munich links",
+        "link": "https://thehardtackle.com/reactions/andoni-iraola-reveals-rio-ngumoha-mindset-amid-bayern-munich-links",
+        "last_score": 53,
+        "last_reason": "Generic manager quotes regarding player mindset and transfer links, lacking concrete news value."
+      },
+      "title:andoni iraola reveals rio ngumoha mindset amid bayern munich links": {
+        "count": 1,
+        "title": "Andoni Iraola reveals Rio Ngumoha mindset amid Bayern Munich links",
+        "link": "https://thehardtackle.com/reactions/andoni-iraola-reveals-rio-ngumoha-mindset-amid-bayern-munich-links",
+        "last_score": 53,
+        "last_reason": "Generic manager quotes regarding player mindset and transfer links, lacking concrete news value."
       }
     },
     "blacklist": {
@@ -23836,6 +23829,18 @@
         "link": "https://football-italia.net/report-inter-donnarumma-man-city-exit-2027",
         "rejections": 2,
         "reason": "Speculative long-term summer 2027 transfer planning and general interest rather than a confirmed bid or decisive negotiation."
+      },
+      "url:https://thehardtackle.com/transfer-news/2026/12/24/manchester-united-make-approach-for-gleison-bremer-move-price-revealed": {
+        "title": "Manchester United make approach for Gleison Bremer move, price revealed",
+        "link": "https://thehardtackle.com/transfer-news/2026/12/24/manchester-united-make-approach-for-gleison-bremer-move-price-revealed",
+        "rejections": 2,
+        "reason": "Routine transfer speculation regarding a potential approach for Gleison Bremer without a confirmed bid or agreement."
+      },
+      "title:manchester united make approach for gleison bremer move price revealed": {
+        "title": "Manchester United make approach for Gleison Bremer move, price revealed",
+        "link": "https://thehardtackle.com/transfer-news/2026/12/24/manchester-united-make-approach-for-gleison-bremer-move-price-revealed",
+        "rejections": 2,
+        "reason": "Routine transfer speculation regarding a potential approach for Gleison Bremer without a confirmed bid or agreement."
       }
     }
   },
