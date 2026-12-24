@@ -1,18 +1,4 @@
 {
-  "https://www.football365.com/news/tottenham-decision-samu-aghehowa-porto-stance": {
-    "title": "Tottenham reach decision on signing Samu Aghehowa as Porto transfer stance is revealed",
-    "normalized_title": "tottenham reach decision on signing samu aghehowa as porto transfer stance is revealed",
-    "source": "Football365",
-    "published": "2026-12-17T14:37:50+00:00",
-    "sent_at": "2026-12-17T14:41:04.509400+00:00"
-  },
-  "https://bulinews.com/jakub-zielinski-extends-contract-vfl-wolfsburg-2030": {
-    "title": "Jakub Zieliński extends contract with VfL Wolfsburg to 2030",
-    "normalized_title": "jakub zieliński extends contract with vfl wolfsburg to 2030",
-    "source": "Bulinews",
-    "published": "2026-12-17T14:39:00+00:00",
-    "sent_at": "2026-12-17T14:41:21.645855+00:00"
-  },
   "https://football-italia.net/chivu-admits-not-easy-for-stones-spence-jones": {
     "title": "Chivu admits ‘it’s not easy’ for England trio Stones, Spence and Jones at Inter",
     "normalized_title": "chivu admits its not easy for england trio stones spence and jones at inter",
@@ -15465,18 +15451,18 @@
         "last_reason": "Unsubstantiated transfer preference reports and speculation regarding Alejandro Balde moving to Liverpool."
       },
       "url:https://bulinews.com/arsenal-reignite-vini-junior-interest-after-leipzig-shut-door-nusa-january-exit": {
-        "count": 1,
+        "count": 2,
         "title": "Arsenal reignite Viní Júnior interest after RB Leipzig shut door on Nusa’s January exit",
         "link": "https://bulinews.com/arsenal-reignite-vini-junior-interest-after-leipzig-shut-door-nusa-january-exit",
         "last_score": 48,
-        "last_reason": "Routine transfer speculation regarding Arsenal's interest in Vinícius Júnior without any official bids or confirmed negotiations."
+        "last_reason": "Routine transfer speculation regarding vague interest without concrete bids or official negotiations."
       },
       "title:arsenal reignite viní júnior interest after rb leipzig shut door on nusas january exit": {
-        "count": 1,
+        "count": 2,
         "title": "Arsenal reignite Viní Júnior interest after RB Leipzig shut door on Nusa’s January exit",
         "link": "https://bulinews.com/arsenal-reignite-vini-junior-interest-after-leipzig-shut-door-nusa-january-exit",
         "last_score": 48,
-        "last_reason": "Routine transfer speculation regarding Arsenal's interest in Vinícius Júnior without any official bids or confirmed negotiations."
+        "last_reason": "Routine transfer speculation regarding vague interest without concrete bids or official negotiations."
       }
     },
     "blacklist": {
@@ -24131,6 +24117,18 @@
         "link": "https://football-italia.net/inter-simakan-atletico-madrid-le-normand-2027",
         "rejections": 2,
         "reason": "Routine transfer speculation regarding Inter Milan's interest in defensive targets without a confirmed bid or signed agreement."
+      },
+      "url:https://bulinews.com/arsenal-reignite-vini-junior-interest-after-leipzig-shut-door-nusa-january-exit": {
+        "title": "Arsenal reignite Viní Júnior interest after RB Leipzig shut door on Nusa’s January exit",
+        "link": "https://bulinews.com/arsenal-reignite-vini-junior-interest-after-leipzig-shut-door-nusa-january-exit",
+        "rejections": 2,
+        "reason": "Routine transfer speculation regarding vague interest without concrete bids or official negotiations."
+      },
+      "title:arsenal reignite viní júnior interest after rb leipzig shut door on nusas january exit": {
+        "title": "Arsenal reignite Viní Júnior interest after RB Leipzig shut door on Nusa’s January exit",
+        "link": "https://bulinews.com/arsenal-reignite-vini-junior-interest-after-leipzig-shut-door-nusa-january-exit",
+        "rejections": 2,
+        "reason": "Routine transfer speculation regarding vague interest without concrete bids or official negotiations."
       }
     }
   },
@@ -25568,5 +25566,12 @@
     "source": "CaughtOffside",
     "published": "2026-12-24T14:15:23+00:00",
     "sent_at": "2026-12-24T14:16:02.634275+00:00"
+  },
+  "https://www.caughtoffside.com/2026/12/24/liverpool-manu-fajardo-technical-director-appointment-fabrizio-romano": {
+    "title": "“Liverpool are closing in” – Fabrizio Romano drops exciting Liverpool update ahead of the January transfer window",
+    "normalized_title": "liverpool are closing in – fabrizio romano drops exciting liverpool update ahead of the january transfer window",
+    "source": "CaughtOffside",
+    "published": "2026-12-24T14:42:11+00:00",
+    "sent_at": "2026-12-24T14:46:11.958317+00:00"
   }
 }
