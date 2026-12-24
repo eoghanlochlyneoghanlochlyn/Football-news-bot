@@ -1,11 +1,4 @@
 {
-  "https://www.football365.com/news/tottenham-preferred-choice-psg-stav-lucas-chevalier": {
-    "title": "Tottenham: ‘Preferred choice’ of PSG star revealed as Spurs push for transfer",
-    "normalized_title": "tottenham preferred choice of psg star revealed as spurs push for transfer",
-    "source": "Football365",
-    "published": "2026-12-17T09:23:44+00:00",
-    "sent_at": "2026-12-17T09:26:02.068724+00:00"
-  },
   "https://bulinews.com/kompany-hints-fresh-bayern-injury-concerns-ahead-werder-clash": {
     "title": "Kompany hints at fresh Bayern injury concerns ahead of Werder clash",
     "normalized_title": "kompany hints at fresh bayern injury concerns ahead of werder clash",
@@ -15374,18 +15367,32 @@
         "last_reason": "Vague transfer speculation about a potential move for a midfielder."
       },
       "url:https://as.com/futbol/internacional/al-nassr-se-rinde-al-madrid-la-grandeza-no-conoce-colores-f202612-n": {
-        "count": 1,
+        "count": 2,
         "title": "Al Nassr se rinde al Madrid: “La grandeza no conoce colores”",
         "link": "https://as.com/futbol/internacional/al-nassr-se-rinde-al-madrid-la-grandeza-no-conoce-colores-f202612-n",
         "last_score": 60,
-        "last_reason": "Covers routine social media exchanges and Cristiano Ronaldo winning a domestic Super Cup, which lacks significant breaking news value."
+        "last_reason": "Routine report on Al Nassr winning the Saudi Super Cup, lacking high-priority distinctiveness or strategic club news value."
       },
       "title:al nassr se rinde al madrid la grandeza no conoce colores": {
-        "count": 1,
+        "count": 2,
         "title": "Al Nassr se rinde al Madrid: “La grandeza no conoce colores”",
         "link": "https://as.com/futbol/internacional/al-nassr-se-rinde-al-madrid-la-grandeza-no-conoce-colores-f202612-n",
         "last_score": 60,
-        "last_reason": "Covers routine social media exchanges and Cristiano Ronaldo winning a domestic Super Cup, which lacks significant breaking news value."
+        "last_reason": "Routine report on Al Nassr winning the Saudi Super Cup, lacking high-priority distinctiveness or strategic club news value."
+      },
+      "url:https://www.caughtoffside.com/2026/12/24/alan-shearer-only-way-man-united-can-avoid-relegation": {
+        "count": 1,
+        "title": "Alan Shearer explains the only way Man United can avoid relegation this season",
+        "link": "https://www.caughtoffside.com/2026/12/24/alan-shearer-only-way-man-united-can-avoid-relegation",
+        "last_score": 58,
+        "last_reason": "Generic pundit opinion and commentary from Alan Shearer about Manchester United's relegation risk."
+      },
+      "title:alan shearer explains the only way man united can avoid relegation this season": {
+        "count": 1,
+        "title": "Alan Shearer explains the only way Man United can avoid relegation this season",
+        "link": "https://www.caughtoffside.com/2026/12/24/alan-shearer-only-way-man-united-can-avoid-relegation",
+        "last_score": 58,
+        "last_reason": "Generic pundit opinion and commentary from Alan Shearer about Manchester United's relegation risk."
       }
     },
     "blacklist": {
@@ -23452,6 +23459,18 @@
         "link": "https://www.footballfancast.com/better-than-neil-rangers-considering-move-to-sign-iqbal",
         "rejections": 2,
         "reason": "Vague transfer speculation about a potential move for a midfielder."
+      },
+      "url:https://as.com/futbol/internacional/al-nassr-se-rinde-al-madrid-la-grandeza-no-conoce-colores-f202612-n": {
+        "title": "Al Nassr se rinde al Madrid: “La grandeza no conoce colores”",
+        "link": "https://as.com/futbol/internacional/al-nassr-se-rinde-al-madrid-la-grandeza-no-conoce-colores-f202612-n",
+        "rejections": 2,
+        "reason": "Routine report on Al Nassr winning the Saudi Super Cup, lacking high-priority distinctiveness or strategic club news value."
+      },
+      "title:al nassr se rinde al madrid la grandeza no conoce colores": {
+        "title": "Al Nassr se rinde al Madrid: “La grandeza no conoce colores”",
+        "link": "https://as.com/futbol/internacional/al-nassr-se-rinde-al-madrid-la-grandeza-no-conoce-colores-f202612-n",
+        "rejections": 2,
+        "reason": "Routine report on Al Nassr winning the Saudi Super Cup, lacking high-priority distinctiveness or strategic club news value."
       }
     }
   },
@@ -24777,5 +24796,19 @@
     "source": "CaughtOffside",
     "published": "2026-12-24T09:25:13+00:00",
     "sent_at": "2026-12-24T09:26:11.867340+00:00"
+  },
+  "https://www.football365.com/news/ornstein-reveals-liverpool-are-working-to-swoop-for-real-betis-sporting-director": {
+    "title": "Ornstein reveals Liverpool are ‘working’ to swoop for Real Betis sporting director",
+    "normalized_title": "ornstein reveals liverpool are working to swoop for real betis sporting director",
+    "source": "Football365",
+    "published": "2026-12-24T09:30:00+00:00",
+    "sent_at": "2026-12-24T09:31:54.456443+00:00"
+  },
+  "https://football-italia.net/fiorentina-real-madrid-end-mastantuono-loan": {
+    "title": "Fiorentina and Real Madrid weigh up early end to Mastantuono loan",
+    "normalized_title": "fiorentina and real madrid weigh up early end to mastantuono loan",
+    "source": "Football Italia",
+    "published": "2026-12-24T09:30:31+00:00",
+    "sent_at": "2026-12-24T09:32:04.997725+00:00"
   }
 }
