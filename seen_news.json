@@ -15437,32 +15437,32 @@
         "last_reason": "Reports of general interest and exploratory contact without a confirmed bid or decisive negotiation."
       },
       "url:https://www.football365.com/news/liverpool-man-utd-balde-barcelona-chooses-offer": {
-        "count": 1,
+        "count": 2,
         "title": "Liverpool or Man Utd? La Liga star ‘chooses’ between PL duo after ‘offer’",
         "link": "https://www.football365.com/news/liverpool-man-utd-balde-barcelona-chooses-offer",
-        "last_score": 53,
-        "last_reason": "Vague transfer speculation about a player choice between clubs without official confirmation."
+        "last_score": 63,
+        "last_reason": "Vague transfer speculation about a player choosing between Premier League clubs."
       },
       "title:liverpool or man utd la liga star chooses between pl duo after offer": {
-        "count": 1,
+        "count": 2,
         "title": "Liverpool or Man Utd? La Liga star ‘chooses’ between PL duo after ‘offer’",
         "link": "https://www.football365.com/news/liverpool-man-utd-balde-barcelona-chooses-offer",
-        "last_score": 53,
-        "last_reason": "Vague transfer speculation about a player choice between clubs without official confirmation."
+        "last_score": 63,
+        "last_reason": "Vague transfer speculation about a player choosing between Premier League clubs."
       },
       "url:https://www.football365.com/news/chelsea-pushing-former-liverpool-defender-jarell-quansah-concerns-wesley-fofana": {
-        "count": 1,
+        "count": 2,
         "title": "Chelsea pushing for former Liverpool star as ‘concerns’ over Blues defender revealed",
         "link": "https://www.football365.com/news/chelsea-pushing-former-liverpool-defender-jarell-quansah-concerns-wesley-fofana",
-        "last_score": 58,
-        "last_reason": "Unconfirmed tracking of interest and routine transfer speculation regarding January targets."
+        "last_score": 68,
+        "last_reason": "Speculative report regarding Chelsea's potential pursuit of a defender."
       },
       "title:chelsea pushing for former liverpool star as concerns over blues defender revealed": {
-        "count": 1,
+        "count": 2,
         "title": "Chelsea pushing for former Liverpool star as ‘concerns’ over Blues defender revealed",
         "link": "https://www.football365.com/news/chelsea-pushing-former-liverpool-defender-jarell-quansah-concerns-wesley-fofana",
-        "last_score": 58,
-        "last_reason": "Unconfirmed tracking of interest and routine transfer speculation regarding January targets."
+        "last_score": 68,
+        "last_reason": "Speculative report regarding Chelsea's potential pursuit of a defender."
       }
     },
     "blacklist": {
@@ -24045,6 +24045,30 @@
         "link": "https://www.football365.com/news/man-utd-transfer-news-fabrizio-romano-january-budget-update-zirkzee-dorgu-exits",
         "rejections": 2,
         "reason": "Routine speculation and updates regarding a January budget and potential sales."
+      },
+      "url:https://www.football365.com/news/liverpool-man-utd-balde-barcelona-chooses-offer": {
+        "title": "Liverpool or Man Utd? La Liga star ‘chooses’ between PL duo after ‘offer’",
+        "link": "https://www.football365.com/news/liverpool-man-utd-balde-barcelona-chooses-offer",
+        "rejections": 2,
+        "reason": "Vague transfer speculation about a player choosing between Premier League clubs."
+      },
+      "title:liverpool or man utd la liga star chooses between pl duo after offer": {
+        "title": "Liverpool or Man Utd? La Liga star ‘chooses’ between PL duo after ‘offer’",
+        "link": "https://www.football365.com/news/liverpool-man-utd-balde-barcelona-chooses-offer",
+        "rejections": 2,
+        "reason": "Vague transfer speculation about a player choosing between Premier League clubs."
+      },
+      "url:https://www.football365.com/news/chelsea-pushing-former-liverpool-defender-jarell-quansah-concerns-wesley-fofana": {
+        "title": "Chelsea pushing for former Liverpool star as ‘concerns’ over Blues defender revealed",
+        "link": "https://www.football365.com/news/chelsea-pushing-former-liverpool-defender-jarell-quansah-concerns-wesley-fofana",
+        "rejections": 2,
+        "reason": "Speculative report regarding Chelsea's potential pursuit of a defender."
+      },
+      "title:chelsea pushing for former liverpool star as concerns over blues defender revealed": {
+        "title": "Chelsea pushing for former Liverpool star as ‘concerns’ over Blues defender revealed",
+        "link": "https://www.football365.com/news/chelsea-pushing-former-liverpool-defender-jarell-quansah-concerns-wesley-fofana",
+        "rejections": 2,
+        "reason": "Speculative report regarding Chelsea's potential pursuit of a defender."
       }
     }
   },
@@ -25475,5 +25499,12 @@
     "source": "Football Italia",
     "published": "2026-12-24T14:00:00+00:00",
     "sent_at": "2026-12-24T14:06:03.311584+00:00"
+  },
+  "https://www.caughtoffside.com/2026/12/24/alejandro-balde-liverpool-preferred-destination-barcelona-transfer": {
+    "title": "Liverpool handed major transfer boost as €40m star decides he wants Anfield move",
+    "normalized_title": "liverpool handed major transfer boost as €40m star decides he wants anfield move",
+    "source": "CaughtOffside",
+    "published": "2026-12-24T14:15:23+00:00",
+    "sent_at": "2026-12-24T14:16:02.634275+00:00"
   }
 }
