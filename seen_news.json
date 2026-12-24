@@ -1,25 +1,4 @@
 {
-  "https://www.caughtoffside.com/2026/12/17/tottenham-omar-marmoush-permanent-transfer-condition-matt-law": {
-    "title": "Matt Law reveals the only condition Tottenham need to meet to complete £60m signing of 37-goal striker",
-    "normalized_title": "matt law reveals the only condition tottenham need to meet to complete £60m signing of 37-goal striker",
-    "source": "CaughtOffside",
-    "published": "2026-12-17T16:36:35+00:00",
-    "sent_at": "2026-12-17T16:41:34.188350+00:00"
-  },
-  "https://bulinews.com/bayern-confirm-karl-and-diaz-partake-final-training-session-face-bremen": {
-    "title": "Bayern confirm Karl and Diaz partake in final training session to face Bremen",
-    "normalized_title": "bayern confirm karl and diaz partake in final training session to face bremen",
-    "source": "Bulinews",
-    "published": "2026-12-17T16:40:00+00:00",
-    "sent_at": "2026-12-17T16:41:55.470645+00:00"
-  },
-  "https://thehardtackle.com/transfer-news/2026/12/17/arsenal-real-madrid-run-rule-over-victor-froholdt-liverpool-also-keen-as-massive-price-revealed": {
-    "title": "Arsenal, Real Madrid run rule over Victor Froholdt, Liverpool also keen as massive price revealed",
-    "normalized_title": "arsenal real madrid run rule over victor froholdt liverpool also keen as massive price revealed",
-    "source": "The Hard Tackle",
-    "published": "2026-12-17T15:58:37+00:00",
-    "sent_at": "2026-12-17T16:46:11.618290+00:00"
-  },
   "https://www.cbssports.com/soccer/news/uswnt-names-roster-for-january-camp-friendly-vs-panama-trinity-rodman-back-in-fold-after-injury": {
     "title": "USWNT names roster for January camp, friendly vs. Panama: Trinity Rodman back in fold after injury",
     "normalized_title": "uswnt names roster for january camp friendly vs panama trinity rodman back in fold after injury",
@@ -15528,18 +15507,46 @@
         "last_reason": "A general statement of a long-term executive dream regarding stadium expansion rather than a concrete club decision or development."
       },
       "url:https://www.footballfancast.com/sunderland-offered-conor-gallagher-agents-work-to-find-him-new-club": {
-        "count": 1,
+        "count": 2,
         "title": "Sunderland offered former Crystal Palace star as agents work to find him new club",
         "link": "https://www.footballfancast.com/sunderland-offered-conor-gallagher-agents-work-to-find-him-new-club",
         "last_score": 40,
-        "last_reason": "Vague speculation and routine agent offering without concrete negotiations or a completed deal."
+        "last_reason": "Vague and speculative report about a player being offered to a club by agents without concrete negotiations or agreements."
       },
       "title:sunderland offered former crystal palace star as agents work to find him new club": {
-        "count": 1,
+        "count": 2,
         "title": "Sunderland offered former Crystal Palace star as agents work to find him new club",
         "link": "https://www.footballfancast.com/sunderland-offered-conor-gallagher-agents-work-to-find-him-new-club",
         "last_score": 40,
-        "last_reason": "Vague speculation and routine agent offering without concrete negotiations or a completed deal."
+        "last_reason": "Vague and speculative report about a player being offered to a club by agents without concrete negotiations or agreements."
+      },
+      "url:https://football-italia.net/atalanta-ask-price-juventus-target-bernasconi": {
+        "count": 1,
+        "title": "Atalanta set asking price for Juventus target Bernasconi",
+        "link": "https://football-italia.net/atalanta-ask-price-juventus-target-bernasconi",
+        "last_score": 68,
+        "last_reason": "Routine transfer speculation regarding ongoing interest and price tags without a confirmed bid or agreement."
+      },
+      "title:atalanta set asking price for juventus target bernasconi": {
+        "count": 1,
+        "title": "Atalanta set asking price for Juventus target Bernasconi",
+        "link": "https://football-italia.net/atalanta-ask-price-juventus-target-bernasconi",
+        "last_score": 68,
+        "last_reason": "Routine transfer speculation regarding ongoing interest and price tags without a confirmed bid or agreement."
+      },
+      "url:https://www.football365.com/news/liverpool-brighton-star-yankuba-minteh": {
+        "count": 1,
+        "title": "Liverpool ‘still’ want Brighton star Yankuba Minteh as Reds attacker looks to escape in January",
+        "link": "https://www.football365.com/news/liverpool-brighton-star-yankuba-minteh",
+        "last_score": 58,
+        "last_reason": "Speculative transfer interest without any official bid, agreement, or decisive negotiation."
+      },
+      "title:liverpool still want brighton star yankuba minteh as reds attacker looks to escape in january": {
+        "count": 1,
+        "title": "Liverpool ‘still’ want Brighton star Yankuba Minteh as Reds attacker looks to escape in January",
+        "link": "https://www.football365.com/news/liverpool-brighton-star-yankuba-minteh",
+        "last_score": 58,
+        "last_reason": "Speculative transfer interest without any official bid, agreement, or decisive negotiation."
       }
     },
     "blacklist": {
@@ -24410,6 +24417,18 @@
         "link": "https://bulinews.com/that-dream-bayern-ceo-dreesen-aims-for-100-000-capacity-allianz-arena",
         "rejections": 2,
         "reason": "A general statement of a long-term executive dream regarding stadium expansion rather than a concrete club decision or development."
+      },
+      "url:https://www.footballfancast.com/sunderland-offered-conor-gallagher-agents-work-to-find-him-new-club": {
+        "title": "Sunderland offered former Crystal Palace star as agents work to find him new club",
+        "link": "https://www.footballfancast.com/sunderland-offered-conor-gallagher-agents-work-to-find-him-new-club",
+        "rejections": 2,
+        "reason": "Vague and speculative report about a player being offered to a club by agents without concrete negotiations or agreements."
+      },
+      "title:sunderland offered former crystal palace star as agents work to find him new club": {
+        "title": "Sunderland offered former Crystal Palace star as agents work to find him new club",
+        "link": "https://www.footballfancast.com/sunderland-offered-conor-gallagher-agents-work-to-find-him-new-club",
+        "rejections": 2,
+        "reason": "Vague and speculative report about a player being offered to a club by agents without concrete negotiations or agreements."
       }
     }
   },
