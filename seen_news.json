@@ -15395,18 +15395,32 @@
         "last_reason": "Social media viral post about a player's holiday activities, lacking news value."
       },
       "url:https://www.bbc.co.uk/sport/football/articles/cme33101z2pzo": {
-        "count": 1,
+        "count": 2,
         "title": "Sutton's predictions v Everything Everything drummer Michael Spearman",
         "link": "https://www.bbc.co.uk/sport/football/articles/cme33101z2pzo",
         "last_score": 10,
-        "last_reason": "Match predictions and expert preview content, which is explicitly excluded."
+        "last_reason": "Routine match predictions and expert punditry content which is explicitly excluded."
       },
       "title:suttons predictions v everything everything drummer michael spearman": {
-        "count": 1,
+        "count": 2,
         "title": "Sutton's predictions v Everything Everything drummer Michael Spearman",
         "link": "https://www.bbc.co.uk/sport/football/articles/cme33101z2pzo",
         "last_score": 10,
-        "last_reason": "Match predictions and expert preview content, which is explicitly excluded."
+        "last_reason": "Routine match predictions and expert punditry content which is explicitly excluded."
+      },
+      "url:https://www.football365.com/news/man-utd-transfer-news-fabrizio-romano-january-budget-update-zirkzee-dorgu-exits": {
+        "count": 1,
+        "title": "Man Utd: Fabrizio Romano drops positive update on January budget amid double exit truth",
+        "link": "https://www.football365.com/news/man-utd-transfer-news-fabrizio-romano-january-budget-update-zirkzee-dorgu-exits",
+        "last_score": 68,
+        "last_reason": "Routine transfer speculation regarding January budgets and potential player sales."
+      },
+      "title:man utd fabrizio romano drops positive update on january budget amid double exit truth": {
+        "count": 1,
+        "title": "Man Utd: Fabrizio Romano drops positive update on January budget amid double exit truth",
+        "link": "https://www.football365.com/news/man-utd-transfer-news-fabrizio-romano-january-budget-update-zirkzee-dorgu-exits",
+        "last_score": 68,
+        "last_reason": "Routine transfer speculation regarding January budgets and potential player sales."
       }
     },
     "blacklist": {
@@ -23965,6 +23979,18 @@
         "link": "https://as.com/tikitakas/videos/cero-verguenza-la-pillada-a-lamine-que-publico-su-novia-en-redes-y-que-tiene-las-redes-revolucionadas-f202612-v",
         "rejections": 2,
         "reason": "Social media viral post about a player's holiday activities, lacking news value."
+      },
+      "url:https://www.bbc.co.uk/sport/football/articles/cme33101z2pzo": {
+        "title": "Sutton's predictions v Everything Everything drummer Michael Spearman",
+        "link": "https://www.bbc.co.uk/sport/football/articles/cme33101z2pzo",
+        "rejections": 2,
+        "reason": "Routine match predictions and expert punditry content which is explicitly excluded."
+      },
+      "title:suttons predictions v everything everything drummer michael spearman": {
+        "title": "Sutton's predictions v Everything Everything drummer Michael Spearman",
+        "link": "https://www.bbc.co.uk/sport/football/articles/cme33101z2pzo",
+        "rejections": 2,
+        "reason": "Routine match predictions and expert punditry content which is explicitly excluded."
       }
     }
   },
@@ -25388,5 +25414,12 @@
     "source": "101 Great Goals",
     "published": "2026-12-24T13:46:47+00:00",
     "sent_at": "2026-12-24T13:51:03.927582+00:00"
+  },
+  "https://football-italia.net/inter-simakan-atletico-madrid-le-normand-2027": {
+    "title": "Inter target Simakan as Atletico Madrid open door to Le Normand exit",
+    "normalized_title": "inter target simakan as atletico madrid open door to le normand exit",
+    "source": "Football Italia",
+    "published": "2026-12-24T14:00:00+00:00",
+    "sent_at": "2026-12-24T14:06:03.311584+00:00"
   }
 }
