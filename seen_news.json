@@ -1,18 +1,4 @@
 {
-  "https://www.fourfourtwo.com/quiz/the-big-quiz-of-nineties-premier-league-shirts": {
-    "title": "The Big Quiz of Nineties Premier League Shirts",
-    "normalized_title": "the big quiz of nineties premier league shirts",
-    "source": "FourFourTwo",
-    "published": "2026-12-17T08:00:00+00:00",
-    "sent_at": "2026-12-17T08:02:05.230556+00:00"
-  },
-  "https://bulinews.com/bvb-eye-wintermeister-bayern-set-centurion-again-bottom-three-clash-end-2026-five-things-look-out-for-bundesliga-matchday-14": {
-    "title": "BVB eye Wintermeister, Bayern set to be centurion again, Bottom-three clash to end 2026: Five things to look out for on Bundesliga Matchday 14",
-    "normalized_title": "bvb eye wintermeister bayern set to be centurion again bottom-three clash to end 2026 five things to look out for on bundesliga matchday 14",
-    "source": "Bulinews",
-    "published": "2026-12-17T08:00:00+00:00",
-    "sent_at": "2026-12-17T08:02:13.308996+00:00"
-  },
   "https://thehardtackle.com/transfer-news/2026/12/17/liverpool-manchester-united-vying-for-thom-van-bergen": {
     "title": "Liverpool, Manchester United vying for Thom van Bergen",
     "normalized_title": "liverpool manchester united vying for thom van bergen",
@@ -15206,18 +15192,46 @@
         "last_reason": "The item is based on opinion and punditry by a former player regarding a potential transfer valuation and interest, rather than concrete bids or negotiations."
       },
       "url:https://www.101greatgoals.com/match-previews/premier-league-matches/hull-city-v-liverpool-preview-expected-line-ups-stream-where-to-watch": {
-        "count": 1,
+        "count": 2,
         "title": "Hull City v Liverpool: Preview, expected line-ups and where to watch",
         "link": "https://www.101greatgoals.com/match-previews/premier-league-matches/hull-city-v-liverpool-preview-expected-line-ups-stream-where-to-watch",
-        "last_score": 28,
-        "last_reason": "Routine match preview containing expected lineups, schedule, and viewing guide, which is explicitly excluded from publication."
+        "last_score": 23,
+        "last_reason": "This is a routine match preview, expected line-ups, and where-to-watch guide."
       },
       "title:hull city v liverpool preview expected line-ups and where to watch": {
-        "count": 1,
+        "count": 2,
         "title": "Hull City v Liverpool: Preview, expected line-ups and where to watch",
         "link": "https://www.101greatgoals.com/match-previews/premier-league-matches/hull-city-v-liverpool-preview-expected-line-ups-stream-where-to-watch",
-        "last_score": 28,
-        "last_reason": "Routine match preview containing expected lineups, schedule, and viewing guide, which is explicitly excluded from publication."
+        "last_score": 23,
+        "last_reason": "This is a routine match preview, expected line-ups, and where-to-watch guide."
+      },
+      "url:https://www.fourfourtwo.com/quiz/quiz-can-you-name-every-team-in-japans-j1-league": {
+        "count": 1,
+        "title": "Quiz! Can you name every team in Japan's J1 League?",
+        "link": "https://www.fourfourtwo.com/quiz/quiz-can-you-name-every-team-in-japans-j1-league",
+        "last_score": 10,
+        "last_reason": "This is a routine trivia quiz about the J1 League, which does not meet the publication threshold."
+      },
+      "title:quiz can you name every team in japans j1 league": {
+        "count": 1,
+        "title": "Quiz! Can you name every team in Japan's J1 League?",
+        "link": "https://www.fourfourtwo.com/quiz/quiz-can-you-name-every-team-in-japans-j1-league",
+        "last_score": 10,
+        "last_reason": "This is a routine trivia quiz about the J1 League, which does not meet the publication threshold."
+      },
+      "url:https://www.transfermarkt.co.uk/oliver-boast-the-next-harry-kane-record-scorer-speaks-exclusively-to-transfermarkt/view/news/492629": {
+        "count": 1,
+        "title": "Oliver Boast exclusive interview: The next Harry Kane? Record goalscorer wants to 'develop his own identity'",
+        "link": "https://www.transfermarkt.co.uk/oliver-boast-the-next-harry-kane-record-scorer-speaks-exclusively-to-transfermarkt/view/news/492629",
+        "last_score": 20,
+        "last_reason": "This is a routine exclusive player interview, which falls under promotional or general feature content."
+      },
+      "title:oliver boast exclusive interview the next harry kane record goalscorer wants to develop his own identity": {
+        "count": 1,
+        "title": "Oliver Boast exclusive interview: The next Harry Kane? Record goalscorer wants to 'develop his own identity'",
+        "link": "https://www.transfermarkt.co.uk/oliver-boast-the-next-harry-kane-record-scorer-speaks-exclusively-to-transfermarkt/view/news/492629",
+        "last_score": 20,
+        "last_reason": "This is a routine exclusive player interview, which falls under promotional or general feature content."
       }
     },
     "blacklist": {
@@ -22972,6 +22986,18 @@
         "link": "https://www.caughtoffside.com/2026/12/24/man-united-told-to-sign-dynamic-midfielder-wanted-by-chelsea",
         "rejections": 2,
         "reason": "The item is based on opinion and punditry by a former player regarding a potential transfer valuation and interest, rather than concrete bids or negotiations."
+      },
+      "url:https://www.101greatgoals.com/match-previews/premier-league-matches/hull-city-v-liverpool-preview-expected-line-ups-stream-where-to-watch": {
+        "title": "Hull City v Liverpool: Preview, expected line-ups and where to watch",
+        "link": "https://www.101greatgoals.com/match-previews/premier-league-matches/hull-city-v-liverpool-preview-expected-line-ups-stream-where-to-watch",
+        "rejections": 2,
+        "reason": "This is a routine match preview, expected line-ups, and where-to-watch guide."
+      },
+      "title:hull city v liverpool preview expected line-ups and where to watch": {
+        "title": "Hull City v Liverpool: Preview, expected line-ups and where to watch",
+        "link": "https://www.101greatgoals.com/match-previews/premier-league-matches/hull-city-v-liverpool-preview-expected-line-ups-stream-where-to-watch",
+        "rejections": 2,
+        "reason": "This is a routine match preview, expected line-ups, and where-to-watch guide."
       }
     }
   },
@@ -24234,5 +24260,12 @@
     "source": "CaughtOffside",
     "published": "2026-12-24T07:47:36+00:00",
     "sent_at": "2026-12-24T07:56:04.144115+00:00"
+  },
+  "https://www.football365.com/news/man-utd-transfer-romano-balogun-update": {
+    "title": "Romano delivers huge Balogun to Man Utd transfer update: ‘The feeling is’",
+    "normalized_title": "romano delivers huge balogun to man utd transfer update the feeling is",
+    "source": "Football365",
+    "published": "2026-12-24T08:02:39+00:00",
+    "sent_at": "2026-12-24T08:05:59.029102+00:00"
   }
 }
