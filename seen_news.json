@@ -1,32 +1,4 @@
 {
-  "https://football-italia.net/diouf-injury-confirmed-ahead-of-lecce-inter": {
-    "title": "Diouf injury confirmed ahead of Inter test against Lecce",
-    "normalized_title": "diouf injury confirmed ahead of inter test against lecce",
-    "source": "Football Italia",
-    "published": "2026-12-17T14:53:06+00:00",
-    "sent_at": "2026-12-17T15:01:40.494304+00:00"
-  },
-  "https://www.football365.com/news/opinjon-christopher-vivell-exposed-lazy-transfer-fraud-45m-man-utd-move-saudi-pro-league-star": {
-    "title": "Christopher Vivell exposed as lazy transfer fraud in £45m Man Utd move for Saudi Pro League star",
-    "normalized_title": "christopher vivell exposed as lazy transfer fraud in £45m man utd move for saudi pro league star",
-    "source": "Football365",
-    "published": "2026-12-17T14:53:11+00:00",
-    "sent_at": "2026-12-17T15:02:02.591508+00:00"
-  },
-  "https://bulinews.com/jonathan-tah-looks-back-vincent-kompany-shocking-collapse": {
-    "title": "Jonathan Tah looks back on Vincent Kompany's \"shocking\" collapse",
-    "normalized_title": "jonathan tah looks back on vincent kompanys shocking collapse",
-    "source": "Bulinews",
-    "published": "2026-12-17T14:56:00+00:00",
-    "sent_at": "2026-12-17T15:02:12.709198+00:00"
-  },
-  "https://www.football365.com/news/man-utd-jacobs-chances-quansah-transfer-liverpool": {
-    "title": "Jacobs rates Man Utd chances of sealing deal for ex-Liverpool star after confirmation",
-    "normalized_title": "jacobs rates man utd chances of sealing deal for ex-liverpool star after confirmation",
-    "source": "Football365",
-    "published": "2026-12-17T14:58:02+00:00",
-    "sent_at": "2026-12-17T15:06:03.584497+00:00"
-  },
   "https://www.football365.com/news/mauricio-pochettino-manchester-united-sack-alan-shearer-verdict": {
     "title": "Alan Shearer says Man Utd could sack Mauricio Pochettino",
     "normalized_title": "alan shearer says man utd could sack mauricio pochettino",
@@ -15437,18 +15409,32 @@
         "last_reason": "Routine transfer speculation regarding vague interest without concrete bids or official negotiations."
       },
       "url:https://www.football365.com/news/man-utd-pochettino-resigns-allardyce-takes-over": {
-        "count": 1,
+        "count": 2,
         "title": "Pochettino ‘will walk away’ from Man Utd as Allardyce is tipped to take over",
         "link": "https://www.football365.com/news/man-utd-pochettino-resigns-allardyce-takes-over",
         "last_score": 48,
-        "last_reason": "Speculative punditry and opinion piece regarding Manchester United without a concrete club decision or official action."
+        "last_reason": "Vague speculation and opinion-based claims about Mauricio Pochettino and Sam Allardyce without concrete official backing."
       },
       "title:pochettino will walk away from man utd as allardyce is tipped to take over": {
-        "count": 1,
+        "count": 2,
         "title": "Pochettino ‘will walk away’ from Man Utd as Allardyce is tipped to take over",
         "link": "https://www.football365.com/news/man-utd-pochettino-resigns-allardyce-takes-over",
         "last_score": 48,
-        "last_reason": "Speculative punditry and opinion piece regarding Manchester United without a concrete club decision or official action."
+        "last_reason": "Vague speculation and opinion-based claims about Mauricio Pochettino and Sam Allardyce without concrete official backing."
+      },
+      "url:https://football-italia.net/tassotti-warns-milan-next-signing-tomori": {
+        "count": 1,
+        "title": "Tassotti warns Milan’s next signing about competition with Tomori",
+        "link": "https://football-italia.net/tassotti-warns-milan-next-signing-tomori",
+        "last_score": 60,
+        "last_reason": "Mainly consists of a former player's opinions and commentary on an existing injury and potential January transfer targets rather than hard official news."
+      },
+      "title:tassotti warns milans next signing about competition with tomori": {
+        "count": 1,
+        "title": "Tassotti warns Milan’s next signing about competition with Tomori",
+        "link": "https://football-italia.net/tassotti-warns-milan-next-signing-tomori",
+        "last_score": 60,
+        "last_reason": "Mainly consists of a former player's opinions and commentary on an existing injury and potential January transfer targets rather than hard official news."
       }
     },
     "blacklist": {
@@ -24115,6 +24101,18 @@
         "link": "https://bulinews.com/arsenal-reignite-vini-junior-interest-after-leipzig-shut-door-nusa-january-exit",
         "rejections": 2,
         "reason": "Routine transfer speculation regarding vague interest without concrete bids or official negotiations."
+      },
+      "url:https://www.football365.com/news/man-utd-pochettino-resigns-allardyce-takes-over": {
+        "title": "Pochettino ‘will walk away’ from Man Utd as Allardyce is tipped to take over",
+        "link": "https://www.football365.com/news/man-utd-pochettino-resigns-allardyce-takes-over",
+        "rejections": 2,
+        "reason": "Vague speculation and opinion-based claims about Mauricio Pochettino and Sam Allardyce without concrete official backing."
+      },
+      "title:pochettino will walk away from man utd as allardyce is tipped to take over": {
+        "title": "Pochettino ‘will walk away’ from Man Utd as Allardyce is tipped to take over",
+        "link": "https://www.football365.com/news/man-utd-pochettino-resigns-allardyce-takes-over",
+        "rejections": 2,
+        "reason": "Vague speculation and opinion-based claims about Mauricio Pochettino and Sam Allardyce without concrete official backing."
       }
     }
   },
