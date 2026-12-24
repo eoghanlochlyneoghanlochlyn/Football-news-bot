@@ -1,11 +1,4 @@
 {
-  "https://football-italia.net/mctominay-viery-3-match-ban-coppa-italia-brawl": {
-    "title": "McTominay and Viery handed 3-match bans for Coppa Italia brawl",
-    "normalized_title": "mctominay and viery handed 3-match bans for coppa italia brawl",
-    "source": "Football Italia",
-    "published": "2026-12-17T17:05:51+00:00",
-    "sent_at": "2026-12-17T17:10:53.805627+00:00"
-  },
   "https://www.footballfancast.com/liverpool-transfers-thom-van-bergen-premier-league": {
     "title": "Liverpool send senior chiefs to club as they eye striker in the \"season of his life\"",
     "normalized_title": "liverpool send senior chiefs to club as they eye striker in the season of his life",
@@ -15521,32 +15514,46 @@
         "last_reason": "Routine transfer speculation and links regarding Gustavo Varela without a finalized agreement."
       },
       "url:https://www.fourfourtwo.com/person/coaches-managers/of-course-theres-a-rivalry-and-we-werent-friends-but-winning-doesnt-make-you-better-than-everyone-else-marcelo-offers-refreshing-view-of-real-madrid-barcelona-animosity-and-famous-bernabeu-guard-of-honour": {
-        "count": 1,
+        "count": 2,
         "title": "“Of course there’s a rivalry, and we weren’t friends but winning doesn’t make you better than everyone else” Marcelo offers refreshing view of Real Madrid-Barcelona animosity and famous Bernabeu guard of honour",
         "link": "https://www.fourfourtwo.com/person/coaches-managers/of-course-theres-a-rivalry-and-we-werent-friends-but-winning-doesnt-make-you-better-than-everyone-else-marcelo-offers-refreshing-view-of-real-madrid-barcelona-animosity-and-famous-bernabeu-guard-of-honour",
-        "last_score": 38,
-        "last_reason": "Generic player interview and nostalgic reflections, lacking hard news value."
+        "last_score": 48,
+        "last_reason": "Generic player interview and reflection rather than a hard news development."
       },
       "title:of course theres a rivalry and we werent friends but winning doesnt make you better than everyone else marcelo offers refreshing view of real madrid-barcelona animosity and famous bernabeu guard of honour": {
-        "count": 1,
+        "count": 2,
         "title": "“Of course there’s a rivalry, and we weren’t friends but winning doesn’t make you better than everyone else” Marcelo offers refreshing view of Real Madrid-Barcelona animosity and famous Bernabeu guard of honour",
         "link": "https://www.fourfourtwo.com/person/coaches-managers/of-course-theres-a-rivalry-and-we-werent-friends-but-winning-doesnt-make-you-better-than-everyone-else-marcelo-offers-refreshing-view-of-real-madrid-barcelona-animosity-and-famous-bernabeu-guard-of-honour",
-        "last_score": 38,
-        "last_reason": "Generic player interview and nostalgic reflections, lacking hard news value."
+        "last_score": 48,
+        "last_reason": "Generic player interview and reflection rather than a hard news development."
       },
       "url:https://www.footballfancast.com/fabrizio-romano-mateta-very-keen-to-join-man-united-after-talks": {
-        "count": 1,
+        "count": 2,
         "title": "Fabrizio Romano: 29-year-old very keen to join Man United after talks",
         "link": "https://www.footballfancast.com/fabrizio-romano-mateta-very-keen-to-join-man-united-after-talks",
-        "last_score": 43,
-        "last_reason": "Vague transfer speculation and recycled rumors about an unnamed attacking target keen to join Manchester United."
+        "last_score": 68,
+        "last_reason": "Vague transfer interest and speculation without naming the specific player or finalized agreement."
       },
       "title:fabrizio romano 29-year-old very keen to join man united after talks": {
-        "count": 1,
+        "count": 2,
         "title": "Fabrizio Romano: 29-year-old very keen to join Man United after talks",
         "link": "https://www.footballfancast.com/fabrizio-romano-mateta-very-keen-to-join-man-united-after-talks",
-        "last_score": 43,
-        "last_reason": "Vague transfer speculation and recycled rumors about an unnamed attacking target keen to join Manchester United."
+        "last_score": 68,
+        "last_reason": "Vague transfer interest and speculation without naming the specific player or finalized agreement."
+      },
+      "url:https://thehardtackle.com/transfer-news/2026/12/24/crystal-palace-set-to-open-talks-to-sign-baris-alper-yilmaz": {
+        "count": 1,
+        "title": "Crystal Palace set to open talks to sign Baris Alper Yilmaz",
+        "link": "https://thehardtackle.com/transfer-news/2026/12/24/crystal-palace-set-to-open-talks-to-sign-baris-alper-yilmaz",
+        "last_score": 70,
+        "last_reason": "Routine opening of talks and negotiations without a completed deal."
+      },
+      "title:crystal palace set to open talks to sign baris alper yilmaz": {
+        "count": 1,
+        "title": "Crystal Palace set to open talks to sign Baris Alper Yilmaz",
+        "link": "https://thehardtackle.com/transfer-news/2026/12/24/crystal-palace-set-to-open-talks-to-sign-baris-alper-yilmaz",
+        "last_score": 70,
+        "last_reason": "Routine opening of talks and negotiations without a completed deal."
       }
     },
     "blacklist": {
@@ -24453,6 +24460,30 @@
         "link": "https://football-italia.net/atalanta-ask-price-juventus-target-bernasconi",
         "rejections": 2,
         "reason": "This is routine transfer speculation and informal talks regarding a potential price tag rather than a completed or decisive negotiation."
+      },
+      "url:https://www.fourfourtwo.com/person/coaches-managers/of-course-theres-a-rivalry-and-we-werent-friends-but-winning-doesnt-make-you-better-than-everyone-else-marcelo-offers-refreshing-view-of-real-madrid-barcelona-animosity-and-famous-bernabeu-guard-of-honour": {
+        "title": "“Of course there’s a rivalry, and we weren’t friends but winning doesn’t make you better than everyone else” Marcelo offers refreshing view of Real Madrid-Barcelona animosity and famous Bernabeu guard of honour",
+        "link": "https://www.fourfourtwo.com/person/coaches-managers/of-course-theres-a-rivalry-and-we-werent-friends-but-winning-doesnt-make-you-better-than-everyone-else-marcelo-offers-refreshing-view-of-real-madrid-barcelona-animosity-and-famous-bernabeu-guard-of-honour",
+        "rejections": 2,
+        "reason": "Generic player interview and reflection rather than a hard news development."
+      },
+      "title:of course theres a rivalry and we werent friends but winning doesnt make you better than everyone else marcelo offers refreshing view of real madrid-barcelona animosity and famous bernabeu guard of honour": {
+        "title": "“Of course there’s a rivalry, and we weren’t friends but winning doesn’t make you better than everyone else” Marcelo offers refreshing view of Real Madrid-Barcelona animosity and famous Bernabeu guard of honour",
+        "link": "https://www.fourfourtwo.com/person/coaches-managers/of-course-theres-a-rivalry-and-we-werent-friends-but-winning-doesnt-make-you-better-than-everyone-else-marcelo-offers-refreshing-view-of-real-madrid-barcelona-animosity-and-famous-bernabeu-guard-of-honour",
+        "rejections": 2,
+        "reason": "Generic player interview and reflection rather than a hard news development."
+      },
+      "url:https://www.footballfancast.com/fabrizio-romano-mateta-very-keen-to-join-man-united-after-talks": {
+        "title": "Fabrizio Romano: 29-year-old very keen to join Man United after talks",
+        "link": "https://www.footballfancast.com/fabrizio-romano-mateta-very-keen-to-join-man-united-after-talks",
+        "rejections": 2,
+        "reason": "Vague transfer interest and speculation without naming the specific player or finalized agreement."
+      },
+      "title:fabrizio romano 29-year-old very keen to join man united after talks": {
+        "title": "Fabrizio Romano: 29-year-old very keen to join Man United after talks",
+        "link": "https://www.footballfancast.com/fabrizio-romano-mateta-very-keen-to-join-man-united-after-talks",
+        "rejections": 2,
+        "reason": "Vague transfer interest and speculation without naming the specific player or finalized agreement."
       }
     }
   },
