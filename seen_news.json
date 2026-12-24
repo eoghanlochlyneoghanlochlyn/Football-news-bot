@@ -15381,18 +15381,32 @@
         "last_reason": "The summary only discusses general summer spending records and vague transfer speculation without concrete updates."
       },
       "url:https://as.com/tikitakas/videos/cero-verguenza-la-pillada-a-lamine-que-publico-su-novia-en-redes-y-que-tiene-las-redes-revolucionadas-f202612-v": {
-        "count": 1,
+        "count": 2,
         "title": "Cero vergüenza: la ‘pillada’ a Lamine que publicó su novia en redes y que tiene las redes revolucionadas",
         "link": "https://as.com/tikitakas/videos/cero-verguenza-la-pillada-a-lamine-que-publico-su-novia-en-redes-y-que-tiene-las-redes-revolucionadas-f202612-v",
-        "last_score": 20,
-        "last_reason": "Social media viral video of a player during vacation, lacking any substantive football news value."
+        "last_score": 15,
+        "last_reason": "Social media viral post about a player's holiday activities, lacking news value."
       },
       "title:cero vergüenza la pillada a lamine que publicó su novia en redes y que tiene las redes revolucionadas": {
-        "count": 1,
+        "count": 2,
         "title": "Cero vergüenza: la ‘pillada’ a Lamine que publicó su novia en redes y que tiene las redes revolucionadas",
         "link": "https://as.com/tikitakas/videos/cero-verguenza-la-pillada-a-lamine-que-publico-su-novia-en-redes-y-que-tiene-las-redes-revolucionadas-f202612-v",
-        "last_score": 20,
-        "last_reason": "Social media viral video of a player during vacation, lacking any substantive football news value."
+        "last_score": 15,
+        "last_reason": "Social media viral post about a player's holiday activities, lacking news value."
+      },
+      "url:https://www.bbc.co.uk/sport/football/articles/cme33101z2pzo": {
+        "count": 1,
+        "title": "Sutton's predictions v Everything Everything drummer Michael Spearman",
+        "link": "https://www.bbc.co.uk/sport/football/articles/cme33101z2pzo",
+        "last_score": 10,
+        "last_reason": "Match predictions and expert preview content, which is explicitly excluded."
+      },
+      "title:suttons predictions v everything everything drummer michael spearman": {
+        "count": 1,
+        "title": "Sutton's predictions v Everything Everything drummer Michael Spearman",
+        "link": "https://www.bbc.co.uk/sport/football/articles/cme33101z2pzo",
+        "last_score": 10,
+        "last_reason": "Match predictions and expert preview content, which is explicitly excluded."
       }
     },
     "blacklist": {
@@ -23939,6 +23953,18 @@
         "link": "https://www.transfermarkt.co.uk/premier-league-transfer-latest-man-utd-keen-on-nunez-as-liverpool-track-camara/view/news/488436",
         "rejections": 2,
         "reason": "The summary only discusses general summer spending records and vague transfer speculation without concrete updates."
+      },
+      "url:https://as.com/tikitakas/videos/cero-verguenza-la-pillada-a-lamine-que-publico-su-novia-en-redes-y-que-tiene-las-redes-revolucionadas-f202612-v": {
+        "title": "Cero vergüenza: la ‘pillada’ a Lamine que publicó su novia en redes y que tiene las redes revolucionadas",
+        "link": "https://as.com/tikitakas/videos/cero-verguenza-la-pillada-a-lamine-que-publico-su-novia-en-redes-y-que-tiene-las-redes-revolucionadas-f202612-v",
+        "rejections": 2,
+        "reason": "Social media viral post about a player's holiday activities, lacking news value."
+      },
+      "title:cero vergüenza la pillada a lamine que publicó su novia en redes y que tiene las redes revolucionadas": {
+        "title": "Cero vergüenza: la ‘pillada’ a Lamine que publicó su novia en redes y que tiene las redes revolucionadas",
+        "link": "https://as.com/tikitakas/videos/cero-verguenza-la-pillada-a-lamine-que-publico-su-novia-en-redes-y-que-tiene-las-redes-revolucionadas-f202612-v",
+        "rejections": 2,
+        "reason": "Social media viral post about a player's holiday activities, lacking news value."
       }
     }
   },
