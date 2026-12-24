@@ -1,11 +1,4 @@
 {
-  "https://bulinews.com/younes-ebnoutalib-leave-eintracht-frankfurt-january-after-all": {
-    "title": "Younes Ebnoutalib to leave Eintracht Frankfurt in January after all?",
-    "normalized_title": "younes ebnoutalib to leave eintracht frankfurt in january after all",
-    "source": "Bulinews",
-    "published": "2026-12-17T12:41:00+00:00",
-    "sent_at": "2026-12-17T12:46:02.179954+00:00"
-  },
   "https://as.com/futbol/primera/nuevo-robo-en-la-casa-de-kounde-f202612-n": {
     "title": "Nuevo robo en la casa de Koundé",
     "normalized_title": "nuevo robo en la casa de koundé",
@@ -15367,18 +15360,32 @@
         "last_reason": "Relies on vague transfer speculation and recycled remarks regarding Rio Ngumoha's future without a confirmed development."
       },
       "url:https://football-italia.net/report-inter-donnarumma-man-city-exit-2027": {
-        "count": 1,
+        "count": 2,
         "title": "Report Inter plot Donnarumma move as Man City exit expected in 2027",
         "link": "https://football-italia.net/report-inter-donnarumma-man-city-exit-2027",
-        "last_score": 58,
-        "last_reason": "Routine long-term transfer speculation about a potential move in the summer of 2027 without official or decisive negotiations."
+        "last_score": 68,
+        "last_reason": "Speculative long-term summer 2027 transfer planning and general interest rather than a confirmed bid or decisive negotiation."
       },
       "title:report inter plot donnarumma move as man city exit expected in 2027": {
-        "count": 1,
+        "count": 2,
         "title": "Report Inter plot Donnarumma move as Man City exit expected in 2027",
         "link": "https://football-italia.net/report-inter-donnarumma-man-city-exit-2027",
-        "last_score": 58,
-        "last_reason": "Routine long-term transfer speculation about a potential move in the summer of 2027 without official or decisive negotiations."
+        "last_score": 68,
+        "last_reason": "Speculative long-term summer 2027 transfer planning and general interest rather than a confirmed bid or decisive negotiation."
+      },
+      "url:https://thehardtackle.com/transfer-news/2026/12/24/manchester-united-make-approach-for-gleison-bremer-move-price-revealed": {
+        "count": 1,
+        "title": "Manchester United make approach for Gleison Bremer move, price revealed",
+        "link": "https://thehardtackle.com/transfer-news/2026/12/24/manchester-united-make-approach-for-gleison-bremer-move-price-revealed",
+        "last_score": 63,
+        "last_reason": "Vague transfer speculation about an approach without concrete agreement or decisive negotiation details."
+      },
+      "title:manchester united make approach for gleison bremer move price revealed": {
+        "count": 1,
+        "title": "Manchester United make approach for Gleison Bremer move, price revealed",
+        "link": "https://thehardtackle.com/transfer-news/2026/12/24/manchester-united-make-approach-for-gleison-bremer-move-price-revealed",
+        "last_score": 63,
+        "last_reason": "Vague transfer speculation about an approach without concrete agreement or decisive negotiation details."
       }
     },
     "blacklist": {
@@ -23817,6 +23824,18 @@
         "link": "https://www.football365.com/news/liverpool-romano-message-rio-ngumoha-bayern-munich-sign",
         "rejections": 2,
         "reason": "Relies on vague transfer speculation and recycled remarks regarding Rio Ngumoha's future without a confirmed development."
+      },
+      "url:https://football-italia.net/report-inter-donnarumma-man-city-exit-2027": {
+        "title": "Report Inter plot Donnarumma move as Man City exit expected in 2027",
+        "link": "https://football-italia.net/report-inter-donnarumma-man-city-exit-2027",
+        "rejections": 2,
+        "reason": "Speculative long-term summer 2027 transfer planning and general interest rather than a confirmed bid or decisive negotiation."
+      },
+      "title:report inter plot donnarumma move as man city exit expected in 2027": {
+        "title": "Report Inter plot Donnarumma move as Man City exit expected in 2027",
+        "link": "https://football-italia.net/report-inter-donnarumma-man-city-exit-2027",
+        "rejections": 2,
+        "reason": "Speculative long-term summer 2027 transfer planning and general interest rather than a confirmed bid or decisive negotiation."
       }
     }
   },
