@@ -1,18 +1,4 @@
 {
-  "https://www.footballfancast.com/why-dele-alli-has-been-blown-away-by-one-spurs-player": {
-    "title": "Why Dele Alli has been blown away by the new Heung-min Son at Spurs",
-    "normalized_title": "why dele alli has been blown away by the new heung-min son at spurs",
-    "source": "FootballFanCast",
-    "published": "2026-12-17T07:10:12+00:00",
-    "sent_at": "2026-12-17T07:11:17.093628+00:00"
-  },
-  "https://www.footballfancast.com/rangers-chermiti-finished-at-ibrox-because-of-ryan-naderi": {
-    "title": "£22m Rangers star looks finished at Ibrox because of Ryan Naderi",
-    "normalized_title": "£22m rangers star looks finished at ibrox because of ryan naderi",
-    "source": "FootballFanCast",
-    "published": "2026-12-17T07:10:12+00:00",
-    "sent_at": "2026-12-17T07:11:24.509745+00:00"
-  },
   "https://www.caughtoffside.com/2026/12/17/man-united-eyeing-bilal-el-khannouss-transfer": {
     "title": "Manchester United join Newcastle in race to sign Bundesliga star",
     "normalized_title": "manchester united join newcastle in race to sign bundesliga star",
@@ -15164,46 +15150,74 @@
         "last_reason": "The article is an evergreen feature/trivia piece about historical Boxing Day results from 1963 and does not constitute breaking news."
       },
       "url:https://www.football365.com/news/haaland-fraud-chelsea-title-tilt-carrick-doomed-revisiting-kneejerk-reactions": {
-        "count": 1,
+        "count": 2,
         "title": "Haaland fraudulence, Chelsea title tilts and Carrick doomed: revisiting August’s kneejerk reactions",
         "link": "https://www.football365.com/news/haaland-fraud-chelsea-title-tilt-carrick-doomed-revisiting-kneejerk-reactions",
         "last_score": 23,
-        "last_reason": "The article is a retrospective opinion and review piece on pre-season knee-jerk reactions, lacking current hard news."
+        "last_reason": "Generic opinion piece and lookback at knee-jerk reactions, lacking hard news value."
       },
       "title:haaland fraudulence chelsea title tilts and carrick doomed revisiting augusts kneejerk reactions": {
-        "count": 1,
+        "count": 2,
         "title": "Haaland fraudulence, Chelsea title tilts and Carrick doomed: revisiting August’s kneejerk reactions",
         "link": "https://www.football365.com/news/haaland-fraud-chelsea-title-tilt-carrick-doomed-revisiting-kneejerk-reactions",
         "last_score": 23,
-        "last_reason": "The article is a retrospective opinion and review piece on pre-season knee-jerk reactions, lacking current hard news."
+        "last_reason": "Generic opinion piece and lookback at knee-jerk reactions, lacking hard news value."
       },
       "url:https://www.footballfancast.com/liverpool-receive-green-light-to-sign-new-alexander-arnold-alejandro-balde": {
-        "count": 1,
+        "count": 2,
         "title": "Liverpool receive green light to sign their new Trent Alexander-Arnold",
         "link": "https://www.footballfancast.com/liverpool-receive-green-light-to-sign-new-alexander-arnold-alejandro-balde",
-        "last_score": 38,
-        "last_reason": "The headline is speculative clickbait about general encouragement to sign a player, with no concrete bids, negotiations, or official developments."
+        "last_score": 28,
+        "last_reason": "Vague speculation and opinion regarding a potential transfer replacement without concrete negotiations or bids."
       },
       "title:liverpool receive green light to sign their new trent alexander-arnold": {
-        "count": 1,
+        "count": 2,
         "title": "Liverpool receive green light to sign their new Trent Alexander-Arnold",
         "link": "https://www.footballfancast.com/liverpool-receive-green-light-to-sign-new-alexander-arnold-alejandro-balde",
-        "last_score": 38,
-        "last_reason": "The headline is speculative clickbait about general encouragement to sign a player, with no concrete bids, negotiations, or official developments."
+        "last_score": 28,
+        "last_reason": "Vague speculation and opinion regarding a potential transfer replacement without concrete negotiations or bids."
       },
       "url:https://www.footballfancast.com/chelsea-enter-talks-to-sign-alonsos-own-enzo-fernandez": {
-        "count": 1,
+        "count": 2,
         "title": "£84m release clause: Chelsea enter talks to sign Alonso's own Enzo Fernandez",
         "link": "https://www.footballfancast.com/chelsea-enter-talks-to-sign-alonsos-own-enzo-fernandez",
-        "last_score": 48,
-        "last_reason": "The article discusses early talks and release clauses for a potential transfer, but lacks concrete confirmation of a bid or decisive negotiation."
+        "last_score": 53,
+        "last_reason": "Speculative transfer report about talks with no official confirmation or advanced decisive stage mentioned."
       },
       "title:£84m release clause chelsea enter talks to sign alonsos own enzo fernandez": {
-        "count": 1,
+        "count": 2,
         "title": "£84m release clause: Chelsea enter talks to sign Alonso's own Enzo Fernandez",
         "link": "https://www.footballfancast.com/chelsea-enter-talks-to-sign-alonsos-own-enzo-fernandez",
-        "last_score": 48,
-        "last_reason": "The article discusses early talks and release clauses for a potential transfer, but lacks concrete confirmation of a bid or decisive negotiation."
+        "last_score": 53,
+        "last_reason": "Speculative transfer report about talks with no official confirmation or advanced decisive stage mentioned."
+      },
+      "url:https://www.footballfancast.com/everton-repeat-dewsbury-hall-success-with-bid-zirkzee": {
+        "count": 1,
+        "title": "Everton can repeat Dewsbury-Hall success with bid for £30m star",
+        "link": "https://www.footballfancast.com/everton-repeat-dewsbury-hall-success-with-bid-zirkzee",
+        "last_score": 25,
+        "last_reason": "Speculative transfer interest without concrete bids or advanced negotiations."
+      },
+      "title:everton can repeat dewsbury-hall success with bid for £30m star": {
+        "count": 1,
+        "title": "Everton can repeat Dewsbury-Hall success with bid for £30m star",
+        "link": "https://www.footballfancast.com/everton-repeat-dewsbury-hall-success-with-bid-zirkzee",
+        "last_score": 25,
+        "last_reason": "Speculative transfer interest without concrete bids or advanced negotiations."
+      },
+      "url:https://www.footballfancast.com/spurs-now-in-constant-contact-about-new-kane-ivan-toney": {
+        "count": 1,
+        "title": "Spurs hold talks to sign their next version of Harry Kane",
+        "link": "https://www.footballfancast.com/spurs-now-in-constant-contact-about-new-kane-ivan-toney",
+        "last_score": 30,
+        "last_reason": "Vague transfer speculation regarding future targets without confirmed talks or concrete bids."
+      },
+      "title:spurs hold talks to sign their next version of harry kane": {
+        "count": 1,
+        "title": "Spurs hold talks to sign their next version of Harry Kane",
+        "link": "https://www.footballfancast.com/spurs-now-in-constant-contact-about-new-kane-ivan-toney",
+        "last_score": 30,
+        "last_reason": "Vague transfer speculation regarding future targets without confirmed talks or concrete bids."
       }
     },
     "blacklist": {
@@ -22850,6 +22864,42 @@
         "link": "https://www.fourfourtwo.com/competition/five-things-you-didnt-know-about-the-famous-boxing-day-1963-results",
         "rejections": 2,
         "reason": "The article is an evergreen feature/trivia piece about historical Boxing Day results from 1963 and does not constitute breaking news."
+      },
+      "url:https://www.football365.com/news/haaland-fraud-chelsea-title-tilt-carrick-doomed-revisiting-kneejerk-reactions": {
+        "title": "Haaland fraudulence, Chelsea title tilts and Carrick doomed: revisiting August’s kneejerk reactions",
+        "link": "https://www.football365.com/news/haaland-fraud-chelsea-title-tilt-carrick-doomed-revisiting-kneejerk-reactions",
+        "rejections": 2,
+        "reason": "Generic opinion piece and lookback at knee-jerk reactions, lacking hard news value."
+      },
+      "title:haaland fraudulence chelsea title tilts and carrick doomed revisiting augusts kneejerk reactions": {
+        "title": "Haaland fraudulence, Chelsea title tilts and Carrick doomed: revisiting August’s kneejerk reactions",
+        "link": "https://www.football365.com/news/haaland-fraud-chelsea-title-tilt-carrick-doomed-revisiting-kneejerk-reactions",
+        "rejections": 2,
+        "reason": "Generic opinion piece and lookback at knee-jerk reactions, lacking hard news value."
+      },
+      "url:https://www.footballfancast.com/liverpool-receive-green-light-to-sign-new-alexander-arnold-alejandro-balde": {
+        "title": "Liverpool receive green light to sign their new Trent Alexander-Arnold",
+        "link": "https://www.footballfancast.com/liverpool-receive-green-light-to-sign-new-alexander-arnold-alejandro-balde",
+        "rejections": 2,
+        "reason": "Vague speculation and opinion regarding a potential transfer replacement without concrete negotiations or bids."
+      },
+      "title:liverpool receive green light to sign their new trent alexander-arnold": {
+        "title": "Liverpool receive green light to sign their new Trent Alexander-Arnold",
+        "link": "https://www.footballfancast.com/liverpool-receive-green-light-to-sign-new-alexander-arnold-alejandro-balde",
+        "rejections": 2,
+        "reason": "Vague speculation and opinion regarding a potential transfer replacement without concrete negotiations or bids."
+      },
+      "url:https://www.footballfancast.com/chelsea-enter-talks-to-sign-alonsos-own-enzo-fernandez": {
+        "title": "£84m release clause: Chelsea enter talks to sign Alonso's own Enzo Fernandez",
+        "link": "https://www.footballfancast.com/chelsea-enter-talks-to-sign-alonsos-own-enzo-fernandez",
+        "rejections": 2,
+        "reason": "Speculative transfer report about talks with no official confirmation or advanced decisive stage mentioned."
+      },
+      "title:£84m release clause chelsea enter talks to sign alonsos own enzo fernandez": {
+        "title": "£84m release clause: Chelsea enter talks to sign Alonso's own Enzo Fernandez",
+        "link": "https://www.footballfancast.com/chelsea-enter-talks-to-sign-alonsos-own-enzo-fernandez",
+        "rejections": 2,
+        "reason": "Speculative transfer report about talks with no official confirmation or advanced decisive stage mentioned."
       }
     }
   },
