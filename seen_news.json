@@ -1,18 +1,4 @@
 {
-  "https://football-italia.net/locatelli-speaks-in-depth-on-knee-injury": {
-    "title": "Locatelli speaks in-depth on knee injury and predicts return date",
-    "normalized_title": "locatelli speaks in-depth on knee injury and predicts return date",
-    "source": "Football Italia",
-    "published": "2026-12-17T15:48:01+00:00",
-    "sent_at": "2026-12-17T15:51:39.164876+00:00"
-  },
-  "https://bulinews.com/olise-reportedly-yet-respond-bayern-contract-renewal-offer": {
-    "title": "Olise reportedly yet to respond to Bayern's contract renewal offer",
-    "normalized_title": "olise reportedly yet to respond to bayerns contract renewal offer",
-    "source": "Bulinews",
-    "published": "2026-12-17T15:50:00+00:00",
-    "sent_at": "2026-12-17T15:55:52.655012+00:00"
-  },
   "https://as.com/futbol/copa_del_rey/real-avila-real-madrid-copa-del-rey-hoy-en-vivo-f202612-d": {
     "title": "Real Ávila-Real Madrid: Copa del Rey, hoy en vivo",
     "normalized_title": "real ávila-real madrid copa del rey hoy en vivo",
@@ -15449,6 +15435,48 @@
         "link": "https://as.com/us/videos/pedri-no-deja-de-sorprender-el-truco-del-jugador-del-barcelona-con-una-esfera-de-navidad-que-se-hizo-viral-f202612-v",
         "last_score": 28,
         "last_reason": "Viral social media video of a player playing with a Christmas decoration is trivial and does not meet news value thresholds."
+      },
+      "url:https://thehardtackle.com/opinion/haaland-and-more-tht-fpl-captaincy-pick-tips-gameweek-17": {
+        "count": 1,
+        "title": "Haaland and more – THT FPL Captaincy Pick Tips: Gameweek 17",
+        "link": "https://thehardtackle.com/opinion/haaland-and-more-tht-fpl-captaincy-pick-tips-gameweek-17",
+        "last_score": 10,
+        "last_reason": "Fantasy football captaincy tips and picks, which is prohibited content."
+      },
+      "title:haaland and more – tht fpl captaincy pick tips gameweek 17": {
+        "count": 1,
+        "title": "Haaland and more – THT FPL Captaincy Pick Tips: Gameweek 17",
+        "link": "https://thehardtackle.com/opinion/haaland-and-more-tht-fpl-captaincy-pick-tips-gameweek-17",
+        "last_score": 10,
+        "last_reason": "Fantasy football captaincy tips and picks, which is prohibited content."
+      },
+      "url:https://thehardtackle.com/transfer-news/2026/12/24/manchester-united-rule-out-raul-asencio-move": {
+        "count": 1,
+        "title": "Manchester United rule out Raul Asencio move",
+        "link": "https://thehardtackle.com/transfer-news/2026/12/24/manchester-united-rule-out-raul-asencio-move",
+        "last_score": 68,
+        "last_reason": "Routine transfer speculation regarding Manchester United abandoning a potential move."
+      },
+      "title:manchester united rule out raul asencio move": {
+        "count": 1,
+        "title": "Manchester United rule out Raul Asencio move",
+        "link": "https://thehardtackle.com/transfer-news/2026/12/24/manchester-united-rule-out-raul-asencio-move",
+        "last_score": 68,
+        "last_reason": "Routine transfer speculation regarding Manchester United abandoning a potential move."
+      },
+      "url:https://www.football365.com/match-preview/coventry-vs-chelsea-prediction-returning-stars-to-give-visitors-all-three-points": {
+        "count": 1,
+        "title": "Coventry vs Chelsea prediction: Returning stars to give visitors all three points",
+        "link": "https://www.football365.com/match-preview/coventry-vs-chelsea-prediction-returning-stars-to-give-visitors-all-three-points",
+        "last_score": 23,
+        "last_reason": "Match prediction and preview article, which is excluded from publication."
+      },
+      "title:coventry vs chelsea prediction returning stars to give visitors all three points": {
+        "count": 1,
+        "title": "Coventry vs Chelsea prediction: Returning stars to give visitors all three points",
+        "link": "https://www.football365.com/match-preview/coventry-vs-chelsea-prediction-returning-stars-to-give-visitors-all-three-points",
+        "last_score": 23,
+        "last_reason": "Match prediction and preview article, which is excluded from publication."
       }
     },
     "blacklist": {
