@@ -1,18 +1,4 @@
 {
-  "https://football-italia.net/endrick-chance-milan-well-under-50-per-cent": {
-    "title": "Report Endrick chance of joining Milan now ‘well under 50 per cent’",
-    "normalized_title": "report endrick chance of joining milan now well under 50 per cent",
-    "source": "Football Italia",
-    "published": "2026-12-17T17:56:49+00:00",
-    "sent_at": "2026-12-17T18:01:23.626330+00:00"
-  },
-  "https://bulinews.com/leipzig-borussia-dortmund-preview-can-the-visitors-handle-bulls": {
-    "title": "RB Leipzig & Borussia Dortmund preview: Can the visitors handle the fired-up Bulls?",
-    "normalized_title": "rb leipzig & borussia dortmund preview can the visitors handle the fired-up bulls",
-    "source": "Bulinews",
-    "published": "2026-12-17T18:00:00+00:00",
-    "sent_at": "2026-12-17T18:01:32.000082+00:00"
-  },
   "https://www.footballfancast.com/sky-sports-antonio-nusa-agreed-to-join-arsenal-in-january": {
     "title": "Sky Sports: World Cup star has agreed to join Arsenal in January",
     "normalized_title": "sky sports world cup star has agreed to join arsenal in january",
@@ -15549,32 +15535,32 @@
         "last_reason": "Routine transfer speculation regarding early inquiries and mooted bids without concrete negotiations."
       },
       "url:https://as.com/futbol/endrick-no-tira-la-toalla-f202612-n": {
-        "count": 1,
+        "count": 2,
         "title": "Endrick no tira la toalla",
         "link": "https://as.com/futbol/endrick-no-tira-la-toalla-f202612-n",
-        "last_score": 45,
-        "last_reason": "Speculative transfer report regarding a player's desire to leave and a complicated potential move."
+        "last_score": 65,
+        "last_reason": "Routine transfer speculation and player thoughts regarding a potential move to Milan without any official agreement or decisive development."
       },
       "title:endrick no tira la toalla": {
-        "count": 1,
+        "count": 2,
         "title": "Endrick no tira la toalla",
         "link": "https://as.com/futbol/endrick-no-tira-la-toalla-f202612-n",
-        "last_score": 45,
-        "last_reason": "Speculative transfer report regarding a player's desire to leave and a complicated potential move."
+        "last_score": 65,
+        "last_reason": "Routine transfer speculation and player thoughts regarding a potential move to Milan without any official agreement or decisive development."
       },
       "url:https://football-italia.net/merry-christmas-from-football-italia-2026": {
-        "count": 1,
+        "count": 2,
         "title": "Merry Christmas from Football Italia!",
         "link": "https://football-italia.net/merry-christmas-from-football-italia-2026",
         "last_score": 10,
-        "last_reason": "Seasonal promotional greeting message with no actual football news value."
+        "last_reason": "Holiday greeting message from the publication with no actual news value."
       },
       "title:merry christmas from football italia": {
-        "count": 1,
+        "count": 2,
         "title": "Merry Christmas from Football Italia!",
         "link": "https://football-italia.net/merry-christmas-from-football-italia-2026",
         "last_score": 10,
-        "last_reason": "Seasonal promotional greeting message with no actual football news value."
+        "last_reason": "Holiday greeting message from the publication with no actual news value."
       }
     },
     "blacklist": {
@@ -24589,6 +24575,30 @@
         "link": "https://www.footballfancast.com/newcastle-transfers-ruben-vargas-switzerland",
         "rejections": 2,
         "reason": "Routine transfer speculation regarding early inquiries and mooted bids without concrete negotiations."
+      },
+      "url:https://as.com/futbol/endrick-no-tira-la-toalla-f202612-n": {
+        "title": "Endrick no tira la toalla",
+        "link": "https://as.com/futbol/endrick-no-tira-la-toalla-f202612-n",
+        "rejections": 2,
+        "reason": "Routine transfer speculation and player thoughts regarding a potential move to Milan without any official agreement or decisive development."
+      },
+      "title:endrick no tira la toalla": {
+        "title": "Endrick no tira la toalla",
+        "link": "https://as.com/futbol/endrick-no-tira-la-toalla-f202612-n",
+        "rejections": 2,
+        "reason": "Routine transfer speculation and player thoughts regarding a potential move to Milan without any official agreement or decisive development."
+      },
+      "url:https://football-italia.net/merry-christmas-from-football-italia-2026": {
+        "title": "Merry Christmas from Football Italia!",
+        "link": "https://football-italia.net/merry-christmas-from-football-italia-2026",
+        "rejections": 2,
+        "reason": "Holiday greeting message from the publication with no actual news value."
+      },
+      "title:merry christmas from football italia": {
+        "title": "Merry Christmas from Football Italia!",
+        "link": "https://football-italia.net/merry-christmas-from-football-italia-2026",
+        "rejections": 2,
+        "reason": "Holiday greeting message from the publication with no actual news value."
       }
     }
   },
