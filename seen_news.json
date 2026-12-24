@@ -1,11 +1,4 @@
 {
-  "https://www.football365.com/news/man-city-sheikh-mansour-post-2018-ifr-investigation-pressure-pl-chiefs": {
-    "title": "Man City FFP: Sheikh Mansour removal to come via post-2018 IFR ‘investigation’ amid pressure from PL chiefs",
-    "normalized_title": "man city ffp sheikh mansour removal to come via post-2018 ifr investigation amid pressure from pl chiefs",
-    "source": "Football365",
-    "published": "2026-12-17T11:42:05+00:00",
-    "sent_at": "2026-12-17T11:45:53.931872+00:00"
-  },
   "https://www.football365.com/news/man-utd-mateta-transfer-wary-crystal-palace-january": {
     "title": "Why Mateta won’t sign for ‘wary’ Man Utd in the January transfer window",
     "normalized_title": "why mateta wont sign for wary man utd in the january transfer window",
@@ -15388,18 +15381,46 @@
         "last_reason": "Speculative report about a player wanting to terminate a loan spell without confirmation from clubs."
       },
       "url:https://www.footballfancast.com/everton-tottenham-transfers-conor-gallagher-january": {
-        "count": 1,
+        "count": 2,
         "title": "Everton offered Tottenham player as Spurs green-light 'shock' January exit",
         "link": "https://www.footballfancast.com/everton-tottenham-transfers-conor-gallagher-january",
-        "last_score": 50,
-        "last_reason": "Vague transfer speculation and offering rumour without concrete details or official confirmation."
+        "last_score": 45,
+        "last_reason": "Vague transfer speculation and clickbait headline offering a player to a club without concrete details."
       },
       "title:everton offered tottenham player as spurs green-light shock january exit": {
-        "count": 1,
+        "count": 2,
         "title": "Everton offered Tottenham player as Spurs green-light 'shock' January exit",
         "link": "https://www.footballfancast.com/everton-tottenham-transfers-conor-gallagher-january",
-        "last_score": 50,
-        "last_reason": "Vague transfer speculation and offering rumour without concrete details or official confirmation."
+        "last_score": 45,
+        "last_reason": "Vague transfer speculation and clickbait headline offering a player to a club without concrete details."
+      },
+      "url:https://www.footballfancast.com/man-united-transfers-gleison-bremer-juventus-brazil-update": {
+        "count": 1,
+        "title": "Man United open talks with \"beast\" Brazilian via agents as £42m price tag set",
+        "link": "https://www.footballfancast.com/man-united-transfers-gleison-bremer-juventus-brazil-update",
+        "last_score": 58,
+        "last_reason": "Routine transfer rumour and exploratory agent talks without a concrete bid or official development."
+      },
+      "title:man united open talks with beast brazilian via agents as £42m price tag set": {
+        "count": 1,
+        "title": "Man United open talks with \"beast\" Brazilian via agents as £42m price tag set",
+        "link": "https://www.footballfancast.com/man-united-transfers-gleison-bremer-juventus-brazil-update",
+        "last_score": 58,
+        "last_reason": "Routine transfer rumour and exploratory agent talks without a concrete bid or official development."
+      },
+      "url:https://as.com/futbol/las-remontadas-y-arrasar-con-10-no-solo-es-por-juanito-y-suerte-f202612-n": {
+        "count": 1,
+        "title": "Las remontadas y arrasar con 10 no sólo es por Juanito y suerte",
+        "link": "https://as.com/futbol/las-remontadas-y-arrasar-con-10-no-solo-es-por-juanito-y-suerte-f202612-n",
+        "last_score": 30,
+        "last_reason": "Generic tactical and psychological opinion piece/column about training methods and comebacks."
+      },
+      "title:las remontadas y arrasar con 10 no sólo es por juanito y suerte": {
+        "count": 1,
+        "title": "Las remontadas y arrasar con 10 no sólo es por Juanito y suerte",
+        "link": "https://as.com/futbol/las-remontadas-y-arrasar-con-10-no-solo-es-por-juanito-y-suerte-f202612-n",
+        "last_score": 30,
+        "last_reason": "Generic tactical and psychological opinion piece/column about training methods and comebacks."
       }
     },
     "blacklist": {
@@ -23730,6 +23751,18 @@
         "link": "https://football-italia.net/vieri-highlights-inter-2-biggest-problems",
         "rejections": 2,
         "reason": "Generic opinion and tactical analysis from a former player, lacking actionable news value."
+      },
+      "url:https://www.footballfancast.com/everton-tottenham-transfers-conor-gallagher-january": {
+        "title": "Everton offered Tottenham player as Spurs green-light 'shock' January exit",
+        "link": "https://www.footballfancast.com/everton-tottenham-transfers-conor-gallagher-january",
+        "rejections": 2,
+        "reason": "Vague transfer speculation and clickbait headline offering a player to a club without concrete details."
+      },
+      "title:everton offered tottenham player as spurs green-light shock january exit": {
+        "title": "Everton offered Tottenham player as Spurs green-light 'shock' January exit",
+        "link": "https://www.footballfancast.com/everton-tottenham-transfers-conor-gallagher-january",
+        "rejections": 2,
+        "reason": "Vague transfer speculation and clickbait headline offering a player to a club without concrete details."
       }
     }
   },
@@ -25111,5 +25144,12 @@
     "source": "Bulinews",
     "published": "2026-12-24T11:34:00+00:00",
     "sent_at": "2026-12-24T11:36:02.130204+00:00"
+  },
+  "https://www.football365.com/news/liverpool-harvey-elliott-decision-terminate-valencia-loan": {
+    "title": "Liverpool: Harvey Elliott makes decision on terminating his Valencia loan spell",
+    "normalized_title": "liverpool harvey elliott makes decision on terminating his valencia loan spell",
+    "source": "Football365",
+    "published": "2026-12-24T11:40:10+00:00",
+    "sent_at": "2026-12-24T11:46:08.143282+00:00"
   }
 }
