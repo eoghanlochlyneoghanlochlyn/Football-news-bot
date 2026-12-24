@@ -1,11 +1,4 @@
 {
-  "https://www.football365.com/news/trey-nyoni-redknapp-parallel-chelsea-hero-iraola-liverpool-best-position": {
-    "title": "Trey Nyoni: Redknapp draws parallel with Chelsea hero as Iraola confirms Liverpool teen’s ‘best position’",
-    "normalized_title": "trey nyoni redknapp draws parallel with chelsea hero as iraola confirms liverpool teens best position",
-    "source": "Football365",
-    "published": "2026-12-17T06:59:01+00:00",
-    "sent_at": "2026-12-17T07:01:30.572061+00:00"
-  },
   "https://www.caughtoffside.com/2026/12/17/arsenal-star-is-not-the-main-man-suggests-talksport-pundit": {
     "title": "Arsenal star is “not the main man” at the club, suggests talkSPORT pundit",
     "normalized_title": "arsenal star is not the main man at the club suggests talksport pundit",
@@ -15136,32 +15129,46 @@
         "last_reason": "General speculation regarding a club's openness to sell a player without a confirmed bid or advanced negotiation."
       },
       "url:https://thehardtackle.com/transfer-news/2026/12/24/everton-join-ac-milan-in-noussair-mazraoui-race-fenerbahce-most-advanced": {
-        "count": 1,
+        "count": 2,
         "title": "Everton join AC Milan in Noussair Mazraoui race, Fenerbahce most advanced",
         "link": "https://thehardtackle.com/transfer-news/2026/12/24/everton-join-ac-milan-in-noussair-mazraoui-race-fenerbahce-most-advanced",
-        "last_score": 63,
-        "last_reason": "Routine transfer speculation about multiple clubs monitoring a player without an official bid or completed deal."
+        "last_score": 43,
+        "last_reason": "Routine transfer speculation involving multiple clubs without any official bid or agreement."
       },
       "title:everton join ac milan in noussair mazraoui race fenerbahce most advanced": {
-        "count": 1,
+        "count": 2,
         "title": "Everton join AC Milan in Noussair Mazraoui race, Fenerbahce most advanced",
         "link": "https://thehardtackle.com/transfer-news/2026/12/24/everton-join-ac-milan-in-noussair-mazraoui-race-fenerbahce-most-advanced",
-        "last_score": 63,
-        "last_reason": "Routine transfer speculation about multiple clubs monitoring a player without an official bid or completed deal."
+        "last_score": 43,
+        "last_reason": "Routine transfer speculation involving multiple clubs without any official bid or agreement."
       },
       "url:https://thehardtackle.com/transfer-news/2026/12/24/mauricio-pochettino-wants-manchester-united-to-sign-ivan-toney": {
-        "count": 1,
+        "count": 2,
         "title": "Mauricio Pochettino wants Manchester United to sign Ivan Toney",
         "link": "https://thehardtackle.com/transfer-news/2026/12/24/mauricio-pochettino-wants-manchester-united-to-sign-ivan-toney",
-        "last_score": 53,
-        "last_reason": "Unsubstantiated transfer interest and speculation regarding a manager's wish list."
+        "last_score": 38,
+        "last_reason": "Unsubstantiated transfer rumour about a manager wanting to sign a specific player."
       },
       "title:mauricio pochettino wants manchester united to sign ivan toney": {
-        "count": 1,
+        "count": 2,
         "title": "Mauricio Pochettino wants Manchester United to sign Ivan Toney",
         "link": "https://thehardtackle.com/transfer-news/2026/12/24/mauricio-pochettino-wants-manchester-united-to-sign-ivan-toney",
-        "last_score": 53,
-        "last_reason": "Unsubstantiated transfer interest and speculation regarding a manager's wish list."
+        "last_score": 38,
+        "last_reason": "Unsubstantiated transfer rumour about a manager wanting to sign a specific player."
+      },
+      "url:https://www.fourfourtwo.com/competition/five-things-you-didnt-know-about-the-famous-boxing-day-1963-results": {
+        "count": 1,
+        "title": "Five things you didn’t know about the Boxing Day 1963 scores",
+        "link": "https://www.fourfourtwo.com/competition/five-things-you-didnt-know-about-the-famous-boxing-day-1963-results",
+        "last_score": 20,
+        "last_reason": "Historical trivia piece about past match results, not current important news."
+      },
+      "title:five things you didnt know about the boxing day 1963 scores": {
+        "count": 1,
+        "title": "Five things you didn’t know about the Boxing Day 1963 scores",
+        "link": "https://www.fourfourtwo.com/competition/five-things-you-didnt-know-about-the-famous-boxing-day-1963-results",
+        "last_score": 20,
+        "last_reason": "Historical trivia piece about past match results, not current important news."
       }
     },
     "blacklist": {
@@ -22772,6 +22779,30 @@
         "link": "https://thehardtackle.com/transfer-news/2026/12/24/brentford-increasingly-open-to-kevin-schade-sale-in-january",
         "rejections": 2,
         "reason": "General speculation regarding a club's openness to sell a player without a confirmed bid or advanced negotiation."
+      },
+      "url:https://thehardtackle.com/transfer-news/2026/12/24/everton-join-ac-milan-in-noussair-mazraoui-race-fenerbahce-most-advanced": {
+        "title": "Everton join AC Milan in Noussair Mazraoui race, Fenerbahce most advanced",
+        "link": "https://thehardtackle.com/transfer-news/2026/12/24/everton-join-ac-milan-in-noussair-mazraoui-race-fenerbahce-most-advanced",
+        "rejections": 2,
+        "reason": "Routine transfer speculation involving multiple clubs without any official bid or agreement."
+      },
+      "title:everton join ac milan in noussair mazraoui race fenerbahce most advanced": {
+        "title": "Everton join AC Milan in Noussair Mazraoui race, Fenerbahce most advanced",
+        "link": "https://thehardtackle.com/transfer-news/2026/12/24/everton-join-ac-milan-in-noussair-mazraoui-race-fenerbahce-most-advanced",
+        "rejections": 2,
+        "reason": "Routine transfer speculation involving multiple clubs without any official bid or agreement."
+      },
+      "url:https://thehardtackle.com/transfer-news/2026/12/24/mauricio-pochettino-wants-manchester-united-to-sign-ivan-toney": {
+        "title": "Mauricio Pochettino wants Manchester United to sign Ivan Toney",
+        "link": "https://thehardtackle.com/transfer-news/2026/12/24/mauricio-pochettino-wants-manchester-united-to-sign-ivan-toney",
+        "rejections": 2,
+        "reason": "Unsubstantiated transfer rumour about a manager wanting to sign a specific player."
+      },
+      "title:mauricio pochettino wants manchester united to sign ivan toney": {
+        "title": "Mauricio Pochettino wants Manchester United to sign Ivan Toney",
+        "link": "https://thehardtackle.com/transfer-news/2026/12/24/mauricio-pochettino-wants-manchester-united-to-sign-ivan-toney",
+        "rejections": 2,
+        "reason": "Unsubstantiated transfer rumour about a manager wanting to sign a specific player."
       }
     }
   },
@@ -24013,5 +24044,12 @@
     "source": "The Hard Tackle",
     "published": "2026-12-24T06:54:44+00:00",
     "sent_at": "2026-12-24T06:56:40.044338+00:00"
+  },
+  "https://www.caughtoffside.com/2026/12/24/iraola-confirms-timely-injury-boost-for-liverpool-period": {
+    "title": "Iraola confirms timely injury boost for Liverpool ahead of busy festive period",
+    "normalized_title": "iraola confirms timely injury boost for liverpool ahead of busy festive period",
+    "source": "CaughtOffside",
+    "published": "2026-12-24T07:01:08+00:00",
+    "sent_at": "2026-12-24T07:06:01.892303+00:00"
   }
 }
