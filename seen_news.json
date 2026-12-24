@@ -1,18 +1,4 @@
 {
-  "https://football-italia.net/todays-papers-napoli-out-mctominay-fury": {
-    "title": "Today’s Papers: Napoli out of the cup, McTominay fury",
-    "normalized_title": "todays papers napoli out of the cup mctominay fury",
-    "source": "Football Italia",
-    "published": "2026-12-17T08:46:34+00:00",
-    "sent_at": "2026-12-17T09:01:16.512172+00:00"
-  },
-  "https://www.football365.com/news/man-utd-takeover-ratcliffe-exit-obligation-glazers": {
-    "title": "Man Utd: Ratcliffe exit ‘obligation’ revealed amid takeover interest – ‘It’s a drag-and-tag’",
-    "normalized_title": "man utd ratcliffe exit obligation revealed amid takeover interest – its a drag-and-tag",
-    "source": "Football365",
-    "published": "2026-12-17T09:02:23+00:00",
-    "sent_at": "2026-12-17T09:05:55.333921+00:00"
-  },
   "https://www.fourfourtwo.com/person/i-just-jumped-on-the-first-coach-i-saw-the-argentina-coach-trevor-sinclair-on-his-extraordinary-2002-world-cup-faux-pas": {
     "title": "“I jumped on the Argentina team bus” - Trevor Sinclair on his extraordinary 2002 World Cup faux pas",
     "normalized_title": "i jumped on the argentina team bus - trevor sinclair on his extraordinary 2002 world cup faux pas",
@@ -15353,18 +15339,18 @@
         "last_reason": "Summary is too vague and lacks specific details on Real Madrid's decision regarding Eder Militao."
       },
       "url:https://www.caughtoffside.com/2026/12/24/fabrizio-romano-reveals-man-united-prolific-striker": {
-        "count": 1,
+        "count": 2,
         "title": "Fabrizio Romano reveals Man United have discussed move for prolific striker",
         "link": "https://www.caughtoffside.com/2026/12/24/fabrizio-romano-reveals-man-united-prolific-striker",
         "last_score": 68,
-        "last_reason": "Internal discussions about a potential transfer without active negotiations or bids."
+        "last_reason": "Internal discussions without active negotiations or formal bids do not meet the threshold for a major transfer development."
       },
       "title:fabrizio romano reveals man united have discussed move for prolific striker": {
-        "count": 1,
+        "count": 2,
         "title": "Fabrizio Romano reveals Man United have discussed move for prolific striker",
         "link": "https://www.caughtoffside.com/2026/12/24/fabrizio-romano-reveals-man-united-prolific-striker",
         "last_score": 68,
-        "last_reason": "Internal discussions about a potential transfer without active negotiations or bids."
+        "last_reason": "Internal discussions without active negotiations or formal bids do not meet the threshold for a major transfer development."
       },
       "url:https://football-italia.net/napoli-transfer-strategy-change-de-laurentiis": {
         "count": 1,
@@ -15379,6 +15365,34 @@
         "link": "https://football-italia.net/napoli-transfer-strategy-change-de-laurentiis",
         "last_score": 50,
         "last_reason": "Presidential comments confirming the current coach will not be sacked, lacking a definitive club governance or strategic decision change."
+      },
+      "url:https://www.101greatgoals.com/news/tip-of-the-day-spurs-celtics-nuggets-christmas-nba-treble": {
+        "count": 1,
+        "title": "Tip of the Day: Spurs, Celtics and Nuggets headline Christmas NBA treble",
+        "link": "https://www.101greatgoals.com/news/tip-of-the-day-spurs-celtics-nuggets-christmas-nba-treble",
+        "last_score": 10,
+        "last_reason": "This is a betting tips and promotional article unrelated to football news."
+      },
+      "title:tip of the day spurs celtics and nuggets headline christmas nba treble": {
+        "count": 1,
+        "title": "Tip of the Day: Spurs, Celtics and Nuggets headline Christmas NBA treble",
+        "link": "https://www.101greatgoals.com/news/tip-of-the-day-spurs-celtics-nuggets-christmas-nba-treble",
+        "last_score": 10,
+        "last_reason": "This is a betting tips and promotional article unrelated to football news."
+      },
+      "url:https://www.caughtoffside.com/2026/12/24/report-liverpool-make-decision-on-signing-29-year-old": {
+        "count": 1,
+        "title": "Report: Liverpool make decision on signing 29-year-old in January",
+        "link": "https://www.caughtoffside.com/2026/12/24/report-liverpool-make-decision-on-signing-29-year-old",
+        "last_score": 58,
+        "last_reason": "A report stating that a club is unlikely to pursue a player is speculative and lacks significant transfer news value."
+      },
+      "title:report liverpool make decision on signing 29-year-old in january": {
+        "count": 1,
+        "title": "Report: Liverpool make decision on signing 29-year-old in January",
+        "link": "https://www.caughtoffside.com/2026/12/24/report-liverpool-make-decision-on-signing-29-year-old",
+        "last_score": 58,
+        "last_reason": "A report stating that a club is unlikely to pursue a player is speculative and lacks significant transfer news value."
       }
     },
     "blacklist": {
@@ -23361,6 +23375,18 @@
         "link": "https://www.football365.com/news/man-utd-real-madrid-reach-decision-sell-militao-january",
         "rejections": 2,
         "reason": "Summary is too vague and lacks specific details on Real Madrid's decision regarding Eder Militao."
+      },
+      "url:https://www.caughtoffside.com/2026/12/24/fabrizio-romano-reveals-man-united-prolific-striker": {
+        "title": "Fabrizio Romano reveals Man United have discussed move for prolific striker",
+        "link": "https://www.caughtoffside.com/2026/12/24/fabrizio-romano-reveals-man-united-prolific-striker",
+        "rejections": 2,
+        "reason": "Internal discussions without active negotiations or formal bids do not meet the threshold for a major transfer development."
+      },
+      "title:fabrizio romano reveals man united have discussed move for prolific striker": {
+        "title": "Fabrizio Romano reveals Man United have discussed move for prolific striker",
+        "link": "https://www.caughtoffside.com/2026/12/24/fabrizio-romano-reveals-man-united-prolific-striker",
+        "rejections": 2,
+        "reason": "Internal discussions without active negotiations or formal bids do not meet the threshold for a major transfer development."
       }
     }
   },
@@ -24651,5 +24677,19 @@
     "source": "CaughtOffside",
     "published": "2026-12-24T08:54:10+00:00",
     "sent_at": "2026-12-24T08:56:03.721633+00:00"
+  },
+  "https://www.fourfourtwo.com/person/when-you-play-against-the-best-teams-in-the-world-it-can-feel-as-if-youre-trying-to-swim-across-the-atlantic-ocean-bubista-on-cape-verdes-argentina-epic": {
+    "title": "Bubista reveals why Cape Verde believed they could shock Argentina",
+    "normalized_title": "bubista reveals why cape verde believed they could shock argentina",
+    "source": "FourFourTwo",
+    "published": "2026-12-24T09:00:00+00:00",
+    "sent_at": "2026-12-24T09:05:59.012224+00:00"
+  },
+  "https://football-italia.net/napoli-transfer-strategy-change-de-laurentiis": {
+    "title": "How Napoli transfer strategy might change after De Laurentiis’ outburst",
+    "normalized_title": "how napoli transfer strategy might change after de laurentiis outburst",
+    "source": "Football Italia",
+    "published": "2026-12-24T09:00:00+00:00",
+    "sent_at": "2026-12-24T09:06:07.475345+00:00"
   }
 }
