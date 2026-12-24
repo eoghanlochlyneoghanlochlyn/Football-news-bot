@@ -15612,18 +15612,32 @@
         "last_reason": "Routine training updates and promotional holiday activities do not meet the publication threshold."
       },
       "url:https://www.football365.com/news/tottenham-told-january-loan-move-perfect-harry-redknapp-roberto-de-zerbi": {
-        "count": 1,
+        "count": 2,
         "title": "Tottenham told January loan move could be perfect as Redknapp warns De Zerbi",
         "link": "https://www.football365.com/news/tottenham-told-january-loan-move-perfect-harry-redknapp-roberto-de-zerbi",
-        "last_score": 25,
-        "last_reason": "The summary contains routine opinion and pundit speculation rather than concrete transfer news or major club decisions."
+        "last_score": 20,
+        "last_reason": "The item contains routine pundit opinion and speculation regarding January loans rather than a concrete transfer development or official news."
       },
       "title:tottenham told january loan move could be perfect as redknapp warns de zerbi": {
-        "count": 1,
+        "count": 2,
         "title": "Tottenham told January loan move could be perfect as Redknapp warns De Zerbi",
         "link": "https://www.football365.com/news/tottenham-told-january-loan-move-perfect-harry-redknapp-roberto-de-zerbi",
-        "last_score": 25,
-        "last_reason": "The summary contains routine opinion and pundit speculation rather than concrete transfer news or major club decisions."
+        "last_score": 20,
+        "last_reason": "The item contains routine pundit opinion and speculation regarding January loans rather than a concrete transfer development or official news."
+      },
+      "url:https://as.com/us/videos/as-mundial/as-mundial-24-de-diciembre-ridiculo-ranking-de-futbolistas-en-2026-f202612-v": {
+        "count": 1,
+        "title": "AS Mundial |24 de diciembre: Ridículo ranking de futbolistas en 2026",
+        "link": "https://as.com/us/videos/as-mundial/as-mundial-24-de-diciembre-ridiculo-ranking-de-futbolistas-en-2026-f202612-v",
+        "last_score": 10,
+        "last_reason": "The item is a promotional overview of a broadcast program and ranking list, lacking substantive news value."
+      },
+      "title:as mundial |24 de diciembre ridículo ranking de futbolistas en 2026": {
+        "count": 1,
+        "title": "AS Mundial |24 de diciembre: Ridículo ranking de futbolistas en 2026",
+        "link": "https://as.com/us/videos/as-mundial/as-mundial-24-de-diciembre-ridiculo-ranking-de-futbolistas-en-2026-f202612-v",
+        "last_score": 10,
+        "last_reason": "The item is a promotional overview of a broadcast program and ranking list, lacking substantive news value."
       }
     },
     "blacklist": {
@@ -24734,6 +24748,18 @@
         "link": "https://as.com/us/videos/la-navidad-llego-al-real-madrid-los-futbolistas-sorprenden-con-inesperadas-actividades-en-pleno-entrenamiento-f202612-v",
         "rejections": 2,
         "reason": "Routine training updates and promotional holiday activities do not meet the publication threshold."
+      },
+      "url:https://www.football365.com/news/tottenham-told-january-loan-move-perfect-harry-redknapp-roberto-de-zerbi": {
+        "title": "Tottenham told January loan move could be perfect as Redknapp warns De Zerbi",
+        "link": "https://www.football365.com/news/tottenham-told-january-loan-move-perfect-harry-redknapp-roberto-de-zerbi",
+        "rejections": 2,
+        "reason": "The item contains routine pundit opinion and speculation regarding January loans rather than a concrete transfer development or official news."
+      },
+      "title:tottenham told january loan move could be perfect as redknapp warns de zerbi": {
+        "title": "Tottenham told January loan move could be perfect as Redknapp warns De Zerbi",
+        "link": "https://www.football365.com/news/tottenham-told-january-loan-move-perfect-harry-redknapp-roberto-de-zerbi",
+        "rejections": 2,
+        "reason": "The item contains routine pundit opinion and speculation regarding January loans rather than a concrete transfer development or official news."
       }
     }
   },
