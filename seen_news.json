@@ -15654,18 +15654,18 @@
         "last_reason": "The article discusses vague interest from other clubs in a youth player without any concrete bids, negotiations, or official transfer actions."
       },
       "url:https://bulinews.com/can-help-but-proud-klopp-time-germany-head-coach": {
-        "count": 1,
+        "count": 2,
         "title": "\"I can't help but be proud\" – Jürgen Klopp on time as Germany head coach",
         "link": "https://bulinews.com/can-help-but-proud-klopp-time-germany-head-coach",
         "last_score": 35,
-        "last_reason": "Routine retrospective quotes and reflections from a manager do not meet the high news value threshold."
+        "last_reason": "Routine press-conference quotes and generic reflections without material new news value."
       },
       "title:i cant help but be proud – jürgen klopp on time as germany head coach": {
-        "count": 1,
+        "count": 2,
         "title": "\"I can't help but be proud\" – Jürgen Klopp on time as Germany head coach",
         "link": "https://bulinews.com/can-help-but-proud-klopp-time-germany-head-coach",
         "last_score": 35,
-        "last_reason": "Routine retrospective quotes and reflections from a manager do not meet the high news value threshold."
+        "last_reason": "Routine press-conference quotes and generic reflections without material new news value."
       }
     },
     "blacklist": {
@@ -24812,6 +24812,18 @@
         "link": "https://frenchfootballweekly.com/2026/12/24/dunkirk-khalil-ayari-the-psg-nugget-who-attracts-europe",
         "rejections": 2,
         "reason": "The article discusses vague interest from other clubs in a youth player without any concrete bids, negotiations, or official transfer actions."
+      },
+      "url:https://bulinews.com/can-help-but-proud-klopp-time-germany-head-coach": {
+        "title": "\"I can't help but be proud\" – Jürgen Klopp on time as Germany head coach",
+        "link": "https://bulinews.com/can-help-but-proud-klopp-time-germany-head-coach",
+        "rejections": 2,
+        "reason": "Routine press-conference quotes and generic reflections without material new news value."
+      },
+      "title:i cant help but be proud – jürgen klopp on time as germany head coach": {
+        "title": "\"I can't help but be proud\" – Jürgen Klopp on time as Germany head coach",
+        "link": "https://bulinews.com/can-help-but-proud-klopp-time-germany-head-coach",
+        "rejections": 2,
+        "reason": "Routine press-conference quotes and generic reflections without material new news value."
       }
     }
   },
