@@ -1,18 +1,4 @@
 {
-  "https://football-italia.net/cannavaro-italy-u17s-world-cup-victory-shows": {
-    "title": "Cannavaro: ‘Italy U17s World Cup victory shows we are focusing on young players’",
-    "normalized_title": "cannavaro italy u17s world cup victory shows we are focusing on young players",
-    "source": "Football Italia",
-    "published": "2026-12-17T11:17:09+00:00",
-    "sent_at": "2026-12-17T11:21:18.024667+00:00"
-  },
-  "https://frenchfootballweekly.com/2026/12/17/fc-barcelona-wants-to-plunder-manchester-city": {
-    "title": "FC Barcelona wants to plunder Manchester City!",
-    "normalized_title": "fc barcelona wants to plunder manchester city",
-    "source": "French Football Weekly",
-    "published": "2026-12-17T11:20:21+00:00",
-    "sent_at": "2026-12-17T11:21:31.734719+00:00"
-  },
   "https://www.worldsoccer.com/latest-issue/magazine/out-now-world-soccer-january-2027-419690": {
     "title": "Out now: World Soccer January 2027",
     "normalized_title": "out now world soccer january 2027",
@@ -15367,32 +15353,32 @@
         "last_reason": "Routine player interview and reflections on a monthly award."
       },
       "url:https://thehardtackle.com/transfer-news/2026/12/24/manchester-united-tottenham-establish-contact-for-ardon-jashari-move-aston-villa-also-keen": {
-        "count": 1,
+        "count": 2,
         "title": "Manchester United, Tottenham establish contact for Ardon Jashari move, Aston Villa also keen",
         "link": "https://thehardtackle.com/transfer-news/2026/12/24/manchester-united-tottenham-establish-contact-for-ardon-jashari-move-aston-villa-also-keen",
         "last_score": 53,
-        "last_reason": "Vague speculative report about early contact between clubs for a player, lacking concrete offers or advanced negotiations."
+        "last_reason": "Vague transfer speculation about contact for Ardon Jashari without concrete bids or finalized agreements."
       },
       "title:manchester united tottenham establish contact for ardon jashari move aston villa also keen": {
-        "count": 1,
+        "count": 2,
         "title": "Manchester United, Tottenham establish contact for Ardon Jashari move, Aston Villa also keen",
         "link": "https://thehardtackle.com/transfer-news/2026/12/24/manchester-united-tottenham-establish-contact-for-ardon-jashari-move-aston-villa-also-keen",
         "last_score": 53,
-        "last_reason": "Vague speculative report about early contact between clubs for a player, lacking concrete offers or advanced negotiations."
+        "last_reason": "Vague transfer speculation about contact for Ardon Jashari without concrete bids or finalized agreements."
       },
       "url:https://frenchfootballweekly.com/2026/12/24/french-team-guillaume-restes-responds-to-accusations-of-favoritism-with-fabien-barthez": {
-        "count": 1,
+        "count": 2,
         "title": "French team: Guillaume Restes responds to accusations of favoritism with Fabien Barthez",
         "link": "https://frenchfootballweekly.com/2026/12/24/french-team-guillaume-restes-responds-to-accusations-of-favoritism-with-fabien-barthez",
         "last_score": 30,
-        "last_reason": "Routine player reaction to media accusations, lacking significant substantive news value."
+        "last_reason": "Routine player reaction to media accusations and national team call-ups, lacking significant news value."
       },
       "title:french team guillaume restes responds to accusations of favoritism with fabien barthez": {
-        "count": 1,
+        "count": 2,
         "title": "French team: Guillaume Restes responds to accusations of favoritism with Fabien Barthez",
         "link": "https://frenchfootballweekly.com/2026/12/24/french-team-guillaume-restes-responds-to-accusations-of-favoritism-with-fabien-barthez",
         "last_score": 30,
-        "last_reason": "Routine player reaction to media accusations, lacking significant substantive news value."
+        "last_reason": "Routine player reaction to media accusations and national team call-ups, lacking significant news value."
       }
     },
     "blacklist": {
@@ -23687,6 +23673,30 @@
         "link": "https://bulinews.com/tried-motivate-wirtz-credits-klopp-for-strong-premier-league-form",
         "rejections": 2,
         "reason": "Routine player interview and reflections on a monthly award."
+      },
+      "url:https://thehardtackle.com/transfer-news/2026/12/24/manchester-united-tottenham-establish-contact-for-ardon-jashari-move-aston-villa-also-keen": {
+        "title": "Manchester United, Tottenham establish contact for Ardon Jashari move, Aston Villa also keen",
+        "link": "https://thehardtackle.com/transfer-news/2026/12/24/manchester-united-tottenham-establish-contact-for-ardon-jashari-move-aston-villa-also-keen",
+        "rejections": 2,
+        "reason": "Vague transfer speculation about contact for Ardon Jashari without concrete bids or finalized agreements."
+      },
+      "title:manchester united tottenham establish contact for ardon jashari move aston villa also keen": {
+        "title": "Manchester United, Tottenham establish contact for Ardon Jashari move, Aston Villa also keen",
+        "link": "https://thehardtackle.com/transfer-news/2026/12/24/manchester-united-tottenham-establish-contact-for-ardon-jashari-move-aston-villa-also-keen",
+        "rejections": 2,
+        "reason": "Vague transfer speculation about contact for Ardon Jashari without concrete bids or finalized agreements."
+      },
+      "url:https://frenchfootballweekly.com/2026/12/24/french-team-guillaume-restes-responds-to-accusations-of-favoritism-with-fabien-barthez": {
+        "title": "French team: Guillaume Restes responds to accusations of favoritism with Fabien Barthez",
+        "link": "https://frenchfootballweekly.com/2026/12/24/french-team-guillaume-restes-responds-to-accusations-of-favoritism-with-fabien-barthez",
+        "rejections": 2,
+        "reason": "Routine player reaction to media accusations and national team call-ups, lacking significant news value."
+      },
+      "title:french team guillaume restes responds to accusations of favoritism with fabien barthez": {
+        "title": "French team: Guillaume Restes responds to accusations of favoritism with Fabien Barthez",
+        "link": "https://frenchfootballweekly.com/2026/12/24/french-team-guillaume-restes-responds-to-accusations-of-favoritism-with-fabien-barthez",
+        "rejections": 2,
+        "reason": "Routine player reaction to media accusations and national team call-ups, lacking significant news value."
       }
     }
   },
