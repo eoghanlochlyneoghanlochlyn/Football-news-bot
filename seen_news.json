@@ -1,11 +1,4 @@
 {
-  "https://www.caughtoffside.com/2026/12/17/man-uniteds-mason-mount-available-for-transfer": {
-    "title": "Manchester United star’s former manager eyeing surprise January transfer",
-    "normalized_title": "manchester united stars former manager eyeing surprise january transfer",
-    "source": "CaughtOffside",
-    "published": "2026-12-17T10:41:57+00:00",
-    "sent_at": "2026-12-17T10:46:35.077463+00:00"
-  },
   "https://football-italia.net/match-preview-race-champions-league-spots": {
     "title": "Match Preview: The Race for Champions League Spots Heats Up",
     "normalized_title": "match preview the race for champions league spots heats up",
@@ -15339,18 +15332,46 @@
         "last_reason": "Generic media opinions and punditry about Real Madrid's chances and players, lacking hard news value."
       },
       "url:https://www.football365.com/news/man-utd-pochettino-sack-truth-ratcliffe-glazers-react": {
-        "count": 1,
+        "count": 2,
         "title": "Man Utd: Pochettino sack truth as Ratcliffe and Glazers react to dismal start as head coach",
         "link": "https://www.football365.com/news/man-utd-pochettino-sack-truth-ratcliffe-glazers-react",
         "last_score": 58,
-        "last_reason": "Vague speculative reports about management pressure without official confirmation or a decisive club decision."
+        "last_reason": "Vague reports about ownership dissatisfaction regarding Mauricio Pochettino's start without any official decision or action."
       },
       "title:man utd pochettino sack truth as ratcliffe and glazers react to dismal start as head coach": {
-        "count": 1,
+        "count": 2,
         "title": "Man Utd: Pochettino sack truth as Ratcliffe and Glazers react to dismal start as head coach",
         "link": "https://www.football365.com/news/man-utd-pochettino-sack-truth-ratcliffe-glazers-react",
         "last_score": 58,
-        "last_reason": "Vague speculative reports about management pressure without official confirmation or a decisive club decision."
+        "last_reason": "Vague reports about ownership dissatisfaction regarding Mauricio Pochettino's start without any official decision or action."
+      },
+      "url:https://thehardtackle.com/transfer-news/2026/12/24/liverpool-rule-out-roland-sallai-swoop-amid-tottenham-nottingham-forest-links": {
+        "count": 1,
+        "title": "Liverpool rule out Roland Sallai swoop amid Tottenham, Nottingham Forest links",
+        "link": "https://thehardtackle.com/transfer-news/2026/12/24/liverpool-rule-out-roland-sallai-swoop-amid-tottenham-nottingham-forest-links",
+        "last_score": 38,
+        "last_reason": "Routine transfer speculation ruling out a swoop for a player."
+      },
+      "title:liverpool rule out roland sallai swoop amid tottenham nottingham forest links": {
+        "count": 1,
+        "title": "Liverpool rule out Roland Sallai swoop amid Tottenham, Nottingham Forest links",
+        "link": "https://thehardtackle.com/transfer-news/2026/12/24/liverpool-rule-out-roland-sallai-swoop-amid-tottenham-nottingham-forest-links",
+        "last_score": 38,
+        "last_reason": "Routine transfer speculation ruling out a swoop for a player."
+      },
+      "url:https://as.com/actualidad/sociedad/fantasia-en-el-bernabeu-f202612-n": {
+        "count": 1,
+        "title": "Fantasía en el Bernabéu",
+        "link": "https://as.com/actualidad/sociedad/fantasia-en-el-bernabeu-f202612-n",
+        "last_score": 10,
+        "last_reason": "Promotional or lifestyle piece about a Circo del Sol event at the Santiago Bernabeu stadium, unrelated to football match news."
+      },
+      "title:fantasía en el bernabéu": {
+        "count": 1,
+        "title": "Fantasía en el Bernabéu",
+        "link": "https://as.com/actualidad/sociedad/fantasia-en-el-bernabeu-f202612-n",
+        "last_score": 10,
+        "last_reason": "Promotional or lifestyle piece about a Circo del Sol event at the Santiago Bernabeu stadium, unrelated to football match news."
       }
     },
     "blacklist": {
@@ -23561,6 +23582,18 @@
         "link": "https://as.com/futbol/videos/la-cbs-dicta-sentencia-sobre-lo-que-necesita-el-madrid-para-ganar-la-16-de-escucha-obligada-para-el-madridista-f202612-v",
         "rejections": 2,
         "reason": "Generic media opinions and punditry about Real Madrid's chances and players, lacking hard news value."
+      },
+      "url:https://www.football365.com/news/man-utd-pochettino-sack-truth-ratcliffe-glazers-react": {
+        "title": "Man Utd: Pochettino sack truth as Ratcliffe and Glazers react to dismal start as head coach",
+        "link": "https://www.football365.com/news/man-utd-pochettino-sack-truth-ratcliffe-glazers-react",
+        "rejections": 2,
+        "reason": "Vague reports about ownership dissatisfaction regarding Mauricio Pochettino's start without any official decision or action."
+      },
+      "title:man utd pochettino sack truth as ratcliffe and glazers react to dismal start as head coach": {
+        "title": "Man Utd: Pochettino sack truth as Ratcliffe and Glazers react to dismal start as head coach",
+        "link": "https://www.football365.com/news/man-utd-pochettino-sack-truth-ratcliffe-glazers-react",
+        "rejections": 2,
+        "reason": "Vague reports about ownership dissatisfaction regarding Mauricio Pochettino's start without any official decision or action."
       }
     }
   },
@@ -24921,5 +24954,12 @@
     "source": "Football Italia",
     "published": "2026-12-24T10:30:00+00:00",
     "sent_at": "2026-12-24T10:31:23.747803+00:00"
+  },
+  "https://football-italia.net/roma-meet-chelsea-winger-gittens-agents": {
+    "title": "Roma to meet Chelsea winger Gittens’ agents after Christmas",
+    "normalized_title": "roma to meet chelsea winger gittens agents after christmas",
+    "source": "Football Italia",
+    "published": "2026-12-24T10:50:12+00:00",
+    "sent_at": "2026-12-24T10:51:20.262584+00:00"
   }
 }
