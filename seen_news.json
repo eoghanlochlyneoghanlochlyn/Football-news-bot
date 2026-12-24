@@ -1,39 +1,4 @@
 {
-  "https://football-italia.net/report-man-united-express-interest-provstgaard": {
-    "title": "Report: Manchester United express interest in €40m Provstgaard deal with Lazio",
-    "normalized_title": "report manchester united express interest in €40m provstgaard deal with lazio",
-    "source": "Football Italia",
-    "published": "2026-12-17T12:12:58+00:00",
-    "sent_at": "2026-12-17T12:25:53.450651+00:00"
-  },
-  "https://www.caughtoffside.com/2026/12/17/nico-schlotterbeck-transfer-liverpool-man-united": {
-    "title": "Manchester United rivalling Liverpool for £60m transfer",
-    "normalized_title": "manchester united rivalling liverpool for £60m transfer",
-    "source": "CaughtOffside",
-    "published": "2026-12-17T12:21:49+00:00",
-    "sent_at": "2026-12-17T12:26:29.386701+00:00"
-  },
-  "https://www.football365.com/news/chelsea-plan-hijack-arsenal-antonio-nusa-includes-swap-proposal-unwanted-star": {
-    "title": "Chelsea plan to hijack Arsenal move for Antonio Nusa includes offering unwanted star in swap deal",
-    "normalized_title": "chelsea plan to hijack arsenal move for antonio nusa includes offering unwanted star in swap deal",
-    "source": "Football365",
-    "published": "2026-12-17T12:21:51+00:00",
-    "sent_at": "2026-12-17T12:26:41.664772+00:00"
-  },
-  "https://bulinews.com/germany-boss-klopp-keeping-tabs-rising-eintracht-frankfurt-defender": {
-    "title": "Germany boss Klopp keeping tabs on rising Eintracht Frankfurt defender",
-    "normalized_title": "germany boss klopp keeping tabs on rising eintracht frankfurt defender",
-    "source": "Bulinews",
-    "published": "2026-12-17T12:23:00+00:00",
-    "sent_at": "2026-12-17T12:26:49.135639+00:00"
-  },
-  "https://bulinews.com/kompany-reveals-bayern-attacker-injury-return-timeline-after-positive-step-recovery": {
-    "title": "Kompany reveals Bayern attacker's injury return timeline after positive step in recovery",
-    "normalized_title": "kompany reveals bayern attackers injury return timeline after positive step in recovery",
-    "source": "Bulinews",
-    "published": "2026-12-17T12:17:00+00:00",
-    "sent_at": "2026-12-17T12:31:17.223736+00:00"
-  },
   "https://www.football365.com/news/man-utd-transfer-45m-al-nassr-star-reaches-decision-on-signing-as-vivell-holds-talks": {
     "title": "Man Utd transfer: £45m Al-Nassr star reaches decision on signing as Vivell holds talks",
     "normalized_title": "man utd transfer £45m al-nassr star reaches decision on signing as vivell holds talks",
@@ -15393,6 +15358,20 @@
         "link": "https://frenchfootballweekly.com/2026/12/24/psg-hard-blow-for-alessandro-longoni",
         "last_score": 68,
         "last_reason": "Vague summary mentioning a setback for young player Alessandro Longoni without specifying an injury or definitive news."
+      },
+      "url:https://www.football365.com/news/liverpool-romano-message-rio-ngumoha-bayern-munich-sign": {
+        "count": 1,
+        "title": "Romano reveals Liverpool ‘message’ over Rio Ngomoha future as Bayern ‘try sign the player’",
+        "link": "https://www.football365.com/news/liverpool-romano-message-rio-ngumoha-bayern-munich-sign",
+        "last_score": 53,
+        "last_reason": "Routine transfer speculation and reported messages without a confirmed agreement or official club decision."
+      },
+      "title:romano reveals liverpool message over rio ngomoha future as bayern try sign the player": {
+        "count": 1,
+        "title": "Romano reveals Liverpool ‘message’ over Rio Ngomoha future as Bayern ‘try sign the player’",
+        "link": "https://www.football365.com/news/liverpool-romano-message-rio-ngumoha-bayern-munich-sign",
+        "last_score": 53,
+        "last_reason": "Routine transfer speculation and reported messages without a confirmed agreement or official club decision."
       }
     },
     "blacklist": {
