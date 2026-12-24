@@ -15395,18 +15395,18 @@
         "last_reason": "Routine transfer speculation and updates regarding Manchester United's search for a striker without a finalized agreement."
       },
       "url:https://www.transfermarkt.co.uk/premier-league-transfer-latest-man-utd-keen-on-nunez-as-liverpool-track-camara/view/news/488436": {
-        "count": 1,
+        "count": 2,
         "title": "Premier League transfer LATEST: Man Utd eye Núñez, Camara to Liverpool",
         "link": "https://www.transfermarkt.co.uk/premier-league-transfer-latest-man-utd-keen-on-nunez-as-liverpool-track-camara/view/news/488436",
-        "last_score": 48,
-        "last_reason": "Routine transfer speculation and recycled rumors without a confirmed deal."
+        "last_score": 53,
+        "last_reason": "The summary only discusses general summer spending records and vague transfer speculation without concrete updates."
       },
       "title:premier league transfer latest man utd eye núñez camara to liverpool": {
-        "count": 1,
+        "count": 2,
         "title": "Premier League transfer LATEST: Man Utd eye Núñez, Camara to Liverpool",
         "link": "https://www.transfermarkt.co.uk/premier-league-transfer-latest-man-utd-keen-on-nunez-as-liverpool-track-camara/view/news/488436",
-        "last_score": 48,
-        "last_reason": "Routine transfer speculation and recycled rumors without a confirmed deal."
+        "last_score": 53,
+        "last_reason": "The summary only discusses general summer spending records and vague transfer speculation without concrete updates."
       }
     },
     "blacklist": {
@@ -23941,6 +23941,18 @@
         "link": "https://www.football365.com/news/romano-reveals-busy-man-utd-striker-search-update-on-two-stars-my-understanding-is",
         "rejections": 2,
         "reason": "Routine transfer speculation and updates regarding Manchester United's search for a striker without a finalized agreement."
+      },
+      "url:https://www.transfermarkt.co.uk/premier-league-transfer-latest-man-utd-keen-on-nunez-as-liverpool-track-camara/view/news/488436": {
+        "title": "Premier League transfer LATEST: Man Utd eye Núñez, Camara to Liverpool",
+        "link": "https://www.transfermarkt.co.uk/premier-league-transfer-latest-man-utd-keen-on-nunez-as-liverpool-track-camara/view/news/488436",
+        "rejections": 2,
+        "reason": "The summary only discusses general summer spending records and vague transfer speculation without concrete updates."
+      },
+      "title:premier league transfer latest man utd eye núñez camara to liverpool": {
+        "title": "Premier League transfer LATEST: Man Utd eye Núñez, Camara to Liverpool",
+        "link": "https://www.transfermarkt.co.uk/premier-league-transfer-latest-man-utd-keen-on-nunez-as-liverpool-track-camara/view/news/488436",
+        "rejections": 2,
+        "reason": "The summary only discusses general summer spending records and vague transfer speculation without concrete updates."
       }
     }
   },
