@@ -15332,32 +15332,32 @@
         "last_reason": "The text contains a compilation of various newspaper headlines and routine transfer rumors/speculation without confirmed official agreements."
       },
       "url:https://www.caughtoffside.com/2026/12/24/pundit-makes-bold-premier-league-claim-erling-haaland-transfer": {
-        "count": 1,
+        "count": 2,
         "title": "Pundit makes bold Premier League claim amid Erling Haaland transfer speculation",
         "link": "https://www.caughtoffside.com/2026/12/24/pundit-makes-bold-premier-league-claim-erling-haaland-transfer",
-        "last_score": 20,
-        "last_reason": "Generic pundit opinion and speculation regarding a hypothetical transfer."
+        "last_score": 30,
+        "last_reason": "Pundit opinion and speculation regarding Erling Haaland without any concrete transfer developments."
       },
       "title:pundit makes bold premier league claim amid erling haaland transfer speculation": {
-        "count": 1,
+        "count": 2,
         "title": "Pundit makes bold Premier League claim amid Erling Haaland transfer speculation",
         "link": "https://www.caughtoffside.com/2026/12/24/pundit-makes-bold-premier-league-claim-erling-haaland-transfer",
-        "last_score": 20,
-        "last_reason": "Generic pundit opinion and speculation regarding a hypothetical transfer."
+        "last_score": 30,
+        "last_reason": "Pundit opinion and speculation regarding Erling Haaland without any concrete transfer developments."
       },
       "url:https://www.football365.com/news/man-utd-real-madrid-reach-decision-sell-militao-january": {
-        "count": 1,
+        "count": 2,
         "title": "Real Madrid reach decision on selling Militao to Man Utd in the January transfer window",
         "link": "https://www.football365.com/news/man-utd-real-madrid-reach-decision-sell-militao-january",
-        "last_score": 53,
-        "last_reason": "Summary is too vague and lacks specific details about the decision regarding Militao."
+        "last_score": 48,
+        "last_reason": "Summary is too vague and lacks specific details on Real Madrid's decision regarding Eder Militao."
       },
       "title:real madrid reach decision on selling militao to man utd in the january transfer window": {
-        "count": 1,
+        "count": 2,
         "title": "Real Madrid reach decision on selling Militao to Man Utd in the January transfer window",
         "link": "https://www.football365.com/news/man-utd-real-madrid-reach-decision-sell-militao-january",
-        "last_score": 53,
-        "last_reason": "Summary is too vague and lacks specific details about the decision regarding Militao."
+        "last_score": 48,
+        "last_reason": "Summary is too vague and lacks specific details on Real Madrid's decision regarding Eder Militao."
       }
     },
     "blacklist": {
@@ -23316,6 +23316,30 @@
         "link": "https://football-italia.net/todays-papers-ringhio-star-inter-darkest-hour",
         "rejections": 2,
         "reason": "The text contains a compilation of various newspaper headlines and routine transfer rumors/speculation without confirmed official agreements."
+      },
+      "url:https://www.caughtoffside.com/2026/12/24/pundit-makes-bold-premier-league-claim-erling-haaland-transfer": {
+        "title": "Pundit makes bold Premier League claim amid Erling Haaland transfer speculation",
+        "link": "https://www.caughtoffside.com/2026/12/24/pundit-makes-bold-premier-league-claim-erling-haaland-transfer",
+        "rejections": 2,
+        "reason": "Pundit opinion and speculation regarding Erling Haaland without any concrete transfer developments."
+      },
+      "title:pundit makes bold premier league claim amid erling haaland transfer speculation": {
+        "title": "Pundit makes bold Premier League claim amid Erling Haaland transfer speculation",
+        "link": "https://www.caughtoffside.com/2026/12/24/pundit-makes-bold-premier-league-claim-erling-haaland-transfer",
+        "rejections": 2,
+        "reason": "Pundit opinion and speculation regarding Erling Haaland without any concrete transfer developments."
+      },
+      "url:https://www.football365.com/news/man-utd-real-madrid-reach-decision-sell-militao-january": {
+        "title": "Real Madrid reach decision on selling Militao to Man Utd in the January transfer window",
+        "link": "https://www.football365.com/news/man-utd-real-madrid-reach-decision-sell-militao-january",
+        "rejections": 2,
+        "reason": "Summary is too vague and lacks specific details on Real Madrid's decision regarding Eder Militao."
+      },
+      "title:real madrid reach decision on selling militao to man utd in the january transfer window": {
+        "title": "Real Madrid reach decision on selling Militao to Man Utd in the January transfer window",
+        "link": "https://www.football365.com/news/man-utd-real-madrid-reach-decision-sell-militao-january",
+        "rejections": 2,
+        "reason": "Summary is too vague and lacks specific details on Real Madrid's decision regarding Eder Militao."
       }
     }
   },
@@ -24599,5 +24623,12 @@
     "source": "CaughtOffside",
     "published": "2026-12-24T08:44:07+00:00",
     "sent_at": "2026-12-24T08:46:22.670387+00:00"
+  },
+  "https://www.caughtoffside.com/2026/12/24/fabrizio-romano-reveals-man-united-prolific-striker": {
+    "title": "Fabrizio Romano reveals Man United have discussed move for prolific striker",
+    "normalized_title": "fabrizio romano reveals man united have discussed move for prolific striker",
+    "source": "CaughtOffside",
+    "published": "2026-12-24T08:54:10+00:00",
+    "sent_at": "2026-12-24T08:56:03.721633+00:00"
   }
 }
