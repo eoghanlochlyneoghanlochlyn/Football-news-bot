@@ -15430,18 +15430,18 @@
         "last_reason": "Opinion-style commentary lacking concrete news value or official club decisions."
       },
       "url:https://www.football365.com/news/aston-villa-price-emi-buendia-unai-emery": {
-        "count": 1,
+        "count": 2,
         "title": "Aston Villa name price for Emi Buendia as two January signings eyed by Emery",
         "link": "https://www.football365.com/news/aston-villa-price-emi-buendia-unai-emery",
-        "last_score": 50,
-        "last_reason": "Vague reports about naming a price and potential future targets without definitive transfer developments."
+        "last_score": 60,
+        "last_reason": "Routine transfer speculation regarding a player's price tag and general January window plans without a concrete bid."
       },
       "title:aston villa name price for emi buendia as two january signings eyed by emery": {
-        "count": 1,
+        "count": 2,
         "title": "Aston Villa name price for Emi Buendia as two January signings eyed by Emery",
         "link": "https://www.football365.com/news/aston-villa-price-emi-buendia-unai-emery",
-        "last_score": 50,
-        "last_reason": "Vague reports about naming a price and potential future targets without definitive transfer developments."
+        "last_score": 60,
+        "last_reason": "Routine transfer speculation regarding a player's price tag and general January window plans without a concrete bid."
       }
     },
     "blacklist": {
@@ -24144,6 +24144,18 @@
         "link": "https://frenchfootballweekly.com/2026/12/24/fiorentina-its-already-turning-into-a-nightmare-for-franco-mastantuono",
         "rejections": 2,
         "reason": "Opinion-style commentary lacking concrete news value or official club decisions."
+      },
+      "url:https://www.football365.com/news/aston-villa-price-emi-buendia-unai-emery": {
+        "title": "Aston Villa name price for Emi Buendia as two January signings eyed by Emery",
+        "link": "https://www.football365.com/news/aston-villa-price-emi-buendia-unai-emery",
+        "rejections": 2,
+        "reason": "Routine transfer speculation regarding a player's price tag and general January window plans without a concrete bid."
+      },
+      "title:aston villa name price for emi buendia as two january signings eyed by emery": {
+        "title": "Aston Villa name price for Emi Buendia as two January signings eyed by Emery",
+        "link": "https://www.football365.com/news/aston-villa-price-emi-buendia-unai-emery",
+        "rejections": 2,
+        "reason": "Routine transfer speculation regarding a player's price tag and general January window plans without a concrete bid."
       }
     }
   },
