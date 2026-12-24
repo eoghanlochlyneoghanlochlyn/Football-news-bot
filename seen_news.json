@@ -15451,18 +15451,18 @@
         "last_reason": "Fantasy football captaincy tips and predictions do not meet the publication criteria."
       },
       "url:https://thehardtackle.com/transfer-news/2026/12/24/manchester-united-rule-out-raul-asencio-move": {
-        "count": 1,
+        "count": 2,
         "title": "Manchester United rule out Raul Asencio move",
         "link": "https://thehardtackle.com/transfer-news/2026/12/24/manchester-united-rule-out-raul-asencio-move",
-        "last_score": 68,
-        "last_reason": "Routine transfer speculation regarding Manchester United abandoning a potential move."
+        "last_score": 48,
+        "last_reason": "Routine transfer speculation regarding Manchester United abandoning a potential move for a Real Madrid defender, lacking concrete bid or agreement details."
       },
       "title:manchester united rule out raul asencio move": {
-        "count": 1,
+        "count": 2,
         "title": "Manchester United rule out Raul Asencio move",
         "link": "https://thehardtackle.com/transfer-news/2026/12/24/manchester-united-rule-out-raul-asencio-move",
-        "last_score": 68,
-        "last_reason": "Routine transfer speculation regarding Manchester United abandoning a potential move."
+        "last_score": 48,
+        "last_reason": "Routine transfer speculation regarding Manchester United abandoning a potential move for a Real Madrid defender, lacking concrete bid or agreement details."
       },
       "url:https://www.football365.com/match-preview/coventry-vs-chelsea-prediction-returning-stars-to-give-visitors-all-three-points": {
         "count": 2,
@@ -15477,6 +15477,20 @@
         "link": "https://www.football365.com/match-preview/coventry-vs-chelsea-prediction-returning-stars-to-give-visitors-all-three-points",
         "last_score": 18,
         "last_reason": "Match predictions and previews are explicitly excluded from publication."
+      },
+      "url:https://www.footballfancast.com/insider-leading-arsenal-chiefs-have-spoke-about-signing-vinicius-jr": {
+        "count": 1,
+        "title": "Insider says leading Arsenal chiefs have spoke about signing Brazil superstar",
+        "link": "https://www.footballfancast.com/insider-leading-arsenal-chiefs-have-spoke-about-signing-vinicius-jr",
+        "last_score": 38,
+        "last_reason": "Vague transfer speculation and recycled rumors about Arsenal discussing an unnamed Brazil superstar without solid evidence or official bids."
+      },
+      "title:insider says leading arsenal chiefs have spoke about signing brazil superstar": {
+        "count": 1,
+        "title": "Insider says leading Arsenal chiefs have spoke about signing Brazil superstar",
+        "link": "https://www.footballfancast.com/insider-leading-arsenal-chiefs-have-spoke-about-signing-vinicius-jr",
+        "last_score": 38,
+        "last_reason": "Vague transfer speculation and recycled rumors about Arsenal discussing an unnamed Brazil superstar without solid evidence or official bids."
       }
     },
     "blacklist": {
@@ -24239,6 +24253,18 @@
         "link": "https://www.football365.com/match-preview/coventry-vs-chelsea-prediction-returning-stars-to-give-visitors-all-three-points",
         "rejections": 2,
         "reason": "Match predictions and previews are explicitly excluded from publication."
+      },
+      "url:https://thehardtackle.com/transfer-news/2026/12/24/manchester-united-rule-out-raul-asencio-move": {
+        "title": "Manchester United rule out Raul Asencio move",
+        "link": "https://thehardtackle.com/transfer-news/2026/12/24/manchester-united-rule-out-raul-asencio-move",
+        "rejections": 2,
+        "reason": "Routine transfer speculation regarding Manchester United abandoning a potential move for a Real Madrid defender, lacking concrete bid or agreement details."
+      },
+      "title:manchester united rule out raul asencio move": {
+        "title": "Manchester United rule out Raul Asencio move",
+        "link": "https://thehardtackle.com/transfer-news/2026/12/24/manchester-united-rule-out-raul-asencio-move",
+        "rejections": 2,
+        "reason": "Routine transfer speculation regarding Manchester United abandoning a potential move for a Real Madrid defender, lacking concrete bid or agreement details."
       }
     }
   },
