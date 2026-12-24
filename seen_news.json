@@ -1,11 +1,4 @@
 {
-  "https://frenchfootballweekly.com/2026/12/17/inter-already-want-to-get-rid-of-john-stones": {
-    "title": "Inter already want to get rid of John Stones",
-    "normalized_title": "inter already want to get rid of john stones",
-    "source": "French Football Weekly",
-    "published": "2026-12-17T09:20:22+00:00",
-    "sent_at": "2026-12-17T09:21:28.533516+00:00"
-  },
   "https://www.football365.com/news/tottenham-preferred-choice-psg-stav-lucas-chevalier": {
     "title": "Tottenham: ‘Preferred choice’ of PSG star revealed as Spurs push for transfer",
     "normalized_title": "tottenham preferred choice of psg star revealed as spurs push for transfer",
@@ -15379,6 +15372,20 @@
         "link": "https://www.footballfancast.com/better-than-neil-rangers-considering-move-to-sign-iqbal",
         "last_score": 40,
         "last_reason": "Vague transfer speculation about a potential move for a midfielder."
+      },
+      "url:https://as.com/futbol/internacional/al-nassr-se-rinde-al-madrid-la-grandeza-no-conoce-colores-f202612-n": {
+        "count": 1,
+        "title": "Al Nassr se rinde al Madrid: “La grandeza no conoce colores”",
+        "link": "https://as.com/futbol/internacional/al-nassr-se-rinde-al-madrid-la-grandeza-no-conoce-colores-f202612-n",
+        "last_score": 60,
+        "last_reason": "Covers routine social media exchanges and Cristiano Ronaldo winning a domestic Super Cup, which lacks significant breaking news value."
+      },
+      "title:al nassr se rinde al madrid la grandeza no conoce colores": {
+        "count": 1,
+        "title": "Al Nassr se rinde al Madrid: “La grandeza no conoce colores”",
+        "link": "https://as.com/futbol/internacional/al-nassr-se-rinde-al-madrid-la-grandeza-no-conoce-colores-f202612-n",
+        "last_score": 60,
+        "last_reason": "Covers routine social media exchanges and Cristiano Ronaldo winning a domestic Super Cup, which lacks significant breaking news value."
       }
     },
     "blacklist": {
@@ -24763,5 +24770,12 @@
     "source": "French Football Weekly",
     "published": "2026-12-24T09:20:21+00:00",
     "sent_at": "2026-12-24T09:21:23.251613+00:00"
+  },
+  "https://www.caughtoffside.com/2026/12/24/alan-shearer-only-way-man-united-can-avoid-relegation": {
+    "title": "Alan Shearer explains the only way Man United can avoid relegation this season",
+    "normalized_title": "alan shearer explains the only way man united can avoid relegation this season",
+    "source": "CaughtOffside",
+    "published": "2026-12-24T09:25:13+00:00",
+    "sent_at": "2026-12-24T09:26:11.867340+00:00"
   }
 }
