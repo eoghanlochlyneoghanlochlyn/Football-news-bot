@@ -1,11 +1,4 @@
 {
-  "https://bulinews.com/freund-keeps-door-open-january-transfers-but-insists-bayern-not-rush-decisions": {
-    "title": "Freund keeps door open to January transfers but insists Bayern will not rush decisions",
-    "normalized_title": "freund keeps door open to january transfers but insists bayern will not rush decisions",
-    "source": "Bulinews",
-    "published": "2026-12-17T10:02:00+00:00",
-    "sent_at": "2026-12-17T10:05:43.714576+00:00"
-  },
   "https://football-italia.net/galliani-to-confirm-faith-mancini-first-meet": {
     "title": "Galliani to confirm faith in Mancini ahead of first national team meeting",
     "normalized_title": "galliani to confirm faith in mancini ahead of first national team meeting",
@@ -15388,18 +15381,18 @@
         "last_reason": "Vague transfer interest linking an Arsenal defender to Liverpool and Manchester United without concrete bids or advanced negotiations."
       },
       "url:https://www.football365.com/news/tottenham-gifted-chance-sign-top-brazilian-talent-loved-by-ancelotti-january-swoop": {
-        "count": 1,
+        "count": 2,
         "title": "Tottenham gifted chance to sign top Brazilian talent loved by Ancelotti in January",
         "link": "https://www.football365.com/news/tottenham-gifted-chance-sign-top-brazilian-talent-loved-by-ancelotti-january-swoop",
-        "last_score": 30,
-        "last_reason": "Vague transfer speculation about a potential January signing without concrete bids or advanced negotiations."
+        "last_score": 40,
+        "last_reason": "Vague speculation regarding Tottenham potentially signing a young Brazilian talent in January without concrete bids or negotiations."
       },
       "title:tottenham gifted chance to sign top brazilian talent loved by ancelotti in january": {
-        "count": 1,
+        "count": 2,
         "title": "Tottenham gifted chance to sign top Brazilian talent loved by Ancelotti in January",
         "link": "https://www.football365.com/news/tottenham-gifted-chance-sign-top-brazilian-talent-loved-by-ancelotti-january-swoop",
-        "last_score": 30,
-        "last_reason": "Vague transfer speculation about a potential January signing without concrete bids or advanced negotiations."
+        "last_score": 40,
+        "last_reason": "Vague speculation regarding Tottenham potentially signing a young Brazilian talent in January without concrete bids or negotiations."
       }
     },
     "blacklist": {
@@ -23550,6 +23543,18 @@
         "link": "https://football-italia.net/napoli-transfer-strategy-change-de-laurentiis",
         "rejections": 2,
         "reason": "The report discusses a club president's public outburst and confirmation of backing the coach, but lacks concrete formal decisions regarding squad or management changes."
+      },
+      "url:https://www.football365.com/news/tottenham-gifted-chance-sign-top-brazilian-talent-loved-by-ancelotti-january-swoop": {
+        "title": "Tottenham gifted chance to sign top Brazilian talent loved by Ancelotti in January",
+        "link": "https://www.football365.com/news/tottenham-gifted-chance-sign-top-brazilian-talent-loved-by-ancelotti-january-swoop",
+        "rejections": 2,
+        "reason": "Vague speculation regarding Tottenham potentially signing a young Brazilian talent in January without concrete bids or negotiations."
+      },
+      "title:tottenham gifted chance to sign top brazilian talent loved by ancelotti in january": {
+        "title": "Tottenham gifted chance to sign top Brazilian talent loved by Ancelotti in January",
+        "link": "https://www.football365.com/news/tottenham-gifted-chance-sign-top-brazilian-talent-loved-by-ancelotti-january-swoop",
+        "rejections": 2,
+        "reason": "Vague speculation regarding Tottenham potentially signing a young Brazilian talent in January without concrete bids or negotiations."
       }
     }
   },
