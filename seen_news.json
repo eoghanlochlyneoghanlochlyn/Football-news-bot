@@ -1,25 +1,4 @@
 {
-  "https://bulinews.com/bayern-munich-werder-bremen-preview-two-german-giants-need-result": {
-    "title": "Bayern Munich vs Werder Bremen preview: Two German giants in need of a result",
-    "normalized_title": "bayern munich vs werder bremen preview two german giants in need of a result",
-    "source": "Bulinews",
-    "published": "2026-12-17T07:45:00+00:00",
-    "sent_at": "2026-12-17T07:51:42.271881+00:00"
-  },
-  "https://www.caughtoffside.com/2026/12/17/enquiry-made-arsenal-contacted-english-club-ethan-nwaneri": {
-    "title": "Enquiry made: Arsenal contacted by English club to sign Ethan Nwaneri on loan",
-    "normalized_title": "enquiry made arsenal contacted by english club to sign ethan nwaneri on loan",
-    "source": "CaughtOffside",
-    "published": "2026-12-17T07:49:03+00:00",
-    "sent_at": "2026-12-17T07:51:49.960618+00:00"
-  },
-  "https://www.football365.com/news/clubs-who-might-sack-managers-before-january": {
-    "title": "O’Neil sack among eight potential managerial casualties before January",
-    "normalized_title": "oneil sack among eight potential managerial casualties before january",
-    "source": "Football365",
-    "published": "2026-12-17T07:50:15+00:00",
-    "sent_at": "2026-12-17T07:51:56.868961+00:00"
-  },
   "https://www.caughtoffside.com/2026/12/17/arsenal-yet-to-hold-martin-odegaard-new-contract-talks": {
     "title": "Worry for Arsenal as star player Arteta wants to keep is yet to hold new contract talks",
     "normalized_title": "worry for arsenal as star player arteta wants to keep is yet to hold new contract talks",
@@ -15218,6 +15197,20 @@
         "link": "https://www.caughtoffside.com/2026/12/24/from-italy-tottenham-defenders-agent-set-for-talks",
         "last_score": 65,
         "last_reason": "Routine transfer speculation regarding potential agent talks and a possible future move without a confirmed bid or agreement."
+      },
+      "url:https://www.caughtoffside.com/2026/12/24/man-united-told-to-sign-dynamic-midfielder-wanted-by-chelsea": {
+        "count": 1,
+        "title": "Man United told to sign ‘dynamic midfielder’ wanted by Premier League rivals Chelsea",
+        "link": "https://www.caughtoffside.com/2026/12/24/man-united-told-to-sign-dynamic-midfielder-wanted-by-chelsea",
+        "last_score": 48,
+        "last_reason": "The item is based on a former player's punditry opinion and speculation rather than concrete transfer negotiations or official bids."
+      },
+      "title:man united told to sign dynamic midfielder wanted by premier league rivals chelsea": {
+        "count": 1,
+        "title": "Man United told to sign ‘dynamic midfielder’ wanted by Premier League rivals Chelsea",
+        "link": "https://www.caughtoffside.com/2026/12/24/man-united-told-to-sign-dynamic-midfielder-wanted-by-chelsea",
+        "last_score": 48,
+        "last_reason": "The item is based on a former player's punditry opinion and speculation rather than concrete transfer negotiations or official bids."
       }
     },
     "blacklist": {
@@ -24215,5 +24208,12 @@
     "source": "AS - Real Madrid",
     "published": "2026-12-24T07:30:03+00:00",
     "sent_at": "2026-12-24T07:31:24.486310+00:00"
+  },
+  "https://www.caughtoffside.com/2026/12/24/from-italy-tottenham-defenders-agent-set-for-talks": {
+    "title": "From Italy: Tottenham defender’s agent set for talks over January transfer",
+    "normalized_title": "from italy tottenham defenders agent set for talks over january transfer",
+    "source": "CaughtOffside",
+    "published": "2026-12-24T07:47:36+00:00",
+    "sent_at": "2026-12-24T07:56:04.144115+00:00"
   }
 }
