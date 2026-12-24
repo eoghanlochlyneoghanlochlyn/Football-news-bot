@@ -15388,18 +15388,18 @@
         "last_reason": "Trivial retrospective trivia about Nasser al-Khelaïfi's past tennis career, lacking current news significance."
       },
       "url:https://www.football365.com/news/romano-reveals-busy-man-utd-striker-search-update-on-two-stars-my-understanding-is": {
-        "count": 1,
+        "count": 2,
         "title": "Romano reveals ‘busy’ Man Utd striker search update on two stars: ‘My understanding is’",
         "link": "https://www.football365.com/news/romano-reveals-busy-man-utd-striker-search-update-on-two-stars-my-understanding-is",
-        "last_score": 58,
-        "last_reason": "Routine transfer speculation and updates on striker searches without a completed deal or decisive negotiation."
+        "last_score": 53,
+        "last_reason": "Routine transfer speculation and updates regarding Manchester United's search for a striker without a finalized agreement."
       },
       "title:romano reveals busy man utd striker search update on two stars my understanding is": {
-        "count": 1,
+        "count": 2,
         "title": "Romano reveals ‘busy’ Man Utd striker search update on two stars: ‘My understanding is’",
         "link": "https://www.football365.com/news/romano-reveals-busy-man-utd-striker-search-update-on-two-stars-my-understanding-is",
-        "last_score": 58,
-        "last_reason": "Routine transfer speculation and updates on striker searches without a completed deal or decisive negotiation."
+        "last_score": 53,
+        "last_reason": "Routine transfer speculation and updates regarding Manchester United's search for a striker without a finalized agreement."
       }
     },
     "blacklist": {
@@ -23922,6 +23922,18 @@
         "link": "https://frenchfootballweekly.com/2026/12/24/nasser-al-khelaifi-professional-tennis-player-what-was-his-level",
         "rejections": 2,
         "reason": "Trivial retrospective trivia about Nasser al-Khelaïfi's past tennis career, lacking current news significance."
+      },
+      "url:https://www.football365.com/news/romano-reveals-busy-man-utd-striker-search-update-on-two-stars-my-understanding-is": {
+        "title": "Romano reveals ‘busy’ Man Utd striker search update on two stars: ‘My understanding is’",
+        "link": "https://www.football365.com/news/romano-reveals-busy-man-utd-striker-search-update-on-two-stars-my-understanding-is",
+        "rejections": 2,
+        "reason": "Routine transfer speculation and updates regarding Manchester United's search for a striker without a finalized agreement."
+      },
+      "title:romano reveals busy man utd striker search update on two stars my understanding is": {
+        "title": "Romano reveals ‘busy’ Man Utd striker search update on two stars: ‘My understanding is’",
+        "link": "https://www.football365.com/news/romano-reveals-busy-man-utd-striker-search-update-on-two-stars-my-understanding-is",
+        "rejections": 2,
+        "reason": "Routine transfer speculation and updates regarding Manchester United's search for a striker without a finalized agreement."
       }
     }
   },
