@@ -15094,46 +15094,74 @@
         "last_reason": "Generic opinion piece and tactical discussion without any concrete news value."
       },
       "url:https://www.caughtoffside.com/2026/12/24/romano-delivers-blow-to-liverpools-january-transfer-hopes": {
-        "count": 1,
+        "count": 2,
         "title": "“Only one team in his head” – Romano delivers blow to Liverpool’s January transfer hopes",
         "link": "https://www.caughtoffside.com/2026/12/24/romano-delivers-blow-to-liverpools-january-transfer-hopes",
         "last_score": 65,
-        "last_reason": "Recycled transfer speculation and reports of player preference without an official agreement or completed transfer."
+        "last_reason": "The report discusses routine transfer speculation and player preferences without a confirmed bid, agreement, or decisive negotiation."
       },
       "title:only one team in his head – romano delivers blow to liverpools january transfer hopes": {
-        "count": 1,
+        "count": 2,
         "title": "“Only one team in his head” – Romano delivers blow to Liverpool’s January transfer hopes",
         "link": "https://www.caughtoffside.com/2026/12/24/romano-delivers-blow-to-liverpools-january-transfer-hopes",
         "last_score": 65,
-        "last_reason": "Recycled transfer speculation and reports of player preference without an official agreement or completed transfer."
+        "last_reason": "The report discusses routine transfer speculation and player preferences without a confirmed bid, agreement, or decisive negotiation."
       },
       "url:https://www.football365.com/news/arsenal-cruise-premier-league-cale": {
-        "count": 1,
+        "count": 2,
         "title": "Arsenal cruise to Premier League calendar year title as Blooming Leeds join B teams",
         "link": "https://www.football365.com/news/arsenal-cruise-premier-league-cale",
         "last_score": 38,
-        "last_reason": "Generic statistical summary and opinion piece about calendar year standings."
+        "last_reason": "The summary is too vague and lacks concrete news value regarding a major football event."
       },
       "title:arsenal cruise to premier league calendar year title as blooming leeds join b teams": {
-        "count": 1,
+        "count": 2,
         "title": "Arsenal cruise to Premier League calendar year title as Blooming Leeds join B teams",
         "link": "https://www.football365.com/news/arsenal-cruise-premier-league-cale",
         "last_score": 38,
-        "last_reason": "Generic statistical summary and opinion piece about calendar year standings."
+        "last_reason": "The summary is too vague and lacks concrete news value regarding a major football event."
       },
       "url:https://thehardtackle.com/transfer-news/2026/12/24/brentford-increasingly-open-to-kevin-schade-sale-in-january": {
-        "count": 1,
+        "count": 2,
         "title": "Brentford increasingly open to Kevin Schade sale in January",
         "link": "https://thehardtackle.com/transfer-news/2026/12/24/brentford-increasingly-open-to-kevin-schade-sale-in-january",
-        "last_score": 65,
-        "last_reason": "General speculation regarding Brentford opening up to a sale without a confirmed bid or decisive negotiation."
+        "last_score": 50,
+        "last_reason": "General speculation regarding a club's openness to sell a player without a confirmed bid or advanced negotiation."
       },
       "title:brentford increasingly open to kevin schade sale in january": {
-        "count": 1,
+        "count": 2,
         "title": "Brentford increasingly open to Kevin Schade sale in January",
         "link": "https://thehardtackle.com/transfer-news/2026/12/24/brentford-increasingly-open-to-kevin-schade-sale-in-january",
-        "last_score": 65,
-        "last_reason": "General speculation regarding Brentford opening up to a sale without a confirmed bid or decisive negotiation."
+        "last_score": 50,
+        "last_reason": "General speculation regarding a club's openness to sell a player without a confirmed bid or advanced negotiation."
+      },
+      "url:https://thehardtackle.com/transfer-news/2026/12/24/everton-join-ac-milan-in-noussair-mazraoui-race-fenerbahce-most-advanced": {
+        "count": 1,
+        "title": "Everton join AC Milan in Noussair Mazraoui race, Fenerbahce most advanced",
+        "link": "https://thehardtackle.com/transfer-news/2026/12/24/everton-join-ac-milan-in-noussair-mazraoui-race-fenerbahce-most-advanced",
+        "last_score": 63,
+        "last_reason": "Routine transfer speculation about multiple clubs monitoring a player without an official bid or completed deal."
+      },
+      "title:everton join ac milan in noussair mazraoui race fenerbahce most advanced": {
+        "count": 1,
+        "title": "Everton join AC Milan in Noussair Mazraoui race, Fenerbahce most advanced",
+        "link": "https://thehardtackle.com/transfer-news/2026/12/24/everton-join-ac-milan-in-noussair-mazraoui-race-fenerbahce-most-advanced",
+        "last_score": 63,
+        "last_reason": "Routine transfer speculation about multiple clubs monitoring a player without an official bid or completed deal."
+      },
+      "url:https://thehardtackle.com/transfer-news/2026/12/24/mauricio-pochettino-wants-manchester-united-to-sign-ivan-toney": {
+        "count": 1,
+        "title": "Mauricio Pochettino wants Manchester United to sign Ivan Toney",
+        "link": "https://thehardtackle.com/transfer-news/2026/12/24/mauricio-pochettino-wants-manchester-united-to-sign-ivan-toney",
+        "last_score": 53,
+        "last_reason": "Unsubstantiated transfer interest and speculation regarding a manager's wish list."
+      },
+      "title:mauricio pochettino wants manchester united to sign ivan toney": {
+        "count": 1,
+        "title": "Mauricio Pochettino wants Manchester United to sign Ivan Toney",
+        "link": "https://thehardtackle.com/transfer-news/2026/12/24/mauricio-pochettino-wants-manchester-united-to-sign-ivan-toney",
+        "last_score": 53,
+        "last_reason": "Unsubstantiated transfer interest and speculation regarding a manager's wish list."
       }
     },
     "blacklist": {
@@ -22708,6 +22736,42 @@
         "link": "https://www.football365.com/news/pochettino-and-iraola-should-get-same-patience-as-winning-bell-end",
         "rejections": 2,
         "reason": "Generic opinion piece and tactical discussion without any concrete news value."
+      },
+      "url:https://www.caughtoffside.com/2026/12/24/romano-delivers-blow-to-liverpools-january-transfer-hopes": {
+        "title": "“Only one team in his head” – Romano delivers blow to Liverpool’s January transfer hopes",
+        "link": "https://www.caughtoffside.com/2026/12/24/romano-delivers-blow-to-liverpools-january-transfer-hopes",
+        "rejections": 2,
+        "reason": "The report discusses routine transfer speculation and player preferences without a confirmed bid, agreement, or decisive negotiation."
+      },
+      "title:only one team in his head – romano delivers blow to liverpools january transfer hopes": {
+        "title": "“Only one team in his head” – Romano delivers blow to Liverpool’s January transfer hopes",
+        "link": "https://www.caughtoffside.com/2026/12/24/romano-delivers-blow-to-liverpools-january-transfer-hopes",
+        "rejections": 2,
+        "reason": "The report discusses routine transfer speculation and player preferences without a confirmed bid, agreement, or decisive negotiation."
+      },
+      "url:https://www.football365.com/news/arsenal-cruise-premier-league-cale": {
+        "title": "Arsenal cruise to Premier League calendar year title as Blooming Leeds join B teams",
+        "link": "https://www.football365.com/news/arsenal-cruise-premier-league-cale",
+        "rejections": 2,
+        "reason": "The summary is too vague and lacks concrete news value regarding a major football event."
+      },
+      "title:arsenal cruise to premier league calendar year title as blooming leeds join b teams": {
+        "title": "Arsenal cruise to Premier League calendar year title as Blooming Leeds join B teams",
+        "link": "https://www.football365.com/news/arsenal-cruise-premier-league-cale",
+        "rejections": 2,
+        "reason": "The summary is too vague and lacks concrete news value regarding a major football event."
+      },
+      "url:https://thehardtackle.com/transfer-news/2026/12/24/brentford-increasingly-open-to-kevin-schade-sale-in-january": {
+        "title": "Brentford increasingly open to Kevin Schade sale in January",
+        "link": "https://thehardtackle.com/transfer-news/2026/12/24/brentford-increasingly-open-to-kevin-schade-sale-in-january",
+        "rejections": 2,
+        "reason": "General speculation regarding a club's openness to sell a player without a confirmed bid or advanced negotiation."
+      },
+      "title:brentford increasingly open to kevin schade sale in january": {
+        "title": "Brentford increasingly open to Kevin Schade sale in January",
+        "link": "https://thehardtackle.com/transfer-news/2026/12/24/brentford-increasingly-open-to-kevin-schade-sale-in-january",
+        "rejections": 2,
+        "reason": "General speculation regarding a club's openness to sell a player without a confirmed bid or advanced negotiation."
       }
     }
   },
