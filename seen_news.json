@@ -15367,18 +15367,46 @@
         "last_reason": "Routine coverage of transfer links and manager comments regarding a player's mindset, lacking concrete transfer news."
       },
       "url:https://football-italia.net/vieri-not-easy-gattuso-italy-disappoint-10": {
-        "count": 1,
+        "count": 2,
         "title": "Vieri: Not easy to hire Gattuso after Italy disappointment, we haven’t spoken in 10 years",
         "link": "https://football-italia.net/vieri-not-easy-gattuso-italy-disappoint-10",
         "last_score": 35,
-        "last_reason": "Generic opinion and interview quotes from a former player rather than a major club decision, official transfer, or significant news event."
+        "last_reason": "The item consists of pundit commentary, general praise, and personal anecdotes about a coach rather than an official club decision or breaking news event."
       },
       "title:vieri not easy to hire gattuso after italy disappointment we havent spoken in 10 years": {
-        "count": 1,
+        "count": 2,
         "title": "Vieri: Not easy to hire Gattuso after Italy disappointment, we haven’t spoken in 10 years",
         "link": "https://football-italia.net/vieri-not-easy-gattuso-italy-disappoint-10",
         "last_score": 35,
-        "last_reason": "Generic opinion and interview quotes from a former player rather than a major club decision, official transfer, or significant news event."
+        "last_reason": "The item consists of pundit commentary, general praise, and personal anecdotes about a coach rather than an official club decision or breaking news event."
+      },
+      "url:https://thehardtackle.com/reactions/chelsea-urged-to-re-sign-ethan-ampadu-to-address-problem-area": {
+        "count": 1,
+        "title": "Chelsea urged to re-sign Ethan Ampadu to address problem area",
+        "link": "https://thehardtackle.com/reactions/chelsea-urged-to-re-sign-ethan-ampadu-to-address-problem-area",
+        "last_score": 28,
+        "last_reason": "The item is a pundit's opinion and speculative suggestion ('urged to re-sign') rather than a confirmed transfer or concrete club negotiation."
+      },
+      "title:chelsea urged to re-sign ethan ampadu to address problem area": {
+        "count": 1,
+        "title": "Chelsea urged to re-sign Ethan Ampadu to address problem area",
+        "link": "https://thehardtackle.com/reactions/chelsea-urged-to-re-sign-ethan-ampadu-to-address-problem-area",
+        "last_score": 28,
+        "last_reason": "The item is a pundit's opinion and speculative suggestion ('urged to re-sign') rather than a confirmed transfer or concrete club negotiation."
+      },
+      "url:https://www.fourfourtwo.com/person/coaches-managers/im-not-a-bad-boy-people-can-say-what-they-like-about-me-ive-screwed-up-sometimes-but-ive-never-hurt-anybody-radja-nainggolan-rejects-his-bad-boy-image-and-reflects-on-indonesia-homecoming": {
+        "count": 1,
+        "title": "'I'm not a bad boy. People can say what they like about me. I’ve screwed up sometimes, but I’ve never hurt anybody' Radja Nainggolan rejects his 'bad boy' image and reflects on Indonesia homecoming",
+        "link": "https://www.fourfourtwo.com/person/coaches-managers/im-not-a-bad-boy-people-can-say-what-they-like-about-me-ive-screwed-up-sometimes-but-ive-never-hurt-anybody-radja-nainggolan-rejects-his-bad-boy-image-and-reflects-on-indonesia-homecoming",
+        "last_score": 25,
+        "last_reason": "The item is a retrospective profile and interview reflecting on a past career phase and personal image, lacking major breaking news value."
+      },
+      "title:im not a bad boy people can say what they like about me ive screwed up sometimes but ive never hurt anybody radja nainggolan rejects his bad boy image and reflects on indonesia homecoming": {
+        "count": 1,
+        "title": "'I'm not a bad boy. People can say what they like about me. I’ve screwed up sometimes, but I’ve never hurt anybody' Radja Nainggolan rejects his 'bad boy' image and reflects on Indonesia homecoming",
+        "link": "https://www.fourfourtwo.com/person/coaches-managers/im-not-a-bad-boy-people-can-say-what-they-like-about-me-ive-screwed-up-sometimes-but-ive-never-hurt-anybody-radja-nainggolan-rejects-his-bad-boy-image-and-reflects-on-indonesia-homecoming",
+        "last_score": 25,
+        "last_reason": "The item is a retrospective profile and interview reflecting on a past career phase and personal image, lacking major breaking news value."
       }
     },
     "blacklist": {
@@ -23853,6 +23881,18 @@
         "link": "https://thehardtackle.com/reactions/andoni-iraola-reveals-rio-ngumoha-mindset-amid-bayern-munich-links",
         "rejections": 2,
         "reason": "Routine coverage of transfer links and manager comments regarding a player's mindset, lacking concrete transfer news."
+      },
+      "url:https://football-italia.net/vieri-not-easy-gattuso-italy-disappoint-10": {
+        "title": "Vieri: Not easy to hire Gattuso after Italy disappointment, we haven’t spoken in 10 years",
+        "link": "https://football-italia.net/vieri-not-easy-gattuso-italy-disappoint-10",
+        "rejections": 2,
+        "reason": "The item consists of pundit commentary, general praise, and personal anecdotes about a coach rather than an official club decision or breaking news event."
+      },
+      "title:vieri not easy to hire gattuso after italy disappointment we havent spoken in 10 years": {
+        "title": "Vieri: Not easy to hire Gattuso after Italy disappointment, we haven’t spoken in 10 years",
+        "link": "https://football-italia.net/vieri-not-easy-gattuso-italy-disappoint-10",
+        "rejections": 2,
+        "reason": "The item consists of pundit commentary, general praise, and personal anecdotes about a coach rather than an official club decision or breaking news event."
       }
     }
   },
