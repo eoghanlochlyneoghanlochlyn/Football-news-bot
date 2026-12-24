@@ -1,11 +1,4 @@
 {
-  "https://www.cbssports.com/soccer/news/mls-commissioner-don-garber-local-government-aiming-to-keep-whitecaps-in-vancouver": {
-    "title": "MLS commissioner Don Garber, local government aiming to keep Whitecaps in Vancouver",
-    "normalized_title": "mls commissioner don garber local government aiming to keep whitecaps in vancouver",
-    "source": "CBS Sports",
-    "published": "2026-12-17T20:10:11+00:00",
-    "sent_at": "2026-12-17T20:16:07.888811+00:00"
-  },
   "https://football-italia.net/amorim-milan-special-after-difficult-moment": {
     "title": "Amorim: ‘Milan special after difficult moment, we must be smart on the market’",
     "normalized_title": "amorim milan special after difficult moment we must be smart on the market",
@@ -15526,6 +15519,20 @@
         "link": "https://bulinews.com/can-help-but-proud-klopp-time-germany-head-coach",
         "last_score": 35,
         "last_reason": "Routine press-conference quotes and generic reflections without material new news value."
+      },
+      "url:https://frenchfootballweekly.com/2026/12/24/mercato-michael-olise-transfer-announced": {
+        "count": 1,
+        "title": "Mercato: Michael Olise, transfer announced!",
+        "link": "https://frenchfootballweekly.com/2026/12/24/mercato-michael-olise-transfer-announced",
+        "last_score": 30,
+        "last_reason": "Speculative transfer rumour regarding a player under contract until 2029, lacking official or concrete negotiation details."
+      },
+      "title:mercato michael olise transfer announced": {
+        "count": 1,
+        "title": "Mercato: Michael Olise, transfer announced!",
+        "link": "https://frenchfootballweekly.com/2026/12/24/mercato-michael-olise-transfer-announced",
+        "last_score": 30,
+        "last_reason": "Speculative transfer rumour regarding a player under contract until 2029, lacking official or concrete negotiation details."
       }
     },
     "blacklist": {
