@@ -1,11 +1,4 @@
 {
-  "https://www.caughtoffside.com/2026/12/17/malo-gusto-transfer-man-united": {
-    "title": "Journalist claims Man United ready to “advance” on Chelsea transfer raid if £70m price comes down",
-    "normalized_title": "journalist claims man united ready to advance on chelsea transfer raid if £70m price comes down",
-    "source": "CaughtOffside",
-    "published": "2026-12-17T13:32:18+00:00",
-    "sent_at": "2026-12-17T13:35:51.840177+00:00"
-  },
   "https://bulinews.com/dortmund-handed-injury-boost-ahead-leipzig-trip": {
     "title": "Dortmund handed injury boost ahead of Leipzig trip",
     "normalized_title": "dortmund handed injury boost ahead of leipzig trip",
@@ -15400,6 +15393,20 @@
         "link": "https://www.football365.com/news/romano-reveals-busy-man-utd-striker-search-update-on-two-stars-my-understanding-is",
         "last_score": 53,
         "last_reason": "Routine transfer speculation and updates regarding Manchester United's search for a striker without a finalized agreement."
+      },
+      "url:https://www.transfermarkt.co.uk/premier-league-transfer-latest-man-utd-keen-on-nunez-as-liverpool-track-camara/view/news/488436": {
+        "count": 1,
+        "title": "Premier League transfer LATEST: Man Utd eye Núñez, Camara to Liverpool",
+        "link": "https://www.transfermarkt.co.uk/premier-league-transfer-latest-man-utd-keen-on-nunez-as-liverpool-track-camara/view/news/488436",
+        "last_score": 48,
+        "last_reason": "Routine transfer speculation and recycled rumors without a confirmed deal."
+      },
+      "title:premier league transfer latest man utd eye núñez camara to liverpool": {
+        "count": 1,
+        "title": "Premier League transfer LATEST: Man Utd eye Núñez, Camara to Liverpool",
+        "link": "https://www.transfermarkt.co.uk/premier-league-transfer-latest-man-utd-keen-on-nunez-as-liverpool-track-camara/view/news/488436",
+        "last_score": 48,
+        "last_reason": "Routine transfer speculation and recycled rumors without a confirmed deal."
       }
     },
     "blacklist": {
