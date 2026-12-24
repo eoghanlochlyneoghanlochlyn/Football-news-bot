@@ -1,39 +1,4 @@
 {
-  "https://football-italia.net/report-jorginho-handed-four-month-doping-ban": {
-    "title": "Report: Jorginho handed four-month ban after failing anti-doping test",
-    "normalized_title": "report jorginho handed four-month ban after failing anti-doping test",
-    "source": "Football Italia",
-    "published": "2026-12-17T10:24:16+00:00",
-    "sent_at": "2026-12-17T10:31:18.373824+00:00"
-  },
-  "https://www.football365.com/news/chelsea-reopen-talks-to-sign-midfielder-as-italian-giants-reveal-asking-price": {
-    "title": "Chelsea reopen talks to sign midfielder as Italian giants reveal asking price",
-    "normalized_title": "chelsea reopen talks to sign midfielder as italian giants reveal asking price",
-    "source": "Football365",
-    "published": "2026-12-17T10:26:38+00:00",
-    "sent_at": "2026-12-17T10:31:25.689560+00:00"
-  },
-  "https://www.football365.com/news/man-utd-new-low-premier-league-mood-rankings": {
-    "title": "Man Utd hit another new low as Premier League Mood Rankings head to Hull and back",
-    "normalized_title": "man utd hit another new low as premier league mood rankings head to hull and back",
-    "source": "Football365",
-    "published": "2026-12-17T10:29:57+00:00",
-    "sent_at": "2026-12-17T10:31:43.824724+00:00"
-  },
-  "https://www.caughtoffside.com/2026/12/17/old-trafford-exit-on-the-cards-winger-man-united-boss": {
-    "title": "Old Trafford exit on the cards as winger eyes reunion with former Man United boss",
-    "normalized_title": "old trafford exit on the cards as winger eyes reunion with former man united boss",
-    "source": "CaughtOffside",
-    "published": "2026-12-17T10:30:29+00:00",
-    "sent_at": "2026-12-17T10:31:51.989681+00:00"
-  },
-  "https://www.fourfourtwo.com/transfer/manchester-united-in-talks-to-offload-problematic-young-star-following-flop-spell-report": {
-    "title": "Manchester United in talks to offload problematic young star following flop spell: report",
-    "normalized_title": "manchester united in talks to offload problematic young star following flop spell report",
-    "source": "FourFourTwo",
-    "published": "2026-12-17T10:31:05+00:00",
-    "sent_at": "2026-12-17T10:35:48.013897+00:00"
-  },
   "https://thehardtackle.com/opinion/martin-odegaard-and-more-tht-fpl-captaincy-pick-tips-gameweek-16": {
     "title": "Martin Odegaard and more THT FPL Captaincy Pick Tips: Gameweek 16",
     "normalized_title": "martin odegaard and more tht fpl captaincy pick tips gameweek 16",
@@ -15367,18 +15332,18 @@
         "last_reason": "Routine match preview, expected line-ups, and where-to-watch guide, which are explicitly excluded."
       },
       "url:https://as.com/futbol/primera/olise-fichara-por-el-madrid-f202612-n": {
-        "count": 1,
+        "count": 2,
         "title": "“Olise fichará por el Madrid”",
         "link": "https://as.com/futbol/primera/olise-fichara-por-el-madrid-f202612-n",
         "last_score": 45,
-        "last_reason": "Speculative long-term transfer rumour about a potential move in 2027 or 2028 without a confirmed agreement or official bid."
+        "last_reason": "Routine transfer speculation and future projection regarding a player moving to Real Madrid without a confirmed bid or agreement."
       },
       "title:olise fichará por el madrid": {
-        "count": 1,
+        "count": 2,
         "title": "“Olise fichará por el Madrid”",
         "link": "https://as.com/futbol/primera/olise-fichara-por-el-madrid-f202612-n",
         "last_score": 45,
-        "last_reason": "Speculative long-term transfer rumour about a potential move in 2027 or 2028 without a confirmed agreement or official bid."
+        "last_reason": "Routine transfer speculation and future projection regarding a player moving to Real Madrid without a confirmed bid or agreement."
       }
     },
     "blacklist": {
@@ -23565,6 +23530,18 @@
         "link": "https://www.101greatgoals.com/match-previews/tottenham-v-bournemouth-preview-expected-line-ups-stats-and-where-to-watch",
         "rejections": 2,
         "reason": "Routine match preview, expected line-ups, and where-to-watch guide, which are explicitly excluded."
+      },
+      "url:https://as.com/futbol/primera/olise-fichara-por-el-madrid-f202612-n": {
+        "title": "“Olise fichará por el Madrid”",
+        "link": "https://as.com/futbol/primera/olise-fichara-por-el-madrid-f202612-n",
+        "rejections": 2,
+        "reason": "Routine transfer speculation and future projection regarding a player moving to Real Madrid without a confirmed bid or agreement."
+      },
+      "title:olise fichará por el madrid": {
+        "title": "“Olise fichará por el Madrid”",
+        "link": "https://as.com/futbol/primera/olise-fichara-por-el-madrid-f202612-n",
+        "rejections": 2,
+        "reason": "Routine transfer speculation and future projection regarding a player moving to Real Madrid without a confirmed bid or agreement."
       }
     }
   },
