@@ -1,25 +1,4 @@
 {
-  "https://thehardtackle.com/opinion/martin-odegaard-and-more-tht-fpl-captaincy-pick-tips-gameweek-16": {
-    "title": "Martin Odegaard and more THT FPL Captaincy Pick Tips: Gameweek 16",
-    "normalized_title": "martin odegaard and more tht fpl captaincy pick tips gameweek 16",
-    "source": "The Hard Tackle",
-    "published": "2026-12-17T10:15:17+00:00",
-    "sent_at": "2026-12-17T10:41:01.438747+00:00"
-  },
-  "https://thehardtackle.com/transfer-news/2026/12/17/middlesbrough-unwilling-to-sell-will-lankshear-in-january-amid-manchester-united-links": {
-    "title": "Middlesbrough unwilling to sell Will Lankshear in January amid Manchester United links",
-    "normalized_title": "middlesbrough unwilling to sell will lankshear in january amid manchester united links",
-    "source": "The Hard Tackle",
-    "published": "2026-12-17T10:15:45+00:00",
-    "sent_at": "2026-12-17T10:41:17.474473+00:00"
-  },
-  "https://www.football365.com/news/alejandro-balde-wants-to-join-liverpool-from-barcelona": {
-    "title": "Liverpool react after learning ‘Alejandro Balde wants to join’ in January",
-    "normalized_title": "liverpool react after learning alejandro balde wants to join in january",
-    "source": "Football365",
-    "published": "2026-12-17T10:37:11+00:00",
-    "sent_at": "2026-12-17T10:41:59.337900+00:00"
-  },
   "https://www.caughtoffside.com/2026/12/17/man-uniteds-mason-mount-available-for-transfer": {
     "title": "Manchester United star’s former manager eyeing surprise January transfer",
     "normalized_title": "manchester united stars former manager eyeing surprise january transfer",
@@ -15346,18 +15325,32 @@
         "last_reason": "Routine transfer speculation and future projection regarding a player moving to Real Madrid without a confirmed bid or agreement."
       },
       "url:https://as.com/futbol/videos/la-cbs-dicta-sentencia-sobre-lo-que-necesita-el-madrid-para-ganar-la-16-de-escucha-obligada-para-el-madridista-f202612-v": {
-        "count": 1,
+        "count": 2,
         "title": "La CBS dicta sentencia sobre lo que necesita el Madrid para ganar la ’16′: de escucha obligada para el madridista",
         "link": "https://as.com/futbol/videos/la-cbs-dicta-sentencia-sobre-lo-que-necesita-el-madrid-para-ganar-la-16-de-escucha-obligada-para-el-madridista-f202612-v",
         "last_score": 30,
-        "last_reason": "Routine pundit opinion and commentary about Real Madrid players and prospects, lacking hard news value."
+        "last_reason": "Generic media opinions and punditry about Real Madrid's chances and players, lacking hard news value."
       },
       "title:la cbs dicta sentencia sobre lo que necesita el madrid para ganar la 16′ de escucha obligada para el madridista": {
-        "count": 1,
+        "count": 2,
         "title": "La CBS dicta sentencia sobre lo que necesita el Madrid para ganar la ’16′: de escucha obligada para el madridista",
         "link": "https://as.com/futbol/videos/la-cbs-dicta-sentencia-sobre-lo-que-necesita-el-madrid-para-ganar-la-16-de-escucha-obligada-para-el-madridista-f202612-v",
         "last_score": 30,
-        "last_reason": "Routine pundit opinion and commentary about Real Madrid players and prospects, lacking hard news value."
+        "last_reason": "Generic media opinions and punditry about Real Madrid's chances and players, lacking hard news value."
+      },
+      "url:https://www.football365.com/news/man-utd-pochettino-sack-truth-ratcliffe-glazers-react": {
+        "count": 1,
+        "title": "Man Utd: Pochettino sack truth as Ratcliffe and Glazers react to dismal start as head coach",
+        "link": "https://www.football365.com/news/man-utd-pochettino-sack-truth-ratcliffe-glazers-react",
+        "last_score": 58,
+        "last_reason": "Vague speculative reports about management pressure without official confirmation or a decisive club decision."
+      },
+      "title:man utd pochettino sack truth as ratcliffe and glazers react to dismal start as head coach": {
+        "count": 1,
+        "title": "Man Utd: Pochettino sack truth as Ratcliffe and Glazers react to dismal start as head coach",
+        "link": "https://www.football365.com/news/man-utd-pochettino-sack-truth-ratcliffe-glazers-react",
+        "last_score": 58,
+        "last_reason": "Vague speculative reports about management pressure without official confirmation or a decisive club decision."
       }
     },
     "blacklist": {
@@ -23556,6 +23549,18 @@
         "link": "https://as.com/futbol/primera/olise-fichara-por-el-madrid-f202612-n",
         "rejections": 2,
         "reason": "Routine transfer speculation and future projection regarding a player moving to Real Madrid without a confirmed bid or agreement."
+      },
+      "url:https://as.com/futbol/videos/la-cbs-dicta-sentencia-sobre-lo-que-necesita-el-madrid-para-ganar-la-16-de-escucha-obligada-para-el-madridista-f202612-v": {
+        "title": "La CBS dicta sentencia sobre lo que necesita el Madrid para ganar la ’16′: de escucha obligada para el madridista",
+        "link": "https://as.com/futbol/videos/la-cbs-dicta-sentencia-sobre-lo-que-necesita-el-madrid-para-ganar-la-16-de-escucha-obligada-para-el-madridista-f202612-v",
+        "rejections": 2,
+        "reason": "Generic media opinions and punditry about Real Madrid's chances and players, lacking hard news value."
+      },
+      "title:la cbs dicta sentencia sobre lo que necesita el madrid para ganar la 16′ de escucha obligada para el madridista": {
+        "title": "La CBS dicta sentencia sobre lo que necesita el Madrid para ganar la ’16′: de escucha obligada para el madridista",
+        "link": "https://as.com/futbol/videos/la-cbs-dicta-sentencia-sobre-lo-que-necesita-el-madrid-para-ganar-la-16-de-escucha-obligada-para-el-madridista-f202612-v",
+        "rejections": 2,
+        "reason": "Generic media opinions and punditry about Real Madrid's chances and players, lacking hard news value."
       }
     }
   },
