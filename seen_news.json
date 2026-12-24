@@ -1,11 +1,4 @@
 {
-  "https://frenchfootballweekly.com/2026/12/16/mercato-real-madrid-its-confirmed-for-endrick": {
-    "title": "Mercato: Real Madrid, it’s confirmed for Endrick",
-    "normalized_title": "mercato real madrid its confirmed for endrick",
-    "source": "French Football Weekly",
-    "published": "2026-12-17T00:20:20+00:00",
-    "sent_at": "2026-12-17T00:20:51.130815+00:00"
-  },
   "https://www.cbssports.com/soccer/news/womens-champions-league-power-rankings-bayern-stun-reigning-champs-barcelona-chelsea-sneak-to-no-4": {
     "title": "Women's Champions League Power Rankings: Bayern stun reigning champs Barcelona; Chelsea sneak to No. 4",
     "normalized_title": "womens champions league power rankings bayern stun reigning champs barcelona chelsea sneak to no 4",
@@ -14931,6 +14924,34 @@
         "link": "https://frenchfootballweekly.com/2026/12/23/clint-eastwood-when-the-actor-was-bad-luck-for-ol",
         "last_score": 20,
         "last_reason": "This is an anecdotal and historical trivia piece rather than a genuine, important football news story."
+      },
+      "url:https://as.com/futbol/femenino/subidon-del-madrid-de-quesada-f202612-n": {
+        "count": 1,
+        "title": "Subidón del Madrid de Quesada",
+        "link": "https://as.com/futbol/femenino/subidon-del-madrid-de-quesada-f202612-n",
+        "last_score": 45,
+        "last_reason": "Generic tactical and statistical analysis of a team's performance, lacking a major discrete news event."
+      },
+      "title:subidón del madrid de quesada": {
+        "count": 1,
+        "title": "Subidón del Madrid de Quesada",
+        "link": "https://as.com/futbol/femenino/subidon-del-madrid-de-quesada-f202612-n",
+        "last_score": 45,
+        "last_reason": "Generic tactical and statistical analysis of a team's performance, lacking a major discrete news event."
+      },
+      "url:https://frenchfootballweekly.com/2026/12/23/borussia-dortmund-is-doing-everything-to-cool-psg-this-winter": {
+        "count": 1,
+        "title": "Borussia Dortmund is doing everything to cool PSG this winter!",
+        "link": "https://frenchfootballweekly.com/2026/12/23/borussia-dortmund-is-doing-everything-to-cool-psg-this-winter",
+        "last_score": 58,
+        "last_reason": "Vague transfer speculation about a potential winter move without confirmed bids or concrete agreements."
+      },
+      "title:borussia dortmund is doing everything to cool psg this winter": {
+        "count": 1,
+        "title": "Borussia Dortmund is doing everything to cool PSG this winter!",
+        "link": "https://frenchfootballweekly.com/2026/12/23/borussia-dortmund-is-doing-everything-to-cool-psg-this-winter",
+        "last_score": 58,
+        "last_reason": "Vague transfer speculation about a potential winter move without confirmed bids or concrete agreements."
       }
     },
     "blacklist": {
