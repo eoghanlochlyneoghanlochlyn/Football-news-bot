@@ -14975,18 +14975,18 @@
         "last_reason": "The summary claims a popularity milestone based on Transfermarkt updates, which amounts to a generic ranking/milestone claim without significant hard news value."
       },
       "url:https://frenchfootballweekly.com/2026/12/23/tottenham-roberto-de-zerbi-makes-a-maresca-cherki-with-a-e100-million-recruit": {
-        "count": 1,
+        "count": 2,
         "title": "Tottenham: Roberto De Zerbi makes a Maresca-Cherki with a €100 million recruit",
         "link": "https://frenchfootballweekly.com/2026/12/23/tottenham-roberto-de-zerbi-makes-a-maresca-cherki-with-a-e100-million-recruit",
         "last_score": 35,
-        "last_reason": "The summary contains nonsensical or confused details (such as Tottenham playing Hull in the Premier League and mixing up names) and lacks credible, clear news value."
+        "last_reason": "The summary contains incoherent transfer and club speculation involving factually incorrect or confused premises."
       },
       "title:tottenham roberto de zerbi makes a maresca-cherki with a €100 million recruit": {
-        "count": 1,
+        "count": 2,
         "title": "Tottenham: Roberto De Zerbi makes a Maresca-Cherki with a €100 million recruit",
         "link": "https://frenchfootballweekly.com/2026/12/23/tottenham-roberto-de-zerbi-makes-a-maresca-cherki-with-a-e100-million-recruit",
         "last_score": 35,
-        "last_reason": "The summary contains nonsensical or confused details (such as Tottenham playing Hull in the Premier League and mixing up names) and lacks credible, clear news value."
+        "last_reason": "The summary contains incoherent transfer and club speculation involving factually incorrect or confused premises."
       }
     },
     "blacklist": {
@@ -22381,6 +22381,18 @@
         "link": "https://frenchfootballweekly.com/2026/12/23/lamine-yamal-is-the-most-popular-player-of-all-time",
         "rejections": 2,
         "reason": "The summary claims a popularity milestone based on Transfermarkt updates, which amounts to a generic ranking/milestone claim without significant hard news value."
+      },
+      "url:https://frenchfootballweekly.com/2026/12/23/tottenham-roberto-de-zerbi-makes-a-maresca-cherki-with-a-e100-million-recruit": {
+        "title": "Tottenham: Roberto De Zerbi makes a Maresca-Cherki with a €100 million recruit",
+        "link": "https://frenchfootballweekly.com/2026/12/23/tottenham-roberto-de-zerbi-makes-a-maresca-cherki-with-a-e100-million-recruit",
+        "rejections": 2,
+        "reason": "The summary contains incoherent transfer and club speculation involving factually incorrect or confused premises."
+      },
+      "title:tottenham roberto de zerbi makes a maresca-cherki with a €100 million recruit": {
+        "title": "Tottenham: Roberto De Zerbi makes a Maresca-Cherki with a €100 million recruit",
+        "link": "https://frenchfootballweekly.com/2026/12/23/tottenham-roberto-de-zerbi-makes-a-maresca-cherki-with-a-e100-million-recruit",
+        "rejections": 2,
+        "reason": "The summary contains incoherent transfer and club speculation involving factually incorrect or confused premises."
       }
     }
   },
