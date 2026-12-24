@@ -1,18 +1,4 @@
 {
-  "https://www.caughtoffside.com/2026/12/17/man-united-eyeing-bilal-el-khannouss-transfer": {
-    "title": "Manchester United join Newcastle in race to sign Bundesliga star",
-    "normalized_title": "manchester united join newcastle in race to sign bundesliga star",
-    "source": "CaughtOffside",
-    "published": "2026-12-17T07:14:40+00:00",
-    "sent_at": "2026-12-17T07:16:13.950978+00:00"
-  },
-  "https://www.footballfancast.com/outshone-mcconnell-new-wijnaldum-arrived-at-liverpool-nyoni": {
-    "title": "Outshone McConnell: The new Wijnaldum officially arrived at Liverpool last night",
-    "normalized_title": "outshone mcconnell the new wijnaldum officially arrived at liverpool last night",
-    "source": "FootballFanCast",
-    "published": "2026-12-17T07:15:12+00:00",
-    "sent_at": "2026-12-17T07:16:29.282183+00:00"
-  },
   "https://www.bbc.co.uk/sport/football/articles/cm702pze6r5no": {
     "title": "Can Palmer salvage his season with Chelsea?",
     "normalized_title": "can palmer salvage his season with chelsea",
@@ -15192,32 +15178,46 @@
         "last_reason": "Speculative transfer report about talks with no official confirmation or advanced decisive stage mentioned."
       },
       "url:https://www.footballfancast.com/everton-repeat-dewsbury-hall-success-with-bid-zirkzee": {
-        "count": 1,
+        "count": 2,
         "title": "Everton can repeat Dewsbury-Hall success with bid for £30m star",
         "link": "https://www.footballfancast.com/everton-repeat-dewsbury-hall-success-with-bid-zirkzee",
-        "last_score": 25,
-        "last_reason": "Speculative transfer interest without concrete bids or advanced negotiations."
+        "last_score": 30,
+        "last_reason": "Routine transfer speculation about general interest without a confirmed bid, agreement, or decisive negotiation."
       },
       "title:everton can repeat dewsbury-hall success with bid for £30m star": {
-        "count": 1,
+        "count": 2,
         "title": "Everton can repeat Dewsbury-Hall success with bid for £30m star",
         "link": "https://www.footballfancast.com/everton-repeat-dewsbury-hall-success-with-bid-zirkzee",
-        "last_score": 25,
-        "last_reason": "Speculative transfer interest without concrete bids or advanced negotiations."
+        "last_score": 30,
+        "last_reason": "Routine transfer speculation about general interest without a confirmed bid, agreement, or decisive negotiation."
       },
       "url:https://www.footballfancast.com/spurs-now-in-constant-contact-about-new-kane-ivan-toney": {
-        "count": 1,
+        "count": 2,
         "title": "Spurs hold talks to sign their next version of Harry Kane",
         "link": "https://www.footballfancast.com/spurs-now-in-constant-contact-about-new-kane-ivan-toney",
-        "last_score": 30,
-        "last_reason": "Vague transfer speculation regarding future targets without confirmed talks or concrete bids."
+        "last_score": 25,
+        "last_reason": "Vague transfer speculation and speculative comparison without concrete details of a signed contract or formal bid."
       },
       "title:spurs hold talks to sign their next version of harry kane": {
-        "count": 1,
+        "count": 2,
         "title": "Spurs hold talks to sign their next version of Harry Kane",
         "link": "https://www.footballfancast.com/spurs-now-in-constant-contact-about-new-kane-ivan-toney",
-        "last_score": 30,
-        "last_reason": "Vague transfer speculation regarding future targets without confirmed talks or concrete bids."
+        "last_score": 25,
+        "last_reason": "Vague transfer speculation and speculative comparison without concrete details of a signed contract or formal bid."
+      },
+      "url:https://frenchfootballweekly.com/2026/12/24/germany-klopp-wants-more-sports-hours-in-german-schools": {
+        "count": 1,
+        "title": "Germany: Klopp wants more sports hours in German schools",
+        "link": "https://frenchfootballweekly.com/2026/12/24/germany-klopp-wants-more-sports-hours-in-german-schools",
+        "last_score": 20,
+        "last_reason": "General comments by an individual on school sports policy, lacking direct relevance to football club news or competitions."
+      },
+      "title:germany klopp wants more sports hours in german schools": {
+        "count": 1,
+        "title": "Germany: Klopp wants more sports hours in German schools",
+        "link": "https://frenchfootballweekly.com/2026/12/24/germany-klopp-wants-more-sports-hours-in-german-schools",
+        "last_score": 20,
+        "last_reason": "General comments by an individual on school sports policy, lacking direct relevance to football club news or competitions."
       }
     },
     "blacklist": {
@@ -22900,6 +22900,30 @@
         "link": "https://www.footballfancast.com/chelsea-enter-talks-to-sign-alonsos-own-enzo-fernandez",
         "rejections": 2,
         "reason": "Speculative transfer report about talks with no official confirmation or advanced decisive stage mentioned."
+      },
+      "url:https://www.footballfancast.com/everton-repeat-dewsbury-hall-success-with-bid-zirkzee": {
+        "title": "Everton can repeat Dewsbury-Hall success with bid for £30m star",
+        "link": "https://www.footballfancast.com/everton-repeat-dewsbury-hall-success-with-bid-zirkzee",
+        "rejections": 2,
+        "reason": "Routine transfer speculation about general interest without a confirmed bid, agreement, or decisive negotiation."
+      },
+      "title:everton can repeat dewsbury-hall success with bid for £30m star": {
+        "title": "Everton can repeat Dewsbury-Hall success with bid for £30m star",
+        "link": "https://www.footballfancast.com/everton-repeat-dewsbury-hall-success-with-bid-zirkzee",
+        "rejections": 2,
+        "reason": "Routine transfer speculation about general interest without a confirmed bid, agreement, or decisive negotiation."
+      },
+      "url:https://www.footballfancast.com/spurs-now-in-constant-contact-about-new-kane-ivan-toney": {
+        "title": "Spurs hold talks to sign their next version of Harry Kane",
+        "link": "https://www.footballfancast.com/spurs-now-in-constant-contact-about-new-kane-ivan-toney",
+        "rejections": 2,
+        "reason": "Vague transfer speculation and speculative comparison without concrete details of a signed contract or formal bid."
+      },
+      "title:spurs hold talks to sign their next version of harry kane": {
+        "title": "Spurs hold talks to sign their next version of Harry Kane",
+        "link": "https://www.footballfancast.com/spurs-now-in-constant-contact-about-new-kane-ivan-toney",
+        "rejections": 2,
+        "reason": "Vague transfer speculation and speculative comparison without concrete details of a signed contract or formal bid."
       }
     }
   },
