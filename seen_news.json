@@ -15332,18 +15332,46 @@
         "last_reason": "Vague and opinion-based report concerning a player's form and media criticism rather than major news."
       },
       "url:https://www.101greatgoals.com/match-previews/premier-league-matches/newcastle-v-manchester-city-preview-expected-line-ups-stats-stream-where-to-watch": {
-        "count": 1,
+        "count": 2,
         "title": "Newcastle v Manchester City: Preview, expected line-ups and where to watch",
         "link": "https://www.101greatgoals.com/match-previews/premier-league-matches/newcastle-v-manchester-city-preview-expected-line-ups-stats-stream-where-to-watch",
         "last_score": 23,
-        "last_reason": "This is a routine match preview containing expected line-ups and watch guides, which is excluded from publication."
+        "last_reason": "Routine match preview, expected line-ups and where-to-watch guide."
       },
       "title:newcastle v manchester city preview expected line-ups and where to watch": {
-        "count": 1,
+        "count": 2,
         "title": "Newcastle v Manchester City: Preview, expected line-ups and where to watch",
         "link": "https://www.101greatgoals.com/match-previews/premier-league-matches/newcastle-v-manchester-city-preview-expected-line-ups-stats-stream-where-to-watch",
         "last_score": 23,
-        "last_reason": "This is a routine match preview containing expected line-ups and watch guides, which is excluded from publication."
+        "last_reason": "Routine match preview, expected line-ups and where-to-watch guide."
+      },
+      "url:https://as.com/futbol/primera/el-mejor-flick-por-navidad-f202612-n": {
+        "count": 1,
+        "title": "El mejor Flick por Navidad",
+        "link": "https://as.com/futbol/primera/el-mejor-flick-por-navidad-f202612-n",
+        "last_score": 40,
+        "last_reason": "Generic editorial review and performance analysis of Barcelona under Hansi Flick without a concrete breaking news event."
+      },
+      "title:el mejor flick por navidad": {
+        "count": 1,
+        "title": "El mejor Flick por Navidad",
+        "link": "https://as.com/futbol/primera/el-mejor-flick-por-navidad-f202612-n",
+        "last_score": 40,
+        "last_reason": "Generic editorial review and performance analysis of Barcelona under Hansi Flick without a concrete breaking news event."
+      },
+      "url:https://football-italia.net/todays-papers-ringhio-star-inter-darkest-hour": {
+        "count": 1,
+        "title": "Today’s Papers – Ringhio star, Inter’s darkest hour",
+        "link": "https://football-italia.net/todays-papers-ringhio-star-inter-darkest-hour",
+        "last_score": 45,
+        "last_reason": "Compilation of general newspaper headlines and routine transfer speculation without confirmed deals."
+      },
+      "title:todays papers – ringhio star inters darkest hour": {
+        "count": 1,
+        "title": "Today’s Papers – Ringhio star, Inter’s darkest hour",
+        "link": "https://football-italia.net/todays-papers-ringhio-star-inter-darkest-hour",
+        "last_score": 45,
+        "last_reason": "Compilation of general newspaper headlines and routine transfer speculation without confirmed deals."
       }
     },
     "blacklist": {
@@ -23266,6 +23294,18 @@
         "link": "https://frenchfootballweekly.com/2026/12/24/juventus-randal-kolo-muani-puts-everyone-in-their-place",
         "rejections": 2,
         "reason": "Vague and opinion-based report concerning a player's form and media criticism rather than major news."
+      },
+      "url:https://www.101greatgoals.com/match-previews/premier-league-matches/newcastle-v-manchester-city-preview-expected-line-ups-stats-stream-where-to-watch": {
+        "title": "Newcastle v Manchester City: Preview, expected line-ups and where to watch",
+        "link": "https://www.101greatgoals.com/match-previews/premier-league-matches/newcastle-v-manchester-city-preview-expected-line-ups-stats-stream-where-to-watch",
+        "rejections": 2,
+        "reason": "Routine match preview, expected line-ups and where-to-watch guide."
+      },
+      "title:newcastle v manchester city preview expected line-ups and where to watch": {
+        "title": "Newcastle v Manchester City: Preview, expected line-ups and where to watch",
+        "link": "https://www.101greatgoals.com/match-previews/premier-league-matches/newcastle-v-manchester-city-preview-expected-line-ups-stats-stream-where-to-watch",
+        "rejections": 2,
+        "reason": "Routine match preview, expected line-ups and where-to-watch guide."
       }
     }
   },
