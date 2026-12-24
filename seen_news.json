@@ -1,18 +1,4 @@
 {
-  "https://football-italia.net/allegri-job-back-under-threat-coppa-italia": {
-    "title": "Allegri job back under threat after Napoli’s Coppa Italia elimination by Fiorentina",
-    "normalized_title": "allegri job back under threat after napolis coppa italia elimination by fiorentina",
-    "source": "Football Italia",
-    "published": "2026-12-17T12:41:43+00:00",
-    "sent_at": "2026-12-17T12:55:46.692194+00:00"
-  },
-  "https://www.bbc.co.uk/sport/football/articles/cjwy55pln6yko": {
-    "title": "Ipswich boss O'Neil's future uncertain ahead of Brighton clash",
-    "normalized_title": "ipswich boss oneils future uncertain ahead of brighton clash",
-    "source": "BBC Sport",
-    "published": "2026-12-17T12:50:33+00:00",
-    "sent_at": "2026-12-17T12:55:53.555301+00:00"
-  },
   "https://bulinews.com/schalke-agree-terms-dortmund-youngster-previously-linked-arsenal-and-milan": {
     "title": "Schalke agree terms with Dortmund youngster previously linked with Arsenal and AC Milan",
     "normalized_title": "schalke agree terms with dortmund youngster previously linked with arsenal and ac milan",
@@ -15367,18 +15353,18 @@
         "last_reason": "Routine transfer speculation regarding a potential approach for Gleison Bremer without a confirmed bid or agreement."
       },
       "url:https://thehardtackle.com/reactions/andoni-iraola-reveals-rio-ngumoha-mindset-amid-bayern-munich-links": {
-        "count": 1,
+        "count": 2,
         "title": "Andoni Iraola reveals Rio Ngumoha mindset amid Bayern Munich links",
         "link": "https://thehardtackle.com/reactions/andoni-iraola-reveals-rio-ngumoha-mindset-amid-bayern-munich-links",
-        "last_score": 53,
-        "last_reason": "Generic manager quotes regarding player mindset and transfer links, lacking concrete news value."
+        "last_score": 48,
+        "last_reason": "Routine coverage of transfer links and manager comments regarding a player's mindset, lacking concrete transfer news."
       },
       "title:andoni iraola reveals rio ngumoha mindset amid bayern munich links": {
-        "count": 1,
+        "count": 2,
         "title": "Andoni Iraola reveals Rio Ngumoha mindset amid Bayern Munich links",
         "link": "https://thehardtackle.com/reactions/andoni-iraola-reveals-rio-ngumoha-mindset-amid-bayern-munich-links",
-        "last_score": 53,
-        "last_reason": "Generic manager quotes regarding player mindset and transfer links, lacking concrete news value."
+        "last_score": 48,
+        "last_reason": "Routine coverage of transfer links and manager comments regarding a player's mindset, lacking concrete transfer news."
       }
     },
     "blacklist": {
@@ -23841,6 +23827,18 @@
         "link": "https://thehardtackle.com/transfer-news/2026/12/24/manchester-united-make-approach-for-gleison-bremer-move-price-revealed",
         "rejections": 2,
         "reason": "Routine transfer speculation regarding a potential approach for Gleison Bremer without a confirmed bid or agreement."
+      },
+      "url:https://thehardtackle.com/reactions/andoni-iraola-reveals-rio-ngumoha-mindset-amid-bayern-munich-links": {
+        "title": "Andoni Iraola reveals Rio Ngumoha mindset amid Bayern Munich links",
+        "link": "https://thehardtackle.com/reactions/andoni-iraola-reveals-rio-ngumoha-mindset-amid-bayern-munich-links",
+        "rejections": 2,
+        "reason": "Routine coverage of transfer links and manager comments regarding a player's mindset, lacking concrete transfer news."
+      },
+      "title:andoni iraola reveals rio ngumoha mindset amid bayern munich links": {
+        "title": "Andoni Iraola reveals Rio Ngumoha mindset amid Bayern Munich links",
+        "link": "https://thehardtackle.com/reactions/andoni-iraola-reveals-rio-ngumoha-mindset-amid-bayern-munich-links",
+        "rejections": 2,
+        "reason": "Routine coverage of transfer links and manager comments regarding a player's mindset, lacking concrete transfer news."
       }
     }
   },
