@@ -15696,18 +15696,18 @@
         "last_reason": "This is a generic opinion piece and player evaluation without any major news value, official transfer, or significant development."
       },
       "url:https://frenchfootballweekly.com/2026/12/25/the-verdict-falls-for-yoann-gourcuff": {
-        "count": 1,
+        "count": 2,
         "title": "The verdict falls for Yoann Gourcuff",
         "link": "https://frenchfootballweekly.com/2026/12/25/the-verdict-falls-for-yoann-gourcuff",
-        "last_score": 35,
-        "last_reason": "This is a retrospective look and commentary from a former coach reminiscing about a past player, lacking any current news value or significant development."
+        "last_score": 30,
+        "last_reason": "The article contains generic retrospective quotes and memories from a former coach rather than significant current news."
       },
       "title:the verdict falls for yoann gourcuff": {
-        "count": 1,
+        "count": 2,
         "title": "The verdict falls for Yoann Gourcuff",
         "link": "https://frenchfootballweekly.com/2026/12/25/the-verdict-falls-for-yoann-gourcuff",
-        "last_score": 35,
-        "last_reason": "This is a retrospective look and commentary from a former coach reminiscing about a past player, lacking any current news value or significant development."
+        "last_score": 30,
+        "last_reason": "The article contains generic retrospective quotes and memories from a former coach rather than significant current news."
       }
     },
     "blacklist": {
@@ -25982,6 +25982,18 @@
         "link": "https://www.footballfancast.com/because-of-naderi-kim-no-one-is-talking-about-rangers-rommens",
         "rejections": 2,
         "reason": "This is a generic opinion piece and player evaluation without any major news value, official transfer, or significant development."
+      },
+      "url:https://frenchfootballweekly.com/2026/12/25/the-verdict-falls-for-yoann-gourcuff": {
+        "title": "The verdict falls for Yoann Gourcuff",
+        "link": "https://frenchfootballweekly.com/2026/12/25/the-verdict-falls-for-yoann-gourcuff",
+        "rejections": 2,
+        "reason": "The article contains generic retrospective quotes and memories from a former coach rather than significant current news."
+      },
+      "title:the verdict falls for yoann gourcuff": {
+        "title": "The verdict falls for Yoann Gourcuff",
+        "link": "https://frenchfootballweekly.com/2026/12/25/the-verdict-falls-for-yoann-gourcuff",
+        "rejections": 2,
+        "reason": "The article contains generic retrospective quotes and memories from a former coach rather than significant current news."
       }
     }
   },
