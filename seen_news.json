@@ -1,11 +1,4 @@
 {
-  "https://www.football365.com/news/arsenal-reach-decision-paying-109m-sign-antonio-nusa-january-agreement-in-place": {
-    "title": "Arsenal reach decision on paying £109m to sign Antonio Nusa in January with ‘agreement’ in place",
-    "normalized_title": "arsenal reach decision on paying £109m to sign antonio nusa in january with agreement in place",
-    "source": "Football365",
-    "published": "2026-12-18T08:44:31+00:00",
-    "sent_at": "2026-12-18T08:46:22.057691+00:00"
-  },
   "https://www.caughtoffside.com/2026/12/18/arsenal-linked-striker-opens-door-to-shock-winter-move": {
     "title": "“I want to leave” – Arsenal-linked striker opens door to shock winter move",
     "normalized_title": "i want to leave – arsenal-linked striker opens door to shock winter move",
@@ -15540,6 +15533,20 @@
         "link": "https://www.caughtoffside.com/2026/12/25/man-united-and-tottenham-track-21-goal-south-american-after-outstanding-goalscoring-campaign",
         "last_score": 53,
         "last_reason": "Routine transfer speculation regarding multiple clubs tracking a player ahead of the transfer window without any confirmed bids or advanced negotiations."
+      },
+      "url:https://bulinews.com/liverpool-priced-out-battle-for-leverkusen-chief-kim-falkenberg": {
+        "count": 1,
+        "title": "Liverpool priced out of battle for Leverkusen chief Kim Falkenberg",
+        "link": "https://bulinews.com/liverpool-priced-out-battle-for-leverkusen-chief-kim-falkenberg",
+        "last_score": 58,
+        "last_reason": "Routine speculation about a club being priced out of hiring a director of football does not meet the high-importance threshold."
+      },
+      "title:liverpool priced out of battle for leverkusen chief kim falkenberg": {
+        "count": 1,
+        "title": "Liverpool priced out of battle for Leverkusen chief Kim Falkenberg",
+        "link": "https://bulinews.com/liverpool-priced-out-battle-for-leverkusen-chief-kim-falkenberg",
+        "last_score": 58,
+        "last_reason": "Routine speculation about a club being priced out of hiring a director of football does not meet the high-importance threshold."
       }
     },
     "blacklist": {
