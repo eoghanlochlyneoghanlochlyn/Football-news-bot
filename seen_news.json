@@ -15437,18 +15437,32 @@
         "last_reason": "The item is a routine weekly football trivia quiz, which is excluded from publication."
       },
       "url:https://www.caughtoffside.com/2026/12/25/liverpool-could-revive-pursuit-of-70m-premier-league-star-after-failed-summer-move": {
-        "count": 1,
+        "count": 2,
         "title": "Liverpool could revive pursuit of £70m Premier League star after failed summer move",
         "link": "https://www.caughtoffside.com/2026/12/25/liverpool-could-revive-pursuit-of-70m-premier-league-star-after-failed-summer-move",
-        "last_score": 63,
-        "last_reason": "The report discusses routine transfer speculation and lingering interest ahead of a future window rather than a confirmed transfer or decisive negotiation."
+        "last_score": 58,
+        "last_reason": "Routine transfer speculation regarding continued interest and a potential future bid, lacking a confirmed deal or decisive negotiation."
       },
       "title:liverpool could revive pursuit of £70m premier league star after failed summer move": {
-        "count": 1,
+        "count": 2,
         "title": "Liverpool could revive pursuit of £70m Premier League star after failed summer move",
         "link": "https://www.caughtoffside.com/2026/12/25/liverpool-could-revive-pursuit-of-70m-premier-league-star-after-failed-summer-move",
-        "last_score": 63,
-        "last_reason": "The report discusses routine transfer speculation and lingering interest ahead of a future window rather than a confirmed transfer or decisive negotiation."
+        "last_score": 58,
+        "last_reason": "Routine transfer speculation regarding continued interest and a potential future bid, lacking a confirmed deal or decisive negotiation."
+      },
+      "url:https://www.fourfourtwo.com/person/player/ranked-the-100-best-players-in-the-world-2026": {
+        "count": 1,
+        "title": "Ranked! The 100 best players in the world, 2026",
+        "link": "https://www.fourfourtwo.com/person/player/ranked-the-100-best-players-in-the-world-2026",
+        "last_score": 35,
+        "last_reason": "Generic opinion ranking list without a meaningful news event."
+      },
+      "title:ranked the 100 best players in the world 2026": {
+        "count": 1,
+        "title": "Ranked! The 100 best players in the world, 2026",
+        "link": "https://www.fourfourtwo.com/person/player/ranked-the-100-best-players-in-the-world-2026",
+        "last_score": 35,
+        "last_reason": "Generic opinion ranking list without a meaningful news event."
       }
     },
     "blacklist": {
@@ -25291,6 +25305,18 @@
         "link": "https://www.fourfourtwo.com/quiz/friday-football-quiz-251226",
         "rejections": 2,
         "reason": "The item is a routine weekly football trivia quiz, which is excluded from publication."
+      },
+      "url:https://www.caughtoffside.com/2026/12/25/liverpool-could-revive-pursuit-of-70m-premier-league-star-after-failed-summer-move": {
+        "title": "Liverpool could revive pursuit of £70m Premier League star after failed summer move",
+        "link": "https://www.caughtoffside.com/2026/12/25/liverpool-could-revive-pursuit-of-70m-premier-league-star-after-failed-summer-move",
+        "rejections": 2,
+        "reason": "Routine transfer speculation regarding continued interest and a potential future bid, lacking a confirmed deal or decisive negotiation."
+      },
+      "title:liverpool could revive pursuit of £70m premier league star after failed summer move": {
+        "title": "Liverpool could revive pursuit of £70m Premier League star after failed summer move",
+        "link": "https://www.caughtoffside.com/2026/12/25/liverpool-could-revive-pursuit-of-70m-premier-league-star-after-failed-summer-move",
+        "rejections": 2,
+        "reason": "Routine transfer speculation regarding continued interest and a potential future bid, lacking a confirmed deal or decisive negotiation."
       }
     }
   },
