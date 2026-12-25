@@ -1,11 +1,4 @@
 {
-  "https://www.football365.com/news/arsenal-predicted-pass-january-transfers-kobel-tipped-dortmund": {
-    "title": "Arsenal predicted to pass on January transfers despite being tipped to sign Swiss star",
-    "normalized_title": "arsenal predicted to pass on january transfers despite being tipped to sign swiss star",
-    "source": "Football365",
-    "published": "2026-12-18T13:09:53+00:00",
-    "sent_at": "2026-12-18T13:16:08.334067+00:00"
-  },
   "https://bulinews.com/matthaus-advises-bayern-against-bringing-back-lewandowski-fill-for-kane": {
     "title": "Matthäus advises Bayern against bringing back Lewandowski to fill in for Kane",
     "normalized_title": "matthäus advises bayern against bringing back lewandowski to fill in for kane",
@@ -15472,32 +15465,32 @@
         "last_reason": "This is a retrospective player interview and historical reminiscing, not a current important news development."
       },
       "url:https://www.caughtoffside.com/2026/12/25/chelsea-consider-ambitious-move-for-23-year-old-bundesliga-ace-after-impressive-development": {
-        "count": 1,
+        "count": 2,
         "title": "Chelsea consider ambitious move for 23-year-old Bundesliga ace after impressive development",
         "link": "https://www.caughtoffside.com/2026/12/25/chelsea-consider-ambitious-move-for-23-year-old-bundesliga-ace-after-impressive-development",
         "last_score": 68,
-        "last_reason": "Routine transfer speculation and reported interest without a confirmed bid or agreement."
+        "last_reason": "This is routine transfer speculation regarding early interest and scouting ahead of the transfer window, falling below the strict publication threshold."
       },
       "title:chelsea consider ambitious move for 23-year-old bundesliga ace after impressive development": {
-        "count": 1,
+        "count": 2,
         "title": "Chelsea consider ambitious move for 23-year-old Bundesliga ace after impressive development",
         "link": "https://www.caughtoffside.com/2026/12/25/chelsea-consider-ambitious-move-for-23-year-old-bundesliga-ace-after-impressive-development",
         "last_score": 68,
-        "last_reason": "Routine transfer speculation and reported interest without a confirmed bid or agreement."
+        "last_reason": "This is routine transfer speculation regarding early interest and scouting ahead of the transfer window, falling below the strict publication threshold."
       },
       "url:https://as.com/futbol/primera/la-aficion-esta-con-mou-f202612-n": {
-        "count": 1,
+        "count": 2,
         "title": "La afición está con Mou",
         "link": "https://as.com/futbol/primera/la-aficion-esta-con-mou-f202612-n",
         "last_score": 40,
-        "last_reason": "The item is based on a fan opinion poll regarding refereeing complaints rather than substantive official club news or decisive governance developments."
+        "last_reason": "This item covers a generic online fan poll and opinions rather than concrete club decisions, official news, or disciplinary actions."
       },
       "title:la afición está con mou": {
-        "count": 1,
+        "count": 2,
         "title": "La afición está con Mou",
         "link": "https://as.com/futbol/primera/la-aficion-esta-con-mou-f202612-n",
         "last_score": 40,
-        "last_reason": "The item is based on a fan opinion poll regarding refereeing complaints rather than substantive official club news or decisive governance developments."
+        "last_reason": "This item covers a generic online fan poll and opinions rather than concrete club decisions, official news, or disciplinary actions."
       }
     },
     "blacklist": {
@@ -25496,6 +25489,30 @@
         "link": "https://football-italia.net/serie-a-top-goalscorers-of-2026-calendar-year",
         "rejections": 2,
         "reason": "The article provides a statistical roundup and calendar year goalscoring ranking rather than a distinct breaking news milestone or official club announcement."
+      },
+      "url:https://www.caughtoffside.com/2026/12/25/chelsea-consider-ambitious-move-for-23-year-old-bundesliga-ace-after-impressive-development": {
+        "title": "Chelsea consider ambitious move for 23-year-old Bundesliga ace after impressive development",
+        "link": "https://www.caughtoffside.com/2026/12/25/chelsea-consider-ambitious-move-for-23-year-old-bundesliga-ace-after-impressive-development",
+        "rejections": 2,
+        "reason": "This is routine transfer speculation regarding early interest and scouting ahead of the transfer window, falling below the strict publication threshold."
+      },
+      "title:chelsea consider ambitious move for 23-year-old bundesliga ace after impressive development": {
+        "title": "Chelsea consider ambitious move for 23-year-old Bundesliga ace after impressive development",
+        "link": "https://www.caughtoffside.com/2026/12/25/chelsea-consider-ambitious-move-for-23-year-old-bundesliga-ace-after-impressive-development",
+        "rejections": 2,
+        "reason": "This is routine transfer speculation regarding early interest and scouting ahead of the transfer window, falling below the strict publication threshold."
+      },
+      "url:https://as.com/futbol/primera/la-aficion-esta-con-mou-f202612-n": {
+        "title": "La afición está con Mou",
+        "link": "https://as.com/futbol/primera/la-aficion-esta-con-mou-f202612-n",
+        "rejections": 2,
+        "reason": "This item covers a generic online fan poll and opinions rather than concrete club decisions, official news, or disciplinary actions."
+      },
+      "title:la afición está con mou": {
+        "title": "La afición está con Mou",
+        "link": "https://as.com/futbol/primera/la-aficion-esta-con-mou-f202612-n",
+        "rejections": 2,
+        "reason": "This item covers a generic online fan poll and opinions rather than concrete club decisions, official news, or disciplinary actions."
       }
     }
   },
@@ -27094,5 +27111,12 @@
     "source": "CaughtOffside",
     "published": "2026-12-25T13:00:00+00:00",
     "sent_at": "2026-12-25T13:11:08.119339+00:00"
+  },
+  "https://frenchfootballweekly.com/2026/12/25/fc-barcelona-pau-cubarsi-broke-joan-garcias-nose": {
+    "title": "FC Barcelona: Pau Cubarsi broke Joan Garcia’s nose",
+    "normalized_title": "fc barcelona pau cubarsi broke joan garcias nose",
+    "source": "French Football Weekly",
+    "published": "2026-12-25T13:20:22+00:00",
+    "sent_at": "2026-12-25T13:21:04.888387+00:00"
   }
 }
