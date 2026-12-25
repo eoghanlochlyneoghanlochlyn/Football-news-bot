@@ -1,11 +1,4 @@
 {
-  "https://www.football365.com/news/man-utd-romano-reveals-final-answer-red-devils-signing-schlotterbeck-january": {
-    "title": "Man Utd: Fabrizio Romano reveals final answer on Red Devils signing Nico Schlotterbeck in January",
-    "normalized_title": "man utd fabrizio romano reveals final answer on red devils signing nico schlotterbeck in january",
-    "source": "Football365",
-    "published": "2026-12-18T10:59:19+00:00",
-    "sent_at": "2026-12-18T11:01:30.376901+00:00"
-  },
   "https://www.football365.com/news/man-utd-takeover-gary-neville-has-theory-glazers-selling-up": {
     "title": "Man Utd takeover: Gary Neville has theory on Glazers selling up – ‘Something’s going to have to happen’",
     "normalized_title": "man utd takeover gary neville has theory on glazers selling up – somethings going to have to happen",
@@ -15416,18 +15409,46 @@
         "last_reason": "Routine transfer speculation regarding exploratory contact and potential future interest without a confirmed bid or agreement."
       },
       "url:https://football-italia.net/top-of-serie-a-christmas-encouraging-for-lazio": {
-        "count": 1,
+        "count": 2,
         "title": "Top at Christmas: An encouraging sign for Lazio but not a guaranteed Scudetto",
         "link": "https://football-italia.net/top-of-serie-a-christmas-encouraging-for-lazio",
-        "last_score": 50,
-        "last_reason": "Generic editorial and historical analysis piece about teams being top at Christmas in Serie A, lacking significant breaking news."
+        "last_score": 45,
+        "last_reason": "This is a statistical retrospective and historical analysis piece about teams leading the Serie A table at Christmas over past seasons, rather than a hard news report."
       },
       "title:top at christmas an encouraging sign for lazio but not a guaranteed scudetto": {
-        "count": 1,
+        "count": 2,
         "title": "Top at Christmas: An encouraging sign for Lazio but not a guaranteed Scudetto",
         "link": "https://football-italia.net/top-of-serie-a-christmas-encouraging-for-lazio",
-        "last_score": 50,
-        "last_reason": "Generic editorial and historical analysis piece about teams being top at Christmas in Serie A, lacking significant breaking news."
+        "last_score": 45,
+        "last_reason": "This is a statistical retrospective and historical analysis piece about teams leading the Serie A table at Christmas over past seasons, rather than a hard news report."
+      },
+      "url:https://as.com/tikitakas/famosos/sheila-ebana-madre-de-lamine-yamal-y-el-pequeno-keyne-sorprenden-a-los-ninos-de-mataro-repartiendo-regalos-por-navidad-f202612-n": {
+        "count": 1,
+        "title": "Sheila Ebana, madre de Lamine Yamal, y el pequeño Keyne sorprenden a los niños de Mataró repartiendo regalos por Navidad",
+        "link": "https://as.com/tikitakas/famosos/sheila-ebana-madre-de-lamine-yamal-y-el-pequeno-keyne-sorprenden-a-los-ninos-de-mataro-repartiendo-regalos-por-navidad-f202612-n",
+        "last_score": 40,
+        "last_reason": "This is a human-interest story about a player's family doing charity work, which lacks significant sporting or news value for a football channel."
+      },
+      "title:sheila ebana madre de lamine yamal y el pequeño keyne sorprenden a los niños de mataró repartiendo regalos por navidad": {
+        "count": 1,
+        "title": "Sheila Ebana, madre de Lamine Yamal, y el pequeño Keyne sorprenden a los niños de Mataró repartiendo regalos por Navidad",
+        "link": "https://as.com/tikitakas/famosos/sheila-ebana-madre-de-lamine-yamal-y-el-pequeno-keyne-sorprenden-a-los-ninos-de-mataro-repartiendo-regalos-por-navidad-f202612-n",
+        "last_score": 40,
+        "last_reason": "This is a human-interest story about a player's family doing charity work, which lacks significant sporting or news value for a football channel."
+      },
+      "url:https://www.fourfourtwo.com/products-kit/templates-are-not-necessarily-a-bad-thing-for-the-football-kit-industry-christiania-home-shirt-2016-the-shirts-a-bit-special-1": {
+        "count": 1,
+        "title": "\"Templates are not necessarily a bad thing for the football kit industry\" The story behind Christiania Home 2016 and the Hummel template – The Shirt's A Bit Special #7",
+        "link": "https://www.fourfourtwo.com/products-kit/templates-are-not-necessarily-a-bad-thing-for-the-football-kit-industry-christiania-home-shirt-2016-the-shirts-a-bit-special-1",
+        "last_score": 20,
+        "last_reason": "This is an opinion-based editorial and historical feature about football shirt templates, not a news event."
+      },
+      "title:templates are not necessarily a bad thing for the football kit industry the story behind christiania home 2016 and the hummel template – the shirts a bit special #7": {
+        "count": 1,
+        "title": "\"Templates are not necessarily a bad thing for the football kit industry\" The story behind Christiania Home 2016 and the Hummel template – The Shirt's A Bit Special #7",
+        "link": "https://www.fourfourtwo.com/products-kit/templates-are-not-necessarily-a-bad-thing-for-the-football-kit-industry-christiania-home-shirt-2016-the-shirts-a-bit-special-1",
+        "last_score": 20,
+        "last_reason": "This is an opinion-based editorial and historical feature about football shirt templates, not a news event."
       }
     },
     "blacklist": {
@@ -25174,6 +25195,18 @@
         "link": "https://www.caughtoffside.com/2026/12/25/everton-lead-premier-league-race-for-e20m-rated-attacking-sensation",
         "rejections": 2,
         "reason": "Routine transfer speculation regarding reported interest and monitoring without any signed contract, official bid, or decisive negotiation."
+      },
+      "url:https://football-italia.net/top-of-serie-a-christmas-encouraging-for-lazio": {
+        "title": "Top at Christmas: An encouraging sign for Lazio but not a guaranteed Scudetto",
+        "link": "https://football-italia.net/top-of-serie-a-christmas-encouraging-for-lazio",
+        "rejections": 2,
+        "reason": "This is a statistical retrospective and historical analysis piece about teams leading the Serie A table at Christmas over past seasons, rather than a hard news report."
+      },
+      "title:top at christmas an encouraging sign for lazio but not a guaranteed scudetto": {
+        "title": "Top at Christmas: An encouraging sign for Lazio but not a guaranteed Scudetto",
+        "link": "https://football-italia.net/top-of-serie-a-christmas-encouraging-for-lazio",
+        "rejections": 2,
+        "reason": "This is a statistical retrospective and historical analysis piece about teams leading the Serie A table at Christmas over past seasons, rather than a hard news report."
       }
     }
   },
@@ -26751,5 +26784,12 @@
     "source": "Bulinews",
     "published": "2026-12-25T10:57:00+00:00",
     "sent_at": "2026-12-25T11:01:20.178662+00:00"
+  },
+  "https://www.caughtoffside.com/2026/12/25/liverpool-make-contact-over-cut-price-deal-for-27-year-old-premier-league-midfielder": {
+    "title": "Liverpool make contact over cut-price deal for 27-year-old Premier League midfielder",
+    "normalized_title": "liverpool make contact over cut-price deal for 27-year-old premier league midfielder",
+    "source": "CaughtOffside",
+    "published": "2026-12-25T11:00:00+00:00",
+    "sent_at": "2026-12-25T11:06:15.744487+00:00"
   }
 }
