@@ -15500,18 +15500,18 @@
         "last_reason": "Routine transfer speculation about potential interest without any firm bid or advanced negotiation."
       },
       "url:https://football-italia.net/serie-a-clean-sheets-who-leads-the-race": {
-        "count": 1,
+        "count": 2,
         "title": "Serie A clean sheets: Who leads the race at the Winter break?",
         "link": "https://football-italia.net/serie-a-clean-sheets-who-leads-the-race",
         "last_score": 35,
-        "last_reason": "Statistical ranking and analysis of clean sheets at the winter break, which falls under generic opinion or rankings without a major news event."
+        "last_reason": "This is a routine statistics and rankings roundup regarding clean sheets at the winter break, which falls under generic analysis and lists rather than a major distinct news event."
       },
       "title:serie a clean sheets who leads the race at the winter break": {
-        "count": 1,
+        "count": 2,
         "title": "Serie A clean sheets: Who leads the race at the Winter break?",
         "link": "https://football-italia.net/serie-a-clean-sheets-who-leads-the-race",
         "last_score": 35,
-        "last_reason": "Statistical ranking and analysis of clean sheets at the winter break, which falls under generic opinion or rankings without a major news event."
+        "last_reason": "This is a routine statistics and rankings roundup regarding clean sheets at the winter break, which falls under generic analysis and lists rather than a major distinct news event."
       }
     },
     "blacklist": {
@@ -25582,6 +25582,18 @@
         "link": "https://frenchfootballweekly.com/2026/12/25/fc-barcelona-pau-cubarsi-broke-joan-garcias-nose",
         "rejections": 2,
         "reason": "Routine match injury report lacking sufficient major significance to meet the publication threshold."
+      },
+      "url:https://football-italia.net/serie-a-clean-sheets-who-leads-the-race": {
+        "title": "Serie A clean sheets: Who leads the race at the Winter break?",
+        "link": "https://football-italia.net/serie-a-clean-sheets-who-leads-the-race",
+        "rejections": 2,
+        "reason": "This is a routine statistics and rankings roundup regarding clean sheets at the winter break, which falls under generic analysis and lists rather than a major distinct news event."
+      },
+      "title:serie a clean sheets who leads the race at the winter break": {
+        "title": "Serie A clean sheets: Who leads the race at the Winter break?",
+        "link": "https://football-italia.net/serie-a-clean-sheets-who-leads-the-race",
+        "rejections": 2,
+        "reason": "This is a routine statistics and rankings roundup regarding clean sheets at the winter break, which falls under generic analysis and lists rather than a major distinct news event."
       }
     }
   },
