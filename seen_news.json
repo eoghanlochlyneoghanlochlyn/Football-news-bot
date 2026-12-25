@@ -15423,18 +15423,32 @@
         "last_reason": "Vague transfer speculation regarding Arsenal's interest in Vinicius Junior without any official bid or advanced negotiations reported."
       },
       "url:https://www.fourfourtwo.com/quiz/friday-football-quiz-251226": {
-        "count": 1,
+        "count": 2,
         "title": "Friday Football Quiz, episode 147: Can you get 20 correct answers?",
         "link": "https://www.fourfourtwo.com/quiz/friday-football-quiz-251226",
-        "last_score": 0,
-        "last_reason": "This is a routine trivia quiz article, which falls under explicitly excluded content types."
+        "last_score": 10,
+        "last_reason": "The item is a routine weekly football trivia quiz, which is excluded from publication."
       },
       "title:friday football quiz episode 147 can you get 20 correct answers": {
-        "count": 1,
+        "count": 2,
         "title": "Friday Football Quiz, episode 147: Can you get 20 correct answers?",
         "link": "https://www.fourfourtwo.com/quiz/friday-football-quiz-251226",
-        "last_score": 0,
-        "last_reason": "This is a routine trivia quiz article, which falls under explicitly excluded content types."
+        "last_score": 10,
+        "last_reason": "The item is a routine weekly football trivia quiz, which is excluded from publication."
+      },
+      "url:https://www.caughtoffside.com/2026/12/25/liverpool-could-revive-pursuit-of-70m-premier-league-star-after-failed-summer-move": {
+        "count": 1,
+        "title": "Liverpool could revive pursuit of £70m Premier League star after failed summer move",
+        "link": "https://www.caughtoffside.com/2026/12/25/liverpool-could-revive-pursuit-of-70m-premier-league-star-after-failed-summer-move",
+        "last_score": 63,
+        "last_reason": "The report discusses routine transfer speculation and lingering interest ahead of a future window rather than a confirmed transfer or decisive negotiation."
+      },
+      "title:liverpool could revive pursuit of £70m premier league star after failed summer move": {
+        "count": 1,
+        "title": "Liverpool could revive pursuit of £70m Premier League star after failed summer move",
+        "link": "https://www.caughtoffside.com/2026/12/25/liverpool-could-revive-pursuit-of-70m-premier-league-star-after-failed-summer-move",
+        "last_score": 63,
+        "last_reason": "The report discusses routine transfer speculation and lingering interest ahead of a future window rather than a confirmed transfer or decisive negotiation."
       }
     },
     "blacklist": {
@@ -25265,6 +25279,18 @@
         "link": "https://www.caughtoffside.com/2026/12/25/arsenal-weigh-up-fresh-approach-for-26-year-old-champions-league-winning-attacker",
         "rejections": 2,
         "reason": "Vague transfer speculation regarding Arsenal's interest in Vinicius Junior without any official bid or advanced negotiations reported."
+      },
+      "url:https://www.fourfourtwo.com/quiz/friday-football-quiz-251226": {
+        "title": "Friday Football Quiz, episode 147: Can you get 20 correct answers?",
+        "link": "https://www.fourfourtwo.com/quiz/friday-football-quiz-251226",
+        "rejections": 2,
+        "reason": "The item is a routine weekly football trivia quiz, which is excluded from publication."
+      },
+      "title:friday football quiz episode 147 can you get 20 correct answers": {
+        "title": "Friday Football Quiz, episode 147: Can you get 20 correct answers?",
+        "link": "https://www.fourfourtwo.com/quiz/friday-football-quiz-251226",
+        "rejections": 2,
+        "reason": "The item is a routine weekly football trivia quiz, which is excluded from publication."
       }
     }
   },
