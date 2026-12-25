@@ -1,32 +1,4 @@
 {
-  "https://www.cbssports.com/soccer/news/uwcl-knockout-draw-arsenal-face-psg-man-city-take-on-benfica-before-potential-barcelona-clash": {
-    "title": "UWCL knockout draw: Arsenal face PSG, Man City take on Benfica before potential Barcelona clash",
-    "normalized_title": "uwcl knockout draw arsenal face psg man city take on benfica before potential barcelona clash",
-    "source": "CBS Sports",
-    "published": "2026-12-18T13:03:03+00:00",
-    "sent_at": "2026-12-18T13:26:06.867448+00:00"
-  },
-  "https://www.football365.com/news/man-city-fpp-city-backed-awarded-points-appeal-verdict-damning-impact-pl": {
-    "title": "Man City FPP: City backed to be awarded points after appeal verdict amid ‘damning’ impact from PL",
-    "normalized_title": "man city fpp city backed to be awarded points after appeal verdict amid damning impact from pl",
-    "source": "Football365",
-    "published": "2026-12-18T13:21:26+00:00",
-    "sent_at": "2026-12-18T13:26:15.959656+00:00"
-  },
-  "https://bulinews.com/bayern-dealt-shock-injury-blow-ahead-werder-clash": {
-    "title": "Bayern dealt shock injury blow ahead of Werder clash",
-    "normalized_title": "bayern dealt shock injury blow ahead of werder clash",
-    "source": "Bulinews",
-    "published": "2026-12-18T13:24:00+00:00",
-    "sent_at": "2026-12-18T13:26:36.110637+00:00"
-  },
-  "https://as.com/futbol/copa_del_rey/europa-una-vila-matagigantes-f202612-n": {
-    "title": "Europa: una Vila ‘matagigantes’",
-    "normalized_title": "europa una vila matagigantes",
-    "source": "AS - Real Madrid",
-    "published": "2026-12-18T13:26:31+00:00",
-    "sent_at": "2026-12-18T13:31:15.497912+00:00"
-  },
   "https://as.com/futbol/copa_del_rey/mourinho-fue-socio-del-europa-f202612-n": {
     "title": "Mourinho fue socio del Europa",
     "normalized_title": "mourinho fue socio del europa",
@@ -15498,6 +15470,20 @@
         "link": "https://frenchfootballweekly.com/2026/12/25/fc-barcelona-pau-cubarsi-broke-joan-garcias-nose",
         "last_score": 63,
         "last_reason": "The summary lacks sufficient detail regarding the severity of the injury and the player's expected absence duration to meet the significance threshold."
+      },
+      "url:https://www.caughtoffside.com/2026/12/25/liverpool-and-manchester-united-eye-surprise-move-for-50m-arsenal-utility-man": {
+        "count": 1,
+        "title": "Liverpool and Manchester United eye surprise move for £50m Arsenal utility man",
+        "link": "https://www.caughtoffside.com/2026/12/25/liverpool-and-manchester-united-eye-surprise-move-for-50m-arsenal-utility-man",
+        "last_score": 53,
+        "last_reason": "Routine transfer speculation and monitoring interest regarding Ben White without any confirmed bids or decisive negotiations."
+      },
+      "title:liverpool and manchester united eye surprise move for £50m arsenal utility man": {
+        "count": 1,
+        "title": "Liverpool and Manchester United eye surprise move for £50m Arsenal utility man",
+        "link": "https://www.caughtoffside.com/2026/12/25/liverpool-and-manchester-united-eye-surprise-move-for-50m-arsenal-utility-man",
+        "last_score": 53,
+        "last_reason": "Routine transfer speculation and monitoring interest regarding Ben White without any confirmed bids or decisive negotiations."
       }
     },
     "blacklist": {
