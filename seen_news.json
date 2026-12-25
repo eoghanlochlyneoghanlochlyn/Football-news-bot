@@ -15507,18 +15507,18 @@
         "last_reason": "Generic opinion and commentary piece regarding Napoli's president without major structural club decisions."
       },
       "url:https://www.caughtoffside.com/2026/12/25/manchester-united-determined-to-sign-19-goal-serie-a-sensation-ahead-of-january-window": {
-        "count": 1,
+        "count": 2,
         "title": "Manchester United determined to sign 19-goal Serie A sensation ahead of January window",
         "link": "https://www.caughtoffside.com/2026/12/25/manchester-united-determined-to-sign-19-goal-serie-a-sensation-ahead-of-january-window",
         "last_score": 63,
-        "last_reason": "Routine transfer speculation and interest ahead of the January window without a confirmed bid, agreement, or completed transfer."
+        "last_reason": "Routine transfer speculation and interest regarding a January window move without a confirmed bid or agreement."
       },
       "title:manchester united determined to sign 19-goal serie a sensation ahead of january window": {
-        "count": 1,
+        "count": 2,
         "title": "Manchester United determined to sign 19-goal Serie A sensation ahead of January window",
         "link": "https://www.caughtoffside.com/2026/12/25/manchester-united-determined-to-sign-19-goal-serie-a-sensation-ahead-of-january-window",
         "last_score": 63,
-        "last_reason": "Routine transfer speculation and interest ahead of the January window without a confirmed bid, agreement, or completed transfer."
+        "last_reason": "Routine transfer speculation and interest regarding a January window move without a confirmed bid or agreement."
       }
     },
     "blacklist": {
@@ -25469,6 +25469,18 @@
         "link": "https://frenchfootballweekly.com/2026/12/25/call-on-tv-in-mid-flight-players-destroyed-on-x-de-laurentiis-new-slip-up-in-naples",
         "rejections": 2,
         "reason": "Generic opinion and commentary piece regarding Napoli's president without major structural club decisions."
+      },
+      "url:https://www.caughtoffside.com/2026/12/25/manchester-united-determined-to-sign-19-goal-serie-a-sensation-ahead-of-january-window": {
+        "title": "Manchester United determined to sign 19-goal Serie A sensation ahead of January window",
+        "link": "https://www.caughtoffside.com/2026/12/25/manchester-united-determined-to-sign-19-goal-serie-a-sensation-ahead-of-january-window",
+        "rejections": 2,
+        "reason": "Routine transfer speculation and interest regarding a January window move without a confirmed bid or agreement."
+      },
+      "title:manchester united determined to sign 19-goal serie a sensation ahead of january window": {
+        "title": "Manchester United determined to sign 19-goal Serie A sensation ahead of January window",
+        "link": "https://www.caughtoffside.com/2026/12/25/manchester-united-determined-to-sign-19-goal-serie-a-sensation-ahead-of-january-window",
+        "rejections": 2,
+        "reason": "Routine transfer speculation and interest regarding a January window move without a confirmed bid or agreement."
       }
     }
   },
