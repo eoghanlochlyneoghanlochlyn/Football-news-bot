@@ -15500,18 +15500,18 @@
         "last_reason": "Opinion piece and sensationalist comment from a former player rather than a significant club decision or news event."
       },
       "url:https://frenchfootballweekly.com/2026/12/24/psg-is-preparing-a-huge-christmas-present-with-the-extensions-of-dembele-and-kvaratskhelia": {
-        "count": 1,
+        "count": 2,
         "title": "PSG is preparing a huge Christmas present with the extensions of Dembélé and Kvaratskhelia!",
         "link": "https://frenchfootballweekly.com/2026/12/24/psg-is-preparing-a-huge-christmas-present-with-the-extensions-of-dembele-and-kvaratskhelia",
-        "last_score": 58,
-        "last_reason": "The report discusses expected future contract extensions without a confirmed official signing or finalized agreement."
+        "last_score": 63,
+        "last_reason": "The report discusses prospective future contract extensions rather than a finalized official signing or completed negotiation."
       },
       "title:psg is preparing a huge christmas present with the extensions of dembélé and kvaratskhelia": {
-        "count": 1,
+        "count": 2,
         "title": "PSG is preparing a huge Christmas present with the extensions of Dembélé and Kvaratskhelia!",
         "link": "https://frenchfootballweekly.com/2026/12/24/psg-is-preparing-a-huge-christmas-present-with-the-extensions-of-dembele-and-kvaratskhelia",
-        "last_score": 58,
-        "last_reason": "The report discusses expected future contract extensions without a confirmed official signing or finalized agreement."
+        "last_score": 63,
+        "last_reason": "The report discusses prospective future contract extensions rather than a finalized official signing or completed negotiation."
       }
     },
     "blacklist": {
@@ -24766,6 +24766,18 @@
         "link": "https://frenchfootballweekly.com/2026/12/24/patrice-evra-wants-manchester-united-relegated",
         "rejections": 2,
         "reason": "Opinion piece and sensationalist comment from a former player rather than a significant club decision or news event."
+      },
+      "url:https://frenchfootballweekly.com/2026/12/24/psg-is-preparing-a-huge-christmas-present-with-the-extensions-of-dembele-and-kvaratskhelia": {
+        "title": "PSG is preparing a huge Christmas present with the extensions of Dembélé and Kvaratskhelia!",
+        "link": "https://frenchfootballweekly.com/2026/12/24/psg-is-preparing-a-huge-christmas-present-with-the-extensions-of-dembele-and-kvaratskhelia",
+        "rejections": 2,
+        "reason": "The report discusses prospective future contract extensions rather than a finalized official signing or completed negotiation."
+      },
+      "title:psg is preparing a huge christmas present with the extensions of dembélé and kvaratskhelia": {
+        "title": "PSG is preparing a huge Christmas present with the extensions of Dembélé and Kvaratskhelia!",
+        "link": "https://frenchfootballweekly.com/2026/12/24/psg-is-preparing-a-huge-christmas-present-with-the-extensions-of-dembele-and-kvaratskhelia",
+        "rejections": 2,
+        "reason": "The report discusses prospective future contract extensions rather than a finalized official signing or completed negotiation."
       }
     }
   },
