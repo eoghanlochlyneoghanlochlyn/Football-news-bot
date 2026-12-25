@@ -15780,46 +15780,46 @@
         "last_reason": "This is generic opinion and advice from a former player, which does not meet the threshold for important news."
       },
       "url:https://bulinews.com/dortmund-and-newcastle-united-keen-lazio-midfielder-belahyane": {
-        "count": 1,
+        "count": 2,
         "title": "Dortmund and Newcastle United keen on Lazio midfielder Belahyane",
         "link": "https://bulinews.com/dortmund-and-newcastle-united-keen-lazio-midfielder-belahyane",
         "last_score": 53,
-        "last_reason": "Routine transfer speculation and vague interest without a confirmed bid or decisive negotiation."
+        "last_reason": "Routine transfer speculation and vague interest without any confirmed bid or negotiation."
       },
       "title:dortmund and newcastle united keen on lazio midfielder belahyane": {
-        "count": 1,
+        "count": 2,
         "title": "Dortmund and Newcastle United keen on Lazio midfielder Belahyane",
         "link": "https://bulinews.com/dortmund-and-newcastle-united-keen-lazio-midfielder-belahyane",
         "last_score": 53,
-        "last_reason": "Routine transfer speculation and vague interest without a confirmed bid or decisive negotiation."
+        "last_reason": "Routine transfer speculation and vague interest without any confirmed bid or negotiation."
       },
       "url:https://thehardtackle.com/round-up/2026/12/26/ipswich-town-vs-brentford-preview-prediction-probable-lineups-tactics-team-news-key-stats": {
-        "count": 1,
+        "count": 2,
         "title": "Ipswich Town vs Brentford Preview: Prediction, Probable Lineups, Tactics, Team News & Key Stats",
         "link": "https://thehardtackle.com/round-up/2026/12/26/ipswich-town-vs-brentford-preview-prediction-probable-lineups-tactics-team-news-key-stats",
-        "last_score": 15,
-        "last_reason": "Match preview containing predictions, probable lineups, and routine tactical analysis, which is excluded from publication."
+        "last_score": 20,
+        "last_reason": "Match preview, prediction, probable lineups and tactics which are explicitly excluded from publication."
       },
       "title:ipswich town vs brentford preview prediction probable lineups tactics team news & key stats": {
-        "count": 1,
+        "count": 2,
         "title": "Ipswich Town vs Brentford Preview: Prediction, Probable Lineups, Tactics, Team News & Key Stats",
         "link": "https://thehardtackle.com/round-up/2026/12/26/ipswich-town-vs-brentford-preview-prediction-probable-lineups-tactics-team-news-key-stats",
-        "last_score": 15,
-        "last_reason": "Match preview containing predictions, probable lineups, and routine tactical analysis, which is excluded from publication."
+        "last_score": 20,
+        "last_reason": "Match preview, prediction, probable lineups and tactics which are explicitly excluded from publication."
       },
       "url:https://thehardtackle.com/round-up/2026/12/26/newcastle-united-vs-manchester-city-preview-prediction-probable-lineups-tactics-team-news-key-stats": {
-        "count": 1,
+        "count": 2,
         "title": "Newcastle United vs Manchester City Preview: Prediction, Probable Lineups, Tactics, Team News & Key Stats",
         "link": "https://thehardtackle.com/round-up/2026/12/26/newcastle-united-vs-manchester-city-preview-prediction-probable-lineups-tactics-team-news-key-stats",
-        "last_score": 23,
-        "last_reason": "Match preview containing predictions, probable lineups, and routine team news, which is excluded from publication."
+        "last_score": 28,
+        "last_reason": "Match preview, prediction, probable lineups and tactics which are explicitly excluded from publication."
       },
       "title:newcastle united vs manchester city preview prediction probable lineups tactics team news & key stats": {
-        "count": 1,
+        "count": 2,
         "title": "Newcastle United vs Manchester City Preview: Prediction, Probable Lineups, Tactics, Team News & Key Stats",
         "link": "https://thehardtackle.com/round-up/2026/12/26/newcastle-united-vs-manchester-city-preview-prediction-probable-lineups-tactics-team-news-key-stats",
-        "last_score": 23,
-        "last_reason": "Match preview containing predictions, probable lineups, and routine team news, which is excluded from publication."
+        "last_score": 28,
+        "last_reason": "Match preview, prediction, probable lineups and tactics which are explicitly excluded from publication."
       }
     },
     "blacklist": {
@@ -26166,6 +26166,42 @@
         "link": "https://frenchfootballweekly.com/2026/12/25/trezeguet-advises-olise-to-stay-at-bayern",
         "rejections": 2,
         "reason": "This is generic opinion and advice from a former player, which does not meet the threshold for important news."
+      },
+      "url:https://bulinews.com/dortmund-and-newcastle-united-keen-lazio-midfielder-belahyane": {
+        "title": "Dortmund and Newcastle United keen on Lazio midfielder Belahyane",
+        "link": "https://bulinews.com/dortmund-and-newcastle-united-keen-lazio-midfielder-belahyane",
+        "rejections": 2,
+        "reason": "Routine transfer speculation and vague interest without any confirmed bid or negotiation."
+      },
+      "title:dortmund and newcastle united keen on lazio midfielder belahyane": {
+        "title": "Dortmund and Newcastle United keen on Lazio midfielder Belahyane",
+        "link": "https://bulinews.com/dortmund-and-newcastle-united-keen-lazio-midfielder-belahyane",
+        "rejections": 2,
+        "reason": "Routine transfer speculation and vague interest without any confirmed bid or negotiation."
+      },
+      "url:https://thehardtackle.com/round-up/2026/12/26/ipswich-town-vs-brentford-preview-prediction-probable-lineups-tactics-team-news-key-stats": {
+        "title": "Ipswich Town vs Brentford Preview: Prediction, Probable Lineups, Tactics, Team News & Key Stats",
+        "link": "https://thehardtackle.com/round-up/2026/12/26/ipswich-town-vs-brentford-preview-prediction-probable-lineups-tactics-team-news-key-stats",
+        "rejections": 2,
+        "reason": "Match preview, prediction, probable lineups and tactics which are explicitly excluded from publication."
+      },
+      "title:ipswich town vs brentford preview prediction probable lineups tactics team news & key stats": {
+        "title": "Ipswich Town vs Brentford Preview: Prediction, Probable Lineups, Tactics, Team News & Key Stats",
+        "link": "https://thehardtackle.com/round-up/2026/12/26/ipswich-town-vs-brentford-preview-prediction-probable-lineups-tactics-team-news-key-stats",
+        "rejections": 2,
+        "reason": "Match preview, prediction, probable lineups and tactics which are explicitly excluded from publication."
+      },
+      "url:https://thehardtackle.com/round-up/2026/12/26/newcastle-united-vs-manchester-city-preview-prediction-probable-lineups-tactics-team-news-key-stats": {
+        "title": "Newcastle United vs Manchester City Preview: Prediction, Probable Lineups, Tactics, Team News & Key Stats",
+        "link": "https://thehardtackle.com/round-up/2026/12/26/newcastle-united-vs-manchester-city-preview-prediction-probable-lineups-tactics-team-news-key-stats",
+        "rejections": 2,
+        "reason": "Match preview, prediction, probable lineups and tactics which are explicitly excluded from publication."
+      },
+      "title:newcastle united vs manchester city preview prediction probable lineups tactics team news & key stats": {
+        "title": "Newcastle United vs Manchester City Preview: Prediction, Probable Lineups, Tactics, Team News & Key Stats",
+        "link": "https://thehardtackle.com/round-up/2026/12/26/newcastle-united-vs-manchester-city-preview-prediction-probable-lineups-tactics-team-news-key-stats",
+        "rejections": 2,
+        "reason": "Match preview, prediction, probable lineups and tactics which are explicitly excluded from publication."
       }
     }
   },
