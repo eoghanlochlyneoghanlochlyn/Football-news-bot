@@ -15444,18 +15444,18 @@
         "last_reason": "This item covers a generic online fan poll and opinions rather than concrete club decisions, official news, or disciplinary actions."
       },
       "url:https://frenchfootballweekly.com/2026/12/25/fc-barcelona-pau-cubarsi-broke-joan-garcias-nose": {
-        "count": 1,
+        "count": 2,
         "title": "FC Barcelona: Pau Cubarsi broke Joan Garcia’s nose",
         "link": "https://frenchfootballweekly.com/2026/12/25/fc-barcelona-pau-cubarsi-broke-joan-garcias-nose",
-        "last_score": 63,
-        "last_reason": "The summary lacks sufficient detail regarding the severity of the injury and the player's expected absence duration to meet the significance threshold."
+        "last_score": 53,
+        "last_reason": "Routine match injury report lacking sufficient major significance to meet the publication threshold."
       },
       "title:fc barcelona pau cubarsi broke joan garcias nose": {
-        "count": 1,
+        "count": 2,
         "title": "FC Barcelona: Pau Cubarsi broke Joan Garcia’s nose",
         "link": "https://frenchfootballweekly.com/2026/12/25/fc-barcelona-pau-cubarsi-broke-joan-garcias-nose",
-        "last_score": 63,
-        "last_reason": "The summary lacks sufficient detail regarding the severity of the injury and the player's expected absence duration to meet the significance threshold."
+        "last_score": 53,
+        "last_reason": "Routine match injury report lacking sufficient major significance to meet the publication threshold."
       },
       "url:https://www.caughtoffside.com/2026/12/25/liverpool-and-manchester-united-eye-surprise-move-for-50m-arsenal-utility-man": {
         "count": 2,
@@ -15498,6 +15498,20 @@
         "link": "https://bulinews.com/juranovic-leave-union-berlin-january-serie-clubs-and-sheffield-united-showing-interest",
         "last_score": 45,
         "last_reason": "Routine transfer speculation about potential interest without any firm bid or advanced negotiation."
+      },
+      "url:https://football-italia.net/serie-a-clean-sheets-who-leads-the-race": {
+        "count": 1,
+        "title": "Serie A clean sheets: Who leads the race at the Winter break?",
+        "link": "https://football-italia.net/serie-a-clean-sheets-who-leads-the-race",
+        "last_score": 35,
+        "last_reason": "Statistical ranking and analysis of clean sheets at the winter break, which falls under generic opinion or rankings without a major news event."
+      },
+      "title:serie a clean sheets who leads the race at the winter break": {
+        "count": 1,
+        "title": "Serie A clean sheets: Who leads the race at the Winter break?",
+        "link": "https://football-italia.net/serie-a-clean-sheets-who-leads-the-race",
+        "last_score": 35,
+        "last_reason": "Statistical ranking and analysis of clean sheets at the winter break, which falls under generic opinion or rankings without a major news event."
       }
     },
     "blacklist": {
@@ -25556,6 +25570,18 @@
         "link": "https://bulinews.com/juranovic-leave-union-berlin-january-serie-clubs-and-sheffield-united-showing-interest",
         "rejections": 2,
         "reason": "Routine transfer speculation about potential interest without any firm bid or advanced negotiation."
+      },
+      "url:https://frenchfootballweekly.com/2026/12/25/fc-barcelona-pau-cubarsi-broke-joan-garcias-nose": {
+        "title": "FC Barcelona: Pau Cubarsi broke Joan Garcia’s nose",
+        "link": "https://frenchfootballweekly.com/2026/12/25/fc-barcelona-pau-cubarsi-broke-joan-garcias-nose",
+        "rejections": 2,
+        "reason": "Routine match injury report lacking sufficient major significance to meet the publication threshold."
+      },
+      "title:fc barcelona pau cubarsi broke joan garcias nose": {
+        "title": "FC Barcelona: Pau Cubarsi broke Joan Garcia’s nose",
+        "link": "https://frenchfootballweekly.com/2026/12/25/fc-barcelona-pau-cubarsi-broke-joan-garcias-nose",
+        "rejections": 2,
+        "reason": "Routine match injury report lacking sufficient major significance to meet the publication threshold."
       }
     }
   },
