@@ -15486,18 +15486,18 @@
         "last_reason": "Routine transfer speculation regarding a potential future purchase option, with no official bid or completed agreement reported."
       },
       "url:https://frenchfootballweekly.com/2026/12/24/patrice-evra-wants-manchester-united-relegated": {
-        "count": 1,
+        "count": 2,
         "title": "Patrice Evra wants Manchester United relegated",
         "link": "https://frenchfootballweekly.com/2026/12/24/patrice-evra-wants-manchester-united-relegated",
         "last_score": 28,
-        "last_reason": "Opinion-based comment from a former player rather than a major club decision, official transfer, or significant news event."
+        "last_reason": "Opinion piece and sensationalist comment from a former player rather than a significant club decision or news event."
       },
       "title:patrice evra wants manchester united relegated": {
-        "count": 1,
+        "count": 2,
         "title": "Patrice Evra wants Manchester United relegated",
         "link": "https://frenchfootballweekly.com/2026/12/24/patrice-evra-wants-manchester-united-relegated",
         "last_score": 28,
-        "last_reason": "Opinion-based comment from a former player rather than a major club decision, official transfer, or significant news event."
+        "last_reason": "Opinion piece and sensationalist comment from a former player rather than a significant club decision or news event."
       }
     },
     "blacklist": {
@@ -24740,6 +24740,18 @@
         "link": "https://frenchfootballweekly.com/2026/12/24/monaco-german-clubs-are-looking-at-mika-biereth",
         "rejections": 2,
         "reason": "Vague transfer interest and speculation without confirmed bids, negotiations, or a completed agreement."
+      },
+      "url:https://frenchfootballweekly.com/2026/12/24/patrice-evra-wants-manchester-united-relegated": {
+        "title": "Patrice Evra wants Manchester United relegated",
+        "link": "https://frenchfootballweekly.com/2026/12/24/patrice-evra-wants-manchester-united-relegated",
+        "rejections": 2,
+        "reason": "Opinion piece and sensationalist comment from a former player rather than a significant club decision or news event."
+      },
+      "title:patrice evra wants manchester united relegated": {
+        "title": "Patrice Evra wants Manchester United relegated",
+        "link": "https://frenchfootballweekly.com/2026/12/24/patrice-evra-wants-manchester-united-relegated",
+        "rejections": 2,
+        "reason": "Opinion piece and sensationalist comment from a former player rather than a significant club decision or news event."
       }
     }
   },
