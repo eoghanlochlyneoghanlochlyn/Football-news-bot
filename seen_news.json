@@ -15514,18 +15514,18 @@
         "last_reason": "The report discusses prospective future contract extensions rather than a finalized official signing or completed negotiation."
       },
       "url:https://frenchfootballweekly.com/2026/12/24/bayern-munich-push-hard-to-recruit-rio-ngumoha": {
-        "count": 1,
+        "count": 2,
         "title": "Bayern Munich push hard to recruit Rio Ngumoha",
         "link": "https://frenchfootballweekly.com/2026/12/24/bayern-munich-push-hard-to-recruit-rio-ngumoha",
         "last_score": 53,
-        "last_reason": "The text describes speculative transfer interest rather than a confirmed major transfer, signed contract, or decisive negotiation."
+        "last_reason": "The text describes speculative transfer interest rather than an official transfer, confirmed bid, or decisive negotiation meeting the editorial threshold."
       },
       "title:bayern munich push hard to recruit rio ngumoha": {
-        "count": 1,
+        "count": 2,
         "title": "Bayern Munich push hard to recruit Rio Ngumoha",
         "link": "https://frenchfootballweekly.com/2026/12/24/bayern-munich-push-hard-to-recruit-rio-ngumoha",
         "last_score": 53,
-        "last_reason": "The text describes speculative transfer interest rather than a confirmed major transfer, signed contract, or decisive negotiation."
+        "last_reason": "The text describes speculative transfer interest rather than an official transfer, confirmed bid, or decisive negotiation meeting the editorial threshold."
       }
     },
     "blacklist": {
@@ -24792,6 +24792,18 @@
         "link": "https://frenchfootballweekly.com/2026/12/24/psg-is-preparing-a-huge-christmas-present-with-the-extensions-of-dembele-and-kvaratskhelia",
         "rejections": 2,
         "reason": "The report discusses prospective future contract extensions rather than a finalized official signing or completed negotiation."
+      },
+      "url:https://frenchfootballweekly.com/2026/12/24/bayern-munich-push-hard-to-recruit-rio-ngumoha": {
+        "title": "Bayern Munich push hard to recruit Rio Ngumoha",
+        "link": "https://frenchfootballweekly.com/2026/12/24/bayern-munich-push-hard-to-recruit-rio-ngumoha",
+        "rejections": 2,
+        "reason": "The text describes speculative transfer interest rather than an official transfer, confirmed bid, or decisive negotiation meeting the editorial threshold."
+      },
+      "title:bayern munich push hard to recruit rio ngumoha": {
+        "title": "Bayern Munich push hard to recruit Rio Ngumoha",
+        "link": "https://frenchfootballweekly.com/2026/12/24/bayern-munich-push-hard-to-recruit-rio-ngumoha",
+        "rejections": 2,
+        "reason": "The text describes speculative transfer interest rather than an official transfer, confirmed bid, or decisive negotiation meeting the editorial threshold."
       }
     }
   },
