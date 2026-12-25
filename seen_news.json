@@ -15458,18 +15458,18 @@
         "last_reason": "Statistical summary and rankings of goalscorers without a specific major news event or milestone breaking today."
       },
       "url:https://www.fourfourtwo.com/person/coaches-managers/i-got-off-the-coach-and-was-told-i-couldnt-play-i-went-to-my-hotel-room-and-rang-my-agent-i-was-absolutely-stunned-rob-holding-lifts-the-lid-on-the-day-he-learned-arsenal-wanted-to-sign-him": {
-        "count": 1,
+        "count": 2,
         "title": "“I got off the coach and was told I couldn't play. I went to my hotel room and rang my agent. I was absolutely stunned” Rob Holding lifts the lid on the day he learned Arsenal wanted to sign him",
         "link": "https://www.fourfourtwo.com/person/coaches-managers/i-got-off-the-coach-and-was-told-i-couldnt-play-i-went-to-my-hotel-room-and-rang-my-agent-i-was-absolutely-stunned-rob-holding-lifts-the-lid-on-the-day-he-learned-arsenal-wanted-to-sign-him",
-        "last_score": 43,
-        "last_reason": "Retrospective player interview discussing a past transfer from years ago, lacking current news value."
+        "last_score": 48,
+        "last_reason": "This is a retrospective player interview and historical reminiscing, not a current important news development."
       },
       "title:i got off the coach and was told i couldnt play i went to my hotel room and rang my agent i was absolutely stunned rob holding lifts the lid on the day he learned arsenal wanted to sign him": {
-        "count": 1,
+        "count": 2,
         "title": "“I got off the coach and was told I couldn't play. I went to my hotel room and rang my agent. I was absolutely stunned” Rob Holding lifts the lid on the day he learned Arsenal wanted to sign him",
         "link": "https://www.fourfourtwo.com/person/coaches-managers/i-got-off-the-coach-and-was-told-i-couldnt-play-i-went-to-my-hotel-room-and-rang-my-agent-i-was-absolutely-stunned-rob-holding-lifts-the-lid-on-the-day-he-learned-arsenal-wanted-to-sign-him",
-        "last_score": 43,
-        "last_reason": "Retrospective player interview discussing a past transfer from years ago, lacking current news value."
+        "last_score": 48,
+        "last_reason": "This is a retrospective player interview and historical reminiscing, not a current important news development."
       },
       "url:https://www.caughtoffside.com/2026/12/25/chelsea-consider-ambitious-move-for-23-year-old-bundesliga-ace-after-impressive-development": {
         "count": 1,
@@ -25458,6 +25458,18 @@
         "link": "https://bulinews.com/the-squad-get-little-smaller-leverkusen-boss-rolfes-hints-more-winter-sales",
         "rejections": 2,
         "reason": "Vague hint about potential winter sales without concrete bids or completed transfers."
+      },
+      "url:https://www.fourfourtwo.com/person/coaches-managers/i-got-off-the-coach-and-was-told-i-couldnt-play-i-went-to-my-hotel-room-and-rang-my-agent-i-was-absolutely-stunned-rob-holding-lifts-the-lid-on-the-day-he-learned-arsenal-wanted-to-sign-him": {
+        "title": "“I got off the coach and was told I couldn't play. I went to my hotel room and rang my agent. I was absolutely stunned” Rob Holding lifts the lid on the day he learned Arsenal wanted to sign him",
+        "link": "https://www.fourfourtwo.com/person/coaches-managers/i-got-off-the-coach-and-was-told-i-couldnt-play-i-went-to-my-hotel-room-and-rang-my-agent-i-was-absolutely-stunned-rob-holding-lifts-the-lid-on-the-day-he-learned-arsenal-wanted-to-sign-him",
+        "rejections": 2,
+        "reason": "This is a retrospective player interview and historical reminiscing, not a current important news development."
+      },
+      "title:i got off the coach and was told i couldnt play i went to my hotel room and rang my agent i was absolutely stunned rob holding lifts the lid on the day he learned arsenal wanted to sign him": {
+        "title": "“I got off the coach and was told I couldn't play. I went to my hotel room and rang my agent. I was absolutely stunned” Rob Holding lifts the lid on the day he learned Arsenal wanted to sign him",
+        "link": "https://www.fourfourtwo.com/person/coaches-managers/i-got-off-the-coach-and-was-told-i-couldnt-play-i-went-to-my-hotel-room-and-rang-my-agent-i-was-absolutely-stunned-rob-holding-lifts-the-lid-on-the-day-he-learned-arsenal-wanted-to-sign-him",
+        "rejections": 2,
+        "reason": "This is a retrospective player interview and historical reminiscing, not a current important news development."
       }
     }
   },
@@ -27049,5 +27061,12 @@
     "source": "Football Italia",
     "published": "2026-12-25T13:00:00+00:00",
     "sent_at": "2026-12-25T13:06:22.448825+00:00"
+  },
+  "https://www.caughtoffside.com/2026/12/25/chelsea-consider-ambitious-move-for-23-year-old-bundesliga-ace-after-impressive-development": {
+    "title": "Chelsea consider ambitious move for 23-year-old Bundesliga ace after impressive development",
+    "normalized_title": "chelsea consider ambitious move for 23-year-old bundesliga ace after impressive development",
+    "source": "CaughtOffside",
+    "published": "2026-12-25T13:00:00+00:00",
+    "sent_at": "2026-12-25T13:11:08.119339+00:00"
   }
 }
