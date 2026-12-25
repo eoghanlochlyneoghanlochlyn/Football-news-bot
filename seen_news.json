@@ -15598,18 +15598,18 @@
         "last_reason": "Routine transfer speculation regarding a January move without a confirmed bid or advanced negotiation."
       },
       "url:https://thehardtackle.com/reactions/michael-owen-urges-rio-ngumoha-to-snub-bayern-munich-and-focus-on-liverpool-career": {
-        "count": 1,
+        "count": 2,
         "title": "Michael Owen urges Rio Ngumoha to snub Bayern Munich and focus on Liverpool career",
         "link": "https://thehardtackle.com/reactions/michael-owen-urges-rio-ngumoha-to-snub-bayern-munich-and-focus-on-liverpool-career",
-        "last_score": 48,
-        "last_reason": "Routine opinion and advice from a former player regarding transfer interest, not a confirmed transfer or decisive negotiation."
+        "last_score": 43,
+        "last_reason": "The article is based on routine pundit opinion and speculation regarding player interest, which does not meet the publication threshold."
       },
       "title:michael owen urges rio ngumoha to snub bayern munich and focus on liverpool career": {
-        "count": 1,
+        "count": 2,
         "title": "Michael Owen urges Rio Ngumoha to snub Bayern Munich and focus on Liverpool career",
         "link": "https://thehardtackle.com/reactions/michael-owen-urges-rio-ngumoha-to-snub-bayern-munich-and-focus-on-liverpool-career",
-        "last_score": 48,
-        "last_reason": "Routine opinion and advice from a former player regarding transfer interest, not a confirmed transfer or decisive negotiation."
+        "last_score": 43,
+        "last_reason": "The article is based on routine pundit opinion and speculation regarding player interest, which does not meet the publication threshold."
       }
     },
     "blacklist": {
@@ -24948,6 +24948,18 @@
         "link": "https://thehardtackle.com/transfer-news/2026/12/25/fenerbahce-line-up-january-move-for-emiliano-buendia",
         "rejections": 2,
         "reason": "Routine transfer speculation regarding a January move without a confirmed bid or advanced negotiation."
+      },
+      "url:https://thehardtackle.com/reactions/michael-owen-urges-rio-ngumoha-to-snub-bayern-munich-and-focus-on-liverpool-career": {
+        "title": "Michael Owen urges Rio Ngumoha to snub Bayern Munich and focus on Liverpool career",
+        "link": "https://thehardtackle.com/reactions/michael-owen-urges-rio-ngumoha-to-snub-bayern-munich-and-focus-on-liverpool-career",
+        "rejections": 2,
+        "reason": "The article is based on routine pundit opinion and speculation regarding player interest, which does not meet the publication threshold."
+      },
+      "title:michael owen urges rio ngumoha to snub bayern munich and focus on liverpool career": {
+        "title": "Michael Owen urges Rio Ngumoha to snub Bayern Munich and focus on Liverpool career",
+        "link": "https://thehardtackle.com/reactions/michael-owen-urges-rio-ngumoha-to-snub-bayern-munich-and-focus-on-liverpool-career",
+        "rejections": 2,
+        "reason": "The article is based on routine pundit opinion and speculation regarding player interest, which does not meet the publication threshold."
       }
     }
   },
