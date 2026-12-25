@@ -15584,32 +15584,46 @@
         "last_reason": "Generic review of past match results and goal statistics from a previous season without major breaking news."
       },
       "url:https://bulinews.com/gladbach-coach-polanski-visiting-dortmund-and-plans-return-the-dugout": {
-        "count": 1,
+        "count": 2,
         "title": "Ex-Gladbach coach Polanski on visiting Dortmund and plans to return to the dugout",
         "link": "https://bulinews.com/gladbach-coach-polanski-visiting-dortmund-and-plans-return-the-dugout",
         "last_score": 28,
-        "last_reason": "Routine interview/career update lacking any major news value or active coaching appointment."
+        "last_reason": "This is a routine interview and general career update from a former coach rather than a major managerial appointment, dismissal, or significant club decision."
       },
       "title:ex-gladbach coach polanski on visiting dortmund and plans to return to the dugout": {
-        "count": 1,
+        "count": 2,
         "title": "Ex-Gladbach coach Polanski on visiting Dortmund and plans to return to the dugout",
         "link": "https://bulinews.com/gladbach-coach-polanski-visiting-dortmund-and-plans-return-the-dugout",
         "last_score": 28,
-        "last_reason": "Routine interview/career update lacking any major news value or active coaching appointment."
+        "last_reason": "This is a routine interview and general career update from a former coach rather than a major managerial appointment, dismissal, or significant club decision."
       },
       "url:https://frenchfootballweekly.com/2026/12/25/make-your-clubs-dream-transfer-window-2": {
-        "count": 1,
+        "count": 2,
         "title": "Make your club’s dream transfer window!",
         "link": "https://frenchfootballweekly.com/2026/12/25/make-your-clubs-dream-transfer-window-2",
-        "last_score": 10,
-        "last_reason": "Interactive fan tool/game, not a news story."
+        "last_score": 0,
+        "last_reason": "This is a fantasy football / interactive transfer window tool and promotional content, which is explicitly excluded."
       },
       "title:make your clubs dream transfer window": {
-        "count": 1,
+        "count": 2,
         "title": "Make your club’s dream transfer window!",
         "link": "https://frenchfootballweekly.com/2026/12/25/make-your-clubs-dream-transfer-window-2",
-        "last_score": 10,
-        "last_reason": "Interactive fan tool/game, not a news story."
+        "last_score": 0,
+        "last_reason": "This is a fantasy football / interactive transfer window tool and promotional content, which is explicitly excluded."
+      },
+      "url:https://thehardtackle.com/round-up/2026/12/25/tottenham-vs-bournemouth-preview-prediction-probable-lineups-tactics-team-news-key-stats": {
+        "count": 1,
+        "title": "Tottenham vs Bournemouth Preview: Prediction, Probable Lineups, Tactics, Team News & Key Stats",
+        "link": "https://thehardtackle.com/round-up/2026/12/25/tottenham-vs-bournemouth-preview-prediction-probable-lineups-tactics-team-news-key-stats",
+        "last_score": 15,
+        "last_reason": "This is a routine match preview containing predictions, probable lineups, and tactics, which is explicitly excluded from publication."
+      },
+      "title:tottenham vs bournemouth preview prediction probable lineups tactics team news & key stats": {
+        "count": 1,
+        "title": "Tottenham vs Bournemouth Preview: Prediction, Probable Lineups, Tactics, Team News & Key Stats",
+        "link": "https://thehardtackle.com/round-up/2026/12/25/tottenham-vs-bournemouth-preview-prediction-probable-lineups-tactics-team-news-key-stats",
+        "last_score": 15,
+        "last_reason": "This is a routine match preview containing predictions, probable lineups, and tactics, which is explicitly excluded from publication."
       }
     },
     "blacklist": {
@@ -25788,6 +25802,30 @@
         "link": "https://football-italia.net/six-goal-routs-and-4-4-thrillers-serie-a",
         "rejections": 2,
         "reason": "Generic review of past match results and goal statistics from a previous season without major breaking news."
+      },
+      "url:https://bulinews.com/gladbach-coach-polanski-visiting-dortmund-and-plans-return-the-dugout": {
+        "title": "Ex-Gladbach coach Polanski on visiting Dortmund and plans to return to the dugout",
+        "link": "https://bulinews.com/gladbach-coach-polanski-visiting-dortmund-and-plans-return-the-dugout",
+        "rejections": 2,
+        "reason": "This is a routine interview and general career update from a former coach rather than a major managerial appointment, dismissal, or significant club decision."
+      },
+      "title:ex-gladbach coach polanski on visiting dortmund and plans to return to the dugout": {
+        "title": "Ex-Gladbach coach Polanski on visiting Dortmund and plans to return to the dugout",
+        "link": "https://bulinews.com/gladbach-coach-polanski-visiting-dortmund-and-plans-return-the-dugout",
+        "rejections": 2,
+        "reason": "This is a routine interview and general career update from a former coach rather than a major managerial appointment, dismissal, or significant club decision."
+      },
+      "url:https://frenchfootballweekly.com/2026/12/25/make-your-clubs-dream-transfer-window-2": {
+        "title": "Make your club’s dream transfer window!",
+        "link": "https://frenchfootballweekly.com/2026/12/25/make-your-clubs-dream-transfer-window-2",
+        "rejections": 2,
+        "reason": "This is a fantasy football / interactive transfer window tool and promotional content, which is explicitly excluded."
+      },
+      "title:make your clubs dream transfer window": {
+        "title": "Make your club’s dream transfer window!",
+        "link": "https://frenchfootballweekly.com/2026/12/25/make-your-clubs-dream-transfer-window-2",
+        "rejections": 2,
+        "reason": "This is a fantasy football / interactive transfer window tool and promotional content, which is explicitly excluded."
       }
     }
   },
