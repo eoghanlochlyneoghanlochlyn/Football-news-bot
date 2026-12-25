@@ -15556,32 +15556,32 @@
         "last_reason": "The summary only mentions vague transfer interest from French media without any confirmed bids, signed contracts, or decisive negotiations."
       },
       "url:https://bulinews.com/bremen-very-pleased-mbangula-development-bologna": {
-        "count": 1,
+        "count": 2,
         "title": "Werder Bremen \"very pleased\" with Mbangula's development at Bologna",
         "link": "https://bulinews.com/bremen-very-pleased-mbangula-development-bologna",
-        "last_score": 35,
-        "last_reason": "Routine player development update and general praise without any transfer or decisive news."
+        "last_score": 30,
+        "last_reason": "Routine player performance and development comment without major news significance."
       },
       "title:werder bremen very pleased with mbangulas development at bologna": {
-        "count": 1,
+        "count": 2,
         "title": "Werder Bremen \"very pleased\" with Mbangula's development at Bologna",
         "link": "https://bulinews.com/bremen-very-pleased-mbangula-development-bologna",
-        "last_score": 35,
-        "last_reason": "Routine player development update and general praise without any transfer or decisive news."
+        "last_score": 30,
+        "last_reason": "Routine player performance and development comment without major news significance."
       },
       "url:https://football-italia.net/six-goal-routs-and-4-4-thrillers-serie-a": {
-        "count": 1,
+        "count": 2,
         "title": "Serie A’s wildest scorelines of 2026: Six-goal routs and 4-4 thrillers",
         "link": "https://football-italia.net/six-goal-routs-and-4-4-thrillers-serie-a",
-        "last_score": 40,
-        "last_reason": "Review of past match scorelines and statistics over a calendar year, lacking a fresh or significant news event."
+        "last_score": 45,
+        "last_reason": "Generic review of past match results and goal statistics from a previous season without major breaking news."
       },
       "title:serie as wildest scorelines of 2026 six-goal routs and 4-4 thrillers": {
-        "count": 1,
+        "count": 2,
         "title": "Serie A’s wildest scorelines of 2026: Six-goal routs and 4-4 thrillers",
         "link": "https://football-italia.net/six-goal-routs-and-4-4-thrillers-serie-a",
-        "last_score": 40,
-        "last_reason": "Review of past match scorelines and statistics over a calendar year, lacking a fresh or significant news event."
+        "last_score": 45,
+        "last_reason": "Generic review of past match results and goal statistics from a previous season without major breaking news."
       }
     },
     "blacklist": {
@@ -25736,6 +25736,30 @@
         "link": "https://bulinews.com/marseille-keen-elversberg-striker-david-mokwa-potential-replacement-for-bayern-linked-gouiri",
         "rejections": 2,
         "reason": "The summary only mentions vague transfer interest from French media without any confirmed bids, signed contracts, or decisive negotiations."
+      },
+      "url:https://bulinews.com/bremen-very-pleased-mbangula-development-bologna": {
+        "title": "Werder Bremen \"very pleased\" with Mbangula's development at Bologna",
+        "link": "https://bulinews.com/bremen-very-pleased-mbangula-development-bologna",
+        "rejections": 2,
+        "reason": "Routine player performance and development comment without major news significance."
+      },
+      "title:werder bremen very pleased with mbangulas development at bologna": {
+        "title": "Werder Bremen \"very pleased\" with Mbangula's development at Bologna",
+        "link": "https://bulinews.com/bremen-very-pleased-mbangula-development-bologna",
+        "rejections": 2,
+        "reason": "Routine player performance and development comment without major news significance."
+      },
+      "url:https://football-italia.net/six-goal-routs-and-4-4-thrillers-serie-a": {
+        "title": "Serie A’s wildest scorelines of 2026: Six-goal routs and 4-4 thrillers",
+        "link": "https://football-italia.net/six-goal-routs-and-4-4-thrillers-serie-a",
+        "rejections": 2,
+        "reason": "Generic review of past match results and goal statistics from a previous season without major breaking news."
+      },
+      "title:serie as wildest scorelines of 2026 six-goal routs and 4-4 thrillers": {
+        "title": "Serie A’s wildest scorelines of 2026: Six-goal routs and 4-4 thrillers",
+        "link": "https://football-italia.net/six-goal-routs-and-4-4-thrillers-serie-a",
+        "rejections": 2,
+        "reason": "Generic review of past match results and goal statistics from a previous season without major breaking news."
       }
     }
   },
