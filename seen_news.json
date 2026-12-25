@@ -15752,18 +15752,18 @@
         "last_reason": "This is a festive entertainment feature and opinion piece comparing Serie A clubs to Christmas movies, which falls under generic opinion and editorial content rather than hard news."
       },
       "url:https://www.footballfancast.com/west-ham-even-bigger-talent-than-ajala-warming-the-bench-ezra-mayers": {
-        "count": 1,
+        "count": 2,
         "title": "Parker has an even bigger talent than Ajala warming the bench at West Ham",
         "link": "https://www.footballfancast.com/west-ham-even-bigger-talent-than-ajala-warming-the-bench-ezra-mayers",
         "last_score": 35,
-        "last_reason": "The article is a generic opinion and tactical suggestion regarding academy players rather than a significant news event."
+        "last_reason": "Generic opinion piece about youth players and tactical choices rather than an official club decision, transfer, or major news event."
       },
       "title:parker has an even bigger talent than ajala warming the bench at west ham": {
-        "count": 1,
+        "count": 2,
         "title": "Parker has an even bigger talent than Ajala warming the bench at West Ham",
         "link": "https://www.footballfancast.com/west-ham-even-bigger-talent-than-ajala-warming-the-bench-ezra-mayers",
         "last_score": 35,
-        "last_reason": "The article is a generic opinion and tactical suggestion regarding academy players rather than a significant news event."
+        "last_reason": "Generic opinion piece about youth players and tactical choices rather than an official club decision, transfer, or major news event."
       }
     },
     "blacklist": {
@@ -26086,6 +26086,18 @@
         "link": "https://football-italia.net/serie-a-as-christmas-films",
         "rejections": 2,
         "reason": "This is a festive entertainment feature and opinion piece comparing Serie A clubs to Christmas movies, which falls under generic opinion and editorial content rather than hard news."
+      },
+      "url:https://www.footballfancast.com/west-ham-even-bigger-talent-than-ajala-warming-the-bench-ezra-mayers": {
+        "title": "Parker has an even bigger talent than Ajala warming the bench at West Ham",
+        "link": "https://www.footballfancast.com/west-ham-even-bigger-talent-than-ajala-warming-the-bench-ezra-mayers",
+        "rejections": 2,
+        "reason": "Generic opinion piece about youth players and tactical choices rather than an official club decision, transfer, or major news event."
+      },
+      "title:parker has an even bigger talent than ajala warming the bench at west ham": {
+        "title": "Parker has an even bigger talent than Ajala warming the bench at West Ham",
+        "link": "https://www.footballfancast.com/west-ham-even-bigger-talent-than-ajala-warming-the-bench-ezra-mayers",
+        "rejections": 2,
+        "reason": "Generic opinion piece about youth players and tactical choices rather than an official club decision, transfer, or major news event."
       }
     }
   },
