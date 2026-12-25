@@ -1,11 +1,4 @@
 {
-  "https://www.football365.com/news/man-utd-pochettino-reveals-big-promise-january-transfer-window-key-signings-priority": {
-    "title": "Man Utd: Pochettino reveals big ‘promise’ for January transfer window and ‘priority’ with next signings",
-    "normalized_title": "man utd pochettino reveals big promise for january transfer window and priority with next signings",
-    "source": "Football365",
-    "published": "2026-12-18T11:30:25+00:00",
-    "sent_at": "2026-12-18T11:31:24.261250+00:00"
-  },
   "https://www.bbc.co.uk/sport/football/articles/cm4gnnn93nzgo": {
     "title": "Man Utd boss Pochettino happy with Rashford talks",
     "normalized_title": "man utd boss pochettino happy with rashford talks",
@@ -15428,6 +15421,34 @@
         "link": "https://frenchfootballweekly.com/2026/12/25/germany-the-strong-message-from-jurgen-klopp-after-the-ordeal-of-jamal-musiala",
         "last_score": 40,
         "last_reason": "Routine review interview and generic quotes from Jürgen Klopp without substantial or actionable news."
+      },
+      "url:https://as.com/futbol/primera/raphinha-no-es-una-locura-llegar-a-los-50-goles-f202612-n": {
+        "count": 1,
+        "title": "Raphinha: “No es una locura llegar a los 50 goles”",
+        "link": "https://as.com/futbol/primera/raphinha-no-es-una-locura-llegar-a-los-50-goles-f202612-n",
+        "last_score": 45,
+        "last_reason": "Routine player interview discussing personal goals and ambitions, which falls under generic opinion and interviews."
+      },
+      "title:raphinha no es una locura llegar a los 50 goles": {
+        "count": 1,
+        "title": "Raphinha: “No es una locura llegar a los 50 goles”",
+        "link": "https://as.com/futbol/primera/raphinha-no-es-una-locura-llegar-a-los-50-goles-f202612-n",
+        "last_score": 45,
+        "last_reason": "Routine player interview discussing personal goals and ambitions, which falls under generic opinion and interviews."
+      },
+      "url:https://www.caughtoffside.com/2026/12/25/arsenal-weigh-up-fresh-approach-for-26-year-old-champions-league-winning-attacker": {
+        "count": 1,
+        "title": "Arsenal weigh up fresh approach for 26-year-old Champions League-winning attacker",
+        "link": "https://www.caughtoffside.com/2026/12/25/arsenal-weigh-up-fresh-approach-for-26-year-old-champions-league-winning-attacker",
+        "last_score": 58,
+        "last_reason": "Speculative transfer report regarding a potential future approach without an official bid or concrete negotiation."
+      },
+      "title:arsenal weigh up fresh approach for 26-year-old champions league-winning attacker": {
+        "count": 1,
+        "title": "Arsenal weigh up fresh approach for 26-year-old Champions League-winning attacker",
+        "link": "https://www.caughtoffside.com/2026/12/25/arsenal-weigh-up-fresh-approach-for-26-year-old-champions-league-winning-attacker",
+        "last_score": 58,
+        "last_reason": "Speculative transfer report regarding a potential future approach without an official bid or concrete negotiation."
       }
     },
     "blacklist": {
