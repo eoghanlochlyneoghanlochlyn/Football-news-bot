@@ -15451,18 +15451,18 @@
         "last_reason": "Routine transfer speculation regarding continued interest and a potential future bid, lacking a confirmed deal or decisive negotiation."
       },
       "url:https://www.fourfourtwo.com/person/player/ranked-the-100-best-players-in-the-world-2026": {
-        "count": 1,
+        "count": 2,
         "title": "Ranked! The 100 best players in the world, 2026",
         "link": "https://www.fourfourtwo.com/person/player/ranked-the-100-best-players-in-the-world-2026",
         "last_score": 35,
-        "last_reason": "Generic opinion ranking list without a meaningful news event."
+        "last_reason": "Generic rankings and lists without a meaningful news event are excluded under editorial rules."
       },
       "title:ranked the 100 best players in the world 2026": {
-        "count": 1,
+        "count": 2,
         "title": "Ranked! The 100 best players in the world, 2026",
         "link": "https://www.fourfourtwo.com/person/player/ranked-the-100-best-players-in-the-world-2026",
         "last_score": 35,
-        "last_reason": "Generic opinion ranking list without a meaningful news event."
+        "last_reason": "Generic rankings and lists without a meaningful news event are excluded under editorial rules."
       }
     },
     "blacklist": {
@@ -25317,6 +25317,18 @@
         "link": "https://www.caughtoffside.com/2026/12/25/liverpool-could-revive-pursuit-of-70m-premier-league-star-after-failed-summer-move",
         "rejections": 2,
         "reason": "Routine transfer speculation regarding continued interest and a potential future bid, lacking a confirmed deal or decisive negotiation."
+      },
+      "url:https://www.fourfourtwo.com/person/player/ranked-the-100-best-players-in-the-world-2026": {
+        "title": "Ranked! The 100 best players in the world, 2026",
+        "link": "https://www.fourfourtwo.com/person/player/ranked-the-100-best-players-in-the-world-2026",
+        "rejections": 2,
+        "reason": "Generic rankings and lists without a meaningful news event are excluded under editorial rules."
+      },
+      "title:ranked the 100 best players in the world 2026": {
+        "title": "Ranked! The 100 best players in the world, 2026",
+        "link": "https://www.fourfourtwo.com/person/player/ranked-the-100-best-players-in-the-world-2026",
+        "rejections": 2,
+        "reason": "Generic rankings and lists without a meaningful news event are excluded under editorial rules."
       }
     }
   },
