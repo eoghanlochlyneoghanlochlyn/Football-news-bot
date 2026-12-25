@@ -15458,32 +15458,46 @@
         "last_reason": "This is a routine statistics and rankings roundup regarding clean sheets at the winter break, which falls under generic analysis and lists rather than a major distinct news event."
       },
       "url:https://frenchfootballweekly.com/2026/12/25/manchester-united-wayne-rooney-demands-the-departure-of-four-executives": {
-        "count": 1,
+        "count": 2,
         "title": "Manchester United: Wayne Rooney demands the departure of four executives",
         "link": "https://frenchfootballweekly.com/2026/12/25/manchester-united-wayne-rooney-demands-the-departure-of-four-executives",
-        "last_score": 63,
-        "last_reason": "The report consists of opinion and commentary by a former player rather than a formal club decision, resignation, or official executive departure."
+        "last_score": 43,
+        "last_reason": "Consists of generic opinion and pundit remarks rather than a formal club decision or official action."
       },
       "title:manchester united wayne rooney demands the departure of four executives": {
-        "count": 1,
+        "count": 2,
         "title": "Manchester United: Wayne Rooney demands the departure of four executives",
         "link": "https://frenchfootballweekly.com/2026/12/25/manchester-united-wayne-rooney-demands-the-departure-of-four-executives",
-        "last_score": 63,
-        "last_reason": "The report consists of opinion and commentary by a former player rather than a formal club decision, resignation, or official executive departure."
+        "last_score": 43,
+        "last_reason": "Consists of generic opinion and pundit remarks rather than a formal club decision or official action."
       },
       "url:https://thehardtackle.com/round-up/2026/12/25/aston-villa-vs-leeds-united-preview-prediction-probable-lineups-tactics-team-news-key-stats": {
-        "count": 1,
+        "count": 2,
         "title": "Aston Villa vs Leeds United Preview: Prediction, Probable Lineups, Tactics, Team News & Key Stats",
         "link": "https://thehardtackle.com/round-up/2026/12/25/aston-villa-vs-leeds-united-preview-prediction-probable-lineups-tactics-team-news-key-stats",
-        "last_score": 20,
-        "last_reason": "Routine match preview, predictions, and probable lineups which do not meet the publication threshold."
+        "last_score": 10,
+        "last_reason": "Routine match preview, predictions, and probable lineups are explicitly excluded."
       },
       "title:aston villa vs leeds united preview prediction probable lineups tactics team news & key stats": {
-        "count": 1,
+        "count": 2,
         "title": "Aston Villa vs Leeds United Preview: Prediction, Probable Lineups, Tactics, Team News & Key Stats",
         "link": "https://thehardtackle.com/round-up/2026/12/25/aston-villa-vs-leeds-united-preview-prediction-probable-lineups-tactics-team-news-key-stats",
-        "last_score": 20,
-        "last_reason": "Routine match preview, predictions, and probable lineups which do not meet the publication threshold."
+        "last_score": 10,
+        "last_reason": "Routine match preview, predictions, and probable lineups are explicitly excluded."
+      },
+      "url:https://thehardtackle.com/round-up/2026/12/25/everton-vs-sunderland-preview-prediction-probable-lineups-tactics-team-news-key-stats": {
+        "count": 1,
+        "title": "Everton vs Sunderland Preview: Prediction, Probable Lineups, Tactics, Team News & Key Stats",
+        "link": "https://thehardtackle.com/round-up/2026/12/25/everton-vs-sunderland-preview-prediction-probable-lineups-tactics-team-news-key-stats",
+        "last_score": 10,
+        "last_reason": "Routine match preview, predictions, and probable lineups are explicitly excluded."
+      },
+      "title:everton vs sunderland preview prediction probable lineups tactics team news & key stats": {
+        "count": 1,
+        "title": "Everton vs Sunderland Preview: Prediction, Probable Lineups, Tactics, Team News & Key Stats",
+        "link": "https://thehardtackle.com/round-up/2026/12/25/everton-vs-sunderland-preview-prediction-probable-lineups-tactics-team-news-key-stats",
+        "last_score": 10,
+        "last_reason": "Routine match preview, predictions, and probable lineups are explicitly excluded."
       }
     },
     "blacklist": {
@@ -25566,6 +25580,30 @@
         "link": "https://football-italia.net/serie-a-clean-sheets-who-leads-the-race",
         "rejections": 2,
         "reason": "This is a routine statistics and rankings roundup regarding clean sheets at the winter break, which falls under generic analysis and lists rather than a major distinct news event."
+      },
+      "url:https://thehardtackle.com/round-up/2026/12/25/aston-villa-vs-leeds-united-preview-prediction-probable-lineups-tactics-team-news-key-stats": {
+        "title": "Aston Villa vs Leeds United Preview: Prediction, Probable Lineups, Tactics, Team News & Key Stats",
+        "link": "https://thehardtackle.com/round-up/2026/12/25/aston-villa-vs-leeds-united-preview-prediction-probable-lineups-tactics-team-news-key-stats",
+        "rejections": 2,
+        "reason": "Routine match preview, predictions, and probable lineups are explicitly excluded."
+      },
+      "title:aston villa vs leeds united preview prediction probable lineups tactics team news & key stats": {
+        "title": "Aston Villa vs Leeds United Preview: Prediction, Probable Lineups, Tactics, Team News & Key Stats",
+        "link": "https://thehardtackle.com/round-up/2026/12/25/aston-villa-vs-leeds-united-preview-prediction-probable-lineups-tactics-team-news-key-stats",
+        "rejections": 2,
+        "reason": "Routine match preview, predictions, and probable lineups are explicitly excluded."
+      },
+      "url:https://frenchfootballweekly.com/2026/12/25/manchester-united-wayne-rooney-demands-the-departure-of-four-executives": {
+        "title": "Manchester United: Wayne Rooney demands the departure of four executives",
+        "link": "https://frenchfootballweekly.com/2026/12/25/manchester-united-wayne-rooney-demands-the-departure-of-four-executives",
+        "rejections": 2,
+        "reason": "Consists of generic opinion and pundit remarks rather than a formal club decision or official action."
+      },
+      "title:manchester united wayne rooney demands the departure of four executives": {
+        "title": "Manchester United: Wayne Rooney demands the departure of four executives",
+        "link": "https://frenchfootballweekly.com/2026/12/25/manchester-united-wayne-rooney-demands-the-departure-of-four-executives",
+        "rejections": 2,
+        "reason": "Consists of generic opinion and pundit remarks rather than a formal club decision or official action."
       }
     }
   },
