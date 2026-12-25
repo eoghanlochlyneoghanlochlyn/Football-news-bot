@@ -15703,18 +15703,18 @@
         "last_reason": "The story is about a non-football event involving a boxer and lacks substantive football news value."
       },
       "url:https://bulinews.com/mala": {
-        "count": 1,
+        "count": 2,
         "title": "Köln rule out January sale of El Mala despite major investment plans",
         "link": "https://bulinews.com/mala",
         "last_score": 45,
-        "last_reason": "The report merely states a club's stance against a routine January sale without a confirmed bid or major negotiation."
+        "last_reason": "This is routine transfer speculation and club stance regarding a player, not a completed transfer or a decisive negotiation."
       },
       "title:köln rule out january sale of el mala despite major investment plans": {
-        "count": 1,
+        "count": 2,
         "title": "Köln rule out January sale of El Mala despite major investment plans",
         "link": "https://bulinews.com/mala",
         "last_score": 45,
-        "last_reason": "The report merely states a club's stance against a routine January sale without a confirmed bid or major negotiation."
+        "last_reason": "This is routine transfer speculation and club stance regarding a player, not a completed transfer or a decisive negotiation."
       }
     },
     "blacklist": {
@@ -25437,6 +25437,18 @@
         "link": "https://frenchfootballweekly.com/2026/12/25/kylian-mbappe-shocked-by-cedric-doumbe",
         "rejections": 2,
         "reason": "The story is about a non-football event involving a boxer and lacks substantive football news value."
+      },
+      "url:https://bulinews.com/mala": {
+        "title": "Köln rule out January sale of El Mala despite major investment plans",
+        "link": "https://bulinews.com/mala",
+        "rejections": 2,
+        "reason": "This is routine transfer speculation and club stance regarding a player, not a completed transfer or a decisive negotiation."
+      },
+      "title:köln rule out january sale of el mala despite major investment plans": {
+        "title": "Köln rule out January sale of El Mala despite major investment plans",
+        "link": "https://bulinews.com/mala",
+        "rejections": 2,
+        "reason": "This is routine transfer speculation and club stance regarding a player, not a completed transfer or a decisive negotiation."
       }
     }
   },
