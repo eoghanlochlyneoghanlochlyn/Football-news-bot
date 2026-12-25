@@ -1,11 +1,4 @@
 {
-  "https://www.football365.com/news/man-utd-takeover-gary-neville-has-theory-glazers-selling-up": {
-    "title": "Man Utd takeover: Gary Neville has theory on Glazers selling up – ‘Something’s going to have to happen’",
-    "normalized_title": "man utd takeover gary neville has theory on glazers selling up – somethings going to have to happen",
-    "source": "Football365",
-    "published": "2026-12-18T11:04:13+00:00",
-    "sent_at": "2026-12-18T11:06:00.272361+00:00"
-  },
   "https://bulinews.com/mainz-confirm-injury-setback-ahead-koln-clash": {
     "title": "Mainz confirm injury setback ahead of Köln clash",
     "normalized_title": "mainz confirm injury setback ahead of köln clash",
@@ -15437,18 +15430,18 @@
         "last_reason": "This is a human-interest story about a player's family doing charity work, which lacks significant sporting or news value for a football channel."
       },
       "url:https://www.fourfourtwo.com/products-kit/templates-are-not-necessarily-a-bad-thing-for-the-football-kit-industry-christiania-home-shirt-2016-the-shirts-a-bit-special-1": {
-        "count": 1,
+        "count": 2,
         "title": "\"Templates are not necessarily a bad thing for the football kit industry\" The story behind Christiania Home 2016 and the Hummel template – The Shirt's A Bit Special #7",
         "link": "https://www.fourfourtwo.com/products-kit/templates-are-not-necessarily-a-bad-thing-for-the-football-kit-industry-christiania-home-shirt-2016-the-shirts-a-bit-special-1",
-        "last_score": 20,
-        "last_reason": "This is an opinion-based editorial and historical feature about football shirt templates, not a news event."
+        "last_score": 10,
+        "last_reason": "This is a feature article discussing football kit design and historical templates, containing no significant breaking news."
       },
       "title:templates are not necessarily a bad thing for the football kit industry the story behind christiania home 2016 and the hummel template – the shirts a bit special #7": {
-        "count": 1,
+        "count": 2,
         "title": "\"Templates are not necessarily a bad thing for the football kit industry\" The story behind Christiania Home 2016 and the Hummel template – The Shirt's A Bit Special #7",
         "link": "https://www.fourfourtwo.com/products-kit/templates-are-not-necessarily-a-bad-thing-for-the-football-kit-industry-christiania-home-shirt-2016-the-shirts-a-bit-special-1",
-        "last_score": 20,
-        "last_reason": "This is an opinion-based editorial and historical feature about football shirt templates, not a news event."
+        "last_score": 10,
+        "last_reason": "This is a feature article discussing football kit design and historical templates, containing no significant breaking news."
       }
     },
     "blacklist": {
@@ -25207,6 +25200,18 @@
         "link": "https://football-italia.net/top-of-serie-a-christmas-encouraging-for-lazio",
         "rejections": 2,
         "reason": "This is a statistical retrospective and historical analysis piece about teams leading the Serie A table at Christmas over past seasons, rather than a hard news report."
+      },
+      "url:https://www.fourfourtwo.com/products-kit/templates-are-not-necessarily-a-bad-thing-for-the-football-kit-industry-christiania-home-shirt-2016-the-shirts-a-bit-special-1": {
+        "title": "\"Templates are not necessarily a bad thing for the football kit industry\" The story behind Christiania Home 2016 and the Hummel template – The Shirt's A Bit Special #7",
+        "link": "https://www.fourfourtwo.com/products-kit/templates-are-not-necessarily-a-bad-thing-for-the-football-kit-industry-christiania-home-shirt-2016-the-shirts-a-bit-special-1",
+        "rejections": 2,
+        "reason": "This is a feature article discussing football kit design and historical templates, containing no significant breaking news."
+      },
+      "title:templates are not necessarily a bad thing for the football kit industry the story behind christiania home 2016 and the hummel template – the shirts a bit special #7": {
+        "title": "\"Templates are not necessarily a bad thing for the football kit industry\" The story behind Christiania Home 2016 and the Hummel template – The Shirt's A Bit Special #7",
+        "link": "https://www.fourfourtwo.com/products-kit/templates-are-not-necessarily-a-bad-thing-for-the-football-kit-industry-christiania-home-shirt-2016-the-shirts-a-bit-special-1",
+        "rejections": 2,
+        "reason": "This is a feature article discussing football kit design and historical templates, containing no significant breaking news."
       }
     }
   },
