@@ -15682,18 +15682,32 @@
         "last_reason": "Routine match watch guide and preview, explicitly excluded from publication."
       },
       "url:https://www.footballfancast.com/because-of-naderi-kim-no-one-is-talking-about-rangers-rommens": {
-        "count": 1,
+        "count": 2,
         "title": "Because of Naderi & Kim: No one is talking about how good 8/10 Rangers star is",
         "link": "https://www.footballfancast.com/because-of-naderi-kim-no-one-is-talking-about-rangers-rommens",
-        "last_score": 35,
-        "last_reason": "Generic opinion piece about a player's performance and team status without any hard news value."
+        "last_score": 40,
+        "last_reason": "This is a generic opinion piece and player evaluation without any major news value, official transfer, or significant development."
       },
       "title:because of naderi & kim no one is talking about how good 8/10 rangers star is": {
-        "count": 1,
+        "count": 2,
         "title": "Because of Naderi & Kim: No one is talking about how good 8/10 Rangers star is",
         "link": "https://www.footballfancast.com/because-of-naderi-kim-no-one-is-talking-about-rangers-rommens",
+        "last_score": 40,
+        "last_reason": "This is a generic opinion piece and player evaluation without any major news value, official transfer, or significant development."
+      },
+      "url:https://frenchfootballweekly.com/2026/12/25/the-verdict-falls-for-yoann-gourcuff": {
+        "count": 1,
+        "title": "The verdict falls for Yoann Gourcuff",
+        "link": "https://frenchfootballweekly.com/2026/12/25/the-verdict-falls-for-yoann-gourcuff",
         "last_score": 35,
-        "last_reason": "Generic opinion piece about a player's performance and team status without any hard news value."
+        "last_reason": "This is a retrospective look and commentary from a former coach reminiscing about a past player, lacking any current news value or significant development."
+      },
+      "title:the verdict falls for yoann gourcuff": {
+        "count": 1,
+        "title": "The verdict falls for Yoann Gourcuff",
+        "link": "https://frenchfootballweekly.com/2026/12/25/the-verdict-falls-for-yoann-gourcuff",
+        "last_score": 35,
+        "last_reason": "This is a retrospective look and commentary from a former coach reminiscing about a past player, lacking any current news value or significant development."
       }
     },
     "blacklist": {
@@ -25956,6 +25970,18 @@
         "link": "https://www.fourfourtwo.com/competition/watch-boxing-day-football-2026-the-7-matches-you-cant-miss",
         "rejections": 2,
         "reason": "Routine match watch guide and preview, explicitly excluded from publication."
+      },
+      "url:https://www.footballfancast.com/because-of-naderi-kim-no-one-is-talking-about-rangers-rommens": {
+        "title": "Because of Naderi & Kim: No one is talking about how good 8/10 Rangers star is",
+        "link": "https://www.footballfancast.com/because-of-naderi-kim-no-one-is-talking-about-rangers-rommens",
+        "rejections": 2,
+        "reason": "This is a generic opinion piece and player evaluation without any major news value, official transfer, or significant development."
+      },
+      "title:because of naderi & kim no one is talking about how good 8/10 rangers star is": {
+        "title": "Because of Naderi & Kim: No one is talking about how good 8/10 Rangers star is",
+        "link": "https://www.footballfancast.com/because-of-naderi-kim-no-one-is-talking-about-rangers-rommens",
+        "rejections": 2,
+        "reason": "This is a generic opinion piece and player evaluation without any major news value, official transfer, or significant development."
       }
     }
   },
