@@ -1,11 +1,4 @@
 {
-  "https://bulinews.com/2-bundesliga-preview-1-nurnberg-vfl-osnabruck": {
-    "title": "2. Bundesliga Preview: 1. FC Nürnberg vs. VfL Osnabrück",
-    "normalized_title": "2 bundesliga preview 1 fc nürnberg vs vfl osnabrück",
-    "source": "Bulinews",
-    "published": "2026-12-18T08:02:00+00:00",
-    "sent_at": "2026-12-18T08:05:59.957696+00:00"
-  },
   "https://as.com/futbol/copa_del_rey/octavos-con-superprivilegios-y-crispacion-f202612-n": {
     "title": "Octavos con superprivilegios y crispación",
     "normalized_title": "octavos con superprivilegios y crispación",
@@ -15479,18 +15472,74 @@
         "last_reason": "Routine transfer speculation regarding a loan move without an official bid, agreement, or decisive negotiation."
       },
       "url:https://as.com/futbol/navidad-de-campeones-en-can-barca-f202612-n": {
-        "count": 1,
+        "count": 2,
         "title": "Navidad de campeones en Can Barça",
         "link": "https://as.com/futbol/navidad-de-campeones-en-can-barca-f202612-n",
-        "last_score": 38,
-        "last_reason": "Review of the club's past year achievements, trophies, and awards, lacking a distinct timely news event."
+        "last_score": 48,
+        "last_reason": "Review article summarizing the club's past achievements and successes in 2026 rather than breaking news."
       },
       "title:navidad de campeones en can barça": {
-        "count": 1,
+        "count": 2,
         "title": "Navidad de campeones en Can Barça",
         "link": "https://as.com/futbol/navidad-de-campeones-en-can-barca-f202612-n",
-        "last_score": 38,
-        "last_reason": "Review of the club's past year achievements, trophies, and awards, lacking a distinct timely news event."
+        "last_score": 48,
+        "last_reason": "Review article summarizing the club's past achievements and successes in 2026 rather than breaking news."
+      },
+      "url:https://www.football365.com/news/euro-2028-catalyst-travel-change-uefa-report": {
+        "count": 1,
+        "title": "Euro 2028 could be catalyst for travel change after groundbreaking UEFA report",
+        "link": "https://www.football365.com/news/euro-2028-catalyst-travel-change-uefa-report",
+        "last_score": 30,
+        "last_reason": "Speculative and vague article about potential travel changes related to Euro 2028 without concrete news."
+      },
+      "title:euro 2028 could be catalyst for travel change after groundbreaking uefa report": {
+        "count": 1,
+        "title": "Euro 2028 could be catalyst for travel change after groundbreaking UEFA report",
+        "link": "https://www.football365.com/news/euro-2028-catalyst-travel-change-uefa-report",
+        "last_score": 30,
+        "last_reason": "Speculative and vague article about potential travel changes related to Euro 2028 without concrete news."
+      },
+      "url:https://www.football365.com/news/christmas-present-every-premier-league-manager": {
+        "count": 1,
+        "title": "Man City appeal successful and 19 other PL manager Xmas presents",
+        "link": "https://www.football365.com/news/christmas-present-every-premier-league-manager",
+        "last_score": 33,
+        "last_reason": "Generic festive roundup and routine Premier League manager content."
+      },
+      "title:man city appeal successful and 19 other pl manager xmas presents": {
+        "count": 1,
+        "title": "Man City appeal successful and 19 other PL manager Xmas presents",
+        "link": "https://www.football365.com/news/christmas-present-every-premier-league-manager",
+        "last_score": 33,
+        "last_reason": "Generic festive roundup and routine Premier League manager content."
+      },
+      "url:https://www.footballfancast.com/west-ham-transfer-talks-benjamin-fredrick-kilman-upgrade": {
+        "count": 1,
+        "title": "West Ham now in talks to sign a Max Kilman upgrade",
+        "link": "https://www.footballfancast.com/west-ham-transfer-talks-benjamin-fredrick-kilman-upgrade",
+        "last_score": 60,
+        "last_reason": "Vague transfer speculation regarding contact to sign an unnamed upgrade for Max Kilman."
+      },
+      "title:west ham now in talks to sign a max kilman upgrade": {
+        "count": 1,
+        "title": "West Ham now in talks to sign a Max Kilman upgrade",
+        "link": "https://www.footballfancast.com/west-ham-transfer-talks-benjamin-fredrick-kilman-upgrade",
+        "last_score": 60,
+        "last_reason": "Vague transfer speculation regarding contact to sign an unnamed upgrade for Max Kilman."
+      },
+      "url:https://www.footballfancast.com/great-news-naderi-mcinnes-expects-rangers-to-strike-penrice-deal": {
+        "count": 1,
+        "title": "Great news for Naderi: McInnes expects Rangers to seal exciting transfer",
+        "link": "https://www.footballfancast.com/great-news-naderi-mcinnes-expects-rangers-to-strike-penrice-deal",
+        "last_score": 55,
+        "last_reason": "Speculative comments from a manager about a potential future permanent transfer."
+      },
+      "title:great news for naderi mcinnes expects rangers to seal exciting transfer": {
+        "count": 1,
+        "title": "Great news for Naderi: McInnes expects Rangers to seal exciting transfer",
+        "link": "https://www.footballfancast.com/great-news-naderi-mcinnes-expects-rangers-to-strike-penrice-deal",
+        "last_score": 55,
+        "last_reason": "Speculative comments from a manager about a potential future permanent transfer."
       }
     },
     "blacklist": {
@@ -24913,6 +24962,18 @@
         "link": "https://thehardtackle.com/transfer-news/2026/12/25/liverpool-line-up-loan-move-for-alejandro-balde-barcelona-want-permanent-exit",
         "rejections": 2,
         "reason": "Routine transfer speculation regarding a loan move without an official bid, agreement, or decisive negotiation."
+      },
+      "url:https://as.com/futbol/navidad-de-campeones-en-can-barca-f202612-n": {
+        "title": "Navidad de campeones en Can Barça",
+        "link": "https://as.com/futbol/navidad-de-campeones-en-can-barca-f202612-n",
+        "rejections": 2,
+        "reason": "Review article summarizing the club's past achievements and successes in 2026 rather than breaking news."
+      },
+      "title:navidad de campeones en can barça": {
+        "title": "Navidad de campeones en Can Barça",
+        "link": "https://as.com/futbol/navidad-de-campeones-en-can-barca-f202612-n",
+        "rejections": 2,
+        "reason": "Review article summarizing the club's past achievements and successes in 2026 rather than breaking news."
       }
     }
   },
