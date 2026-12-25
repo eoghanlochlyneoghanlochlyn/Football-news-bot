@@ -1,25 +1,4 @@
 {
-  "https://bulinews.com/fresh-update-emerges-bayern-munich-interest-kai-havertz": {
-    "title": "Fresh update emerges on Bayern Munich's interest in Kai Havertz",
-    "normalized_title": "fresh update emerges on bayern munichs interest in kai havertz",
-    "source": "Bulinews",
-    "published": "2026-12-18T08:38:00+00:00",
-    "sent_at": "2026-12-18T08:41:11.673828+00:00"
-  },
-  "https://football-italia.net/todays-papers-lazio-inter-scudetto-napoli-cris": {
-    "title": "Today’s Papers – Lazio and Inter for the Scudetto, Napoli’s endless crisis",
-    "normalized_title": "todays papers – lazio and inter for the scudetto napolis endless crisis",
-    "source": "Football Italia",
-    "published": "2026-12-18T08:38:31+00:00",
-    "sent_at": "2026-12-18T08:41:24.644200+00:00"
-  },
-  "https://www.footballfancast.com/arsenal-transfers-cristhian-mosquera-fenerbahce-january": {
-    "title": "Club 'complete signing' of Arsenal player before January - journalist",
-    "normalized_title": "club complete signing of arsenal player before january - journalist",
-    "source": "FootballFanCast",
-    "published": "2026-12-18T08:40:12+00:00",
-    "sent_at": "2026-12-18T08:41:32.966464+00:00"
-  },
   "https://www.football365.com/news/arsenal-reach-decision-paying-109m-sign-antonio-nusa-january-agreement-in-place": {
     "title": "Arsenal reach decision on paying £109m to sign Antonio Nusa in January with ‘agreement’ in place",
     "normalized_title": "arsenal reach decision on paying £109m to sign antonio nusa in january with agreement in place",
@@ -15549,18 +15528,18 @@
         "last_reason": "Speculative transfer link without confirmed bids or advanced negotiations."
       },
       "url:https://www.caughtoffside.com/2026/12/25/man-united-and-tottenham-track-21-goal-south-american-after-outstanding-goalscoring-campaign": {
-        "count": 1,
+        "count": 2,
         "title": "Man United and Tottenham track 21-goal South American after outstanding goalscoring campaign",
         "link": "https://www.caughtoffside.com/2026/12/25/man-united-and-tottenham-track-21-goal-south-american-after-outstanding-goalscoring-campaign",
         "last_score": 53,
-        "last_reason": "Routine transfer speculation regarding general interest from multiple clubs without any concrete bids, negotiations, or official developments."
+        "last_reason": "Routine transfer speculation regarding multiple clubs tracking a player ahead of the transfer window without any confirmed bids or advanced negotiations."
       },
       "title:man united and tottenham track 21-goal south american after outstanding goalscoring campaign": {
-        "count": 1,
+        "count": 2,
         "title": "Man United and Tottenham track 21-goal South American after outstanding goalscoring campaign",
         "link": "https://www.caughtoffside.com/2026/12/25/man-united-and-tottenham-track-21-goal-south-american-after-outstanding-goalscoring-campaign",
         "last_score": 53,
-        "last_reason": "Routine transfer speculation regarding general interest from multiple clubs without any concrete bids, negotiations, or official developments."
+        "last_reason": "Routine transfer speculation regarding multiple clubs tracking a player ahead of the transfer window without any confirmed bids or advanced negotiations."
       }
     },
     "blacklist": {
@@ -25115,6 +25094,18 @@
         "link": "https://www.footballfancast.com/newcastle-have-held-talks-to-sign-new-sandro-tonali-gallagher",
         "rejections": 2,
         "reason": "Speculative transfer link without confirmed bids or advanced negotiations."
+      },
+      "url:https://www.caughtoffside.com/2026/12/25/man-united-and-tottenham-track-21-goal-south-american-after-outstanding-goalscoring-campaign": {
+        "title": "Man United and Tottenham track 21-goal South American after outstanding goalscoring campaign",
+        "link": "https://www.caughtoffside.com/2026/12/25/man-united-and-tottenham-track-21-goal-south-american-after-outstanding-goalscoring-campaign",
+        "rejections": 2,
+        "reason": "Routine transfer speculation regarding multiple clubs tracking a player ahead of the transfer window without any confirmed bids or advanced negotiations."
+      },
+      "title:man united and tottenham track 21-goal south american after outstanding goalscoring campaign": {
+        "title": "Man United and Tottenham track 21-goal South American after outstanding goalscoring campaign",
+        "link": "https://www.caughtoffside.com/2026/12/25/man-united-and-tottenham-track-21-goal-south-american-after-outstanding-goalscoring-campaign",
+        "rejections": 2,
+        "reason": "Routine transfer speculation regarding multiple clubs tracking a player ahead of the transfer window without any confirmed bids or advanced negotiations."
       }
     }
   },
