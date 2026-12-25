@@ -15486,18 +15486,18 @@
         "last_reason": "Routine match preview, predictions, and probable lineups are explicitly excluded."
       },
       "url:https://thehardtackle.com/round-up/2026/12/25/everton-vs-sunderland-preview-prediction-probable-lineups-tactics-team-news-key-stats": {
-        "count": 1,
+        "count": 2,
         "title": "Everton vs Sunderland Preview: Prediction, Probable Lineups, Tactics, Team News & Key Stats",
         "link": "https://thehardtackle.com/round-up/2026/12/25/everton-vs-sunderland-preview-prediction-probable-lineups-tactics-team-news-key-stats",
-        "last_score": 10,
-        "last_reason": "Routine match preview, predictions, and probable lineups are explicitly excluded."
+        "last_score": 15,
+        "last_reason": "This is a routine match preview containing predictions, probable lineups, and tactics, which is explicitly excluded from publication."
       },
       "title:everton vs sunderland preview prediction probable lineups tactics team news & key stats": {
-        "count": 1,
+        "count": 2,
         "title": "Everton vs Sunderland Preview: Prediction, Probable Lineups, Tactics, Team News & Key Stats",
         "link": "https://thehardtackle.com/round-up/2026/12/25/everton-vs-sunderland-preview-prediction-probable-lineups-tactics-team-news-key-stats",
-        "last_score": 10,
-        "last_reason": "Routine match preview, predictions, and probable lineups are explicitly excluded."
+        "last_score": 15,
+        "last_reason": "This is a routine match preview containing predictions, probable lineups, and tactics, which is explicitly excluded from publication."
       }
     },
     "blacklist": {
@@ -25604,6 +25604,18 @@
         "link": "https://frenchfootballweekly.com/2026/12/25/manchester-united-wayne-rooney-demands-the-departure-of-four-executives",
         "rejections": 2,
         "reason": "Consists of generic opinion and pundit remarks rather than a formal club decision or official action."
+      },
+      "url:https://thehardtackle.com/round-up/2026/12/25/everton-vs-sunderland-preview-prediction-probable-lineups-tactics-team-news-key-stats": {
+        "title": "Everton vs Sunderland Preview: Prediction, Probable Lineups, Tactics, Team News & Key Stats",
+        "link": "https://thehardtackle.com/round-up/2026/12/25/everton-vs-sunderland-preview-prediction-probable-lineups-tactics-team-news-key-stats",
+        "rejections": 2,
+        "reason": "This is a routine match preview containing predictions, probable lineups, and tactics, which is explicitly excluded from publication."
+      },
+      "title:everton vs sunderland preview prediction probable lineups tactics team news & key stats": {
+        "title": "Everton vs Sunderland Preview: Prediction, Probable Lineups, Tactics, Team News & Key Stats",
+        "link": "https://thehardtackle.com/round-up/2026/12/25/everton-vs-sunderland-preview-prediction-probable-lineups-tactics-team-news-key-stats",
+        "rejections": 2,
+        "reason": "This is a routine match preview containing predictions, probable lineups, and tactics, which is explicitly excluded from publication."
       }
     }
   },
