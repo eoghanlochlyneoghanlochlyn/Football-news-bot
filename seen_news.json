@@ -15689,18 +15689,32 @@
         "last_reason": "Vague inquiry report lacking concrete details of a confirmed bid or negotiation."
       },
       "url:https://frenchfootballweekly.com/2026/12/25/kylian-mbappe-shocked-by-cedric-doumbe": {
-        "count": 1,
+        "count": 2,
         "title": "Kylian Mbappé shocked by Cédric Doumbé",
         "link": "https://frenchfootballweekly.com/2026/12/25/kylian-mbappe-shocked-by-cedric-doumbe",
         "last_score": 15,
-        "last_reason": "The story is about a non-football event involving a fighter and does not meet the football news threshold."
+        "last_reason": "The story is about a non-football event involving a boxer and lacks substantive football news value."
       },
       "title:kylian mbappé shocked by cédric doumbé": {
-        "count": 1,
+        "count": 2,
         "title": "Kylian Mbappé shocked by Cédric Doumbé",
         "link": "https://frenchfootballweekly.com/2026/12/25/kylian-mbappe-shocked-by-cedric-doumbe",
         "last_score": 15,
-        "last_reason": "The story is about a non-football event involving a fighter and does not meet the football news threshold."
+        "last_reason": "The story is about a non-football event involving a boxer and lacks substantive football news value."
+      },
+      "url:https://bulinews.com/mala": {
+        "count": 1,
+        "title": "Köln rule out January sale of El Mala despite major investment plans",
+        "link": "https://bulinews.com/mala",
+        "last_score": 45,
+        "last_reason": "The report merely states a club's stance against a routine January sale without a confirmed bid or major negotiation."
+      },
+      "title:köln rule out january sale of el mala despite major investment plans": {
+        "count": 1,
+        "title": "Köln rule out January sale of El Mala despite major investment plans",
+        "link": "https://bulinews.com/mala",
+        "last_score": 45,
+        "last_reason": "The report merely states a club's stance against a routine January sale without a confirmed bid or major negotiation."
       }
     },
     "blacklist": {
@@ -25411,6 +25425,18 @@
         "link": "https://bulinews.com/bayern-supposedly-inquire-for-brentford-sharp-shooter-igor-thiago",
         "rejections": 2,
         "reason": "Vague inquiry report lacking concrete details of a confirmed bid or negotiation."
+      },
+      "url:https://frenchfootballweekly.com/2026/12/25/kylian-mbappe-shocked-by-cedric-doumbe": {
+        "title": "Kylian Mbappé shocked by Cédric Doumbé",
+        "link": "https://frenchfootballweekly.com/2026/12/25/kylian-mbappe-shocked-by-cedric-doumbe",
+        "rejections": 2,
+        "reason": "The story is about a non-football event involving a boxer and lacks substantive football news value."
+      },
+      "title:kylian mbappé shocked by cédric doumbé": {
+        "title": "Kylian Mbappé shocked by Cédric Doumbé",
+        "link": "https://frenchfootballweekly.com/2026/12/25/kylian-mbappe-shocked-by-cedric-doumbe",
+        "rejections": 2,
+        "reason": "The story is about a non-football event involving a boxer and lacks substantive football news value."
       }
     }
   },
