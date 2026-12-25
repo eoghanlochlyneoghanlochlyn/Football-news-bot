@@ -15325,18 +15325,32 @@
         "last_reason": "The report is based on vague transfer interest without a concrete bid, official negotiation, or signed contract."
       },
       "url:https://bulinews.com/bayern-monitor-son-their-former-midfielder-for-summer-move": {
-        "count": 1,
+        "count": 2,
         "title": "FC Bayern monitor son of their former midfielder for summer move",
         "link": "https://bulinews.com/bayern-monitor-son-their-former-midfielder-for-summer-move",
-        "last_score": 63,
-        "last_reason": "Routine transfer speculation regarding a potential future summer move without a confirmed bid, signed contract, or decisive negotiation."
+        "last_score": 53,
+        "last_reason": "Routine transfer speculation about monitoring a player for a future summer move, lacking a confirmed bid or negotiation."
       },
       "title:fc bayern monitor son of their former midfielder for summer move": {
-        "count": 1,
+        "count": 2,
         "title": "FC Bayern monitor son of their former midfielder for summer move",
         "link": "https://bulinews.com/bayern-monitor-son-their-former-midfielder-for-summer-move",
-        "last_score": 63,
-        "last_reason": "Routine transfer speculation regarding a potential future summer move without a confirmed bid, signed contract, or decisive negotiation."
+        "last_score": 53,
+        "last_reason": "Routine transfer speculation about monitoring a player for a future summer move, lacking a confirmed bid or negotiation."
+      },
+      "url:https://frenchfootballweekly.com/2026/12/25/arsenal-must-break-the-bank-and-overtake-psg-for-antonio-nusa": {
+        "count": 1,
+        "title": "Arsenal must break the bank and overtake PSG for Antonio Nusa",
+        "link": "https://frenchfootballweekly.com/2026/12/25/arsenal-must-break-the-bank-and-overtake-psg-for-antonio-nusa",
+        "last_score": 48,
+        "last_reason": "Speculative opinion piece regarding transfer interest and past missed opportunities without any official bid or decisive negotiation."
+      },
+      "title:arsenal must break the bank and overtake psg for antonio nusa": {
+        "count": 1,
+        "title": "Arsenal must break the bank and overtake PSG for Antonio Nusa",
+        "link": "https://frenchfootballweekly.com/2026/12/25/arsenal-must-break-the-bank-and-overtake-psg-for-antonio-nusa",
+        "last_score": 48,
+        "last_reason": "Speculative opinion piece regarding transfer interest and past missed opportunities without any official bid or decisive negotiation."
       }
     },
     "blacklist": {
@@ -25779,6 +25793,18 @@
         "link": "https://frenchfootballweekly.com/2026/12/25/barca-risk-losing-one-of-la-masias-most-promising-strikers",
         "rejections": 2,
         "reason": "The report is based on vague transfer interest without a concrete bid, official negotiation, or signed contract."
+      },
+      "url:https://bulinews.com/bayern-monitor-son-their-former-midfielder-for-summer-move": {
+        "title": "FC Bayern monitor son of their former midfielder for summer move",
+        "link": "https://bulinews.com/bayern-monitor-son-their-former-midfielder-for-summer-move",
+        "rejections": 2,
+        "reason": "Routine transfer speculation about monitoring a player for a future summer move, lacking a confirmed bid or negotiation."
+      },
+      "title:fc bayern monitor son of their former midfielder for summer move": {
+        "title": "FC Bayern monitor son of their former midfielder for summer move",
+        "link": "https://bulinews.com/bayern-monitor-son-their-former-midfielder-for-summer-move",
+        "rejections": 2,
+        "reason": "Routine transfer speculation about monitoring a player for a future summer move, lacking a confirmed bid or negotiation."
       }
     }
   },
