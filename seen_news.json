@@ -1,11 +1,4 @@
 {
-  "https://www.bbc.co.uk/sport/football/articles/cm4gnnn93nzgo": {
-    "title": "Man Utd boss Pochettino happy with Rashford talks",
-    "normalized_title": "man utd boss pochettino happy with rashford talks",
-    "source": "BBC Sport",
-    "published": "2026-12-18T11:37:55+00:00",
-    "sent_at": "2026-12-18T11:40:58.109302+00:00"
-  },
   "https://www.fourfourtwo.com/person/player/is-matheus-cunha-injured-this-weekend-premier-league-injury-update": {
     "title": "Is Matheus Cunha injured this weekend? Premier League injury update",
     "normalized_title": "is matheus cunha injured this weekend premier league injury update",
@@ -15423,32 +15416,32 @@
         "last_reason": "Routine review interview and generic quotes from Jürgen Klopp without substantial or actionable news."
       },
       "url:https://as.com/futbol/primera/raphinha-no-es-una-locura-llegar-a-los-50-goles-f202612-n": {
-        "count": 1,
+        "count": 2,
         "title": "Raphinha: “No es una locura llegar a los 50 goles”",
         "link": "https://as.com/futbol/primera/raphinha-no-es-una-locura-llegar-a-los-50-goles-f202612-n",
-        "last_score": 45,
-        "last_reason": "Routine player interview discussing personal goals and ambitions, which falls under generic opinion and interviews."
+        "last_score": 30,
+        "last_reason": "Routine player interview discussing personal goals and ambitions."
       },
       "title:raphinha no es una locura llegar a los 50 goles": {
-        "count": 1,
+        "count": 2,
         "title": "Raphinha: “No es una locura llegar a los 50 goles”",
         "link": "https://as.com/futbol/primera/raphinha-no-es-una-locura-llegar-a-los-50-goles-f202612-n",
-        "last_score": 45,
-        "last_reason": "Routine player interview discussing personal goals and ambitions, which falls under generic opinion and interviews."
+        "last_score": 30,
+        "last_reason": "Routine player interview discussing personal goals and ambitions."
       },
       "url:https://www.caughtoffside.com/2026/12/25/arsenal-weigh-up-fresh-approach-for-26-year-old-champions-league-winning-attacker": {
-        "count": 1,
+        "count": 2,
         "title": "Arsenal weigh up fresh approach for 26-year-old Champions League-winning attacker",
         "link": "https://www.caughtoffside.com/2026/12/25/arsenal-weigh-up-fresh-approach-for-26-year-old-champions-league-winning-attacker",
-        "last_score": 58,
-        "last_reason": "Speculative transfer report regarding a potential future approach without an official bid or concrete negotiation."
+        "last_score": 48,
+        "last_reason": "Vague transfer speculation regarding Arsenal's interest in Vinicius Junior without any official bid or advanced negotiations reported."
       },
       "title:arsenal weigh up fresh approach for 26-year-old champions league-winning attacker": {
-        "count": 1,
+        "count": 2,
         "title": "Arsenal weigh up fresh approach for 26-year-old Champions League-winning attacker",
         "link": "https://www.caughtoffside.com/2026/12/25/arsenal-weigh-up-fresh-approach-for-26-year-old-champions-league-winning-attacker",
-        "last_score": 58,
-        "last_reason": "Speculative transfer report regarding a potential future approach without an official bid or concrete negotiation."
+        "last_score": 48,
+        "last_reason": "Vague transfer speculation regarding Arsenal's interest in Vinicius Junior without any official bid or advanced negotiations reported."
       }
     },
     "blacklist": {
@@ -25255,6 +25248,30 @@
         "link": "https://frenchfootballweekly.com/2026/12/25/germany-the-strong-message-from-jurgen-klopp-after-the-ordeal-of-jamal-musiala",
         "rejections": 2,
         "reason": "Routine review interview and generic quotes from Jürgen Klopp without substantial or actionable news."
+      },
+      "url:https://as.com/futbol/primera/raphinha-no-es-una-locura-llegar-a-los-50-goles-f202612-n": {
+        "title": "Raphinha: “No es una locura llegar a los 50 goles”",
+        "link": "https://as.com/futbol/primera/raphinha-no-es-una-locura-llegar-a-los-50-goles-f202612-n",
+        "rejections": 2,
+        "reason": "Routine player interview discussing personal goals and ambitions."
+      },
+      "title:raphinha no es una locura llegar a los 50 goles": {
+        "title": "Raphinha: “No es una locura llegar a los 50 goles”",
+        "link": "https://as.com/futbol/primera/raphinha-no-es-una-locura-llegar-a-los-50-goles-f202612-n",
+        "rejections": 2,
+        "reason": "Routine player interview discussing personal goals and ambitions."
+      },
+      "url:https://www.caughtoffside.com/2026/12/25/arsenal-weigh-up-fresh-approach-for-26-year-old-champions-league-winning-attacker": {
+        "title": "Arsenal weigh up fresh approach for 26-year-old Champions League-winning attacker",
+        "link": "https://www.caughtoffside.com/2026/12/25/arsenal-weigh-up-fresh-approach-for-26-year-old-champions-league-winning-attacker",
+        "rejections": 2,
+        "reason": "Vague transfer speculation regarding Arsenal's interest in Vinicius Junior without any official bid or advanced negotiations reported."
+      },
+      "title:arsenal weigh up fresh approach for 26-year-old champions league-winning attacker": {
+        "title": "Arsenal weigh up fresh approach for 26-year-old Champions League-winning attacker",
+        "link": "https://www.caughtoffside.com/2026/12/25/arsenal-weigh-up-fresh-approach-for-26-year-old-champions-league-winning-attacker",
+        "rejections": 2,
+        "reason": "Vague transfer speculation regarding Arsenal's interest in Vinicius Junior without any official bid or advanced negotiations reported."
       }
     }
   },
