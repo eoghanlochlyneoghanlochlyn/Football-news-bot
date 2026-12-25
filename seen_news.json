@@ -15766,18 +15766,18 @@
         "last_reason": "Generic opinion piece about youth players and tactical choices rather than an official club decision, transfer, or major news event."
       },
       "url:https://frenchfootballweekly.com/2026/12/25/trezeguet-advises-olise-to-stay-at-bayern": {
-        "count": 1,
+        "count": 2,
         "title": "Trezeguet advises Olise to stay at Bayern",
         "link": "https://frenchfootballweekly.com/2026/12/25/trezeguet-advises-olise-to-stay-at-bayern",
         "last_score": 28,
-        "last_reason": "This is generic opinion and advice from a former player, which falls under routine commentary rather than breaking or significant news."
+        "last_reason": "This is generic opinion and advice from a former player, which does not meet the threshold for important news."
       },
       "title:trezeguet advises olise to stay at bayern": {
-        "count": 1,
+        "count": 2,
         "title": "Trezeguet advises Olise to stay at Bayern",
         "link": "https://frenchfootballweekly.com/2026/12/25/trezeguet-advises-olise-to-stay-at-bayern",
         "last_score": 28,
-        "last_reason": "This is generic opinion and advice from a former player, which falls under routine commentary rather than breaking or significant news."
+        "last_reason": "This is generic opinion and advice from a former player, which does not meet the threshold for important news."
       }
     },
     "blacklist": {
@@ -26112,6 +26112,18 @@
         "link": "https://www.footballfancast.com/west-ham-even-bigger-talent-than-ajala-warming-the-bench-ezra-mayers",
         "rejections": 2,
         "reason": "Generic opinion piece about youth players and tactical choices rather than an official club decision, transfer, or major news event."
+      },
+      "url:https://frenchfootballweekly.com/2026/12/25/trezeguet-advises-olise-to-stay-at-bayern": {
+        "title": "Trezeguet advises Olise to stay at Bayern",
+        "link": "https://frenchfootballweekly.com/2026/12/25/trezeguet-advises-olise-to-stay-at-bayern",
+        "rejections": 2,
+        "reason": "This is generic opinion and advice from a former player, which does not meet the threshold for important news."
+      },
+      "title:trezeguet advises olise to stay at bayern": {
+        "title": "Trezeguet advises Olise to stay at Bayern",
+        "link": "https://frenchfootballweekly.com/2026/12/25/trezeguet-advises-olise-to-stay-at-bayern",
+        "rejections": 2,
+        "reason": "This is generic opinion and advice from a former player, which does not meet the threshold for important news."
       }
     }
   },
