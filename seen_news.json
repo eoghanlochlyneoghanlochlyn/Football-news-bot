@@ -15353,18 +15353,18 @@
         "last_reason": "Opinion-based speculation regarding potential transfer interest and squad building without official bids or confirmed negotiations."
       },
       "url:https://as.com/futbol/mas_futbol/el-laberinto-de-rachad-f202612-n": {
-        "count": 1,
+        "count": 2,
         "title": "El laberinto de Rachad",
         "link": "https://as.com/futbol/mas_futbol/el-laberinto-de-rachad-f202612-n",
         "last_score": 45,
-        "last_reason": "The article discusses a player's long-term injury struggles and career background without announcing a major new development, immediate transfer, or decisive club action."
+        "last_reason": "The summary discusses a player's long-term injury struggles and career background rather than a fresh, significant availability or suspension update."
       },
       "title:el laberinto de rachad": {
-        "count": 1,
+        "count": 2,
         "title": "El laberinto de Rachad",
         "link": "https://as.com/futbol/mas_futbol/el-laberinto-de-rachad-f202612-n",
         "last_score": 45,
-        "last_reason": "The article discusses a player's long-term injury struggles and career background without announcing a major new development, immediate transfer, or decisive club action."
+        "last_reason": "The summary discusses a player's long-term injury struggles and career background rather than a fresh, significant availability or suspension update."
       }
     },
     "blacklist": {
@@ -25831,6 +25831,18 @@
         "link": "https://frenchfootballweekly.com/2026/12/25/arsenal-must-break-the-bank-and-overtake-psg-for-antonio-nusa",
         "rejections": 2,
         "reason": "Opinion-based speculation regarding potential transfer interest and squad building without official bids or confirmed negotiations."
+      },
+      "url:https://as.com/futbol/mas_futbol/el-laberinto-de-rachad-f202612-n": {
+        "title": "El laberinto de Rachad",
+        "link": "https://as.com/futbol/mas_futbol/el-laberinto-de-rachad-f202612-n",
+        "rejections": 2,
+        "reason": "The summary discusses a player's long-term injury struggles and career background rather than a fresh, significant availability or suspension update."
+      },
+      "title:el laberinto de rachad": {
+        "title": "El laberinto de Rachad",
+        "link": "https://as.com/futbol/mas_futbol/el-laberinto-de-rachad-f202612-n",
+        "rejections": 2,
+        "reason": "The summary discusses a player's long-term injury struggles and career background rather than a fresh, significant availability or suspension update."
       }
     }
   },
