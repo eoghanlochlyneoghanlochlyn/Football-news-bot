@@ -15724,18 +15724,32 @@
         "last_reason": "The story is about a player's hairstyle during vacation, which is trivial social media content and does not meet the threshold for important football news."
       },
       "url:https://as.com/futbol/fotorrelato/las-imagenes-de-lamine-yamal-en-el-combate-de-dubai-f202612-f": {
-        "count": 1,
+        "count": 2,
         "title": "Las imágenes de Lamine Yamal en el combate de Dubái",
         "link": "https://as.com/futbol/fotorrelato/las-imagenes-de-lamine-yamal-en-el-combate-de-dubai-f202612-f",
-        "last_score": 15,
-        "last_reason": "The story is about a player attending a non-football event and lacks meaningful news value regarding club or match developments."
+        "last_score": 20,
+        "last_reason": "Lifestyle and personal appearance news involving a player outside of football context, lacking news value."
       },
       "title:las imágenes de lamine yamal en el combate de dubái": {
-        "count": 1,
+        "count": 2,
         "title": "Las imágenes de Lamine Yamal en el combate de Dubái",
         "link": "https://as.com/futbol/fotorrelato/las-imagenes-de-lamine-yamal-en-el-combate-de-dubai-f202612-f",
+        "last_score": 20,
+        "last_reason": "Lifestyle and personal appearance news involving a player outside of football context, lacking news value."
+      },
+      "url:https://football-italia.net/serie-a-as-christmas-films": {
+        "count": 1,
+        "title": "Serie A as Christmas films: From Lazio’s Wonderful Life to Inter’s Die Hard",
+        "link": "https://football-italia.net/serie-a-as-christmas-films",
         "last_score": 15,
-        "last_reason": "The story is about a player attending a non-football event and lacks meaningful news value regarding club or match developments."
+        "last_reason": "Generic opinion and festive comparison piece without significant news value."
+      },
+      "title:serie a as christmas films from lazios wonderful life to inters die hard": {
+        "count": 1,
+        "title": "Serie A as Christmas films: From Lazio’s Wonderful Life to Inter’s Die Hard",
+        "link": "https://football-italia.net/serie-a-as-christmas-films",
+        "last_score": 15,
+        "last_reason": "Generic opinion and festive comparison piece without significant news value."
       }
     },
     "blacklist": {
@@ -26034,6 +26048,18 @@
         "link": "https://as.com/futbol/videos/el-cambio-de-look-de-vincius-junior-que-ya-es-viral-en-redes-f202612-v",
         "rejections": 2,
         "reason": "The story is about a player's hairstyle during vacation, which is trivial social media content and does not meet the threshold for important football news."
+      },
+      "url:https://as.com/futbol/fotorrelato/las-imagenes-de-lamine-yamal-en-el-combate-de-dubai-f202612-f": {
+        "title": "Las imágenes de Lamine Yamal en el combate de Dubái",
+        "link": "https://as.com/futbol/fotorrelato/las-imagenes-de-lamine-yamal-en-el-combate-de-dubai-f202612-f",
+        "rejections": 2,
+        "reason": "Lifestyle and personal appearance news involving a player outside of football context, lacking news value."
+      },
+      "title:las imágenes de lamine yamal en el combate de dubái": {
+        "title": "Las imágenes de Lamine Yamal en el combate de Dubái",
+        "link": "https://as.com/futbol/fotorrelato/las-imagenes-de-lamine-yamal-en-el-combate-de-dubai-f202612-f",
+        "rejections": 2,
+        "reason": "Lifestyle and personal appearance news involving a player outside of football context, lacking news value."
       }
     }
   },
