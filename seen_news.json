@@ -15339,18 +15339,18 @@
         "last_reason": "Routine transfer speculation about monitoring a player for a future summer move, lacking a confirmed bid or negotiation."
       },
       "url:https://frenchfootballweekly.com/2026/12/25/arsenal-must-break-the-bank-and-overtake-psg-for-antonio-nusa": {
-        "count": 1,
+        "count": 2,
         "title": "Arsenal must break the bank and overtake PSG for Antonio Nusa",
         "link": "https://frenchfootballweekly.com/2026/12/25/arsenal-must-break-the-bank-and-overtake-psg-for-antonio-nusa",
-        "last_score": 48,
-        "last_reason": "Speculative opinion piece regarding transfer interest and past missed opportunities without any official bid or decisive negotiation."
+        "last_score": 43,
+        "last_reason": "Opinion-based speculation regarding potential transfer interest and squad building without official bids or confirmed negotiations."
       },
       "title:arsenal must break the bank and overtake psg for antonio nusa": {
-        "count": 1,
+        "count": 2,
         "title": "Arsenal must break the bank and overtake PSG for Antonio Nusa",
         "link": "https://frenchfootballweekly.com/2026/12/25/arsenal-must-break-the-bank-and-overtake-psg-for-antonio-nusa",
-        "last_score": 48,
-        "last_reason": "Speculative opinion piece regarding transfer interest and past missed opportunities without any official bid or decisive negotiation."
+        "last_score": 43,
+        "last_reason": "Opinion-based speculation regarding potential transfer interest and squad building without official bids or confirmed negotiations."
       }
     },
     "blacklist": {
@@ -25805,6 +25805,18 @@
         "link": "https://bulinews.com/bayern-monitor-son-their-former-midfielder-for-summer-move",
         "rejections": 2,
         "reason": "Routine transfer speculation about monitoring a player for a future summer move, lacking a confirmed bid or negotiation."
+      },
+      "url:https://frenchfootballweekly.com/2026/12/25/arsenal-must-break-the-bank-and-overtake-psg-for-antonio-nusa": {
+        "title": "Arsenal must break the bank and overtake PSG for Antonio Nusa",
+        "link": "https://frenchfootballweekly.com/2026/12/25/arsenal-must-break-the-bank-and-overtake-psg-for-antonio-nusa",
+        "rejections": 2,
+        "reason": "Opinion-based speculation regarding potential transfer interest and squad building without official bids or confirmed negotiations."
+      },
+      "title:arsenal must break the bank and overtake psg for antonio nusa": {
+        "title": "Arsenal must break the bank and overtake PSG for Antonio Nusa",
+        "link": "https://frenchfootballweekly.com/2026/12/25/arsenal-must-break-the-bank-and-overtake-psg-for-antonio-nusa",
+        "rejections": 2,
+        "reason": "Opinion-based speculation regarding potential transfer interest and squad building without official bids or confirmed negotiations."
       }
     }
   },
