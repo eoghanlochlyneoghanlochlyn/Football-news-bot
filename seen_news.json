@@ -15542,18 +15542,18 @@
         "last_reason": "The report only mentions vague interest from clubs in a young player without concrete bids, negotiations, or a signed contract."
       },
       "url:https://bulinews.com/marseille-keen-elversberg-striker-david-mokwa-potential-replacement-for-bayern-linked-gouiri": {
-        "count": 1,
+        "count": 2,
         "title": "Marseille keen on Elversberg striker David Mokwa as potential replacement for Bayern-linked Gouiri",
         "link": "https://bulinews.com/marseille-keen-elversberg-striker-david-mokwa-potential-replacement-for-bayern-linked-gouiri",
         "last_score": 53,
-        "last_reason": "The summary only mentions vague transfer interest from French media without concrete negotiations, official bids, or a signed contract."
+        "last_reason": "The summary only mentions vague transfer interest from French media without any confirmed bids, signed contracts, or decisive negotiations."
       },
       "title:marseille keen on elversberg striker david mokwa as potential replacement for bayern-linked gouiri": {
-        "count": 1,
+        "count": 2,
         "title": "Marseille keen on Elversberg striker David Mokwa as potential replacement for Bayern-linked Gouiri",
         "link": "https://bulinews.com/marseille-keen-elversberg-striker-david-mokwa-potential-replacement-for-bayern-linked-gouiri",
         "last_score": 53,
-        "last_reason": "The summary only mentions vague transfer interest from French media without concrete negotiations, official bids, or a signed contract."
+        "last_reason": "The summary only mentions vague transfer interest from French media without any confirmed bids, signed contracts, or decisive negotiations."
       }
     },
     "blacklist": {
@@ -25696,6 +25696,18 @@
         "link": "https://bulinews.com/dortmund-stuttgart-and-leverkusen-pursuing-16-year-old-croatian-gem-jezic",
         "rejections": 2,
         "reason": "The report only mentions vague interest from clubs in a young player without concrete bids, negotiations, or a signed contract."
+      },
+      "url:https://bulinews.com/marseille-keen-elversberg-striker-david-mokwa-potential-replacement-for-bayern-linked-gouiri": {
+        "title": "Marseille keen on Elversberg striker David Mokwa as potential replacement for Bayern-linked Gouiri",
+        "link": "https://bulinews.com/marseille-keen-elversberg-striker-david-mokwa-potential-replacement-for-bayern-linked-gouiri",
+        "rejections": 2,
+        "reason": "The summary only mentions vague transfer interest from French media without any confirmed bids, signed contracts, or decisive negotiations."
+      },
+      "title:marseille keen on elversberg striker david mokwa as potential replacement for bayern-linked gouiri": {
+        "title": "Marseille keen on Elversberg striker David Mokwa as potential replacement for Bayern-linked Gouiri",
+        "link": "https://bulinews.com/marseille-keen-elversberg-striker-david-mokwa-potential-replacement-for-bayern-linked-gouiri",
+        "rejections": 2,
+        "reason": "The summary only mentions vague transfer interest from French media without any confirmed bids, signed contracts, or decisive negotiations."
       }
     }
   },
