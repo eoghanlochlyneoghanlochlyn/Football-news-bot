@@ -15542,18 +15542,18 @@
         "last_reason": "This is a routine match result report for a league fixture, which falls under match results rather than major news."
       },
       "url:https://www.fourfourtwo.com/quiz/quickfire-quiz-275": {
-        "count": 1,
+        "count": 2,
         "title": "Quickfire Quiz 275: Can you answer 10 questions in 90 seconds?",
         "link": "https://www.fourfourtwo.com/quiz/quickfire-quiz-275",
         "last_score": 10,
-        "last_reason": "This is a routine trivia quiz and promotional content, which is excluded from publication."
+        "last_reason": "This is a routine football trivia quiz and promotional content, which is excluded from publication."
       },
       "title:quickfire quiz 275 can you answer 10 questions in 90 seconds": {
-        "count": 1,
+        "count": 2,
         "title": "Quickfire Quiz 275: Can you answer 10 questions in 90 seconds?",
         "link": "https://www.fourfourtwo.com/quiz/quickfire-quiz-275",
         "last_score": 10,
-        "last_reason": "This is a routine trivia quiz and promotional content, which is excluded from publication."
+        "last_reason": "This is a routine football trivia quiz and promotional content, which is excluded from publication."
       }
     },
     "blacklist": {
@@ -24844,6 +24844,18 @@
         "link": "https://frenchfootballweekly.com/2026/12/25/serie-a-atalanta-and-napoli-part-back-to-back",
         "rejections": 2,
         "reason": "This is a routine match result report for a league fixture, which falls under match results rather than major news."
+      },
+      "url:https://www.fourfourtwo.com/quiz/quickfire-quiz-275": {
+        "title": "Quickfire Quiz 275: Can you answer 10 questions in 90 seconds?",
+        "link": "https://www.fourfourtwo.com/quiz/quickfire-quiz-275",
+        "rejections": 2,
+        "reason": "This is a routine football trivia quiz and promotional content, which is excluded from publication."
+      },
+      "title:quickfire quiz 275 can you answer 10 questions in 90 seconds": {
+        "title": "Quickfire Quiz 275: Can you answer 10 questions in 90 seconds?",
+        "link": "https://www.fourfourtwo.com/quiz/quickfire-quiz-275",
+        "rejections": 2,
+        "reason": "This is a routine football trivia quiz and promotional content, which is excluded from publication."
       }
     }
   },
