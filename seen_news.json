@@ -15738,18 +15738,18 @@
         "last_reason": "Lifestyle and personal appearance news involving a player outside of football context, lacking news value."
       },
       "url:https://football-italia.net/serie-a-as-christmas-films": {
-        "count": 1,
+        "count": 2,
         "title": "Serie A as Christmas films: From Lazio’s Wonderful Life to Inter’s Die Hard",
         "link": "https://football-italia.net/serie-a-as-christmas-films",
         "last_score": 15,
-        "last_reason": "Generic opinion and festive comparison piece without significant news value."
+        "last_reason": "This is a festive entertainment feature and opinion piece comparing Serie A clubs to Christmas movies, which falls under generic opinion and editorial content rather than hard news."
       },
       "title:serie a as christmas films from lazios wonderful life to inters die hard": {
-        "count": 1,
+        "count": 2,
         "title": "Serie A as Christmas films: From Lazio’s Wonderful Life to Inter’s Die Hard",
         "link": "https://football-italia.net/serie-a-as-christmas-films",
         "last_score": 15,
-        "last_reason": "Generic opinion and festive comparison piece without significant news value."
+        "last_reason": "This is a festive entertainment feature and opinion piece comparing Serie A clubs to Christmas movies, which falls under generic opinion and editorial content rather than hard news."
       }
     },
     "blacklist": {
@@ -26060,6 +26060,18 @@
         "link": "https://as.com/futbol/fotorrelato/las-imagenes-de-lamine-yamal-en-el-combate-de-dubai-f202612-f",
         "rejections": 2,
         "reason": "Lifestyle and personal appearance news involving a player outside of football context, lacking news value."
+      },
+      "url:https://football-italia.net/serie-a-as-christmas-films": {
+        "title": "Serie A as Christmas films: From Lazio’s Wonderful Life to Inter’s Die Hard",
+        "link": "https://football-italia.net/serie-a-as-christmas-films",
+        "rejections": 2,
+        "reason": "This is a festive entertainment feature and opinion piece comparing Serie A clubs to Christmas movies, which falls under generic opinion and editorial content rather than hard news."
+      },
+      "title:serie a as christmas films from lazios wonderful life to inters die hard": {
+        "title": "Serie A as Christmas films: From Lazio’s Wonderful Life to Inter’s Die Hard",
+        "link": "https://football-italia.net/serie-a-as-christmas-films",
+        "rejections": 2,
+        "reason": "This is a festive entertainment feature and opinion piece comparing Serie A clubs to Christmas movies, which falls under generic opinion and editorial content rather than hard news."
       }
     }
   },
