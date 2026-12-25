@@ -15612,18 +15612,18 @@
         "last_reason": "The article is based on routine pundit opinion and speculation regarding player interest, which does not meet the publication threshold."
       },
       "url:https://thehardtackle.com/transfer-news/2026/12/25/liverpool-manchester-united-in-transfer-tussle-to-sign-ben-white": {
-        "count": 1,
+        "count": 2,
         "title": "Liverpool, Manchester United in transfer tussle to sign Ben White",
         "link": "https://thehardtackle.com/transfer-news/2026/12/25/liverpool-manchester-united-in-transfer-tussle-to-sign-ben-white",
-        "last_score": 43,
-        "last_reason": "Routine transfer speculation and vague interest without any confirmed bid, negotiation, or official club action."
+        "last_score": 38,
+        "last_reason": "Routine transfer speculation and vague interest without official bids or decisive negotiations."
       },
       "title:liverpool manchester united in transfer tussle to sign ben white": {
-        "count": 1,
+        "count": 2,
         "title": "Liverpool, Manchester United in transfer tussle to sign Ben White",
         "link": "https://thehardtackle.com/transfer-news/2026/12/25/liverpool-manchester-united-in-transfer-tussle-to-sign-ben-white",
-        "last_score": 43,
-        "last_reason": "Routine transfer speculation and vague interest without any confirmed bid, negotiation, or official club action."
+        "last_score": 38,
+        "last_reason": "Routine transfer speculation and vague interest without official bids or decisive negotiations."
       }
     },
     "blacklist": {
@@ -24974,6 +24974,18 @@
         "link": "https://thehardtackle.com/reactions/michael-owen-urges-rio-ngumoha-to-snub-bayern-munich-and-focus-on-liverpool-career",
         "rejections": 2,
         "reason": "The article is based on routine pundit opinion and speculation regarding player interest, which does not meet the publication threshold."
+      },
+      "url:https://thehardtackle.com/transfer-news/2026/12/25/liverpool-manchester-united-in-transfer-tussle-to-sign-ben-white": {
+        "title": "Liverpool, Manchester United in transfer tussle to sign Ben White",
+        "link": "https://thehardtackle.com/transfer-news/2026/12/25/liverpool-manchester-united-in-transfer-tussle-to-sign-ben-white",
+        "rejections": 2,
+        "reason": "Routine transfer speculation and vague interest without official bids or decisive negotiations."
+      },
+      "title:liverpool manchester united in transfer tussle to sign ben white": {
+        "title": "Liverpool, Manchester United in transfer tussle to sign Ben White",
+        "link": "https://thehardtackle.com/transfer-news/2026/12/25/liverpool-manchester-united-in-transfer-tussle-to-sign-ben-white",
+        "rejections": 2,
+        "reason": "Routine transfer speculation and vague interest without official bids or decisive negotiations."
       }
     }
   },
