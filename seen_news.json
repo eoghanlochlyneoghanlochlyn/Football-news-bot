@@ -15528,18 +15528,18 @@
         "last_reason": "The text describes speculative transfer interest rather than an official transfer, confirmed bid, or decisive negotiation meeting the editorial threshold."
       },
       "url:https://frenchfootballweekly.com/2026/12/25/serie-a-atalanta-and-napoli-part-back-to-back": {
-        "count": 1,
+        "count": 2,
         "title": "Serie A: Atalanta and Napoli part back to back",
         "link": "https://frenchfootballweekly.com/2026/12/25/serie-a-atalanta-and-napoli-part-back-to-back",
-        "last_score": 30,
-        "last_reason": "This is a routine match result report for a league game, which is excluded as the channel handles match results separately."
+        "last_score": 35,
+        "last_reason": "This is a routine match result report for a league fixture, which falls under match results rather than major news."
       },
       "title:serie a atalanta and napoli part back to back": {
-        "count": 1,
+        "count": 2,
         "title": "Serie A: Atalanta and Napoli part back to back",
         "link": "https://frenchfootballweekly.com/2026/12/25/serie-a-atalanta-and-napoli-part-back-to-back",
-        "last_score": 30,
-        "last_reason": "This is a routine match result report for a league game, which is excluded as the channel handles match results separately."
+        "last_score": 35,
+        "last_reason": "This is a routine match result report for a league fixture, which falls under match results rather than major news."
       }
     },
     "blacklist": {
@@ -24818,6 +24818,18 @@
         "link": "https://frenchfootballweekly.com/2026/12/24/bayern-munich-push-hard-to-recruit-rio-ngumoha",
         "rejections": 2,
         "reason": "The text describes speculative transfer interest rather than an official transfer, confirmed bid, or decisive negotiation meeting the editorial threshold."
+      },
+      "url:https://frenchfootballweekly.com/2026/12/25/serie-a-atalanta-and-napoli-part-back-to-back": {
+        "title": "Serie A: Atalanta and Napoli part back to back",
+        "link": "https://frenchfootballweekly.com/2026/12/25/serie-a-atalanta-and-napoli-part-back-to-back",
+        "rejections": 2,
+        "reason": "This is a routine match result report for a league fixture, which falls under match results rather than major news."
+      },
+      "title:serie a atalanta and napoli part back to back": {
+        "title": "Serie A: Atalanta and Napoli part back to back",
+        "link": "https://frenchfootballweekly.com/2026/12/25/serie-a-atalanta-and-napoli-part-back-to-back",
+        "rejections": 2,
+        "reason": "This is a routine match result report for a league fixture, which falls under match results rather than major news."
       }
     }
   },
