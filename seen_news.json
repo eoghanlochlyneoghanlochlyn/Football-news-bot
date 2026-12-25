@@ -1,11 +1,4 @@
 {
-  "https://football-italia.net/ravanelli-juventus-players-spalletti-betray": {
-    "title": "Ravanelli: Fearful Juventus players are ‘betraying’ Spalletti",
-    "normalized_title": "ravanelli fearful juventus players are betraying spalletti",
-    "source": "Football Italia",
-    "published": "2026-12-18T11:50:08+00:00",
-    "sent_at": "2026-12-18T11:51:10.696556+00:00"
-  },
   "https://as.com/futbol/primera/rueda-de-prensa-de-flick-en-directo-declaraciones-previas-al-barcelona-real-sociedad-de-laliga-ea-sports-en-vivo-f202612-d": {
     "title": "Rueda de prensa de Flick, en directo: declaraciones previas al Barcelona - Real Sociedad de LaLiga EA Sports, en vivo",
     "normalized_title": "rueda de prensa de flick en directo declaraciones previas al barcelona - real sociedad de laliga ea sports en vivo",
@@ -15428,6 +15421,20 @@
         "link": "https://www.caughtoffside.com/2026/12/25/arsenal-weigh-up-fresh-approach-for-26-year-old-champions-league-winning-attacker",
         "last_score": 48,
         "last_reason": "Vague transfer speculation regarding Arsenal's interest in Vinicius Junior without any official bid or advanced negotiations reported."
+      },
+      "url:https://www.fourfourtwo.com/quiz/friday-football-quiz-251226": {
+        "count": 1,
+        "title": "Friday Football Quiz, episode 147: Can you get 20 correct answers?",
+        "link": "https://www.fourfourtwo.com/quiz/friday-football-quiz-251226",
+        "last_score": 0,
+        "last_reason": "This is a routine trivia quiz article, which falls under explicitly excluded content types."
+      },
+      "title:friday football quiz episode 147 can you get 20 correct answers": {
+        "count": 1,
+        "title": "Friday Football Quiz, episode 147: Can you get 20 correct answers?",
+        "link": "https://www.fourfourtwo.com/quiz/friday-football-quiz-251226",
+        "last_score": 0,
+        "last_reason": "This is a routine trivia quiz article, which falls under explicitly excluded content types."
       }
     },
     "blacklist": {
