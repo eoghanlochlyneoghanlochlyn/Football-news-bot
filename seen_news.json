@@ -15570,32 +15570,46 @@
         "last_reason": "This is a routine match report or live update lacking significant news value beyond the game itself."
       },
       "url:https://thehardtackle.com/transfer-news/2026/12/25/as-roma-register-interest-in-patrick-dorgu-eyeing-january-loan-deal": {
-        "count": 1,
+        "count": 2,
         "title": "AS Roma register interest in Patrick Dorgu, eyeing January loan deal",
         "link": "https://thehardtackle.com/transfer-news/2026/12/25/as-roma-register-interest-in-patrick-dorgu-eyeing-january-loan-deal",
         "last_score": 45,
-        "last_reason": "Routine transfer speculation regarding vague interest without a confirmed bid or decisive negotiation."
+        "last_reason": "Vague transfer speculation and interest without a confirmed bid, signed contract, or decisive negotiation."
       },
       "title:as roma register interest in patrick dorgu eyeing january loan deal": {
-        "count": 1,
+        "count": 2,
         "title": "AS Roma register interest in Patrick Dorgu, eyeing January loan deal",
         "link": "https://thehardtackle.com/transfer-news/2026/12/25/as-roma-register-interest-in-patrick-dorgu-eyeing-january-loan-deal",
         "last_score": 45,
-        "last_reason": "Routine transfer speculation regarding vague interest without a confirmed bid or decisive negotiation."
+        "last_reason": "Vague transfer speculation and interest without a confirmed bid, signed contract, or decisive negotiation."
       },
       "url:https://thehardtackle.com/transfer-news/2026/12/25/fenerbahce-line-up-january-move-for-emiliano-buendia": {
-        "count": 1,
+        "count": 2,
         "title": "Fenerbahce line up January move for Emiliano Buendia",
         "link": "https://thehardtackle.com/transfer-news/2026/12/25/fenerbahce-line-up-january-move-for-emiliano-buendia",
         "last_score": 45,
-        "last_reason": "Routine transfer speculation regarding vague interest and a potential future move."
+        "last_reason": "Routine transfer speculation regarding a January move without a confirmed bid or advanced negotiation."
       },
       "title:fenerbahce line up january move for emiliano buendia": {
-        "count": 1,
+        "count": 2,
         "title": "Fenerbahce line up January move for Emiliano Buendia",
         "link": "https://thehardtackle.com/transfer-news/2026/12/25/fenerbahce-line-up-january-move-for-emiliano-buendia",
         "last_score": 45,
-        "last_reason": "Routine transfer speculation regarding vague interest and a potential future move."
+        "last_reason": "Routine transfer speculation regarding a January move without a confirmed bid or advanced negotiation."
+      },
+      "url:https://thehardtackle.com/reactions/michael-owen-urges-rio-ngumoha-to-snub-bayern-munich-and-focus-on-liverpool-career": {
+        "count": 1,
+        "title": "Michael Owen urges Rio Ngumoha to snub Bayern Munich and focus on Liverpool career",
+        "link": "https://thehardtackle.com/reactions/michael-owen-urges-rio-ngumoha-to-snub-bayern-munich-and-focus-on-liverpool-career",
+        "last_score": 48,
+        "last_reason": "Routine opinion and advice from a former player regarding transfer interest, not a confirmed transfer or decisive negotiation."
+      },
+      "title:michael owen urges rio ngumoha to snub bayern munich and focus on liverpool career": {
+        "count": 1,
+        "title": "Michael Owen urges Rio Ngumoha to snub Bayern Munich and focus on Liverpool career",
+        "link": "https://thehardtackle.com/reactions/michael-owen-urges-rio-ngumoha-to-snub-bayern-munich-and-focus-on-liverpool-career",
+        "last_score": 48,
+        "last_reason": "Routine opinion and advice from a former player regarding transfer interest, not a confirmed transfer or decisive negotiation."
       }
     },
     "blacklist": {
@@ -24910,6 +24924,30 @@
         "link": "https://frenchfootballweekly.com/2026/12/25/liga-fc-barcelona-is-outnumbered-against-real-sociedad",
         "rejections": 2,
         "reason": "This is a routine match report or live update lacking significant news value beyond the game itself."
+      },
+      "url:https://thehardtackle.com/transfer-news/2026/12/25/as-roma-register-interest-in-patrick-dorgu-eyeing-january-loan-deal": {
+        "title": "AS Roma register interest in Patrick Dorgu, eyeing January loan deal",
+        "link": "https://thehardtackle.com/transfer-news/2026/12/25/as-roma-register-interest-in-patrick-dorgu-eyeing-january-loan-deal",
+        "rejections": 2,
+        "reason": "Vague transfer speculation and interest without a confirmed bid, signed contract, or decisive negotiation."
+      },
+      "title:as roma register interest in patrick dorgu eyeing january loan deal": {
+        "title": "AS Roma register interest in Patrick Dorgu, eyeing January loan deal",
+        "link": "https://thehardtackle.com/transfer-news/2026/12/25/as-roma-register-interest-in-patrick-dorgu-eyeing-january-loan-deal",
+        "rejections": 2,
+        "reason": "Vague transfer speculation and interest without a confirmed bid, signed contract, or decisive negotiation."
+      },
+      "url:https://thehardtackle.com/transfer-news/2026/12/25/fenerbahce-line-up-january-move-for-emiliano-buendia": {
+        "title": "Fenerbahce line up January move for Emiliano Buendia",
+        "link": "https://thehardtackle.com/transfer-news/2026/12/25/fenerbahce-line-up-january-move-for-emiliano-buendia",
+        "rejections": 2,
+        "reason": "Routine transfer speculation regarding a January move without a confirmed bid or advanced negotiation."
+      },
+      "title:fenerbahce line up january move for emiliano buendia": {
+        "title": "Fenerbahce line up January move for Emiliano Buendia",
+        "link": "https://thehardtackle.com/transfer-news/2026/12/25/fenerbahce-line-up-january-move-for-emiliano-buendia",
+        "rejections": 2,
+        "reason": "Routine transfer speculation regarding a January move without a confirmed bid or advanced negotiation."
       }
     }
   },
