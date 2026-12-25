@@ -1,18 +1,4 @@
 {
-  "https://bulinews.com/2-bundesliga-preview-energie-cottbus-holstein-kiel": {
-    "title": "2. Bundesliga Preview: Energie Cottbus vs. Holstein Kiel",
-    "normalized_title": "2 bundesliga preview energie cottbus vs holstein kiel",
-    "source": "Bulinews",
-    "published": "2026-12-18T07:57:00+00:00",
-    "sent_at": "2026-12-18T08:01:14.683284+00:00"
-  },
-  "https://www.fourfourtwo.com/competition/brighton-and-leeds-double-up-plus-chelsea-star-brought-back-in-from-the-cold-the-best-fpl-free-hit-xi-for-gameweek-16": {
-    "title": "Brighton and Leeds double-up plus Chelsea star brought back in from the cold: The best FPL Free Hit XI for Gameweek 16",
-    "normalized_title": "brighton and leeds double-up plus chelsea star brought back in from the cold the best fpl free hit xi for gameweek 16",
-    "source": "FourFourTwo",
-    "published": "2026-12-18T08:00:00+00:00",
-    "sent_at": "2026-12-18T08:05:52.268980+00:00"
-  },
   "https://bulinews.com/2-bundesliga-preview-1-nurnberg-vfl-osnabruck": {
     "title": "2. Bundesliga Preview: 1. FC Nürnberg vs. VfL Osnabrück",
     "normalized_title": "2 bundesliga preview 1 fc nürnberg vs vfl osnabrück",
@@ -15491,6 +15477,20 @@
         "link": "https://thehardtackle.com/transfer-news/2026/12/25/liverpool-line-up-loan-move-for-alejandro-balde-barcelona-want-permanent-exit",
         "last_score": 63,
         "last_reason": "Routine transfer speculation regarding a loan move without an official bid, agreement, or decisive negotiation."
+      },
+      "url:https://as.com/futbol/navidad-de-campeones-en-can-barca-f202612-n": {
+        "count": 1,
+        "title": "Navidad de campeones en Can Barça",
+        "link": "https://as.com/futbol/navidad-de-campeones-en-can-barca-f202612-n",
+        "last_score": 38,
+        "last_reason": "Review of the club's past year achievements, trophies, and awards, lacking a distinct timely news event."
+      },
+      "title:navidad de campeones en can barça": {
+        "count": 1,
+        "title": "Navidad de campeones en Can Barça",
+        "link": "https://as.com/futbol/navidad-de-campeones-en-can-barca-f202612-n",
+        "last_score": 38,
+        "last_reason": "Review of the club's past year achievements, trophies, and awards, lacking a distinct timely news event."
       }
     },
     "blacklist": {
@@ -26469,5 +26469,12 @@
     "source": "French Football Weekly",
     "published": "2026-12-25T07:20:21+00:00",
     "sent_at": "2026-12-25T07:21:06.199074+00:00"
+  },
+  "https://as.com/futbol/el-madrid-no-contempla-el-regreso-de-mastantuono-f202612-n": {
+    "title": "El Madrid no contempla el regreso de Mastantuono",
+    "normalized_title": "el madrid no contempla el regreso de mastantuono",
+    "source": "AS - Real Madrid",
+    "published": "2026-12-25T08:01:32+00:00",
+    "sent_at": "2026-12-25T08:06:03.994921+00:00"
   }
 }
