@@ -15283,18 +15283,18 @@
         "last_reason": "The summary discusses tactical choices and a player's minutes on the pitch, which falls under generic opinion or team analysis rather than major news."
       },
       "url:https://frenchfootballweekly.com/2026/12/25/200-pantettoni-400-bottles-of-wine-gattusos-gifts-to-lazio-employees": {
-        "count": 1,
+        "count": 2,
         "title": "200 pantettoni, 400 bottles of wine… Gattuso’s gifts to Lazio employees",
         "link": "https://frenchfootballweekly.com/2026/12/25/200-pantettoni-400-bottles-of-wine-gattusos-gifts-to-lazio-employees",
-        "last_score": 65,
-        "last_reason": "The item describes a holiday gift gesture by the manager to club employees, which is a minor human-interest anecdote rather than a significant club decision or major news event."
+        "last_score": 35,
+        "last_reason": "This is a human interest anecdote about gifts, not a significant sporting, governance, or administrative development."
       },
       "title:200 pantettoni 400 bottles of wine… gattusos gifts to lazio employees": {
-        "count": 1,
+        "count": 2,
         "title": "200 pantettoni, 400 bottles of wine… Gattuso’s gifts to Lazio employees",
         "link": "https://frenchfootballweekly.com/2026/12/25/200-pantettoni-400-bottles-of-wine-gattusos-gifts-to-lazio-employees",
-        "last_score": 65,
-        "last_reason": "The item describes a holiday gift gesture by the manager to club employees, which is a minor human-interest anecdote rather than a significant club decision or major news event."
+        "last_score": 35,
+        "last_reason": "This is a human interest anecdote about gifts, not a significant sporting, governance, or administrative development."
       }
     },
     "blacklist": {
@@ -25701,6 +25701,18 @@
         "link": "https://as.com/futbol/primera/vinicius-entre-los-elegidos-de-mourinho-f202612-n",
         "rejections": 2,
         "reason": "The summary discusses tactical choices and a player's minutes on the pitch, which falls under generic opinion or team analysis rather than major news."
+      },
+      "url:https://frenchfootballweekly.com/2026/12/25/200-pantettoni-400-bottles-of-wine-gattusos-gifts-to-lazio-employees": {
+        "title": "200 pantettoni, 400 bottles of wine… Gattuso’s gifts to Lazio employees",
+        "link": "https://frenchfootballweekly.com/2026/12/25/200-pantettoni-400-bottles-of-wine-gattusos-gifts-to-lazio-employees",
+        "rejections": 2,
+        "reason": "This is a human interest anecdote about gifts, not a significant sporting, governance, or administrative development."
+      },
+      "title:200 pantettoni 400 bottles of wine… gattusos gifts to lazio employees": {
+        "title": "200 pantettoni, 400 bottles of wine… Gattuso’s gifts to Lazio employees",
+        "link": "https://frenchfootballweekly.com/2026/12/25/200-pantettoni-400-bottles-of-wine-gattusos-gifts-to-lazio-employees",
+        "rejections": 2,
+        "reason": "This is a human interest anecdote about gifts, not a significant sporting, governance, or administrative development."
       }
     }
   },
