@@ -15472,18 +15472,18 @@
         "last_reason": "The summary lacks sufficient detail regarding the severity of the injury and the player's expected absence duration to meet the significance threshold."
       },
       "url:https://www.caughtoffside.com/2026/12/25/liverpool-and-manchester-united-eye-surprise-move-for-50m-arsenal-utility-man": {
-        "count": 1,
+        "count": 2,
         "title": "Liverpool and Manchester United eye surprise move for £50m Arsenal utility man",
         "link": "https://www.caughtoffside.com/2026/12/25/liverpool-and-manchester-united-eye-surprise-move-for-50m-arsenal-utility-man",
         "last_score": 53,
-        "last_reason": "Routine transfer speculation and monitoring interest regarding Ben White without any confirmed bids or decisive negotiations."
+        "last_reason": "Routine transfer speculation regarding general monitoring and vague future interest without any concrete bids or negotiations."
       },
       "title:liverpool and manchester united eye surprise move for £50m arsenal utility man": {
-        "count": 1,
+        "count": 2,
         "title": "Liverpool and Manchester United eye surprise move for £50m Arsenal utility man",
         "link": "https://www.caughtoffside.com/2026/12/25/liverpool-and-manchester-united-eye-surprise-move-for-50m-arsenal-utility-man",
         "last_score": 53,
-        "last_reason": "Routine transfer speculation and monitoring interest regarding Ben White without any confirmed bids or decisive negotiations."
+        "last_reason": "Routine transfer speculation regarding general monitoring and vague future interest without any concrete bids or negotiations."
       }
     },
     "blacklist": {
@@ -25506,6 +25506,18 @@
         "link": "https://as.com/futbol/primera/la-aficion-esta-con-mou-f202612-n",
         "rejections": 2,
         "reason": "This item covers a generic online fan poll and opinions rather than concrete club decisions, official news, or disciplinary actions."
+      },
+      "url:https://www.caughtoffside.com/2026/12/25/liverpool-and-manchester-united-eye-surprise-move-for-50m-arsenal-utility-man": {
+        "title": "Liverpool and Manchester United eye surprise move for £50m Arsenal utility man",
+        "link": "https://www.caughtoffside.com/2026/12/25/liverpool-and-manchester-united-eye-surprise-move-for-50m-arsenal-utility-man",
+        "rejections": 2,
+        "reason": "Routine transfer speculation regarding general monitoring and vague future interest without any concrete bids or negotiations."
+      },
+      "title:liverpool and manchester united eye surprise move for £50m arsenal utility man": {
+        "title": "Liverpool and Manchester United eye surprise move for £50m Arsenal utility man",
+        "link": "https://www.caughtoffside.com/2026/12/25/liverpool-and-manchester-united-eye-surprise-move-for-50m-arsenal-utility-man",
+        "rejections": 2,
+        "reason": "Routine transfer speculation regarding general monitoring and vague future interest without any concrete bids or negotiations."
       }
     }
   },
