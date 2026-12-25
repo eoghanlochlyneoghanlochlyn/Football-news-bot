@@ -15822,18 +15822,18 @@
         "last_reason": "Match preview, prediction, probable lineups and tactics which are explicitly excluded from publication."
       },
       "url:https://football-italia.net/serie-a-stars-out-of-contract-in-2027": {
-        "count": 1,
+        "count": 2,
         "title": "Serie A stars out of contract in 2027: From Çalhanoğlu to De Bruyne",
         "link": "https://football-italia.net/serie-a-stars-out-of-contract-in-2027",
         "last_score": 55,
-        "last_reason": "The article is a general overview and list of players whose contracts expire in 2027, lacking a specific official transfer announcement, confirmed bid, or decisive negotiation update."
+        "last_reason": "The article is a general overview and list of players whose contracts expire in 2027, rather than a confirmed transfer or decisive negotiation update."
       },
       "title:serie a stars out of contract in 2027 from çalhanoğlu to de bruyne": {
-        "count": 1,
+        "count": 2,
         "title": "Serie A stars out of contract in 2027: From Çalhanoğlu to De Bruyne",
         "link": "https://football-italia.net/serie-a-stars-out-of-contract-in-2027",
         "last_score": 55,
-        "last_reason": "The article is a general overview and list of players whose contracts expire in 2027, lacking a specific official transfer announcement, confirmed bid, or decisive negotiation update."
+        "last_reason": "The article is a general overview and list of players whose contracts expire in 2027, rather than a confirmed transfer or decisive negotiation update."
       }
     },
     "blacklist": {
@@ -26216,6 +26216,18 @@
         "link": "https://thehardtackle.com/round-up/2026/12/26/newcastle-united-vs-manchester-city-preview-prediction-probable-lineups-tactics-team-news-key-stats",
         "rejections": 2,
         "reason": "Match preview, prediction, probable lineups and tactics which are explicitly excluded from publication."
+      },
+      "url:https://football-italia.net/serie-a-stars-out-of-contract-in-2027": {
+        "title": "Serie A stars out of contract in 2027: From Çalhanoğlu to De Bruyne",
+        "link": "https://football-italia.net/serie-a-stars-out-of-contract-in-2027",
+        "rejections": 2,
+        "reason": "The article is a general overview and list of players whose contracts expire in 2027, rather than a confirmed transfer or decisive negotiation update."
+      },
+      "title:serie a stars out of contract in 2027 from çalhanoğlu to de bruyne": {
+        "title": "Serie A stars out of contract in 2027: From Çalhanoğlu to De Bruyne",
+        "link": "https://football-italia.net/serie-a-stars-out-of-contract-in-2027",
+        "rejections": 2,
+        "reason": "The article is a general overview and list of players whose contracts expire in 2027, rather than a confirmed transfer or decisive negotiation update."
       }
     }
   },
