@@ -1,25 +1,4 @@
 {
-  "https://bulinews.com/mainz-confirm-injury-setback-ahead-koln-clash": {
-    "title": "Mainz confirm injury setback ahead of Köln clash",
-    "normalized_title": "mainz confirm injury setback ahead of köln clash",
-    "source": "Bulinews",
-    "published": "2026-12-18T11:11:00+00:00",
-    "sent_at": "2026-12-18T11:16:34.895422+00:00"
-  },
-  "https://www.fourfourtwo.com/person/player/is-dominic-calvert-lewin-injured-this-weekend-premier-league-injury-update": {
-    "title": "Is Dominic Calvert-Lewin injured this weekend? Premier League injury update",
-    "normalized_title": "is dominic calvert-lewin injured this weekend premier league injury update",
-    "source": "FourFourTwo",
-    "published": "2026-12-18T11:11:51+00:00",
-    "sent_at": "2026-12-18T11:16:49.013421+00:00"
-  },
-  "https://www.footballfancast.com/aston-villa-very-keen-signing-wilson-isidor-sunderland-transfer-le-bris": {
-    "title": "Aston Villa very keen on signing £29m Sunderland star who Le Bris wants to keep",
-    "normalized_title": "aston villa very keen on signing £29m sunderland star who le bris wants to keep",
-    "source": "FootballFanCast",
-    "published": "2026-12-18T11:15:12+00:00",
-    "sent_at": "2026-12-18T11:17:02.058204+00:00"
-  },
   "https://frenchfootballweekly.com/2026/12/18/copa-del-rey-this-time-real-madrid-did-not-tremble": {
     "title": "Copa del Rey: This time, Real Madrid did not tremble",
     "normalized_title": "copa del rey this time real madrid did not tremble",
@@ -15442,6 +15421,20 @@
         "link": "https://www.fourfourtwo.com/products-kit/templates-are-not-necessarily-a-bad-thing-for-the-football-kit-industry-christiania-home-shirt-2016-the-shirts-a-bit-special-1",
         "last_score": 10,
         "last_reason": "This is a feature article discussing football kit design and historical templates, containing no significant breaking news."
+      },
+      "url:https://frenchfootballweekly.com/2026/12/25/germany-the-strong-message-from-jurgen-klopp-after-the-ordeal-of-jamal-musiala": {
+        "count": 1,
+        "title": "Germany: the strong message from Jürgen Klopp after the ordeal of Jamal Musiala",
+        "link": "https://frenchfootballweekly.com/2026/12/25/germany-the-strong-message-from-jurgen-klopp-after-the-ordeal-of-jamal-musiala",
+        "last_score": 40,
+        "last_reason": "Generic review interview and commentary lacking specific, actionable news value."
+      },
+      "title:germany the strong message from jürgen klopp after the ordeal of jamal musiala": {
+        "count": 1,
+        "title": "Germany: the strong message from Jürgen Klopp after the ordeal of Jamal Musiala",
+        "link": "https://frenchfootballweekly.com/2026/12/25/germany-the-strong-message-from-jurgen-klopp-after-the-ordeal-of-jamal-musiala",
+        "last_score": 40,
+        "last_reason": "Generic review interview and commentary lacking specific, actionable news value."
       }
     },
     "blacklist": {
