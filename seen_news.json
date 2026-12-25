@@ -15269,18 +15269,32 @@
         "last_reason": "The article is a general overview and list of players whose contracts expire in 2027, rather than a confirmed transfer or decisive negotiation update."
       },
       "url:https://as.com/futbol/primera/vinicius-entre-los-elegidos-de-mourinho-f202612-n": {
-        "count": 1,
+        "count": 2,
         "title": "Vinicius, entre los elegidos de Mourinho",
         "link": "https://as.com/futbol/primera/vinicius-entre-los-elegidos-de-mourinho-f202612-n",
-        "last_score": 65,
-        "last_reason": "Routine team selection and tactical analysis regarding a player's minutes and starting status, lacking significant newsworthy developments."
+        "last_score": 55,
+        "last_reason": "The summary discusses tactical choices and a player's minutes on the pitch, which falls under generic opinion or team analysis rather than major news."
       },
       "title:vinicius entre los elegidos de mourinho": {
-        "count": 1,
+        "count": 2,
         "title": "Vinicius, entre los elegidos de Mourinho",
         "link": "https://as.com/futbol/primera/vinicius-entre-los-elegidos-de-mourinho-f202612-n",
+        "last_score": 55,
+        "last_reason": "The summary discusses tactical choices and a player's minutes on the pitch, which falls under generic opinion or team analysis rather than major news."
+      },
+      "url:https://frenchfootballweekly.com/2026/12/25/200-pantettoni-400-bottles-of-wine-gattusos-gifts-to-lazio-employees": {
+        "count": 1,
+        "title": "200 pantettoni, 400 bottles of wine… Gattuso’s gifts to Lazio employees",
+        "link": "https://frenchfootballweekly.com/2026/12/25/200-pantettoni-400-bottles-of-wine-gattusos-gifts-to-lazio-employees",
         "last_score": 65,
-        "last_reason": "Routine team selection and tactical analysis regarding a player's minutes and starting status, lacking significant newsworthy developments."
+        "last_reason": "The item describes a holiday gift gesture by the manager to club employees, which is a minor human-interest anecdote rather than a significant club decision or major news event."
+      },
+      "title:200 pantettoni 400 bottles of wine… gattusos gifts to lazio employees": {
+        "count": 1,
+        "title": "200 pantettoni, 400 bottles of wine… Gattuso’s gifts to Lazio employees",
+        "link": "https://frenchfootballweekly.com/2026/12/25/200-pantettoni-400-bottles-of-wine-gattusos-gifts-to-lazio-employees",
+        "last_score": 65,
+        "last_reason": "The item describes a holiday gift gesture by the manager to club employees, which is a minor human-interest anecdote rather than a significant club decision or major news event."
       }
     },
     "blacklist": {
@@ -25675,6 +25689,18 @@
         "link": "https://football-italia.net/serie-a-stars-out-of-contract-in-2027",
         "rejections": 2,
         "reason": "The article is a general overview and list of players whose contracts expire in 2027, rather than a confirmed transfer or decisive negotiation update."
+      },
+      "url:https://as.com/futbol/primera/vinicius-entre-los-elegidos-de-mourinho-f202612-n": {
+        "title": "Vinicius, entre los elegidos de Mourinho",
+        "link": "https://as.com/futbol/primera/vinicius-entre-los-elegidos-de-mourinho-f202612-n",
+        "rejections": 2,
+        "reason": "The summary discusses tactical choices and a player's minutes on the pitch, which falls under generic opinion or team analysis rather than major news."
+      },
+      "title:vinicius entre los elegidos de mourinho": {
+        "title": "Vinicius, entre los elegidos de Mourinho",
+        "link": "https://as.com/futbol/primera/vinicius-entre-los-elegidos-de-mourinho-f202612-n",
+        "rejections": 2,
+        "reason": "The summary discusses tactical choices and a player's minutes on the pitch, which falls under generic opinion or team analysis rather than major news."
       }
     }
   },
