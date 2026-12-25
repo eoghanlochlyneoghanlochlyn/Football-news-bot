@@ -1,11 +1,4 @@
 {
-  "https://as.com/futbol/copa_del_rey/mourinho-fue-socio-del-europa-f202612-n": {
-    "title": "Mourinho fue socio del Europa",
-    "normalized_title": "mourinho fue socio del europa",
-    "source": "AS - Real Madrid",
-    "published": "2026-12-18T13:42:20+00:00",
-    "sent_at": "2026-12-18T13:46:24.046504+00:00"
-  },
   "https://www.caughtoffside.com/2026/12/18/man-united-injury-news-for-arsenal-clash": {
     "title": "Three Manchester United stars uncertain to be fit to play vs Arsenal this weekend",
     "normalized_title": "three manchester united stars uncertain to be fit to play vs arsenal this weekend",
@@ -15486,18 +15479,32 @@
         "last_reason": "Routine transfer speculation regarding general monitoring and vague future interest without any concrete bids or negotiations."
       },
       "url:https://bulinews.com/dortmund-number-one-candidate-for-summer-exit-revealed": {
-        "count": 1,
+        "count": 2,
         "title": "Borussia Dortmund's number one candidate for summer exit revealed",
         "link": "https://bulinews.com/dortmund-number-one-candidate-for-summer-exit-revealed",
-        "last_score": 45,
-        "last_reason": "Routine transfer speculation regarding a potential summer exit without confirmed bids or decisive negotiations."
+        "last_score": 35,
+        "last_reason": "Speculative report about a potential summer exit without confirmed negotiations or official bids."
       },
       "title:borussia dortmunds number one candidate for summer exit revealed": {
-        "count": 1,
+        "count": 2,
         "title": "Borussia Dortmund's number one candidate for summer exit revealed",
         "link": "https://bulinews.com/dortmund-number-one-candidate-for-summer-exit-revealed",
-        "last_score": 45,
-        "last_reason": "Routine transfer speculation regarding a potential summer exit without confirmed bids or decisive negotiations."
+        "last_score": 35,
+        "last_reason": "Speculative report about a potential summer exit without confirmed negotiations or official bids."
+      },
+      "url:https://bulinews.com/juranovic-leave-union-berlin-january-serie-clubs-and-sheffield-united-showing-interest": {
+        "count": 1,
+        "title": "Juranović could leave Union Berlin in January as Serie A clubs and Sheffield United showing interest",
+        "link": "https://bulinews.com/juranovic-leave-union-berlin-january-serie-clubs-and-sheffield-united-showing-interest",
+        "last_score": 40,
+        "last_reason": "Routine transfer interest and speculation regarding a potential January departure."
+      },
+      "title:juranović could leave union berlin in january as serie a clubs and sheffield united showing interest": {
+        "count": 1,
+        "title": "Juranović could leave Union Berlin in January as Serie A clubs and Sheffield United showing interest",
+        "link": "https://bulinews.com/juranovic-leave-union-berlin-january-serie-clubs-and-sheffield-united-showing-interest",
+        "last_score": 40,
+        "last_reason": "Routine transfer interest and speculation regarding a potential January departure."
       }
     },
     "blacklist": {
@@ -25532,6 +25539,18 @@
         "link": "https://www.caughtoffside.com/2026/12/25/liverpool-and-manchester-united-eye-surprise-move-for-50m-arsenal-utility-man",
         "rejections": 2,
         "reason": "Routine transfer speculation regarding general monitoring and vague future interest without any concrete bids or negotiations."
+      },
+      "url:https://bulinews.com/dortmund-number-one-candidate-for-summer-exit-revealed": {
+        "title": "Borussia Dortmund's number one candidate for summer exit revealed",
+        "link": "https://bulinews.com/dortmund-number-one-candidate-for-summer-exit-revealed",
+        "rejections": 2,
+        "reason": "Speculative report about a potential summer exit without confirmed negotiations or official bids."
+      },
+      "title:borussia dortmunds number one candidate for summer exit revealed": {
+        "title": "Borussia Dortmund's number one candidate for summer exit revealed",
+        "link": "https://bulinews.com/dortmund-number-one-candidate-for-summer-exit-revealed",
+        "rejections": 2,
+        "reason": "Speculative report about a potential summer exit without confirmed negotiations or official bids."
       }
     }
   },
