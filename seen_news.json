@@ -1,60 +1,4 @@
 {
-  "https://www.football365.com/news/80m-man-utd-offer-roma-striker-donyell-malen-will-be-accepted": {
-    "title": "£80m Man Utd offer for goal-per-game striker ‘will be accepted’ – report",
-    "normalized_title": "£80m man utd offer for goal-per-game striker will be accepted – report",
-    "source": "Football365",
-    "published": "2026-12-18T13:53:46+00:00",
-    "sent_at": "2026-12-18T13:56:13.344572+00:00"
-  },
-  "https://www.football365.com/news/arsenal-legend-names-only-one-man-utd-star-wants-gunners-not-bruno-fernandes": {
-    "title": "Arsenal legend names only ONE Man Utd star he wants to play for Gunners – not Bruno Fernandes",
-    "normalized_title": "arsenal legend names only one man utd star he wants to play for gunners – not bruno fernandes",
-    "source": "Football365",
-    "published": "2026-12-18T13:57:48+00:00",
-    "sent_at": "2026-12-18T14:02:46.307701+00:00"
-  },
-  "https://www.football365.com/news/man-utd-accelerate-rb-leipzig-double-deal-raum-simakan-al-nassr-january": {
-    "title": "Man Utd accelerate first two signings in stunning £53m double deal; both stars want to join",
-    "normalized_title": "man utd accelerate first two signings in stunning £53m double deal both stars want to join",
-    "source": "Football365",
-    "published": "2026-12-18T14:00:35+00:00",
-    "sent_at": "2026-12-18T14:02:59.993444+00:00"
-  },
-  "https://football-italia.net/roma-gasperini-harsh-2-game-ban-hermoso": {
-    "title": "Gasperini: ‘Harsh’ two-game ban, Hermoso doubt for Juventus clash",
-    "normalized_title": "gasperini harsh two-game ban hermoso doubt for juventus clash",
-    "source": "Football Italia",
-    "published": "2026-12-18T13:56:48+00:00",
-    "sent_at": "2026-12-18T14:06:28.457753+00:00"
-  },
-  "https://www.cbssports.com/soccer/news/save-the-caps-how-vancouver-whitecaps-supporters-are-fighting-to-preserve-50-years-of-soccer-history": {
-    "title": "Save the Caps: How Vancouver Whitecaps supporters are fighting to preserve 50 years of soccer history",
-    "normalized_title": "save the caps how vancouver whitecaps supporters are fighting to preserve 50 years of soccer history",
-    "source": "CBS Sports",
-    "published": "2026-12-18T13:54:57+00:00",
-    "sent_at": "2026-12-18T14:11:45.525411+00:00"
-  },
-  "https://football-italia.net/newspaper-amorim-2-italian-words-milan": {
-    "title": "Newspaper highlights Amorim’s two Italian words on Milan and transfer market",
-    "normalized_title": "newspaper highlights amorims two italian words on milan and transfer market",
-    "source": "Football Italia",
-    "published": "2026-12-18T14:11:55+00:00",
-    "sent_at": "2026-12-18T14:16:37.197213+00:00"
-  },
-  "https://www.cbssports.com/soccer/news/uwcl-knockout-draw-results-bracket-arsenal-face-psg-man-city-play-benfica-before-potential-barcelona-clash": {
-    "title": "UWCL knockout draw results, bracket: Arsenal face PSG, Man City play Benfica before potential Barcelona clash",
-    "normalized_title": "uwcl knockout draw results bracket arsenal face psg man city play benfica before potential barcelona clash",
-    "source": "CBS Sports",
-    "published": "2026-12-18T14:15:30+00:00",
-    "sent_at": "2026-12-18T14:21:21.969549+00:00"
-  },
-  "https://frenchfootballweekly.com/2026/12/18/barca-hansi-flick-ignites-after-jules-koundes-great-return-to-form": {
-    "title": "Barça: Hansi Flick ignites after Jules Koundé’s great return to form",
-    "normalized_title": "barça hansi flick ignites after jules koundés great return to form",
-    "source": "French Football Weekly",
-    "published": "2026-12-18T14:20:22+00:00",
-    "sent_at": "2026-12-18T14:21:35.334079+00:00"
-  },
   "https://bulinews.com/bayer-leverkusen-eintracht-frankfurt-preview-die-werkself-continue-title-push": {
     "title": "Bayer Leverkusen vs. Eintracht Frankfurt preview: Die Werkself continue title push",
     "normalized_title": "bayer leverkusen vs eintracht frankfurt preview die werkself continue title push",
@@ -15526,6 +15470,20 @@
         "link": "https://frenchfootballweekly.com/2026/12/25/manchester-united-wayne-rooney-demands-the-departure-of-four-executives",
         "last_score": 63,
         "last_reason": "The report consists of opinion and commentary by a former player rather than a formal club decision, resignation, or official executive departure."
+      },
+      "url:https://thehardtackle.com/round-up/2026/12/25/aston-villa-vs-leeds-united-preview-prediction-probable-lineups-tactics-team-news-key-stats": {
+        "count": 1,
+        "title": "Aston Villa vs Leeds United Preview: Prediction, Probable Lineups, Tactics, Team News & Key Stats",
+        "link": "https://thehardtackle.com/round-up/2026/12/25/aston-villa-vs-leeds-united-preview-prediction-probable-lineups-tactics-team-news-key-stats",
+        "last_score": 20,
+        "last_reason": "Routine match preview, predictions, and probable lineups which do not meet the publication threshold."
+      },
+      "title:aston villa vs leeds united preview prediction probable lineups tactics team news & key stats": {
+        "count": 1,
+        "title": "Aston Villa vs Leeds United Preview: Prediction, Probable Lineups, Tactics, Team News & Key Stats",
+        "link": "https://thehardtackle.com/round-up/2026/12/25/aston-villa-vs-leeds-united-preview-prediction-probable-lineups-tactics-team-news-key-stats",
+        "last_score": 20,
+        "last_reason": "Routine match preview, predictions, and probable lineups which do not meet the publication threshold."
       }
     },
     "blacklist": {
@@ -27213,5 +27171,12 @@
     "source": "French Football Weekly",
     "published": "2026-12-25T13:20:22+00:00",
     "sent_at": "2026-12-25T13:21:04.888387+00:00"
+  },
+  "https://frenchfootballweekly.com/2026/12/25/manchester-united-wayne-rooney-demands-the-departure-of-four-executives": {
+    "title": "Manchester United: Wayne Rooney demands the departure of four executives",
+    "normalized_title": "manchester united wayne rooney demands the departure of four executives",
+    "source": "French Football Weekly",
+    "published": "2026-12-25T14:20:21+00:00",
+    "sent_at": "2026-12-25T14:25:55.719476+00:00"
   }
 }
