@@ -15444,18 +15444,18 @@
         "last_reason": "Vague hint about potential winter sales without concrete bids or completed transfers."
       },
       "url:https://football-italia.net/serie-a-top-goalscorers-of-2026-calendar-year": {
-        "count": 1,
+        "count": 2,
         "title": "Serie A top goalscorers of 2026 calendar year: Nobody comes close to Malen",
         "link": "https://football-italia.net/serie-a-top-goalscorers-of-2026-calendar-year",
-        "last_score": 65,
-        "last_reason": "Statistical summary and rankings of goalscorers without a specific major news event or milestone breaking today."
+        "last_score": 60,
+        "last_reason": "The article provides a statistical roundup and calendar year goalscoring ranking rather than a distinct breaking news milestone or official club announcement."
       },
       "title:serie a top goalscorers of 2026 calendar year nobody comes close to malen": {
-        "count": 1,
+        "count": 2,
         "title": "Serie A top goalscorers of 2026 calendar year: Nobody comes close to Malen",
         "link": "https://football-italia.net/serie-a-top-goalscorers-of-2026-calendar-year",
-        "last_score": 65,
-        "last_reason": "Statistical summary and rankings of goalscorers without a specific major news event or milestone breaking today."
+        "last_score": 60,
+        "last_reason": "The article provides a statistical roundup and calendar year goalscoring ranking rather than a distinct breaking news milestone or official club announcement."
       },
       "url:https://www.fourfourtwo.com/person/coaches-managers/i-got-off-the-coach-and-was-told-i-couldnt-play-i-went-to-my-hotel-room-and-rang-my-agent-i-was-absolutely-stunned-rob-holding-lifts-the-lid-on-the-day-he-learned-arsenal-wanted-to-sign-him": {
         "count": 2,
@@ -15484,6 +15484,20 @@
         "link": "https://www.caughtoffside.com/2026/12/25/chelsea-consider-ambitious-move-for-23-year-old-bundesliga-ace-after-impressive-development",
         "last_score": 68,
         "last_reason": "Routine transfer speculation and reported interest without a confirmed bid or agreement."
+      },
+      "url:https://as.com/futbol/primera/la-aficion-esta-con-mou-f202612-n": {
+        "count": 1,
+        "title": "La afición está con Mou",
+        "link": "https://as.com/futbol/primera/la-aficion-esta-con-mou-f202612-n",
+        "last_score": 40,
+        "last_reason": "The item is based on a fan opinion poll regarding refereeing complaints rather than substantive official club news or decisive governance developments."
+      },
+      "title:la afición está con mou": {
+        "count": 1,
+        "title": "La afición está con Mou",
+        "link": "https://as.com/futbol/primera/la-aficion-esta-con-mou-f202612-n",
+        "last_score": 40,
+        "last_reason": "The item is based on a fan opinion poll regarding refereeing complaints rather than substantive official club news or decisive governance developments."
       }
     },
     "blacklist": {
@@ -25470,6 +25484,18 @@
         "link": "https://www.fourfourtwo.com/person/coaches-managers/i-got-off-the-coach-and-was-told-i-couldnt-play-i-went-to-my-hotel-room-and-rang-my-agent-i-was-absolutely-stunned-rob-holding-lifts-the-lid-on-the-day-he-learned-arsenal-wanted-to-sign-him",
         "rejections": 2,
         "reason": "This is a retrospective player interview and historical reminiscing, not a current important news development."
+      },
+      "url:https://football-italia.net/serie-a-top-goalscorers-of-2026-calendar-year": {
+        "title": "Serie A top goalscorers of 2026 calendar year: Nobody comes close to Malen",
+        "link": "https://football-italia.net/serie-a-top-goalscorers-of-2026-calendar-year",
+        "rejections": 2,
+        "reason": "The article provides a statistical roundup and calendar year goalscoring ranking rather than a distinct breaking news milestone or official club announcement."
+      },
+      "title:serie a top goalscorers of 2026 calendar year nobody comes close to malen": {
+        "title": "Serie A top goalscorers of 2026 calendar year: Nobody comes close to Malen",
+        "link": "https://football-italia.net/serie-a-top-goalscorers-of-2026-calendar-year",
+        "rejections": 2,
+        "reason": "The article provides a statistical roundup and calendar year goalscoring ranking rather than a distinct breaking news milestone or official club announcement."
       }
     }
   },
