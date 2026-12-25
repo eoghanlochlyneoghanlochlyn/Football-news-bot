@@ -15710,18 +15710,18 @@
         "last_reason": "The article contains generic retrospective quotes and memories from a former coach rather than significant current news."
       },
       "url:https://as.com/futbol/videos/el-cambio-de-look-de-vincius-junior-que-ya-es-viral-en-redes-f202612-v": {
-        "count": 1,
+        "count": 2,
         "title": "El cambio de look de Vincius Junior que ya es viral en redes",
         "link": "https://as.com/futbol/videos/el-cambio-de-look-de-vincius-junior-que-ya-es-viral-en-redes-f202612-v",
         "last_score": 20,
-        "last_reason": "The story is about a player's hairstyle during vacation, which is trivial social media content and not a significant football news event."
+        "last_reason": "The story is about a player's hairstyle during vacation, which is trivial social media content and does not meet the threshold for important football news."
       },
       "title:el cambio de look de vincius junior que ya es viral en redes": {
-        "count": 1,
+        "count": 2,
         "title": "El cambio de look de Vincius Junior que ya es viral en redes",
         "link": "https://as.com/futbol/videos/el-cambio-de-look-de-vincius-junior-que-ya-es-viral-en-redes-f202612-v",
         "last_score": 20,
-        "last_reason": "The story is about a player's hairstyle during vacation, which is trivial social media content and not a significant football news event."
+        "last_reason": "The story is about a player's hairstyle during vacation, which is trivial social media content and does not meet the threshold for important football news."
       }
     },
     "blacklist": {
@@ -26008,6 +26008,18 @@
         "link": "https://frenchfootballweekly.com/2026/12/25/the-verdict-falls-for-yoann-gourcuff",
         "rejections": 2,
         "reason": "The article contains generic retrospective quotes and memories from a former coach rather than significant current news."
+      },
+      "url:https://as.com/futbol/videos/el-cambio-de-look-de-vincius-junior-que-ya-es-viral-en-redes-f202612-v": {
+        "title": "El cambio de look de Vincius Junior que ya es viral en redes",
+        "link": "https://as.com/futbol/videos/el-cambio-de-look-de-vincius-junior-que-ya-es-viral-en-redes-f202612-v",
+        "rejections": 2,
+        "reason": "The story is about a player's hairstyle during vacation, which is trivial social media content and does not meet the threshold for important football news."
+      },
+      "title:el cambio de look de vincius junior que ya es viral en redes": {
+        "title": "El cambio de look de Vincius Junior que ya es viral en redes",
+        "link": "https://as.com/futbol/videos/el-cambio-de-look-de-vincius-junior-que-ya-es-viral-en-redes-f202612-v",
+        "rejections": 2,
+        "reason": "The story is about a player's hairstyle during vacation, which is trivial social media content and does not meet the threshold for important football news."
       }
     }
   },
