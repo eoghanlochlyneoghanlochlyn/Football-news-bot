@@ -1,18 +1,4 @@
 {
-  "https://as.com/futbol/por-que-ha-pedido-endrick-salir-f202612-n": {
-    "title": "¿Por qué ha pedido Endrick salir?",
-    "normalized_title": "¿por qué ha pedido endrick salir",
-    "source": "AS - Real Madrid",
-    "published": "2026-12-18T07:32:08+00:00",
-    "sent_at": "2026-12-18T07:36:09.421959+00:00"
-  },
-  "https://www.caughtoffside.com/2026/12/18/michael-olise-puts-real-madrid-and-psg-on-alert": {
-    "title": "Contract rebel linked with Liverpool & Arsenal puts clubs on alert after major development",
-    "normalized_title": "contract rebel linked with liverpool & arsenal puts clubs on alert after major development",
-    "source": "CaughtOffside",
-    "published": "2026-12-18T07:35:08+00:00",
-    "sent_at": "2026-12-18T07:36:23.349230+00:00"
-  },
   "https://as.com/futbol/videos/roncero-dijo-basta-el-enfado-con-endrick-por-su-ordago-al-madrid-f202612-v": {
     "title": "Roncero dijo basta: el enfado con Endrick por su órdago al Madrid",
     "normalized_title": "roncero dijo basta el enfado con endrick por su órdago al madrid",
@@ -15507,14 +15493,14 @@
         "last_reason": "Speculative transfer report without concrete evidence of a signed contract or decisive negotiation."
       },
       "url:https://thehardtackle.com/transfer-news/2026/12/25/liverpool-line-up-loan-move-for-alejandro-balde-barcelona-want-permanent-exit": {
-        "count": 1,
+        "count": 2,
         "title": "Liverpool line up loan move for Alejandro Balde, Barcelona want permanent exit",
         "link": "https://thehardtackle.com/transfer-news/2026/12/25/liverpool-line-up-loan-move-for-alejandro-balde-barcelona-want-permanent-exit",
         "last_score": 63,
         "last_reason": "Routine transfer speculation regarding a loan move without an official bid, agreement, or decisive negotiation."
       },
       "title:liverpool line up loan move for alejandro balde barcelona want permanent exit": {
-        "count": 1,
+        "count": 2,
         "title": "Liverpool line up loan move for Alejandro Balde, Barcelona want permanent exit",
         "link": "https://thehardtackle.com/transfer-news/2026/12/25/liverpool-line-up-loan-move-for-alejandro-balde-barcelona-want-permanent-exit",
         "last_score": 63,
@@ -24929,6 +24915,18 @@
         "link": "https://www.footballfancast.com/forget-araujo-liverpool-now-want-to-sign-ben-white",
         "rejections": 2,
         "reason": "Speculative transfer report without concrete evidence of a signed contract or decisive negotiation."
+      },
+      "url:https://thehardtackle.com/transfer-news/2026/12/25/liverpool-line-up-loan-move-for-alejandro-balde-barcelona-want-permanent-exit": {
+        "title": "Liverpool line up loan move for Alejandro Balde, Barcelona want permanent exit",
+        "link": "https://thehardtackle.com/transfer-news/2026/12/25/liverpool-line-up-loan-move-for-alejandro-balde-barcelona-want-permanent-exit",
+        "rejections": 2,
+        "reason": "Routine transfer speculation regarding a loan move without an official bid, agreement, or decisive negotiation."
+      },
+      "title:liverpool line up loan move for alejandro balde barcelona want permanent exit": {
+        "title": "Liverpool line up loan move for Alejandro Balde, Barcelona want permanent exit",
+        "link": "https://thehardtackle.com/transfer-news/2026/12/25/liverpool-line-up-loan-move-for-alejandro-balde-barcelona-want-permanent-exit",
+        "rejections": 2,
+        "reason": "Routine transfer speculation regarding a loan move without an official bid, agreement, or decisive negotiation."
       }
     }
   },
