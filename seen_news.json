@@ -15423,18 +15423,18 @@
         "last_reason": "The text contains vague speculation about a potential exit driven by a manager's link, lacking concrete transfer developments or official actions."
       },
       "url:https://thehardtackle.com/reactions/teddy-sheringham-pinpoints-manchester-united-missing-out-on-harry-kane-declan-rice-elliot-anderson-as-reason-for-struggles": {
-        "count": 1,
+        "count": 2,
         "title": "Teddy Sheringham pinpoints Manchester United missing out on Harry Kane, Declan Rice, Elliot Anderson as reason for struggles",
         "link": "https://thehardtackle.com/reactions/teddy-sheringham-pinpoints-manchester-united-missing-out-on-harry-kane-declan-rice-elliot-anderson-as-reason-for-struggles",
         "last_score": 38,
-        "last_reason": "The article contains generic pundit opinion and commentary from a former player rather than a confirmed news event or official club decision."
+        "last_reason": "Generic opinion piece by a former player discussing past missed transfers, lacking any official transfer development or new factual news."
       },
       "title:teddy sheringham pinpoints manchester united missing out on harry kane declan rice elliot anderson as reason for struggles": {
-        "count": 1,
+        "count": 2,
         "title": "Teddy Sheringham pinpoints Manchester United missing out on Harry Kane, Declan Rice, Elliot Anderson as reason for struggles",
         "link": "https://thehardtackle.com/reactions/teddy-sheringham-pinpoints-manchester-united-missing-out-on-harry-kane-declan-rice-elliot-anderson-as-reason-for-struggles",
         "last_score": 38,
-        "last_reason": "The article contains generic pundit opinion and commentary from a former player rather than a confirmed news event or official club decision."
+        "last_reason": "Generic opinion piece by a former player discussing past missed transfers, lacking any official transfer development or new factual news."
       }
     },
     "blacklist": {
@@ -26021,6 +26021,18 @@
         "link": "https://thehardtackle.com/transfer-news/2026/12/26/matthias-jaissle-could-drive-sven-botman-out-of-newcastle-united-amid-exit-links",
         "rejections": 2,
         "reason": "The text contains vague speculation about a potential exit driven by a manager's link, lacking concrete transfer developments or official actions."
+      },
+      "url:https://thehardtackle.com/reactions/teddy-sheringham-pinpoints-manchester-united-missing-out-on-harry-kane-declan-rice-elliot-anderson-as-reason-for-struggles": {
+        "title": "Teddy Sheringham pinpoints Manchester United missing out on Harry Kane, Declan Rice, Elliot Anderson as reason for struggles",
+        "link": "https://thehardtackle.com/reactions/teddy-sheringham-pinpoints-manchester-united-missing-out-on-harry-kane-declan-rice-elliot-anderson-as-reason-for-struggles",
+        "rejections": 2,
+        "reason": "Generic opinion piece by a former player discussing past missed transfers, lacking any official transfer development or new factual news."
+      },
+      "title:teddy sheringham pinpoints manchester united missing out on harry kane declan rice elliot anderson as reason for struggles": {
+        "title": "Teddy Sheringham pinpoints Manchester United missing out on Harry Kane, Declan Rice, Elliot Anderson as reason for struggles",
+        "link": "https://thehardtackle.com/reactions/teddy-sheringham-pinpoints-manchester-united-missing-out-on-harry-kane-declan-rice-elliot-anderson-as-reason-for-struggles",
+        "rejections": 2,
+        "reason": "Generic opinion piece by a former player discussing past missed transfers, lacking any official transfer development or new factual news."
       }
     }
   },
