@@ -1,25 +1,4 @@
 {
-  "https://www.footballfancast.com/fabrizio-romano-al-nassr-mohamed-simakan-man-utd": {
-    "title": "Fabrizio Romano: Club's \"superstar\" could be tempted to join Man Utd",
-    "normalized_title": "fabrizio romano clubs superstar could be tempted to join man utd",
-    "source": "FootballFanCast",
-    "published": "2026-12-19T16:40:12+00:00",
-    "sent_at": "2026-12-19T16:41:10.679217+00:00"
-  },
-  "https://www.footballfancast.com/fabrizio-romano-arsenal-antonio-nusa-talks-january": {
-    "title": "Fabrizio Romano tips Arsenal to move for star with January talks \"already\" happening",
-    "normalized_title": "fabrizio romano tips arsenal to move for star with january talks already happening",
-    "source": "FootballFanCast",
-    "published": "2026-12-19T16:40:12+00:00",
-    "sent_at": "2026-12-19T16:41:17.356760+00:00"
-  },
-  "https://www.caughtoffside.com/2026/12/19/roberto-de-zerbi-cody-gakpo-tottenham-liverpool-transfer": {
-    "title": "Roberto De Zerbi leaves door open to signing Liverpool star with telling five-word response",
-    "normalized_title": "roberto de zerbi leaves door open to signing liverpool star with telling five-word response",
-    "source": "CaughtOffside",
-    "published": "2026-12-19T16:42:41+00:00",
-    "sent_at": "2026-12-19T16:46:10.789349+00:00"
-  },
   "https://football-italia.net/krosche-milan-camarda-endrick-mourinho-contro": {
     "title": "Krösche: ‘Milan right place for Camarda, won’t comment on Endrick and Mourinho controversy’",
     "normalized_title": "krösche milan right place for camarda wont comment on endrick and mourinho controversy",
@@ -16102,18 +16081,18 @@
         "last_reason": "Routine transfer speculation and updates regarding a player's intention to stay at their current club, falling short of a concrete transfer development."
       },
       "url:https://www.101greatgoals.com/football/premier-league/hull-vs-liverpool-live-team-news-line-ups-where-to-watch-tv-channel-online-stream": {
-        "count": 1,
+        "count": 2,
         "title": "Hull vs Liverpool live: Confirmed teams and line ups",
         "link": "https://www.101greatgoals.com/football/premier-league/hull-vs-liverpool-live-team-news-line-ups-where-to-watch-tv-channel-online-stream",
         "last_score": 18,
-        "last_reason": "Routine confirmed lineups and team news for an upcoming match, which is excluded by editorial rules."
+        "last_reason": "Routine confirmed teams and lineups match coverage, which is explicitly excluded from publication."
       },
       "title:hull vs liverpool live confirmed teams and line ups": {
-        "count": 1,
+        "count": 2,
         "title": "Hull vs Liverpool live: Confirmed teams and line ups",
         "link": "https://www.101greatgoals.com/football/premier-league/hull-vs-liverpool-live-team-news-line-ups-where-to-watch-tv-channel-online-stream",
         "last_score": 18,
-        "last_reason": "Routine confirmed lineups and team news for an upcoming match, which is excluded by editorial rules."
+        "last_reason": "Routine confirmed teams and lineups match coverage, which is explicitly excluded from publication."
       }
     },
     "blacklist": {
@@ -28188,6 +28167,18 @@
         "link": "https://www.caughtoffside.com/2026/12/26/trent-alexander-arnold-transfer-update-from-fabrizio-romano",
         "rejections": 2,
         "reason": "Routine transfer speculation and updates regarding a player's intention to stay at their current club, falling short of a concrete transfer development."
+      },
+      "url:https://www.101greatgoals.com/football/premier-league/hull-vs-liverpool-live-team-news-line-ups-where-to-watch-tv-channel-online-stream": {
+        "title": "Hull vs Liverpool live: Confirmed teams and line ups",
+        "link": "https://www.101greatgoals.com/football/premier-league/hull-vs-liverpool-live-team-news-line-ups-where-to-watch-tv-channel-online-stream",
+        "rejections": 2,
+        "reason": "Routine confirmed teams and lineups match coverage, which is explicitly excluded from publication."
+      },
+      "title:hull vs liverpool live confirmed teams and line ups": {
+        "title": "Hull vs Liverpool live: Confirmed teams and line ups",
+        "link": "https://www.101greatgoals.com/football/premier-league/hull-vs-liverpool-live-team-news-line-ups-where-to-watch-tv-channel-online-stream",
+        "rejections": 2,
+        "reason": "Routine confirmed teams and lineups match coverage, which is explicitly excluded from publication."
       }
     }
   },
