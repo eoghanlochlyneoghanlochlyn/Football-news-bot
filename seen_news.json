@@ -16571,18 +16571,18 @@
         "last_reason": "Routine match post-match reaction and promotional content rather than major news."
       },
       "url:https://www.football365.com/news/erling-haaland-ridiculous-stats-half-decent-start-premier-league-life": {
-        "count": 1,
+        "count": 2,
         "title": "The ridiculous stats of Erling Haaland: More Premier League goals than Hasselbaink and Son Heung-min",
         "link": "https://www.football365.com/news/erling-haaland-ridiculous-stats-half-decent-start-premier-league-life",
-        "last_score": 60,
-        "last_reason": "The summary highlights a statistical record and achievement, but it lacks the exceptional weight required for our strict threshold."
+        "last_score": 65,
+        "last_reason": "The item discusses general statistics rather than a major distinct news event, failing to meet the publication threshold."
       },
       "title:the ridiculous stats of erling haaland more premier league goals than hasselbaink and son heung-min": {
-        "count": 1,
+        "count": 2,
         "title": "The ridiculous stats of Erling Haaland: More Premier League goals than Hasselbaink and Son Heung-min",
         "link": "https://www.football365.com/news/erling-haaland-ridiculous-stats-half-decent-start-premier-league-life",
-        "last_score": 60,
-        "last_reason": "The summary highlights a statistical record and achievement, but it lacks the exceptional weight required for our strict threshold."
+        "last_score": 65,
+        "last_reason": "The item discusses general statistics rather than a major distinct news event, failing to meet the publication threshold."
       },
       "url:https://as.com/futbol/fotorrelato/cual-ha-sido-el-peor-fichaje-invernal-de-laliga-f202612-f": {
         "count": 2,
@@ -29427,6 +29427,18 @@
         "link": "https://as.com/futbol/fotorrelato/cual-ha-sido-el-peor-fichaje-invernal-de-laliga-f202612-f",
         "rejections": 2,
         "reason": "Routine opinion list about historical winter transfer window flops without a current news event."
+      },
+      "url:https://www.football365.com/news/erling-haaland-ridiculous-stats-half-decent-start-premier-league-life": {
+        "title": "The ridiculous stats of Erling Haaland: More Premier League goals than Hasselbaink and Son Heung-min",
+        "link": "https://www.football365.com/news/erling-haaland-ridiculous-stats-half-decent-start-premier-league-life",
+        "rejections": 2,
+        "reason": "The item discusses general statistics rather than a major distinct news event, failing to meet the publication threshold."
+      },
+      "title:the ridiculous stats of erling haaland more premier league goals than hasselbaink and son heung-min": {
+        "title": "The ridiculous stats of Erling Haaland: More Premier League goals than Hasselbaink and Son Heung-min",
+        "link": "https://www.football365.com/news/erling-haaland-ridiculous-stats-half-decent-start-premier-league-life",
+        "rejections": 2,
+        "reason": "The item discusses general statistics rather than a major distinct news event, failing to meet the publication threshold."
       }
     }
   },
