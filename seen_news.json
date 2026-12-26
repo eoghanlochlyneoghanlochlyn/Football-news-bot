@@ -16599,32 +16599,46 @@
         "last_reason": "Routine opinion list about historical winter transfer window flops without a current news event."
       },
       "url:https://www.bbc.co.uk/sport/football/videos/cmn55rd2pvp2o": {
-        "count": 1,
+        "count": 2,
         "title": "'You have to think to change something' - Maresca on Donnarumma error",
         "link": "https://www.bbc.co.uk/sport/football/videos/cmn55rd2pvp2o",
-        "last_score": 65,
-        "last_reason": "Routine manager comments on player form and potential squad rotation after a match do not meet the major news threshold."
+        "last_score": 55,
+        "last_reason": "Managerial comments on a player's error and potential rotation do not constitute a major squad decision or official sanction."
       },
       "title:you have to think to change something - maresca on donnarumma error": {
-        "count": 1,
+        "count": 2,
         "title": "'You have to think to change something' - Maresca on Donnarumma error",
         "link": "https://www.bbc.co.uk/sport/football/videos/cmn55rd2pvp2o",
-        "last_score": 65,
-        "last_reason": "Routine manager comments on player form and potential squad rotation after a match do not meet the major news threshold."
+        "last_score": 55,
+        "last_reason": "Managerial comments on a player's error and potential rotation do not constitute a major squad decision or official sanction."
       },
       "url:https://www.bbc.co.uk/sport/articles/cv366e94dpn1o": {
-        "count": 1,
+        "count": 2,
         "title": "Another 'huge mistake' - even Maresca says Donnarumma may need rest",
         "link": "https://www.bbc.co.uk/sport/articles/cv366e94dpn1o",
-        "last_score": 65,
-        "last_reason": "Duplicate coverage of manager comments regarding a player's form and potential rest, lacking a definitive disciplinary or transfer action."
+        "last_score": 55,
+        "last_reason": "Routine post-match comments regarding player form and potential rest are not significant club decisions or official news."
       },
       "title:another huge mistake - even maresca says donnarumma may need rest": {
-        "count": 1,
+        "count": 2,
         "title": "Another 'huge mistake' - even Maresca says Donnarumma may need rest",
         "link": "https://www.bbc.co.uk/sport/articles/cv366e94dpn1o",
-        "last_score": 65,
-        "last_reason": "Duplicate coverage of manager comments regarding a player's form and potential rest, lacking a definitive disciplinary or transfer action."
+        "last_score": 55,
+        "last_reason": "Routine post-match comments regarding player form and potential rest are not significant club decisions or official news."
+      },
+      "url:https://as.com/futbol/primera/la-version-nico-williams-30-vuela-en-san-mames-f202612-n": {
+        "count": 1,
+        "title": "La versión Nico Williams 3.0 vuela en San Mamés",
+        "link": "https://as.com/futbol/primera/la-version-nico-williams-30-vuela-en-san-mames-f202612-n",
+        "last_score": 40,
+        "last_reason": "Routine transfer speculation regarding PSG's interest combined with general player performance analysis does not meet the threshold for concrete transfer developments."
+      },
+      "title:la versión nico williams 30 vuela en san mamés": {
+        "count": 1,
+        "title": "La versión Nico Williams 3.0 vuela en San Mamés",
+        "link": "https://as.com/futbol/primera/la-version-nico-williams-30-vuela-en-san-mames-f202612-n",
+        "last_score": 40,
+        "last_reason": "Routine transfer speculation regarding PSG's interest combined with general player performance analysis does not meet the threshold for concrete transfer developments."
       }
     },
     "blacklist": {
@@ -29467,6 +29481,30 @@
         "link": "https://www.football365.com/news/erling-haaland-ridiculous-stats-half-decent-start-premier-league-life",
         "rejections": 2,
         "reason": "The item discusses general statistics rather than a major distinct news event, failing to meet the publication threshold."
+      },
+      "url:https://www.bbc.co.uk/sport/football/videos/cmn55rd2pvp2o": {
+        "title": "'You have to think to change something' - Maresca on Donnarumma error",
+        "link": "https://www.bbc.co.uk/sport/football/videos/cmn55rd2pvp2o",
+        "rejections": 2,
+        "reason": "Managerial comments on a player's error and potential rotation do not constitute a major squad decision or official sanction."
+      },
+      "title:you have to think to change something - maresca on donnarumma error": {
+        "title": "'You have to think to change something' - Maresca on Donnarumma error",
+        "link": "https://www.bbc.co.uk/sport/football/videos/cmn55rd2pvp2o",
+        "rejections": 2,
+        "reason": "Managerial comments on a player's error and potential rotation do not constitute a major squad decision or official sanction."
+      },
+      "url:https://www.bbc.co.uk/sport/articles/cv366e94dpn1o": {
+        "title": "Another 'huge mistake' - even Maresca says Donnarumma may need rest",
+        "link": "https://www.bbc.co.uk/sport/articles/cv366e94dpn1o",
+        "rejections": 2,
+        "reason": "Routine post-match comments regarding player form and potential rest are not significant club decisions or official news."
+      },
+      "title:another huge mistake - even maresca says donnarumma may need rest": {
+        "title": "Another 'huge mistake' - even Maresca says Donnarumma may need rest",
+        "link": "https://www.bbc.co.uk/sport/articles/cv366e94dpn1o",
+        "rejections": 2,
+        "reason": "Routine post-match comments regarding player form and potential rest are not significant club decisions or official news."
       }
     }
   },
