@@ -1,18 +1,4 @@
 {
-  "https://as.com/futbol/videos/la-locura-que-puede-vivirse-en-el-camp-nou-en-el-barca-real-sociedad-f202612-v": {
-    "title": "La locura que puede vivirse en el Camp Nou en el Barça - Real Sociedad",
-    "normalized_title": "la locura que puede vivirse en el camp nou en el barça - real sociedad",
-    "source": "AS - Barcelona",
-    "published": "2026-12-19T07:36:29+00:00",
-    "sent_at": "2026-12-19T07:41:06.144044+00:00"
-  },
-  "https://www.footballfancast.com/everton-enter-january-transfer-race-to-sign-marcus-reed-brighton": {
-    "title": "Everton enter January race to sign \"exciting\" striker with Brighton also preparing move",
-    "normalized_title": "everton enter january race to sign exciting striker with brighton also preparing move",
-    "source": "FootballFanCast",
-    "published": "2026-12-19T07:40:12+00:00",
-    "sent_at": "2026-12-19T07:41:13.538208+00:00"
-  },
   "https://thehardtackle.com/transfer-news/2026/12/19/juventus-prioritising-rayan-ait-nouri-move-talks-held": {
     "title": "Juventus prioritising Rayan Ait-Nouri move, talks held",
     "normalized_title": "juventus prioritising rayan ait-nouri move talks held",
@@ -15498,6 +15484,20 @@
         "link": "https://frenchfootballweekly.com/2026/12/26/senegal-the-cas-case-turns-into-controversy",
         "last_score": 50,
         "last_reason": "The summary is too vague and cuts off mid-sentence, failing to provide concrete details about the controversy."
+      },
+      "url:https://as.com/futbol/videos/el-video-que-ha-subido-vinicius-en-pleno-dia-de-navidad-es-una-declaracion-de-intenciones-f202612-v": {
+        "count": 1,
+        "title": "El vídeo que ha subido Vinicius en pleno día de Navidad: es una declaración de intenciones",
+        "link": "https://as.com/futbol/videos/el-video-que-ha-subido-vinicius-en-pleno-dia-de-navidad-es-una-declaracion-de-intenciones-f202612-v",
+        "last_score": 15,
+        "last_reason": "Routine social media training update of a player during the holiday period, lacking material news value."
+      },
+      "title:el vídeo que ha subido vinicius en pleno día de navidad es una declaración de intenciones": {
+        "count": 1,
+        "title": "El vídeo que ha subido Vinicius en pleno día de Navidad: es una declaración de intenciones",
+        "link": "https://as.com/futbol/videos/el-video-que-ha-subido-vinicius-en-pleno-dia-de-navidad-es-una-declaracion-de-intenciones-f202612-v",
+        "last_score": 15,
+        "last_reason": "Routine social media training update of a player during the holiday period, lacking material news value."
       }
     },
     "blacklist": {
