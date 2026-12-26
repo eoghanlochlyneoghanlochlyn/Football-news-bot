@@ -15815,18 +15815,46 @@
         "last_reason": "Speculative report about a club not pursuing a player, offering no concrete transfer developments, bids, or agreements."
       },
       "url:https://as.com/futbol/primera/dumfries-juego-menos-de-lo-que-me-gustaria-f202612-n": {
-        "count": 1,
+        "count": 2,
         "title": "Dumfries: “Juego menos de lo que me gustaría”",
         "link": "https://as.com/futbol/primera/dumfries-juego-menos-de-lo-que-me-gustaria-f202612-n",
-        "last_score": 30,
-        "last_reason": "The text contains factual inconsistencies regarding a player's current club and manager that undermine its reliability."
+        "last_score": 60,
+        "last_reason": "The item discusses player discontent and past transfer details, which leans towards routine player quotes and commentary rather than a major definitive club decision or official transfer."
       },
       "title:dumfries juego menos de lo que me gustaría": {
-        "count": 1,
+        "count": 2,
         "title": "Dumfries: “Juego menos de lo que me gustaría”",
         "link": "https://as.com/futbol/primera/dumfries-juego-menos-de-lo-que-me-gustaria-f202612-n",
-        "last_score": 30,
-        "last_reason": "The text contains factual inconsistencies regarding a player's current club and manager that undermine its reliability."
+        "last_score": 60,
+        "last_reason": "The item discusses player discontent and past transfer details, which leans towards routine player quotes and commentary rather than a major definitive club decision or official transfer."
+      },
+      "url:https://www.football365.com/news/romano-reveals-man-utd-decision-reached-signing-ex-liverpool-striker-darwin-nunez-january": {
+        "count": 1,
+        "title": "Romano reveals Man Utd decision reached on signing ex-Liverpool striker Darwin Nunez in January",
+        "link": "https://www.football365.com/news/romano-reveals-man-utd-decision-reached-signing-ex-liverpool-striker-darwin-nunez-january",
+        "last_score": 63,
+        "last_reason": "The summary only teases a forthcoming report or reveal regarding Manchester United's transfer intentions without providing the actual news content."
+      },
+      "title:romano reveals man utd decision reached on signing ex-liverpool striker darwin nunez in january": {
+        "count": 1,
+        "title": "Romano reveals Man Utd decision reached on signing ex-Liverpool striker Darwin Nunez in January",
+        "link": "https://www.football365.com/news/romano-reveals-man-utd-decision-reached-signing-ex-liverpool-striker-darwin-nunez-january",
+        "last_score": 63,
+        "last_reason": "The summary only teases a forthcoming report or reveal regarding Manchester United's transfer intentions without providing the actual news content."
+      },
+      "url:https://www.transfermarkt.co.uk/premier-league-transfer-latest-gittens-offered-chelsea-exit-man-utd-in-for-brazilian-striker/view/news/488436": {
+        "count": 1,
+        "title": "Premier League transfer LATEST: Gittens offered Chelsea exit, Man Utd in for Brazilian striker",
+        "link": "https://www.transfermarkt.co.uk/premier-league-transfer-latest-gittens-offered-chelsea-exit-man-utd-in-for-brazilian-striker/view/news/488436",
+        "last_score": 48,
+        "last_reason": "This is a generic transfer roundup and summer spending overview rather than a specific, confirmed transfer development."
+      },
+      "title:premier league transfer latest gittens offered chelsea exit man utd in for brazilian striker": {
+        "count": 1,
+        "title": "Premier League transfer LATEST: Gittens offered Chelsea exit, Man Utd in for Brazilian striker",
+        "link": "https://www.transfermarkt.co.uk/premier-league-transfer-latest-gittens-offered-chelsea-exit-man-utd-in-for-brazilian-striker/view/news/488436",
+        "last_score": 48,
+        "last_reason": "This is a generic transfer roundup and summer spending overview rather than a specific, confirmed transfer development."
       }
     },
     "blacklist": {
@@ -27253,6 +27281,18 @@
         "link": "https://www.caughtoffside.com/2026/12/26/chelsea-not-rivalling-arsenal-for-antonio-nusa-transfer",
         "rejections": 2,
         "reason": "Speculative report about a club not pursuing a player, offering no concrete transfer developments, bids, or agreements."
+      },
+      "url:https://as.com/futbol/primera/dumfries-juego-menos-de-lo-que-me-gustaria-f202612-n": {
+        "title": "Dumfries: “Juego menos de lo que me gustaría”",
+        "link": "https://as.com/futbol/primera/dumfries-juego-menos-de-lo-que-me-gustaria-f202612-n",
+        "rejections": 2,
+        "reason": "The item discusses player discontent and past transfer details, which leans towards routine player quotes and commentary rather than a major definitive club decision or official transfer."
+      },
+      "title:dumfries juego menos de lo que me gustaría": {
+        "title": "Dumfries: “Juego menos de lo que me gustaría”",
+        "link": "https://as.com/futbol/primera/dumfries-juego-menos-de-lo-que-me-gustaria-f202612-n",
+        "rejections": 2,
+        "reason": "The item discusses player discontent and past transfer details, which leans towards routine player quotes and commentary rather than a major definitive club decision or official transfer."
       }
     }
   },
