@@ -1,11 +1,4 @@
 {
-  "https://www.101greatgoals.com/football/premier-league/premier-league-review-calvert-lewin-double-sinks-10-man-fulham-while-sakamoto-rescues-coventry": {
-    "title": "Premier League review: Calvert-Lewin double sinks 10-man Fulham while Sakamoto rescues Coventry",
-    "normalized_title": "premier league review calvert-lewin double sinks 10-man fulham while sakamoto rescues coventry",
-    "source": "101 Great Goals",
-    "published": "2026-12-19T17:24:16+00:00",
-    "sent_at": "2026-12-19T17:26:08.080995+00:00"
-  },
   "https://football-italia.net/donnarumma-howler-manchester-city-and-italy": {
     "title": "Donnarumma howler is gift to Hull City, worrying Manchester City and Italy",
     "normalized_title": "donnarumma howler is gift to hull city worrying manchester city and italy",
@@ -16172,18 +16165,18 @@
         "last_reason": "Routine match reporting about a player's celebration, lacking significant news value."
       },
       "url:https://www.caughtoffside.com/2026/12/26/mateus-fernandes-tottenham-bournemouth-midfield-masterclass-stats": {
-        "count": 1,
+        "count": 2,
         "title": "91% pass accuracy, 13 defensive contributions: Tottenham star produces masterclass against Bournemouth",
         "link": "https://www.caughtoffside.com/2026/12/26/mateus-fernandes-tottenham-bournemouth-midfield-masterclass-stats",
         "last_score": 45,
-        "last_reason": "Generic match performance analysis and player rating round-up rather than a major news event."
+        "last_reason": "This is a routine match performance review and tactical analysis of an individual player, which falls under generic opinion and performance analysis."
       },
       "title:91% pass accuracy 13 defensive contributions tottenham star produces masterclass against bournemouth": {
-        "count": 1,
+        "count": 2,
         "title": "91% pass accuracy, 13 defensive contributions: Tottenham star produces masterclass against Bournemouth",
         "link": "https://www.caughtoffside.com/2026/12/26/mateus-fernandes-tottenham-bournemouth-midfield-masterclass-stats",
         "last_score": 45,
-        "last_reason": "Generic match performance analysis and player rating round-up rather than a major news event."
+        "last_reason": "This is a routine match performance review and tactical analysis of an individual player, which falls under generic opinion and performance analysis."
       }
     },
     "blacklist": {
@@ -28378,6 +28371,18 @@
         "link": "https://frenchfootballweekly.com/2026/12/26/barca-joao-cancelos-provocative-celebration-to-settle-scores",
         "rejections": 2,
         "reason": "Routine match reporting about a player's celebration, lacking significant news value."
+      },
+      "url:https://www.caughtoffside.com/2026/12/26/mateus-fernandes-tottenham-bournemouth-midfield-masterclass-stats": {
+        "title": "91% pass accuracy, 13 defensive contributions: Tottenham star produces masterclass against Bournemouth",
+        "link": "https://www.caughtoffside.com/2026/12/26/mateus-fernandes-tottenham-bournemouth-midfield-masterclass-stats",
+        "rejections": 2,
+        "reason": "This is a routine match performance review and tactical analysis of an individual player, which falls under generic opinion and performance analysis."
+      },
+      "title:91% pass accuracy 13 defensive contributions tottenham star produces masterclass against bournemouth": {
+        "title": "91% pass accuracy, 13 defensive contributions: Tottenham star produces masterclass against Bournemouth",
+        "link": "https://www.caughtoffside.com/2026/12/26/mateus-fernandes-tottenham-bournemouth-midfield-masterclass-stats",
+        "rejections": 2,
+        "reason": "This is a routine match performance review and tactical analysis of an individual player, which falls under generic opinion and performance analysis."
       }
     }
   },
