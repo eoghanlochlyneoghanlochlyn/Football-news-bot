@@ -16032,18 +16032,60 @@
         "last_reason": "The summary relies on vague speculation about potential January departures based on a conditional report rather than a concrete transfer development."
       },
       "url:https://frenchfootballweekly.com/2026/12/26/patrice-evra-wants-to-come-out-of-retirement-he-calls-on-a-president": {
-        "count": 1,
+        "count": 2,
         "title": "Patrice Evra wants to come out of retirement, he calls on a president",
         "link": "https://frenchfootballweekly.com/2026/12/26/patrice-evra-wants-to-come-out-of-retirement-he-calls-on-a-president",
-        "last_score": 35,
-        "last_reason": "This is a personal desire expressed by a retired player rather than a serious, credible transfer development or official club action."
+        "last_score": 30,
+        "last_reason": "Patrice Evra expressing a desire to come out of retirement is speculative and does not constitute a major official transfer development."
       },
       "title:patrice evra wants to come out of retirement he calls on a president": {
-        "count": 1,
+        "count": 2,
         "title": "Patrice Evra wants to come out of retirement, he calls on a president",
         "link": "https://frenchfootballweekly.com/2026/12/26/patrice-evra-wants-to-come-out-of-retirement-he-calls-on-a-president",
-        "last_score": 35,
-        "last_reason": "This is a personal desire expressed by a retired player rather than a serious, credible transfer development or official club action."
+        "last_score": 30,
+        "last_reason": "Patrice Evra expressing a desire to come out of retirement is speculative and does not constitute a major official transfer development."
+      },
+      "url:https://www.101greatgoals.com/match-reports/aston-villa-leeds-united-report-result-goals-jackson-gruev-own-goal": {
+        "count": 1,
+        "title": "Aston Villa 2-0 Leeds United: Jackson strike and Gruev howler give Villans victory",
+        "link": "https://www.101greatgoals.com/match-reports/aston-villa-leeds-united-report-result-goals-jackson-gruev-own-goal",
+        "last_score": 40,
+        "last_reason": "Routine match result report (Aston Villa 2-0 Leeds United) without significant broader news value."
+      },
+      "title:aston villa 2-0 leeds united jackson strike and gruev howler give villans victory": {
+        "count": 1,
+        "title": "Aston Villa 2-0 Leeds United: Jackson strike and Gruev howler give Villans victory",
+        "link": "https://www.101greatgoals.com/match-reports/aston-villa-leeds-united-report-result-goals-jackson-gruev-own-goal",
+        "last_score": 40,
+        "last_reason": "Routine match result report (Aston Villa 2-0 Leeds United) without significant broader news value."
+      },
+      "url:https://www.football365.com/news/alejandro-balde-reaches-verdict-joining-liverpool-man-utd-barcelona-double-deal-on": {
+        "count": 1,
+        "title": "Alejandro Balde reaches verdict on joining Liverpool over Man Utd with Barcelona double deal ON",
+        "link": "https://www.football365.com/news/alejandro-balde-reaches-verdict-joining-liverpool-man-utd-barcelona-double-deal-on",
+        "last_score": 53,
+        "last_reason": "Routine transfer speculation concerning Alejandro Balde without a completed deal or decisive negotiation."
+      },
+      "title:alejandro balde reaches verdict on joining liverpool over man utd with barcelona double deal on": {
+        "count": 1,
+        "title": "Alejandro Balde reaches verdict on joining Liverpool over Man Utd with Barcelona double deal ON",
+        "link": "https://www.football365.com/news/alejandro-balde-reaches-verdict-joining-liverpool-man-utd-barcelona-double-deal-on",
+        "last_score": 53,
+        "last_reason": "Routine transfer speculation concerning Alejandro Balde without a completed deal or decisive negotiation."
+      },
+      "url:https://www.caughtoffside.com/2026/12/26/alejandro-balde-transfer-talks-planned-amid-liverpool-links": {
+        "count": 1,
+        "title": "Meeting in next few days: Liverpool transfer target available as Premier League “preference” revealed",
+        "link": "https://www.caughtoffside.com/2026/12/26/alejandro-balde-transfer-talks-planned-amid-liverpool-links",
+        "last_score": 68,
+        "last_reason": "Reports of upcoming meetings regarding Alejandro Balde's future constitute early transfer speculation rather than a confirmed deal or decisive agreement."
+      },
+      "title:meeting in next few days liverpool transfer target available as premier league preference revealed": {
+        "count": 1,
+        "title": "Meeting in next few days: Liverpool transfer target available as Premier League “preference” revealed",
+        "link": "https://www.caughtoffside.com/2026/12/26/alejandro-balde-transfer-talks-planned-amid-liverpool-links",
+        "last_score": 68,
+        "last_reason": "Reports of upcoming meetings regarding Alejandro Balde's future constitute early transfer speculation rather than a confirmed deal or decisive agreement."
       }
     },
     "blacklist": {
@@ -27854,6 +27896,18 @@
         "link": "https://www.football365.com/news/five-man-utd-first-team-stars-leave-january-one-condition-revealed-sales-required",
         "rejections": 2,
         "reason": "The summary relies on vague speculation about potential January departures based on a conditional report rather than a concrete transfer development."
+      },
+      "url:https://frenchfootballweekly.com/2026/12/26/patrice-evra-wants-to-come-out-of-retirement-he-calls-on-a-president": {
+        "title": "Patrice Evra wants to come out of retirement, he calls on a president",
+        "link": "https://frenchfootballweekly.com/2026/12/26/patrice-evra-wants-to-come-out-of-retirement-he-calls-on-a-president",
+        "rejections": 2,
+        "reason": "Patrice Evra expressing a desire to come out of retirement is speculative and does not constitute a major official transfer development."
+      },
+      "title:patrice evra wants to come out of retirement he calls on a president": {
+        "title": "Patrice Evra wants to come out of retirement, he calls on a president",
+        "link": "https://frenchfootballweekly.com/2026/12/26/patrice-evra-wants-to-come-out-of-retirement-he-calls-on-a-president",
+        "rejections": 2,
+        "reason": "Patrice Evra expressing a desire to come out of retirement is speculative and does not constitute a major official transfer development."
       }
     }
   },
