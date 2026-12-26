@@ -15423,18 +15423,18 @@
         "last_reason": "Generic review article about past winter transfers without specific news value."
       },
       "url:https://frenchfootballweekly.com/2026/12/25/leipzig-is-preparing-to-steal-a-nugget-from-barca": {
-        "count": 1,
+        "count": 2,
         "title": "Leipzig is preparing to steal a nugget from Barça!",
         "link": "https://frenchfootballweekly.com/2026/12/25/leipzig-is-preparing-to-steal-a-nugget-from-barca",
         "last_score": 53,
-        "last_reason": "The summary is incomplete, vague, and relies on sensationalist speculation rather than concrete transfer news."
+        "last_reason": "The summary is incomplete, clickbait-style, and lacks concrete details regarding a confirmed transfer or decisive negotiation."
       },
       "title:leipzig is preparing to steal a nugget from barça": {
-        "count": 1,
+        "count": 2,
         "title": "Leipzig is preparing to steal a nugget from Barça!",
         "link": "https://frenchfootballweekly.com/2026/12/25/leipzig-is-preparing-to-steal-a-nugget-from-barca",
         "last_score": 53,
-        "last_reason": "The summary is incomplete, vague, and relies on sensationalist speculation rather than concrete transfer news."
+        "last_reason": "The summary is incomplete, clickbait-style, and lacks concrete details regarding a confirmed transfer or decisive negotiation."
       }
     },
     "blacklist": {
@@ -25961,6 +25961,18 @@
         "link": "https://frenchfootballweekly.com/2026/12/25/mercato-five-huge-moves-made-during-the-winter",
         "rejections": 2,
         "reason": "Generic review article about past winter transfers without specific news value."
+      },
+      "url:https://frenchfootballweekly.com/2026/12/25/leipzig-is-preparing-to-steal-a-nugget-from-barca": {
+        "title": "Leipzig is preparing to steal a nugget from Barça!",
+        "link": "https://frenchfootballweekly.com/2026/12/25/leipzig-is-preparing-to-steal-a-nugget-from-barca",
+        "rejections": 2,
+        "reason": "The summary is incomplete, clickbait-style, and lacks concrete details regarding a confirmed transfer or decisive negotiation."
+      },
+      "title:leipzig is preparing to steal a nugget from barça": {
+        "title": "Leipzig is preparing to steal a nugget from Barça!",
+        "link": "https://frenchfootballweekly.com/2026/12/25/leipzig-is-preparing-to-steal-a-nugget-from-barca",
+        "rejections": 2,
+        "reason": "The summary is incomplete, clickbait-style, and lacks concrete details regarding a confirmed transfer or decisive negotiation."
       }
     }
   },
