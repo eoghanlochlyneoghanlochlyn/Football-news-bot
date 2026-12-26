@@ -15885,60 +15885,60 @@
         "last_reason": "This is an evergreen retrospective review/list of past coaching changes rather than a fresh breaking news report."
       },
       "url:https://www.fourfourtwo.com/competition/watch-tottenham-hotspur-vs-bournemouth-premier-league-2026-27-free": {
-        "count": 1,
+        "count": 2,
         "title": "Watch Tottenham Hotspur vs Bournemouth: Free Streams",
         "link": "https://www.fourfourtwo.com/competition/watch-tottenham-hotspur-vs-bournemouth-premier-league-2026-27-free",
         "last_score": 10,
-        "last_reason": "This is a routine match viewing and streaming guide, not a significant news story."
+        "last_reason": "This is a match viewing guide and promotional content for a fixture, not a qualifying news story."
       },
       "title:watch tottenham hotspur vs bournemouth free streams": {
-        "count": 1,
+        "count": 2,
         "title": "Watch Tottenham Hotspur vs Bournemouth: Free Streams",
         "link": "https://www.fourfourtwo.com/competition/watch-tottenham-hotspur-vs-bournemouth-premier-league-2026-27-free",
         "last_score": 10,
-        "last_reason": "This is a routine match viewing and streaming guide, not a significant news story."
+        "last_reason": "This is a match viewing guide and promotional content for a fixture, not a qualifying news story."
       },
       "url:https://www.fourfourtwo.com/competition/watch-everton-vs-sunderland-premier-league-2026-27-free": {
-        "count": 1,
+        "count": 2,
         "title": "Watch Everton vs Sunderland: Free Streams and TV Channels",
         "link": "https://www.fourfourtwo.com/competition/watch-everton-vs-sunderland-premier-league-2026-27-free",
         "last_score": 10,
-        "last_reason": "This is a match preview and streaming guide."
+        "last_reason": "This is a match viewing guide and promotional content for a fixture, not a qualifying news story."
       },
       "title:watch everton vs sunderland free streams and tv channels": {
-        "count": 1,
+        "count": 2,
         "title": "Watch Everton vs Sunderland: Free Streams and TV Channels",
         "link": "https://www.fourfourtwo.com/competition/watch-everton-vs-sunderland-premier-league-2026-27-free",
         "last_score": 10,
-        "last_reason": "This is a match preview and streaming guide."
+        "last_reason": "This is a match viewing guide and promotional content for a fixture, not a qualifying news story."
       },
       "url:https://www.fourfourtwo.com/competition/watch-ipswich-town-vs-brentford-premier-league-2026-27-free": {
-        "count": 1,
+        "count": 2,
         "title": "Watch Ipswich Town vs Brentford: Live Streams and TV Details",
         "link": "https://www.fourfourtwo.com/competition/watch-ipswich-town-vs-brentford-premier-league-2026-27-free",
-        "last_score": 20,
-        "last_reason": "The mention of the manager sacking is part of a routine match streaming guide rather than an independent news report on the managerial change itself."
+        "last_score": 10,
+        "last_reason": "This is a match viewing guide and promotional content for a fixture, not a qualifying news story."
       },
       "title:watch ipswich town vs brentford live streams and tv details": {
-        "count": 1,
+        "count": 2,
         "title": "Watch Ipswich Town vs Brentford: Live Streams and TV Details",
         "link": "https://www.fourfourtwo.com/competition/watch-ipswich-town-vs-brentford-premier-league-2026-27-free",
-        "last_score": 20,
-        "last_reason": "The mention of the manager sacking is part of a routine match streaming guide rather than an independent news report on the managerial change itself."
+        "last_score": 10,
+        "last_reason": "This is a match viewing guide and promotional content for a fixture, not a qualifying news story."
       },
       "url:https://www.fourfourtwo.com/competition/watch-fulham-vs-brighton-premier-league-2026-27-free": {
-        "count": 1,
+        "count": 2,
         "title": "Watch Fulham vs Brighton: Live Streams and TV Channels",
         "link": "https://www.fourfourtwo.com/competition/watch-fulham-vs-brighton-premier-league-2026-27-free",
         "last_score": 10,
-        "last_reason": "This is a routine match preview and streaming guide."
+        "last_reason": "This is a match viewing guide and promotional content for a fixture, not a qualifying news story."
       },
       "title:watch fulham vs brighton live streams and tv channels": {
-        "count": 1,
+        "count": 2,
         "title": "Watch Fulham vs Brighton: Live Streams and TV Channels",
         "link": "https://www.fourfourtwo.com/competition/watch-fulham-vs-brighton-premier-league-2026-27-free",
         "last_score": 10,
-        "last_reason": "This is a routine match preview and streaming guide."
+        "last_reason": "This is a match viewing guide and promotional content for a fixture, not a qualifying news story."
       }
     },
     "blacklist": {
@@ -27425,6 +27425,54 @@
         "link": "https://football-italia.net/serie-as-2026-coaching-merry-go-round",
         "rejections": 2,
         "reason": "This is an evergreen retrospective review/list of past coaching changes rather than a fresh breaking news report."
+      },
+      "url:https://www.fourfourtwo.com/competition/watch-tottenham-hotspur-vs-bournemouth-premier-league-2026-27-free": {
+        "title": "Watch Tottenham Hotspur vs Bournemouth: Free Streams",
+        "link": "https://www.fourfourtwo.com/competition/watch-tottenham-hotspur-vs-bournemouth-premier-league-2026-27-free",
+        "rejections": 2,
+        "reason": "This is a match viewing guide and promotional content for a fixture, not a qualifying news story."
+      },
+      "title:watch tottenham hotspur vs bournemouth free streams": {
+        "title": "Watch Tottenham Hotspur vs Bournemouth: Free Streams",
+        "link": "https://www.fourfourtwo.com/competition/watch-tottenham-hotspur-vs-bournemouth-premier-league-2026-27-free",
+        "rejections": 2,
+        "reason": "This is a match viewing guide and promotional content for a fixture, not a qualifying news story."
+      },
+      "url:https://www.fourfourtwo.com/competition/watch-everton-vs-sunderland-premier-league-2026-27-free": {
+        "title": "Watch Everton vs Sunderland: Free Streams and TV Channels",
+        "link": "https://www.fourfourtwo.com/competition/watch-everton-vs-sunderland-premier-league-2026-27-free",
+        "rejections": 2,
+        "reason": "This is a match viewing guide and promotional content for a fixture, not a qualifying news story."
+      },
+      "title:watch everton vs sunderland free streams and tv channels": {
+        "title": "Watch Everton vs Sunderland: Free Streams and TV Channels",
+        "link": "https://www.fourfourtwo.com/competition/watch-everton-vs-sunderland-premier-league-2026-27-free",
+        "rejections": 2,
+        "reason": "This is a match viewing guide and promotional content for a fixture, not a qualifying news story."
+      },
+      "url:https://www.fourfourtwo.com/competition/watch-ipswich-town-vs-brentford-premier-league-2026-27-free": {
+        "title": "Watch Ipswich Town vs Brentford: Live Streams and TV Details",
+        "link": "https://www.fourfourtwo.com/competition/watch-ipswich-town-vs-brentford-premier-league-2026-27-free",
+        "rejections": 2,
+        "reason": "This is a match viewing guide and promotional content for a fixture, not a qualifying news story."
+      },
+      "title:watch ipswich town vs brentford live streams and tv details": {
+        "title": "Watch Ipswich Town vs Brentford: Live Streams and TV Details",
+        "link": "https://www.fourfourtwo.com/competition/watch-ipswich-town-vs-brentford-premier-league-2026-27-free",
+        "rejections": 2,
+        "reason": "This is a match viewing guide and promotional content for a fixture, not a qualifying news story."
+      },
+      "url:https://www.fourfourtwo.com/competition/watch-fulham-vs-brighton-premier-league-2026-27-free": {
+        "title": "Watch Fulham vs Brighton: Live Streams and TV Channels",
+        "link": "https://www.fourfourtwo.com/competition/watch-fulham-vs-brighton-premier-league-2026-27-free",
+        "rejections": 2,
+        "reason": "This is a match viewing guide and promotional content for a fixture, not a qualifying news story."
+      },
+      "title:watch fulham vs brighton live streams and tv channels": {
+        "title": "Watch Fulham vs Brighton: Live Streams and TV Channels",
+        "link": "https://www.fourfourtwo.com/competition/watch-fulham-vs-brighton-premier-league-2026-27-free",
+        "rejections": 2,
+        "reason": "This is a match viewing guide and promotional content for a fixture, not a qualifying news story."
       }
     }
   },
