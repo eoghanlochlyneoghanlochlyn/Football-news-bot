@@ -1,11 +1,4 @@
 {
-  "https://www.bbc.co.uk/sport/football/articles/ckq6e6jmd102o": {
-    "title": "Donnarumma slips up again to leave questions over Man City keeper",
-    "normalized_title": "donnarumma slips up again to leave questions over man city keeper",
-    "source": "BBC Sport",
-    "published": "2026-12-19T18:46:10+00:00",
-    "sent_at": "2026-12-19T19:16:14.658814+00:00"
-  },
   "https://www.caughtoffside.com/2026/12/19/tottenham-liverpool-168-game-unbeaten-home-record-anfield": {
     "title": "Remarkable 168-game Liverpool record that Tottenham could bring to an end",
     "normalized_title": "remarkable 168-game liverpool record that tottenham could bring to an end",
@@ -16270,18 +16263,18 @@
         "last_reason": "Routine transfer speculation regarding a loan move for a youth player without a confirmed bid or agreement."
       },
       "url:https://www.caughtoffside.com/2026/12/26/rio-ngumoha-liverpool-hull-city-paul-robinson-bbc-praise": {
-        "count": 1,
+        "count": 2,
         "title": "‘A joy to watch’: BBC pundit blown away by Liverpool star’s first-half display against Hull City",
         "link": "https://www.caughtoffside.com/2026/12/26/rio-ngumoha-liverpool-hull-city-paul-robinson-bbc-praise",
-        "last_score": 53,
-        "last_reason": "Consists of pundit praise and match performance commentary rather than a major club decision, significant injury, or official news."
+        "last_score": 58,
+        "last_reason": "The item is a pundit's praise of a player's first-half performance during a match, constituting generic match analysis rather than major news."
       },
       "title:a joy to watch bbc pundit blown away by liverpool stars first-half display against hull city": {
-        "count": 1,
+        "count": 2,
         "title": "‘A joy to watch’: BBC pundit blown away by Liverpool star’s first-half display against Hull City",
         "link": "https://www.caughtoffside.com/2026/12/26/rio-ngumoha-liverpool-hull-city-paul-robinson-bbc-praise",
-        "last_score": 53,
-        "last_reason": "Consists of pundit praise and match performance commentary rather than a major club decision, significant injury, or official news."
+        "last_score": 58,
+        "last_reason": "The item is a pundit's praise of a player's first-half performance during a match, constituting generic match analysis rather than major news."
       }
     },
     "blacklist": {
@@ -28692,6 +28685,18 @@
         "link": "https://bulinews.com/lille-and-racing-santander-battling-for-loan-bayern-sapoko-ndiaye",
         "rejections": 2,
         "reason": "Routine transfer speculation regarding a loan move for a youth player without a confirmed bid or agreement."
+      },
+      "url:https://www.caughtoffside.com/2026/12/26/rio-ngumoha-liverpool-hull-city-paul-robinson-bbc-praise": {
+        "title": "‘A joy to watch’: BBC pundit blown away by Liverpool star’s first-half display against Hull City",
+        "link": "https://www.caughtoffside.com/2026/12/26/rio-ngumoha-liverpool-hull-city-paul-robinson-bbc-praise",
+        "rejections": 2,
+        "reason": "The item is a pundit's praise of a player's first-half performance during a match, constituting generic match analysis rather than major news."
+      },
+      "title:a joy to watch bbc pundit blown away by liverpool stars first-half display against hull city": {
+        "title": "‘A joy to watch’: BBC pundit blown away by Liverpool star’s first-half display against Hull City",
+        "link": "https://www.caughtoffside.com/2026/12/26/rio-ngumoha-liverpool-hull-city-paul-robinson-bbc-praise",
+        "rejections": 2,
+        "reason": "The item is a pundit's praise of a player's first-half performance during a match, constituting generic match analysis rather than major news."
       }
     }
   },
