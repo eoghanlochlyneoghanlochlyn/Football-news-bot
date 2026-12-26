@@ -15521,18 +15521,32 @@
         "last_reason": "This is a speculative feature article about potential transfer records rather than a confirmed transfer or decisive negotiation."
       },
       "url:https://www.transfermarkt.co.uk/which-teams-have-the-best-premier-league-boxing-day-records-top-10-ranked/view/news/492329": {
-        "count": 1,
+        "count": 2,
         "title": "Which teams have the best Premier League boxing day records? Top 10 ranked",
         "link": "https://www.transfermarkt.co.uk/which-teams-have-the-best-premier-league-boxing-day-records-top-10-ranked/view/news/492329",
-        "last_score": 20,
-        "last_reason": "This is a generic rankings and statistics list without a meaningful or timely news event."
+        "last_score": 15,
+        "last_reason": "This is a historical record ranking article about Premier League Boxing Day records, lacking any current news value."
       },
       "title:which teams have the best premier league boxing day records top 10 ranked": {
-        "count": 1,
+        "count": 2,
         "title": "Which teams have the best Premier League boxing day records? Top 10 ranked",
         "link": "https://www.transfermarkt.co.uk/which-teams-have-the-best-premier-league-boxing-day-records-top-10-ranked/view/news/492329",
-        "last_score": 20,
-        "last_reason": "This is a generic rankings and statistics list without a meaningful or timely news event."
+        "last_score": 15,
+        "last_reason": "This is a historical record ranking article about Premier League Boxing Day records, lacking any current news value."
+      },
+      "url:https://www.fourfourtwo.com/competition/ranked-the-best-boxing-day-matches-in-premier-league-history": {
+        "count": 1,
+        "title": "RANKED! The best Boxing Day matches in Premier League history",
+        "link": "https://www.fourfourtwo.com/competition/ranked-the-best-boxing-day-matches-in-premier-league-history",
+        "last_score": 15,
+        "last_reason": "This is a historical ranking/list article about past Boxing Day matches, which does not constitute a news event."
+      },
+      "title:ranked the best boxing day matches in premier league history": {
+        "count": 1,
+        "title": "RANKED! The best Boxing Day matches in Premier League history",
+        "link": "https://www.fourfourtwo.com/competition/ranked-the-best-boxing-day-matches-in-premier-league-history",
+        "last_score": 15,
+        "last_reason": "This is a historical ranking/list article about past Boxing Day matches, which does not constitute a news event."
       }
     },
     "blacklist": {
@@ -26203,6 +26217,18 @@
         "link": "https://www.football365.com/news/transfer-records-could-be-broken-january",
         "rejections": 2,
         "reason": "This is a speculative feature article about potential transfer records rather than a confirmed transfer or decisive negotiation."
+      },
+      "url:https://www.transfermarkt.co.uk/which-teams-have-the-best-premier-league-boxing-day-records-top-10-ranked/view/news/492329": {
+        "title": "Which teams have the best Premier League boxing day records? Top 10 ranked",
+        "link": "https://www.transfermarkt.co.uk/which-teams-have-the-best-premier-league-boxing-day-records-top-10-ranked/view/news/492329",
+        "rejections": 2,
+        "reason": "This is a historical record ranking article about Premier League Boxing Day records, lacking any current news value."
+      },
+      "title:which teams have the best premier league boxing day records top 10 ranked": {
+        "title": "Which teams have the best Premier League boxing day records? Top 10 ranked",
+        "link": "https://www.transfermarkt.co.uk/which-teams-have-the-best-premier-league-boxing-day-records-top-10-ranked/view/news/492329",
+        "rejections": 2,
+        "reason": "This is a historical record ranking article about Premier League Boxing Day records, lacking any current news value."
       }
     }
   },
