@@ -1,18 +1,4 @@
 {
-  "https://bulinews.com/2-bundesliga-karlsruhe-head-into-2027-bottom-the-pile-debutant-win-seven-goal-thriller-for-dynamo-dresden": {
-    "title": "2. Bundesliga: Karlsruhe head into 2027 bottom of the pile as debutant win seven-goal thriller for Dynamo Dresden",
-    "normalized_title": "2 bundesliga karlsruhe head into 2027 bottom of the pile as debutant win seven-goal thriller for dynamo dresden",
-    "source": "Bulinews",
-    "published": "2026-12-19T15:20:00+00:00",
-    "sent_at": "2026-12-19T15:21:03.656135+00:00"
-  },
-  "https://frenchfootballweekly.com/2026/12/19/psg-lucas-chevalier-first-and-last-match-of-the-season": {
-    "title": "PSG: Lucas Chevalier, first and last match of the season?",
-    "normalized_title": "psg lucas chevalier first and last match of the season",
-    "source": "French Football Weekly",
-    "published": "2026-12-19T15:20:21+00:00",
-    "sent_at": "2026-12-19T15:21:11.074795+00:00"
-  },
   "https://as.com/futbol/primera/la-superpica-de-biwenger-elige-el-mejor-jugador-de-cada-partido-de-la-jornada-17-en-laliga-ea-sports-f202612-n": {
     "title": "La Superpica de Biwenger: elige el mejor jugador de cada partido de la jornada 17 en LaLiga EA Sports",
     "normalized_title": "la superpica de biwenger elige el mejor jugador de cada partido de la jornada 17 en laliga ea sports",
@@ -16072,6 +16058,34 @@
         "link": "https://www.football365.com/news/opinion-arsenal-ashamed-january-interest-1m-hull-city-target",
         "last_score": 28,
         "last_reason": "Opinion piece and speculation about Arsenal's transfer targets with no official bids, negotiations, or confirmed news."
+      },
+      "url:https://www.football365.com/news/aston-villa-2-0-leeds-united-gruev-own-goal-trafford-kit-champions-league": {
+        "count": 1,
+        "title": "Leeds United show why Champions League remains a pipe dream as Trafford channels invisible Man Utd",
+        "link": "https://www.football365.com/news/aston-villa-2-0-leeds-united-gruev-own-goal-trafford-kit-champions-league",
+        "last_score": 43,
+        "last_reason": "Routine opinion and match reaction piece rather than hard news."
+      },
+      "title:leeds united show why champions league remains a pipe dream as trafford channels invisible man utd": {
+        "count": 1,
+        "title": "Leeds United show why Champions League remains a pipe dream as Trafford channels invisible Man Utd",
+        "link": "https://www.football365.com/news/aston-villa-2-0-leeds-united-gruev-own-goal-trafford-kit-champions-league",
+        "last_score": 43,
+        "last_reason": "Routine opinion and match reaction piece rather than hard news."
+      },
+      "url:https://frenchfootballweekly.com/2026/12/26/bayern-munich-has-made-a-radical-decision-regarding-gianluigi-donnarumma": {
+        "count": 1,
+        "title": "Bayern Munich has made a radical decision regarding Gianluigi Donnarumma!",
+        "link": "https://frenchfootballweekly.com/2026/12/26/bayern-munich-has-made-a-radical-decision-regarding-gianluigi-donnarumma",
+        "last_score": 48,
+        "last_reason": "Vague speculation and clickbait headline lacking concrete official transfer developments or verified facts."
+      },
+      "title:bayern munich has made a radical decision regarding gianluigi donnarumma": {
+        "count": 1,
+        "title": "Bayern Munich has made a radical decision regarding Gianluigi Donnarumma!",
+        "link": "https://frenchfootballweekly.com/2026/12/26/bayern-munich-has-made-a-radical-decision-regarding-gianluigi-donnarumma",
+        "last_score": 48,
+        "last_reason": "Vague speculation and clickbait headline lacking concrete official transfer developments or verified facts."
       }
     },
     "blacklist": {
