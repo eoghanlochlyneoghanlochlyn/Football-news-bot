@@ -15535,18 +15535,60 @@
         "last_reason": "This is a historical record ranking article about Premier League Boxing Day records, lacking any current news value."
       },
       "url:https://www.fourfourtwo.com/competition/ranked-the-best-boxing-day-matches-in-premier-league-history": {
-        "count": 1,
+        "count": 2,
         "title": "RANKED! The best Boxing Day matches in Premier League history",
         "link": "https://www.fourfourtwo.com/competition/ranked-the-best-boxing-day-matches-in-premier-league-history",
-        "last_score": 15,
-        "last_reason": "This is a historical ranking/list article about past Boxing Day matches, which does not constitute a news event."
+        "last_score": 40,
+        "last_reason": "This is an evergreen/historical ranking list and routine feature article, not a current breaking news event."
       },
       "title:ranked the best boxing day matches in premier league history": {
-        "count": 1,
+        "count": 2,
         "title": "RANKED! The best Boxing Day matches in Premier League history",
         "link": "https://www.fourfourtwo.com/competition/ranked-the-best-boxing-day-matches-in-premier-league-history",
-        "last_score": 15,
-        "last_reason": "This is a historical ranking/list article about past Boxing Day matches, which does not constitute a news event."
+        "last_score": 40,
+        "last_reason": "This is an evergreen/historical ranking list and routine feature article, not a current breaking news event."
+      },
+      "url:https://as.com/futbol/vinicius-esta-en-alerta-por-si-le-llegan-ofertas-en-invierno-f202612-n": {
+        "count": 1,
+        "title": "Vinicius está en alerta por si le llegan ofertas en invierno",
+        "link": "https://as.com/futbol/vinicius-esta-en-alerta-por-si-le-llegan-ofertas-en-invierno-f202612-n",
+        "last_score": 50,
+        "last_reason": "The report relies on speculative transfer interest and notes that there have been no official contacts."
+      },
+      "title:vinicius está en alerta por si le llegan ofertas en invierno": {
+        "count": 1,
+        "title": "Vinicius está en alerta por si le llegan ofertas en invierno",
+        "link": "https://as.com/futbol/vinicius-esta-en-alerta-por-si-le-llegan-ofertas-en-invierno-f202612-n",
+        "last_score": 50,
+        "last_reason": "The report relies on speculative transfer interest and notes that there have been no official contacts."
+      },
+      "url:https://www.footballfancast.com/poch-can-forget-ollie-watkins-by-unleashing-man-utds-next-wayne-rooney": {
+        "count": 1,
+        "title": "Pochettino can forget Ollie Watkins by unleashing Man Utd's \"next Rooney\"",
+        "link": "https://www.footballfancast.com/poch-can-forget-ollie-watkins-by-unleashing-man-utds-next-wayne-rooney",
+        "last_score": 30,
+        "last_reason": "This is an opinion-based speculation article and generic commentary rather than confirmed news."
+      },
+      "title:pochettino can forget ollie watkins by unleashing man utds next rooney": {
+        "count": 1,
+        "title": "Pochettino can forget Ollie Watkins by unleashing Man Utd's \"next Rooney\"",
+        "link": "https://www.footballfancast.com/poch-can-forget-ollie-watkins-by-unleashing-man-utds-next-wayne-rooney",
+        "last_score": 30,
+        "last_reason": "This is an opinion-based speculation article and generic commentary rather than confirmed news."
+      },
+      "url:https://www.footballfancast.com/arsenal-olise-left-as-a-boy-now-he-is-better-than-vini-jr": {
+        "count": 1,
+        "title": "Arsenal let a £190m star leave when he was a boy, now he's better than Vini Jr",
+        "link": "https://www.footballfancast.com/arsenal-olise-left-as-a-boy-now-he-is-better-than-vini-jr",
+        "last_score": 33,
+        "last_reason": "This is a subjective opinion piece and historical retrospective with no newsworthy event reported."
+      },
+      "title:arsenal let a £190m star leave when he was a boy now hes better than vini jr": {
+        "count": 1,
+        "title": "Arsenal let a £190m star leave when he was a boy, now he's better than Vini Jr",
+        "link": "https://www.footballfancast.com/arsenal-olise-left-as-a-boy-now-he-is-better-than-vini-jr",
+        "last_score": 33,
+        "last_reason": "This is a subjective opinion piece and historical retrospective with no newsworthy event reported."
       }
     },
     "blacklist": {
@@ -26229,6 +26271,18 @@
         "link": "https://www.transfermarkt.co.uk/which-teams-have-the-best-premier-league-boxing-day-records-top-10-ranked/view/news/492329",
         "rejections": 2,
         "reason": "This is a historical record ranking article about Premier League Boxing Day records, lacking any current news value."
+      },
+      "url:https://www.fourfourtwo.com/competition/ranked-the-best-boxing-day-matches-in-premier-league-history": {
+        "title": "RANKED! The best Boxing Day matches in Premier League history",
+        "link": "https://www.fourfourtwo.com/competition/ranked-the-best-boxing-day-matches-in-premier-league-history",
+        "rejections": 2,
+        "reason": "This is an evergreen/historical ranking list and routine feature article, not a current breaking news event."
+      },
+      "title:ranked the best boxing day matches in premier league history": {
+        "title": "RANKED! The best Boxing Day matches in Premier League history",
+        "link": "https://www.fourfourtwo.com/competition/ranked-the-best-boxing-day-matches-in-premier-league-history",
+        "rejections": 2,
+        "reason": "This is an evergreen/historical ranking list and routine feature article, not a current breaking news event."
       }
     }
   },
