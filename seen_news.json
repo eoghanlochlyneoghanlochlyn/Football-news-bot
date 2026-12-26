@@ -1,11 +1,4 @@
 {
-  "https://frenchfootballweekly.com/2026/12/19/its-the-csc-of-the-year-the-incredible-ball-from-the-nantes-goalkeeper": {
-    "title": "It’s the csc of the year: the incredible ball from the Nantes goalkeeper!",
-    "normalized_title": "its the csc of the year the incredible ball from the nantes goalkeeper",
-    "source": "French Football Weekly",
-    "published": "2026-12-19T08:20:21+00:00",
-    "sent_at": "2026-12-19T08:21:04.035421+00:00"
-  },
   "https://as.com/futbol/internacional/prima-fifa-inesperada-el-barca-y-otros-15-pescan-f202612-n": {
     "title": "Prima FIFA inesperada: el Barça y otros 15 pescan",
     "normalized_title": "prima fifa inesperada el barça y otros 15 pescan",
@@ -15542,32 +15535,32 @@
         "last_reason": "Speculative and opinion-driven transfer commentary."
       },
       "url:https://www.caughtoffside.com/2026/12/26/arsenal-transfer-target-antonio-nusas-price-reduced": {
-        "count": 1,
+        "count": 2,
         "title": "Boost for Arsenal as top transfer target’s asking price cut to just £84m",
         "link": "https://www.caughtoffside.com/2026/12/26/arsenal-transfer-target-antonio-nusas-price-reduced",
-        "last_score": 58,
-        "last_reason": "Speculative transfer report regarding a rumored price drop and links to Arsenal without a concrete bid or official negotiation."
+        "last_score": 68,
+        "last_reason": "This is routine transfer speculation about a potential future price drop and interest, lacking a confirmed bid, agreement, or decisive negotiation."
       },
       "title:boost for arsenal as top transfer targets asking price cut to just £84m": {
-        "count": 1,
+        "count": 2,
         "title": "Boost for Arsenal as top transfer target’s asking price cut to just £84m",
         "link": "https://www.caughtoffside.com/2026/12/26/arsenal-transfer-target-antonio-nusas-price-reduced",
-        "last_score": 58,
-        "last_reason": "Speculative transfer report regarding a rumored price drop and links to Arsenal without a concrete bid or official negotiation."
+        "last_score": 68,
+        "last_reason": "This is routine transfer speculation about a potential future price drop and interest, lacking a confirmed bid, agreement, or decisive negotiation."
       },
       "url:https://as.com/futbol/videos/agente-camavinga-vean-con-quien-aparecio-en-un-partido-de-la-nba-f202612-v": {
-        "count": 1,
+        "count": 2,
         "title": "Agente Camavinga: vean con quién apareció en un partido de la NBA",
         "link": "https://as.com/futbol/videos/agente-camavinga-vean-con-quien-aparecio-en-un-partido-de-la-nba-f202612-v",
-        "last_score": 10,
-        "last_reason": "Lifestyles/social media snippet about a player attending an NBA game."
+        "last_score": 20,
+        "last_reason": "Lifestyle or off-pitch gossip with no direct relevance to football competition news or official club business."
       },
       "title:agente camavinga vean con quién apareció en un partido de la nba": {
-        "count": 1,
+        "count": 2,
         "title": "Agente Camavinga: vean con quién apareció en un partido de la NBA",
         "link": "https://as.com/futbol/videos/agente-camavinga-vean-con-quien-aparecio-en-un-partido-de-la-nba-f202612-v",
-        "last_score": 10,
-        "last_reason": "Lifestyles/social media snippet about a player attending an NBA game."
+        "last_score": 20,
+        "last_reason": "Lifestyle or off-pitch gossip with no direct relevance to football competition news or official club business."
       },
       "url:https://www.football365.com/news/liverpool-receive-immediate-response-signing-man-utd-target-barcelona-double-deal": {
         "count": 1,
@@ -15584,18 +15577,18 @@
         "last_reason": "Vague transfer speculation regarding a reported offer for Barcelona players without official confirmation."
       },
       "url:https://www.footballfancast.com/thierno-barry-upgrade-whos-world-class-could-sign-for-everton": {
-        "count": 1,
+        "count": 2,
         "title": "£40m Thierno Barry upgrade who's \"world-class\" could sign for Everton",
         "link": "https://www.footballfancast.com/thierno-barry-upgrade-whos-world-class-could-sign-for-everton",
-        "last_score": 20,
-        "last_reason": "Speculative transfer rumour regarding potential January signings for Everton."
+        "last_score": 40,
+        "last_reason": "Generic opinion and speculation regarding potential transfer needs without any concrete news of a signed player or official bid."
       },
       "title:£40m thierno barry upgrade whos world-class could sign for everton": {
-        "count": 1,
+        "count": 2,
         "title": "£40m Thierno Barry upgrade who's \"world-class\" could sign for Everton",
         "link": "https://www.footballfancast.com/thierno-barry-upgrade-whos-world-class-could-sign-for-everton",
-        "last_score": 20,
-        "last_reason": "Speculative transfer rumour regarding potential January signings for Everton."
+        "last_score": 40,
+        "last_reason": "Generic opinion and speculation regarding potential transfer needs without any concrete news of a signed player or official bid."
       }
     },
     "blacklist": {
@@ -26494,6 +26487,42 @@
         "link": "https://www.footballfancast.com/chelsea-have-already-signed-the-perfect-emmanuel-emegha-replacement",
         "rejections": 2,
         "reason": "Speculative and opinion-driven transfer commentary."
+      },
+      "url:https://www.caughtoffside.com/2026/12/26/arsenal-transfer-target-antonio-nusas-price-reduced": {
+        "title": "Boost for Arsenal as top transfer target’s asking price cut to just £84m",
+        "link": "https://www.caughtoffside.com/2026/12/26/arsenal-transfer-target-antonio-nusas-price-reduced",
+        "rejections": 2,
+        "reason": "This is routine transfer speculation about a potential future price drop and interest, lacking a confirmed bid, agreement, or decisive negotiation."
+      },
+      "title:boost for arsenal as top transfer targets asking price cut to just £84m": {
+        "title": "Boost for Arsenal as top transfer target’s asking price cut to just £84m",
+        "link": "https://www.caughtoffside.com/2026/12/26/arsenal-transfer-target-antonio-nusas-price-reduced",
+        "rejections": 2,
+        "reason": "This is routine transfer speculation about a potential future price drop and interest, lacking a confirmed bid, agreement, or decisive negotiation."
+      },
+      "url:https://as.com/futbol/videos/agente-camavinga-vean-con-quien-aparecio-en-un-partido-de-la-nba-f202612-v": {
+        "title": "Agente Camavinga: vean con quién apareció en un partido de la NBA",
+        "link": "https://as.com/futbol/videos/agente-camavinga-vean-con-quien-aparecio-en-un-partido-de-la-nba-f202612-v",
+        "rejections": 2,
+        "reason": "Lifestyle or off-pitch gossip with no direct relevance to football competition news or official club business."
+      },
+      "title:agente camavinga vean con quién apareció en un partido de la nba": {
+        "title": "Agente Camavinga: vean con quién apareció en un partido de la NBA",
+        "link": "https://as.com/futbol/videos/agente-camavinga-vean-con-quien-aparecio-en-un-partido-de-la-nba-f202612-v",
+        "rejections": 2,
+        "reason": "Lifestyle or off-pitch gossip with no direct relevance to football competition news or official club business."
+      },
+      "url:https://www.footballfancast.com/thierno-barry-upgrade-whos-world-class-could-sign-for-everton": {
+        "title": "£40m Thierno Barry upgrade who's \"world-class\" could sign for Everton",
+        "link": "https://www.footballfancast.com/thierno-barry-upgrade-whos-world-class-could-sign-for-everton",
+        "rejections": 2,
+        "reason": "Generic opinion and speculation regarding potential transfer needs without any concrete news of a signed player or official bid."
+      },
+      "title:£40m thierno barry upgrade whos world-class could sign for everton": {
+        "title": "£40m Thierno Barry upgrade who's \"world-class\" could sign for Everton",
+        "link": "https://www.footballfancast.com/thierno-barry-upgrade-whos-world-class-could-sign-for-everton",
+        "rejections": 2,
+        "reason": "Generic opinion and speculation regarding potential transfer needs without any concrete news of a signed player or official bid."
       }
     }
   },
@@ -28134,5 +28163,19 @@
     "source": "CaughtOffside",
     "published": "2026-12-26T07:33:53+00:00",
     "sent_at": "2026-12-26T07:36:06.843443+00:00"
+  },
+  "https://www.football365.com/news/liverpool-receive-immediate-response-signing-man-utd-target-barcelona-double-deal": {
+    "title": "Liverpool receive immediate response on signing Man Utd target in Barcelona double deal",
+    "normalized_title": "liverpool receive immediate response on signing man utd target in barcelona double deal",
+    "source": "Football365",
+    "published": "2026-12-26T08:14:49+00:00",
+    "sent_at": "2026-12-26T08:21:04.263536+00:00"
+  },
+  "https://as.com/futbol/huntelaar-empieza-a-salir-del-pozo-f202612-n": {
+    "title": "Huntelaar empieza a salir del pozo",
+    "normalized_title": "huntelaar empieza a salir del pozo",
+    "source": "AS - Real Madrid",
+    "published": "2026-12-26T08:16:59+00:00",
+    "sent_at": "2026-12-26T08:21:12.295700+00:00"
   }
 }
