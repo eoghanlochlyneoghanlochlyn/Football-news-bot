@@ -15493,18 +15493,32 @@
         "last_reason": "Pundit opinion and commentary rather than a concrete news development."
       },
       "url:https://thehardtackle.com/transfer-news/2026/12/26/cesc-fabregas-pushing-como-to-sign-federico-chiesa-next-year": {
-        "count": 1,
+        "count": 2,
         "title": "Cesc Fabregas pushing Como to sign Federico Chiesa next year",
         "link": "https://thehardtackle.com/transfer-news/2026/12/26/cesc-fabregas-pushing-como-to-sign-federico-chiesa-next-year",
-        "last_score": 42,
-        "last_reason": "Speculative transfer report about a manager's desire for a future signing, lacking a confirmed agreement or official bid."
+        "last_score": 50,
+        "last_reason": "Routine transfer speculation regarding vague future interest without a confirmed bid, agreement, or decisive negotiation."
       },
       "title:cesc fabregas pushing como to sign federico chiesa next year": {
-        "count": 1,
+        "count": 2,
         "title": "Cesc Fabregas pushing Como to sign Federico Chiesa next year",
         "link": "https://thehardtackle.com/transfer-news/2026/12/26/cesc-fabregas-pushing-como-to-sign-federico-chiesa-next-year",
-        "last_score": 42,
-        "last_reason": "Speculative transfer report about a manager's desire for a future signing, lacking a confirmed agreement or official bid."
+        "last_score": 50,
+        "last_reason": "Routine transfer speculation regarding vague future interest without a confirmed bid, agreement, or decisive negotiation."
+      },
+      "url:https://www.football365.com/news/transfer-records-could-be-broken-january": {
+        "count": 1,
+        "title": "Arsenal transfer record among five that could be broken in January",
+        "link": "https://www.football365.com/news/transfer-records-could-be-broken-january",
+        "last_score": 48,
+        "last_reason": "Generic speculation and opinion piece about potential transfer records rather than a concrete news event."
+      },
+      "title:arsenal transfer record among five that could be broken in january": {
+        "count": 1,
+        "title": "Arsenal transfer record among five that could be broken in January",
+        "link": "https://www.football365.com/news/transfer-records-could-be-broken-january",
+        "last_score": 48,
+        "last_reason": "Generic speculation and opinion piece about potential transfer records rather than a concrete news event."
       }
     },
     "blacklist": {
@@ -26151,6 +26165,18 @@
         "link": "https://thehardtackle.com/reactions/paul-merson-claims-nottingham-forest-sunderland-will-be-biggest-games-in-20-years-for-manchester-united",
         "rejections": 2,
         "reason": "Pundit opinion and commentary rather than a concrete news development."
+      },
+      "url:https://thehardtackle.com/transfer-news/2026/12/26/cesc-fabregas-pushing-como-to-sign-federico-chiesa-next-year": {
+        "title": "Cesc Fabregas pushing Como to sign Federico Chiesa next year",
+        "link": "https://thehardtackle.com/transfer-news/2026/12/26/cesc-fabregas-pushing-como-to-sign-federico-chiesa-next-year",
+        "rejections": 2,
+        "reason": "Routine transfer speculation regarding vague future interest without a confirmed bid, agreement, or decisive negotiation."
+      },
+      "title:cesc fabregas pushing como to sign federico chiesa next year": {
+        "title": "Cesc Fabregas pushing Como to sign Federico Chiesa next year",
+        "link": "https://thehardtackle.com/transfer-news/2026/12/26/cesc-fabregas-pushing-como-to-sign-federico-chiesa-next-year",
+        "rejections": 2,
+        "reason": "Routine transfer speculation regarding vague future interest without a confirmed bid, agreement, or decisive negotiation."
       }
     }
   },
