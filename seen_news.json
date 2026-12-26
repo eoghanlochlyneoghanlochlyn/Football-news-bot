@@ -16368,32 +16368,32 @@
         "last_reason": "Routine match report summarizing the result and standings without a major distinct news milestone."
       },
       "url:https://www.cbssports.com/soccer/news/can-hull-city-qualify-for-europe-how-tigers-became-premier-league-maulers": {
-        "count": 1,
+        "count": 2,
         "title": "Could Hull City qualify for Europe? How the Tigers became Premier League maulers",
         "link": "https://www.cbssports.com/soccer/news/can-hull-city-qualify-for-europe-how-tigers-became-premier-league-maulers",
-        "last_score": 35,
-        "last_reason": "This is a generic analytical and speculative article about a team's potential prospects, lacking a decisive news event."
+        "last_score": 30,
+        "last_reason": "The item is a speculative analytical piece about a team's potential rather than a hard news report."
       },
       "title:could hull city qualify for europe how the tigers became premier league maulers": {
-        "count": 1,
+        "count": 2,
         "title": "Could Hull City qualify for Europe? How the Tigers became Premier League maulers",
         "link": "https://www.cbssports.com/soccer/news/can-hull-city-qualify-for-europe-how-tigers-became-premier-league-maulers",
-        "last_score": 35,
-        "last_reason": "This is a generic analytical and speculative article about a team's potential prospects, lacking a decisive news event."
+        "last_score": 30,
+        "last_reason": "The item is a speculative analytical piece about a team's potential rather than a hard news report."
       },
       "url:https://www.bbc.co.uk/sport/football/articles/cmzxxd5jvzkxo": {
-        "count": 1,
+        "count": 2,
         "title": "Cool Haaland, hapless Donnarumma - Newcastle v Man City player ratings",
         "link": "https://www.bbc.co.uk/sport/football/articles/cmzxxd5jvzkxo",
-        "last_score": 28,
-        "last_reason": "Player ratings are explicitly excluded under editorial rules."
+        "last_score": 33,
+        "last_reason": "Player ratings are explicitly excluded from publication."
       },
       "title:cool haaland hapless donnarumma - newcastle v man city player ratings": {
-        "count": 1,
+        "count": 2,
         "title": "Cool Haaland, hapless Donnarumma - Newcastle v Man City player ratings",
         "link": "https://www.bbc.co.uk/sport/football/articles/cmzxxd5jvzkxo",
-        "last_score": 28,
-        "last_reason": "Player ratings are explicitly excluded under editorial rules."
+        "last_score": 33,
+        "last_reason": "Player ratings are explicitly excluded from publication."
       }
     },
     "blacklist": {
@@ -29056,6 +29056,30 @@
         "link": "https://www.101greatgoals.com/football/premier-league/newcastle-man-city-report-result-goals-haaland-doku-donnarumma-maresca",
         "rejections": 2,
         "reason": "Routine match report summarizing the result and standings without a major distinct news milestone."
+      },
+      "url:https://www.cbssports.com/soccer/news/can-hull-city-qualify-for-europe-how-tigers-became-premier-league-maulers": {
+        "title": "Could Hull City qualify for Europe? How the Tigers became Premier League maulers",
+        "link": "https://www.cbssports.com/soccer/news/can-hull-city-qualify-for-europe-how-tigers-became-premier-league-maulers",
+        "rejections": 2,
+        "reason": "The item is a speculative analytical piece about a team's potential rather than a hard news report."
+      },
+      "title:could hull city qualify for europe how the tigers became premier league maulers": {
+        "title": "Could Hull City qualify for Europe? How the Tigers became Premier League maulers",
+        "link": "https://www.cbssports.com/soccer/news/can-hull-city-qualify-for-europe-how-tigers-became-premier-league-maulers",
+        "rejections": 2,
+        "reason": "The item is a speculative analytical piece about a team's potential rather than a hard news report."
+      },
+      "url:https://www.bbc.co.uk/sport/football/articles/cmzxxd5jvzkxo": {
+        "title": "Cool Haaland, hapless Donnarumma - Newcastle v Man City player ratings",
+        "link": "https://www.bbc.co.uk/sport/football/articles/cmzxxd5jvzkxo",
+        "rejections": 2,
+        "reason": "Player ratings are explicitly excluded from publication."
+      },
+      "title:cool haaland hapless donnarumma - newcastle v man city player ratings": {
+        "title": "Cool Haaland, hapless Donnarumma - Newcastle v Man City player ratings",
+        "link": "https://www.bbc.co.uk/sport/football/articles/cmzxxd5jvzkxo",
+        "rejections": 2,
+        "reason": "Player ratings are explicitly excluded from publication."
       }
     }
   },
