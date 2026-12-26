@@ -15976,18 +15976,18 @@
         "last_reason": "The summary lacks concrete details about a confirmed transfer and represents speculative reports regarding Manchester United ruling out a move."
       },
       "url:https://www.caughtoffside.com/2026/12/26/man-united-four-january-transfer-window-sales": {
-        "count": 1,
+        "count": 2,
         "title": "Four Manchester United flops could be sold in major January transfer window clear-out",
         "link": "https://www.caughtoffside.com/2026/12/26/man-united-four-january-transfer-window-sales",
         "last_score": 63,
-        "last_reason": "Routine transfer speculation regarding potential January sales without a confirmed bid, agreement, or official club announcement."
+        "last_reason": "Routine transfer speculation and squad overhaul rumors without confirmed bids or official agreements."
       },
       "title:four manchester united flops could be sold in major january transfer window clear-out": {
-        "count": 1,
+        "count": 2,
         "title": "Four Manchester United flops could be sold in major January transfer window clear-out",
         "link": "https://www.caughtoffside.com/2026/12/26/man-united-four-january-transfer-window-sales",
         "last_score": 63,
-        "last_reason": "Routine transfer speculation regarding potential January sales without a confirmed bid, agreement, or official club announcement."
+        "last_reason": "Routine transfer speculation and squad overhaul rumors without confirmed bids or official agreements."
       }
     },
     "blacklist": {
@@ -27306,6 +27306,18 @@
         "link": "https://www.football365.com/news/man-utd-reach-decision-signing-arsenal-striker-target-january-said-yes-joining",
         "rejections": 2,
         "reason": "The summary lacks concrete details about a confirmed transfer and represents speculative reports regarding Manchester United ruling out a move."
+      },
+      "url:https://www.caughtoffside.com/2026/12/26/man-united-four-january-transfer-window-sales": {
+        "title": "Four Manchester United flops could be sold in major January transfer window clear-out",
+        "link": "https://www.caughtoffside.com/2026/12/26/man-united-four-january-transfer-window-sales",
+        "rejections": 2,
+        "reason": "Routine transfer speculation and squad overhaul rumors without confirmed bids or official agreements."
+      },
+      "title:four manchester united flops could be sold in major january transfer window clear-out": {
+        "title": "Four Manchester United flops could be sold in major January transfer window clear-out",
+        "link": "https://www.caughtoffside.com/2026/12/26/man-united-four-january-transfer-window-sales",
+        "rejections": 2,
+        "reason": "Routine transfer speculation and squad overhaul rumors without confirmed bids or official agreements."
       }
     }
   },
