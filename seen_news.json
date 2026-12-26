@@ -16256,32 +16256,32 @@
         "last_reason": "Routine transfer speculation linking a player to a club without confirmed bids or decisive negotiations."
       },
       "url:https://thehardtackle.com/round-up/2026/12/27/crystal-palace-vs-arsenal-preview-prediction-probable-lineups-tactics-team-news-key-stats": {
-        "count": 1,
+        "count": 2,
         "title": "Crystal Palace vs Arsenal Preview: Prediction, Probable Lineups, Tactics, Team News & Key Stats",
         "link": "https://thehardtackle.com/round-up/2026/12/27/crystal-palace-vs-arsenal-preview-prediction-probable-lineups-tactics-team-news-key-stats",
         "last_score": 23,
-        "last_reason": "Routine match preview containing predictions, probable lineups, and tactical analysis which are explicitly excluded from publication."
+        "last_reason": "Routine match preview containing predictions, probable lineups, and tactical analysis which are explicitly excluded."
       },
       "title:crystal palace vs arsenal preview prediction probable lineups tactics team news & key stats": {
-        "count": 1,
+        "count": 2,
         "title": "Crystal Palace vs Arsenal Preview: Prediction, Probable Lineups, Tactics, Team News & Key Stats",
         "link": "https://thehardtackle.com/round-up/2026/12/27/crystal-palace-vs-arsenal-preview-prediction-probable-lineups-tactics-team-news-key-stats",
         "last_score": 23,
-        "last_reason": "Routine match preview containing predictions, probable lineups, and tactical analysis which are explicitly excluded from publication."
+        "last_reason": "Routine match preview containing predictions, probable lineups, and tactical analysis which are explicitly excluded."
       },
       "url:https://www.101greatgoals.com/football/premier-league/newcastle-vs-man-city-live-team-news-line-ups-where-to-watch-tv-channel-online-stream": {
-        "count": 1,
+        "count": 2,
         "title": "Newcastle vs Man City live: Confirmed teams and line ups",
         "link": "https://www.101greatgoals.com/football/premier-league/newcastle-vs-man-city-live-team-news-line-ups-where-to-watch-tv-channel-online-stream",
         "last_score": 18,
-        "last_reason": "Routine confirmed lineups and live match coverage which are explicitly excluded from publication."
+        "last_reason": "Routine live match coverage and confirmed lineups, which are excluded from publication."
       },
       "title:newcastle vs man city live confirmed teams and line ups": {
-        "count": 1,
+        "count": 2,
         "title": "Newcastle vs Man City live: Confirmed teams and line ups",
         "link": "https://www.101greatgoals.com/football/premier-league/newcastle-vs-man-city-live-team-news-line-ups-where-to-watch-tv-channel-online-stream",
         "last_score": 18,
-        "last_reason": "Routine confirmed lineups and live match coverage which are explicitly excluded from publication."
+        "last_reason": "Routine live match coverage and confirmed lineups, which are excluded from publication."
       }
     },
     "blacklist": {
@@ -28656,6 +28656,30 @@
         "link": "https://bulinews.com/manchester-united-rashford-linked-january-switch-bayern",
         "rejections": 2,
         "reason": "Routine transfer speculation linking a player to a club without confirmed bids or decisive negotiations."
+      },
+      "url:https://thehardtackle.com/round-up/2026/12/27/crystal-palace-vs-arsenal-preview-prediction-probable-lineups-tactics-team-news-key-stats": {
+        "title": "Crystal Palace vs Arsenal Preview: Prediction, Probable Lineups, Tactics, Team News & Key Stats",
+        "link": "https://thehardtackle.com/round-up/2026/12/27/crystal-palace-vs-arsenal-preview-prediction-probable-lineups-tactics-team-news-key-stats",
+        "rejections": 2,
+        "reason": "Routine match preview containing predictions, probable lineups, and tactical analysis which are explicitly excluded."
+      },
+      "title:crystal palace vs arsenal preview prediction probable lineups tactics team news & key stats": {
+        "title": "Crystal Palace vs Arsenal Preview: Prediction, Probable Lineups, Tactics, Team News & Key Stats",
+        "link": "https://thehardtackle.com/round-up/2026/12/27/crystal-palace-vs-arsenal-preview-prediction-probable-lineups-tactics-team-news-key-stats",
+        "rejections": 2,
+        "reason": "Routine match preview containing predictions, probable lineups, and tactical analysis which are explicitly excluded."
+      },
+      "url:https://www.101greatgoals.com/football/premier-league/newcastle-vs-man-city-live-team-news-line-ups-where-to-watch-tv-channel-online-stream": {
+        "title": "Newcastle vs Man City live: Confirmed teams and line ups",
+        "link": "https://www.101greatgoals.com/football/premier-league/newcastle-vs-man-city-live-team-news-line-ups-where-to-watch-tv-channel-online-stream",
+        "rejections": 2,
+        "reason": "Routine live match coverage and confirmed lineups, which are excluded from publication."
+      },
+      "title:newcastle vs man city live confirmed teams and line ups": {
+        "title": "Newcastle vs Man City live: Confirmed teams and line ups",
+        "link": "https://www.101greatgoals.com/football/premier-league/newcastle-vs-man-city-live-team-news-line-ups-where-to-watch-tv-channel-online-stream",
+        "rejections": 2,
+        "reason": "Routine live match coverage and confirmed lineups, which are excluded from publication."
       }
     }
   },
