@@ -1,11 +1,4 @@
 {
-  "https://www.football365.com/news/the-20-most-expensive-january-transfer-window-signings-ever": {
-    "title": "The 20 most expensive January signings ever, dominated by Chelsea and Manchester City",
-    "normalized_title": "the 20 most expensive january signings ever dominated by chelsea and manchester city",
-    "source": "Football365",
-    "published": "2026-12-19T08:00:47+00:00",
-    "sent_at": "2026-12-19T08:05:52.572368+00:00"
-  },
   "https://thehardtackle.com/transfer-news/2026/12/19/manchester-united-line-up-january-move-for-john-stones": {
     "title": "Manchester United line up January move for John Stones",
     "normalized_title": "manchester united line up january move for john stones",
@@ -15486,18 +15479,60 @@
         "last_reason": "Vague transfer priority claims and long-term speculation without concrete negotiations or official confirmation."
       },
       "url:https://www.101greatgoals.com/match-previews/coventry-v-chelsea-preview-expected-line-ups-stats-and-where-to-watch": {
-        "count": 1,
+        "count": 2,
         "title": "Coventry v Chelsea: Preview, expected line-ups, stats and where to watch",
         "link": "https://www.101greatgoals.com/match-previews/coventry-v-chelsea-preview-expected-line-ups-stats-and-where-to-watch",
-        "last_score": 18,
-        "last_reason": "Routine match preview, expected line-ups and where-to-watch guide which are excluded per editorial rules."
+        "last_score": 28,
+        "last_reason": "Routine match preview and expected lineups, explicitly excluded by editorial rules."
       },
       "title:coventry v chelsea preview expected line-ups stats and where to watch": {
-        "count": 1,
+        "count": 2,
         "title": "Coventry v Chelsea: Preview, expected line-ups, stats and where to watch",
         "link": "https://www.101greatgoals.com/match-previews/coventry-v-chelsea-preview-expected-line-ups-stats-and-where-to-watch",
-        "last_score": 18,
-        "last_reason": "Routine match preview, expected line-ups and where-to-watch guide which are excluded per editorial rules."
+        "last_score": 28,
+        "last_reason": "Routine match preview and expected lineups, explicitly excluded by editorial rules."
+      },
+      "url:https://www.fourfourtwo.com/quiz/fourfourtwo-weekend-crossword-85": {
+        "count": 1,
+        "title": "FourFourTwo’s Weekend Crossword 85: Right-backs, left-backs and centre-backs",
+        "link": "https://www.fourfourtwo.com/quiz/fourfourtwo-weekend-crossword-85",
+        "last_score": 10,
+        "last_reason": "Weekend crossword puzzle and trivia content, does not meet the news threshold."
+      },
+      "title:fourfourtwos weekend crossword 85 right-backs left-backs and centre-backs": {
+        "count": 1,
+        "title": "FourFourTwo’s Weekend Crossword 85: Right-backs, left-backs and centre-backs",
+        "link": "https://www.fourfourtwo.com/quiz/fourfourtwo-weekend-crossword-85",
+        "last_score": 10,
+        "last_reason": "Weekend crossword puzzle and trivia content, does not meet the news threshold."
+      },
+      "url:https://thehardtackle.com/transfer-news/2026/12/26/rosenborg-ready-to-sell-amin-chiakha-for-e30-35-million-amid-chelsea-everton-tottenham-links": {
+        "count": 1,
+        "title": "Rosenborg ready to sell Amin Chiakha for €30-35 million amid Chelsea, Everton, Tottenham links",
+        "link": "https://thehardtackle.com/transfer-news/2026/12/26/rosenborg-ready-to-sell-amin-chiakha-for-e30-35-million-amid-chelsea-everton-tottenham-links",
+        "last_score": 53,
+        "last_reason": "Routine transfer speculation linking a player with multiple clubs without confirmed bids or decisive negotiations."
+      },
+      "title:rosenborg ready to sell amin chiakha for €30-35 million amid chelsea everton tottenham links": {
+        "count": 1,
+        "title": "Rosenborg ready to sell Amin Chiakha for €30-35 million amid Chelsea, Everton, Tottenham links",
+        "link": "https://thehardtackle.com/transfer-news/2026/12/26/rosenborg-ready-to-sell-amin-chiakha-for-e30-35-million-amid-chelsea-everton-tottenham-links",
+        "last_score": 53,
+        "last_reason": "Routine transfer speculation linking a player with multiple clubs without confirmed bids or decisive negotiations."
+      },
+      "url:https://thehardtackle.com/transfer-news/2026/12/26/mateu-alemany-working-on-gustavo-varela-move-amid-arsenal-manchester-united-links": {
+        "count": 1,
+        "title": "Mateu Alemany working on Gustavo Varela move amid Arsenal, Manchester United links",
+        "link": "https://thehardtackle.com/transfer-news/2026/12/26/mateu-alemany-working-on-gustavo-varela-move-amid-arsenal-manchester-united-links",
+        "last_score": 53,
+        "last_reason": "Routine transfer speculation and links ahead of the transfer window without concrete offers or agreements."
+      },
+      "title:mateu alemany working on gustavo varela move amid arsenal manchester united links": {
+        "count": 1,
+        "title": "Mateu Alemany working on Gustavo Varela move amid Arsenal, Manchester United links",
+        "link": "https://thehardtackle.com/transfer-news/2026/12/26/mateu-alemany-working-on-gustavo-varela-move-amid-arsenal-manchester-united-links",
+        "last_score": 53,
+        "last_reason": "Routine transfer speculation and links ahead of the transfer window without concrete offers or agreements."
       }
     },
     "blacklist": {
@@ -26300,6 +26335,18 @@
         "link": "https://www.football365.com/news/man-utd-choose-two-top-priorities-january-romano-reveals-pochettino-starter-released",
         "rejections": 2,
         "reason": "Vague transfer priority claims and long-term speculation without concrete negotiations or official confirmation."
+      },
+      "url:https://www.101greatgoals.com/match-previews/coventry-v-chelsea-preview-expected-line-ups-stats-and-where-to-watch": {
+        "title": "Coventry v Chelsea: Preview, expected line-ups, stats and where to watch",
+        "link": "https://www.101greatgoals.com/match-previews/coventry-v-chelsea-preview-expected-line-ups-stats-and-where-to-watch",
+        "rejections": 2,
+        "reason": "Routine match preview and expected lineups, explicitly excluded by editorial rules."
+      },
+      "title:coventry v chelsea preview expected line-ups stats and where to watch": {
+        "title": "Coventry v Chelsea: Preview, expected line-ups, stats and where to watch",
+        "link": "https://www.101greatgoals.com/match-previews/coventry-v-chelsea-preview-expected-line-ups-stats-and-where-to-watch",
+        "rejections": 2,
+        "reason": "Routine match preview and expected lineups, explicitly excluded by editorial rules."
       }
     }
   },
