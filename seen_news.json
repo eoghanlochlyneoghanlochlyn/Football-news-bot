@@ -1,11 +1,4 @@
 {
-  "https://as.com/futbol/fotorrelato/futbolistas-que-jugaron-en-el-fc-barcelona-y-en-la-real-sociedad-f202612-f": {
-    "title": "Futbolistas que jugaron en el FC Barcelona y en la Real Sociedad",
-    "normalized_title": "futbolistas que jugaron en el fc barcelona y en la real sociedad",
-    "source": "AS - Barcelona",
-    "published": "2026-12-19T11:17:09+00:00",
-    "sent_at": "2026-12-19T11:26:12.770952+00:00"
-  },
   "https://www.caughtoffside.com/2026/12/19/arsenals-arteta-on-man-united-relegation": {
     "title": "“In certain moments…” – Arsenal boss Arteta discusses Man United relegation prospects",
     "normalized_title": "in certain moments… – arsenal boss arteta discusses man united relegation prospects",
@@ -15799,6 +15792,34 @@
         "link": "https://frenchfootballweekly.com/2026/12/26/axel-disasi-getting-back-into-shape-at-crystal-palace",
         "last_score": 25,
         "last_reason": "Routine player fitness and background update without any major news value or significant club development."
+      },
+      "url:https://www.football365.com/news/liverpool-stars-contract-talks-hit-deadlock-reds-accept-offer-january-one-condition": {
+        "count": 1,
+        "title": "Liverpool star’s contract talks hit deadlock as Reds decide to accept offer in January on one condition",
+        "link": "https://www.football365.com/news/liverpool-stars-contract-talks-hit-deadlock-reds-accept-offer-january-one-condition",
+        "last_score": 63,
+        "last_reason": "Routine contract talks stalling and potential January exit speculation lacking official confirmation."
+      },
+      "title:liverpool stars contract talks hit deadlock as reds decide to accept offer in january on one condition": {
+        "count": 1,
+        "title": "Liverpool star’s contract talks hit deadlock as Reds decide to accept offer in January on one condition",
+        "link": "https://www.football365.com/news/liverpool-stars-contract-talks-hit-deadlock-reds-accept-offer-january-one-condition",
+        "last_score": 63,
+        "last_reason": "Routine contract talks stalling and potential January exit speculation lacking official confirmation."
+      },
+      "url:https://www.caughtoffside.com/2026/12/26/chelsea-not-rivalling-arsenal-for-antonio-nusa-transfer": {
+        "count": 1,
+        "title": "New Chelsea update hands potentially huge transfer boost to Arsenal",
+        "link": "https://www.caughtoffside.com/2026/12/26/chelsea-not-rivalling-arsenal-for-antonio-nusa-transfer",
+        "last_score": 48,
+        "last_reason": "Speculative transfer report about a club not pursuing a player, based on rumours and opinion."
+      },
+      "title:new chelsea update hands potentially huge transfer boost to arsenal": {
+        "count": 1,
+        "title": "New Chelsea update hands potentially huge transfer boost to Arsenal",
+        "link": "https://www.caughtoffside.com/2026/12/26/chelsea-not-rivalling-arsenal-for-antonio-nusa-transfer",
+        "last_score": 48,
+        "last_reason": "Speculative transfer report about a club not pursuing a player, based on rumours and opinion."
       }
     },
     "blacklist": {
@@ -28869,5 +28890,12 @@
     "source": "Football365",
     "published": "2026-12-26T11:19:13+00:00",
     "sent_at": "2026-12-26T11:21:08.190347+00:00"
+  },
+  "https://as.com/futbol/primera/dumfries-juego-menos-de-lo-que-me-gustaria-f202612-n": {
+    "title": "Dumfries: “Juego menos de lo que me gustaría”",
+    "normalized_title": "dumfries juego menos de lo que me gustaría",
+    "source": "AS - Real Madrid",
+    "published": "2026-12-26T11:30:06+00:00",
+    "sent_at": "2026-12-26T11:31:14.259275+00:00"
   }
 }
