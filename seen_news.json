@@ -1,25 +1,4 @@
 {
-  "https://frenchfootballweekly.com/2026/12/19/psg-luis-campos-touching-response-to-parisian-supporters": {
-    "title": "PSG: Luis Campos’ touching response to Parisian supporters",
-    "normalized_title": "psg luis campos touching response to parisian supporters",
-    "source": "French Football Weekly",
-    "published": "2026-12-19T14:20:21+00:00",
-    "sent_at": "2026-12-19T14:21:24.797750+00:00"
-  },
-  "https://bulinews.com/you-can-expect-18-year-old-make-the-difference-bayern-chiefs-defend-lennart-karl-amid-criticism": {
-    "title": "\"You can't expect an 18-year-old to make the difference\" – Bayern chiefs defend Lennart Karl amid criticism",
-    "normalized_title": "you cant expect an 18-year-old to make the difference – bayern chiefs defend lennart karl amid criticism",
-    "source": "Bulinews",
-    "published": "2026-12-19T14:21:00+00:00",
-    "sent_at": "2026-12-19T14:25:54.611550+00:00"
-  },
-  "https://bulinews.com/union-berlin-hoffenheim-preview-thorup-targeting-first-positive-result": {
-    "title": "Union Berlin vs. Hoffenheim preview: Thorup targeting first positive result",
-    "normalized_title": "union berlin vs hoffenheim preview thorup targeting first positive result",
-    "source": "Bulinews",
-    "published": "2026-12-19T14:23:00+00:00",
-    "sent_at": "2026-12-19T14:26:02.537979+00:00"
-  },
   "https://www.football365.com/news/brilliant-barnes-newcastle-batter-brentford-kelleher-red-card": {
     "title": "Brilliant Barnes and Newcastle batter Brentford after careless Kelleher red",
     "normalized_title": "brilliant barnes and newcastle batter brentford after careless kelleher red",
@@ -16046,32 +16025,32 @@
         "last_reason": "Patrice Evra expressing a desire to come out of retirement is speculative and does not constitute a major official transfer development."
       },
       "url:https://www.101greatgoals.com/match-reports/aston-villa-leeds-united-report-result-goals-jackson-gruev-own-goal": {
-        "count": 1,
+        "count": 2,
         "title": "Aston Villa 2-0 Leeds United: Jackson strike and Gruev howler give Villans victory",
         "link": "https://www.101greatgoals.com/match-reports/aston-villa-leeds-united-report-result-goals-jackson-gruev-own-goal",
-        "last_score": 40,
-        "last_reason": "Routine match result report (Aston Villa 2-0 Leeds United) without significant broader news value."
+        "last_score": 30,
+        "last_reason": "Routine match result and summary, which is excluded from coverage."
       },
       "title:aston villa 2-0 leeds united jackson strike and gruev howler give villans victory": {
-        "count": 1,
+        "count": 2,
         "title": "Aston Villa 2-0 Leeds United: Jackson strike and Gruev howler give Villans victory",
         "link": "https://www.101greatgoals.com/match-reports/aston-villa-leeds-united-report-result-goals-jackson-gruev-own-goal",
-        "last_score": 40,
-        "last_reason": "Routine match result report (Aston Villa 2-0 Leeds United) without significant broader news value."
+        "last_score": 30,
+        "last_reason": "Routine match result and summary, which is excluded from coverage."
       },
       "url:https://www.football365.com/news/alejandro-balde-reaches-verdict-joining-liverpool-man-utd-barcelona-double-deal-on": {
-        "count": 1,
+        "count": 2,
         "title": "Alejandro Balde reaches verdict on joining Liverpool over Man Utd with Barcelona double deal ON",
         "link": "https://www.football365.com/news/alejandro-balde-reaches-verdict-joining-liverpool-man-utd-barcelona-double-deal-on",
         "last_score": 53,
-        "last_reason": "Routine transfer speculation concerning Alejandro Balde without a completed deal or decisive negotiation."
+        "last_reason": "Speculative transfer report about future plans without a confirmed deal or decisive negotiation."
       },
       "title:alejandro balde reaches verdict on joining liverpool over man utd with barcelona double deal on": {
-        "count": 1,
+        "count": 2,
         "title": "Alejandro Balde reaches verdict on joining Liverpool over Man Utd with Barcelona double deal ON",
         "link": "https://www.football365.com/news/alejandro-balde-reaches-verdict-joining-liverpool-man-utd-barcelona-double-deal-on",
         "last_score": 53,
-        "last_reason": "Routine transfer speculation concerning Alejandro Balde without a completed deal or decisive negotiation."
+        "last_reason": "Speculative transfer report about future plans without a confirmed deal or decisive negotiation."
       },
       "url:https://www.caughtoffside.com/2026/12/26/alejandro-balde-transfer-talks-planned-amid-liverpool-links": {
         "count": 1,
@@ -16086,6 +16065,20 @@
         "link": "https://www.caughtoffside.com/2026/12/26/alejandro-balde-transfer-talks-planned-amid-liverpool-links",
         "last_score": 68,
         "last_reason": "Reports of upcoming meetings regarding Alejandro Balde's future constitute early transfer speculation rather than a confirmed deal or decisive agreement."
+      },
+      "url:https://as.com/us/futbol/lionel-messi-cuantos-titulos-ha-ganado-en-toda-su-carrera-y-cuantos-trofeos-tiene-con-inter-miami-f202612-n": {
+        "count": 1,
+        "title": "Lionel Messi: cuántos títulos ha ganado en toda su carrera y cuántos trofeos tiene con Inter Miami",
+        "link": "https://as.com/us/futbol/lionel-messi-cuantos-titulos-ha-ganado-en-toda-su-carrera-y-cuantos-trofeos-tiene-con-inter-miami-f202612-n",
+        "last_score": 56,
+        "last_reason": "Evergreen retrospective list of career titles and trophies, lacking a fresh or distinctive news event."
+      },
+      "title:lionel messi cuántos títulos ha ganado en toda su carrera y cuántos trofeos tiene con inter miami": {
+        "count": 1,
+        "title": "Lionel Messi: cuántos títulos ha ganado en toda su carrera y cuántos trofeos tiene con Inter Miami",
+        "link": "https://as.com/us/futbol/lionel-messi-cuantos-titulos-ha-ganado-en-toda-su-carrera-y-cuantos-trofeos-tiene-con-inter-miami-f202612-n",
+        "last_score": 56,
+        "last_reason": "Evergreen retrospective list of career titles and trophies, lacking a fresh or distinctive news event."
       }
     },
     "blacklist": {
@@ -27908,6 +27901,30 @@
         "link": "https://frenchfootballweekly.com/2026/12/26/patrice-evra-wants-to-come-out-of-retirement-he-calls-on-a-president",
         "rejections": 2,
         "reason": "Patrice Evra expressing a desire to come out of retirement is speculative and does not constitute a major official transfer development."
+      },
+      "url:https://www.101greatgoals.com/match-reports/aston-villa-leeds-united-report-result-goals-jackson-gruev-own-goal": {
+        "title": "Aston Villa 2-0 Leeds United: Jackson strike and Gruev howler give Villans victory",
+        "link": "https://www.101greatgoals.com/match-reports/aston-villa-leeds-united-report-result-goals-jackson-gruev-own-goal",
+        "rejections": 2,
+        "reason": "Routine match result and summary, which is excluded from coverage."
+      },
+      "title:aston villa 2-0 leeds united jackson strike and gruev howler give villans victory": {
+        "title": "Aston Villa 2-0 Leeds United: Jackson strike and Gruev howler give Villans victory",
+        "link": "https://www.101greatgoals.com/match-reports/aston-villa-leeds-united-report-result-goals-jackson-gruev-own-goal",
+        "rejections": 2,
+        "reason": "Routine match result and summary, which is excluded from coverage."
+      },
+      "url:https://www.football365.com/news/alejandro-balde-reaches-verdict-joining-liverpool-man-utd-barcelona-double-deal-on": {
+        "title": "Alejandro Balde reaches verdict on joining Liverpool over Man Utd with Barcelona double deal ON",
+        "link": "https://www.football365.com/news/alejandro-balde-reaches-verdict-joining-liverpool-man-utd-barcelona-double-deal-on",
+        "rejections": 2,
+        "reason": "Speculative transfer report about future plans without a confirmed deal or decisive negotiation."
+      },
+      "title:alejandro balde reaches verdict on joining liverpool over man utd with barcelona double deal on": {
+        "title": "Alejandro Balde reaches verdict on joining Liverpool over Man Utd with Barcelona double deal ON",
+        "link": "https://www.football365.com/news/alejandro-balde-reaches-verdict-joining-liverpool-man-utd-barcelona-double-deal-on",
+        "rejections": 2,
+        "reason": "Speculative transfer report about future plans without a confirmed deal or decisive negotiation."
       }
     }
   },
@@ -29597,5 +29614,12 @@
     "source": "Football365",
     "published": "2026-12-26T14:02:09+00:00",
     "sent_at": "2026-12-26T14:11:32.706110+00:00"
+  },
+  "https://www.caughtoffside.com/2026/12/26/alejandro-balde-transfer-talks-planned-amid-liverpool-links": {
+    "title": "Meeting in next few days: Liverpool transfer target available as Premier League “preference” revealed",
+    "normalized_title": "meeting in next few days liverpool transfer target available as premier league preference revealed",
+    "source": "CaughtOffside",
+    "published": "2026-12-26T14:24:38+00:00",
+    "sent_at": "2026-12-26T14:31:22.918909+00:00"
   }
 }
