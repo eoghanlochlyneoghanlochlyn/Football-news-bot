@@ -1,11 +1,4 @@
 {
-  "https://frenchfootballweekly.com/2026/12/19/reda-belahyane-the-unexpected-moroccan-revelation-of-lazio": {
-    "title": "Reda Belahyane, the unexpected Moroccan revelation of Lazio",
-    "normalized_title": "reda belahyane the unexpected moroccan revelation of lazio",
-    "source": "French Football Weekly",
-    "published": "2026-12-19T17:20:20+00:00",
-    "sent_at": "2026-12-19T17:21:10.567612+00:00"
-  },
   "https://www.101greatgoals.com/football/premier-league/premier-league-review-calvert-lewin-double-sinks-10-man-fulham-while-sakamoto-rescues-coventry": {
     "title": "Premier League review: Calvert-Lewin double sinks 10-man Fulham while Sakamoto rescues Coventry",
     "normalized_title": "premier league review calvert-lewin double sinks 10-man fulham while sakamoto rescues coventry",
@@ -16165,18 +16158,32 @@
         "last_reason": "Generic opinion piece and player rating analysis following a match, which is explicitly excluded."
       },
       "url:https://frenchfootballweekly.com/2026/12/26/barca-joao-cancelos-provocative-celebration-to-settle-scores": {
-        "count": 1,
+        "count": 2,
         "title": "Barça: João Cancelo’s provocative celebration to settle scores",
         "link": "https://frenchfootballweekly.com/2026/12/26/barca-joao-cancelos-provocative-celebration-to-settle-scores",
-        "last_score": 43,
-        "last_reason": "Punditry and commentary on a player's goal celebration, lacking major sporting news significance."
+        "last_score": 48,
+        "last_reason": "Routine match reporting about a player's celebration, lacking significant news value."
       },
       "title:barça joão cancelos provocative celebration to settle scores": {
-        "count": 1,
+        "count": 2,
         "title": "Barça: João Cancelo’s provocative celebration to settle scores",
         "link": "https://frenchfootballweekly.com/2026/12/26/barca-joao-cancelos-provocative-celebration-to-settle-scores",
-        "last_score": 43,
-        "last_reason": "Punditry and commentary on a player's goal celebration, lacking major sporting news significance."
+        "last_score": 48,
+        "last_reason": "Routine match reporting about a player's celebration, lacking significant news value."
+      },
+      "url:https://www.caughtoffside.com/2026/12/26/mateus-fernandes-tottenham-bournemouth-midfield-masterclass-stats": {
+        "count": 1,
+        "title": "91% pass accuracy, 13 defensive contributions: Tottenham star produces masterclass against Bournemouth",
+        "link": "https://www.caughtoffside.com/2026/12/26/mateus-fernandes-tottenham-bournemouth-midfield-masterclass-stats",
+        "last_score": 45,
+        "last_reason": "Generic match performance analysis and player rating round-up rather than a major news event."
+      },
+      "title:91% pass accuracy 13 defensive contributions tottenham star produces masterclass against bournemouth": {
+        "count": 1,
+        "title": "91% pass accuracy, 13 defensive contributions: Tottenham star produces masterclass against Bournemouth",
+        "link": "https://www.caughtoffside.com/2026/12/26/mateus-fernandes-tottenham-bournemouth-midfield-masterclass-stats",
+        "last_score": 45,
+        "last_reason": "Generic match performance analysis and player rating round-up rather than a major news event."
       }
     },
     "blacklist": {
@@ -28359,6 +28366,18 @@
         "link": "https://www.footballfancast.com/worse-than-gruev-leeds-bard-heading-for-bench-villa",
         "rejections": 2,
         "reason": "Generic opinion piece and player rating analysis following a match, which is explicitly excluded."
+      },
+      "url:https://frenchfootballweekly.com/2026/12/26/barca-joao-cancelos-provocative-celebration-to-settle-scores": {
+        "title": "Barça: João Cancelo’s provocative celebration to settle scores",
+        "link": "https://frenchfootballweekly.com/2026/12/26/barca-joao-cancelos-provocative-celebration-to-settle-scores",
+        "rejections": 2,
+        "reason": "Routine match reporting about a player's celebration, lacking significant news value."
+      },
+      "title:barça joão cancelos provocative celebration to settle scores": {
+        "title": "Barça: João Cancelo’s provocative celebration to settle scores",
+        "link": "https://frenchfootballweekly.com/2026/12/26/barca-joao-cancelos-provocative-celebration-to-settle-scores",
+        "rejections": 2,
+        "reason": "Routine match reporting about a player's celebration, lacking significant news value."
       }
     }
   },
