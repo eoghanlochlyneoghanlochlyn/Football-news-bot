@@ -1,18 +1,4 @@
 {
-  "https://bulinews.com/elversberg-dominate-but-hsv-earn-hard-fought-stalemate-the-saarland": {
-    "title": "Elversberg dominate but HSV earn hard-fought stalemate in the Saarland",
-    "normalized_title": "elversberg dominate but hsv earn hard-fought stalemate in the saarland",
-    "source": "Bulinews",
-    "published": "2026-12-19T16:30:00+00:00",
-    "sent_at": "2026-12-19T16:31:27.235223+00:00"
-  },
-  "https://football-italia.net/fabregas-explains-como-concern-opportunity": {
-    "title": "Fabregas explains Como ‘concern and opportunity for change’ against Milan",
-    "normalized_title": "fabregas explains como concern and opportunity for change against milan",
-    "source": "Football Italia",
-    "published": "2026-12-19T16:30:37+00:00",
-    "sent_at": "2026-12-19T16:31:41.689154+00:00"
-  },
   "https://www.footballfancast.com/fabrizio-romano-al-nassr-mohamed-simakan-man-utd": {
     "title": "Fabrizio Romano: Club's \"superstar\" could be tempted to join Man Utd",
     "normalized_title": "fabrizio romano clubs superstar could be tempted to join man utd",
@@ -16088,32 +16074,32 @@
         "last_reason": "Vague speculative report about a club considering a former player as a new coach without official confirmation."
       },
       "url:https://www.bbc.co.uk/sport/football/articles/cmvggpk43q1vo": {
-        "count": 1,
+        "count": 2,
         "title": "'Absolute calamity' - where does Gruev rank in list of shocking own goals?",
         "link": "https://www.bbc.co.uk/sport/football/articles/cmvggpk43q1vo",
-        "last_score": 30,
-        "last_reason": "Routine match report and discussion of an own goal without major overarching news value."
+        "last_score": 40,
+        "last_reason": "Routine subjective discussion about a match own goal, lacking significant news value."
       },
       "title:absolute calamity - where does gruev rank in list of shocking own goals": {
-        "count": 1,
+        "count": 2,
         "title": "'Absolute calamity' - where does Gruev rank in list of shocking own goals?",
         "link": "https://www.bbc.co.uk/sport/football/articles/cmvggpk43q1vo",
-        "last_score": 30,
-        "last_reason": "Routine match report and discussion of an own goal without major overarching news value."
+        "last_score": 40,
+        "last_reason": "Routine subjective discussion about a match own goal, lacking significant news value."
       },
       "url:https://www.caughtoffside.com/2026/12/26/trent-alexander-arnold-transfer-update-from-fabrizio-romano": {
-        "count": 1,
+        "count": 2,
         "title": "Fabrizio Romano issues “confident” update on rumoured Chelsea transfer target’s January situation",
         "link": "https://www.caughtoffside.com/2026/12/26/trent-alexander-arnold-transfer-update-from-fabrizio-romano",
-        "last_score": 53,
-        "last_reason": "Recycled transfer speculation and player commitment update regarding a rumored January move."
+        "last_score": 63,
+        "last_reason": "Routine transfer speculation and updates regarding a player's intention to stay at their current club, falling short of a concrete transfer development."
       },
       "title:fabrizio romano issues confident update on rumoured chelsea transfer targets january situation": {
-        "count": 1,
+        "count": 2,
         "title": "Fabrizio Romano issues “confident” update on rumoured Chelsea transfer target’s January situation",
         "link": "https://www.caughtoffside.com/2026/12/26/trent-alexander-arnold-transfer-update-from-fabrizio-romano",
-        "last_score": 53,
-        "last_reason": "Recycled transfer speculation and player commitment update regarding a rumored January move."
+        "last_score": 63,
+        "last_reason": "Routine transfer speculation and updates regarding a player's intention to stay at their current club, falling short of a concrete transfer development."
       }
     },
     "blacklist": {
@@ -28164,6 +28150,30 @@
         "link": "https://frenchfootballweekly.com/2026/12/26/serie-a-club-ready-to-make-samuel-umtiti-their-new-coach",
         "rejections": 2,
         "reason": "Vague speculative report about a club considering a former player as a new coach without official confirmation."
+      },
+      "url:https://www.bbc.co.uk/sport/football/articles/cmvggpk43q1vo": {
+        "title": "'Absolute calamity' - where does Gruev rank in list of shocking own goals?",
+        "link": "https://www.bbc.co.uk/sport/football/articles/cmvggpk43q1vo",
+        "rejections": 2,
+        "reason": "Routine subjective discussion about a match own goal, lacking significant news value."
+      },
+      "title:absolute calamity - where does gruev rank in list of shocking own goals": {
+        "title": "'Absolute calamity' - where does Gruev rank in list of shocking own goals?",
+        "link": "https://www.bbc.co.uk/sport/football/articles/cmvggpk43q1vo",
+        "rejections": 2,
+        "reason": "Routine subjective discussion about a match own goal, lacking significant news value."
+      },
+      "url:https://www.caughtoffside.com/2026/12/26/trent-alexander-arnold-transfer-update-from-fabrizio-romano": {
+        "title": "Fabrizio Romano issues “confident” update on rumoured Chelsea transfer target’s January situation",
+        "link": "https://www.caughtoffside.com/2026/12/26/trent-alexander-arnold-transfer-update-from-fabrizio-romano",
+        "rejections": 2,
+        "reason": "Routine transfer speculation and updates regarding a player's intention to stay at their current club, falling short of a concrete transfer development."
+      },
+      "title:fabrizio romano issues confident update on rumoured chelsea transfer targets january situation": {
+        "title": "Fabrizio Romano issues “confident” update on rumoured Chelsea transfer target’s January situation",
+        "link": "https://www.caughtoffside.com/2026/12/26/trent-alexander-arnold-transfer-update-from-fabrizio-romano",
+        "rejections": 2,
+        "reason": "Routine transfer speculation and updates regarding a player's intention to stay at their current club, falling short of a concrete transfer development."
       }
     }
   },
