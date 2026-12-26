@@ -1,11 +1,4 @@
 {
-  "https://www.bbc.co.uk/sport/football/videos/cv36g6rd8jwpo": {
-    "title": "Lampard pleased with Coventry fightback",
-    "normalized_title": "lampard pleased with coventry fightback",
-    "source": "BBC Sport",
-    "published": "2026-12-19T17:38:21+00:00",
-    "sent_at": "2026-12-19T17:41:04.356964+00:00"
-  },
   "https://www.bbc.co.uk/sport/football/videos/cmge3e04xle3o": {
     "title": "Alvaro Arbeloa post-match interview - Leeds v Fulham",
     "normalized_title": "alvaro arbeloa post-match interview - leeds v fulham",
@@ -16172,18 +16165,32 @@
         "last_reason": "This is a routine match performance review and tactical analysis of an individual player, which falls under generic opinion and performance analysis."
       },
       "url:https://www.bbc.co.uk/sport/football/videos/cr7885g9p498o": {
-        "count": 1,
+        "count": 2,
         "title": "Everton need to find way out of run we're in - Moyes",
         "link": "https://www.bbc.co.uk/sport/football/videos/cr7885g9p498o",
-        "last_score": 50,
-        "last_reason": "Routine post-match reaction from a manager following a defeat, lacking major news value."
+        "last_score": 40,
+        "last_reason": "David Moyes reacting to a defeat is a routine post-match press conference quote without major news value."
       },
       "title:everton need to find way out of run were in - moyes": {
-        "count": 1,
+        "count": 2,
         "title": "Everton need to find way out of run we're in - Moyes",
         "link": "https://www.bbc.co.uk/sport/football/videos/cr7885g9p498o",
-        "last_score": 50,
-        "last_reason": "Routine post-match reaction from a manager following a defeat, lacking major news value."
+        "last_score": 40,
+        "last_reason": "David Moyes reacting to a defeat is a routine post-match press conference quote without major news value."
+      },
+      "url:https://www.bbc.co.uk/sport/football/videos/cmx229kyypnyo": {
+        "count": 1,
+        "title": "Le Bris post-match interview - Everton 0-2 Sunderland",
+        "link": "https://www.bbc.co.uk/sport/football/videos/cmx229kyypnyo",
+        "last_score": 35,
+        "last_reason": "Post-match interview content is routine and does not meet the high threshold for important news."
+      },
+      "title:le bris post-match interview - everton 0-2 sunderland": {
+        "count": 1,
+        "title": "Le Bris post-match interview - Everton 0-2 Sunderland",
+        "link": "https://www.bbc.co.uk/sport/football/videos/cmx229kyypnyo",
+        "last_score": 35,
+        "last_reason": "Post-match interview content is routine and does not meet the high threshold for important news."
       }
     },
     "blacklist": {
@@ -28390,6 +28397,18 @@
         "link": "https://www.caughtoffside.com/2026/12/26/mateus-fernandes-tottenham-bournemouth-midfield-masterclass-stats",
         "rejections": 2,
         "reason": "This is a routine match performance review and tactical analysis of an individual player, which falls under generic opinion and performance analysis."
+      },
+      "url:https://www.bbc.co.uk/sport/football/videos/cr7885g9p498o": {
+        "title": "Everton need to find way out of run we're in - Moyes",
+        "link": "https://www.bbc.co.uk/sport/football/videos/cr7885g9p498o",
+        "rejections": 2,
+        "reason": "David Moyes reacting to a defeat is a routine post-match press conference quote without major news value."
+      },
+      "title:everton need to find way out of run were in - moyes": {
+        "title": "Everton need to find way out of run we're in - Moyes",
+        "link": "https://www.bbc.co.uk/sport/football/videos/cr7885g9p498o",
+        "rejections": 2,
+        "reason": "David Moyes reacting to a defeat is a routine post-match press conference quote without major news value."
       }
     }
   },
