@@ -16284,18 +16284,18 @@
         "last_reason": "The report discusses a potential future loan exploration rather than a confirmed deal or decisive negotiation."
       },
       "url:https://as.com/futbol/primera/asencio-copa-los-focos-en-la-inauguracion-de-la-futures-f202612-n": {
-        "count": 1,
+        "count": 2,
         "title": "Asencio copa los focos en la inauguración de LaLiga Futures",
         "link": "https://as.com/futbol/primera/asencio-copa-los-focos-en-la-inauguracion-de-la-futures-f202612-n",
-        "last_score": 35,
-        "last_reason": "The article merely reports on an injured player attending a youth tournament event, which is routine and lacks significant news value."
+        "last_score": 45,
+        "last_reason": "Routine public appearance of a player with an unspecified injury attending a youth tournament lacks significant news value."
       },
       "title:asencio copa los focos en la inauguración de laliga futures": {
-        "count": 1,
+        "count": 2,
         "title": "Asencio copa los focos en la inauguración de LaLiga Futures",
         "link": "https://as.com/futbol/primera/asencio-copa-los-focos-en-la-inauguracion-de-la-futures-f202612-n",
-        "last_score": 35,
-        "last_reason": "The article merely reports on an injured player attending a youth tournament event, which is routine and lacks significant news value."
+        "last_score": 45,
+        "last_reason": "Routine public appearance of a player with an unspecified injury attending a youth tournament lacks significant news value."
       }
     },
     "blacklist": {
@@ -28778,6 +28778,18 @@
         "link": "https://bulinews.com/leverkusen-looking-into-finding-suitable-loan-spell-for-ben-seghir",
         "rejections": 2,
         "reason": "The report discusses a potential future loan exploration rather than a confirmed deal or decisive negotiation."
+      },
+      "url:https://as.com/futbol/primera/asencio-copa-los-focos-en-la-inauguracion-de-la-futures-f202612-n": {
+        "title": "Asencio copa los focos en la inauguración de LaLiga Futures",
+        "link": "https://as.com/futbol/primera/asencio-copa-los-focos-en-la-inauguracion-de-la-futures-f202612-n",
+        "rejections": 2,
+        "reason": "Routine public appearance of a player with an unspecified injury attending a youth tournament lacks significant news value."
+      },
+      "title:asencio copa los focos en la inauguración de laliga futures": {
+        "title": "Asencio copa los focos en la inauguración de LaLiga Futures",
+        "link": "https://as.com/futbol/primera/asencio-copa-los-focos-en-la-inauguracion-de-la-futures-f202612-n",
+        "rejections": 2,
+        "reason": "Routine public appearance of a player with an unspecified injury attending a youth tournament lacks significant news value."
       }
     }
   },
