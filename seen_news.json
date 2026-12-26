@@ -16354,18 +16354,46 @@
         "last_reason": "Vague speculation regarding a potential departure without concrete bids, negotiations, or official confirmation."
       },
       "url:https://www.101greatgoals.com/football/premier-league/newcastle-man-city-report-result-goals-haaland-doku-donnarumma-maresca": {
-        "count": 1,
+        "count": 2,
         "title": "Newcastle 1-2 Man City: Visitors go second despite ‘weird’ Donnarumma howler",
         "link": "https://www.101greatgoals.com/football/premier-league/newcastle-man-city-report-result-goals-haaland-doku-donnarumma-maresca",
-        "last_score": 58,
-        "last_reason": "This is a routine match result summary with generic commentary, which does not meet the high-value news threshold."
+        "last_score": 53,
+        "last_reason": "Routine match report summarizing the result and standings without a major distinct news milestone."
       },
       "title:newcastle 1-2 man city visitors go second despite weird donnarumma howler": {
-        "count": 1,
+        "count": 2,
         "title": "Newcastle 1-2 Man City: Visitors go second despite ‘weird’ Donnarumma howler",
         "link": "https://www.101greatgoals.com/football/premier-league/newcastle-man-city-report-result-goals-haaland-doku-donnarumma-maresca",
-        "last_score": 58,
-        "last_reason": "This is a routine match result summary with generic commentary, which does not meet the high-value news threshold."
+        "last_score": 53,
+        "last_reason": "Routine match report summarizing the result and standings without a major distinct news milestone."
+      },
+      "url:https://www.cbssports.com/soccer/news/can-hull-city-qualify-for-europe-how-tigers-became-premier-league-maulers": {
+        "count": 1,
+        "title": "Could Hull City qualify for Europe? How the Tigers became Premier League maulers",
+        "link": "https://www.cbssports.com/soccer/news/can-hull-city-qualify-for-europe-how-tigers-became-premier-league-maulers",
+        "last_score": 35,
+        "last_reason": "This is a generic analytical and speculative article about a team's potential prospects, lacking a decisive news event."
+      },
+      "title:could hull city qualify for europe how the tigers became premier league maulers": {
+        "count": 1,
+        "title": "Could Hull City qualify for Europe? How the Tigers became Premier League maulers",
+        "link": "https://www.cbssports.com/soccer/news/can-hull-city-qualify-for-europe-how-tigers-became-premier-league-maulers",
+        "last_score": 35,
+        "last_reason": "This is a generic analytical and speculative article about a team's potential prospects, lacking a decisive news event."
+      },
+      "url:https://www.bbc.co.uk/sport/football/articles/cmzxxd5jvzkxo": {
+        "count": 1,
+        "title": "Cool Haaland, hapless Donnarumma - Newcastle v Man City player ratings",
+        "link": "https://www.bbc.co.uk/sport/football/articles/cmzxxd5jvzkxo",
+        "last_score": 28,
+        "last_reason": "Player ratings are explicitly excluded under editorial rules."
+      },
+      "title:cool haaland hapless donnarumma - newcastle v man city player ratings": {
+        "count": 1,
+        "title": "Cool Haaland, hapless Donnarumma - Newcastle v Man City player ratings",
+        "link": "https://www.bbc.co.uk/sport/football/articles/cmzxxd5jvzkxo",
+        "last_score": 28,
+        "last_reason": "Player ratings are explicitly excluded under editorial rules."
       }
     },
     "blacklist": {
@@ -29016,6 +29044,18 @@
         "link": "https://frenchfootballweekly.com/2026/12/26/vinicius-imminent-departure",
         "rejections": 2,
         "reason": "Vague speculation regarding a potential departure without concrete bids, negotiations, or official confirmation."
+      },
+      "url:https://www.101greatgoals.com/football/premier-league/newcastle-man-city-report-result-goals-haaland-doku-donnarumma-maresca": {
+        "title": "Newcastle 1-2 Man City: Visitors go second despite ‘weird’ Donnarumma howler",
+        "link": "https://www.101greatgoals.com/football/premier-league/newcastle-man-city-report-result-goals-haaland-doku-donnarumma-maresca",
+        "rejections": 2,
+        "reason": "Routine match report summarizing the result and standings without a major distinct news milestone."
+      },
+      "title:newcastle 1-2 man city visitors go second despite weird donnarumma howler": {
+        "title": "Newcastle 1-2 Man City: Visitors go second despite ‘weird’ Donnarumma howler",
+        "link": "https://www.101greatgoals.com/football/premier-league/newcastle-man-city-report-result-goals-haaland-doku-donnarumma-maresca",
+        "rejections": 2,
+        "reason": "Routine match report summarizing the result and standings without a major distinct news milestone."
       }
     }
   },
@@ -30761,5 +30801,12 @@
     "source": "BBC Sport",
     "published": "2026-12-26T20:22:07+00:00",
     "sent_at": "2026-12-26T20:31:40.106268+00:00"
+  },
+  "https://www.caughtoffside.com/2026/12/26/andoni-iraola-darren-england-referee-criticism-liverpool-hull-city": {
+    "title": "Andoni Iraola could land himself in trouble after revealing what linesman told him during Liverpool draw",
+    "normalized_title": "andoni iraola could land himself in trouble after revealing what linesman told him during liverpool draw",
+    "source": "CaughtOffside",
+    "published": "2026-12-26T22:04:04+00:00",
+    "sent_at": "2026-12-26T22:06:21.111524+00:00"
   }
 }
