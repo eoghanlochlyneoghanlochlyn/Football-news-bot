@@ -1,11 +1,4 @@
 {
-  "https://football-italia.net/mourinho-endrick-door-closed-milan-unethical": {
-    "title": "Mourinho: ‘Endrick door is closed, Milan are being unethical’ pursuing Real Madrid talent",
-    "normalized_title": "mourinho endrick door is closed milan are being unethical pursuing real madrid talent",
-    "source": "Football Italia",
-    "published": "2026-12-19T15:36:54+00:00",
-    "sent_at": "2026-12-19T15:41:03.583523+00:00"
-  },
   "https://football-italia.net/serie-a-official-line-ups-milan-vs-como-wk16": {
     "title": "Serie A official line-ups: Milan vs. Como",
     "normalized_title": "serie a official line-ups milan vs como",
@@ -16123,18 +16116,18 @@
         "last_reason": "Routine player quotes and interview comments, failing to meet the strict threshold for major news despite mentioning injuries and high-profile clubs."
       },
       "url:https://www.bbc.co.uk/sport/football/videos/cwe88xpz8vlpo": {
-        "count": 1,
+        "count": 2,
         "title": "Farke post-match interview - Aston Villa 2-0 Leeds United",
         "link": "https://www.bbc.co.uk/sport/football/videos/cwe88xpz8vlpo",
-        "last_score": 40,
-        "last_reason": "Routine post-match manager interview after a Premier League fixture, lacking material major news value."
+        "last_score": 20,
+        "last_reason": "Routine post-match manager interview and reactions, which are excluded from publication."
       },
       "title:farke post-match interview - aston villa 2-0 leeds united": {
-        "count": 1,
+        "count": 2,
         "title": "Farke post-match interview - Aston Villa 2-0 Leeds United",
         "link": "https://www.bbc.co.uk/sport/football/videos/cwe88xpz8vlpo",
-        "last_score": 40,
-        "last_reason": "Routine post-match manager interview after a Premier League fixture, lacking material major news value."
+        "last_score": 20,
+        "last_reason": "Routine post-match manager interview and reactions, which are excluded from publication."
       }
     },
     "blacklist": {
@@ -28113,6 +28106,18 @@
         "link": "https://as.com/futbol/primera/asencio-endrick-si-mourinho-te-pide-que-te-quedes-no-puedes-hacer-oidos-sordos-f202612-n",
         "rejections": 2,
         "reason": "Routine player quotes and interview comments, failing to meet the strict threshold for major news despite mentioning injuries and high-profile clubs."
+      },
+      "url:https://www.bbc.co.uk/sport/football/videos/cwe88xpz8vlpo": {
+        "title": "Farke post-match interview - Aston Villa 2-0 Leeds United",
+        "link": "https://www.bbc.co.uk/sport/football/videos/cwe88xpz8vlpo",
+        "rejections": 2,
+        "reason": "Routine post-match manager interview and reactions, which are excluded from publication."
+      },
+      "title:farke post-match interview - aston villa 2-0 leeds united": {
+        "title": "Farke post-match interview - Aston Villa 2-0 Leeds United",
+        "link": "https://www.bbc.co.uk/sport/football/videos/cwe88xpz8vlpo",
+        "rejections": 2,
+        "reason": "Routine post-match manager interview and reactions, which are excluded from publication."
       }
     }
   },
