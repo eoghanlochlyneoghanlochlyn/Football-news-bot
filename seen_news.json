@@ -16529,32 +16529,32 @@
         "last_reason": "Routine match report for Manchester City's victory over Newcastle United."
       },
       "url:https://www.bbc.co.uk/sport/football/videos/c6p99r3yx5r2o": {
-        "count": 1,
+        "count": 2,
         "title": "Jaissle post-match interview - Newcastle United 1-2 Manchester City",
         "link": "https://www.bbc.co.uk/sport/football/videos/c6p99r3yx5r2o",
         "last_score": 28,
-        "last_reason": "Routine post-match manager interview following a standard league fixture."
+        "last_reason": "Routine post-match manager interview following a standard Premier League match."
       },
       "title:jaissle post-match interview - newcastle united 1-2 manchester city": {
-        "count": 1,
+        "count": 2,
         "title": "Jaissle post-match interview - Newcastle United 1-2 Manchester City",
         "link": "https://www.bbc.co.uk/sport/football/videos/c6p99r3yx5r2o",
         "last_score": 28,
-        "last_reason": "Routine post-match manager interview following a standard league fixture."
+        "last_reason": "Routine post-match manager interview following a standard Premier League match."
       },
       "url:https://www.football365.com/news/donnarumma-error-haaland-doku-man-city-newcastle": {
-        "count": 1,
+        "count": 2,
         "title": "Donnarumma does it again, but luckily for Man City so do Haaland and Doku",
         "link": "https://www.football365.com/news/donnarumma-error-haaland-doku-man-city-newcastle",
         "last_score": 23,
-        "last_reason": "Generic opinion piece and match recap with no specific news value."
+        "last_reason": "Generic opinion piece and match summary lacking significant standalone news value."
       },
       "title:donnarumma does it again but luckily for man city so do haaland and doku": {
-        "count": 1,
+        "count": 2,
         "title": "Donnarumma does it again, but luckily for Man City so do Haaland and Doku",
         "link": "https://www.football365.com/news/donnarumma-error-haaland-doku-man-city-newcastle",
         "last_score": 23,
-        "last_reason": "Generic opinion piece and match recap with no specific news value."
+        "last_reason": "Generic opinion piece and match summary lacking significant standalone news value."
       }
     },
     "blacklist": {
@@ -29337,6 +29337,30 @@
         "link": "https://www.bbc.co.uk/sport/football/videos/cke89lll3pqzo",
         "rejections": 2,
         "reason": "Routine match report for Manchester City's victory over Newcastle United."
+      },
+      "url:https://www.bbc.co.uk/sport/football/videos/c6p99r3yx5r2o": {
+        "title": "Jaissle post-match interview - Newcastle United 1-2 Manchester City",
+        "link": "https://www.bbc.co.uk/sport/football/videos/c6p99r3yx5r2o",
+        "rejections": 2,
+        "reason": "Routine post-match manager interview following a standard Premier League match."
+      },
+      "title:jaissle post-match interview - newcastle united 1-2 manchester city": {
+        "title": "Jaissle post-match interview - Newcastle United 1-2 Manchester City",
+        "link": "https://www.bbc.co.uk/sport/football/videos/c6p99r3yx5r2o",
+        "rejections": 2,
+        "reason": "Routine post-match manager interview following a standard Premier League match."
+      },
+      "url:https://www.football365.com/news/donnarumma-error-haaland-doku-man-city-newcastle": {
+        "title": "Donnarumma does it again, but luckily for Man City so do Haaland and Doku",
+        "link": "https://www.football365.com/news/donnarumma-error-haaland-doku-man-city-newcastle",
+        "rejections": 2,
+        "reason": "Generic opinion piece and match summary lacking significant standalone news value."
+      },
+      "title:donnarumma does it again but luckily for man city so do haaland and doku": {
+        "title": "Donnarumma does it again, but luckily for Man City so do Haaland and Doku",
+        "link": "https://www.football365.com/news/donnarumma-error-haaland-doku-man-city-newcastle",
+        "rejections": 2,
+        "reason": "Generic opinion piece and match summary lacking significant standalone news value."
       }
     }
   },
