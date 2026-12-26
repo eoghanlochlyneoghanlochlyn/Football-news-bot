@@ -15983,32 +15983,32 @@
         "last_reason": "This is a live match lineup and team news coverage, which is explicitly excluded from publication."
       },
       "url:https://www.101greatgoals.com/football/premier-league/fulham-vs-brighton-live-team-news-line-ups-where-to-watch-tv-channel-online-stream": {
-        "count": 1,
+        "count": 2,
         "title": "Fulham vs Brighton live: Confirmed teams and line ups",
         "link": "https://www.101greatgoals.com/football/premier-league/fulham-vs-brighton-live-team-news-line-ups-where-to-watch-tv-channel-online-stream",
-        "last_score": 20,
-        "last_reason": "This is a live match lineup and team news coverage, which is explicitly excluded from publication."
+        "last_score": 15,
+        "last_reason": "This is a live match lineup and team news update, which is excluded from publication."
       },
       "title:fulham vs brighton live confirmed teams and line ups": {
-        "count": 1,
+        "count": 2,
         "title": "Fulham vs Brighton live: Confirmed teams and line ups",
         "link": "https://www.101greatgoals.com/football/premier-league/fulham-vs-brighton-live-team-news-line-ups-where-to-watch-tv-channel-online-stream",
-        "last_score": 20,
-        "last_reason": "This is a live match lineup and team news coverage, which is explicitly excluded from publication."
+        "last_score": 15,
+        "last_reason": "This is a live match lineup and team news update, which is excluded from publication."
       },
       "url:https://www.101greatgoals.com/football/premier-league/ipswich-vs-brentford-live-team-news-line-ups-where-to-watch-tv-channel-online-stream": {
-        "count": 1,
+        "count": 2,
         "title": "Ipswich vs Brentford live: Confirmed teams and line ups",
         "link": "https://www.101greatgoals.com/football/premier-league/ipswich-vs-brentford-live-team-news-line-ups-where-to-watch-tv-channel-online-stream",
-        "last_score": 20,
-        "last_reason": "This is a live match lineup and team news coverage, which is explicitly excluded from publication."
+        "last_score": 15,
+        "last_reason": "This is a live match lineup and team news update, which is excluded from publication."
       },
       "title:ipswich vs brentford live confirmed teams and line ups": {
-        "count": 1,
+        "count": 2,
         "title": "Ipswich vs Brentford live: Confirmed teams and line ups",
         "link": "https://www.101greatgoals.com/football/premier-league/ipswich-vs-brentford-live-team-news-line-ups-where-to-watch-tv-channel-online-stream",
-        "last_score": 20,
-        "last_reason": "This is a live match lineup and team news coverage, which is explicitly excluded from publication."
+        "last_score": 15,
+        "last_reason": "This is a live match lineup and team news update, which is excluded from publication."
       }
     },
     "blacklist": {
@@ -27747,6 +27747,30 @@
         "link": "https://www.101greatgoals.com/football/premier-league/everton-vs-sunderland-live-team-news-line-ups-where-to-watch-tv-channel-online-stream",
         "rejections": 2,
         "reason": "This is a live match lineup and team news coverage, which is explicitly excluded from publication."
+      },
+      "url:https://www.101greatgoals.com/football/premier-league/fulham-vs-brighton-live-team-news-line-ups-where-to-watch-tv-channel-online-stream": {
+        "title": "Fulham vs Brighton live: Confirmed teams and line ups",
+        "link": "https://www.101greatgoals.com/football/premier-league/fulham-vs-brighton-live-team-news-line-ups-where-to-watch-tv-channel-online-stream",
+        "rejections": 2,
+        "reason": "This is a live match lineup and team news update, which is excluded from publication."
+      },
+      "title:fulham vs brighton live confirmed teams and line ups": {
+        "title": "Fulham vs Brighton live: Confirmed teams and line ups",
+        "link": "https://www.101greatgoals.com/football/premier-league/fulham-vs-brighton-live-team-news-line-ups-where-to-watch-tv-channel-online-stream",
+        "rejections": 2,
+        "reason": "This is a live match lineup and team news update, which is excluded from publication."
+      },
+      "url:https://www.101greatgoals.com/football/premier-league/ipswich-vs-brentford-live-team-news-line-ups-where-to-watch-tv-channel-online-stream": {
+        "title": "Ipswich vs Brentford live: Confirmed teams and line ups",
+        "link": "https://www.101greatgoals.com/football/premier-league/ipswich-vs-brentford-live-team-news-line-ups-where-to-watch-tv-channel-online-stream",
+        "rejections": 2,
+        "reason": "This is a live match lineup and team news update, which is excluded from publication."
+      },
+      "title:ipswich vs brentford live confirmed teams and line ups": {
+        "title": "Ipswich vs Brentford live: Confirmed teams and line ups",
+        "link": "https://www.101greatgoals.com/football/premier-league/ipswich-vs-brentford-live-team-news-line-ups-where-to-watch-tv-channel-online-stream",
+        "rejections": 2,
+        "reason": "This is a live match lineup and team news update, which is excluded from publication."
       }
     }
   },
