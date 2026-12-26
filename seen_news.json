@@ -16011,18 +16011,18 @@
         "last_reason": "Generic opinion piece and commentary from a former player rather than a major club decision or official news."
       },
       "url:https://as.com/futbol/primera/los-seis-mandamientos-de-mou-f202612-n": {
-        "count": 1,
+        "count": 2,
         "title": "Los seis mandamientos de Mou",
         "link": "https://as.com/futbol/primera/los-seis-mandamientos-de-mou-f202612-n",
         "last_score": 35,
-        "last_reason": "Tactical analysis and commentary piece reviewing defensive and offensive statistics rather than breaking news."
+        "last_reason": "The article is a tactical and statistical analysis of a team's defensive and offensive performance, which falls under generic opinion and analysis rather than a hard news event."
       },
       "title:los seis mandamientos de mou": {
-        "count": 1,
+        "count": 2,
         "title": "Los seis mandamientos de Mou",
         "link": "https://as.com/futbol/primera/los-seis-mandamientos-de-mou-f202612-n",
         "last_score": 35,
-        "last_reason": "Tactical analysis and commentary piece reviewing defensive and offensive statistics rather than breaking news."
+        "last_reason": "The article is a tactical and statistical analysis of a team's defensive and offensive performance, which falls under generic opinion and analysis rather than a hard news event."
       }
     },
     "blacklist": {
@@ -27617,6 +27617,18 @@
         "link": "https://thehardtackle.com/reactions/michael-owen-gives-verdict-on-mauricio-pochettino-as-manchester-united-relegation-battle-continues",
         "rejections": 2,
         "reason": "Generic opinion piece and commentary from a former player rather than a major club decision or official news."
+      },
+      "url:https://as.com/futbol/primera/los-seis-mandamientos-de-mou-f202612-n": {
+        "title": "Los seis mandamientos de Mou",
+        "link": "https://as.com/futbol/primera/los-seis-mandamientos-de-mou-f202612-n",
+        "rejections": 2,
+        "reason": "The article is a tactical and statistical analysis of a team's defensive and offensive performance, which falls under generic opinion and analysis rather than a hard news event."
+      },
+      "title:los seis mandamientos de mou": {
+        "title": "Los seis mandamientos de Mou",
+        "link": "https://as.com/futbol/primera/los-seis-mandamientos-de-mou-f202612-n",
+        "rejections": 2,
+        "reason": "The article is a tactical and statistical analysis of a team's defensive and offensive performance, which falls under generic opinion and analysis rather than a hard news event."
       }
     }
   },
