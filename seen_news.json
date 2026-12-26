@@ -16186,18 +16186,46 @@
         "last_reason": "Routine post-match interview and comments which are excluded under editorial rules."
       },
       "url:https://www.bbc.co.uk/sport/football/videos/c3wyy4zdk82ko": {
-        "count": 1,
+        "count": 2,
         "title": "De Zerbi post-match interview - Tottenham Hotspur 1-0 Bournemouth",
         "link": "https://www.bbc.co.uk/sport/football/videos/c3wyy4zdk82ko",
-        "last_score": 30,
-        "last_reason": "Routine post-match interview and reaction, which does not meet the publication threshold."
+        "last_score": 20,
+        "last_reason": "Routine post-match manager interview."
       },
       "title:de zerbi post-match interview - tottenham hotspur 1-0 bournemouth": {
-        "count": 1,
+        "count": 2,
         "title": "De Zerbi post-match interview - Tottenham Hotspur 1-0 Bournemouth",
         "link": "https://www.bbc.co.uk/sport/football/videos/c3wyy4zdk82ko",
-        "last_score": 30,
-        "last_reason": "Routine post-match interview and reaction, which does not meet the publication threshold."
+        "last_score": 20,
+        "last_reason": "Routine post-match manager interview."
+      },
+      "url:https://www.bbc.co.uk/sport/football/videos/cmjww354457no": {
+        "count": 1,
+        "title": "Rose post-match interview - Tottenham Hotspur 1-0 Bournemouth",
+        "link": "https://www.bbc.co.uk/sport/football/videos/cmjww354457no",
+        "last_score": 20,
+        "last_reason": "Routine post-match reaction interview."
+      },
+      "title:rose post-match interview - tottenham hotspur 1-0 bournemouth": {
+        "count": 1,
+        "title": "Rose post-match interview - Tottenham Hotspur 1-0 Bournemouth",
+        "link": "https://www.bbc.co.uk/sport/football/videos/cmjww354457no",
+        "last_score": 20,
+        "last_reason": "Routine post-match reaction interview."
+      },
+      "url:https://football-italia.net/serie-as-top-assist-providers-of-2026": {
+        "count": 1,
+        "title": "Serie A’s top assist providers of 2026: Inter star out in front",
+        "link": "https://football-italia.net/serie-as-top-assist-providers-of-2026",
+        "last_score": 63,
+        "last_reason": "Statistical analysis and ranking of top assist providers without a major breaking news event."
+      },
+      "title:serie as top assist providers of 2026 inter star out in front": {
+        "count": 1,
+        "title": "Serie A’s top assist providers of 2026: Inter star out in front",
+        "link": "https://football-italia.net/serie-as-top-assist-providers-of-2026",
+        "last_score": 63,
+        "last_reason": "Statistical analysis and ranking of top assist providers without a major breaking news event."
       }
     },
     "blacklist": {
@@ -28428,6 +28456,18 @@
         "link": "https://www.bbc.co.uk/sport/football/videos/cmx229kyypnyo",
         "rejections": 2,
         "reason": "Routine post-match interview and comments which are excluded under editorial rules."
+      },
+      "url:https://www.bbc.co.uk/sport/football/videos/c3wyy4zdk82ko": {
+        "title": "De Zerbi post-match interview - Tottenham Hotspur 1-0 Bournemouth",
+        "link": "https://www.bbc.co.uk/sport/football/videos/c3wyy4zdk82ko",
+        "rejections": 2,
+        "reason": "Routine post-match manager interview."
+      },
+      "title:de zerbi post-match interview - tottenham hotspur 1-0 bournemouth": {
+        "title": "De Zerbi post-match interview - Tottenham Hotspur 1-0 Bournemouth",
+        "link": "https://www.bbc.co.uk/sport/football/videos/c3wyy4zdk82ko",
+        "rejections": 2,
+        "reason": "Routine post-match manager interview."
       }
     }
   },
