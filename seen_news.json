@@ -1,11 +1,4 @@
 {
-  "https://www.transfermarkt.co.uk/premier-league-transfer-latest-man-utd-eye-john-stones-as-evertons-kofane-bid-rejected/view/news/488436": {
-    "title": "Premier League transfer LATEST: Man Utd want Stones, Everton Kofane bid",
-    "normalized_title": "premier league transfer latest man utd want stones everton kofane bid",
-    "source": "Transfermarkt",
-    "published": "2026-12-19T15:00:51+00:00",
-    "sent_at": "2026-12-19T15:11:19.310950+00:00"
-  },
   "https://bulinews.com/2-bundesliga-karlsruhe-head-into-2027-bottom-the-pile-debutant-win-seven-goal-thriller-for-dynamo-dresden": {
     "title": "2. Bundesliga: Karlsruhe head into 2027 bottom of the pile as debutant win seven-goal thriller for Dynamo Dresden",
     "normalized_title": "2 bundesliga karlsruhe head into 2027 bottom of the pile as debutant win seven-goal thriller for dynamo dresden",
@@ -16053,32 +16046,32 @@
         "last_reason": "Speculative transfer report linking Marcus Thuram to Tottenham and other clubs with unconfirmed future director links."
       },
       "url:https://as.com/us/videos/cristiano-ronaldo-y-georgina-rodriguez-se-dan-un-lujo-en-navidad-compran-dos-villas-por-8-millones-de-euros-f202612-v": {
-        "count": 1,
+        "count": 2,
         "title": "Cristiano Ronaldo y Georgina Rodríguez se dan un lujo en Navidad: ¡compran dos villas por 8 millones de euros!",
         "link": "https://as.com/us/videos/cristiano-ronaldo-y-georgina-rodriguez-se-dan-un-lujo-en-navidad-compran-dos-villas-por-8-millones-de-euros-f202612-v",
-        "last_score": 48,
-        "last_reason": "Lifestyle and celebrity news regarding a personal purchase, lacking material football relevance."
+        "last_score": 38,
+        "last_reason": "Lifestyle and celebrity gossip concerning personal real estate purchases, lacking meaningful football news value."
       },
       "title:cristiano ronaldo y georgina rodríguez se dan un lujo en navidad ¡compran dos villas por 8 millones de euros": {
-        "count": 1,
+        "count": 2,
         "title": "Cristiano Ronaldo y Georgina Rodríguez se dan un lujo en Navidad: ¡compran dos villas por 8 millones de euros!",
         "link": "https://as.com/us/videos/cristiano-ronaldo-y-georgina-rodriguez-se-dan-un-lujo-en-navidad-compran-dos-villas-por-8-millones-de-euros-f202612-v",
-        "last_score": 48,
-        "last_reason": "Lifestyle and celebrity news regarding a personal purchase, lacking material football relevance."
+        "last_score": 38,
+        "last_reason": "Lifestyle and celebrity gossip concerning personal real estate purchases, lacking meaningful football news value."
       },
       "url:https://www.football365.com/news/opinion-arsenal-ashamed-january-interest-1m-hull-city-target": {
-        "count": 1,
+        "count": 2,
         "title": "Arsenal should be ashamed of January interest in £1m Hull City target",
         "link": "https://www.football365.com/news/opinion-arsenal-ashamed-january-interest-1m-hull-city-target",
         "last_score": 28,
-        "last_reason": "Opinionated transfer piece with no concrete development or substantial news."
+        "last_reason": "Opinion piece and speculation about Arsenal's transfer targets with no official bids, negotiations, or confirmed news."
       },
       "title:arsenal should be ashamed of january interest in £1m hull city target": {
-        "count": 1,
+        "count": 2,
         "title": "Arsenal should be ashamed of January interest in £1m Hull City target",
         "link": "https://www.football365.com/news/opinion-arsenal-ashamed-january-interest-1m-hull-city-target",
         "last_score": 28,
-        "last_reason": "Opinionated transfer piece with no concrete development or substantial news."
+        "last_reason": "Opinion piece and speculation about Arsenal's transfer targets with no official bids, negotiations, or confirmed news."
       }
     },
     "blacklist": {
@@ -27973,6 +27966,30 @@
         "link": "https://www.caughtoffside.com/2026/12/26/tottenhams-advantage-in-race-for-marcus-thuram-transfer",
         "rejections": 2,
         "reason": "Speculative transfer report linking Marcus Thuram to Tottenham and other clubs with unconfirmed future director links."
+      },
+      "url:https://as.com/us/videos/cristiano-ronaldo-y-georgina-rodriguez-se-dan-un-lujo-en-navidad-compran-dos-villas-por-8-millones-de-euros-f202612-v": {
+        "title": "Cristiano Ronaldo y Georgina Rodríguez se dan un lujo en Navidad: ¡compran dos villas por 8 millones de euros!",
+        "link": "https://as.com/us/videos/cristiano-ronaldo-y-georgina-rodriguez-se-dan-un-lujo-en-navidad-compran-dos-villas-por-8-millones-de-euros-f202612-v",
+        "rejections": 2,
+        "reason": "Lifestyle and celebrity gossip concerning personal real estate purchases, lacking meaningful football news value."
+      },
+      "title:cristiano ronaldo y georgina rodríguez se dan un lujo en navidad ¡compran dos villas por 8 millones de euros": {
+        "title": "Cristiano Ronaldo y Georgina Rodríguez se dan un lujo en Navidad: ¡compran dos villas por 8 millones de euros!",
+        "link": "https://as.com/us/videos/cristiano-ronaldo-y-georgina-rodriguez-se-dan-un-lujo-en-navidad-compran-dos-villas-por-8-millones-de-euros-f202612-v",
+        "rejections": 2,
+        "reason": "Lifestyle and celebrity gossip concerning personal real estate purchases, lacking meaningful football news value."
+      },
+      "url:https://www.football365.com/news/opinion-arsenal-ashamed-january-interest-1m-hull-city-target": {
+        "title": "Arsenal should be ashamed of January interest in £1m Hull City target",
+        "link": "https://www.football365.com/news/opinion-arsenal-ashamed-january-interest-1m-hull-city-target",
+        "rejections": 2,
+        "reason": "Opinion piece and speculation about Arsenal's transfer targets with no official bids, negotiations, or confirmed news."
+      },
+      "title:arsenal should be ashamed of january interest in £1m hull city target": {
+        "title": "Arsenal should be ashamed of January interest in £1m Hull City target",
+        "link": "https://www.football365.com/news/opinion-arsenal-ashamed-january-interest-1m-hull-city-target",
+        "rejections": 2,
+        "reason": "Opinion piece and speculation about Arsenal's transfer targets with no official bids, negotiations, or confirmed news."
       }
     }
   },
