@@ -15990,46 +15990,60 @@
         "last_reason": "Routine transfer speculation and squad overhaul rumors without confirmed bids or official agreements."
       },
       "url:https://bulinews.com/birmingham-city-striker-marvin-ducksch-rejects-italian-interest-eyes-bundesliga-return": {
-        "count": 1,
+        "count": 2,
         "title": "Birmingham City striker Marvin Ducksch rejects Italian interest as he eyes Bundesliga return",
         "link": "https://bulinews.com/birmingham-city-striker-marvin-ducksch-rejects-italian-interest-eyes-bundesliga-return",
         "last_score": 45,
-        "last_reason": "Routine transfer speculation regarding a player rejecting interest without any official transfer or agreement."
+        "last_reason": "Routine transfer speculation regarding a player rejecting minor interest, lacking an official or decisive transfer agreement."
       },
       "title:birmingham city striker marvin ducksch rejects italian interest as he eyes bundesliga return": {
-        "count": 1,
+        "count": 2,
         "title": "Birmingham City striker Marvin Ducksch rejects Italian interest as he eyes Bundesliga return",
         "link": "https://bulinews.com/birmingham-city-striker-marvin-ducksch-rejects-italian-interest-eyes-bundesliga-return",
         "last_score": 45,
-        "last_reason": "Routine transfer speculation regarding a player rejecting interest without any official transfer or agreement."
+        "last_reason": "Routine transfer speculation regarding a player rejecting minor interest, lacking an official or decisive transfer agreement."
       },
       "url:https://www.101greatgoals.com/match-previews/crystal-palace-v-arsenal-preview-expected-line-ups-stats-and-where-to-watch": {
-        "count": 1,
+        "count": 2,
         "title": "Crystal Palace v Arsenal: Preview, expected line-ups, stats and where to watch",
         "link": "https://www.101greatgoals.com/match-previews/crystal-palace-v-arsenal-preview-expected-line-ups-stats-and-where-to-watch",
         "last_score": 18,
-        "last_reason": "Match preview and lineup information, explicitly excluded from publication."
+        "last_reason": "Routine match preview, expected line-up, and where-to-watch guide which are explicitly excluded from publication."
       },
       "title:crystal palace v arsenal preview expected line-ups stats and where to watch": {
-        "count": 1,
+        "count": 2,
         "title": "Crystal Palace v Arsenal: Preview, expected line-ups, stats and where to watch",
         "link": "https://www.101greatgoals.com/match-previews/crystal-palace-v-arsenal-preview-expected-line-ups-stats-and-where-to-watch",
         "last_score": 18,
-        "last_reason": "Match preview and lineup information, explicitly excluded from publication."
+        "last_reason": "Routine match preview, expected line-up, and where-to-watch guide which are explicitly excluded from publication."
       },
       "url:https://football-italia.net/five-standout-italy-internationals-of-2026": {
-        "count": 1,
+        "count": 2,
         "title": "Five standout Italy internationals of 2026: Esposito leads the way",
         "link": "https://football-italia.net/five-standout-italy-internationals-of-2026",
         "last_score": 30,
-        "last_reason": "Generic year-end player list and performance summary without significant isolated news value."
+        "last_reason": "Generic year-end player list and performance summary lacking any major breaking news event or official development."
       },
       "title:five standout italy internationals of 2026 esposito leads the way": {
-        "count": 1,
+        "count": 2,
         "title": "Five standout Italy internationals of 2026: Esposito leads the way",
         "link": "https://football-italia.net/five-standout-italy-internationals-of-2026",
         "last_score": 30,
-        "last_reason": "Generic year-end player list and performance summary without significant isolated news value."
+        "last_reason": "Generic year-end player list and performance summary lacking any major breaking news event or official development."
+      },
+      "url:https://www.fourfourtwo.com/products-kit/william-morris-legacy-has-rarely-looked-as-beautiful-or-had-more-of-a-wider-impact-than-on-the-sublimated-polyester-of-the-non-league-football-team-hailing-from-his-birthplace-walthamstow-away-2023-25-the-shirts-a-bit-special-8": {
+        "count": 1,
+        "title": "\"William Morris' legacy has rarely looked as beautiful or had more of a wider impact than on the sublimated polyester of the non-league football team hailing from his birthplace\" Walthamstow Away 2023-25 – The Shirt's A Bit Special #8",
+        "link": "https://www.fourfourtwo.com/products-kit/william-morris-legacy-has-rarely-looked-as-beautiful-or-had-more-of-a-wider-impact-than-on-the-sublimated-polyester-of-the-non-league-football-team-hailing-from-his-birthplace-walthamstow-away-2023-25-the-shirts-a-bit-special-8",
+        "last_score": 20,
+        "last_reason": "Feature article on a non-league football club's shirt design inspired by William Morris, containing no significant breaking news."
+      },
+      "title:william morris legacy has rarely looked as beautiful or had more of a wider impact than on the sublimated polyester of the non-league football team hailing from his birthplace walthamstow away 2023-25 – the shirts a bit special #8": {
+        "count": 1,
+        "title": "\"William Morris' legacy has rarely looked as beautiful or had more of a wider impact than on the sublimated polyester of the non-league football team hailing from his birthplace\" Walthamstow Away 2023-25 – The Shirt's A Bit Special #8",
+        "link": "https://www.fourfourtwo.com/products-kit/william-morris-legacy-has-rarely-looked-as-beautiful-or-had-more-of-a-wider-impact-than-on-the-sublimated-polyester-of-the-non-league-football-team-hailing-from-his-birthplace-walthamstow-away-2023-25-the-shirts-a-bit-special-8",
+        "last_score": 20,
+        "last_reason": "Feature article on a non-league football club's shirt design inspired by William Morris, containing no significant breaking news."
       }
     },
     "blacklist": {
@@ -27360,6 +27374,42 @@
         "link": "https://www.caughtoffside.com/2026/12/26/man-united-four-january-transfer-window-sales",
         "rejections": 2,
         "reason": "Routine transfer speculation and squad overhaul rumors without confirmed bids or official agreements."
+      },
+      "url:https://bulinews.com/birmingham-city-striker-marvin-ducksch-rejects-italian-interest-eyes-bundesliga-return": {
+        "title": "Birmingham City striker Marvin Ducksch rejects Italian interest as he eyes Bundesliga return",
+        "link": "https://bulinews.com/birmingham-city-striker-marvin-ducksch-rejects-italian-interest-eyes-bundesliga-return",
+        "rejections": 2,
+        "reason": "Routine transfer speculation regarding a player rejecting minor interest, lacking an official or decisive transfer agreement."
+      },
+      "title:birmingham city striker marvin ducksch rejects italian interest as he eyes bundesliga return": {
+        "title": "Birmingham City striker Marvin Ducksch rejects Italian interest as he eyes Bundesliga return",
+        "link": "https://bulinews.com/birmingham-city-striker-marvin-ducksch-rejects-italian-interest-eyes-bundesliga-return",
+        "rejections": 2,
+        "reason": "Routine transfer speculation regarding a player rejecting minor interest, lacking an official or decisive transfer agreement."
+      },
+      "url:https://www.101greatgoals.com/match-previews/crystal-palace-v-arsenal-preview-expected-line-ups-stats-and-where-to-watch": {
+        "title": "Crystal Palace v Arsenal: Preview, expected line-ups, stats and where to watch",
+        "link": "https://www.101greatgoals.com/match-previews/crystal-palace-v-arsenal-preview-expected-line-ups-stats-and-where-to-watch",
+        "rejections": 2,
+        "reason": "Routine match preview, expected line-up, and where-to-watch guide which are explicitly excluded from publication."
+      },
+      "title:crystal palace v arsenal preview expected line-ups stats and where to watch": {
+        "title": "Crystal Palace v Arsenal: Preview, expected line-ups, stats and where to watch",
+        "link": "https://www.101greatgoals.com/match-previews/crystal-palace-v-arsenal-preview-expected-line-ups-stats-and-where-to-watch",
+        "rejections": 2,
+        "reason": "Routine match preview, expected line-up, and where-to-watch guide which are explicitly excluded from publication."
+      },
+      "url:https://football-italia.net/five-standout-italy-internationals-of-2026": {
+        "title": "Five standout Italy internationals of 2026: Esposito leads the way",
+        "link": "https://football-italia.net/five-standout-italy-internationals-of-2026",
+        "rejections": 2,
+        "reason": "Generic year-end player list and performance summary lacking any major breaking news event or official development."
+      },
+      "title:five standout italy internationals of 2026 esposito leads the way": {
+        "title": "Five standout Italy internationals of 2026: Esposito leads the way",
+        "link": "https://football-italia.net/five-standout-italy-internationals-of-2026",
+        "rejections": 2,
+        "reason": "Generic year-end player list and performance summary lacking any major breaking news event or official development."
       }
     }
   },
