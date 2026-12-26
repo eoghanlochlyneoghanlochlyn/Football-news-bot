@@ -16585,18 +16585,18 @@
         "last_reason": "The summary highlights a statistical record and achievement, but it lacks the exceptional weight required for our strict threshold."
       },
       "url:https://as.com/futbol/fotorrelato/cual-ha-sido-el-peor-fichaje-invernal-de-laliga-f202612-f": {
-        "count": 1,
+        "count": 2,
         "title": "¿Cuál ha sido el peor fichaje invernal de LaLiga?",
         "link": "https://as.com/futbol/fotorrelato/cual-ha-sido-el-peor-fichaje-invernal-de-laliga-f202612-f",
-        "last_score": 40,
-        "last_reason": "Generic retrospective listicle about historical winter transfer failures without current news value."
+        "last_score": 20,
+        "last_reason": "Routine opinion list about historical winter transfer window flops without a current news event."
       },
       "title:¿cuál ha sido el peor fichaje invernal de laliga": {
-        "count": 1,
+        "count": 2,
         "title": "¿Cuál ha sido el peor fichaje invernal de LaLiga?",
         "link": "https://as.com/futbol/fotorrelato/cual-ha-sido-el-peor-fichaje-invernal-de-laliga-f202612-f",
-        "last_score": 40,
-        "last_reason": "Generic retrospective listicle about historical winter transfer failures without current news value."
+        "last_score": 20,
+        "last_reason": "Routine opinion list about historical winter transfer window flops without a current news event."
       }
     },
     "blacklist": {
@@ -29415,6 +29415,18 @@
         "link": "https://www.101greatgoals.com/football/premier-league/liverpool-iraola-hull-goal",
         "rejections": 2,
         "reason": "Routine match post-match reaction and promotional content rather than major news."
+      },
+      "url:https://as.com/futbol/fotorrelato/cual-ha-sido-el-peor-fichaje-invernal-de-laliga-f202612-f": {
+        "title": "¿Cuál ha sido el peor fichaje invernal de LaLiga?",
+        "link": "https://as.com/futbol/fotorrelato/cual-ha-sido-el-peor-fichaje-invernal-de-laliga-f202612-f",
+        "rejections": 2,
+        "reason": "Routine opinion list about historical winter transfer window flops without a current news event."
+      },
+      "title:¿cuál ha sido el peor fichaje invernal de laliga": {
+        "title": "¿Cuál ha sido el peor fichaje invernal de LaLiga?",
+        "link": "https://as.com/futbol/fotorrelato/cual-ha-sido-el-peor-fichaje-invernal-de-laliga-f202612-f",
+        "rejections": 2,
+        "reason": "Routine opinion list about historical winter transfer window flops without a current news event."
       }
     }
   },
