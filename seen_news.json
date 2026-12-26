@@ -16060,32 +16060,60 @@
         "last_reason": "Opinion piece and speculation about Arsenal's transfer targets with no official bids, negotiations, or confirmed news."
       },
       "url:https://www.football365.com/news/aston-villa-2-0-leeds-united-gruev-own-goal-trafford-kit-champions-league": {
-        "count": 1,
+        "count": 2,
         "title": "Leeds United show why Champions League remains a pipe dream as Trafford channels invisible Man Utd",
         "link": "https://www.football365.com/news/aston-villa-2-0-leeds-united-gruev-own-goal-trafford-kit-champions-league",
-        "last_score": 43,
-        "last_reason": "Routine opinion and match reaction piece rather than hard news."
+        "last_score": 38,
+        "last_reason": "Opinionated match report and commentary lacking material new governance or transfer news."
       },
       "title:leeds united show why champions league remains a pipe dream as trafford channels invisible man utd": {
-        "count": 1,
+        "count": 2,
         "title": "Leeds United show why Champions League remains a pipe dream as Trafford channels invisible Man Utd",
         "link": "https://www.football365.com/news/aston-villa-2-0-leeds-united-gruev-own-goal-trafford-kit-champions-league",
-        "last_score": 43,
-        "last_reason": "Routine opinion and match reaction piece rather than hard news."
+        "last_score": 38,
+        "last_reason": "Opinionated match report and commentary lacking material new governance or transfer news."
       },
       "url:https://frenchfootballweekly.com/2026/12/26/bayern-munich-has-made-a-radical-decision-regarding-gianluigi-donnarumma": {
-        "count": 1,
+        "count": 2,
         "title": "Bayern Munich has made a radical decision regarding Gianluigi Donnarumma!",
         "link": "https://frenchfootballweekly.com/2026/12/26/bayern-munich-has-made-a-radical-decision-regarding-gianluigi-donnarumma",
         "last_score": 48,
-        "last_reason": "Vague speculation and clickbait headline lacking concrete official transfer developments or verified facts."
+        "last_reason": "Vague transfer speculation and teaser summary lacking concrete details."
       },
       "title:bayern munich has made a radical decision regarding gianluigi donnarumma": {
-        "count": 1,
+        "count": 2,
         "title": "Bayern Munich has made a radical decision regarding Gianluigi Donnarumma!",
         "link": "https://frenchfootballweekly.com/2026/12/26/bayern-munich-has-made-a-radical-decision-regarding-gianluigi-donnarumma",
         "last_score": 48,
-        "last_reason": "Vague speculation and clickbait headline lacking concrete official transfer developments or verified facts."
+        "last_reason": "Vague transfer speculation and teaser summary lacking concrete details."
+      },
+      "url:https://www.cbssports.com/soccer/news/watch-leeds-hand-aston-villa-own-goal-ilia-gruev": {
+        "count": 1,
+        "title": "WATCH: Leeds hand Aston Villa late Christmas present with shocking own goal",
+        "link": "https://www.cbssports.com/soccer/news/watch-leeds-hand-aston-villa-own-goal-ilia-gruev",
+        "last_score": 35,
+        "last_reason": "Routine match incident and highlights summary rather than significant news."
+      },
+      "title:watch leeds hand aston villa late christmas present with shocking own goal": {
+        "count": 1,
+        "title": "WATCH: Leeds hand Aston Villa late Christmas present with shocking own goal",
+        "link": "https://www.cbssports.com/soccer/news/watch-leeds-hand-aston-villa-own-goal-ilia-gruev",
+        "last_score": 35,
+        "last_reason": "Routine match incident and highlights summary rather than significant news."
+      },
+      "url:https://www.bbc.co.uk/sport/football/videos/c6lyynj29dzvo": {
+        "count": 1,
+        "title": "Emery post-match - Aston Villa 2-0 Leeds United",
+        "link": "https://www.bbc.co.uk/sport/football/videos/c6lyynj29dzvo",
+        "last_score": 30,
+        "last_reason": "Routine post-match manager reaction and interview quotes."
+      },
+      "title:emery post-match - aston villa 2-0 leeds united": {
+        "count": 1,
+        "title": "Emery post-match - Aston Villa 2-0 Leeds United",
+        "link": "https://www.bbc.co.uk/sport/football/videos/c6lyynj29dzvo",
+        "last_score": 30,
+        "last_reason": "Routine post-match manager reaction and interview quotes."
       }
     },
     "blacklist": {
@@ -28004,6 +28032,30 @@
         "link": "https://www.football365.com/news/opinion-arsenal-ashamed-january-interest-1m-hull-city-target",
         "rejections": 2,
         "reason": "Opinion piece and speculation about Arsenal's transfer targets with no official bids, negotiations, or confirmed news."
+      },
+      "url:https://www.football365.com/news/aston-villa-2-0-leeds-united-gruev-own-goal-trafford-kit-champions-league": {
+        "title": "Leeds United show why Champions League remains a pipe dream as Trafford channels invisible Man Utd",
+        "link": "https://www.football365.com/news/aston-villa-2-0-leeds-united-gruev-own-goal-trafford-kit-champions-league",
+        "rejections": 2,
+        "reason": "Opinionated match report and commentary lacking material new governance or transfer news."
+      },
+      "title:leeds united show why champions league remains a pipe dream as trafford channels invisible man utd": {
+        "title": "Leeds United show why Champions League remains a pipe dream as Trafford channels invisible Man Utd",
+        "link": "https://www.football365.com/news/aston-villa-2-0-leeds-united-gruev-own-goal-trafford-kit-champions-league",
+        "rejections": 2,
+        "reason": "Opinionated match report and commentary lacking material new governance or transfer news."
+      },
+      "url:https://frenchfootballweekly.com/2026/12/26/bayern-munich-has-made-a-radical-decision-regarding-gianluigi-donnarumma": {
+        "title": "Bayern Munich has made a radical decision regarding Gianluigi Donnarumma!",
+        "link": "https://frenchfootballweekly.com/2026/12/26/bayern-munich-has-made-a-radical-decision-regarding-gianluigi-donnarumma",
+        "rejections": 2,
+        "reason": "Vague transfer speculation and teaser summary lacking concrete details."
+      },
+      "title:bayern munich has made a radical decision regarding gianluigi donnarumma": {
+        "title": "Bayern Munich has made a radical decision regarding Gianluigi Donnarumma!",
+        "link": "https://frenchfootballweekly.com/2026/12/26/bayern-munich-has-made-a-radical-decision-regarding-gianluigi-donnarumma",
+        "rejections": 2,
+        "reason": "Vague transfer speculation and teaser summary lacking concrete details."
       }
     }
   },
