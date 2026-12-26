@@ -15605,18 +15605,32 @@
         "last_reason": "The supplied item is an opinion-based analysis and tactical discussion regarding a player's performance, which does not meet the threshold for a major news event."
       },
       "url:https://www.bbc.co.uk/sport/football/articles/cp30ggvqj0do": {
-        "count": 1,
+        "count": 2,
         "title": "How to follow the Premier League on the BBC this weekend",
         "link": "https://www.bbc.co.uk/sport/football/articles/cp30ggvqj0do",
         "last_score": 10,
-        "last_reason": "Routine where-to-watch guide and promotional content, which is excluded from publication."
+        "last_reason": "This is a routine watch-guide and promotional content explaining how to follow matches on the BBC, which lacks news value."
       },
       "title:how to follow the premier league on the bbc this weekend": {
-        "count": 1,
+        "count": 2,
         "title": "How to follow the Premier League on the BBC this weekend",
         "link": "https://www.bbc.co.uk/sport/football/articles/cp30ggvqj0do",
         "last_score": 10,
-        "last_reason": "Routine where-to-watch guide and promotional content, which is excluded from publication."
+        "last_reason": "This is a routine watch-guide and promotional content explaining how to follow matches on the BBC, which lacks news value."
+      },
+      "url:https://www.football365.com/news/man-city-ffp-expert-very-severe-punishment-prediction-huge-appeal-verdict-tipped": {
+        "count": 1,
+        "title": "Man City FFP: Expert makes ‘very severe’ punishment prediction with huge appeal verdict tipped",
+        "link": "https://www.football365.com/news/man-city-ffp-expert-very-severe-punishment-prediction-huge-appeal-verdict-tipped",
+        "last_score": 53,
+        "last_reason": "The article consists of speculative predictions and expert opinion regarding potential FFP punishments rather than a definitive legal or governance development."
+      },
+      "title:man city ffp expert makes very severe punishment prediction with huge appeal verdict tipped": {
+        "count": 1,
+        "title": "Man City FFP: Expert makes ‘very severe’ punishment prediction with huge appeal verdict tipped",
+        "link": "https://www.football365.com/news/man-city-ffp-expert-very-severe-punishment-prediction-huge-appeal-verdict-tipped",
+        "last_score": 53,
+        "last_reason": "The article consists of speculative predictions and expert opinion regarding potential FFP punishments rather than a definitive legal or governance development."
       }
     },
     "blacklist": {
@@ -26587,6 +26601,18 @@
         "link": "https://www.bbc.co.uk/sport/football/articles/cm4gg503g18yo",
         "rejections": 2,
         "reason": "The supplied item is an opinion-based analysis and tactical discussion regarding a player's performance, which does not meet the threshold for a major news event."
+      },
+      "url:https://www.bbc.co.uk/sport/football/articles/cp30ggvqj0do": {
+        "title": "How to follow the Premier League on the BBC this weekend",
+        "link": "https://www.bbc.co.uk/sport/football/articles/cp30ggvqj0do",
+        "rejections": 2,
+        "reason": "This is a routine watch-guide and promotional content explaining how to follow matches on the BBC, which lacks news value."
+      },
+      "title:how to follow the premier league on the bbc this weekend": {
+        "title": "How to follow the Premier League on the BBC this weekend",
+        "link": "https://www.bbc.co.uk/sport/football/articles/cp30ggvqj0do",
+        "rejections": 2,
+        "reason": "This is a routine watch-guide and promotional content explaining how to follow matches on the BBC, which lacks news value."
       }
     }
   },
