@@ -16298,32 +16298,32 @@
         "last_reason": "Routine transfer speculation regarding an unnamed player wanting to explore a move, lacking official confirmation or decisive negotiations."
       },
       "url:https://www.101greatgoals.com/football/premier-league/newcastle-vs-man-city-live-erling-haaland-goal-gary-neville": {
-        "count": 1,
+        "count": 2,
         "title": "Newcastle vs Man City live: ‘Colossus’ Haaland scores ‘breathtaking’ goal",
         "link": "https://www.101greatgoals.com/football/premier-league/newcastle-vs-man-city-live-erling-haaland-goal-gary-neville",
-        "last_score": 38,
-        "last_reason": "Live match reporting of a goal being scored, which falls under live-event coverage excluded from publication."
+        "last_score": 28,
+        "last_reason": "This is a live match update and routine commentary, which is excluded from publication."
       },
       "title:newcastle vs man city live colossus haaland scores breathtaking goal": {
-        "count": 1,
+        "count": 2,
         "title": "Newcastle vs Man City live: ‘Colossus’ Haaland scores ‘breathtaking’ goal",
         "link": "https://www.101greatgoals.com/football/premier-league/newcastle-vs-man-city-live-erling-haaland-goal-gary-neville",
-        "last_score": 38,
-        "last_reason": "Live match reporting of a goal being scored, which falls under live-event coverage excluded from publication."
+        "last_score": 28,
+        "last_reason": "This is a live match update and routine commentary, which is excluded from publication."
       },
       "url:https://www.bbc.co.uk/sport/football/videos/c6lyygm9drw9o": {
-        "count": 1,
+        "count": 2,
         "title": "Hull assistant head coach Holden 'surprised' ref blew whistle in Gomez incident",
         "link": "https://www.bbc.co.uk/sport/football/videos/c6lyygm9drw9o",
         "last_score": 45,
-        "last_reason": "Post-match manager comments regarding a refereeing decision and an opponent's reaction, which constitutes routine press reaction rather than major disciplinary or governance news."
+        "last_reason": "This is post-match reaction and referee discussion, lacking major disciplinary or governance news value."
       },
       "title:hull assistant head coach holden surprised ref blew whistle in gomez incident": {
-        "count": 1,
+        "count": 2,
         "title": "Hull assistant head coach Holden 'surprised' ref blew whistle in Gomez incident",
         "link": "https://www.bbc.co.uk/sport/football/videos/c6lyygm9drw9o",
         "last_score": 45,
-        "last_reason": "Post-match manager comments regarding a refereeing decision and an opponent's reaction, which constitutes routine press reaction rather than major disciplinary or governance news."
+        "last_reason": "This is post-match reaction and referee discussion, lacking major disciplinary or governance news value."
       }
     },
     "blacklist": {
@@ -28926,6 +28926,30 @@
         "link": "https://www.footballfancast.com/zirkzee-upgrade-premier-league-mateta-explore-move-to-man-utd",
         "rejections": 2,
         "reason": "Routine transfer speculation regarding an unnamed player wanting to explore a move, lacking official confirmation or decisive negotiations."
+      },
+      "url:https://www.101greatgoals.com/football/premier-league/newcastle-vs-man-city-live-erling-haaland-goal-gary-neville": {
+        "title": "Newcastle vs Man City live: ‘Colossus’ Haaland scores ‘breathtaking’ goal",
+        "link": "https://www.101greatgoals.com/football/premier-league/newcastle-vs-man-city-live-erling-haaland-goal-gary-neville",
+        "rejections": 2,
+        "reason": "This is a live match update and routine commentary, which is excluded from publication."
+      },
+      "title:newcastle vs man city live colossus haaland scores breathtaking goal": {
+        "title": "Newcastle vs Man City live: ‘Colossus’ Haaland scores ‘breathtaking’ goal",
+        "link": "https://www.101greatgoals.com/football/premier-league/newcastle-vs-man-city-live-erling-haaland-goal-gary-neville",
+        "rejections": 2,
+        "reason": "This is a live match update and routine commentary, which is excluded from publication."
+      },
+      "url:https://www.bbc.co.uk/sport/football/videos/c6lyygm9drw9o": {
+        "title": "Hull assistant head coach Holden 'surprised' ref blew whistle in Gomez incident",
+        "link": "https://www.bbc.co.uk/sport/football/videos/c6lyygm9drw9o",
+        "rejections": 2,
+        "reason": "This is post-match reaction and referee discussion, lacking major disciplinary or governance news value."
+      },
+      "title:hull assistant head coach holden surprised ref blew whistle in gomez incident": {
+        "title": "Hull assistant head coach Holden 'surprised' ref blew whistle in Gomez incident",
+        "link": "https://www.bbc.co.uk/sport/football/videos/c6lyygm9drw9o",
+        "rejections": 2,
+        "reason": "This is post-match reaction and referee discussion, lacking major disciplinary or governance news value."
       }
     }
   },
