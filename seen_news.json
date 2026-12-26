@@ -16039,18 +16039,46 @@
         "last_reason": "Vague manager comments regarding January transfer window plans without specific deals, bids, or decisive negotiations."
       },
       "url:https://www.caughtoffside.com/2026/12/26/tottenhams-advantage-in-race-for-marcus-thuram-transfer": {
-        "count": 1,
+        "count": 2,
         "title": "Tottenham could use key connection to beat Man United to exciting attacker transfer",
         "link": "https://www.caughtoffside.com/2026/12/26/tottenhams-advantage-in-race-for-marcus-thuram-transfer",
-        "last_score": 48,
-        "last_reason": "Routine speculative transfer interest involving multiple clubs without concrete bids or official negotiations."
+        "last_score": 68,
+        "last_reason": "Speculative transfer report linking Marcus Thuram to Tottenham and other clubs with unconfirmed future director links."
       },
       "title:tottenham could use key connection to beat man united to exciting attacker transfer": {
-        "count": 1,
+        "count": 2,
         "title": "Tottenham could use key connection to beat Man United to exciting attacker transfer",
         "link": "https://www.caughtoffside.com/2026/12/26/tottenhams-advantage-in-race-for-marcus-thuram-transfer",
+        "last_score": 68,
+        "last_reason": "Speculative transfer report linking Marcus Thuram to Tottenham and other clubs with unconfirmed future director links."
+      },
+      "url:https://as.com/us/videos/cristiano-ronaldo-y-georgina-rodriguez-se-dan-un-lujo-en-navidad-compran-dos-villas-por-8-millones-de-euros-f202612-v": {
+        "count": 1,
+        "title": "Cristiano Ronaldo y Georgina Rodríguez se dan un lujo en Navidad: ¡compran dos villas por 8 millones de euros!",
+        "link": "https://as.com/us/videos/cristiano-ronaldo-y-georgina-rodriguez-se-dan-un-lujo-en-navidad-compran-dos-villas-por-8-millones-de-euros-f202612-v",
         "last_score": 48,
-        "last_reason": "Routine speculative transfer interest involving multiple clubs without concrete bids or official negotiations."
+        "last_reason": "Lifestyle and celebrity news regarding a personal purchase, lacking material football relevance."
+      },
+      "title:cristiano ronaldo y georgina rodríguez se dan un lujo en navidad ¡compran dos villas por 8 millones de euros": {
+        "count": 1,
+        "title": "Cristiano Ronaldo y Georgina Rodríguez se dan un lujo en Navidad: ¡compran dos villas por 8 millones de euros!",
+        "link": "https://as.com/us/videos/cristiano-ronaldo-y-georgina-rodriguez-se-dan-un-lujo-en-navidad-compran-dos-villas-por-8-millones-de-euros-f202612-v",
+        "last_score": 48,
+        "last_reason": "Lifestyle and celebrity news regarding a personal purchase, lacking material football relevance."
+      },
+      "url:https://www.football365.com/news/opinion-arsenal-ashamed-january-interest-1m-hull-city-target": {
+        "count": 1,
+        "title": "Arsenal should be ashamed of January interest in £1m Hull City target",
+        "link": "https://www.football365.com/news/opinion-arsenal-ashamed-january-interest-1m-hull-city-target",
+        "last_score": 28,
+        "last_reason": "Opinionated transfer piece with no concrete development or substantial news."
+      },
+      "title:arsenal should be ashamed of january interest in £1m hull city target": {
+        "count": 1,
+        "title": "Arsenal should be ashamed of January interest in £1m Hull City target",
+        "link": "https://www.football365.com/news/opinion-arsenal-ashamed-january-interest-1m-hull-city-target",
+        "last_score": 28,
+        "last_reason": "Opinionated transfer piece with no concrete development or substantial news."
       }
     },
     "blacklist": {
@@ -27933,6 +27961,18 @@
         "link": "https://www.football365.com/news/pochettino-reveals-man-utd-reality-january-transfer-window-one-priority",
         "rejections": 2,
         "reason": "Vague manager comments regarding January transfer window plans without specific deals, bids, or decisive negotiations."
+      },
+      "url:https://www.caughtoffside.com/2026/12/26/tottenhams-advantage-in-race-for-marcus-thuram-transfer": {
+        "title": "Tottenham could use key connection to beat Man United to exciting attacker transfer",
+        "link": "https://www.caughtoffside.com/2026/12/26/tottenhams-advantage-in-race-for-marcus-thuram-transfer",
+        "rejections": 2,
+        "reason": "Speculative transfer report linking Marcus Thuram to Tottenham and other clubs with unconfirmed future director links."
+      },
+      "title:tottenham could use key connection to beat man united to exciting attacker transfer": {
+        "title": "Tottenham could use key connection to beat Man United to exciting attacker transfer",
+        "link": "https://www.caughtoffside.com/2026/12/26/tottenhams-advantage-in-race-for-marcus-thuram-transfer",
+        "rejections": 2,
+        "reason": "Speculative transfer report linking Marcus Thuram to Tottenham and other clubs with unconfirmed future director links."
       }
     }
   },
@@ -29636,5 +29676,12 @@
     "source": "Football Italia",
     "published": "2026-12-26T15:00:00+00:00",
     "sent_at": "2026-12-26T15:01:41.489044+00:00"
+  },
+  "https://as.com/futbol/primera/asencio-endrick-si-mourinho-te-pide-que-te-quedes-no-puedes-hacer-oidos-sordos-f202612-n": {
+    "title": "Asencio: “¿Endrick? Si Mourinho te pide que te quedes, no puedes hacer oídos sordos”",
+    "normalized_title": "asencio ¿endrick si mourinho te pide que te quedes no puedes hacer oídos sordos",
+    "source": "AS - Real Madrid",
+    "published": "2026-12-26T15:06:26+00:00",
+    "sent_at": "2026-12-26T15:11:13.376687+00:00"
   }
 }
