@@ -1,25 +1,4 @@
 {
-  "https://www.footballfancast.com/pochettino-man-utd-players-have-asked-ahead-of-arsenal-showdown": {
-    "title": "Pochettino hints multiple Man Utd players have asked to leave ahead of Arsenal showdown",
-    "normalized_title": "pochettino hints multiple man utd players have asked to leave ahead of arsenal showdown",
-    "source": "FootballFanCast",
-    "published": "2026-12-19T19:21:12+00:00",
-    "sent_at": "2026-12-19T19:26:12.875234+00:00"
-  },
-  "https://bulinews.com/nightmare-before-christmas-for-dortmund-nine-man-bvb-lose-top-spot-after-leipzig-defeat": {
-    "title": "Nightmare before Christmas for Dortmund: Nine-man BVB lose top spot after Leipzig defeat",
-    "normalized_title": "nightmare before christmas for dortmund nine-man bvb lose top spot after leipzig defeat",
-    "source": "Bulinews",
-    "published": "2026-12-19T19:23:00+00:00",
-    "sent_at": "2026-12-19T19:26:26.551544+00:00"
-  },
-  "https://www.bbc.co.uk/sport/football/articles/crkgvg1k3qdyo": {
-    "title": "Gakpo stars while Solanke flops - player ratings for Liverpool v Spurs",
-    "normalized_title": "gakpo stars while solanke flops - player ratings for liverpool v spurs",
-    "source": "BBC Sport",
-    "published": "2026-12-19T19:24:58+00:00",
-    "sent_at": "2026-12-19T19:31:09.018140+00:00"
-  },
   "https://www.101greatgoals.com/football/premier-league/liverpool-1-1-tottenham-report-stats-goals": {
     "title": "Liverpool 2-1 Tottenham: Gakpo at the double to sink Spurs",
     "normalized_title": "liverpool 2-1 tottenham gakpo at the double to sink spurs",
@@ -16247,6 +16226,20 @@
         "link": "https://www.caughtoffside.com/2026/12/26/rio-ngumoha-liverpool-hull-city-paul-robinson-bbc-praise",
         "last_score": 58,
         "last_reason": "The item is a pundit's praise of a player's first-half performance during a match, constituting generic match analysis rather than major news."
+      },
+      "url:https://www.101greatgoals.com/match-reports/hull-liverpool-report-result-goals-egan-goal-city-mac-allister-gomez-injury": {
+        "count": 1,
+        "title": "Hull 1-1 Liverpool: Why Reds were ‘furious’ over Egan equaliser in Premier League",
+        "link": "https://www.101greatgoals.com/match-reports/hull-liverpool-report-result-goals-egan-goal-city-mac-allister-gomez-injury",
+        "last_score": 58,
+        "last_reason": "Covers a routine match result and reaction without constituting a major news development."
+      },
+      "title:hull 1-1 liverpool why reds were furious over egan equaliser in premier league": {
+        "count": 1,
+        "title": "Hull 1-1 Liverpool: Why Reds were ‘furious’ over Egan equaliser in Premier League",
+        "link": "https://www.101greatgoals.com/match-reports/hull-liverpool-report-result-goals-egan-goal-city-mac-allister-gomez-injury",
+        "last_score": 58,
+        "last_reason": "Covers a routine match result and reaction without constituting a major news development."
       }
     },
     "blacklist": {
