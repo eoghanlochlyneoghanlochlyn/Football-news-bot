@@ -15486,18 +15486,46 @@
         "last_reason": "The summary is too vague and cuts off mid-sentence, failing to provide concrete details about the controversy."
       },
       "url:https://as.com/futbol/videos/el-video-que-ha-subido-vinicius-en-pleno-dia-de-navidad-es-una-declaracion-de-intenciones-f202612-v": {
-        "count": 1,
+        "count": 2,
         "title": "El vídeo que ha subido Vinicius en pleno día de Navidad: es una declaración de intenciones",
         "link": "https://as.com/futbol/videos/el-video-que-ha-subido-vinicius-en-pleno-dia-de-navidad-es-una-declaracion-de-intenciones-f202612-v",
-        "last_score": 15,
-        "last_reason": "Routine social media training update of a player during the holiday period, lacking material news value."
+        "last_score": 20,
+        "last_reason": "Routine training video posted on social media by a player, lacking substantive news value."
       },
       "title:el vídeo que ha subido vinicius en pleno día de navidad es una declaración de intenciones": {
-        "count": 1,
+        "count": 2,
         "title": "El vídeo que ha subido Vinicius en pleno día de Navidad: es una declaración de intenciones",
         "link": "https://as.com/futbol/videos/el-video-que-ha-subido-vinicius-en-pleno-dia-de-navidad-es-una-declaracion-de-intenciones-f202612-v",
-        "last_score": 15,
-        "last_reason": "Routine social media training update of a player during the holiday period, lacking material news value."
+        "last_score": 20,
+        "last_reason": "Routine training video posted on social media by a player, lacking substantive news value."
+      },
+      "url:https://thehardtackle.com/transfer-news/2026/12/26/real-madrid-eyeing-gregor-kobel-as-thibaut-courtois-successor": {
+        "count": 1,
+        "title": "Real Madrid eyeing Gregor Kobel as Thibaut Courtois successor",
+        "link": "https://thehardtackle.com/transfer-news/2026/12/26/real-madrid-eyeing-gregor-kobel-as-thibaut-courtois-successor",
+        "last_score": 63,
+        "last_reason": "Routine transfer speculation regarding Real Madrid's long-term interest in a goalkeeper."
+      },
+      "title:real madrid eyeing gregor kobel as thibaut courtois successor": {
+        "count": 1,
+        "title": "Real Madrid eyeing Gregor Kobel as Thibaut Courtois successor",
+        "link": "https://thehardtackle.com/transfer-news/2026/12/26/real-madrid-eyeing-gregor-kobel-as-thibaut-courtois-successor",
+        "last_score": 63,
+        "last_reason": "Routine transfer speculation regarding Real Madrid's long-term interest in a goalkeeper."
+      },
+      "url:https://www.football365.com/news/man-utd-choose-two-top-priorities-january-romano-reveals-pochettino-starter-released": {
+        "count": 1,
+        "title": "Man Utd choose ‘TWO top priorities’ in January as Romano reveals Pochettino starter will be released",
+        "link": "https://www.football365.com/news/man-utd-choose-two-top-priorities-january-romano-reveals-pochettino-starter-released",
+        "last_score": 48,
+        "last_reason": "Vague transfer speculation about winter priorities without confirmed bids, negotiations, or official club actions."
+      },
+      "title:man utd choose two top priorities in january as romano reveals pochettino starter will be released": {
+        "count": 1,
+        "title": "Man Utd choose ‘TWO top priorities’ in January as Romano reveals Pochettino starter will be released",
+        "link": "https://www.football365.com/news/man-utd-choose-two-top-priorities-january-romano-reveals-pochettino-starter-released",
+        "last_score": 48,
+        "last_reason": "Vague transfer speculation about winter priorities without confirmed bids, negotiations, or official club actions."
       }
     },
     "blacklist": {
@@ -26264,6 +26292,18 @@
         "link": "https://frenchfootballweekly.com/2026/12/26/senegal-the-cas-case-turns-into-controversy",
         "rejections": 2,
         "reason": "The summary is too vague and cuts off mid-sentence, failing to provide concrete details about the controversy."
+      },
+      "url:https://as.com/futbol/videos/el-video-que-ha-subido-vinicius-en-pleno-dia-de-navidad-es-una-declaracion-de-intenciones-f202612-v": {
+        "title": "El vídeo que ha subido Vinicius en pleno día de Navidad: es una declaración de intenciones",
+        "link": "https://as.com/futbol/videos/el-video-que-ha-subido-vinicius-en-pleno-dia-de-navidad-es-una-declaracion-de-intenciones-f202612-v",
+        "rejections": 2,
+        "reason": "Routine training video posted on social media by a player, lacking substantive news value."
+      },
+      "title:el vídeo que ha subido vinicius en pleno día de navidad es una declaración de intenciones": {
+        "title": "El vídeo que ha subido Vinicius en pleno día de Navidad: es una declaración de intenciones",
+        "link": "https://as.com/futbol/videos/el-video-que-ha-subido-vinicius-en-pleno-dia-de-navidad-es-una-declaracion-de-intenciones-f202612-v",
+        "rejections": 2,
+        "reason": "Routine training video posted on social media by a player, lacking substantive news value."
       }
     }
   },
