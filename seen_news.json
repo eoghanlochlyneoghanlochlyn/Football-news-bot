@@ -1,18 +1,4 @@
 {
-  "https://www.football365.com/news/brilliant-barnes-newcastle-batter-brentford-kelleher-red-card": {
-    "title": "Brilliant Barnes and Newcastle batter Brentford after careless Kelleher red",
-    "normalized_title": "brilliant barnes and newcastle batter brentford after careless kelleher red",
-    "source": "Football365",
-    "published": "2026-12-19T14:27:15+00:00",
-    "sent_at": "2026-12-19T14:31:23.681158+00:00"
-  },
-  "https://www.101greatgoals.com/football/premier-league/brentford-1-4-newcastle-report-goals-stats": {
-    "title": "Brentford 1-4 Newcastle: Visitors capitalise on Kelleher red to claim three points",
-    "normalized_title": "brentford 1-4 newcastle visitors capitalise on kelleher red to claim three points",
-    "source": "101 Great Goals",
-    "published": "2026-12-19T14:27:55+00:00",
-    "sent_at": "2026-12-19T14:31:36.756906+00:00"
-  },
   "https://thehardtackle.com/round-up/2026/12/19/nottingham-forest-vs-everton-preview-prediction-probable-lineups-tactics-team-news-key-stats": {
     "title": "Nottingham Forest vs Everton Preview: Prediction, Probable Lineups, Tactics, Team News & Key Stats",
     "normalized_title": "nottingham forest vs everton preview prediction probable lineups tactics team news & key stats",
@@ -16067,18 +16053,32 @@
         "last_reason": "Reports of upcoming meetings regarding Alejandro Balde's future constitute early transfer speculation rather than a confirmed deal or decisive agreement."
       },
       "url:https://as.com/us/futbol/lionel-messi-cuantos-titulos-ha-ganado-en-toda-su-carrera-y-cuantos-trofeos-tiene-con-inter-miami-f202612-n": {
-        "count": 1,
+        "count": 2,
         "title": "Lionel Messi: cuántos títulos ha ganado en toda su carrera y cuántos trofeos tiene con Inter Miami",
         "link": "https://as.com/us/futbol/lionel-messi-cuantos-titulos-ha-ganado-en-toda-su-carrera-y-cuantos-trofeos-tiene-con-inter-miami-f202612-n",
-        "last_score": 56,
-        "last_reason": "Evergreen retrospective list of career titles and trophies, lacking a fresh or distinctive news event."
+        "last_score": 31,
+        "last_reason": "Routine career summary and trophy list for Lionel Messi without any fresh news event."
       },
       "title:lionel messi cuántos títulos ha ganado en toda su carrera y cuántos trofeos tiene con inter miami": {
-        "count": 1,
+        "count": 2,
         "title": "Lionel Messi: cuántos títulos ha ganado en toda su carrera y cuántos trofeos tiene con Inter Miami",
         "link": "https://as.com/us/futbol/lionel-messi-cuantos-titulos-ha-ganado-en-toda-su-carrera-y-cuantos-trofeos-tiene-con-inter-miami-f202612-n",
-        "last_score": 56,
-        "last_reason": "Evergreen retrospective list of career titles and trophies, lacking a fresh or distinctive news event."
+        "last_score": 31,
+        "last_reason": "Routine career summary and trophy list for Lionel Messi without any fresh news event."
+      },
+      "url:https://www.fourfourtwo.com/competition/watch-hull-city-vs-liverpool-premier-league-2026-27-free": {
+        "count": 1,
+        "title": "How to watch Hull City vs Liverpool for FREE: Live streams",
+        "link": "https://www.fourfourtwo.com/competition/watch-hull-city-vs-liverpool-premier-league-2026-27-free",
+        "last_score": 18,
+        "last_reason": "Match preview and viewing guide containing broadcast and streaming instructions."
+      },
+      "title:how to watch hull city vs liverpool for free live streams": {
+        "count": 1,
+        "title": "How to watch Hull City vs Liverpool for FREE: Live streams",
+        "link": "https://www.fourfourtwo.com/competition/watch-hull-city-vs-liverpool-premier-league-2026-27-free",
+        "last_score": 18,
+        "last_reason": "Match preview and viewing guide containing broadcast and streaming instructions."
       }
     },
     "blacklist": {
@@ -27925,6 +27925,18 @@
         "link": "https://www.football365.com/news/alejandro-balde-reaches-verdict-joining-liverpool-man-utd-barcelona-double-deal-on",
         "rejections": 2,
         "reason": "Speculative transfer report about future plans without a confirmed deal or decisive negotiation."
+      },
+      "url:https://as.com/us/futbol/lionel-messi-cuantos-titulos-ha-ganado-en-toda-su-carrera-y-cuantos-trofeos-tiene-con-inter-miami-f202612-n": {
+        "title": "Lionel Messi: cuántos títulos ha ganado en toda su carrera y cuántos trofeos tiene con Inter Miami",
+        "link": "https://as.com/us/futbol/lionel-messi-cuantos-titulos-ha-ganado-en-toda-su-carrera-y-cuantos-trofeos-tiene-con-inter-miami-f202612-n",
+        "rejections": 2,
+        "reason": "Routine career summary and trophy list for Lionel Messi without any fresh news event."
+      },
+      "title:lionel messi cuántos títulos ha ganado en toda su carrera y cuántos trofeos tiene con inter miami": {
+        "title": "Lionel Messi: cuántos títulos ha ganado en toda su carrera y cuántos trofeos tiene con Inter Miami",
+        "link": "https://as.com/us/futbol/lionel-messi-cuantos-titulos-ha-ganado-en-toda-su-carrera-y-cuantos-trofeos-tiene-con-inter-miami-f202612-n",
+        "rejections": 2,
+        "reason": "Routine career summary and trophy list for Lionel Messi without any fresh news event."
       }
     }
   },
