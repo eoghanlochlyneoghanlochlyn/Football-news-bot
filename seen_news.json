@@ -15766,32 +15766,32 @@
         "last_reason": "Vague report about an unnamed player close to joining Como without official confirmation or concrete details."
       },
       "url:https://www.football365.com/news/man-utd-ex-liverpool-star-appeals-pochettino-january-signing-verdict-reached-selling": {
-        "count": 1,
+        "count": 2,
         "title": "Man Utd now turn to ex-Liverpool star as shock January signing as club reaches verdict on selling",
         "link": "https://www.football365.com/news/man-utd-ex-liverpool-star-appeals-pochettino-january-signing-verdict-reached-selling",
-        "last_score": 38,
-        "last_reason": "Unsubstantiated transfer rumour linking a former player to a rival club without official bids or club confirmation."
+        "last_score": 53,
+        "last_reason": "Routine transfer speculation about a potential January target without official bids or decisive negotiations."
       },
       "title:man utd now turn to ex-liverpool star as shock january signing as club reaches verdict on selling": {
-        "count": 1,
+        "count": 2,
         "title": "Man Utd now turn to ex-Liverpool star as shock January signing as club reaches verdict on selling",
         "link": "https://www.football365.com/news/man-utd-ex-liverpool-star-appeals-pochettino-january-signing-verdict-reached-selling",
-        "last_score": 38,
-        "last_reason": "Unsubstantiated transfer rumour linking a former player to a rival club without official bids or club confirmation."
+        "last_score": 53,
+        "last_reason": "Routine transfer speculation about a potential January target without official bids or decisive negotiations."
       },
       "url:https://as.com/futbol/primera/si-el-madrid-decide-vender-a-vinicius-por-que-cantidad-le-deberia-dejar-salir-f202612-n": {
-        "count": 1,
+        "count": 2,
         "title": "Si el Madrid decide vender a Vinicius, ¿por qué cantidad le debería dejar salir?",
         "link": "https://as.com/futbol/primera/si-el-madrid-decide-vender-a-vinicius-por-que-cantidad-le-deberia-dejar-salir-f202612-n",
         "last_score": 20,
-        "last_reason": "Poll and opinion piece regarding potential transfer speculation and fan voting."
+        "last_reason": "Poll/survey asking readers about hypothetical player sales, which is excluded content."
       },
       "title:si el madrid decide vender a vinicius ¿por qué cantidad le debería dejar salir": {
-        "count": 1,
+        "count": 2,
         "title": "Si el Madrid decide vender a Vinicius, ¿por qué cantidad le debería dejar salir?",
         "link": "https://as.com/futbol/primera/si-el-madrid-decide-vender-a-vinicius-por-que-cantidad-le-deberia-dejar-salir-f202612-n",
         "last_score": 20,
-        "last_reason": "Poll and opinion piece regarding potential transfer speculation and fan voting."
+        "last_reason": "Poll/survey asking readers about hypothetical player sales, which is excluded content."
       }
     },
     "blacklist": {
@@ -26930,6 +26930,30 @@
         "link": "https://frenchfootballweekly.com/2026/12/26/an-undesirable-from-manchester-united-very-close-to-como",
         "rejections": 2,
         "reason": "Vague report about an unnamed player close to joining Como without official confirmation or concrete details."
+      },
+      "url:https://www.football365.com/news/man-utd-ex-liverpool-star-appeals-pochettino-january-signing-verdict-reached-selling": {
+        "title": "Man Utd now turn to ex-Liverpool star as shock January signing as club reaches verdict on selling",
+        "link": "https://www.football365.com/news/man-utd-ex-liverpool-star-appeals-pochettino-january-signing-verdict-reached-selling",
+        "rejections": 2,
+        "reason": "Routine transfer speculation about a potential January target without official bids or decisive negotiations."
+      },
+      "title:man utd now turn to ex-liverpool star as shock january signing as club reaches verdict on selling": {
+        "title": "Man Utd now turn to ex-Liverpool star as shock January signing as club reaches verdict on selling",
+        "link": "https://www.football365.com/news/man-utd-ex-liverpool-star-appeals-pochettino-january-signing-verdict-reached-selling",
+        "rejections": 2,
+        "reason": "Routine transfer speculation about a potential January target without official bids or decisive negotiations."
+      },
+      "url:https://as.com/futbol/primera/si-el-madrid-decide-vender-a-vinicius-por-que-cantidad-le-deberia-dejar-salir-f202612-n": {
+        "title": "Si el Madrid decide vender a Vinicius, ¿por qué cantidad le debería dejar salir?",
+        "link": "https://as.com/futbol/primera/si-el-madrid-decide-vender-a-vinicius-por-que-cantidad-le-deberia-dejar-salir-f202612-n",
+        "rejections": 2,
+        "reason": "Poll/survey asking readers about hypothetical player sales, which is excluded content."
+      },
+      "title:si el madrid decide vender a vinicius ¿por qué cantidad le debería dejar salir": {
+        "title": "Si el Madrid decide vender a Vinicius, ¿por qué cantidad le debería dejar salir?",
+        "link": "https://as.com/futbol/primera/si-el-madrid-decide-vender-a-vinicius-por-que-cantidad-le-deberia-dejar-salir-f202612-n",
+        "rejections": 2,
+        "reason": "Poll/survey asking readers about hypothetical player sales, which is excluded content."
       }
     }
   },
