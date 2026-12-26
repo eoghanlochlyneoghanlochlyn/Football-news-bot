@@ -15507,18 +15507,18 @@
         "last_reason": "The text offers opinion and speculation about a player's future based on defensive performance rather than a concrete club decision or transfer event."
       },
       "url:https://frenchfootballweekly.com/2026/12/26/senegal-the-cas-case-turns-into-controversy": {
-        "count": 1,
+        "count": 2,
         "title": "Senegal, the CAS case turns into controversy",
         "link": "https://frenchfootballweekly.com/2026/12/26/senegal-the-cas-case-turns-into-controversy",
         "last_score": 50,
-        "last_reason": "The summary is too vague and incomplete to establish the nature and importance of the CAS case controversy."
+        "last_reason": "The summary is too vague and cuts off mid-sentence, failing to provide concrete details about the controversy."
       },
       "title:senegal the cas case turns into controversy": {
-        "count": 1,
+        "count": 2,
         "title": "Senegal, the CAS case turns into controversy",
         "link": "https://frenchfootballweekly.com/2026/12/26/senegal-the-cas-case-turns-into-controversy",
         "last_score": 50,
-        "last_reason": "The summary is too vague and incomplete to establish the nature and importance of the CAS case controversy."
+        "last_reason": "The summary is too vague and cuts off mid-sentence, failing to provide concrete details about the controversy."
       }
     },
     "blacklist": {
@@ -26273,6 +26273,18 @@
         "link": "https://www.footballfancast.com/leeds-rodon-elland-road-career-over-because-of-elvedi",
         "rejections": 2,
         "reason": "The text offers opinion and speculation about a player's future based on defensive performance rather than a concrete club decision or transfer event."
+      },
+      "url:https://frenchfootballweekly.com/2026/12/26/senegal-the-cas-case-turns-into-controversy": {
+        "title": "Senegal, the CAS case turns into controversy",
+        "link": "https://frenchfootballweekly.com/2026/12/26/senegal-the-cas-case-turns-into-controversy",
+        "rejections": 2,
+        "reason": "The summary is too vague and cuts off mid-sentence, failing to provide concrete details about the controversy."
+      },
+      "title:senegal the cas case turns into controversy": {
+        "title": "Senegal, the CAS case turns into controversy",
+        "link": "https://frenchfootballweekly.com/2026/12/26/senegal-the-cas-case-turns-into-controversy",
+        "rejections": 2,
+        "reason": "The summary is too vague and cuts off mid-sentence, failing to provide concrete details about the controversy."
       }
     }
   },
