@@ -15927,18 +15927,32 @@
         "last_reason": "Routine training update which is excluded by editorial guidelines."
       },
       "url:https://www.football365.com/news/opinion-man-utd-ignoring-pochettino-five-word-january-demand-push-25m-striker": {
-        "count": 1,
+        "count": 2,
         "title": "Man Utd ignoring Pochettino’s five-word January demand in push for £25m striker",
         "link": "https://www.football365.com/news/opinion-man-utd-ignoring-pochettino-five-word-january-demand-push-25m-striker",
-        "last_score": 58,
-        "last_reason": "Relies on speculative transfer interest and claims without a confirmed official transfer or decisive negotiation."
+        "last_score": 48,
+        "last_reason": "Speculative transfer rumour and tactical opinion lacking concrete bids or official club confirmation."
       },
       "title:man utd ignoring pochettinos five-word january demand in push for £25m striker": {
-        "count": 1,
+        "count": 2,
         "title": "Man Utd ignoring Pochettino’s five-word January demand in push for £25m striker",
         "link": "https://www.football365.com/news/opinion-man-utd-ignoring-pochettino-five-word-january-demand-push-25m-striker",
+        "last_score": 48,
+        "last_reason": "Speculative transfer rumour and tactical opinion lacking concrete bids or official club confirmation."
+      },
+      "url:https://www.football365.com/news/man-city-ffp-punishment-nuclear-option-two-conditions-points-deduction-not-enough": {
+        "count": 1,
+        "title": "Man City FFP: Punishment will be ‘nuclear option’ on two conditions as points deduction ‘not enough’",
+        "link": "https://www.football365.com/news/man-city-ffp-punishment-nuclear-option-two-conditions-points-deduction-not-enough",
         "last_score": 58,
-        "last_reason": "Relies on speculative transfer interest and claims without a confirmed official transfer or decisive negotiation."
+        "last_reason": "Speculative commentary about potential FFP punishments without confirmed official disciplinary action."
+      },
+      "title:man city ffp punishment will be nuclear option on two conditions as points deduction not enough": {
+        "count": 1,
+        "title": "Man City FFP: Punishment will be ‘nuclear option’ on two conditions as points deduction ‘not enough’",
+        "link": "https://www.football365.com/news/man-city-ffp-punishment-nuclear-option-two-conditions-points-deduction-not-enough",
+        "last_score": 58,
+        "last_reason": "Speculative commentary about potential FFP punishments without confirmed official disciplinary action."
       }
     },
     "blacklist": {
@@ -27617,6 +27631,18 @@
         "link": "https://frenchfootballweekly.com/2026/12/26/psg-the-date-for-the-resumption-of-training-is-set",
         "rejections": 2,
         "reason": "Routine training update which is excluded by editorial guidelines."
+      },
+      "url:https://www.football365.com/news/opinion-man-utd-ignoring-pochettino-five-word-january-demand-push-25m-striker": {
+        "title": "Man Utd ignoring Pochettino’s five-word January demand in push for £25m striker",
+        "link": "https://www.football365.com/news/opinion-man-utd-ignoring-pochettino-five-word-january-demand-push-25m-striker",
+        "rejections": 2,
+        "reason": "Speculative transfer rumour and tactical opinion lacking concrete bids or official club confirmation."
+      },
+      "title:man utd ignoring pochettinos five-word january demand in push for £25m striker": {
+        "title": "Man Utd ignoring Pochettino’s five-word January demand in push for £25m striker",
+        "link": "https://www.football365.com/news/opinion-man-utd-ignoring-pochettino-five-word-january-demand-push-25m-striker",
+        "rejections": 2,
+        "reason": "Speculative transfer rumour and tactical opinion lacking concrete bids or official club confirmation."
       }
     }
   },
