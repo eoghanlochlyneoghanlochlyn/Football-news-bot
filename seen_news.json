@@ -15857,18 +15857,32 @@
         "last_reason": "General transfer roundup and historical spending statistics rather than a specific, confirmed major transfer or concrete news."
       },
       "url:https://www.caughtoffside.com/2026/12/26/chelsea-still-targeting-alex-scott-transfer": {
-        "count": 1,
+        "count": 2,
         "title": "Update on Alex Scott to Chelsea and two other midfield transfer targets",
         "link": "https://www.caughtoffside.com/2026/12/26/chelsea-still-targeting-alex-scott-transfer",
         "last_score": 63,
-        "last_reason": "Routine transfer speculation and vague interest without any confirmed bids, agreements, or decisive negotiations."
+        "last_reason": "Routine transfer speculation about ongoing interest without any confirmed bid, advanced negotiation, or completed agreement."
       },
       "title:update on alex scott to chelsea and two other midfield transfer targets": {
-        "count": 1,
+        "count": 2,
         "title": "Update on Alex Scott to Chelsea and two other midfield transfer targets",
         "link": "https://www.caughtoffside.com/2026/12/26/chelsea-still-targeting-alex-scott-transfer",
         "last_score": 63,
-        "last_reason": "Routine transfer speculation and vague interest without any confirmed bids, agreements, or decisive negotiations."
+        "last_reason": "Routine transfer speculation about ongoing interest without any confirmed bid, advanced negotiation, or completed agreement."
+      },
+      "url:https://football-italia.net/serie-as-2026-coaching-merry-go-round": {
+        "count": 1,
+        "title": "Serie A’s 2026 coaching merry-go-round: Every sacking and appointment",
+        "link": "https://football-italia.net/serie-as-2026-coaching-merry-go-round",
+        "last_score": 65,
+        "last_reason": "A general retrospective summary and overview of managerial changes in Serie A over the year rather than a single breaking official club decision."
+      },
+      "title:serie as 2026 coaching merry-go-round every sacking and appointment": {
+        "count": 1,
+        "title": "Serie A’s 2026 coaching merry-go-round: Every sacking and appointment",
+        "link": "https://football-italia.net/serie-as-2026-coaching-merry-go-round",
+        "last_score": 65,
+        "last_reason": "A general retrospective summary and overview of managerial changes in Serie A over the year rather than a single breaking official club decision."
       }
     },
     "blacklist": {
@@ -27331,6 +27345,18 @@
         "link": "https://www.transfermarkt.co.uk/premier-league-transfer-latest-gittens-offered-chelsea-exit-man-utd-in-for-brazilian-striker/view/news/488436",
         "rejections": 2,
         "reason": "General transfer roundup and historical spending statistics rather than a specific, confirmed major transfer or concrete news."
+      },
+      "url:https://www.caughtoffside.com/2026/12/26/chelsea-still-targeting-alex-scott-transfer": {
+        "title": "Update on Alex Scott to Chelsea and two other midfield transfer targets",
+        "link": "https://www.caughtoffside.com/2026/12/26/chelsea-still-targeting-alex-scott-transfer",
+        "rejections": 2,
+        "reason": "Routine transfer speculation about ongoing interest without any confirmed bid, advanced negotiation, or completed agreement."
+      },
+      "title:update on alex scott to chelsea and two other midfield transfer targets": {
+        "title": "Update on Alex Scott to Chelsea and two other midfield transfer targets",
+        "link": "https://www.caughtoffside.com/2026/12/26/chelsea-still-targeting-alex-scott-transfer",
+        "rejections": 2,
+        "reason": "Routine transfer speculation about ongoing interest without any confirmed bid, advanced negotiation, or completed agreement."
       }
     }
   },
