@@ -1,32 +1,4 @@
 {
-  "https://www.football365.com/news/man-utd-backed-accept-50m-offer-dump-kobbie-mainoo-big-six-rival-chelsea": {
-    "title": "Man Utd backed to accept £50m offer and dump Kobbie Mainoo on Big Six rival",
-    "normalized_title": "man utd backed to accept £50m offer and dump kobbie mainoo on big six rival",
-    "source": "Football365",
-    "published": "2026-12-19T11:15:42+00:00",
-    "sent_at": "2026-12-19T11:21:05.872027+00:00"
-  },
-  "https://as.com/futbol/videos/va-a-llamar-la-atencion-al-madridismo-espi-consolando-a-endrick-f202612-v": {
-    "title": "Va a llamar la atención al madridismo: Espí, consolando a Endrick",
-    "normalized_title": "va a llamar la atención al madridismo espí consolando a endrick",
-    "source": "AS - Real Madrid",
-    "published": "2026-12-19T11:17:57+00:00",
-    "sent_at": "2026-12-19T11:21:18.011261+00:00"
-  },
-  "https://football-italia.net/the-numbers-behind-lazio-2026-27-scudetto-form": {
-    "title": "The numbers and omens behind Lazio’s 2026-27 Scudetto form",
-    "normalized_title": "the numbers and omens behind lazios 2026-27 scudetto form",
-    "source": "Football Italia",
-    "published": "2026-12-19T11:18:31+00:00",
-    "sent_at": "2026-12-19T11:21:25.750009+00:00"
-  },
-  "https://frenchfootballweekly.com/2026/12/19/real-madrid-osasuna-the-official-line-ups-2": {
-    "title": "Real Madrid-Osasuna: the official line-ups",
-    "normalized_title": "real madrid-osasuna the official line-ups",
-    "source": "French Football Weekly",
-    "published": "2026-12-19T11:20:23+00:00",
-    "sent_at": "2026-12-19T11:21:33.323271+00:00"
-  },
   "https://as.com/futbol/fotorrelato/futbolistas-que-jugaron-en-el-fc-barcelona-y-en-la-real-sociedad-f202612-f": {
     "title": "Futbolistas que jugaron en el FC Barcelona y en la Real Sociedad",
     "normalized_title": "futbolistas que jugaron en el fc barcelona y en la real sociedad",
@@ -15801,32 +15773,32 @@
         "last_reason": "This is a feature article about a non-league football club's shirt design and historical legacy, lacking major news value."
       },
       "url:https://bulinews.com/ebnoutalib-newcastle": {
-        "count": 1,
+        "count": 2,
         "title": "Newcastle join Premier League race for Eintracht Frankfurt striker Younes Ebnoutalib",
         "link": "https://bulinews.com/ebnoutalib-newcastle",
-        "last_score": 45,
-        "last_reason": "Routine transfer speculation regarding clubs monitoring a player without concrete bids or negotiations."
+        "last_score": 35,
+        "last_reason": "Routine transfer speculation involving vague interest and monitoring without any confirmed bid, negotiation, or agreement."
       },
       "title:newcastle join premier league race for eintracht frankfurt striker younes ebnoutalib": {
-        "count": 1,
+        "count": 2,
         "title": "Newcastle join Premier League race for Eintracht Frankfurt striker Younes Ebnoutalib",
         "link": "https://bulinews.com/ebnoutalib-newcastle",
-        "last_score": 45,
-        "last_reason": "Routine transfer speculation regarding clubs monitoring a player without concrete bids or negotiations."
+        "last_score": 35,
+        "last_reason": "Routine transfer speculation involving vague interest and monitoring without any confirmed bid, negotiation, or agreement."
       },
       "url:https://frenchfootballweekly.com/2026/12/26/axel-disasi-getting-back-into-shape-at-crystal-palace": {
-        "count": 1,
+        "count": 2,
         "title": "Axel Disasi getting back into shape at Crystal Palace",
         "link": "https://frenchfootballweekly.com/2026/12/26/axel-disasi-getting-back-into-shape-at-crystal-palace",
-        "last_score": 40,
-        "last_reason": "Routine player update regarding fitness and form without major news significance."
+        "last_score": 25,
+        "last_reason": "Routine player fitness and background update without any major news value or significant club development."
       },
       "title:axel disasi getting back into shape at crystal palace": {
-        "count": 1,
+        "count": 2,
         "title": "Axel Disasi getting back into shape at Crystal Palace",
         "link": "https://frenchfootballweekly.com/2026/12/26/axel-disasi-getting-back-into-shape-at-crystal-palace",
-        "last_score": 40,
-        "last_reason": "Routine player update regarding fitness and form without major news significance."
+        "last_score": 25,
+        "last_reason": "Routine player fitness and background update without any major news value or significant club development."
       }
     },
     "blacklist": {
@@ -27205,6 +27177,30 @@
         "link": "https://www.fourfourtwo.com/products-kit/william-morris-legacy-has-rarely-looked-as-beautiful-or-had-more-of-a-wider-impact-than-on-the-sublimated-polyester-of-the-non-league-football-team-hailing-from-his-birthplace-walthamstow-away-2023-25-the-shirts-a-bit-special-8",
         "rejections": 2,
         "reason": "This is a feature article about a non-league football club's shirt design and historical legacy, lacking major news value."
+      },
+      "url:https://bulinews.com/ebnoutalib-newcastle": {
+        "title": "Newcastle join Premier League race for Eintracht Frankfurt striker Younes Ebnoutalib",
+        "link": "https://bulinews.com/ebnoutalib-newcastle",
+        "rejections": 2,
+        "reason": "Routine transfer speculation involving vague interest and monitoring without any confirmed bid, negotiation, or agreement."
+      },
+      "title:newcastle join premier league race for eintracht frankfurt striker younes ebnoutalib": {
+        "title": "Newcastle join Premier League race for Eintracht Frankfurt striker Younes Ebnoutalib",
+        "link": "https://bulinews.com/ebnoutalib-newcastle",
+        "rejections": 2,
+        "reason": "Routine transfer speculation involving vague interest and monitoring without any confirmed bid, negotiation, or agreement."
+      },
+      "url:https://frenchfootballweekly.com/2026/12/26/axel-disasi-getting-back-into-shape-at-crystal-palace": {
+        "title": "Axel Disasi getting back into shape at Crystal Palace",
+        "link": "https://frenchfootballweekly.com/2026/12/26/axel-disasi-getting-back-into-shape-at-crystal-palace",
+        "rejections": 2,
+        "reason": "Routine player fitness and background update without any major news value or significant club development."
+      },
+      "title:axel disasi getting back into shape at crystal palace": {
+        "title": "Axel Disasi getting back into shape at Crystal Palace",
+        "link": "https://frenchfootballweekly.com/2026/12/26/axel-disasi-getting-back-into-shape-at-crystal-palace",
+        "rejections": 2,
+        "reason": "Routine player fitness and background update without any major news value or significant club development."
       }
     }
   },
