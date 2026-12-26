@@ -16109,18 +16109,32 @@
         "last_reason": "Routine post-match manager reaction and league position update."
       },
       "url:https://as.com/futbol/primera/asencio-endrick-si-mourinho-te-pide-que-te-quedes-no-puedes-hacer-oidos-sordos-f202612-n": {
-        "count": 1,
+        "count": 2,
         "title": "Asencio: “¿Endrick? Si Mourinho te pide que te quedes, no puedes hacer oídos sordos”",
         "link": "https://as.com/futbol/primera/asencio-endrick-si-mourinho-te-pide-que-te-quedes-no-puedes-hacer-oidos-sordos-f202612-n",
-        "last_score": 65,
-        "last_reason": "Routine player quotes and training updates mixed with standard injury recovery news."
+        "last_score": 60,
+        "last_reason": "Routine player quotes and interview comments, failing to meet the strict threshold for major news despite mentioning injuries and high-profile clubs."
       },
       "title:asencio ¿endrick si mourinho te pide que te quedes no puedes hacer oídos sordos": {
-        "count": 1,
+        "count": 2,
         "title": "Asencio: “¿Endrick? Si Mourinho te pide que te quedes, no puedes hacer oídos sordos”",
         "link": "https://as.com/futbol/primera/asencio-endrick-si-mourinho-te-pide-que-te-quedes-no-puedes-hacer-oidos-sordos-f202612-n",
-        "last_score": 65,
-        "last_reason": "Routine player quotes and training updates mixed with standard injury recovery news."
+        "last_score": 60,
+        "last_reason": "Routine player quotes and interview comments, failing to meet the strict threshold for major news despite mentioning injuries and high-profile clubs."
+      },
+      "url:https://www.bbc.co.uk/sport/football/videos/cwe88xpz8vlpo": {
+        "count": 1,
+        "title": "Farke post-match interview - Aston Villa 2-0 Leeds United",
+        "link": "https://www.bbc.co.uk/sport/football/videos/cwe88xpz8vlpo",
+        "last_score": 40,
+        "last_reason": "Routine post-match manager interview after a Premier League fixture, lacking material major news value."
+      },
+      "title:farke post-match interview - aston villa 2-0 leeds united": {
+        "count": 1,
+        "title": "Farke post-match interview - Aston Villa 2-0 Leeds United",
+        "link": "https://www.bbc.co.uk/sport/football/videos/cwe88xpz8vlpo",
+        "last_score": 40,
+        "last_reason": "Routine post-match manager interview after a Premier League fixture, lacking material major news value."
       }
     },
     "blacklist": {
@@ -28087,6 +28101,18 @@
         "link": "https://www.bbc.co.uk/sport/football/videos/c6lyynj29dzvo",
         "rejections": 2,
         "reason": "Routine post-match manager reaction and league position update."
+      },
+      "url:https://as.com/futbol/primera/asencio-endrick-si-mourinho-te-pide-que-te-quedes-no-puedes-hacer-oidos-sordos-f202612-n": {
+        "title": "Asencio: “¿Endrick? Si Mourinho te pide que te quedes, no puedes hacer oídos sordos”",
+        "link": "https://as.com/futbol/primera/asencio-endrick-si-mourinho-te-pide-que-te-quedes-no-puedes-hacer-oidos-sordos-f202612-n",
+        "rejections": 2,
+        "reason": "Routine player quotes and interview comments, failing to meet the strict threshold for major news despite mentioning injuries and high-profile clubs."
+      },
+      "title:asencio ¿endrick si mourinho te pide que te quedes no puedes hacer oídos sordos": {
+        "title": "Asencio: “¿Endrick? Si Mourinho te pide que te quedes, no puedes hacer oídos sordos”",
+        "link": "https://as.com/futbol/primera/asencio-endrick-si-mourinho-te-pide-que-te-quedes-no-puedes-hacer-oidos-sordos-f202612-n",
+        "rejections": 2,
+        "reason": "Routine player quotes and interview comments, failing to meet the strict threshold for major news despite mentioning injuries and high-profile clubs."
       }
     }
   },
