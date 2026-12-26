@@ -15892,60 +15892,60 @@
         "last_reason": "Routine monitoring and speculative transfer interest without concrete bids or advanced negotiations."
       },
       "url:https://thehardtackle.com/transfer-news/2026/12/26/mauricio-pochettino-ready-to-sanction-marcus-rashford-sale": {
-        "count": 1,
+        "count": 2,
         "title": "Mauricio Pochettino ready to sanction Marcus Rashford sale",
         "link": "https://thehardtackle.com/transfer-news/2026/12/26/mauricio-pochettino-ready-to-sanction-marcus-rashford-sale",
-        "last_score": 45,
-        "last_reason": "Speculative long-term transfer claim lacking official confirmation or advanced negotiations."
+        "last_score": 50,
+        "last_reason": "Routine transfer speculation about a future window without confirmed bids or concrete negotiations."
       },
       "title:mauricio pochettino ready to sanction marcus rashford sale": {
-        "count": 1,
+        "count": 2,
         "title": "Mauricio Pochettino ready to sanction Marcus Rashford sale",
         "link": "https://thehardtackle.com/transfer-news/2026/12/26/mauricio-pochettino-ready-to-sanction-marcus-rashford-sale",
-        "last_score": 45,
-        "last_reason": "Speculative long-term transfer claim lacking official confirmation or advanced negotiations."
+        "last_score": 50,
+        "last_reason": "Routine transfer speculation about a future window without confirmed bids or concrete negotiations."
       },
       "url:https://thehardtackle.com/transfer-news/2026/12/26/real-madrid-competing-with-arsenal-liverpool-in-bart-verbruggen-race": {
-        "count": 1,
+        "count": 2,
         "title": "Real Madrid competing with Arsenal, Liverpool in Bart Verbruggen race",
         "link": "https://thehardtackle.com/transfer-news/2026/12/26/real-madrid-competing-with-arsenal-liverpool-in-bart-verbruggen-race",
         "last_score": 53,
-        "last_reason": "Distant long-term speculation regarding future replacement plans without concrete bids or negotiations."
+        "last_reason": "Vague long-term transfer interest and speculation regarding a replacement for a distant year."
       },
       "title:real madrid competing with arsenal liverpool in bart verbruggen race": {
-        "count": 1,
+        "count": 2,
         "title": "Real Madrid competing with Arsenal, Liverpool in Bart Verbruggen race",
         "link": "https://thehardtackle.com/transfer-news/2026/12/26/real-madrid-competing-with-arsenal-liverpool-in-bart-verbruggen-race",
         "last_score": 53,
-        "last_reason": "Distant long-term speculation regarding future replacement plans without concrete bids or negotiations."
+        "last_reason": "Vague long-term transfer interest and speculation regarding a replacement for a distant year."
       },
       "url:https://thehardtackle.com/transfer-news/2026/12/26/newcastle-united-in-transfer-tussle-to-sign-julian-hall": {
-        "count": 1,
+        "count": 2,
         "title": "Newcastle United in transfer tussle to sign Julian Hall",
         "link": "https://thehardtackle.com/transfer-news/2026/12/26/newcastle-united-in-transfer-tussle-to-sign-julian-hall",
-        "last_score": 45,
-        "last_reason": "Vague transfer interest and routine speculation without formal bids or official agreement."
+        "last_score": 40,
+        "last_reason": "Routine transfer speculation regarding general interest in a young MLS player."
       },
       "title:newcastle united in transfer tussle to sign julian hall": {
-        "count": 1,
+        "count": 2,
         "title": "Newcastle United in transfer tussle to sign Julian Hall",
         "link": "https://thehardtackle.com/transfer-news/2026/12/26/newcastle-united-in-transfer-tussle-to-sign-julian-hall",
-        "last_score": 45,
-        "last_reason": "Vague transfer interest and routine speculation without formal bids or official agreement."
+        "last_score": 40,
+        "last_reason": "Routine transfer speculation regarding general interest in a young MLS player."
       },
       "url:https://frenchfootballweekly.com/2026/12/26/barca-raphinha-has-scored-more-goals-alone-than-manchester-united": {
-        "count": 1,
+        "count": 2,
         "title": "Barça: Raphinha has scored more goals alone than… Manchester United",
         "link": "https://frenchfootballweekly.com/2026/12/26/barca-raphinha-has-scored-more-goals-alone-than-manchester-united",
-        "last_score": 38,
-        "last_reason": "Statistical comparison and opinion piece without significant news value."
+        "last_score": 43,
+        "last_reason": "Statistical comparison and generic commentary rather than significant club news or match development."
       },
       "title:barça raphinha has scored more goals alone than… manchester united": {
-        "count": 1,
+        "count": 2,
         "title": "Barça: Raphinha has scored more goals alone than… Manchester United",
         "link": "https://frenchfootballweekly.com/2026/12/26/barca-raphinha-has-scored-more-goals-alone-than-manchester-united",
-        "last_score": 38,
-        "last_reason": "Statistical comparison and opinion piece without significant news value."
+        "last_score": 43,
+        "last_reason": "Statistical comparison and generic commentary rather than significant club news or match development."
       }
     },
     "blacklist": {
@@ -27192,6 +27192,54 @@
         "link": "https://www.caughtoffside.com/2026/12/26/arsenal-and-man-united-eye-roberto-fernandez-transfer",
         "rejections": 2,
         "reason": "Routine monitoring and speculative transfer interest without concrete bids or advanced negotiations."
+      },
+      "url:https://thehardtackle.com/transfer-news/2026/12/26/mauricio-pochettino-ready-to-sanction-marcus-rashford-sale": {
+        "title": "Mauricio Pochettino ready to sanction Marcus Rashford sale",
+        "link": "https://thehardtackle.com/transfer-news/2026/12/26/mauricio-pochettino-ready-to-sanction-marcus-rashford-sale",
+        "rejections": 2,
+        "reason": "Routine transfer speculation about a future window without confirmed bids or concrete negotiations."
+      },
+      "title:mauricio pochettino ready to sanction marcus rashford sale": {
+        "title": "Mauricio Pochettino ready to sanction Marcus Rashford sale",
+        "link": "https://thehardtackle.com/transfer-news/2026/12/26/mauricio-pochettino-ready-to-sanction-marcus-rashford-sale",
+        "rejections": 2,
+        "reason": "Routine transfer speculation about a future window without confirmed bids or concrete negotiations."
+      },
+      "url:https://thehardtackle.com/transfer-news/2026/12/26/real-madrid-competing-with-arsenal-liverpool-in-bart-verbruggen-race": {
+        "title": "Real Madrid competing with Arsenal, Liverpool in Bart Verbruggen race",
+        "link": "https://thehardtackle.com/transfer-news/2026/12/26/real-madrid-competing-with-arsenal-liverpool-in-bart-verbruggen-race",
+        "rejections": 2,
+        "reason": "Vague long-term transfer interest and speculation regarding a replacement for a distant year."
+      },
+      "title:real madrid competing with arsenal liverpool in bart verbruggen race": {
+        "title": "Real Madrid competing with Arsenal, Liverpool in Bart Verbruggen race",
+        "link": "https://thehardtackle.com/transfer-news/2026/12/26/real-madrid-competing-with-arsenal-liverpool-in-bart-verbruggen-race",
+        "rejections": 2,
+        "reason": "Vague long-term transfer interest and speculation regarding a replacement for a distant year."
+      },
+      "url:https://thehardtackle.com/transfer-news/2026/12/26/newcastle-united-in-transfer-tussle-to-sign-julian-hall": {
+        "title": "Newcastle United in transfer tussle to sign Julian Hall",
+        "link": "https://thehardtackle.com/transfer-news/2026/12/26/newcastle-united-in-transfer-tussle-to-sign-julian-hall",
+        "rejections": 2,
+        "reason": "Routine transfer speculation regarding general interest in a young MLS player."
+      },
+      "title:newcastle united in transfer tussle to sign julian hall": {
+        "title": "Newcastle United in transfer tussle to sign Julian Hall",
+        "link": "https://thehardtackle.com/transfer-news/2026/12/26/newcastle-united-in-transfer-tussle-to-sign-julian-hall",
+        "rejections": 2,
+        "reason": "Routine transfer speculation regarding general interest in a young MLS player."
+      },
+      "url:https://frenchfootballweekly.com/2026/12/26/barca-raphinha-has-scored-more-goals-alone-than-manchester-united": {
+        "title": "Barça: Raphinha has scored more goals alone than… Manchester United",
+        "link": "https://frenchfootballweekly.com/2026/12/26/barca-raphinha-has-scored-more-goals-alone-than-manchester-united",
+        "rejections": 2,
+        "reason": "Statistical comparison and generic commentary rather than significant club news or match development."
+      },
+      "title:barça raphinha has scored more goals alone than… manchester united": {
+        "title": "Barça: Raphinha has scored more goals alone than… Manchester United",
+        "link": "https://frenchfootballweekly.com/2026/12/26/barca-raphinha-has-scored-more-goals-alone-than-manchester-united",
+        "rejections": 2,
+        "reason": "Statistical comparison and generic commentary rather than significant club news or match development."
       }
     }
   },
