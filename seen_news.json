@@ -16326,18 +16326,18 @@
         "last_reason": "Routine post-match interview and manager reaction lacking major news value."
       },
       "url:https://as.com/futbol/primera/camavinga-agita-con-olise-f202612-n": {
-        "count": 1,
+        "count": 2,
         "title": "Camavinga agita con Olise",
         "link": "https://as.com/futbol/primera/camavinga-agita-con-olise-f202612-n",
-        "last_score": 40,
-        "last_reason": "Pure social media speculation and recycled transfer rumors regarding a player under contract, explicitly stating there is no actual development or approach."
+        "last_score": 25,
+        "last_reason": "The report is based merely on a social media photo and acknowledges that there is absolute nothing concrete or any approach, making it routine transfer speculation."
       },
       "title:camavinga agita con olise": {
-        "count": 1,
+        "count": 2,
         "title": "Camavinga agita con Olise",
         "link": "https://as.com/futbol/primera/camavinga-agita-con-olise-f202612-n",
-        "last_score": 40,
-        "last_reason": "Pure social media speculation and recycled transfer rumors regarding a player under contract, explicitly stating there is no actual development or approach."
+        "last_score": 25,
+        "last_reason": "The report is based merely on a social media photo and acknowledges that there is absolute nothing concrete or any approach, making it routine transfer speculation."
       }
     },
     "blacklist": {
@@ -28688,6 +28688,18 @@
         "link": "https://www.bbc.co.uk/sport/football/videos/c6qjjlxyzkepo",
         "rejections": 2,
         "reason": "Routine post-match interview and manager reaction lacking major news value."
+      },
+      "url:https://as.com/futbol/primera/camavinga-agita-con-olise-f202612-n": {
+        "title": "Camavinga agita con Olise",
+        "link": "https://as.com/futbol/primera/camavinga-agita-con-olise-f202612-n",
+        "rejections": 2,
+        "reason": "The report is based merely on a social media photo and acknowledges that there is absolute nothing concrete or any approach, making it routine transfer speculation."
+      },
+      "title:camavinga agita con olise": {
+        "title": "Camavinga agita con Olise",
+        "link": "https://as.com/futbol/primera/camavinga-agita-con-olise-f202612-n",
+        "rejections": 2,
+        "reason": "The report is based merely on a social media photo and acknowledges that there is absolute nothing concrete or any approach, making it routine transfer speculation."
       }
     }
   },
