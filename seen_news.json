@@ -15409,18 +15409,18 @@
         "last_reason": "This is a routine match lineup and selection announcement for an upcoming cup game, which falls under match preparation rather than major news."
       },
       "url:https://frenchfootballweekly.com/2026/12/25/mercato-five-huge-moves-made-during-the-winter": {
-        "count": 1,
+        "count": 2,
         "title": "Mercato: Five huge moves made during the winter",
         "link": "https://frenchfootballweekly.com/2026/12/25/mercato-five-huge-moves-made-during-the-winter",
         "last_score": 15,
-        "last_reason": "Generic retrospective listicle about past winter transfers without any specific news value."
+        "last_reason": "Generic review article about past winter transfers without specific news value."
       },
       "title:mercato five huge moves made during the winter": {
-        "count": 1,
+        "count": 2,
         "title": "Mercato: Five huge moves made during the winter",
         "link": "https://frenchfootballweekly.com/2026/12/25/mercato-five-huge-moves-made-during-the-winter",
         "last_score": 15,
-        "last_reason": "Generic retrospective listicle about past winter transfers without any specific news value."
+        "last_reason": "Generic review article about past winter transfers without specific news value."
       }
     },
     "blacklist": {
@@ -25935,6 +25935,18 @@
         "link": "https://frenchfootballweekly.com/2026/12/25/psg-luis-enrique-announces-the-tenure-of-lucas-chevalier-against-saint-pierre-de-milizac",
         "rejections": 2,
         "reason": "This is a routine match lineup and selection announcement for an upcoming cup game, which falls under match preparation rather than major news."
+      },
+      "url:https://frenchfootballweekly.com/2026/12/25/mercato-five-huge-moves-made-during-the-winter": {
+        "title": "Mercato: Five huge moves made during the winter",
+        "link": "https://frenchfootballweekly.com/2026/12/25/mercato-five-huge-moves-made-during-the-winter",
+        "rejections": 2,
+        "reason": "Generic review article about past winter transfers without specific news value."
+      },
+      "title:mercato five huge moves made during the winter": {
+        "title": "Mercato: Five huge moves made during the winter",
+        "link": "https://frenchfootballweekly.com/2026/12/25/mercato-five-huge-moves-made-during-the-winter",
+        "rejections": 2,
+        "reason": "Generic review article about past winter transfers without specific news value."
       }
     }
   },
