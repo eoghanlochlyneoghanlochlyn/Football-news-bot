@@ -1,25 +1,4 @@
 {
-  "https://as.com/futbol/videos/la-respuesta-de-casado-sobre-mbappe-bellingham-y-vinicius-que-el-madridismo-no-entiende-f202612-v": {
-    "title": "La respuesta de Casadó sobre Mbappe, Bellingham y Vinicius que el madridismo no entiende",
-    "normalized_title": "la respuesta de casadó sobre mbappe bellingham y vinicius que el madridismo no entiende",
-    "source": "AS - Real Madrid",
-    "published": "2026-12-19T15:54:48+00:00",
-    "sent_at": "2026-12-19T16:01:27.601752+00:00"
-  },
-  "https://www.101greatgoals.com/football/premier-league/manchester-city-1-0-hull-haaland-strikes-to-put-home-side-ahead": {
-    "title": "Manchester City 1-0 Hull: Haaland strikes to put home side ahead",
-    "normalized_title": "manchester city 1-0 hull haaland strikes to put home side ahead",
-    "source": "101 Great Goals",
-    "published": "2026-12-19T15:58:51+00:00",
-    "sent_at": "2026-12-19T16:01:35.150566+00:00"
-  },
-  "https://football-italia.net/serie-a-sassuolo-4-1-parma-relegation-battle": {
-    "title": "Serie A | Sassuolo 4-1 Parma: Late surge decides relegation battle",
-    "normalized_title": "serie a | sassuolo 4-1 parma late surge decides relegation battle",
-    "source": "Football Italia",
-    "published": "2026-12-19T16:00:02+00:00",
-    "sent_at": "2026-12-19T16:01:45.378174+00:00"
-  },
   "https://as.com/futbol/primera/a-que-hora-es-el-deportivo-real-madrid-tv-horario-donde-y-como-ver-laliga-ea-sports-online-hoy-f202612-n": {
     "title": "¿A qué hora es el Deportivo - Real Madrid? TV, horario, dónde y cómo ver LaLiga EA Sports online hoy",
     "normalized_title": "¿a qué hora es el deportivo - real madrid tv horario dónde y cómo ver laliga ea sports online hoy",
@@ -16137,32 +16116,32 @@
         "last_reason": "Vague transfer statement without concrete agreement or decisive negotiation details."
       },
       "url:https://www.bbc.co.uk/sport/football/articles/c6800v9kz447o": {
-        "count": 1,
+        "count": 2,
         "title": "Pochettino wants Man Utd players to ignore transfer rumours",
         "link": "https://www.bbc.co.uk/sport/football/articles/c6800v9kz447o",
         "last_score": 38,
-        "last_reason": "Routine manager press conference quotes telling players to ignore rumours."
+        "last_reason": "Routine press conference quotes telling players to ignore transfer rumours, lacking a concrete transfer development."
       },
       "title:pochettino wants man utd players to ignore transfer rumours": {
-        "count": 1,
+        "count": 2,
         "title": "Pochettino wants Man Utd players to ignore transfer rumours",
         "link": "https://www.bbc.co.uk/sport/football/articles/c6800v9kz447o",
         "last_score": 38,
-        "last_reason": "Routine manager press conference quotes telling players to ignore rumours."
+        "last_reason": "Routine press conference quotes telling players to ignore transfer rumours, lacking a concrete transfer development."
       },
       "url:https://football-italia.net/serie-as-best-goals-of-2026-from-conceicao": {
-        "count": 1,
+        "count": 2,
         "title": "Serie A’s best goals of 2026: From Conceição’s volley to Rowe’s late stunner",
         "link": "https://football-italia.net/serie-as-best-goals-of-2026-from-conceicao",
         "last_score": 20,
-        "last_reason": "Listicle of the best goals of the calendar year, which is generic content."
+        "last_reason": "Generic highlight reel/list of the best goals of the year, which is editorial content rather than breaking news."
       },
       "title:serie as best goals of 2026 from conceiçãos volley to rowes late stunner": {
-        "count": 1,
+        "count": 2,
         "title": "Serie A’s best goals of 2026: From Conceição’s volley to Rowe’s late stunner",
         "link": "https://football-italia.net/serie-as-best-goals-of-2026-from-conceicao",
         "last_score": 20,
-        "last_reason": "Listicle of the best goals of the calendar year, which is generic content."
+        "last_reason": "Generic highlight reel/list of the best goals of the year, which is editorial content rather than breaking news."
       }
     },
     "blacklist": {
@@ -28165,6 +28144,30 @@
         "link": "https://www.football365.com/news/alejandro-garnacho-emery-confirms-clear-stance-on-january-exit-after-aston-villa-beat-leeds",
         "rejections": 2,
         "reason": "Vague transfer statement without concrete agreement or decisive negotiation details."
+      },
+      "url:https://www.bbc.co.uk/sport/football/articles/c6800v9kz447o": {
+        "title": "Pochettino wants Man Utd players to ignore transfer rumours",
+        "link": "https://www.bbc.co.uk/sport/football/articles/c6800v9kz447o",
+        "rejections": 2,
+        "reason": "Routine press conference quotes telling players to ignore transfer rumours, lacking a concrete transfer development."
+      },
+      "title:pochettino wants man utd players to ignore transfer rumours": {
+        "title": "Pochettino wants Man Utd players to ignore transfer rumours",
+        "link": "https://www.bbc.co.uk/sport/football/articles/c6800v9kz447o",
+        "rejections": 2,
+        "reason": "Routine press conference quotes telling players to ignore transfer rumours, lacking a concrete transfer development."
+      },
+      "url:https://football-italia.net/serie-as-best-goals-of-2026-from-conceicao": {
+        "title": "Serie A’s best goals of 2026: From Conceição’s volley to Rowe’s late stunner",
+        "link": "https://football-italia.net/serie-as-best-goals-of-2026-from-conceicao",
+        "rejections": 2,
+        "reason": "Generic highlight reel/list of the best goals of the year, which is editorial content rather than breaking news."
+      },
+      "title:serie as best goals of 2026 from conceiçãos volley to rowes late stunner": {
+        "title": "Serie A’s best goals of 2026: From Conceição’s volley to Rowe’s late stunner",
+        "link": "https://football-italia.net/serie-as-best-goals-of-2026-from-conceicao",
+        "rejections": 2,
+        "reason": "Generic highlight reel/list of the best goals of the year, which is editorial content rather than breaking news."
       }
     }
   },
