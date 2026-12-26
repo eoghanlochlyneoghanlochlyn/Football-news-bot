@@ -1,11 +1,4 @@
 {
-  "https://as.com/resultados/futbol/primera/clasificacion": {
-    "title": "Clasificación de LaLiga EA Sports 2026/2027, en directo: jornada 17, ahora en vivo",
-    "normalized_title": "clasificación de laliga ea sports 2026/2027 en directo jornada 17 ahora en vivo",
-    "source": "AS - Barcelona",
-    "published": "2026-12-19T13:19:07+00:00",
-    "sent_at": "2026-12-19T13:21:08.891718+00:00"
-  },
   "https://bulinews.com/bayern-chiefs-praise-olise-for-battling-through-pain-against-werder": {
     "title": "Bayern chiefs praise Olise for battling through pain against Werder",
     "normalized_title": "bayern chiefs praise olise for battling through pain against werder",
@@ -15920,18 +15913,32 @@
         "last_reason": "This is a retrospective player interview and career reflection, not a current news event, transfer, or official announcement."
       },
       "url:https://frenchfootballweekly.com/2026/12/26/psg-the-date-for-the-resumption-of-training-is-set": {
-        "count": 1,
+        "count": 2,
         "title": "PSG: the date for the resumption of training is set",
         "link": "https://frenchfootballweekly.com/2026/12/26/psg-the-date-for-the-resumption-of-training-is-set",
-        "last_score": 38,
-        "last_reason": "Routine training update which is excluded from publication."
+        "last_score": 48,
+        "last_reason": "Routine training update which is excluded by editorial guidelines."
       },
       "title:psg the date for the resumption of training is set": {
-        "count": 1,
+        "count": 2,
         "title": "PSG: the date for the resumption of training is set",
         "link": "https://frenchfootballweekly.com/2026/12/26/psg-the-date-for-the-resumption-of-training-is-set",
-        "last_score": 38,
-        "last_reason": "Routine training update which is excluded from publication."
+        "last_score": 48,
+        "last_reason": "Routine training update which is excluded by editorial guidelines."
+      },
+      "url:https://www.football365.com/news/opinion-man-utd-ignoring-pochettino-five-word-january-demand-push-25m-striker": {
+        "count": 1,
+        "title": "Man Utd ignoring Pochettino’s five-word January demand in push for £25m striker",
+        "link": "https://www.football365.com/news/opinion-man-utd-ignoring-pochettino-five-word-january-demand-push-25m-striker",
+        "last_score": 58,
+        "last_reason": "Relies on speculative transfer interest and claims without a confirmed official transfer or decisive negotiation."
+      },
+      "title:man utd ignoring pochettinos five-word january demand in push for £25m striker": {
+        "count": 1,
+        "title": "Man Utd ignoring Pochettino’s five-word January demand in push for £25m striker",
+        "link": "https://www.football365.com/news/opinion-man-utd-ignoring-pochettino-five-word-january-demand-push-25m-striker",
+        "last_score": 58,
+        "last_reason": "Relies on speculative transfer interest and claims without a confirmed official transfer or decisive negotiation."
       }
     },
     "blacklist": {
@@ -27598,6 +27605,18 @@
         "link": "https://www.fourfourtwo.com/person/player/in-the-summer-i-could-have-moved-to-crystal-palace-they-offered-around-eur15-million-but-the-president-said-it-wasnt-enough-for-a-player-of-my-quality-cenk-tosun-on-nearly-joining-the-eagles-sooner",
         "rejections": 2,
         "reason": "This is a retrospective player interview and career reflection, not a current news event, transfer, or official announcement."
+      },
+      "url:https://frenchfootballweekly.com/2026/12/26/psg-the-date-for-the-resumption-of-training-is-set": {
+        "title": "PSG: the date for the resumption of training is set",
+        "link": "https://frenchfootballweekly.com/2026/12/26/psg-the-date-for-the-resumption-of-training-is-set",
+        "rejections": 2,
+        "reason": "Routine training update which is excluded by editorial guidelines."
+      },
+      "title:psg the date for the resumption of training is set": {
+        "title": "PSG: the date for the resumption of training is set",
+        "link": "https://frenchfootballweekly.com/2026/12/26/psg-the-date-for-the-resumption-of-training-is-set",
+        "rejections": 2,
+        "reason": "Routine training update which is excluded by editorial guidelines."
       }
     }
   },
