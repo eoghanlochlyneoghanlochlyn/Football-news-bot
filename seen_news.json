@@ -1,11 +1,4 @@
 {
-  "https://football-italia.net/rivera-makes-peace-with-milan-and-cardinale": {
-    "title": "Rivera makes peace with Milan and Cardinale after 125th anniversary snub",
-    "normalized_title": "rivera makes peace with milan and cardinale after 125th anniversary snub",
-    "source": "Football Italia",
-    "published": "2026-12-19T14:59:20+00:00",
-    "sent_at": "2026-12-19T15:01:46.168862+00:00"
-  },
   "https://www.transfermarkt.co.uk/premier-league-transfer-latest-man-utd-eye-john-stones-as-evertons-kofane-bid-rejected/view/news/488436": {
     "title": "Premier League transfer LATEST: Man Utd want Stones, Everton Kofane bid",
     "normalized_title": "premier league transfer latest man utd want stones everton kofane bid",
@@ -16044,6 +16037,20 @@
         "link": "https://www.football365.com/news/pochettino-reveals-man-utd-reality-january-transfer-window-one-priority",
         "last_score": 48,
         "last_reason": "Vague manager comments regarding January transfer window plans without specific deals, bids, or decisive negotiations."
+      },
+      "url:https://www.caughtoffside.com/2026/12/26/tottenhams-advantage-in-race-for-marcus-thuram-transfer": {
+        "count": 1,
+        "title": "Tottenham could use key connection to beat Man United to exciting attacker transfer",
+        "link": "https://www.caughtoffside.com/2026/12/26/tottenhams-advantage-in-race-for-marcus-thuram-transfer",
+        "last_score": 48,
+        "last_reason": "Routine speculative transfer interest involving multiple clubs without concrete bids or official negotiations."
+      },
+      "title:tottenham could use key connection to beat man united to exciting attacker transfer": {
+        "count": 1,
+        "title": "Tottenham could use key connection to beat Man United to exciting attacker transfer",
+        "link": "https://www.caughtoffside.com/2026/12/26/tottenhams-advantage-in-race-for-marcus-thuram-transfer",
+        "last_score": 48,
+        "last_reason": "Routine speculative transfer interest involving multiple clubs without concrete bids or official negotiations."
       }
     },
     "blacklist": {
