@@ -16326,18 +16326,60 @@
         "last_reason": "Routine match results, reports, and highlights roundup is excluded."
       },
       "url:https://frenchfootballweekly.com/2026/12/26/psg-luis-enrique-where-is-charlie-its-up-to-you-to-find-them": {
-        "count": 1,
+        "count": 2,
         "title": "PSG, Luis Enrique: “where is Charlie? It’s up to you to find them.”",
         "link": "https://frenchfootballweekly.com/2026/12/26/psg-luis-enrique-where-is-charlie-its-up-to-you-to-find-them",
-        "last_score": 28,
-        "last_reason": "Routine press conference quotes and manager remarks do not meet the news value threshold for publication."
+        "last_score": 48,
+        "last_reason": "Generic manager press conference quotes regarding squad rotation and vacation plans before a cup match, lacking major news value."
       },
       "title:psg luis enrique where is charlie its up to you to find them": {
-        "count": 1,
+        "count": 2,
         "title": "PSG, Luis Enrique: “where is Charlie? It’s up to you to find them.”",
         "link": "https://frenchfootballweekly.com/2026/12/26/psg-luis-enrique-where-is-charlie-its-up-to-you-to-find-them",
-        "last_score": 28,
-        "last_reason": "Routine press conference quotes and manager remarks do not meet the news value threshold for publication."
+        "last_score": 48,
+        "last_reason": "Generic manager press conference quotes regarding squad rotation and vacation plans before a cup match, lacking major news value."
+      },
+      "url:https://www.bbc.co.uk/sport/football/videos/c6dxx90npvvdo": {
+        "count": 1,
+        "title": "Gomez unsure why he was asked to leave pitch",
+        "link": "https://www.bbc.co.uk/sport/football/videos/c6dxx90npvvdo",
+        "last_score": 65,
+        "last_reason": "Post-match player comments on a refereeing decision and confusion over a stoppage, lacking major disciplinary or governance significance."
+      },
+      "title:gomez unsure why he was asked to leave pitch": {
+        "count": 1,
+        "title": "Gomez unsure why he was asked to leave pitch",
+        "link": "https://www.bbc.co.uk/sport/football/videos/c6dxx90npvvdo",
+        "last_score": 65,
+        "last_reason": "Post-match player comments on a refereeing decision and confusion over a stoppage, lacking major disciplinary or governance significance."
+      },
+      "url:https://www.football365.com/news/hull-1-1-liverpool-reaction-isak-miss-ngumoha-mac-allister-iraola-angry": {
+        "count": 1,
+        "title": "Liverpool cohesion wasted by regressing Isak as Tigers belatedly tame Ngumoha",
+        "link": "https://www.football365.com/news/hull-1-1-liverpool-reaction-isak-miss-ngumoha-mac-allister-iraola-angry",
+        "last_score": 38,
+        "last_reason": "Opinion-based tactical commentary and general match analysis rather than a distinct news event."
+      },
+      "title:liverpool cohesion wasted by regressing isak as tigers belatedly tame ngumoha": {
+        "count": 1,
+        "title": "Liverpool cohesion wasted by regressing Isak as Tigers belatedly tame Ngumoha",
+        "link": "https://www.football365.com/news/hull-1-1-liverpool-reaction-isak-miss-ngumoha-mac-allister-iraola-angry",
+        "last_score": 38,
+        "last_reason": "Opinion-based tactical commentary and general match analysis rather than a distinct news event."
+      },
+      "url:https://www.bbc.co.uk/sport/football/videos/c3ewwx9d49nlo": {
+        "count": 1,
+        "title": "The referee 'panicked' - Iraola criticical over Hull equaliser",
+        "link": "https://www.bbc.co.uk/sport/football/videos/c3ewwx9d49nlo",
+        "last_score": 68,
+        "last_reason": "Manager post-match criticism of a refereeing decision during a match, which is a common occurrence rather than a major competition or disciplinary development."
+      },
+      "title:the referee panicked - iraola criticical over hull equaliser": {
+        "count": 1,
+        "title": "The referee 'panicked' - Iraola criticical over Hull equaliser",
+        "link": "https://www.bbc.co.uk/sport/football/videos/c3ewwx9d49nlo",
+        "last_score": 68,
+        "last_reason": "Manager post-match criticism of a refereeing decision during a match, which is a common occurrence rather than a major competition or disciplinary development."
       }
     },
     "blacklist": {
@@ -28856,6 +28898,18 @@
         "link": "https://www.101greatgoals.com/match-reports/premier-league-results-today-reports-scores-watch-highlights-fulham-vs-brighton-tottenham-vs-bournemouth-everton-vs-sunderland-and-ipswich-vs-brentford",
         "rejections": 2,
         "reason": "Routine match results, reports, and highlights roundup is excluded."
+      },
+      "url:https://frenchfootballweekly.com/2026/12/26/psg-luis-enrique-where-is-charlie-its-up-to-you-to-find-them": {
+        "title": "PSG, Luis Enrique: “where is Charlie? It’s up to you to find them.”",
+        "link": "https://frenchfootballweekly.com/2026/12/26/psg-luis-enrique-where-is-charlie-its-up-to-you-to-find-them",
+        "rejections": 2,
+        "reason": "Generic manager press conference quotes regarding squad rotation and vacation plans before a cup match, lacking major news value."
+      },
+      "title:psg luis enrique where is charlie its up to you to find them": {
+        "title": "PSG, Luis Enrique: “where is Charlie? It’s up to you to find them.”",
+        "link": "https://frenchfootballweekly.com/2026/12/26/psg-luis-enrique-where-is-charlie-its-up-to-you-to-find-them",
+        "rejections": 2,
+        "reason": "Generic manager press conference quotes regarding squad rotation and vacation plans before a cup match, lacking major news value."
       }
     }
   },
