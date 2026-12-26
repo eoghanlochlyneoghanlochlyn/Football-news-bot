@@ -16018,18 +16018,18 @@
         "last_reason": "Match preview containing routine predictions, lineups, and tactics which is excluded from publication."
       },
       "url:https://www.football365.com/news/five-man-utd-first-team-stars-leave-january-one-condition-revealed-sales-required": {
-        "count": 1,
+        "count": 2,
         "title": "FIVE Man Utd first-team stars to leave in January on one condition revealed with ‘sales required’",
         "link": "https://www.football365.com/news/five-man-utd-first-team-stars-leave-january-one-condition-revealed-sales-required",
-        "last_score": 68,
-        "last_reason": "Speculative report regarding potential January departures based on unconfirmed conditions."
+        "last_score": 58,
+        "last_reason": "The summary relies on vague speculation about potential January departures based on a conditional report rather than a concrete transfer development."
       },
       "title:five man utd first-team stars to leave in january on one condition revealed with sales required": {
-        "count": 1,
+        "count": 2,
         "title": "FIVE Man Utd first-team stars to leave in January on one condition revealed with ‘sales required’",
         "link": "https://www.football365.com/news/five-man-utd-first-team-stars-leave-january-one-condition-revealed-sales-required",
-        "last_score": 68,
-        "last_reason": "Speculative report regarding potential January departures based on unconfirmed conditions."
+        "last_score": 58,
+        "last_reason": "The summary relies on vague speculation about potential January departures based on a conditional report rather than a concrete transfer development."
       }
     },
     "blacklist": {
@@ -27828,6 +27828,18 @@
         "link": "https://thehardtackle.com/round-up/2026/12/26/coventry-city-vs-chelsea-preview-prediction-probable-lineups-tactics-team-news-key-stats",
         "rejections": 2,
         "reason": "Match preview containing routine predictions, lineups, and tactics which is excluded from publication."
+      },
+      "url:https://www.football365.com/news/five-man-utd-first-team-stars-leave-january-one-condition-revealed-sales-required": {
+        "title": "FIVE Man Utd first-team stars to leave in January on one condition revealed with ‘sales required’",
+        "link": "https://www.football365.com/news/five-man-utd-first-team-stars-leave-january-one-condition-revealed-sales-required",
+        "rejections": 2,
+        "reason": "The summary relies on vague speculation about potential January departures based on a conditional report rather than a concrete transfer development."
+      },
+      "title:five man utd first-team stars to leave in january on one condition revealed with sales required": {
+        "title": "FIVE Man Utd first-team stars to leave in January on one condition revealed with ‘sales required’",
+        "link": "https://www.football365.com/news/five-man-utd-first-team-stars-leave-january-one-condition-revealed-sales-required",
+        "rejections": 2,
+        "reason": "The summary relies on vague speculation about potential January departures based on a conditional report rather than a concrete transfer development."
       }
     }
   },
