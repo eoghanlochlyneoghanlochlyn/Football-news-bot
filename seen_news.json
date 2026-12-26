@@ -15591,18 +15591,18 @@
         "last_reason": "Routine personal health update regarding a former player rather than a current major club decision or active football development."
       },
       "url:https://www.bbc.co.uk/sport/football/articles/cm4gg503g18yo": {
-        "count": 1,
+        "count": 2,
         "title": "Why Donnarumma is struggling - and what Man City should do",
         "link": "https://www.bbc.co.uk/sport/football/articles/cm4gg503g18yo",
         "last_score": 43,
-        "last_reason": "Generic tactical opinion and pundit analysis rather than breaking club news or a confirmed development."
+        "last_reason": "The supplied item is an opinion-based analysis and tactical discussion regarding a player's performance, which does not meet the threshold for a major news event."
       },
       "title:why donnarumma is struggling - and what man city should do": {
-        "count": 1,
+        "count": 2,
         "title": "Why Donnarumma is struggling - and what Man City should do",
         "link": "https://www.bbc.co.uk/sport/football/articles/cm4gg503g18yo",
         "last_score": 43,
-        "last_reason": "Generic tactical opinion and pundit analysis rather than breaking club news or a confirmed development."
+        "last_reason": "The supplied item is an opinion-based analysis and tactical discussion regarding a player's performance, which does not meet the threshold for a major news event."
       }
     },
     "blacklist": {
@@ -26561,6 +26561,18 @@
         "link": "https://as.com/futbol/huntelaar-empieza-a-salir-del-pozo-f202612-n",
         "rejections": 2,
         "reason": "Routine personal health update regarding a former player rather than a current major club decision or active football development."
+      },
+      "url:https://www.bbc.co.uk/sport/football/articles/cm4gg503g18yo": {
+        "title": "Why Donnarumma is struggling - and what Man City should do",
+        "link": "https://www.bbc.co.uk/sport/football/articles/cm4gg503g18yo",
+        "rejections": 2,
+        "reason": "The supplied item is an opinion-based analysis and tactical discussion regarding a player's performance, which does not meet the threshold for a major news event."
+      },
+      "title:why donnarumma is struggling - and what man city should do": {
+        "title": "Why Donnarumma is struggling - and what Man City should do",
+        "link": "https://www.bbc.co.uk/sport/football/articles/cm4gg503g18yo",
+        "rejections": 2,
+        "reason": "The supplied item is an opinion-based analysis and tactical discussion regarding a player's performance, which does not meet the threshold for a major news event."
       }
     }
   },
