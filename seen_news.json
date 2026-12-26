@@ -15696,46 +15696,46 @@
         "last_reason": "The item is a retrospective reflective interview about past events, not a breaking news story or official development."
       },
       "url:https://www.footballfancast.com/liverpool-have-their-brand-new-fernando-torres-victor-munoz": {
-        "count": 1,
+        "count": 2,
         "title": "Forget Isak: Liverpool have their brand new Torres ready to be unleashed",
         "link": "https://www.footballfancast.com/liverpool-have-their-brand-new-fernando-torres-victor-munoz",
-        "last_score": 28,
-        "last_reason": "The text consists of opinion and speculation regarding team lineup choices and player comparisons rather than concrete news."
+        "last_score": 23,
+        "last_reason": "Generic opinion piece comparing players, does not report a confirmed transfer or major news."
       },
       "title:forget isak liverpool have their brand new torres ready to be unleashed": {
-        "count": 1,
+        "count": 2,
         "title": "Forget Isak: Liverpool have their brand new Torres ready to be unleashed",
         "link": "https://www.footballfancast.com/liverpool-have-their-brand-new-fernando-torres-victor-munoz",
-        "last_score": 28,
-        "last_reason": "The text consists of opinion and speculation regarding team lineup choices and player comparisons rather than concrete news."
+        "last_score": 23,
+        "last_reason": "Generic opinion piece comparing players, does not report a confirmed transfer or major news."
       },
       "url:https://www.footballfancast.com/because-of-fernandez-pardo-newcastle-woltemade-finished-on-tyneside": {
-        "count": 1,
+        "count": 2,
         "title": "Because of Fernandez-Pardo: 3/10 Newcastle signing is finished on Tyneside",
         "link": "https://www.footballfancast.com/because-of-fernandez-pardo-newcastle-woltemade-finished-on-tyneside",
-        "last_score": 20,
-        "last_reason": "The piece is an opinion-based commentary predicting a player's departure based on another's form, lacking official club decisions."
+        "last_score": 15,
+        "last_reason": "Speculative opinion piece about a player's future based on another player's form, not a confirmed club decision or transfer."
       },
       "title:because of fernandez-pardo 3/10 newcastle signing is finished on tyneside": {
-        "count": 1,
+        "count": 2,
         "title": "Because of Fernandez-Pardo: 3/10 Newcastle signing is finished on Tyneside",
         "link": "https://www.footballfancast.com/because-of-fernandez-pardo-newcastle-woltemade-finished-on-tyneside",
-        "last_score": 20,
-        "last_reason": "The piece is an opinion-based commentary predicting a player's departure based on another's form, lacking official club decisions."
+        "last_score": 15,
+        "last_reason": "Speculative opinion piece about a player's future based on another player's form, not a confirmed club decision or transfer."
       },
       "url:https://www.footballfancast.com/rangers-have-an-even-bigger-talent-than-naderi-glasgow": {
-        "count": 1,
+        "count": 2,
         "title": "Rangers have an even bigger talent than Naderi emerging at Ibrox",
         "link": "https://www.footballfancast.com/rangers-have-an-even-bigger-talent-than-naderi-glasgow",
-        "last_score": 20,
-        "last_reason": "The item is speculative opinion content about youth potential and does not report a confirmed transfer, contract, or club action."
+        "last_score": 15,
+        "last_reason": "Speculative opinion and subjective evaluation of a young academy or squad player, not a significant news event."
       },
       "title:rangers have an even bigger talent than naderi emerging at ibrox": {
-        "count": 1,
+        "count": 2,
         "title": "Rangers have an even bigger talent than Naderi emerging at Ibrox",
         "link": "https://www.footballfancast.com/rangers-have-an-even-bigger-talent-than-naderi-glasgow",
-        "last_score": 20,
-        "last_reason": "The item is speculative opinion content about youth potential and does not report a confirmed transfer, contract, or club action."
+        "last_score": 15,
+        "last_reason": "Speculative opinion and subjective evaluation of a young academy or squad player, not a significant news event."
       }
     },
     "blacklist": {
@@ -26814,6 +26814,42 @@
         "link": "https://football-italia.net/serie-a-standings-for-the-2026-calendar-year-juventus-and-milan-out-of-top-4",
         "rejections": 2,
         "reason": "The article provides a retrospective calendar-year standings summary rather than a current breaking news event or disciplinary decision."
+      },
+      "url:https://www.footballfancast.com/liverpool-have-their-brand-new-fernando-torres-victor-munoz": {
+        "title": "Forget Isak: Liverpool have their brand new Torres ready to be unleashed",
+        "link": "https://www.footballfancast.com/liverpool-have-their-brand-new-fernando-torres-victor-munoz",
+        "rejections": 2,
+        "reason": "Generic opinion piece comparing players, does not report a confirmed transfer or major news."
+      },
+      "title:forget isak liverpool have their brand new torres ready to be unleashed": {
+        "title": "Forget Isak: Liverpool have their brand new Torres ready to be unleashed",
+        "link": "https://www.footballfancast.com/liverpool-have-their-brand-new-fernando-torres-victor-munoz",
+        "rejections": 2,
+        "reason": "Generic opinion piece comparing players, does not report a confirmed transfer or major news."
+      },
+      "url:https://www.footballfancast.com/because-of-fernandez-pardo-newcastle-woltemade-finished-on-tyneside": {
+        "title": "Because of Fernandez-Pardo: 3/10 Newcastle signing is finished on Tyneside",
+        "link": "https://www.footballfancast.com/because-of-fernandez-pardo-newcastle-woltemade-finished-on-tyneside",
+        "rejections": 2,
+        "reason": "Speculative opinion piece about a player's future based on another player's form, not a confirmed club decision or transfer."
+      },
+      "title:because of fernandez-pardo 3/10 newcastle signing is finished on tyneside": {
+        "title": "Because of Fernandez-Pardo: 3/10 Newcastle signing is finished on Tyneside",
+        "link": "https://www.footballfancast.com/because-of-fernandez-pardo-newcastle-woltemade-finished-on-tyneside",
+        "rejections": 2,
+        "reason": "Speculative opinion piece about a player's future based on another player's form, not a confirmed club decision or transfer."
+      },
+      "url:https://www.footballfancast.com/rangers-have-an-even-bigger-talent-than-naderi-glasgow": {
+        "title": "Rangers have an even bigger talent than Naderi emerging at Ibrox",
+        "link": "https://www.footballfancast.com/rangers-have-an-even-bigger-talent-than-naderi-glasgow",
+        "rejections": 2,
+        "reason": "Speculative opinion and subjective evaluation of a young academy or squad player, not a significant news event."
+      },
+      "title:rangers have an even bigger talent than naderi emerging at ibrox": {
+        "title": "Rangers have an even bigger talent than Naderi emerging at Ibrox",
+        "link": "https://www.footballfancast.com/rangers-have-an-even-bigger-talent-than-naderi-glasgow",
+        "rejections": 2,
+        "reason": "Speculative opinion and subjective evaluation of a young academy or squad player, not a significant news event."
       }
     }
   },
