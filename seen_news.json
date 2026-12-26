@@ -1,18 +1,4 @@
 {
-  "https://www.101greatgoals.com/football/premier-league/liverpool-1-1-tottenham-report-stats-goals": {
-    "title": "Liverpool 2-1 Tottenham: Gakpo at the double to sink Spurs",
-    "normalized_title": "liverpool 2-1 tottenham gakpo at the double to sink spurs",
-    "source": "101 Great Goals",
-    "published": "2026-12-19T19:33:40+00:00",
-    "sent_at": "2026-12-19T19:35:54.636891+00:00"
-  },
-  "https://football-italia.net/carnevali-juventus-have-never-doubt-spalletti": {
-    "title": "Carnevali: ‘Juventus have never doubted Spalletti, club changed too many times’",
-    "normalized_title": "carnevali juventus have never doubted spalletti club changed too many times",
-    "source": "Football Italia",
-    "published": "2026-12-19T19:33:58+00:00",
-    "sent_at": "2026-12-19T19:36:03.638393+00:00"
-  },
   "https://football-italia.net/fabregas-como-are-four-or-five-years-schedule": {
     "title": "Fàbregas: ‘Como are four or five years ahead of schedule’ after Milan draw",
     "normalized_title": "fàbregas como are four or five years ahead of schedule after milan draw",
@@ -16228,18 +16214,32 @@
         "last_reason": "The item is a pundit's praise of a player's first-half performance during a match, constituting generic match analysis rather than major news."
       },
       "url:https://www.101greatgoals.com/match-reports/hull-liverpool-report-result-goals-egan-goal-city-mac-allister-gomez-injury": {
-        "count": 1,
+        "count": 2,
         "title": "Hull 1-1 Liverpool: Why Reds were ‘furious’ over Egan equaliser in Premier League",
         "link": "https://www.101greatgoals.com/match-reports/hull-liverpool-report-result-goals-egan-goal-city-mac-allister-gomez-injury",
-        "last_score": 58,
-        "last_reason": "Covers a routine match result and reaction without constituting a major news development."
+        "last_score": 48,
+        "last_reason": "Routine post-match reaction and analysis concerning a draw against Hull, lacking major disciplinary, legal, or governance news."
       },
       "title:hull 1-1 liverpool why reds were furious over egan equaliser in premier league": {
-        "count": 1,
+        "count": 2,
         "title": "Hull 1-1 Liverpool: Why Reds were ‘furious’ over Egan equaliser in Premier League",
         "link": "https://www.101greatgoals.com/match-reports/hull-liverpool-report-result-goals-egan-goal-city-mac-allister-gomez-injury",
-        "last_score": 58,
-        "last_reason": "Covers a routine match result and reaction without constituting a major news development."
+        "last_score": 48,
+        "last_reason": "Routine post-match reaction and analysis concerning a draw against Hull, lacking major disciplinary, legal, or governance news."
+      },
+      "url:https://www.football365.com/news/carragher-blames-liverpool-star-hull-draw-absolute-nonsense": {
+        "count": 1,
+        "title": "Fuming Carragher blames Liverpool star for Hull draw after ‘absolute nonsense’",
+        "link": "https://www.football365.com/news/carragher-blames-liverpool-star-hull-draw-absolute-nonsense",
+        "last_score": 43,
+        "last_reason": "Pundit opinion and generic post-match criticism regarding a team's performance, which falls under routine commentary rather than hard news."
+      },
+      "title:fuming carragher blames liverpool star for hull draw after absolute nonsense": {
+        "count": 1,
+        "title": "Fuming Carragher blames Liverpool star for Hull draw after ‘absolute nonsense’",
+        "link": "https://www.football365.com/news/carragher-blames-liverpool-star-hull-draw-absolute-nonsense",
+        "last_score": 43,
+        "last_reason": "Pundit opinion and generic post-match criticism regarding a team's performance, which falls under routine commentary rather than hard news."
       }
     },
     "blacklist": {
@@ -28662,6 +28662,18 @@
         "link": "https://www.caughtoffside.com/2026/12/26/rio-ngumoha-liverpool-hull-city-paul-robinson-bbc-praise",
         "rejections": 2,
         "reason": "The item is a pundit's praise of a player's first-half performance during a match, constituting generic match analysis rather than major news."
+      },
+      "url:https://www.101greatgoals.com/match-reports/hull-liverpool-report-result-goals-egan-goal-city-mac-allister-gomez-injury": {
+        "title": "Hull 1-1 Liverpool: Why Reds were ‘furious’ over Egan equaliser in Premier League",
+        "link": "https://www.101greatgoals.com/match-reports/hull-liverpool-report-result-goals-egan-goal-city-mac-allister-gomez-injury",
+        "rejections": 2,
+        "reason": "Routine post-match reaction and analysis concerning a draw against Hull, lacking major disciplinary, legal, or governance news."
+      },
+      "title:hull 1-1 liverpool why reds were furious over egan equaliser in premier league": {
+        "title": "Hull 1-1 Liverpool: Why Reds were ‘furious’ over Egan equaliser in Premier League",
+        "link": "https://www.101greatgoals.com/match-reports/hull-liverpool-report-result-goals-egan-goal-city-mac-allister-gomez-injury",
+        "rejections": 2,
+        "reason": "Routine post-match reaction and analysis concerning a draw against Hull, lacking major disciplinary, legal, or governance news."
       }
     }
   },
