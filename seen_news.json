@@ -16228,18 +16228,60 @@
         "last_reason": "Statistical analysis of top assist providers, which falls under generic analysis rather than breaking news."
       },
       "url:https://www.football365.com/news/opinion-rooney-ready-replace-moyes-everton-sack-race-arbeloa-pochettino": {
-        "count": 1,
+        "count": 2,
         "title": "Rooney ready to replace Moyes after Everton sack in race with Arbeloa and Pochettino",
         "link": "https://www.football365.com/news/opinion-rooney-ready-replace-moyes-everton-sack-race-arbeloa-pochettino",
-        "last_score": 40,
-        "last_reason": "Speculative report regarding potential managerial replacements and sack race rumors without an official confirmation."
+        "last_score": 35,
+        "last_reason": "The item discusses speculative managerial changes and recycled rumors without any official club confirmation."
       },
       "title:rooney ready to replace moyes after everton sack in race with arbeloa and pochettino": {
-        "count": 1,
+        "count": 2,
         "title": "Rooney ready to replace Moyes after Everton sack in race with Arbeloa and Pochettino",
         "link": "https://www.football365.com/news/opinion-rooney-ready-replace-moyes-everton-sack-race-arbeloa-pochettino",
+        "last_score": 35,
+        "last_reason": "The item discusses speculative managerial changes and recycled rumors without any official club confirmation."
+      },
+      "url:https://bulinews.com/sepp-maier-neuer-advise-him-retire-the-summer": {
+        "count": 1,
+        "title": "Sepp Maier on Manuel Neuer: \"I would advise him to retire in the summer\"",
+        "link": "https://bulinews.com/sepp-maier-neuer-advise-him-retire-the-summer",
         "last_score": 40,
-        "last_reason": "Speculative report regarding potential managerial replacements and sack race rumors without an official confirmation."
+        "last_reason": "The item contains a former player's personal advice and opinion regarding retirement, which is not a confirmed development."
+      },
+      "title:sepp maier on manuel neuer i would advise him to retire in the summer": {
+        "count": 1,
+        "title": "Sepp Maier on Manuel Neuer: \"I would advise him to retire in the summer\"",
+        "link": "https://bulinews.com/sepp-maier-neuer-advise-him-retire-the-summer",
+        "last_score": 40,
+        "last_reason": "The item contains a former player's personal advice and opinion regarding retirement, which is not a confirmed development."
+      },
+      "url:https://www.bbc.co.uk/sport/football/videos/cm5yy3v4lk02o": {
+        "count": 1,
+        "title": "Performance made me proud - Ipswich caretaker head coach Aluko",
+        "link": "https://www.bbc.co.uk/sport/football/videos/cm5yy3v4lk02o",
+        "last_score": 30,
+        "last_reason": "The item is a routine post-match reaction and interview quote from a caretaker manager following a draw."
+      },
+      "title:performance made me proud - ipswich caretaker head coach aluko": {
+        "count": 1,
+        "title": "Performance made me proud - Ipswich caretaker head coach Aluko",
+        "link": "https://www.bbc.co.uk/sport/football/videos/cm5yy3v4lk02o",
+        "last_score": 30,
+        "last_reason": "The item is a routine post-match reaction and interview quote from a caretaker manager following a draw."
+      },
+      "url:https://www.101greatgoals.com/football/premier-league/hull-vs-liverpool-live-alexander-isak-miss-goal-city": {
+        "count": 1,
+        "title": "Hull vs Liverpool live: Alexander Isak accused of ‘miss of the season’",
+        "link": "https://www.101greatgoals.com/football/premier-league/hull-vs-liverpool-live-alexander-isak-miss-goal-city",
+        "last_score": 38,
+        "last_reason": "The item relates to a live match context and general commentary rather than a definitive, standalone news event."
+      },
+      "title:hull vs liverpool live alexander isak accused of miss of the season": {
+        "count": 1,
+        "title": "Hull vs Liverpool live: Alexander Isak accused of ‘miss of the season’",
+        "link": "https://www.101greatgoals.com/football/premier-league/hull-vs-liverpool-live-alexander-isak-miss-goal-city",
+        "last_score": 38,
+        "last_reason": "The item relates to a live match context and general commentary rather than a definitive, standalone news event."
       }
     },
     "blacklist": {
@@ -28506,6 +28548,18 @@
         "link": "https://football-italia.net/serie-as-top-assist-providers-of-2026",
         "rejections": 2,
         "reason": "Statistical analysis of top assist providers, which falls under generic analysis rather than breaking news."
+      },
+      "url:https://www.football365.com/news/opinion-rooney-ready-replace-moyes-everton-sack-race-arbeloa-pochettino": {
+        "title": "Rooney ready to replace Moyes after Everton sack in race with Arbeloa and Pochettino",
+        "link": "https://www.football365.com/news/opinion-rooney-ready-replace-moyes-everton-sack-race-arbeloa-pochettino",
+        "rejections": 2,
+        "reason": "The item discusses speculative managerial changes and recycled rumors without any official club confirmation."
+      },
+      "title:rooney ready to replace moyes after everton sack in race with arbeloa and pochettino": {
+        "title": "Rooney ready to replace Moyes after Everton sack in race with Arbeloa and Pochettino",
+        "link": "https://www.football365.com/news/opinion-rooney-ready-replace-moyes-everton-sack-race-arbeloa-pochettino",
+        "rejections": 2,
+        "reason": "The item discusses speculative managerial changes and recycled rumors without any official club confirmation."
       }
     }
   },
