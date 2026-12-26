@@ -15549,46 +15549,74 @@
         "last_reason": "This is an evergreen/historical ranking list and routine feature article, not a current breaking news event."
       },
       "url:https://as.com/futbol/vinicius-esta-en-alerta-por-si-le-llegan-ofertas-en-invierno-f202612-n": {
-        "count": 1,
+        "count": 2,
         "title": "Vinicius está en alerta por si le llegan ofertas en invierno",
         "link": "https://as.com/futbol/vinicius-esta-en-alerta-por-si-le-llegan-ofertas-en-invierno-f202612-n",
-        "last_score": 50,
-        "last_reason": "The report relies on speculative transfer interest and notes that there have been no official contacts."
+        "last_score": 35,
+        "last_reason": "Routine transfer speculation based on unverified media reports and confirmed as unofficial."
       },
       "title:vinicius está en alerta por si le llegan ofertas en invierno": {
-        "count": 1,
+        "count": 2,
         "title": "Vinicius está en alerta por si le llegan ofertas en invierno",
         "link": "https://as.com/futbol/vinicius-esta-en-alerta-por-si-le-llegan-ofertas-en-invierno-f202612-n",
-        "last_score": 50,
-        "last_reason": "The report relies on speculative transfer interest and notes that there have been no official contacts."
+        "last_score": 35,
+        "last_reason": "Routine transfer speculation based on unverified media reports and confirmed as unofficial."
       },
       "url:https://www.footballfancast.com/poch-can-forget-ollie-watkins-by-unleashing-man-utds-next-wayne-rooney": {
-        "count": 1,
+        "count": 2,
         "title": "Pochettino can forget Ollie Watkins by unleashing Man Utd's \"next Rooney\"",
         "link": "https://www.footballfancast.com/poch-can-forget-ollie-watkins-by-unleashing-man-utds-next-wayne-rooney",
-        "last_score": 30,
-        "last_reason": "This is an opinion-based speculation article and generic commentary rather than confirmed news."
+        "last_score": 20,
+        "last_reason": "Generic opinion piece and tactical suggestion without confirmed news or official club action."
       },
       "title:pochettino can forget ollie watkins by unleashing man utds next rooney": {
-        "count": 1,
+        "count": 2,
         "title": "Pochettino can forget Ollie Watkins by unleashing Man Utd's \"next Rooney\"",
         "link": "https://www.footballfancast.com/poch-can-forget-ollie-watkins-by-unleashing-man-utds-next-wayne-rooney",
-        "last_score": 30,
-        "last_reason": "This is an opinion-based speculation article and generic commentary rather than confirmed news."
+        "last_score": 20,
+        "last_reason": "Generic opinion piece and tactical suggestion without confirmed news or official club action."
       },
       "url:https://www.footballfancast.com/arsenal-olise-left-as-a-boy-now-he-is-better-than-vini-jr": {
-        "count": 1,
+        "count": 2,
         "title": "Arsenal let a £190m star leave when he was a boy, now he's better than Vini Jr",
         "link": "https://www.footballfancast.com/arsenal-olise-left-as-a-boy-now-he-is-better-than-vini-jr",
-        "last_score": 33,
-        "last_reason": "This is a subjective opinion piece and historical retrospective with no newsworthy event reported."
+        "last_score": 18,
+        "last_reason": "Retrospective opinion and comparison piece lacking any current news value."
       },
       "title:arsenal let a £190m star leave when he was a boy now hes better than vini jr": {
-        "count": 1,
+        "count": 2,
         "title": "Arsenal let a £190m star leave when he was a boy, now he's better than Vini Jr",
         "link": "https://www.footballfancast.com/arsenal-olise-left-as-a-boy-now-he-is-better-than-vini-jr",
-        "last_score": 33,
-        "last_reason": "This is a subjective opinion piece and historical retrospective with no newsworthy event reported."
+        "last_score": 18,
+        "last_reason": "Retrospective opinion and comparison piece lacking any current news value."
+      },
+      "url:https://www.footballfancast.com/spurs-could-see-big-bid-accepted-to-sign-kroupi-biggest-talent-since-bale": {
+        "count": 1,
+        "title": "Spurs could see £120m bid accepted to sign their biggest talent since Bale",
+        "link": "https://www.footballfancast.com/spurs-could-see-big-bid-accepted-to-sign-kroupi-biggest-talent-since-bale",
+        "last_score": 15,
+        "last_reason": "Speculative transfer article based on hypothetical scenarios rather than concrete negotiations or bids."
+      },
+      "title:spurs could see £120m bid accepted to sign their biggest talent since bale": {
+        "count": 1,
+        "title": "Spurs could see £120m bid accepted to sign their biggest talent since Bale",
+        "link": "https://www.footballfancast.com/spurs-could-see-big-bid-accepted-to-sign-kroupi-biggest-talent-since-bale",
+        "last_score": 15,
+        "last_reason": "Speculative transfer article based on hypothetical scenarios rather than concrete negotiations or bids."
+      },
+      "url:https://www.footballfancast.com/leeds-rodon-elland-road-career-over-because-of-elvedi": {
+        "count": 1,
+        "title": "Because of Elvedi: £10m star now looks finished at Leeds United",
+        "link": "https://www.footballfancast.com/leeds-rodon-elland-road-career-over-because-of-elvedi",
+        "last_score": 15,
+        "last_reason": "Speculative opinion piece regarding a player's future based on team performance rather than official news."
+      },
+      "title:because of elvedi £10m star now looks finished at leeds united": {
+        "count": 1,
+        "title": "Because of Elvedi: £10m star now looks finished at Leeds United",
+        "link": "https://www.footballfancast.com/leeds-rodon-elland-road-career-over-because-of-elvedi",
+        "last_score": 15,
+        "last_reason": "Speculative opinion piece regarding a player's future based on team performance rather than official news."
       }
     },
     "blacklist": {
@@ -26283,6 +26311,42 @@
         "link": "https://www.fourfourtwo.com/competition/ranked-the-best-boxing-day-matches-in-premier-league-history",
         "rejections": 2,
         "reason": "This is an evergreen/historical ranking list and routine feature article, not a current breaking news event."
+      },
+      "url:https://as.com/futbol/vinicius-esta-en-alerta-por-si-le-llegan-ofertas-en-invierno-f202612-n": {
+        "title": "Vinicius está en alerta por si le llegan ofertas en invierno",
+        "link": "https://as.com/futbol/vinicius-esta-en-alerta-por-si-le-llegan-ofertas-en-invierno-f202612-n",
+        "rejections": 2,
+        "reason": "Routine transfer speculation based on unverified media reports and confirmed as unofficial."
+      },
+      "title:vinicius está en alerta por si le llegan ofertas en invierno": {
+        "title": "Vinicius está en alerta por si le llegan ofertas en invierno",
+        "link": "https://as.com/futbol/vinicius-esta-en-alerta-por-si-le-llegan-ofertas-en-invierno-f202612-n",
+        "rejections": 2,
+        "reason": "Routine transfer speculation based on unverified media reports and confirmed as unofficial."
+      },
+      "url:https://www.footballfancast.com/poch-can-forget-ollie-watkins-by-unleashing-man-utds-next-wayne-rooney": {
+        "title": "Pochettino can forget Ollie Watkins by unleashing Man Utd's \"next Rooney\"",
+        "link": "https://www.footballfancast.com/poch-can-forget-ollie-watkins-by-unleashing-man-utds-next-wayne-rooney",
+        "rejections": 2,
+        "reason": "Generic opinion piece and tactical suggestion without confirmed news or official club action."
+      },
+      "title:pochettino can forget ollie watkins by unleashing man utds next rooney": {
+        "title": "Pochettino can forget Ollie Watkins by unleashing Man Utd's \"next Rooney\"",
+        "link": "https://www.footballfancast.com/poch-can-forget-ollie-watkins-by-unleashing-man-utds-next-wayne-rooney",
+        "rejections": 2,
+        "reason": "Generic opinion piece and tactical suggestion without confirmed news or official club action."
+      },
+      "url:https://www.footballfancast.com/arsenal-olise-left-as-a-boy-now-he-is-better-than-vini-jr": {
+        "title": "Arsenal let a £190m star leave when he was a boy, now he's better than Vini Jr",
+        "link": "https://www.footballfancast.com/arsenal-olise-left-as-a-boy-now-he-is-better-than-vini-jr",
+        "rejections": 2,
+        "reason": "Retrospective opinion and comparison piece lacking any current news value."
+      },
+      "title:arsenal let a £190m star leave when he was a boy now hes better than vini jr": {
+        "title": "Arsenal let a £190m star leave when he was a boy, now he's better than Vini Jr",
+        "link": "https://www.footballfancast.com/arsenal-olise-left-as-a-boy-now-he-is-better-than-vini-jr",
+        "rejections": 2,
+        "reason": "Retrospective opinion and comparison piece lacking any current news value."
       }
     }
   },
