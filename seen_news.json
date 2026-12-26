@@ -15948,32 +15948,32 @@
         "last_reason": "Statistical comparison and generic commentary rather than significant club news or match development."
       },
       "url:https://www.caughtoffside.com/2026/12/26/arsenal-decisions-on-max-dowman-marli-salmon-tommy-setford": {
-        "count": 1,
+        "count": 2,
         "title": "One Arsenal star won’t be loaned out but two others could move this January",
         "link": "https://www.caughtoffside.com/2026/12/26/arsenal-decisions-on-max-dowman-marli-salmon-tommy-setford",
-        "last_score": 63,
-        "last_reason": "The story discusses speculative loan decisions and future squad planning for youth players rather than a confirmed transfer or decisive negotiation."
+        "last_score": 53,
+        "last_reason": "The report discusses routine transfer speculation and squad planning for young players rather than a confirmed major transfer or official deal."
       },
       "title:one arsenal star wont be loaned out but two others could move this january": {
-        "count": 1,
+        "count": 2,
         "title": "One Arsenal star won’t be loaned out but two others could move this January",
         "link": "https://www.caughtoffside.com/2026/12/26/arsenal-decisions-on-max-dowman-marli-salmon-tommy-setford",
-        "last_score": 63,
-        "last_reason": "The story discusses speculative loan decisions and future squad planning for youth players rather than a confirmed transfer or decisive negotiation."
+        "last_score": 53,
+        "last_reason": "The report discusses routine transfer speculation and squad planning for young players rather than a confirmed major transfer or official deal."
       },
       "url:https://www.football365.com/news/man-utd-reach-decision-signing-arsenal-striker-target-january-said-yes-joining": {
-        "count": 1,
+        "count": 2,
         "title": "Man Utd reach decision on signing Arsenal striker target in January after he said yes to joining",
         "link": "https://www.football365.com/news/man-utd-reach-decision-signing-arsenal-striker-target-january-said-yes-joining",
-        "last_score": 68,
-        "last_reason": "The report focuses on Manchester United ruling out a potential transfer target, which is speculative transfer news lacking a confirmed agreement or official bid."
+        "last_score": 48,
+        "last_reason": "The summary lacks concrete details about a confirmed transfer and represents speculative reports regarding Manchester United ruling out a move."
       },
       "title:man utd reach decision on signing arsenal striker target in january after he said yes to joining": {
-        "count": 1,
+        "count": 2,
         "title": "Man Utd reach decision on signing Arsenal striker target in January after he said yes to joining",
         "link": "https://www.football365.com/news/man-utd-reach-decision-signing-arsenal-striker-target-january-said-yes-joining",
-        "last_score": 68,
-        "last_reason": "The report focuses on Manchester United ruling out a potential transfer target, which is speculative transfer news lacking a confirmed agreement or official bid."
+        "last_score": 48,
+        "last_reason": "The summary lacks concrete details about a confirmed transfer and represents speculative reports regarding Manchester United ruling out a move."
       }
     },
     "blacklist": {
@@ -27268,6 +27268,30 @@
         "link": "https://frenchfootballweekly.com/2026/12/26/barca-raphinha-has-scored-more-goals-alone-than-manchester-united",
         "rejections": 2,
         "reason": "Statistical comparison and generic commentary rather than significant club news or match development."
+      },
+      "url:https://www.caughtoffside.com/2026/12/26/arsenal-decisions-on-max-dowman-marli-salmon-tommy-setford": {
+        "title": "One Arsenal star won’t be loaned out but two others could move this January",
+        "link": "https://www.caughtoffside.com/2026/12/26/arsenal-decisions-on-max-dowman-marli-salmon-tommy-setford",
+        "rejections": 2,
+        "reason": "The report discusses routine transfer speculation and squad planning for young players rather than a confirmed major transfer or official deal."
+      },
+      "title:one arsenal star wont be loaned out but two others could move this january": {
+        "title": "One Arsenal star won’t be loaned out but two others could move this January",
+        "link": "https://www.caughtoffside.com/2026/12/26/arsenal-decisions-on-max-dowman-marli-salmon-tommy-setford",
+        "rejections": 2,
+        "reason": "The report discusses routine transfer speculation and squad planning for young players rather than a confirmed major transfer or official deal."
+      },
+      "url:https://www.football365.com/news/man-utd-reach-decision-signing-arsenal-striker-target-january-said-yes-joining": {
+        "title": "Man Utd reach decision on signing Arsenal striker target in January after he said yes to joining",
+        "link": "https://www.football365.com/news/man-utd-reach-decision-signing-arsenal-striker-target-january-said-yes-joining",
+        "rejections": 2,
+        "reason": "The summary lacks concrete details about a confirmed transfer and represents speculative reports regarding Manchester United ruling out a move."
+      },
+      "title:man utd reach decision on signing arsenal striker target in january after he said yes to joining": {
+        "title": "Man Utd reach decision on signing Arsenal striker target in January after he said yes to joining",
+        "link": "https://www.football365.com/news/man-utd-reach-decision-signing-arsenal-striker-target-january-said-yes-joining",
+        "rejections": 2,
+        "reason": "The summary lacks concrete details about a confirmed transfer and represents speculative reports regarding Manchester United ruling out a move."
       }
     }
   },
