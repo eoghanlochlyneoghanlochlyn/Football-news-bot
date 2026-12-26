@@ -1,18 +1,4 @@
 {
-  "https://thehardtackle.com/transfer-news/2026/12/19/juventus-prioritising-rayan-ait-nouri-move-talks-held": {
-    "title": "Juventus prioritising Rayan Ait-Nouri move, talks held",
-    "normalized_title": "juventus prioritising rayan ait-nouri move talks held",
-    "source": "The Hard Tackle",
-    "published": "2026-12-19T07:30:50+00:00",
-    "sent_at": "2026-12-19T07:51:06.354007+00:00"
-  },
-  "https://www.bbc.co.uk/sport/football/articles/cmgrevlzevzwo": {
-    "title": "Fernandez v Cherki - Man City's revolving door at number 10",
-    "normalized_title": "fernandez v cherki - man citys revolving door at number 10",
-    "source": "BBC Sport",
-    "published": "2026-12-19T07:39:44+00:00",
-    "sent_at": "2026-12-19T07:55:50.973446+00:00"
-  },
   "https://as.com/futbol/primera/los-espejos-de-endrick-f202612-n": {
     "title": "Los espejos de Endrick",
     "normalized_title": "los espejos de endrick",
@@ -15500,32 +15486,32 @@
         "last_reason": "Routine training video posted on social media by a player, lacking substantive news value."
       },
       "url:https://thehardtackle.com/transfer-news/2026/12/26/real-madrid-eyeing-gregor-kobel-as-thibaut-courtois-successor": {
-        "count": 1,
+        "count": 2,
         "title": "Real Madrid eyeing Gregor Kobel as Thibaut Courtois successor",
         "link": "https://thehardtackle.com/transfer-news/2026/12/26/real-madrid-eyeing-gregor-kobel-as-thibaut-courtois-successor",
-        "last_score": 63,
-        "last_reason": "Routine transfer speculation regarding Real Madrid's long-term interest in a goalkeeper."
+        "last_score": 53,
+        "last_reason": "Routine transfer speculation without an official bid or decisive negotiation."
       },
       "title:real madrid eyeing gregor kobel as thibaut courtois successor": {
-        "count": 1,
+        "count": 2,
         "title": "Real Madrid eyeing Gregor Kobel as Thibaut Courtois successor",
         "link": "https://thehardtackle.com/transfer-news/2026/12/26/real-madrid-eyeing-gregor-kobel-as-thibaut-courtois-successor",
-        "last_score": 63,
-        "last_reason": "Routine transfer speculation regarding Real Madrid's long-term interest in a goalkeeper."
+        "last_score": 53,
+        "last_reason": "Routine transfer speculation without an official bid or decisive negotiation."
       },
       "url:https://www.football365.com/news/man-utd-choose-two-top-priorities-january-romano-reveals-pochettino-starter-released": {
-        "count": 1,
+        "count": 2,
         "title": "Man Utd choose ‘TWO top priorities’ in January as Romano reveals Pochettino starter will be released",
         "link": "https://www.football365.com/news/man-utd-choose-two-top-priorities-january-romano-reveals-pochettino-starter-released",
         "last_score": 48,
-        "last_reason": "Vague transfer speculation about winter priorities without confirmed bids, negotiations, or official club actions."
+        "last_reason": "Vague transfer priority claims and long-term speculation without concrete negotiations or official confirmation."
       },
       "title:man utd choose two top priorities in january as romano reveals pochettino starter will be released": {
-        "count": 1,
+        "count": 2,
         "title": "Man Utd choose ‘TWO top priorities’ in January as Romano reveals Pochettino starter will be released",
         "link": "https://www.football365.com/news/man-utd-choose-two-top-priorities-january-romano-reveals-pochettino-starter-released",
         "last_score": 48,
-        "last_reason": "Vague transfer speculation about winter priorities without confirmed bids, negotiations, or official club actions."
+        "last_reason": "Vague transfer priority claims and long-term speculation without concrete negotiations or official confirmation."
       }
     },
     "blacklist": {
@@ -26304,6 +26290,30 @@
         "link": "https://as.com/futbol/videos/el-video-que-ha-subido-vinicius-en-pleno-dia-de-navidad-es-una-declaracion-de-intenciones-f202612-v",
         "rejections": 2,
         "reason": "Routine training video posted on social media by a player, lacking substantive news value."
+      },
+      "url:https://thehardtackle.com/transfer-news/2026/12/26/real-madrid-eyeing-gregor-kobel-as-thibaut-courtois-successor": {
+        "title": "Real Madrid eyeing Gregor Kobel as Thibaut Courtois successor",
+        "link": "https://thehardtackle.com/transfer-news/2026/12/26/real-madrid-eyeing-gregor-kobel-as-thibaut-courtois-successor",
+        "rejections": 2,
+        "reason": "Routine transfer speculation without an official bid or decisive negotiation."
+      },
+      "title:real madrid eyeing gregor kobel as thibaut courtois successor": {
+        "title": "Real Madrid eyeing Gregor Kobel as Thibaut Courtois successor",
+        "link": "https://thehardtackle.com/transfer-news/2026/12/26/real-madrid-eyeing-gregor-kobel-as-thibaut-courtois-successor",
+        "rejections": 2,
+        "reason": "Routine transfer speculation without an official bid or decisive negotiation."
+      },
+      "url:https://www.football365.com/news/man-utd-choose-two-top-priorities-january-romano-reveals-pochettino-starter-released": {
+        "title": "Man Utd choose ‘TWO top priorities’ in January as Romano reveals Pochettino starter will be released",
+        "link": "https://www.football365.com/news/man-utd-choose-two-top-priorities-january-romano-reveals-pochettino-starter-released",
+        "rejections": 2,
+        "reason": "Vague transfer priority claims and long-term speculation without concrete negotiations or official confirmation."
+      },
+      "title:man utd choose two top priorities in january as romano reveals pochettino starter will be released": {
+        "title": "Man Utd choose ‘TWO top priorities’ in January as Romano reveals Pochettino starter will be released",
+        "link": "https://www.football365.com/news/man-utd-choose-two-top-priorities-january-romano-reveals-pochettino-starter-released",
+        "rejections": 2,
+        "reason": "Vague transfer priority claims and long-term speculation without concrete negotiations or official confirmation."
       }
     }
   },
