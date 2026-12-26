@@ -1,25 +1,4 @@
 {
-  "https://football-italia.net/fenerbahce-inter-for-arsenal-mosquera": {
-    "title": "Fenerbahçe make first move for Arsenal defender on Inter’s Christmas list",
-    "normalized_title": "fenerbahçe make first move for arsenal defender on inters christmas list",
-    "source": "Football Italia",
-    "published": "2026-12-19T18:43:52+00:00",
-    "sent_at": "2026-12-19T18:46:16.725725+00:00"
-  },
-  "https://football-italia.net/serie-a-official-line-ups-roma-vs-juventus-3": {
-    "title": "Serie A official line-ups: Roma vs. Juventus",
-    "normalized_title": "serie a official line-ups roma vs juventus",
-    "source": "Football Italia",
-    "published": "2026-12-19T18:44:10+00:00",
-    "sent_at": "2026-12-19T18:46:31.188299+00:00"
-  },
-  "https://www.101greatgoals.com/football/la-liga/barcelona-v-real-sociedad-confirmed-team-news-line-ups": {
-    "title": "Barcelona v Real Sociedad: Confirmed team news and line-ups as Catalans look to go 11 points clear of Real Madrid",
-    "normalized_title": "barcelona v real sociedad confirmed team news and line-ups as catalans look to go 11 points clear of real madrid",
-    "source": "101 Great Goals",
-    "published": "2026-12-19T18:50:24+00:00",
-    "sent_at": "2026-12-19T18:51:07.510429+00:00"
-  },
   "https://football-italia.net/serie-a-milan-1-1-como-nico-paz-cancel-pulisic": {
     "title": "Serie A | Milan 1-1 Como: Nico Paz cancels out Pulisic after Gila injury scare",
     "normalized_title": "serie a | milan 1-1 como nico paz cancels out pulisic after gila injury scare",
@@ -16275,6 +16254,34 @@
         "link": "https://bulinews.com/manchester-united-rashford-linked-january-switch-bayern",
         "last_score": 53,
         "last_reason": "Routine transfer speculation linking a player to a club without confirmed bids or decisive negotiations."
+      },
+      "url:https://thehardtackle.com/round-up/2026/12/27/crystal-palace-vs-arsenal-preview-prediction-probable-lineups-tactics-team-news-key-stats": {
+        "count": 1,
+        "title": "Crystal Palace vs Arsenal Preview: Prediction, Probable Lineups, Tactics, Team News & Key Stats",
+        "link": "https://thehardtackle.com/round-up/2026/12/27/crystal-palace-vs-arsenal-preview-prediction-probable-lineups-tactics-team-news-key-stats",
+        "last_score": 23,
+        "last_reason": "Routine match preview containing predictions, probable lineups, and tactical analysis which are explicitly excluded from publication."
+      },
+      "title:crystal palace vs arsenal preview prediction probable lineups tactics team news & key stats": {
+        "count": 1,
+        "title": "Crystal Palace vs Arsenal Preview: Prediction, Probable Lineups, Tactics, Team News & Key Stats",
+        "link": "https://thehardtackle.com/round-up/2026/12/27/crystal-palace-vs-arsenal-preview-prediction-probable-lineups-tactics-team-news-key-stats",
+        "last_score": 23,
+        "last_reason": "Routine match preview containing predictions, probable lineups, and tactical analysis which are explicitly excluded from publication."
+      },
+      "url:https://www.101greatgoals.com/football/premier-league/newcastle-vs-man-city-live-team-news-line-ups-where-to-watch-tv-channel-online-stream": {
+        "count": 1,
+        "title": "Newcastle vs Man City live: Confirmed teams and line ups",
+        "link": "https://www.101greatgoals.com/football/premier-league/newcastle-vs-man-city-live-team-news-line-ups-where-to-watch-tv-channel-online-stream",
+        "last_score": 18,
+        "last_reason": "Routine confirmed lineups and live match coverage which are explicitly excluded from publication."
+      },
+      "title:newcastle vs man city live confirmed teams and line ups": {
+        "count": 1,
+        "title": "Newcastle vs Man City live: Confirmed teams and line ups",
+        "link": "https://www.101greatgoals.com/football/premier-league/newcastle-vs-man-city-live-team-news-line-ups-where-to-watch-tv-channel-online-stream",
+        "last_score": 18,
+        "last_reason": "Routine confirmed lineups and live match coverage which are explicitly excluded from publication."
       }
     },
     "blacklist": {
