@@ -16242,32 +16242,32 @@
         "last_reason": "Consists of routine pundit reaction and opinion following a match draw."
       },
       "url:https://www.bbc.co.uk/sport/football/articles/cw8rrj268mdpo": {
-        "count": 1,
+        "count": 2,
         "title": "Rooney says Moyes criticism is unfair, but can he survive latest slump?",
         "link": "https://www.bbc.co.uk/sport/football/articles/cw8rrj268mdpo",
-        "last_score": 45,
-        "last_reason": "Contains generic pundit commentary and opinion on a manager's slump without any official club decision or major news."
+        "last_score": 50,
+        "last_reason": "Generic opinion and commentary on a manager's slump and fan reaction without an official club decision."
       },
       "title:rooney says moyes criticism is unfair but can he survive latest slump": {
-        "count": 1,
+        "count": 2,
         "title": "Rooney says Moyes criticism is unfair, but can he survive latest slump?",
         "link": "https://www.bbc.co.uk/sport/football/articles/cw8rrj268mdpo",
-        "last_score": 45,
-        "last_reason": "Contains generic pundit commentary and opinion on a manager's slump without any official club decision or major news."
+        "last_score": 50,
+        "last_reason": "Generic opinion and commentary on a manager's slump and fan reaction without an official club decision."
       },
       "url:https://www.bbc.co.uk/sport/football/articles/cm7886yxy2qpo": {
-        "count": 1,
+        "count": 2,
         "title": "Ngumoha shines but Isak poor - player ratings for Hull v Liverpool",
         "link": "https://www.bbc.co.uk/sport/football/articles/cm7886yxy2qpo",
-        "last_score": 28,
-        "last_reason": "Player ratings and routine match analysis are explicitly excluded from publication."
+        "last_score": 38,
+        "last_reason": "Player ratings and match analysis are explicitly excluded from publication."
       },
       "title:ngumoha shines but isak poor - player ratings for hull v liverpool": {
-        "count": 1,
+        "count": 2,
         "title": "Ngumoha shines but Isak poor - player ratings for Hull v Liverpool",
         "link": "https://www.bbc.co.uk/sport/football/articles/cm7886yxy2qpo",
-        "last_score": 28,
-        "last_reason": "Player ratings and routine match analysis are explicitly excluded from publication."
+        "last_score": 38,
+        "last_reason": "Player ratings and match analysis are explicitly excluded from publication."
       }
     },
     "blacklist": {
@@ -28714,6 +28714,30 @@
         "link": "https://www.football365.com/news/carragher-blames-liverpool-star-hull-draw-absolute-nonsense",
         "rejections": 2,
         "reason": "Consists of routine pundit reaction and opinion following a match draw."
+      },
+      "url:https://www.bbc.co.uk/sport/football/articles/cw8rrj268mdpo": {
+        "title": "Rooney says Moyes criticism is unfair, but can he survive latest slump?",
+        "link": "https://www.bbc.co.uk/sport/football/articles/cw8rrj268mdpo",
+        "rejections": 2,
+        "reason": "Generic opinion and commentary on a manager's slump and fan reaction without an official club decision."
+      },
+      "title:rooney says moyes criticism is unfair but can he survive latest slump": {
+        "title": "Rooney says Moyes criticism is unfair, but can he survive latest slump?",
+        "link": "https://www.bbc.co.uk/sport/football/articles/cw8rrj268mdpo",
+        "rejections": 2,
+        "reason": "Generic opinion and commentary on a manager's slump and fan reaction without an official club decision."
+      },
+      "url:https://www.bbc.co.uk/sport/football/articles/cm7886yxy2qpo": {
+        "title": "Ngumoha shines but Isak poor - player ratings for Hull v Liverpool",
+        "link": "https://www.bbc.co.uk/sport/football/articles/cm7886yxy2qpo",
+        "rejections": 2,
+        "reason": "Player ratings and match analysis are explicitly excluded from publication."
+      },
+      "title:ngumoha shines but isak poor - player ratings for hull v liverpool": {
+        "title": "Ngumoha shines but Isak poor - player ratings for Hull v Liverpool",
+        "link": "https://www.bbc.co.uk/sport/football/articles/cm7886yxy2qpo",
+        "rejections": 2,
+        "reason": "Player ratings and match analysis are explicitly excluded from publication."
       }
     }
   },
@@ -30445,5 +30469,12 @@
     "source": "Football365",
     "published": "2026-12-26T18:41:31+00:00",
     "sent_at": "2026-12-26T18:46:14.552120+00:00"
+  },
+  "https://bulinews.com/leverkusen-looking-into-finding-suitable-loan-spell-for-ben-seghir": {
+    "title": "Leverkusen \"looking into\" finding suitable loan spell for Eliesse Ben Seghir",
+    "normalized_title": "leverkusen looking into finding suitable loan spell for eliesse ben seghir",
+    "source": "Bulinews",
+    "published": "2026-12-26T19:42:00+00:00",
+    "sent_at": "2026-12-26T19:46:07.523936+00:00"
   }
 }
