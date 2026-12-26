@@ -15507,18 +15507,32 @@
         "last_reason": "Routine transfer speculation regarding vague future interest without a confirmed bid, agreement, or decisive negotiation."
       },
       "url:https://www.football365.com/news/transfer-records-could-be-broken-january": {
-        "count": 1,
+        "count": 2,
         "title": "Arsenal transfer record among five that could be broken in January",
         "link": "https://www.football365.com/news/transfer-records-could-be-broken-january",
-        "last_score": 48,
-        "last_reason": "Generic speculation and opinion piece about potential transfer records rather than a concrete news event."
+        "last_score": 43,
+        "last_reason": "This is a speculative feature article about potential transfer records rather than a confirmed transfer or decisive negotiation."
       },
       "title:arsenal transfer record among five that could be broken in january": {
-        "count": 1,
+        "count": 2,
         "title": "Arsenal transfer record among five that could be broken in January",
         "link": "https://www.football365.com/news/transfer-records-could-be-broken-january",
-        "last_score": 48,
-        "last_reason": "Generic speculation and opinion piece about potential transfer records rather than a concrete news event."
+        "last_score": 43,
+        "last_reason": "This is a speculative feature article about potential transfer records rather than a confirmed transfer or decisive negotiation."
+      },
+      "url:https://www.transfermarkt.co.uk/which-teams-have-the-best-premier-league-boxing-day-records-top-10-ranked/view/news/492329": {
+        "count": 1,
+        "title": "Which teams have the best Premier League boxing day records? Top 10 ranked",
+        "link": "https://www.transfermarkt.co.uk/which-teams-have-the-best-premier-league-boxing-day-records-top-10-ranked/view/news/492329",
+        "last_score": 20,
+        "last_reason": "This is a generic rankings and statistics list without a meaningful or timely news event."
+      },
+      "title:which teams have the best premier league boxing day records top 10 ranked": {
+        "count": 1,
+        "title": "Which teams have the best Premier League boxing day records? Top 10 ranked",
+        "link": "https://www.transfermarkt.co.uk/which-teams-have-the-best-premier-league-boxing-day-records-top-10-ranked/view/news/492329",
+        "last_score": 20,
+        "last_reason": "This is a generic rankings and statistics list without a meaningful or timely news event."
       }
     },
     "blacklist": {
@@ -26177,6 +26191,18 @@
         "link": "https://thehardtackle.com/transfer-news/2026/12/26/cesc-fabregas-pushing-como-to-sign-federico-chiesa-next-year",
         "rejections": 2,
         "reason": "Routine transfer speculation regarding vague future interest without a confirmed bid, agreement, or decisive negotiation."
+      },
+      "url:https://www.football365.com/news/transfer-records-could-be-broken-january": {
+        "title": "Arsenal transfer record among five that could be broken in January",
+        "link": "https://www.football365.com/news/transfer-records-could-be-broken-january",
+        "rejections": 2,
+        "reason": "This is a speculative feature article about potential transfer records rather than a confirmed transfer or decisive negotiation."
+      },
+      "title:arsenal transfer record among five that could be broken in january": {
+        "title": "Arsenal transfer record among five that could be broken in January",
+        "link": "https://www.football365.com/news/transfer-records-could-be-broken-january",
+        "rejections": 2,
+        "reason": "This is a speculative feature article about potential transfer records rather than a confirmed transfer or decisive negotiation."
       }
     }
   },
