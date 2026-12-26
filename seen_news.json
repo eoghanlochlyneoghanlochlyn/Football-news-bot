@@ -1,11 +1,4 @@
 {
-  "https://www.caughtoffside.com/2026/12/19/arsenals-arteta-on-man-united-relegation": {
-    "title": "“In certain moments…” – Arsenal boss Arteta discusses Man United relegation prospects",
-    "normalized_title": "in certain moments… – arsenal boss arteta discusses man united relegation prospects",
-    "source": "CaughtOffside",
-    "published": "2026-12-19T11:29:00+00:00",
-    "sent_at": "2026-12-19T11:31:06.147061+00:00"
-  },
   "https://football-italia.net/video-gattuso-gives-landi-a-playful-slap": {
     "title": "Video: Gattuso gives Landi a playful slap after returning from Italy U17 World Cup glory",
     "normalized_title": "video gattuso gives landi a playful slap after returning from italy u17 world cup glory",
@@ -15794,32 +15787,32 @@
         "last_reason": "Routine player fitness and background update without any major news value or significant club development."
       },
       "url:https://www.football365.com/news/liverpool-stars-contract-talks-hit-deadlock-reds-accept-offer-january-one-condition": {
-        "count": 1,
+        "count": 2,
         "title": "Liverpool star’s contract talks hit deadlock as Reds decide to accept offer in January on one condition",
         "link": "https://www.football365.com/news/liverpool-stars-contract-talks-hit-deadlock-reds-accept-offer-january-one-condition",
         "last_score": 63,
-        "last_reason": "Routine contract talks stalling and potential January exit speculation lacking official confirmation."
+        "last_reason": "Routine contract talks stalling and speculative January exit talk without a confirmed bid or agreement."
       },
       "title:liverpool stars contract talks hit deadlock as reds decide to accept offer in january on one condition": {
-        "count": 1,
+        "count": 2,
         "title": "Liverpool star’s contract talks hit deadlock as Reds decide to accept offer in January on one condition",
         "link": "https://www.football365.com/news/liverpool-stars-contract-talks-hit-deadlock-reds-accept-offer-january-one-condition",
         "last_score": 63,
-        "last_reason": "Routine contract talks stalling and potential January exit speculation lacking official confirmation."
+        "last_reason": "Routine contract talks stalling and speculative January exit talk without a confirmed bid or agreement."
       },
       "url:https://www.caughtoffside.com/2026/12/26/chelsea-not-rivalling-arsenal-for-antonio-nusa-transfer": {
-        "count": 1,
+        "count": 2,
         "title": "New Chelsea update hands potentially huge transfer boost to Arsenal",
         "link": "https://www.caughtoffside.com/2026/12/26/chelsea-not-rivalling-arsenal-for-antonio-nusa-transfer",
         "last_score": 48,
-        "last_reason": "Speculative transfer report about a club not pursuing a player, based on rumours and opinion."
+        "last_reason": "Speculative report about a club not pursuing a player, offering no concrete transfer developments, bids, or agreements."
       },
       "title:new chelsea update hands potentially huge transfer boost to arsenal": {
-        "count": 1,
+        "count": 2,
         "title": "New Chelsea update hands potentially huge transfer boost to Arsenal",
         "link": "https://www.caughtoffside.com/2026/12/26/chelsea-not-rivalling-arsenal-for-antonio-nusa-transfer",
         "last_score": 48,
-        "last_reason": "Speculative transfer report about a club not pursuing a player, based on rumours and opinion."
+        "last_reason": "Speculative report about a club not pursuing a player, offering no concrete transfer developments, bids, or agreements."
       }
     },
     "blacklist": {
@@ -27222,6 +27215,30 @@
         "link": "https://frenchfootballweekly.com/2026/12/26/axel-disasi-getting-back-into-shape-at-crystal-palace",
         "rejections": 2,
         "reason": "Routine player fitness and background update without any major news value or significant club development."
+      },
+      "url:https://www.football365.com/news/liverpool-stars-contract-talks-hit-deadlock-reds-accept-offer-january-one-condition": {
+        "title": "Liverpool star’s contract talks hit deadlock as Reds decide to accept offer in January on one condition",
+        "link": "https://www.football365.com/news/liverpool-stars-contract-talks-hit-deadlock-reds-accept-offer-january-one-condition",
+        "rejections": 2,
+        "reason": "Routine contract talks stalling and speculative January exit talk without a confirmed bid or agreement."
+      },
+      "title:liverpool stars contract talks hit deadlock as reds decide to accept offer in january on one condition": {
+        "title": "Liverpool star’s contract talks hit deadlock as Reds decide to accept offer in January on one condition",
+        "link": "https://www.football365.com/news/liverpool-stars-contract-talks-hit-deadlock-reds-accept-offer-january-one-condition",
+        "rejections": 2,
+        "reason": "Routine contract talks stalling and speculative January exit talk without a confirmed bid or agreement."
+      },
+      "url:https://www.caughtoffside.com/2026/12/26/chelsea-not-rivalling-arsenal-for-antonio-nusa-transfer": {
+        "title": "New Chelsea update hands potentially huge transfer boost to Arsenal",
+        "link": "https://www.caughtoffside.com/2026/12/26/chelsea-not-rivalling-arsenal-for-antonio-nusa-transfer",
+        "rejections": 2,
+        "reason": "Speculative report about a club not pursuing a player, offering no concrete transfer developments, bids, or agreements."
+      },
+      "title:new chelsea update hands potentially huge transfer boost to arsenal": {
+        "title": "New Chelsea update hands potentially huge transfer boost to Arsenal",
+        "link": "https://www.caughtoffside.com/2026/12/26/chelsea-not-rivalling-arsenal-for-antonio-nusa-transfer",
+        "rejections": 2,
+        "reason": "Speculative report about a club not pursuing a player, offering no concrete transfer developments, bids, or agreements."
       }
     }
   },
