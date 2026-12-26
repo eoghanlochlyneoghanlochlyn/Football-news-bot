@@ -15878,18 +15878,74 @@
         "last_reason": "Unsubstantiated and highly speculative transfer rumor linking Vinicius Junior to Arsenal."
       },
       "url:https://www.caughtoffside.com/2026/12/26/arsenal-and-man-united-eye-roberto-fernandez-transfer": {
-        "count": 1,
+        "count": 2,
         "title": "Arsenal monitoring star with €35m release clause, Man United may have left the race",
         "link": "https://www.caughtoffside.com/2026/12/26/arsenal-and-man-united-eye-roberto-fernandez-transfer",
-        "last_score": 63,
-        "last_reason": "Routine transfer speculation about monitoring a player without any confirmed bids, advanced negotiations, or completed deals."
+        "last_score": 58,
+        "last_reason": "Routine monitoring and speculative transfer interest without concrete bids or advanced negotiations."
       },
       "title:arsenal monitoring star with €35m release clause man united may have left the race": {
-        "count": 1,
+        "count": 2,
         "title": "Arsenal monitoring star with €35m release clause, Man United may have left the race",
         "link": "https://www.caughtoffside.com/2026/12/26/arsenal-and-man-united-eye-roberto-fernandez-transfer",
-        "last_score": 63,
-        "last_reason": "Routine transfer speculation about monitoring a player without any confirmed bids, advanced negotiations, or completed deals."
+        "last_score": 58,
+        "last_reason": "Routine monitoring and speculative transfer interest without concrete bids or advanced negotiations."
+      },
+      "url:https://thehardtackle.com/transfer-news/2026/12/26/mauricio-pochettino-ready-to-sanction-marcus-rashford-sale": {
+        "count": 1,
+        "title": "Mauricio Pochettino ready to sanction Marcus Rashford sale",
+        "link": "https://thehardtackle.com/transfer-news/2026/12/26/mauricio-pochettino-ready-to-sanction-marcus-rashford-sale",
+        "last_score": 45,
+        "last_reason": "Speculative long-term transfer claim lacking official confirmation or advanced negotiations."
+      },
+      "title:mauricio pochettino ready to sanction marcus rashford sale": {
+        "count": 1,
+        "title": "Mauricio Pochettino ready to sanction Marcus Rashford sale",
+        "link": "https://thehardtackle.com/transfer-news/2026/12/26/mauricio-pochettino-ready-to-sanction-marcus-rashford-sale",
+        "last_score": 45,
+        "last_reason": "Speculative long-term transfer claim lacking official confirmation or advanced negotiations."
+      },
+      "url:https://thehardtackle.com/transfer-news/2026/12/26/real-madrid-competing-with-arsenal-liverpool-in-bart-verbruggen-race": {
+        "count": 1,
+        "title": "Real Madrid competing with Arsenal, Liverpool in Bart Verbruggen race",
+        "link": "https://thehardtackle.com/transfer-news/2026/12/26/real-madrid-competing-with-arsenal-liverpool-in-bart-verbruggen-race",
+        "last_score": 53,
+        "last_reason": "Distant long-term speculation regarding future replacement plans without concrete bids or negotiations."
+      },
+      "title:real madrid competing with arsenal liverpool in bart verbruggen race": {
+        "count": 1,
+        "title": "Real Madrid competing with Arsenal, Liverpool in Bart Verbruggen race",
+        "link": "https://thehardtackle.com/transfer-news/2026/12/26/real-madrid-competing-with-arsenal-liverpool-in-bart-verbruggen-race",
+        "last_score": 53,
+        "last_reason": "Distant long-term speculation regarding future replacement plans without concrete bids or negotiations."
+      },
+      "url:https://thehardtackle.com/transfer-news/2026/12/26/newcastle-united-in-transfer-tussle-to-sign-julian-hall": {
+        "count": 1,
+        "title": "Newcastle United in transfer tussle to sign Julian Hall",
+        "link": "https://thehardtackle.com/transfer-news/2026/12/26/newcastle-united-in-transfer-tussle-to-sign-julian-hall",
+        "last_score": 45,
+        "last_reason": "Vague transfer interest and routine speculation without formal bids or official agreement."
+      },
+      "title:newcastle united in transfer tussle to sign julian hall": {
+        "count": 1,
+        "title": "Newcastle United in transfer tussle to sign Julian Hall",
+        "link": "https://thehardtackle.com/transfer-news/2026/12/26/newcastle-united-in-transfer-tussle-to-sign-julian-hall",
+        "last_score": 45,
+        "last_reason": "Vague transfer interest and routine speculation without formal bids or official agreement."
+      },
+      "url:https://frenchfootballweekly.com/2026/12/26/barca-raphinha-has-scored-more-goals-alone-than-manchester-united": {
+        "count": 1,
+        "title": "Barça: Raphinha has scored more goals alone than… Manchester United",
+        "link": "https://frenchfootballweekly.com/2026/12/26/barca-raphinha-has-scored-more-goals-alone-than-manchester-united",
+        "last_score": 38,
+        "last_reason": "Statistical comparison and opinion piece without significant news value."
+      },
+      "title:barça raphinha has scored more goals alone than… manchester united": {
+        "count": 1,
+        "title": "Barça: Raphinha has scored more goals alone than… Manchester United",
+        "link": "https://frenchfootballweekly.com/2026/12/26/barca-raphinha-has-scored-more-goals-alone-than-manchester-united",
+        "last_score": 38,
+        "last_reason": "Statistical comparison and opinion piece without significant news value."
       }
     },
     "blacklist": {
@@ -27124,6 +27180,18 @@
         "link": "https://www.football365.com/news/vinicius-junior-arsenal-back-on-real-madrid-set-terms-for-gunners-seal-january-transfer",
         "rejections": 2,
         "reason": "Unsubstantiated and highly speculative transfer rumor linking Vinicius Junior to Arsenal."
+      },
+      "url:https://www.caughtoffside.com/2026/12/26/arsenal-and-man-united-eye-roberto-fernandez-transfer": {
+        "title": "Arsenal monitoring star with €35m release clause, Man United may have left the race",
+        "link": "https://www.caughtoffside.com/2026/12/26/arsenal-and-man-united-eye-roberto-fernandez-transfer",
+        "rejections": 2,
+        "reason": "Routine monitoring and speculative transfer interest without concrete bids or advanced negotiations."
+      },
+      "title:arsenal monitoring star with €35m release clause man united may have left the race": {
+        "title": "Arsenal monitoring star with €35m release clause, Man United may have left the race",
+        "link": "https://www.caughtoffside.com/2026/12/26/arsenal-and-man-united-eye-roberto-fernandez-transfer",
+        "rejections": 2,
+        "reason": "Routine monitoring and speculative transfer interest without concrete bids or advanced negotiations."
       }
     }
   },
