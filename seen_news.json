@@ -16256,32 +16256,46 @@
         "last_reason": "Manager post-match complaints about a refereeing decision are routine reactions and do not meet the major news threshold."
       },
       "url:https://www.footballfancast.com/better-than-maddison-spurs-fernandes-undroppable-after-bournemouth": {
-        "count": 1,
+        "count": 2,
         "title": "Better than Maddison: Spurs star is officially undroppable after Bournemouth",
         "link": "https://www.footballfancast.com/better-than-maddison-spurs-fernandes-undroppable-after-bournemouth",
-        "last_score": 35,
-        "last_reason": "Generic opinion piece and player performance commentary, which is excluded by editorial rules."
+        "last_score": 45,
+        "last_reason": "This is a generic opinion piece and player performance analysis rather than hard news."
       },
       "title:better than maddison spurs star is officially undroppable after bournemouth": {
-        "count": 1,
+        "count": 2,
         "title": "Better than Maddison: Spurs star is officially undroppable after Bournemouth",
         "link": "https://www.footballfancast.com/better-than-maddison-spurs-fernandes-undroppable-after-bournemouth",
-        "last_score": 35,
-        "last_reason": "Generic opinion piece and player performance commentary, which is excluded by editorial rules."
+        "last_score": 45,
+        "last_reason": "This is a generic opinion piece and player performance analysis rather than hard news."
       },
       "url:https://www.footballfancast.com/arsenal-can-agree-terms-with-nusa-explode-with-odegaard": {
-        "count": 1,
+        "count": 2,
         "title": "Arsenal can easily agree terms with £109m star who'd explode with Odegaard",
         "link": "https://www.footballfancast.com/arsenal-can-agree-terms-with-nusa-explode-with-odegaard",
         "last_score": 48,
-        "last_reason": "Routine transfer speculation and opinion about potential moves without confirmed negotiations or bids."
+        "last_reason": "This is routine transfer speculation about pursuing a player with no confirmed bid, agreement, or decisive negotiation."
       },
       "title:arsenal can easily agree terms with £109m star whod explode with odegaard": {
-        "count": 1,
+        "count": 2,
         "title": "Arsenal can easily agree terms with £109m star who'd explode with Odegaard",
         "link": "https://www.footballfancast.com/arsenal-can-agree-terms-with-nusa-explode-with-odegaard",
         "last_score": 48,
-        "last_reason": "Routine transfer speculation and opinion about potential moves without confirmed negotiations or bids."
+        "last_reason": "This is routine transfer speculation about pursuing a player with no confirmed bid, agreement, or decisive negotiation."
+      },
+      "url:https://www.footballfancast.com/zirkzee-upgrade-premier-league-mateta-explore-move-to-man-utd": {
+        "count": 1,
+        "title": "Zirkzee upgrade: £30m Premier League star wants to explore a move to Man Utd",
+        "link": "https://www.footballfancast.com/zirkzee-upgrade-premier-league-mateta-explore-move-to-man-utd",
+        "last_score": 48,
+        "last_reason": "This is speculative transfer reporting regarding a player wanting to explore a move, lacking official confirmation or a concrete deal."
+      },
+      "title:zirkzee upgrade £30m premier league star wants to explore a move to man utd": {
+        "count": 1,
+        "title": "Zirkzee upgrade: £30m Premier League star wants to explore a move to Man Utd",
+        "link": "https://www.footballfancast.com/zirkzee-upgrade-premier-league-mateta-explore-move-to-man-utd",
+        "last_score": 48,
+        "last_reason": "This is speculative transfer reporting regarding a player wanting to explore a move, lacking official confirmation or a concrete deal."
       }
     },
     "blacklist": {
@@ -28848,6 +28862,30 @@
         "link": "https://www.bbc.co.uk/sport/football/videos/c3ewwx9d49nlo",
         "rejections": 2,
         "reason": "Manager post-match complaints about a refereeing decision are routine reactions and do not meet the major news threshold."
+      },
+      "url:https://www.footballfancast.com/better-than-maddison-spurs-fernandes-undroppable-after-bournemouth": {
+        "title": "Better than Maddison: Spurs star is officially undroppable after Bournemouth",
+        "link": "https://www.footballfancast.com/better-than-maddison-spurs-fernandes-undroppable-after-bournemouth",
+        "rejections": 2,
+        "reason": "This is a generic opinion piece and player performance analysis rather than hard news."
+      },
+      "title:better than maddison spurs star is officially undroppable after bournemouth": {
+        "title": "Better than Maddison: Spurs star is officially undroppable after Bournemouth",
+        "link": "https://www.footballfancast.com/better-than-maddison-spurs-fernandes-undroppable-after-bournemouth",
+        "rejections": 2,
+        "reason": "This is a generic opinion piece and player performance analysis rather than hard news."
+      },
+      "url:https://www.footballfancast.com/arsenal-can-agree-terms-with-nusa-explode-with-odegaard": {
+        "title": "Arsenal can easily agree terms with £109m star who'd explode with Odegaard",
+        "link": "https://www.footballfancast.com/arsenal-can-agree-terms-with-nusa-explode-with-odegaard",
+        "rejections": 2,
+        "reason": "This is routine transfer speculation about pursuing a player with no confirmed bid, agreement, or decisive negotiation."
+      },
+      "title:arsenal can easily agree terms with £109m star whod explode with odegaard": {
+        "title": "Arsenal can easily agree terms with £109m star who'd explode with Odegaard",
+        "link": "https://www.footballfancast.com/arsenal-can-agree-terms-with-nusa-explode-with-odegaard",
+        "rejections": 2,
+        "reason": "This is routine transfer speculation about pursuing a player with no confirmed bid, agreement, or decisive negotiation."
       }
     }
   },
