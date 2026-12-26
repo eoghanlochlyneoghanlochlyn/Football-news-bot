@@ -16326,32 +16326,32 @@
         "last_reason": "This is post-match reaction and referee discussion, lacking major disciplinary or governance news value."
       },
       "url:https://www.bbc.co.uk/sport/football/articles/cxj00r620qvjo": {
-        "count": 1,
+        "count": 2,
         "title": "Referee made 'lot of mistakes in a row' - Liverpool angry at Hull goal",
         "link": "https://www.bbc.co.uk/sport/football/articles/cxj00r620qvjo",
-        "last_score": 53,
-        "last_reason": "Routine post-match complaints about refereeing decisions do not meet the major news threshold."
+        "last_score": 43,
+        "last_reason": "Post-match complaints about refereeing mistakes are routine opinions and do not represent a major disciplinary or governance development."
       },
       "title:referee made lot of mistakes in a row - liverpool angry at hull goal": {
-        "count": 1,
+        "count": 2,
         "title": "Referee made 'lot of mistakes in a row' - Liverpool angry at Hull goal",
         "link": "https://www.bbc.co.uk/sport/football/articles/cxj00r620qvjo",
-        "last_score": 53,
-        "last_reason": "Routine post-match complaints about refereeing decisions do not meet the major news threshold."
+        "last_score": 43,
+        "last_reason": "Post-match complaints about refereeing mistakes are routine opinions and do not represent a major disciplinary or governance development."
       },
       "url:https://frenchfootballweekly.com/2026/12/26/vinicius-imminent-departure": {
-        "count": 1,
+        "count": 2,
         "title": "Vinicius, imminent departure?",
         "link": "https://frenchfootballweekly.com/2026/12/26/vinicius-imminent-departure",
         "last_score": 40,
-        "last_reason": "Vague speculation about a potential departure without confirmed bids, negotiations, or official statements."
+        "last_reason": "Vague speculation regarding a potential departure without concrete bids, negotiations, or official confirmation."
       },
       "title:vinicius imminent departure": {
-        "count": 1,
+        "count": 2,
         "title": "Vinicius, imminent departure?",
         "link": "https://frenchfootballweekly.com/2026/12/26/vinicius-imminent-departure",
         "last_score": 40,
-        "last_reason": "Vague speculation about a potential departure without confirmed bids, negotiations, or official statements."
+        "last_reason": "Vague speculation regarding a potential departure without concrete bids, negotiations, or official confirmation."
       }
     },
     "blacklist": {
@@ -28978,6 +28978,30 @@
         "link": "https://www.bbc.co.uk/sport/football/videos/c6lyygm9drw9o",
         "rejections": 2,
         "reason": "This is post-match reaction and referee discussion, lacking major disciplinary or governance news value."
+      },
+      "url:https://www.bbc.co.uk/sport/football/articles/cxj00r620qvjo": {
+        "title": "Referee made 'lot of mistakes in a row' - Liverpool angry at Hull goal",
+        "link": "https://www.bbc.co.uk/sport/football/articles/cxj00r620qvjo",
+        "rejections": 2,
+        "reason": "Post-match complaints about refereeing mistakes are routine opinions and do not represent a major disciplinary or governance development."
+      },
+      "title:referee made lot of mistakes in a row - liverpool angry at hull goal": {
+        "title": "Referee made 'lot of mistakes in a row' - Liverpool angry at Hull goal",
+        "link": "https://www.bbc.co.uk/sport/football/articles/cxj00r620qvjo",
+        "rejections": 2,
+        "reason": "Post-match complaints about refereeing mistakes are routine opinions and do not represent a major disciplinary or governance development."
+      },
+      "url:https://frenchfootballweekly.com/2026/12/26/vinicius-imminent-departure": {
+        "title": "Vinicius, imminent departure?",
+        "link": "https://frenchfootballweekly.com/2026/12/26/vinicius-imminent-departure",
+        "rejections": 2,
+        "reason": "Vague speculation regarding a potential departure without concrete bids, negotiations, or official confirmation."
+      },
+      "title:vinicius imminent departure": {
+        "title": "Vinicius, imminent departure?",
+        "link": "https://frenchfootballweekly.com/2026/12/26/vinicius-imminent-departure",
+        "rejections": 2,
+        "reason": "Vague speculation regarding a potential departure without concrete bids, negotiations, or official confirmation."
       }
     }
   },
