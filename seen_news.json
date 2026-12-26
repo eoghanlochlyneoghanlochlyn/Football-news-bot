@@ -16053,32 +16053,46 @@
         "last_reason": "Routine speculative claim about a potential future departure in 2027 without a confirmed event or decisive negotiation."
       },
       "url:https://bulinews.com/lukaku-linked-bundesliga-switch": {
-        "count": 1,
+        "count": 2,
         "title": "Lukaku linked with Bundesliga switch",
         "link": "https://bulinews.com/lukaku-linked-bundesliga-switch",
-        "last_score": 35,
-        "last_reason": "Routine transfer speculation involving vague enquiries without concrete bids or official negotiations."
+        "last_score": 40,
+        "last_reason": "Routine transfer speculation based on vague enquiries without official bids or confirmed negotiations."
       },
       "title:lukaku linked with bundesliga switch": {
-        "count": 1,
+        "count": 2,
         "title": "Lukaku linked with Bundesliga switch",
         "link": "https://bulinews.com/lukaku-linked-bundesliga-switch",
-        "last_score": 35,
-        "last_reason": "Routine transfer speculation involving vague enquiries without concrete bids or official negotiations."
+        "last_score": 40,
+        "last_reason": "Routine transfer speculation based on vague enquiries without official bids or confirmed negotiations."
       },
       "url:https://football-italia.net/6-of-the-best-my-favourite-players-of-2026": {
-        "count": 1,
+        "count": 2,
         "title": "Six of the best: My favourite Serie A players of 2026",
         "link": "https://football-italia.net/6-of-the-best-my-favourite-players-of-2026",
-        "last_score": 20,
-        "last_reason": "Generic opinion piece and personal player ranking list for the calendar year."
+        "last_score": 15,
+        "last_reason": "Personal opinion list and player retrospective, containing no significant or breaking news."
       },
       "title:six of the best my favourite serie a players of 2026": {
-        "count": 1,
+        "count": 2,
         "title": "Six of the best: My favourite Serie A players of 2026",
         "link": "https://football-italia.net/6-of-the-best-my-favourite-players-of-2026",
+        "last_score": 15,
+        "last_reason": "Personal opinion list and player retrospective, containing no significant or breaking news."
+      },
+      "url:https://www.fourfourtwo.com/person/player/in-the-summer-i-could-have-moved-to-crystal-palace-they-offered-around-eur15-million-but-the-president-said-it-wasnt-enough-for-a-player-of-my-quality-cenk-tosun-on-nearly-joining-the-eagles-sooner": {
+        "count": 1,
+        "title": "Cenk Tosun on how he almost made his Crystal Palace move sooner",
+        "link": "https://www.fourfourtwo.com/person/player/in-the-summer-i-could-have-moved-to-crystal-palace-they-offered-around-eur15-million-but-the-president-said-it-wasnt-enough-for-a-player-of-my-quality-cenk-tosun-on-nearly-joining-the-eagles-sooner",
         "last_score": 20,
-        "last_reason": "Generic opinion piece and personal player ranking list for the calendar year."
+        "last_reason": "Retrospective interview and career reflection piece, lacking current news value."
+      },
+      "title:cenk tosun on how he almost made his crystal palace move sooner": {
+        "count": 1,
+        "title": "Cenk Tosun on how he almost made his Crystal Palace move sooner",
+        "link": "https://www.fourfourtwo.com/person/player/in-the-summer-i-could-have-moved-to-crystal-palace-they-offered-around-eur15-million-but-the-president-said-it-wasnt-enough-for-a-player-of-my-quality-cenk-tosun-on-nearly-joining-the-eagles-sooner",
+        "last_score": 20,
+        "last_reason": "Retrospective interview and career reflection piece, lacking current news value."
       }
     },
     "blacklist": {
@@ -27709,6 +27723,30 @@
         "link": "https://www.football365.com/news/arsenal-leading-star-tipped-leave-2027-one-condition-real-madrid-claim-perfect-time",
         "rejections": 2,
         "reason": "Routine speculative claim about a potential future departure in 2027 without a confirmed event or decisive negotiation."
+      },
+      "url:https://bulinews.com/lukaku-linked-bundesliga-switch": {
+        "title": "Lukaku linked with Bundesliga switch",
+        "link": "https://bulinews.com/lukaku-linked-bundesliga-switch",
+        "rejections": 2,
+        "reason": "Routine transfer speculation based on vague enquiries without official bids or confirmed negotiations."
+      },
+      "title:lukaku linked with bundesliga switch": {
+        "title": "Lukaku linked with Bundesliga switch",
+        "link": "https://bulinews.com/lukaku-linked-bundesliga-switch",
+        "rejections": 2,
+        "reason": "Routine transfer speculation based on vague enquiries without official bids or confirmed negotiations."
+      },
+      "url:https://football-italia.net/6-of-the-best-my-favourite-players-of-2026": {
+        "title": "Six of the best: My favourite Serie A players of 2026",
+        "link": "https://football-italia.net/6-of-the-best-my-favourite-players-of-2026",
+        "rejections": 2,
+        "reason": "Personal opinion list and player retrospective, containing no significant or breaking news."
+      },
+      "title:six of the best my favourite serie a players of 2026": {
+        "title": "Six of the best: My favourite Serie A players of 2026",
+        "link": "https://football-italia.net/6-of-the-best-my-favourite-players-of-2026",
+        "rejections": 2,
+        "reason": "Personal opinion list and player retrospective, containing no significant or breaking news."
       }
     }
   },
