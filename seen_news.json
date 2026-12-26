@@ -1,11 +1,4 @@
 {
-  "https://bulinews.com/koln-come-behind-secure-draw-mainz": {
-    "title": "Köln come from behind to secure a draw in Mainz",
-    "normalized_title": "köln come from behind to secure a draw in mainz",
-    "source": "Bulinews",
-    "published": "2026-12-19T16:27:00+00:00",
-    "sent_at": "2026-12-19T16:31:07.987742+00:00"
-  },
   "https://bulinews.com/elversberg-dominate-but-hsv-earn-hard-fought-stalemate-the-saarland": {
     "title": "Elversberg dominate but HSV earn hard-fought stalemate in the Saarland",
     "normalized_title": "elversberg dominate but hsv earn hard-fought stalemate in the saarland",
@@ -16093,6 +16086,34 @@
         "link": "https://frenchfootballweekly.com/2026/12/26/serie-a-club-ready-to-make-samuel-umtiti-their-new-coach",
         "last_score": 55,
         "last_reason": "Vague speculative report about a club considering a former player as a new coach without official confirmation."
+      },
+      "url:https://www.bbc.co.uk/sport/football/articles/cmvggpk43q1vo": {
+        "count": 1,
+        "title": "'Absolute calamity' - where does Gruev rank in list of shocking own goals?",
+        "link": "https://www.bbc.co.uk/sport/football/articles/cmvggpk43q1vo",
+        "last_score": 30,
+        "last_reason": "Routine match report and discussion of an own goal without major overarching news value."
+      },
+      "title:absolute calamity - where does gruev rank in list of shocking own goals": {
+        "count": 1,
+        "title": "'Absolute calamity' - where does Gruev rank in list of shocking own goals?",
+        "link": "https://www.bbc.co.uk/sport/football/articles/cmvggpk43q1vo",
+        "last_score": 30,
+        "last_reason": "Routine match report and discussion of an own goal without major overarching news value."
+      },
+      "url:https://www.caughtoffside.com/2026/12/26/trent-alexander-arnold-transfer-update-from-fabrizio-romano": {
+        "count": 1,
+        "title": "Fabrizio Romano issues “confident” update on rumoured Chelsea transfer target’s January situation",
+        "link": "https://www.caughtoffside.com/2026/12/26/trent-alexander-arnold-transfer-update-from-fabrizio-romano",
+        "last_score": 53,
+        "last_reason": "Recycled transfer speculation and player commitment update regarding a rumored January move."
+      },
+      "title:fabrizio romano issues confident update on rumoured chelsea transfer targets january situation": {
+        "count": 1,
+        "title": "Fabrizio Romano issues “confident” update on rumoured Chelsea transfer target’s January situation",
+        "link": "https://www.caughtoffside.com/2026/12/26/trent-alexander-arnold-transfer-update-from-fabrizio-romano",
+        "last_score": 53,
+        "last_reason": "Recycled transfer speculation and player commitment update regarding a rumored January move."
       }
     },
     "blacklist": {
