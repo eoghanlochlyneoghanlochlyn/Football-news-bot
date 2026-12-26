@@ -15563,18 +15563,18 @@
         "last_reason": "Lifestyle or off-pitch gossip with no direct relevance to football competition news or official club business."
       },
       "url:https://www.football365.com/news/liverpool-receive-immediate-response-signing-man-utd-target-barcelona-double-deal": {
-        "count": 1,
+        "count": 2,
         "title": "Liverpool receive immediate response on signing Man Utd target in Barcelona double deal",
         "link": "https://www.football365.com/news/liverpool-receive-immediate-response-signing-man-utd-target-barcelona-double-deal",
-        "last_score": 53,
-        "last_reason": "Vague transfer speculation regarding a reported offer for Barcelona players without official confirmation."
+        "last_score": 58,
+        "last_reason": "Vague transfer speculation about an alleged offer without concrete details or confirmed developments."
       },
       "title:liverpool receive immediate response on signing man utd target in barcelona double deal": {
-        "count": 1,
+        "count": 2,
         "title": "Liverpool receive immediate response on signing Man Utd target in Barcelona double deal",
         "link": "https://www.football365.com/news/liverpool-receive-immediate-response-signing-man-utd-target-barcelona-double-deal",
-        "last_score": 53,
-        "last_reason": "Vague transfer speculation regarding a reported offer for Barcelona players without official confirmation."
+        "last_score": 58,
+        "last_reason": "Vague transfer speculation about an alleged offer without concrete details or confirmed developments."
       },
       "url:https://www.footballfancast.com/thierno-barry-upgrade-whos-world-class-could-sign-for-everton": {
         "count": 2,
@@ -15589,6 +15589,20 @@
         "link": "https://www.footballfancast.com/thierno-barry-upgrade-whos-world-class-could-sign-for-everton",
         "last_score": 40,
         "last_reason": "Generic opinion and speculation regarding potential transfer needs without any concrete news of a signed player or official bid."
+      },
+      "url:https://as.com/futbol/huntelaar-empieza-a-salir-del-pozo-f202612-n": {
+        "count": 1,
+        "title": "Huntelaar empieza a salir del pozo",
+        "link": "https://as.com/futbol/huntelaar-empieza-a-salir-del-pozo-f202612-n",
+        "last_score": 45,
+        "last_reason": "Personal health update of a former player not actively involved in current top-tier professional football competitions."
+      },
+      "title:huntelaar empieza a salir del pozo": {
+        "count": 1,
+        "title": "Huntelaar empieza a salir del pozo",
+        "link": "https://as.com/futbol/huntelaar-empieza-a-salir-del-pozo-f202612-n",
+        "last_score": 45,
+        "last_reason": "Personal health update of a former player not actively involved in current top-tier professional football competitions."
       }
     },
     "blacklist": {
@@ -26523,6 +26537,18 @@
         "link": "https://www.footballfancast.com/thierno-barry-upgrade-whos-world-class-could-sign-for-everton",
         "rejections": 2,
         "reason": "Generic opinion and speculation regarding potential transfer needs without any concrete news of a signed player or official bid."
+      },
+      "url:https://www.football365.com/news/liverpool-receive-immediate-response-signing-man-utd-target-barcelona-double-deal": {
+        "title": "Liverpool receive immediate response on signing Man Utd target in Barcelona double deal",
+        "link": "https://www.football365.com/news/liverpool-receive-immediate-response-signing-man-utd-target-barcelona-double-deal",
+        "rejections": 2,
+        "reason": "Vague transfer speculation about an alleged offer without concrete details or confirmed developments."
+      },
+      "title:liverpool receive immediate response on signing man utd target in barcelona double deal": {
+        "title": "Liverpool receive immediate response on signing Man Utd target in Barcelona double deal",
+        "link": "https://www.football365.com/news/liverpool-receive-immediate-response-signing-man-utd-target-barcelona-double-deal",
+        "rejections": 2,
+        "reason": "Vague transfer speculation about an alleged offer without concrete details or confirmed developments."
       }
     }
   },
