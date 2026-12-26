@@ -16123,18 +16123,46 @@
         "last_reason": "Routine post-match manager interview and reactions, which are excluded from publication."
       },
       "url:https://www.football365.com/news/alejandro-garnacho-emery-confirms-clear-stance-on-january-exit-after-aston-villa-beat-leeds": {
-        "count": 1,
+        "count": 2,
         "title": "Alejandro Garnacho: Emery confirms ‘clear’ stance on January exit after Aston Villa beat Leeds",
         "link": "https://www.football365.com/news/alejandro-garnacho-emery-confirms-clear-stance-on-january-exit-after-aston-villa-beat-leeds",
-        "last_score": 40,
-        "last_reason": "The summary is too vague and lacks concrete details regarding a January exit or transfer agreement."
+        "last_score": 50,
+        "last_reason": "Vague transfer statement without concrete agreement or decisive negotiation details."
       },
       "title:alejandro garnacho emery confirms clear stance on january exit after aston villa beat leeds": {
-        "count": 1,
+        "count": 2,
         "title": "Alejandro Garnacho: Emery confirms ‘clear’ stance on January exit after Aston Villa beat Leeds",
         "link": "https://www.football365.com/news/alejandro-garnacho-emery-confirms-clear-stance-on-january-exit-after-aston-villa-beat-leeds",
-        "last_score": 40,
-        "last_reason": "The summary is too vague and lacks concrete details regarding a January exit or transfer agreement."
+        "last_score": 50,
+        "last_reason": "Vague transfer statement without concrete agreement or decisive negotiation details."
+      },
+      "url:https://www.bbc.co.uk/sport/football/articles/c6800v9kz447o": {
+        "count": 1,
+        "title": "Pochettino wants Man Utd players to ignore transfer rumours",
+        "link": "https://www.bbc.co.uk/sport/football/articles/c6800v9kz447o",
+        "last_score": 38,
+        "last_reason": "Routine manager press conference quotes telling players to ignore rumours."
+      },
+      "title:pochettino wants man utd players to ignore transfer rumours": {
+        "count": 1,
+        "title": "Pochettino wants Man Utd players to ignore transfer rumours",
+        "link": "https://www.bbc.co.uk/sport/football/articles/c6800v9kz447o",
+        "last_score": 38,
+        "last_reason": "Routine manager press conference quotes telling players to ignore rumours."
+      },
+      "url:https://football-italia.net/serie-as-best-goals-of-2026-from-conceicao": {
+        "count": 1,
+        "title": "Serie A’s best goals of 2026: From Conceição’s volley to Rowe’s late stunner",
+        "link": "https://football-italia.net/serie-as-best-goals-of-2026-from-conceicao",
+        "last_score": 20,
+        "last_reason": "Listicle of the best goals of the calendar year, which is generic content."
+      },
+      "title:serie as best goals of 2026 from conceiçãos volley to rowes late stunner": {
+        "count": 1,
+        "title": "Serie A’s best goals of 2026: From Conceição’s volley to Rowe’s late stunner",
+        "link": "https://football-italia.net/serie-as-best-goals-of-2026-from-conceicao",
+        "last_score": 20,
+        "last_reason": "Listicle of the best goals of the calendar year, which is generic content."
       }
     },
     "blacklist": {
@@ -28125,6 +28153,18 @@
         "link": "https://www.bbc.co.uk/sport/football/videos/cwe88xpz8vlpo",
         "rejections": 2,
         "reason": "Routine post-match manager interview and reactions, which are excluded from publication."
+      },
+      "url:https://www.football365.com/news/alejandro-garnacho-emery-confirms-clear-stance-on-january-exit-after-aston-villa-beat-leeds": {
+        "title": "Alejandro Garnacho: Emery confirms ‘clear’ stance on January exit after Aston Villa beat Leeds",
+        "link": "https://www.football365.com/news/alejandro-garnacho-emery-confirms-clear-stance-on-january-exit-after-aston-villa-beat-leeds",
+        "rejections": 2,
+        "reason": "Vague transfer statement without concrete agreement or decisive negotiation details."
+      },
+      "title:alejandro garnacho emery confirms clear stance on january exit after aston villa beat leeds": {
+        "title": "Alejandro Garnacho: Emery confirms ‘clear’ stance on January exit after Aston Villa beat Leeds",
+        "link": "https://www.football365.com/news/alejandro-garnacho-emery-confirms-clear-stance-on-january-exit-after-aston-villa-beat-leeds",
+        "rejections": 2,
+        "reason": "Vague transfer statement without concrete agreement or decisive negotiation details."
       }
     }
   },
