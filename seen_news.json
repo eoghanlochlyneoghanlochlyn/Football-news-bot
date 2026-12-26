@@ -15941,18 +15941,18 @@
         "last_reason": "Speculative commentary about potential FFP punishments without confirmed official disciplinary action."
       },
       "url:https://www.caughtoffside.com/2026/12/26/william-saliba-tipped-for-transfer-away-from-arsenal-in-2027": {
-        "count": 1,
+        "count": 2,
         "title": "“Fans won’t be happy…” – Former Arsenal captain makes worrying transfer claim for 2027",
         "link": "https://www.caughtoffside.com/2026/12/26/william-saliba-tipped-for-transfer-away-from-arsenal-in-2027",
-        "last_score": 28,
-        "last_reason": "Based on speculative commentary and personal opinion from a former player rather than concrete transfer news or official club action."
+        "last_score": 43,
+        "last_reason": "Based on speculative opinion and personal commentary by a former player rather than concrete transfer news or negotiations."
       },
       "title:fans wont be happy… – former arsenal captain makes worrying transfer claim for 2027": {
-        "count": 1,
+        "count": 2,
         "title": "“Fans won’t be happy…” – Former Arsenal captain makes worrying transfer claim for 2027",
         "link": "https://www.caughtoffside.com/2026/12/26/william-saliba-tipped-for-transfer-away-from-arsenal-in-2027",
-        "last_score": 28,
-        "last_reason": "Based on speculative commentary and personal opinion from a former player rather than concrete transfer news or official club action."
+        "last_score": 43,
+        "last_reason": "Based on speculative opinion and personal commentary by a former player rather than concrete transfer news or negotiations."
       }
     },
     "blacklist": {
@@ -27643,6 +27643,18 @@
         "link": "https://www.football365.com/news/opinion-man-utd-ignoring-pochettino-five-word-january-demand-push-25m-striker",
         "rejections": 2,
         "reason": "Speculative transfer rumour and tactical opinion lacking concrete bids or official club confirmation."
+      },
+      "url:https://www.caughtoffside.com/2026/12/26/william-saliba-tipped-for-transfer-away-from-arsenal-in-2027": {
+        "title": "“Fans won’t be happy…” – Former Arsenal captain makes worrying transfer claim for 2027",
+        "link": "https://www.caughtoffside.com/2026/12/26/william-saliba-tipped-for-transfer-away-from-arsenal-in-2027",
+        "rejections": 2,
+        "reason": "Based on speculative opinion and personal commentary by a former player rather than concrete transfer news or negotiations."
+      },
+      "title:fans wont be happy… – former arsenal captain makes worrying transfer claim for 2027": {
+        "title": "“Fans won’t be happy…” – Former Arsenal captain makes worrying transfer claim for 2027",
+        "link": "https://www.caughtoffside.com/2026/12/26/william-saliba-tipped-for-transfer-away-from-arsenal-in-2027",
+        "rejections": 2,
+        "reason": "Based on speculative opinion and personal commentary by a former player rather than concrete transfer news or negotiations."
       }
     }
   },
