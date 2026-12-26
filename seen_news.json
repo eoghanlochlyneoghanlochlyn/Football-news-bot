@@ -1,11 +1,4 @@
 {
-  "https://as.com/futbol/primera/la-superpica-de-biwenger-elige-el-mejor-jugador-de-cada-partido-de-la-jornada-17-en-laliga-ea-sports-f202612-n": {
-    "title": "La Superpica de Biwenger: elige el mejor jugador de cada partido de la jornada 17 en LaLiga EA Sports",
-    "normalized_title": "la superpica de biwenger elige el mejor jugador de cada partido de la jornada 17 en laliga ea sports",
-    "source": "AS - Real Madrid",
-    "published": "2026-12-19T15:22:12+00:00",
-    "sent_at": "2026-12-19T15:25:54.817947+00:00"
-  },
   "https://football-italia.net/mourinho-endrick-door-closed-milan-unethical": {
     "title": "Mourinho: ‘Endrick door is closed, Milan are being unethical’ pursuing Real Madrid talent",
     "normalized_title": "mourinho endrick door is closed milan are being unethical pursuing real madrid talent",
@@ -16088,32 +16081,46 @@
         "last_reason": "Vague transfer speculation and teaser summary lacking concrete details."
       },
       "url:https://www.cbssports.com/soccer/news/watch-leeds-hand-aston-villa-own-goal-ilia-gruev": {
-        "count": 1,
+        "count": 2,
         "title": "WATCH: Leeds hand Aston Villa late Christmas present with shocking own goal",
         "link": "https://www.cbssports.com/soccer/news/watch-leeds-hand-aston-villa-own-goal-ilia-gruev",
-        "last_score": 35,
-        "last_reason": "Routine match incident and highlights summary rather than significant news."
+        "last_score": 55,
+        "last_reason": "Routine match incident and goal report without significant broader news value."
       },
       "title:watch leeds hand aston villa late christmas present with shocking own goal": {
-        "count": 1,
+        "count": 2,
         "title": "WATCH: Leeds hand Aston Villa late Christmas present with shocking own goal",
         "link": "https://www.cbssports.com/soccer/news/watch-leeds-hand-aston-villa-own-goal-ilia-gruev",
-        "last_score": 35,
-        "last_reason": "Routine match incident and highlights summary rather than significant news."
+        "last_score": 55,
+        "last_reason": "Routine match incident and goal report without significant broader news value."
       },
       "url:https://www.bbc.co.uk/sport/football/videos/c6lyynj29dzvo": {
-        "count": 1,
+        "count": 2,
         "title": "Emery post-match - Aston Villa 2-0 Leeds United",
         "link": "https://www.bbc.co.uk/sport/football/videos/c6lyynj29dzvo",
-        "last_score": 30,
-        "last_reason": "Routine post-match manager reaction and interview quotes."
+        "last_score": 45,
+        "last_reason": "Routine post-match manager reaction and league position update."
       },
       "title:emery post-match - aston villa 2-0 leeds united": {
-        "count": 1,
+        "count": 2,
         "title": "Emery post-match - Aston Villa 2-0 Leeds United",
         "link": "https://www.bbc.co.uk/sport/football/videos/c6lyynj29dzvo",
-        "last_score": 30,
-        "last_reason": "Routine post-match manager reaction and interview quotes."
+        "last_score": 45,
+        "last_reason": "Routine post-match manager reaction and league position update."
+      },
+      "url:https://as.com/futbol/primera/asencio-endrick-si-mourinho-te-pide-que-te-quedes-no-puedes-hacer-oidos-sordos-f202612-n": {
+        "count": 1,
+        "title": "Asencio: “¿Endrick? Si Mourinho te pide que te quedes, no puedes hacer oídos sordos”",
+        "link": "https://as.com/futbol/primera/asencio-endrick-si-mourinho-te-pide-que-te-quedes-no-puedes-hacer-oidos-sordos-f202612-n",
+        "last_score": 65,
+        "last_reason": "Routine player quotes and training updates mixed with standard injury recovery news."
+      },
+      "title:asencio ¿endrick si mourinho te pide que te quedes no puedes hacer oídos sordos": {
+        "count": 1,
+        "title": "Asencio: “¿Endrick? Si Mourinho te pide que te quedes, no puedes hacer oídos sordos”",
+        "link": "https://as.com/futbol/primera/asencio-endrick-si-mourinho-te-pide-que-te-quedes-no-puedes-hacer-oidos-sordos-f202612-n",
+        "last_score": 65,
+        "last_reason": "Routine player quotes and training updates mixed with standard injury recovery news."
       }
     },
     "blacklist": {
@@ -28056,6 +28063,30 @@
         "link": "https://frenchfootballweekly.com/2026/12/26/bayern-munich-has-made-a-radical-decision-regarding-gianluigi-donnarumma",
         "rejections": 2,
         "reason": "Vague transfer speculation and teaser summary lacking concrete details."
+      },
+      "url:https://www.cbssports.com/soccer/news/watch-leeds-hand-aston-villa-own-goal-ilia-gruev": {
+        "title": "WATCH: Leeds hand Aston Villa late Christmas present with shocking own goal",
+        "link": "https://www.cbssports.com/soccer/news/watch-leeds-hand-aston-villa-own-goal-ilia-gruev",
+        "rejections": 2,
+        "reason": "Routine match incident and goal report without significant broader news value."
+      },
+      "title:watch leeds hand aston villa late christmas present with shocking own goal": {
+        "title": "WATCH: Leeds hand Aston Villa late Christmas present with shocking own goal",
+        "link": "https://www.cbssports.com/soccer/news/watch-leeds-hand-aston-villa-own-goal-ilia-gruev",
+        "rejections": 2,
+        "reason": "Routine match incident and goal report without significant broader news value."
+      },
+      "url:https://www.bbc.co.uk/sport/football/videos/c6lyynj29dzvo": {
+        "title": "Emery post-match - Aston Villa 2-0 Leeds United",
+        "link": "https://www.bbc.co.uk/sport/football/videos/c6lyynj29dzvo",
+        "rejections": 2,
+        "reason": "Routine post-match manager reaction and league position update."
+      },
+      "title:emery post-match - aston villa 2-0 leeds united": {
+        "title": "Emery post-match - Aston Villa 2-0 Leeds United",
+        "link": "https://www.bbc.co.uk/sport/football/videos/c6lyynj29dzvo",
+        "rejections": 2,
+        "reason": "Routine post-match manager reaction and league position update."
       }
     }
   },
