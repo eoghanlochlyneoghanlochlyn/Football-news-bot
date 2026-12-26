@@ -16228,18 +16228,46 @@
         "last_reason": "Routine post-match reaction and analysis concerning a draw against Hull, lacking major disciplinary, legal, or governance news."
       },
       "url:https://www.football365.com/news/carragher-blames-liverpool-star-hull-draw-absolute-nonsense": {
-        "count": 1,
+        "count": 2,
         "title": "Fuming Carragher blames Liverpool star for Hull draw after ‘absolute nonsense’",
         "link": "https://www.football365.com/news/carragher-blames-liverpool-star-hull-draw-absolute-nonsense",
-        "last_score": 43,
-        "last_reason": "Pundit opinion and generic post-match criticism regarding a team's performance, which falls under routine commentary rather than hard news."
+        "last_score": 38,
+        "last_reason": "Consists of routine pundit reaction and opinion following a match draw."
       },
       "title:fuming carragher blames liverpool star for hull draw after absolute nonsense": {
-        "count": 1,
+        "count": 2,
         "title": "Fuming Carragher blames Liverpool star for Hull draw after ‘absolute nonsense’",
         "link": "https://www.football365.com/news/carragher-blames-liverpool-star-hull-draw-absolute-nonsense",
-        "last_score": 43,
-        "last_reason": "Pundit opinion and generic post-match criticism regarding a team's performance, which falls under routine commentary rather than hard news."
+        "last_score": 38,
+        "last_reason": "Consists of routine pundit reaction and opinion following a match draw."
+      },
+      "url:https://www.bbc.co.uk/sport/football/articles/cw8rrj268mdpo": {
+        "count": 1,
+        "title": "Rooney says Moyes criticism is unfair, but can he survive latest slump?",
+        "link": "https://www.bbc.co.uk/sport/football/articles/cw8rrj268mdpo",
+        "last_score": 45,
+        "last_reason": "Contains generic pundit commentary and opinion on a manager's slump without any official club decision or major news."
+      },
+      "title:rooney says moyes criticism is unfair but can he survive latest slump": {
+        "count": 1,
+        "title": "Rooney says Moyes criticism is unfair, but can he survive latest slump?",
+        "link": "https://www.bbc.co.uk/sport/football/articles/cw8rrj268mdpo",
+        "last_score": 45,
+        "last_reason": "Contains generic pundit commentary and opinion on a manager's slump without any official club decision or major news."
+      },
+      "url:https://www.bbc.co.uk/sport/football/articles/cm7886yxy2qpo": {
+        "count": 1,
+        "title": "Ngumoha shines but Isak poor - player ratings for Hull v Liverpool",
+        "link": "https://www.bbc.co.uk/sport/football/articles/cm7886yxy2qpo",
+        "last_score": 28,
+        "last_reason": "Player ratings and routine match analysis are explicitly excluded from publication."
+      },
+      "title:ngumoha shines but isak poor - player ratings for hull v liverpool": {
+        "count": 1,
+        "title": "Ngumoha shines but Isak poor - player ratings for Hull v Liverpool",
+        "link": "https://www.bbc.co.uk/sport/football/articles/cm7886yxy2qpo",
+        "last_score": 28,
+        "last_reason": "Player ratings and routine match analysis are explicitly excluded from publication."
       }
     },
     "blacklist": {
@@ -28674,6 +28702,18 @@
         "link": "https://www.101greatgoals.com/match-reports/hull-liverpool-report-result-goals-egan-goal-city-mac-allister-gomez-injury",
         "rejections": 2,
         "reason": "Routine post-match reaction and analysis concerning a draw against Hull, lacking major disciplinary, legal, or governance news."
+      },
+      "url:https://www.football365.com/news/carragher-blames-liverpool-star-hull-draw-absolute-nonsense": {
+        "title": "Fuming Carragher blames Liverpool star for Hull draw after ‘absolute nonsense’",
+        "link": "https://www.football365.com/news/carragher-blames-liverpool-star-hull-draw-absolute-nonsense",
+        "rejections": 2,
+        "reason": "Consists of routine pundit reaction and opinion following a match draw."
+      },
+      "title:fuming carragher blames liverpool star for hull draw after absolute nonsense": {
+        "title": "Fuming Carragher blames Liverpool star for Hull draw after ‘absolute nonsense’",
+        "link": "https://www.football365.com/news/carragher-blames-liverpool-star-hull-draw-absolute-nonsense",
+        "rejections": 2,
+        "reason": "Consists of routine pundit reaction and opinion following a match draw."
       }
     }
   },
