@@ -16123,46 +16123,60 @@
         "last_reason": "The article is a generic opinion piece and commentary about Vinicius Junior rather than a factual news report of a major club or transfer decision."
       },
       "url:https://thehardtackle.com/reactions/michael-owen-tells-liverpool-to-keep-alisson-virgil-van-dijk-amid-exit-links": {
-        "count": 1,
+        "count": 2,
         "title": "Michael Owen tells Liverpool to keep Alisson, Virgil van Dijk amid exit links",
         "link": "https://thehardtackle.com/reactions/michael-owen-tells-liverpool-to-keep-alisson-virgil-van-dijk-amid-exit-links",
-        "last_score": 38,
-        "last_reason": "Generic pundit opinion and advice from Michael Owen regarding player contracts, lacking material new official developments."
+        "last_score": 48,
+        "last_reason": "Generic pundit opinion and advice from Michael Owen regarding player contracts, lacking concrete news value."
       },
       "title:michael owen tells liverpool to keep alisson virgil van dijk amid exit links": {
-        "count": 1,
+        "count": 2,
         "title": "Michael Owen tells Liverpool to keep Alisson, Virgil van Dijk amid exit links",
         "link": "https://thehardtackle.com/reactions/michael-owen-tells-liverpool-to-keep-alisson-virgil-van-dijk-amid-exit-links",
-        "last_score": 38,
-        "last_reason": "Generic pundit opinion and advice from Michael Owen regarding player contracts, lacking material new official developments."
+        "last_score": 48,
+        "last_reason": "Generic pundit opinion and advice from Michael Owen regarding player contracts, lacking concrete news value."
       },
       "url:https://thehardtackle.com/transfer-news/2026/12/26/manchester-united-make-approach-for-igor-thiago-move-price-revealed": {
-        "count": 1,
+        "count": 2,
         "title": "Manchester United make approach for Igor Thiago move, price revealed",
         "link": "https://thehardtackle.com/transfer-news/2026/12/26/manchester-united-make-approach-for-igor-thiago-move-price-revealed",
-        "last_score": 53,
-        "last_reason": "Routine transfer speculation regarding Manchester United considering an approach for Igor Thiago."
+        "last_score": 63,
+        "last_reason": "Vague transfer speculation about Manchester United considering an approach for a player, lacking a confirmed bid or decisive negotiation."
       },
       "title:manchester united make approach for igor thiago move price revealed": {
-        "count": 1,
+        "count": 2,
         "title": "Manchester United make approach for Igor Thiago move, price revealed",
         "link": "https://thehardtackle.com/transfer-news/2026/12/26/manchester-united-make-approach-for-igor-thiago-move-price-revealed",
-        "last_score": 53,
-        "last_reason": "Routine transfer speculation regarding Manchester United considering an approach for Igor Thiago."
+        "last_score": 63,
+        "last_reason": "Vague transfer speculation about Manchester United considering an approach for a player, lacking a confirmed bid or decisive negotiation."
       },
       "url:https://www.footballfancast.com/worse-than-gruev-leeds-bard-heading-for-bench-villa": {
-        "count": 1,
+        "count": 2,
         "title": "Even worse than Gruev: 3/10 Leeds star is heading for the bench after Villa",
         "link": "https://www.footballfancast.com/worse-than-gruev-leeds-bard-heading-for-bench-villa",
-        "last_score": 20,
-        "last_reason": "Generic tactical opinion and player rating commentary following a match, which does not meet the news threshold."
+        "last_score": 30,
+        "last_reason": "Generic opinion piece and player rating analysis following a match, which is explicitly excluded."
       },
       "title:even worse than gruev 3/10 leeds star is heading for the bench after villa": {
-        "count": 1,
+        "count": 2,
         "title": "Even worse than Gruev: 3/10 Leeds star is heading for the bench after Villa",
         "link": "https://www.footballfancast.com/worse-than-gruev-leeds-bard-heading-for-bench-villa",
-        "last_score": 20,
-        "last_reason": "Generic tactical opinion and player rating commentary following a match, which does not meet the news threshold."
+        "last_score": 30,
+        "last_reason": "Generic opinion piece and player rating analysis following a match, which is explicitly excluded."
+      },
+      "url:https://frenchfootballweekly.com/2026/12/26/barca-joao-cancelos-provocative-celebration-to-settle-scores": {
+        "count": 1,
+        "title": "Barça: João Cancelo’s provocative celebration to settle scores",
+        "link": "https://frenchfootballweekly.com/2026/12/26/barca-joao-cancelos-provocative-celebration-to-settle-scores",
+        "last_score": 43,
+        "last_reason": "Punditry and commentary on a player's goal celebration, lacking major sporting news significance."
+      },
+      "title:barça joão cancelos provocative celebration to settle scores": {
+        "count": 1,
+        "title": "Barça: João Cancelo’s provocative celebration to settle scores",
+        "link": "https://frenchfootballweekly.com/2026/12/26/barca-joao-cancelos-provocative-celebration-to-settle-scores",
+        "last_score": 43,
+        "last_reason": "Punditry and commentary on a player's goal celebration, lacking major sporting news significance."
       }
     },
     "blacklist": {
@@ -28309,6 +28323,42 @@
         "link": "https://as.com/opinion/ya-no-creo-en-vinicius-f202612-n",
         "rejections": 2,
         "reason": "The article is a generic opinion piece and commentary about Vinicius Junior rather than a factual news report of a major club or transfer decision."
+      },
+      "url:https://thehardtackle.com/reactions/michael-owen-tells-liverpool-to-keep-alisson-virgil-van-dijk-amid-exit-links": {
+        "title": "Michael Owen tells Liverpool to keep Alisson, Virgil van Dijk amid exit links",
+        "link": "https://thehardtackle.com/reactions/michael-owen-tells-liverpool-to-keep-alisson-virgil-van-dijk-amid-exit-links",
+        "rejections": 2,
+        "reason": "Generic pundit opinion and advice from Michael Owen regarding player contracts, lacking concrete news value."
+      },
+      "title:michael owen tells liverpool to keep alisson virgil van dijk amid exit links": {
+        "title": "Michael Owen tells Liverpool to keep Alisson, Virgil van Dijk amid exit links",
+        "link": "https://thehardtackle.com/reactions/michael-owen-tells-liverpool-to-keep-alisson-virgil-van-dijk-amid-exit-links",
+        "rejections": 2,
+        "reason": "Generic pundit opinion and advice from Michael Owen regarding player contracts, lacking concrete news value."
+      },
+      "url:https://thehardtackle.com/transfer-news/2026/12/26/manchester-united-make-approach-for-igor-thiago-move-price-revealed": {
+        "title": "Manchester United make approach for Igor Thiago move, price revealed",
+        "link": "https://thehardtackle.com/transfer-news/2026/12/26/manchester-united-make-approach-for-igor-thiago-move-price-revealed",
+        "rejections": 2,
+        "reason": "Vague transfer speculation about Manchester United considering an approach for a player, lacking a confirmed bid or decisive negotiation."
+      },
+      "title:manchester united make approach for igor thiago move price revealed": {
+        "title": "Manchester United make approach for Igor Thiago move, price revealed",
+        "link": "https://thehardtackle.com/transfer-news/2026/12/26/manchester-united-make-approach-for-igor-thiago-move-price-revealed",
+        "rejections": 2,
+        "reason": "Vague transfer speculation about Manchester United considering an approach for a player, lacking a confirmed bid or decisive negotiation."
+      },
+      "url:https://www.footballfancast.com/worse-than-gruev-leeds-bard-heading-for-bench-villa": {
+        "title": "Even worse than Gruev: 3/10 Leeds star is heading for the bench after Villa",
+        "link": "https://www.footballfancast.com/worse-than-gruev-leeds-bard-heading-for-bench-villa",
+        "rejections": 2,
+        "reason": "Generic opinion piece and player rating analysis following a match, which is explicitly excluded."
+      },
+      "title:even worse than gruev 3/10 leeds star is heading for the bench after villa": {
+        "title": "Even worse than Gruev: 3/10 Leeds star is heading for the bench after Villa",
+        "link": "https://www.footballfancast.com/worse-than-gruev-leeds-bard-heading-for-bench-villa",
+        "rejections": 2,
+        "reason": "Generic opinion piece and player rating analysis following a match, which is explicitly excluded."
       }
     }
   },
