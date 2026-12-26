@@ -16121,6 +16121,20 @@
         "link": "https://www.bbc.co.uk/sport/football/videos/cwe88xpz8vlpo",
         "last_score": 20,
         "last_reason": "Routine post-match manager interview and reactions, which are excluded from publication."
+      },
+      "url:https://www.football365.com/news/alejandro-garnacho-emery-confirms-clear-stance-on-january-exit-after-aston-villa-beat-leeds": {
+        "count": 1,
+        "title": "Alejandro Garnacho: Emery confirms ‘clear’ stance on January exit after Aston Villa beat Leeds",
+        "link": "https://www.football365.com/news/alejandro-garnacho-emery-confirms-clear-stance-on-january-exit-after-aston-villa-beat-leeds",
+        "last_score": 40,
+        "last_reason": "The summary is too vague and lacks concrete details regarding a January exit or transfer agreement."
+      },
+      "title:alejandro garnacho emery confirms clear stance on january exit after aston villa beat leeds": {
+        "count": 1,
+        "title": "Alejandro Garnacho: Emery confirms ‘clear’ stance on January exit after Aston Villa beat Leeds",
+        "link": "https://www.football365.com/news/alejandro-garnacho-emery-confirms-clear-stance-on-january-exit-after-aston-villa-beat-leeds",
+        "last_score": 40,
+        "last_reason": "The summary is too vague and lacks concrete details regarding a January exit or transfer agreement."
       }
     },
     "blacklist": {
@@ -29821,5 +29835,12 @@
     "source": "AS - Real Madrid",
     "published": "2026-12-26T15:06:26+00:00",
     "sent_at": "2026-12-26T15:11:13.376687+00:00"
+  },
+  "https://www.caughtoffside.com/2026/12/26/manchester-united-double-injury-blow-lisandro-martinez-matthijs-de-ligt-nottingham-forest": {
+    "title": "Manchester United suffer double injury blow as Mauricio Pochettino rules two stars out of Nottingham Forest clash",
+    "normalized_title": "manchester united suffer double injury blow as mauricio pochettino rules two stars out of nottingham forest clash",
+    "source": "CaughtOffside",
+    "published": "2026-12-26T15:51:07+00:00",
+    "sent_at": "2026-12-26T15:56:04.190793+00:00"
   }
 }
