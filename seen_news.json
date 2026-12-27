@@ -16655,32 +16655,46 @@
         "last_reason": "Discussing a potential loan move due to lack of playing time is routine transfer speculation rather than a completed or decisive negotiation."
       },
       "url:https://www.bbc.co.uk/sport/football/videos/ck9ddp7pgdj0o": {
-        "count": 1,
+        "count": 2,
         "title": "Donnarumma needs to be taken out of Man City team - Rooney",
         "link": "https://www.bbc.co.uk/sport/football/videos/ck9ddp7pgdj0o",
-        "last_score": 53,
-        "last_reason": "Pundit opinion and commentary on whether a player should be dropped, which is generic opinion rather than hard club news."
+        "last_score": 38,
+        "last_reason": "Pundit opinion and analysis on whether a player should be dropped, which does not constitute a club decision or official news."
       },
       "title:donnarumma needs to be taken out of man city team - rooney": {
-        "count": 1,
+        "count": 2,
         "title": "Donnarumma needs to be taken out of Man City team - Rooney",
         "link": "https://www.bbc.co.uk/sport/football/videos/ck9ddp7pgdj0o",
-        "last_score": 53,
-        "last_reason": "Pundit opinion and commentary on whether a player should be dropped, which is generic opinion rather than hard club news."
+        "last_score": 38,
+        "last_reason": "Pundit opinion and analysis on whether a player should be dropped, which does not constitute a club decision or official news."
       },
       "url:https://www.bbc.co.uk/sport/football/videos/c5rmmng3m09lo": {
-        "count": 1,
+        "count": 2,
         "title": "Is the injury time out law flawed?",
         "link": "https://www.bbc.co.uk/sport/football/videos/c5rmmng3m09lo",
-        "last_score": 40,
-        "last_reason": "Pundit discussion and debate over a match rule and refereeing decision, constituting generic opinion and analysis."
+        "last_score": 25,
+        "last_reason": "Pundit discussion and opinion on a match law and refereeing incident rather than an official rule change or governance decision."
       },
       "title:is the injury time out law flawed": {
-        "count": 1,
+        "count": 2,
         "title": "Is the injury time out law flawed?",
         "link": "https://www.bbc.co.uk/sport/football/videos/c5rmmng3m09lo",
-        "last_score": 40,
-        "last_reason": "Pundit discussion and debate over a match rule and refereeing decision, constituting generic opinion and analysis."
+        "last_score": 25,
+        "last_reason": "Pundit discussion and opinion on a match law and refereeing incident rather than an official rule change or governance decision."
+      },
+      "url:https://frenchfootballweekly.com/2026/12/26/real-madrid-endrick-has-made-up-his-mind": {
+        "count": 1,
+        "title": "Real Madrid: Endrick has made up his mind…",
+        "link": "https://frenchfootballweekly.com/2026/12/26/real-madrid-endrick-has-made-up-his-mind",
+        "last_score": 48,
+        "last_reason": "Vague speculation and opinion regarding Endrick's potential winter transfer stance rather than a confirmed development."
+      },
+      "title:real madrid endrick has made up his mind…": {
+        "count": 1,
+        "title": "Real Madrid: Endrick has made up his mind…",
+        "link": "https://frenchfootballweekly.com/2026/12/26/real-madrid-endrick-has-made-up-his-mind",
+        "last_score": 48,
+        "last_reason": "Vague speculation and opinion regarding Endrick's potential winter transfer stance rather than a confirmed development."
       }
     },
     "blacklist": {
@@ -29559,6 +29573,30 @@
         "link": "https://as.com/futbol/primera/la-version-nico-williams-30-vuela-en-san-mames-f202612-n",
         "rejections": 2,
         "reason": "The article is a general performance and fitness appraisal of Nico Williams rather than a confirmed transfer development or significant club decision."
+      },
+      "url:https://www.bbc.co.uk/sport/football/videos/ck9ddp7pgdj0o": {
+        "title": "Donnarumma needs to be taken out of Man City team - Rooney",
+        "link": "https://www.bbc.co.uk/sport/football/videos/ck9ddp7pgdj0o",
+        "rejections": 2,
+        "reason": "Pundit opinion and analysis on whether a player should be dropped, which does not constitute a club decision or official news."
+      },
+      "title:donnarumma needs to be taken out of man city team - rooney": {
+        "title": "Donnarumma needs to be taken out of Man City team - Rooney",
+        "link": "https://www.bbc.co.uk/sport/football/videos/ck9ddp7pgdj0o",
+        "rejections": 2,
+        "reason": "Pundit opinion and analysis on whether a player should be dropped, which does not constitute a club decision or official news."
+      },
+      "url:https://www.bbc.co.uk/sport/football/videos/c5rmmng3m09lo": {
+        "title": "Is the injury time out law flawed?",
+        "link": "https://www.bbc.co.uk/sport/football/videos/c5rmmng3m09lo",
+        "rejections": 2,
+        "reason": "Pundit discussion and opinion on a match law and refereeing incident rather than an official rule change or governance decision."
+      },
+      "title:is the injury time out law flawed": {
+        "title": "Is the injury time out law flawed?",
+        "link": "https://www.bbc.co.uk/sport/football/videos/c5rmmng3m09lo",
+        "rejections": 2,
+        "reason": "Pundit discussion and opinion on a match law and refereeing incident rather than an official rule change or governance decision."
       }
     }
   },
