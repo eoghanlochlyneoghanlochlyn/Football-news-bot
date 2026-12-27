@@ -18202,18 +18202,32 @@
         "last_reason": "The article is about basketball, not football, and lacks significant football news value."
       },
       "url:https://www.bbc.co.uk/sport/football/videos/cq233n1l1j0zo": {
-        "count": 1,
+        "count": 2,
         "title": "Should Arsenal's goal have been ruled out for handball?",
         "link": "https://www.bbc.co.uk/sport/football/videos/cq233n1l1j0zo",
         "last_score": 30,
-        "last_reason": "Generic opinion and pundit analysis of a match incident rather than a decisive rule ruling or major news event."
+        "last_reason": "The article consists of post-match pundit analysis and opinion on a refereeing decision, which is excluded under generic opinion and tactical analysis rules."
       },
       "title:should arsenals goal have been ruled out for handball": {
-        "count": 1,
+        "count": 2,
         "title": "Should Arsenal's goal have been ruled out for handball?",
         "link": "https://www.bbc.co.uk/sport/football/videos/cq233n1l1j0zo",
         "last_score": 30,
-        "last_reason": "Generic opinion and pundit analysis of a match incident rather than a decisive rule ruling or major news event."
+        "last_reason": "The article consists of post-match pundit analysis and opinion on a refereeing decision, which is excluded under generic opinion and tactical analysis rules."
+      },
+      "url:https://www.bbc.co.uk/sport/football/articles/cqrkkej1kjmro": {
+        "count": 1,
+        "title": "'VAR needs more cameras' - Frank unhappy but was Havertz goal handball?",
+        "link": "https://www.bbc.co.uk/sport/football/articles/cqrkkej1kjmro",
+        "last_score": 40,
+        "last_reason": "The summary focuses on post-match manager complaints and opinions regarding a refereeing decision, lacking a decisive governance or disciplinary ruling."
+      },
+      "title:var needs more cameras - frank unhappy but was havertz goal handball": {
+        "count": 1,
+        "title": "'VAR needs more cameras' - Frank unhappy but was Havertz goal handball?",
+        "link": "https://www.bbc.co.uk/sport/football/articles/cqrkkej1kjmro",
+        "last_score": 40,
+        "last_reason": "The summary focuses on post-match manager complaints and opinions regarding a refereeing decision, lacking a decisive governance or disciplinary ruling."
       }
     },
     "blacklist": {
@@ -33348,6 +33362,18 @@
         "link": "https://as.com/videos/acb/infinito-llull-a-sus-39-anos-y-hace-esto-en-su-clasico-numero-126-f202612-v",
         "rejections": 2,
         "reason": "The article is about basketball, not football, and lacks significant football news value."
+      },
+      "url:https://www.bbc.co.uk/sport/football/videos/cq233n1l1j0zo": {
+        "title": "Should Arsenal's goal have been ruled out for handball?",
+        "link": "https://www.bbc.co.uk/sport/football/videos/cq233n1l1j0zo",
+        "rejections": 2,
+        "reason": "The article consists of post-match pundit analysis and opinion on a refereeing decision, which is excluded under generic opinion and tactical analysis rules."
+      },
+      "title:should arsenals goal have been ruled out for handball": {
+        "title": "Should Arsenal's goal have been ruled out for handball?",
+        "link": "https://www.bbc.co.uk/sport/football/videos/cq233n1l1j0zo",
+        "rejections": 2,
+        "reason": "The article consists of post-match pundit analysis and opinion on a refereeing decision, which is excluded under generic opinion and tactical analysis rules."
       }
     }
   },
