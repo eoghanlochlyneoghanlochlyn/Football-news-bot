@@ -17320,18 +17320,18 @@
         "last_reason": "Consists of general coach commentary and speculative links without an official bid or confirmed agreement."
       },
       "url:https://www.football365.com/news/joao-pedro-back-cole-palmer-chelsea-hope-coventry": {
-        "count": 1,
+        "count": 2,
         "title": "Joao Pedro is (briefly?) back but Cole Palmer might be too to give iffy Chelsea new hope",
         "link": "https://www.football365.com/news/joao-pedro-back-cole-palmer-chelsea-hope-coventry",
         "last_score": 48,
-        "last_reason": "Routine match performance and player return mention lacking major formal news significance."
+        "last_reason": "Describes a player's return and performance in a specific match rather than a major administrative, transfer, or disciplinary development."
       },
       "title:joao pedro is briefly back but cole palmer might be too to give iffy chelsea new hope": {
-        "count": 1,
+        "count": 2,
         "title": "Joao Pedro is (briefly?) back but Cole Palmer might be too to give iffy Chelsea new hope",
         "link": "https://www.football365.com/news/joao-pedro-back-cole-palmer-chelsea-hope-coventry",
         "last_score": 48,
-        "last_reason": "Routine match performance and player return mention lacking major formal news significance."
+        "last_reason": "Describes a player's return and performance in a specific match rather than a major administrative, transfer, or disciplinary development."
       }
     },
     "blacklist": {
@@ -31578,6 +31578,18 @@
         "link": "https://www.footballfancast.com/aston-villa-tammy-abraham-january-exit-alejandro-garnacho-galatasaray-talks",
         "rejections": 2,
         "reason": "Vague speculation regarding potential January exits and surprise talks without definitive club decisions or confirmed offers."
+      },
+      "url:https://www.football365.com/news/joao-pedro-back-cole-palmer-chelsea-hope-coventry": {
+        "title": "Joao Pedro is (briefly?) back but Cole Palmer might be too to give iffy Chelsea new hope",
+        "link": "https://www.football365.com/news/joao-pedro-back-cole-palmer-chelsea-hope-coventry",
+        "rejections": 2,
+        "reason": "Describes a player's return and performance in a specific match rather than a major administrative, transfer, or disciplinary development."
+      },
+      "title:joao pedro is briefly back but cole palmer might be too to give iffy chelsea new hope": {
+        "title": "Joao Pedro is (briefly?) back but Cole Palmer might be too to give iffy Chelsea new hope",
+        "link": "https://www.football365.com/news/joao-pedro-back-cole-palmer-chelsea-hope-coventry",
+        "rejections": 2,
+        "reason": "Describes a player's return and performance in a specific match rather than a major administrative, transfer, or disciplinary development."
       }
     }
   },
@@ -33582,5 +33594,12 @@
     "source": "CaughtOffside",
     "published": "2026-12-27T15:30:18+00:00",
     "sent_at": "2026-12-27T15:56:12.752462+00:00"
+  },
+  "https://football-italia.net/croatia-coach-backs-kovacic-to-leave-man-city": {
+    "title": "Croatia coach backs Kovačić to leave Man City amid Milan rumours",
+    "normalized_title": "croatia coach backs kovačić to leave man city amid milan rumours",
+    "source": "Football Italia",
+    "published": "2026-12-27T16:15:00+00:00",
+    "sent_at": "2026-12-27T16:21:22.803388+00:00"
   }
 }
