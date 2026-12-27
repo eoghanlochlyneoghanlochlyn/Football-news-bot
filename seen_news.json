@@ -17432,46 +17432,60 @@
         "last_reason": "Routine pundit opinion and transfer wish list from Gary Neville."
       },
       "url:https://football-italia.net/tare-takes-swipe-at-milan-i-want-a-project": {
-        "count": 1,
+        "count": 2,
         "title": "Tare takes swipe at Milan: ‘I want a project where you can really work’",
         "link": "https://football-italia.net/tare-takes-swipe-at-milan-i-want-a-project",
         "last_score": 48,
-        "last_reason": "General interview comments and retrospective remarks from former sporting director Igli Tare, lacking a concrete news event or decision."
+        "last_reason": "General comments and opinion from former sporting director Igli Tare regarding his future projects, lacking a concrete news development."
       },
       "title:tare takes swipe at milan i want a project where you can really work": {
-        "count": 1,
+        "count": 2,
         "title": "Tare takes swipe at Milan: ‘I want a project where you can really work’",
         "link": "https://football-italia.net/tare-takes-swipe-at-milan-i-want-a-project",
         "last_score": 48,
-        "last_reason": "General interview comments and retrospective remarks from former sporting director Igli Tare, lacking a concrete news event or decision."
+        "last_reason": "General comments and opinion from former sporting director Igli Tare regarding his future projects, lacking a concrete news development."
       },
       "url:https://www.footballfancast.com/arne-engels-finished-at-west-ham-just-months-after-breaking-record": {
-        "count": 1,
+        "count": 2,
         "title": "£22m flop is officially finished at West Ham just months after breaking record",
         "link": "https://www.footballfancast.com/arne-engels-finished-at-west-ham-just-months-after-breaking-record",
-        "last_score": 35,
-        "last_reason": "Opinion-based editorial article discussing a player's form rather than an official transfer action or decision."
+        "last_score": 30,
+        "last_reason": "Opinion-based piece speculating on a player's future after a match without any official club announcement or decisive transfer negotiation."
       },
       "title:£22m flop is officially finished at west ham just months after breaking record": {
-        "count": 1,
+        "count": 2,
         "title": "£22m flop is officially finished at West Ham just months after breaking record",
         "link": "https://www.footballfancast.com/arne-engels-finished-at-west-ham-just-months-after-breaking-record",
-        "last_score": 35,
-        "last_reason": "Opinion-based editorial article discussing a player's form rather than an official transfer action or decision."
+        "last_score": 30,
+        "last_reason": "Opinion-based piece speculating on a player's future after a match without any official club announcement or decisive transfer negotiation."
       },
       "url:https://www.footballfancast.com/leeds-can-replace-gruev-with-move-to-sign-page": {
-        "count": 1,
+        "count": 2,
         "title": "Leeds can officially replace Gruev with move to sign £12m star",
         "link": "https://www.footballfancast.com/leeds-can-replace-gruev-with-move-to-sign-page",
         "last_score": 30,
-        "last_reason": "Speculative transfer interest piece without confirmed bids, negotiations, or official moves."
+        "last_reason": "Routine transfer speculation linking a player to Leeds United without a confirmed bid or advanced negotiation."
       },
       "title:leeds can officially replace gruev with move to sign £12m star": {
-        "count": 1,
+        "count": 2,
         "title": "Leeds can officially replace Gruev with move to sign £12m star",
         "link": "https://www.footballfancast.com/leeds-can-replace-gruev-with-move-to-sign-page",
         "last_score": 30,
-        "last_reason": "Speculative transfer interest piece without confirmed bids, negotiations, or official moves."
+        "last_reason": "Routine transfer speculation linking a player to Leeds United without a confirmed bid or advanced negotiation."
+      },
+      "url:https://frenchfootballweekly.com/2026/12/27/psg-flattering-words-from-luis-enrique-for-quentin-ndjantou": {
+        "count": 1,
+        "title": "PSG: flattering words from Luis Enrique for Quentin Ndjantou",
+        "link": "https://frenchfootballweekly.com/2026/12/27/psg-flattering-words-from-luis-enrique-for-quentin-ndjantou",
+        "last_score": 33,
+        "last_reason": "Managerial praise for a young player, representing routine press comments rather than major club news."
+      },
+      "title:psg flattering words from luis enrique for quentin ndjantou": {
+        "count": 1,
+        "title": "PSG: flattering words from Luis Enrique for Quentin Ndjantou",
+        "link": "https://frenchfootballweekly.com/2026/12/27/psg-flattering-words-from-luis-enrique-for-quentin-ndjantou",
+        "last_score": 33,
+        "last_reason": "Managerial praise for a young player, representing routine press comments rather than major club news."
       }
     },
     "blacklist": {
@@ -31838,6 +31852,42 @@
         "link": "https://www.football365.com/news/gary-neville-disappointed-man-utd-two-signings-january",
         "rejections": 2,
         "reason": "Routine pundit opinion and transfer wish list from Gary Neville."
+      },
+      "url:https://football-italia.net/tare-takes-swipe-at-milan-i-want-a-project": {
+        "title": "Tare takes swipe at Milan: ‘I want a project where you can really work’",
+        "link": "https://football-italia.net/tare-takes-swipe-at-milan-i-want-a-project",
+        "rejections": 2,
+        "reason": "General comments and opinion from former sporting director Igli Tare regarding his future projects, lacking a concrete news development."
+      },
+      "title:tare takes swipe at milan i want a project where you can really work": {
+        "title": "Tare takes swipe at Milan: ‘I want a project where you can really work’",
+        "link": "https://football-italia.net/tare-takes-swipe-at-milan-i-want-a-project",
+        "rejections": 2,
+        "reason": "General comments and opinion from former sporting director Igli Tare regarding his future projects, lacking a concrete news development."
+      },
+      "url:https://www.footballfancast.com/arne-engels-finished-at-west-ham-just-months-after-breaking-record": {
+        "title": "£22m flop is officially finished at West Ham just months after breaking record",
+        "link": "https://www.footballfancast.com/arne-engels-finished-at-west-ham-just-months-after-breaking-record",
+        "rejections": 2,
+        "reason": "Opinion-based piece speculating on a player's future after a match without any official club announcement or decisive transfer negotiation."
+      },
+      "title:£22m flop is officially finished at west ham just months after breaking record": {
+        "title": "£22m flop is officially finished at West Ham just months after breaking record",
+        "link": "https://www.footballfancast.com/arne-engels-finished-at-west-ham-just-months-after-breaking-record",
+        "rejections": 2,
+        "reason": "Opinion-based piece speculating on a player's future after a match without any official club announcement or decisive transfer negotiation."
+      },
+      "url:https://www.footballfancast.com/leeds-can-replace-gruev-with-move-to-sign-page": {
+        "title": "Leeds can officially replace Gruev with move to sign £12m star",
+        "link": "https://www.footballfancast.com/leeds-can-replace-gruev-with-move-to-sign-page",
+        "rejections": 2,
+        "reason": "Routine transfer speculation linking a player to Leeds United without a confirmed bid or advanced negotiation."
+      },
+      "title:leeds can officially replace gruev with move to sign £12m star": {
+        "title": "Leeds can officially replace Gruev with move to sign £12m star",
+        "link": "https://www.footballfancast.com/leeds-can-replace-gruev-with-move-to-sign-page",
+        "rejections": 2,
+        "reason": "Routine transfer speculation linking a player to Leeds United without a confirmed bid or advanced negotiation."
       }
     }
   },
