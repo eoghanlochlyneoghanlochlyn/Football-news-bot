@@ -1,18 +1,4 @@
 {
-  "https://www.footballfancast.com/saved-by-gakpo-liverpool-isak-is-bench-bound": {
-    "title": "Saved by Gakpo: Liverpool star who lost the ball every 2 touches is bench-bound",
-    "normalized_title": "saved by gakpo liverpool star who lost the ball every 2 touches is bench-bound",
-    "source": "FootballFanCast",
-    "published": "2026-12-20T07:10:12+00:00",
-    "sent_at": "2026-12-20T07:11:04.015308+00:00"
-  },
-  "https://www.footballfancast.com/in-talks-everton-can-sign-moyes-own-version-of-lukaku-kofane": {
-    "title": "In talks: How Everton can sign Moyes his own version of Lukaku",
-    "normalized_title": "in talks how everton can sign moyes his own version of lukaku",
-    "source": "FootballFanCast",
-    "published": "2026-12-20T07:10:12+00:00",
-    "sent_at": "2026-12-20T07:11:12.327214+00:00"
-  },
   "https://www.footballfancast.com/as-bad-as-solanke-spurs-kudus-is-bench-bound-after-liverpool": {
     "title": "As bad as Solanke: 4/10 Spurs star is bench-bound after losing the ball 28x",
     "normalized_title": "as bad as solanke 4/10 spurs star is bench-bound after losing the ball 28x",
@@ -16844,32 +16830,32 @@
         "last_reason": "Retrospective and general feature article about managers sacked at Christmas, lacking hard new developmental facts about a current major club decision."
       },
       "url:https://www.footballfancast.com/worse-than-jacquet-liverpool-isak-is-heading-for-bench": {
-        "count": 1,
+        "count": 2,
         "title": "Worse than Jacquet: 3/10 Liverpool star is finally heading for the bench",
         "link": "https://www.footballfancast.com/worse-than-jacquet-liverpool-isak-is-heading-for-bench",
         "last_score": 38,
-        "last_reason": "Generic opinion piece and player rating following a match."
+        "last_reason": "Generic opinion piece and player rating following a match, lacking material news value."
       },
       "title:worse than jacquet 3/10 liverpool star is finally heading for the bench": {
-        "count": 1,
+        "count": 2,
         "title": "Worse than Jacquet: 3/10 Liverpool star is finally heading for the bench",
         "link": "https://www.footballfancast.com/worse-than-jacquet-liverpool-isak-is-heading-for-bench",
         "last_score": 38,
-        "last_reason": "Generic opinion piece and player rating following a match."
+        "last_reason": "Generic opinion piece and player rating following a match, lacking material news value."
       },
       "url:https://www.footballfancast.com/worse-than-kudus-spurs-williams-barnett-heading-for-bench-bournemouth": {
-        "count": 1,
+        "count": 2,
         "title": "Worse than Kudus: 4/10 Spurs star is heading for the bench after Bournemouth",
         "link": "https://www.footballfancast.com/worse-than-kudus-spurs-williams-barnett-heading-for-bench-bournemouth",
         "last_score": 30,
-        "last_reason": "Generic opinion piece and player rating following a match."
+        "last_reason": "Generic opinion piece and player ratings following a match, lacking material news value."
       },
       "title:worse than kudus 4/10 spurs star is heading for the bench after bournemouth": {
-        "count": 1,
+        "count": 2,
         "title": "Worse than Kudus: 4/10 Spurs star is heading for the bench after Bournemouth",
         "link": "https://www.footballfancast.com/worse-than-kudus-spurs-williams-barnett-heading-for-bench-bournemouth",
         "last_score": 30,
-        "last_reason": "Generic opinion piece and player rating following a match."
+        "last_reason": "Generic opinion piece and player ratings following a match, lacking material news value."
       }
     },
     "blacklist": {
@@ -30024,6 +30010,30 @@
         "link": "https://www.fourfourtwo.com/person/coaches-managers/what-its-like-to-be-a-football-manager-who-gets-sacked-at-christmas",
         "rejections": 2,
         "reason": "Retrospective and general feature article about managers sacked at Christmas, lacking hard new developmental facts about a current major club decision."
+      },
+      "url:https://www.footballfancast.com/worse-than-jacquet-liverpool-isak-is-heading-for-bench": {
+        "title": "Worse than Jacquet: 3/10 Liverpool star is finally heading for the bench",
+        "link": "https://www.footballfancast.com/worse-than-jacquet-liverpool-isak-is-heading-for-bench",
+        "rejections": 2,
+        "reason": "Generic opinion piece and player rating following a match, lacking material news value."
+      },
+      "title:worse than jacquet 3/10 liverpool star is finally heading for the bench": {
+        "title": "Worse than Jacquet: 3/10 Liverpool star is finally heading for the bench",
+        "link": "https://www.footballfancast.com/worse-than-jacquet-liverpool-isak-is-heading-for-bench",
+        "rejections": 2,
+        "reason": "Generic opinion piece and player rating following a match, lacking material news value."
+      },
+      "url:https://www.footballfancast.com/worse-than-kudus-spurs-williams-barnett-heading-for-bench-bournemouth": {
+        "title": "Worse than Kudus: 4/10 Spurs star is heading for the bench after Bournemouth",
+        "link": "https://www.footballfancast.com/worse-than-kudus-spurs-williams-barnett-heading-for-bench-bournemouth",
+        "rejections": 2,
+        "reason": "Generic opinion piece and player ratings following a match, lacking material news value."
+      },
+      "title:worse than kudus 4/10 spurs star is heading for the bench after bournemouth": {
+        "title": "Worse than Kudus: 4/10 Spurs star is heading for the bench after Bournemouth",
+        "link": "https://www.footballfancast.com/worse-than-kudus-spurs-williams-barnett-heading-for-bench-bournemouth",
+        "rejections": 2,
+        "reason": "Generic opinion piece and player ratings following a match, lacking material news value."
       }
     }
   },
