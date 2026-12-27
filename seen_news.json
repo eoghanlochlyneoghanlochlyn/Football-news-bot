@@ -1,11 +1,4 @@
 {
-  "https://www.101greatgoals.com/football/premier-league/ipswich-sack-oneil-amid-10-game-winless-run": {
-    "title": "Ipswich sack O’Neil amid 10-game winless run",
-    "normalized_title": "ipswich sack oneil amid 10-game winless run",
-    "source": "101 Great Goals",
-    "published": "2026-12-20T19:57:45+00:00",
-    "sent_at": "2026-12-20T20:01:39.861565+00:00"
-  },
   "https://www.bbc.co.uk/sport/football/videos/c9rkkm27rn2po": {
     "title": "Brighton dismantle Ipswich to bring O'Neil's reign to an end",
     "normalized_title": "brighton dismantle ipswich to bring oneils reign to an end",
@@ -17929,18 +17922,32 @@
         "last_reason": "Retrospective commentary from a former club official about a past transfer window rather than current news."
       },
       "url:https://bulinews.com/things-happen-football-clubs-pochettino-addresses-bayern-interest-rashford": {
-        "count": 1,
+        "count": 2,
         "title": "\"Things always happen at football clubs...\" – Pochettino addresses Bayern's interest in Rashford",
         "link": "https://bulinews.com/things-happen-football-clubs-pochettino-addresses-bayern-interest-rashford",
-        "last_score": 50,
-        "last_reason": "The summary is too vague and consists only of a manager addressing general transfer links without concrete news."
+        "last_score": 40,
+        "last_reason": "Vague manager comments addressing media reports and speculation without confirming any concrete bids or negotiations."
       },
       "title:things always happen at football clubs – pochettino addresses bayerns interest in rashford": {
-        "count": 1,
+        "count": 2,
         "title": "\"Things always happen at football clubs...\" – Pochettino addresses Bayern's interest in Rashford",
         "link": "https://bulinews.com/things-happen-football-clubs-pochettino-addresses-bayern-interest-rashford",
-        "last_score": 50,
-        "last_reason": "The summary is too vague and consists only of a manager addressing general transfer links without concrete news."
+        "last_score": 40,
+        "last_reason": "Vague manager comments addressing media reports and speculation without confirming any concrete bids or negotiations."
+      },
+      "url:https://www.caughtoffside.com/2026/12/27/chelsea-and-tottenham-target-e35m-striker-after-remarkable-24-goal-breakthrough-season": {
+        "count": 1,
+        "title": "Chelsea and Tottenham target €35m striker after remarkable 24-goal breakthrough season",
+        "link": "https://www.caughtoffside.com/2026/12/27/chelsea-and-tottenham-target-e35m-striker-after-remarkable-24-goal-breakthrough-season",
+        "last_score": 53,
+        "last_reason": "Routine transfer speculation regarding general interest from multiple clubs ahead of the January window."
+      },
+      "title:chelsea and tottenham target €35m striker after remarkable 24-goal breakthrough season": {
+        "count": 1,
+        "title": "Chelsea and Tottenham target €35m striker after remarkable 24-goal breakthrough season",
+        "link": "https://www.caughtoffside.com/2026/12/27/chelsea-and-tottenham-target-e35m-striker-after-remarkable-24-goal-breakthrough-season",
+        "last_score": 53,
+        "last_reason": "Routine transfer speculation regarding general interest from multiple clubs ahead of the January window."
       }
     },
     "blacklist": {
@@ -32763,6 +32770,18 @@
         "link": "https://bulinews.com/salihamidzic-reveals-why-bayern-couldn-afford-haaland-despite-60m-release-clause",
         "rejections": 2,
         "reason": "Retrospective commentary from a former club official about a past transfer window rather than current news."
+      },
+      "url:https://bulinews.com/things-happen-football-clubs-pochettino-addresses-bayern-interest-rashford": {
+        "title": "\"Things always happen at football clubs...\" – Pochettino addresses Bayern's interest in Rashford",
+        "link": "https://bulinews.com/things-happen-football-clubs-pochettino-addresses-bayern-interest-rashford",
+        "rejections": 2,
+        "reason": "Vague manager comments addressing media reports and speculation without confirming any concrete bids or negotiations."
+      },
+      "title:things always happen at football clubs – pochettino addresses bayerns interest in rashford": {
+        "title": "\"Things always happen at football clubs...\" – Pochettino addresses Bayern's interest in Rashford",
+        "link": "https://bulinews.com/things-happen-football-clubs-pochettino-addresses-bayern-interest-rashford",
+        "rejections": 2,
+        "reason": "Vague manager comments addressing media reports and speculation without confirming any concrete bids or negotiations."
       }
     }
   },
