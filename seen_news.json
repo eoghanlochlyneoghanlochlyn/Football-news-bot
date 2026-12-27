@@ -17789,18 +17789,32 @@
         "last_reason": "The item focuses on a player's return from injury and a fantasy football reference, lacking major standalone news significance."
       },
       "url:https://football-italia.net/chiellini-backs-scaroni-time-to-stop-looking": {
-        "count": 1,
+        "count": 2,
         "title": "Chiellini backs Scaroni: ‘Time to stop looking at the past’",
         "link": "https://football-italia.net/chiellini-backs-scaroni-time-to-stop-looking",
-        "last_score": 60,
-        "last_reason": "Routine administrative and political comments within Italian football governance rather than major actionable news."
+        "last_score": 65,
+        "last_reason": "Administrative election comments and executive disagreements within a national federation represent routine institutional politics rather than a major governance crisis or decisive development."
       },
       "title:chiellini backs scaroni time to stop looking at the past": {
-        "count": 1,
+        "count": 2,
         "title": "Chiellini backs Scaroni: ‘Time to stop looking at the past’",
         "link": "https://football-italia.net/chiellini-backs-scaroni-time-to-stop-looking",
-        "last_score": 60,
-        "last_reason": "Routine administrative and political comments within Italian football governance rather than major actionable news."
+        "last_score": 65,
+        "last_reason": "Administrative election comments and executive disagreements within a national federation represent routine institutional politics rather than a major governance crisis or decisive development."
+      },
+      "url:https://www.caughtoffside.com/2026/12/27/for-sure-chelsea-boss-xabi-alonso-delivers-major-transfer-blow-to-man-united-and-liverpool": {
+        "count": 1,
+        "title": "“For sure…”: Chelsea boss Xabi Alonso delivers major transfer blow to Man United and Liverpool",
+        "link": "https://www.caughtoffside.com/2026/12/27/for-sure-chelsea-boss-xabi-alonso-delivers-major-transfer-blow-to-man-united-and-liverpool",
+        "last_score": 63,
+        "last_reason": "Managerial comments confirming a player will stay do not constitute a completed transfer, major bid, or club decision of sufficient magnitude to meet the threshold."
+      },
+      "title:for sure… chelsea boss xabi alonso delivers major transfer blow to man united and liverpool": {
+        "count": 1,
+        "title": "“For sure…”: Chelsea boss Xabi Alonso delivers major transfer blow to Man United and Liverpool",
+        "link": "https://www.caughtoffside.com/2026/12/27/for-sure-chelsea-boss-xabi-alonso-delivers-major-transfer-blow-to-man-united-and-liverpool",
+        "last_score": 63,
+        "last_reason": "Managerial comments confirming a player will stay do not constitute a completed transfer, major bid, or club decision of sufficient magnitude to meet the threshold."
       }
     },
     "blacklist": {
@@ -32491,6 +32505,18 @@
         "link": "https://www.bbc.co.uk/sport/football/articles/cwm221j3nvvjo",
         "rejections": 2,
         "reason": "The item focuses on a player's return from injury and a fantasy football reference, lacking major standalone news significance."
+      },
+      "url:https://football-italia.net/chiellini-backs-scaroni-time-to-stop-looking": {
+        "title": "Chiellini backs Scaroni: ‘Time to stop looking at the past’",
+        "link": "https://football-italia.net/chiellini-backs-scaroni-time-to-stop-looking",
+        "rejections": 2,
+        "reason": "Administrative election comments and executive disagreements within a national federation represent routine institutional politics rather than a major governance crisis or decisive development."
+      },
+      "title:chiellini backs scaroni time to stop looking at the past": {
+        "title": "Chiellini backs Scaroni: ‘Time to stop looking at the past’",
+        "link": "https://football-italia.net/chiellini-backs-scaroni-time-to-stop-looking",
+        "rejections": 2,
+        "reason": "Administrative election comments and executive disagreements within a national federation represent routine institutional politics rather than a major governance crisis or decisive development."
       }
     }
   },
