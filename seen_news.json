@@ -17927,6 +17927,20 @@
         "link": "https://bulinews.com/salihamidzic-reveals-why-bayern-couldn-afford-haaland-despite-60m-release-clause",
         "last_score": 48,
         "last_reason": "Retrospective commentary from a former club official about a past transfer window rather than current news."
+      },
+      "url:https://bulinews.com/things-happen-football-clubs-pochettino-addresses-bayern-interest-rashford": {
+        "count": 1,
+        "title": "\"Things always happen at football clubs...\" – Pochettino addresses Bayern's interest in Rashford",
+        "link": "https://bulinews.com/things-happen-football-clubs-pochettino-addresses-bayern-interest-rashford",
+        "last_score": 50,
+        "last_reason": "The summary is too vague and consists only of a manager addressing general transfer links without concrete news."
+      },
+      "title:things always happen at football clubs – pochettino addresses bayerns interest in rashford": {
+        "count": 1,
+        "title": "\"Things always happen at football clubs...\" – Pochettino addresses Bayern's interest in Rashford",
+        "link": "https://bulinews.com/things-happen-football-clubs-pochettino-addresses-bayern-interest-rashford",
+        "last_score": 50,
+        "last_reason": "The summary is too vague and consists only of a manager addressing general transfer links without concrete news."
       }
     },
     "blacklist": {
@@ -34809,5 +34823,12 @@
     "source": "Football Italia",
     "published": "2026-12-27T19:35:00+00:00",
     "sent_at": "2026-12-27T19:36:16.587676+00:00"
+  },
+  "https://football-italia.net/galliani-tells-mancini-you-must-think-italy": {
+    "title": "Galliani tells Mancini: ‘You must think about winning Euro 2028 from morning to night’",
+    "normalized_title": "galliani tells mancini you must think about winning euro 2028 from morning to night",
+    "source": "Football Italia",
+    "published": "2026-12-27T19:56:00+00:00",
+    "sent_at": "2026-12-27T20:01:50.797140+00:00"
   }
 }
