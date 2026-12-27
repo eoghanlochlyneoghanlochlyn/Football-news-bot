@@ -1,18 +1,4 @@
 {
-  "https://www.football365.com/news/six-man-utd-stars-leave-january-shock-swap-deal-on-first-pochettino-signing": {
-    "title": "SIX Man Utd stars could leave in January with shock swap deal ON for potential first Pochettino signing",
-    "normalized_title": "six man utd stars could leave in january with shock swap deal on for potential first pochettino signing",
-    "source": "Football365",
-    "published": "2026-12-20T10:19:33+00:00",
-    "sent_at": "2026-12-20T10:21:04.118229+00:00"
-  },
-  "https://as.com/futbol/primera/fort-encajar-dos-goles-tan-rapido-no-es-la-forma-de-venir-a-jugar-a-barcelona-f202612-n": {
-    "title": "Fort: “Encajar dos goles tan rápido no es la forma de venir a jugar a Barcelona”",
-    "normalized_title": "fort encajar dos goles tan rápido no es la forma de venir a jugar a barcelona",
-    "source": "AS - Barcelona",
-    "published": "2026-12-20T10:17:51+00:00",
-    "sent_at": "2026-12-20T10:25:59.035896+00:00"
-  },
   "https://www.caughtoffside.com/2026/12/20/van-dijk-emerges-as-top-target-of-european-giants-liverpool": {
     "title": "Van Dijk emerges as top target of European giants amid contract uncertainty at Liverpool",
     "normalized_title": "van dijk emerges as top target of european giants amid contract uncertainty at liverpool",
@@ -17054,18 +17040,32 @@
         "last_reason": "General scouting interest and release clause mentions without a concrete bid or official negotiation."
       },
       "url:https://frenchfootballweekly.com/2026/12/27/psg-has-made-a-strong-decision-for-its-future-stadium": {
-        "count": 1,
+        "count": 2,
         "title": "PSG has made a strong decision for its future stadium",
         "link": "https://frenchfootballweekly.com/2026/12/27/psg-has-made-a-strong-decision-for-its-future-stadium",
-        "last_score": 68,
-        "last_reason": "The summary states that a decision on PSG's future stadium is not immediate, lacking definitive news value."
+        "last_score": 48,
+        "last_reason": "The summary lacks specific details regarding PSG's stadium decision, making it too vague to meet the importance threshold."
       },
       "title:psg has made a strong decision for its future stadium": {
-        "count": 1,
+        "count": 2,
         "title": "PSG has made a strong decision for its future stadium",
         "link": "https://frenchfootballweekly.com/2026/12/27/psg-has-made-a-strong-decision-for-its-future-stadium",
-        "last_score": 68,
-        "last_reason": "The summary states that a decision on PSG's future stadium is not immediate, lacking definitive news value."
+        "last_score": 48,
+        "last_reason": "The summary lacks specific details regarding PSG's stadium decision, making it too vague to meet the importance threshold."
+      },
+      "url:https://bulinews.com/koln-looking-offload-8m-middlesbrough-flop": {
+        "count": 1,
+        "title": "Köln looking to offload €8m Middlesbrough flop in January",
+        "link": "https://bulinews.com/koln-looking-offload-8m-middlesbrough-flop",
+        "last_score": 45,
+        "last_reason": "Routine transfer speculation regarding a potential loan move for an out-of-favour player does not meet the high-value threshold."
+      },
+      "title:köln looking to offload €8m middlesbrough flop in january": {
+        "count": 1,
+        "title": "Köln looking to offload €8m Middlesbrough flop in January",
+        "link": "https://bulinews.com/koln-looking-offload-8m-middlesbrough-flop",
+        "last_score": 45,
+        "last_reason": "Routine transfer speculation regarding a potential loan move for an out-of-favour player does not meet the high-value threshold."
       }
     },
     "blacklist": {
@@ -30652,6 +30652,18 @@
         "link": "https://www.caughtoffside.com/2026/12/27/arsenal-liverpool-scout-one-of-the-best-spaniards",
         "rejections": 2,
         "reason": "General scouting interest and release clause mentions without a concrete bid or official negotiation."
+      },
+      "url:https://frenchfootballweekly.com/2026/12/27/psg-has-made-a-strong-decision-for-its-future-stadium": {
+        "title": "PSG has made a strong decision for its future stadium",
+        "link": "https://frenchfootballweekly.com/2026/12/27/psg-has-made-a-strong-decision-for-its-future-stadium",
+        "rejections": 2,
+        "reason": "The summary lacks specific details regarding PSG's stadium decision, making it too vague to meet the importance threshold."
+      },
+      "title:psg has made a strong decision for its future stadium": {
+        "title": "PSG has made a strong decision for its future stadium",
+        "link": "https://frenchfootballweekly.com/2026/12/27/psg-has-made-a-strong-decision-for-its-future-stadium",
+        "rejections": 2,
+        "reason": "The summary lacks specific details regarding PSG's stadium decision, making it too vague to meet the importance threshold."
       }
     }
   },
