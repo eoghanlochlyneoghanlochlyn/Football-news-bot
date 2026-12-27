@@ -17957,32 +17957,32 @@
         "last_reason": "Vague clickbait headline and summary about Franco Mastantuono's future without concrete developments or details."
       },
       "url:https://www.footballfancast.com/better-than-rashford-man-utd-dorgu-is-officially-undroppable": {
-        "count": 1,
+        "count": 2,
         "title": "Better than Rashford: Man Utd star who won 12 duels is officially undroppable",
         "link": "https://www.footballfancast.com/better-than-rashford-man-utd-dorgu-is-officially-undroppable",
-        "last_score": 38,
-        "last_reason": "Opinion-based article discussing player performance and tactical selection rather than a verified club decision or major news event."
+        "last_score": 43,
+        "last_reason": "Generic opinion piece and player praise without substantial news value."
       },
       "title:better than rashford man utd star who won 12 duels is officially undroppable": {
-        "count": 1,
+        "count": 2,
         "title": "Better than Rashford: Man Utd star who won 12 duels is officially undroppable",
         "link": "https://www.footballfancast.com/better-than-rashford-man-utd-dorgu-is-officially-undroppable",
-        "last_score": 38,
-        "last_reason": "Opinion-based article discussing player performance and tactical selection rather than a verified club decision or major news event."
+        "last_score": 43,
+        "last_reason": "Generic opinion piece and player praise without substantial news value."
       },
       "url:https://www.footballfancast.com/liverpool-jeremie-frimpong-the-key-to-unlocking-barcola": {
-        "count": 1,
+        "count": 2,
         "title": "£29m Liverpool star has just become the key to finally unlocking Barcola",
         "link": "https://www.footballfancast.com/liverpool-jeremie-frimpong-the-key-to-unlocking-barcola",
-        "last_score": 33,
-        "last_reason": "Speculative and opinion-driven analysis regarding player performance and tactical combinations without any concrete club news or official development."
+        "last_score": 38,
+        "last_reason": "Speculative tactical opinion piece lacking concrete club or transfer news."
       },
       "title:£29m liverpool star has just become the key to finally unlocking barcola": {
-        "count": 1,
+        "count": 2,
         "title": "£29m Liverpool star has just become the key to finally unlocking Barcola",
         "link": "https://www.footballfancast.com/liverpool-jeremie-frimpong-the-key-to-unlocking-barcola",
-        "last_score": 33,
-        "last_reason": "Speculative and opinion-driven analysis regarding player performance and tactical combinations without any concrete club news or official development."
+        "last_score": 38,
+        "last_reason": "Speculative tactical opinion piece lacking concrete club or transfer news."
       }
     },
     "blacklist": {
@@ -32877,6 +32877,30 @@
         "link": "https://frenchfootballweekly.com/2026/12/27/real-madrid-huge-twist-in-the-future-of-franco-mastantuono",
         "rejections": 2,
         "reason": "Vague clickbait headline and summary about Franco Mastantuono's future without concrete developments or details."
+      },
+      "url:https://www.footballfancast.com/better-than-rashford-man-utd-dorgu-is-officially-undroppable": {
+        "title": "Better than Rashford: Man Utd star who won 12 duels is officially undroppable",
+        "link": "https://www.footballfancast.com/better-than-rashford-man-utd-dorgu-is-officially-undroppable",
+        "rejections": 2,
+        "reason": "Generic opinion piece and player praise without substantial news value."
+      },
+      "title:better than rashford man utd star who won 12 duels is officially undroppable": {
+        "title": "Better than Rashford: Man Utd star who won 12 duels is officially undroppable",
+        "link": "https://www.footballfancast.com/better-than-rashford-man-utd-dorgu-is-officially-undroppable",
+        "rejections": 2,
+        "reason": "Generic opinion piece and player praise without substantial news value."
+      },
+      "url:https://www.footballfancast.com/liverpool-jeremie-frimpong-the-key-to-unlocking-barcola": {
+        "title": "£29m Liverpool star has just become the key to finally unlocking Barcola",
+        "link": "https://www.footballfancast.com/liverpool-jeremie-frimpong-the-key-to-unlocking-barcola",
+        "rejections": 2,
+        "reason": "Speculative tactical opinion piece lacking concrete club or transfer news."
+      },
+      "title:£29m liverpool star has just become the key to finally unlocking barcola": {
+        "title": "£29m Liverpool star has just become the key to finally unlocking Barcola",
+        "link": "https://www.footballfancast.com/liverpool-jeremie-frimpong-the-key-to-unlocking-barcola",
+        "rejections": 2,
+        "reason": "Speculative tactical opinion piece lacking concrete club or transfer news."
       }
     }
   },
