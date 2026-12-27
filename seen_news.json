@@ -1,25 +1,4 @@
 {
-  "https://www.footballfancast.com/arsenal-transfer-talks-to-sign-malen-gyokeres-upgrade": {
-    "title": "Arsenal have held talks to sign a 19-goal Gyokeres upgrade",
-    "normalized_title": "arsenal have held talks to sign a 19-goal gyokeres upgrade",
-    "source": "FootballFanCast",
-    "published": "2026-12-20T09:10:12+00:00",
-    "sent_at": "2026-12-20T09:11:30.449984+00:00"
-  },
-  "https://www.footballfancast.com/chelsea-have-already-signed-the-dream-moises-caicedo-replacement": {
-    "title": "Chelsea have already signed the dream Moises Caicedo replacement",
-    "normalized_title": "chelsea have already signed the dream moises caicedo replacement",
-    "source": "FootballFanCast",
-    "published": "2026-12-20T09:10:12+00:00",
-    "sent_at": "2026-12-20T09:11:37.655459+00:00"
-  },
-  "https://www.football365.com/news/mailbox-liverpool-beat-arsenal-win-premier-league-var-real-reason-psg-selling-barcola": {
-    "title": "Liverpool to beat Arsenal to win Premier League thanks to VAR amid real reason for PSG selling Barcola",
-    "normalized_title": "liverpool to beat arsenal to win premier league thanks to var amid real reason for psg selling barcola",
-    "source": "Football365",
-    "published": "2026-12-20T09:10:05+00:00",
-    "sent_at": "2026-12-20T09:15:58.189776+00:00"
-  },
   "https://football-italia.net/atalanta-vs-napoli-probable-xi-where-to-watch": {
     "title": "Serie A: Atalanta vs. Napoli – Probable line-ups and where to watch on TV",
     "normalized_title": "serie a atalanta vs napoli – probable line-ups and where to watch on tv",
@@ -17005,46 +16984,46 @@
         "last_reason": "Speculation and confirmation of interest regarding Mahamadou Nagida without a concrete bid or official agreement."
       },
       "url:https://www.footballfancast.com/embarrassed-by-manzambi-leeds-longstaff-becoming-new-aaronson": {
-        "count": 1,
+        "count": 2,
         "title": "Embarrassed by Manzambi: 5/10 Leeds star is quickly becoming the new Aaronson",
         "link": "https://www.footballfancast.com/embarrassed-by-manzambi-leeds-longstaff-becoming-new-aaronson",
-        "last_score": 20,
-        "last_reason": "Opinion piece and player ratings following a match, which is excluded under editorial guidelines."
+        "last_score": 30,
+        "last_reason": "Routine player criticism, opinion piece, and match reaction without significant news value."
       },
       "title:embarrassed by manzambi 5/10 leeds star is quickly becoming the new aaronson": {
-        "count": 1,
+        "count": 2,
         "title": "Embarrassed by Manzambi: 5/10 Leeds star is quickly becoming the new Aaronson",
         "link": "https://www.footballfancast.com/embarrassed-by-manzambi-leeds-longstaff-becoming-new-aaronson",
-        "last_score": 20,
-        "last_reason": "Opinion piece and player ratings following a match, which is excluded under editorial guidelines."
+        "last_score": 30,
+        "last_reason": "Routine player criticism, opinion piece, and match reaction without significant news value."
       },
       "url:https://www.footballfancast.com/arsenal-have-held-talks-to-re-sign-malen-upgrade-on-kai-havertz": {
-        "count": 1,
+        "count": 2,
         "title": "Arsenal have held talks to re-sign a £71m upgrade on Kai Havertz",
         "link": "https://www.footballfancast.com/arsenal-have-held-talks-to-re-sign-malen-upgrade-on-kai-havertz",
-        "last_score": 43,
-        "last_reason": "Vague transfer speculation about talks to re-sign an unnamed player without concrete official developments."
+        "last_score": 33,
+        "last_reason": "Speculative transfer report and opinion piece regarding Arsenal's attack."
       },
       "title:arsenal have held talks to re-sign a £71m upgrade on kai havertz": {
-        "count": 1,
+        "count": 2,
         "title": "Arsenal have held talks to re-sign a £71m upgrade on Kai Havertz",
         "link": "https://www.footballfancast.com/arsenal-have-held-talks-to-re-sign-malen-upgrade-on-kai-havertz",
-        "last_score": 43,
-        "last_reason": "Vague transfer speculation about talks to re-sign an unnamed player without concrete official developments."
+        "last_score": 33,
+        "last_reason": "Speculative transfer report and opinion piece regarding Arsenal's attack."
       },
       "url:https://www.footballfancast.com/man-utd-must-regret-selling-mega-luke-shaw-upgrade": {
-        "count": 1,
+        "count": 2,
         "title": "Sold for £5m: Man Utd must regret selling mega Luke Shaw upgrade",
         "link": "https://www.footballfancast.com/man-utd-must-regret-selling-mega-luke-shaw-upgrade",
-        "last_score": 33,
-        "last_reason": "Opinion and retrospective commentary regarding a former player sale."
+        "last_score": 28,
+        "last_reason": "Retrospective opinion piece on past player sales without breaking news value."
       },
       "title:sold for £5m man utd must regret selling mega luke shaw upgrade": {
-        "count": 1,
+        "count": 2,
         "title": "Sold for £5m: Man Utd must regret selling mega Luke Shaw upgrade",
         "link": "https://www.footballfancast.com/man-utd-must-regret-selling-mega-luke-shaw-upgrade",
-        "last_score": 33,
-        "last_reason": "Opinion and retrospective commentary regarding a former player sale."
+        "last_score": 28,
+        "last_reason": "Retrospective opinion piece on past player sales without breaking news value."
       }
     },
     "blacklist": {
@@ -30487,6 +30466,42 @@
         "link": "https://www.football365.com/news/man-utd-transfer-romano-rennes-decision-selling-aboubakar-nagida",
         "rejections": 2,
         "reason": "Speculation and confirmation of interest regarding Mahamadou Nagida without a concrete bid or official agreement."
+      },
+      "url:https://www.footballfancast.com/embarrassed-by-manzambi-leeds-longstaff-becoming-new-aaronson": {
+        "title": "Embarrassed by Manzambi: 5/10 Leeds star is quickly becoming the new Aaronson",
+        "link": "https://www.footballfancast.com/embarrassed-by-manzambi-leeds-longstaff-becoming-new-aaronson",
+        "rejections": 2,
+        "reason": "Routine player criticism, opinion piece, and match reaction without significant news value."
+      },
+      "title:embarrassed by manzambi 5/10 leeds star is quickly becoming the new aaronson": {
+        "title": "Embarrassed by Manzambi: 5/10 Leeds star is quickly becoming the new Aaronson",
+        "link": "https://www.footballfancast.com/embarrassed-by-manzambi-leeds-longstaff-becoming-new-aaronson",
+        "rejections": 2,
+        "reason": "Routine player criticism, opinion piece, and match reaction without significant news value."
+      },
+      "url:https://www.footballfancast.com/arsenal-have-held-talks-to-re-sign-malen-upgrade-on-kai-havertz": {
+        "title": "Arsenal have held talks to re-sign a £71m upgrade on Kai Havertz",
+        "link": "https://www.footballfancast.com/arsenal-have-held-talks-to-re-sign-malen-upgrade-on-kai-havertz",
+        "rejections": 2,
+        "reason": "Speculative transfer report and opinion piece regarding Arsenal's attack."
+      },
+      "title:arsenal have held talks to re-sign a £71m upgrade on kai havertz": {
+        "title": "Arsenal have held talks to re-sign a £71m upgrade on Kai Havertz",
+        "link": "https://www.footballfancast.com/arsenal-have-held-talks-to-re-sign-malen-upgrade-on-kai-havertz",
+        "rejections": 2,
+        "reason": "Speculative transfer report and opinion piece regarding Arsenal's attack."
+      },
+      "url:https://www.footballfancast.com/man-utd-must-regret-selling-mega-luke-shaw-upgrade": {
+        "title": "Sold for £5m: Man Utd must regret selling mega Luke Shaw upgrade",
+        "link": "https://www.footballfancast.com/man-utd-must-regret-selling-mega-luke-shaw-upgrade",
+        "rejections": 2,
+        "reason": "Retrospective opinion piece on past player sales without breaking news value."
+      },
+      "title:sold for £5m man utd must regret selling mega luke shaw upgrade": {
+        "title": "Sold for £5m: Man Utd must regret selling mega Luke Shaw upgrade",
+        "link": "https://www.footballfancast.com/man-utd-must-regret-selling-mega-luke-shaw-upgrade",
+        "rejections": 2,
+        "reason": "Retrospective opinion piece on past player sales without breaking news value."
       }
     }
   },
