@@ -1,11 +1,4 @@
 {
-  "https://www.transfermarkt.co.uk/thierry-henry-24th-arsenals-100-most-valuable-players-in-history-ranked/view/news/492549": {
-    "title": "Thierry Henry 24th: Arsenal's 100 most valuable players in history ranked",
-    "normalized_title": "thierry henry 24th arsenals 100 most valuable players in history ranked",
-    "source": "Transfermarkt",
-    "published": "2026-12-20T09:00:00+00:00",
-    "sent_at": "2026-12-20T09:01:08.811490+00:00"
-  },
   "https://football-italia.net/todays-papers-spallettis-juventus-silence-roma": {
     "title": "Today’s Papers – Spalletti’s Juventus silence Roma, Gila season over",
     "normalized_title": "todays papers – spallettis juventus silence roma gila season over",
@@ -17026,18 +17019,18 @@
         "last_reason": "Unsubstantiated transfer speculation regarding Alejandro Balde being offered to Liverpool."
       },
       "url:https://football-italia.net/maresca-donnarumma-rest-latest-howler": {
-        "count": 1,
+        "count": 2,
         "title": "Maresca admits Donnarumma might need ‘rest’ after latest howler",
         "link": "https://football-italia.net/maresca-donnarumma-rest-latest-howler",
-        "last_score": 65,
-        "last_reason": "Routine post-match manager comments regarding a player making mistakes and potentially needing a rest, lacking a definitive squad decision or disciplinary action."
+        "last_score": 68,
+        "last_reason": "Discusses post-match manager comments regarding a player's recent mistakes and potential rest, which falls under routine press conference reactions rather than a definitive club decision or disciplinary action."
       },
       "title:maresca admits donnarumma might need rest after latest howler": {
-        "count": 1,
+        "count": 2,
         "title": "Maresca admits Donnarumma might need ‘rest’ after latest howler",
         "link": "https://football-italia.net/maresca-donnarumma-rest-latest-howler",
-        "last_score": 65,
-        "last_reason": "Routine post-match manager comments regarding a player making mistakes and potentially needing a rest, lacking a definitive squad decision or disciplinary action."
+        "last_score": 68,
+        "last_reason": "Discusses post-match manager comments regarding a player's recent mistakes and potential rest, which falls under routine press conference reactions rather than a definitive club decision or disciplinary action."
       }
     },
     "blacklist": {
@@ -30444,6 +30437,18 @@
         "link": "https://thehardtackle.com/transfer-news/2026/12/27/alejandro-balde-set-for-showdown-talks-with-joan-laporta-offered-to-liverpool",
         "rejections": 2,
         "reason": "Unsubstantiated transfer speculation regarding Alejandro Balde being offered to Liverpool."
+      },
+      "url:https://football-italia.net/maresca-donnarumma-rest-latest-howler": {
+        "title": "Maresca admits Donnarumma might need ‘rest’ after latest howler",
+        "link": "https://football-italia.net/maresca-donnarumma-rest-latest-howler",
+        "rejections": 2,
+        "reason": "Discusses post-match manager comments regarding a player's recent mistakes and potential rest, which falls under routine press conference reactions rather than a definitive club decision or disciplinary action."
+      },
+      "title:maresca admits donnarumma might need rest after latest howler": {
+        "title": "Maresca admits Donnarumma might need ‘rest’ after latest howler",
+        "link": "https://football-italia.net/maresca-donnarumma-rest-latest-howler",
+        "rejections": 2,
+        "reason": "Discusses post-match manager comments regarding a player's recent mistakes and potential rest, which falls under routine press conference reactions rather than a definitive club decision or disciplinary action."
       }
     }
   },
