@@ -17880,46 +17880,46 @@
         "last_reason": "Routine holiday updates about players are lifestyle content and do not meet the news value threshold."
       },
       "url:https://bulinews.com/lothar-matthaus-picks-his-bundesliga-team-and-coach-the-season-far": {
-        "count": 1,
+        "count": 2,
         "title": "Lothar Matthäus picks his Bundesliga team and coach of the season so far",
         "link": "https://bulinews.com/lothar-matthaus-picks-his-bundesliga-team-and-coach-the-season-far",
         "last_score": 20,
-        "last_reason": "Generic opinion piece containing a pundit's team of the season selection, lacking significant news value."
+        "last_reason": "Generic pundit opinion and team selection, lacking major news value."
       },
       "title:lothar matthäus picks his bundesliga team and coach of the season so far": {
-        "count": 1,
+        "count": 2,
         "title": "Lothar Matthäus picks his Bundesliga team and coach of the season so far",
         "link": "https://bulinews.com/lothar-matthaus-picks-his-bundesliga-team-and-coach-the-season-far",
         "last_score": 20,
-        "last_reason": "Generic opinion piece containing a pundit's team of the season selection, lacking significant news value."
+        "last_reason": "Generic pundit opinion and team selection, lacking major news value."
       },
       "url:https://www.101greatgoals.com/football/premier-league/harry-maguire-old-trafford-man-utd-christmas-win": {
-        "count": 1,
+        "count": 2,
         "title": "Harry Maguire hails Old Trafford as ‘always with us’ as Manchester United enjoy Christmas boost",
         "link": "https://www.101greatgoals.com/football/premier-league/harry-maguire-old-trafford-man-utd-christmas-win",
         "last_score": 23,
-        "last_reason": "Routine player quotes and festive comments without significant club or match news."
+        "last_reason": "Routine player interview quotes and promotional content."
       },
       "title:harry maguire hails old trafford as always with us as manchester united enjoy christmas boost": {
-        "count": 1,
+        "count": 2,
         "title": "Harry Maguire hails Old Trafford as ‘always with us’ as Manchester United enjoy Christmas boost",
         "link": "https://www.101greatgoals.com/football/premier-league/harry-maguire-old-trafford-man-utd-christmas-win",
         "last_score": 23,
-        "last_reason": "Routine player quotes and festive comments without significant club or match news."
+        "last_reason": "Routine player interview quotes and promotional content."
       },
       "url:https://www.footballfancast.com/spurs-can-replace-marmoush-in-january-with-deal-for-thuram": {
-        "count": 1,
+        "count": 2,
         "title": "Spurs can replace Marmoush in January with deal for £50m striker",
         "link": "https://www.footballfancast.com/spurs-can-replace-marmoush-in-january-with-deal-for-thuram",
         "last_score": 35,
-        "last_reason": "Speculative transfer piece about potential replacements and vague interest rather than a confirmed deal or concrete negotiation."
+        "last_reason": "Speculative transfer target links and routine roster planning without a concrete bid or official negotiation."
       },
       "title:spurs can replace marmoush in january with deal for £50m striker": {
-        "count": 1,
+        "count": 2,
         "title": "Spurs can replace Marmoush in January with deal for £50m striker",
         "link": "https://www.footballfancast.com/spurs-can-replace-marmoush-in-january-with-deal-for-thuram",
         "last_score": 35,
-        "last_reason": "Speculative transfer piece about potential replacements and vague interest rather than a confirmed deal or concrete negotiation."
+        "last_reason": "Speculative transfer target links and routine roster planning without a concrete bid or official negotiation."
       }
     },
     "blacklist": {
@@ -32694,6 +32694,42 @@
         "link": "https://as.com/futbol/fotorrelato/asi-disfrutan-mbappe-y-vinicius-de-sus-vacaciones-navidenas-f202612-f",
         "rejections": 2,
         "reason": "Routine holiday updates about players are lifestyle content and do not meet the news value threshold."
+      },
+      "url:https://bulinews.com/lothar-matthaus-picks-his-bundesliga-team-and-coach-the-season-far": {
+        "title": "Lothar Matthäus picks his Bundesliga team and coach of the season so far",
+        "link": "https://bulinews.com/lothar-matthaus-picks-his-bundesliga-team-and-coach-the-season-far",
+        "rejections": 2,
+        "reason": "Generic pundit opinion and team selection, lacking major news value."
+      },
+      "title:lothar matthäus picks his bundesliga team and coach of the season so far": {
+        "title": "Lothar Matthäus picks his Bundesliga team and coach of the season so far",
+        "link": "https://bulinews.com/lothar-matthaus-picks-his-bundesliga-team-and-coach-the-season-far",
+        "rejections": 2,
+        "reason": "Generic pundit opinion and team selection, lacking major news value."
+      },
+      "url:https://www.101greatgoals.com/football/premier-league/harry-maguire-old-trafford-man-utd-christmas-win": {
+        "title": "Harry Maguire hails Old Trafford as ‘always with us’ as Manchester United enjoy Christmas boost",
+        "link": "https://www.101greatgoals.com/football/premier-league/harry-maguire-old-trafford-man-utd-christmas-win",
+        "rejections": 2,
+        "reason": "Routine player interview quotes and promotional content."
+      },
+      "title:harry maguire hails old trafford as always with us as manchester united enjoy christmas boost": {
+        "title": "Harry Maguire hails Old Trafford as ‘always with us’ as Manchester United enjoy Christmas boost",
+        "link": "https://www.101greatgoals.com/football/premier-league/harry-maguire-old-trafford-man-utd-christmas-win",
+        "rejections": 2,
+        "reason": "Routine player interview quotes and promotional content."
+      },
+      "url:https://www.footballfancast.com/spurs-can-replace-marmoush-in-january-with-deal-for-thuram": {
+        "title": "Spurs can replace Marmoush in January with deal for £50m striker",
+        "link": "https://www.footballfancast.com/spurs-can-replace-marmoush-in-january-with-deal-for-thuram",
+        "rejections": 2,
+        "reason": "Speculative transfer target links and routine roster planning without a concrete bid or official negotiation."
+      },
+      "title:spurs can replace marmoush in january with deal for £50m striker": {
+        "title": "Spurs can replace Marmoush in January with deal for £50m striker",
+        "link": "https://www.footballfancast.com/spurs-can-replace-marmoush-in-january-with-deal-for-thuram",
+        "rejections": 2,
+        "reason": "Speculative transfer target links and routine roster planning without a concrete bid or official negotiation."
       }
     }
   },
