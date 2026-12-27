@@ -17474,18 +17474,32 @@
         "last_reason": "Routine transfer speculation linking a player to Leeds United without a confirmed bid or advanced negotiation."
       },
       "url:https://frenchfootballweekly.com/2026/12/27/psg-flattering-words-from-luis-enrique-for-quentin-ndjantou": {
-        "count": 1,
+        "count": 2,
         "title": "PSG: flattering words from Luis Enrique for Quentin Ndjantou",
         "link": "https://frenchfootballweekly.com/2026/12/27/psg-flattering-words-from-luis-enrique-for-quentin-ndjantou",
-        "last_score": 33,
-        "last_reason": "Managerial praise for a young player, representing routine press comments rather than major club news."
+        "last_score": 48,
+        "last_reason": "Routine press-conference comments and praise for a youth player, lacking significant news value."
       },
       "title:psg flattering words from luis enrique for quentin ndjantou": {
-        "count": 1,
+        "count": 2,
         "title": "PSG: flattering words from Luis Enrique for Quentin Ndjantou",
         "link": "https://frenchfootballweekly.com/2026/12/27/psg-flattering-words-from-luis-enrique-for-quentin-ndjantou",
-        "last_score": 33,
-        "last_reason": "Managerial praise for a young player, representing routine press comments rather than major club news."
+        "last_score": 48,
+        "last_reason": "Routine press-conference comments and praise for a youth player, lacking significant news value."
+      },
+      "url:https://football-italia.net/inter-midfielder-stankovic-eyed-by-bologna": {
+        "count": 1,
+        "title": "Inter midfielder Stanković eyed by Bologna after Ferguson injury",
+        "link": "https://football-italia.net/inter-midfielder-stankovic-eyed-by-bologna",
+        "last_score": 63,
+        "last_reason": "Routine transfer speculation regarding a potential loan move without a confirmed bid or agreement."
+      },
+      "title:inter midfielder stanković eyed by bologna after ferguson injury": {
+        "count": 1,
+        "title": "Inter midfielder Stanković eyed by Bologna after Ferguson injury",
+        "link": "https://football-italia.net/inter-midfielder-stankovic-eyed-by-bologna",
+        "last_score": 63,
+        "last_reason": "Routine transfer speculation regarding a potential loan move without a confirmed bid or agreement."
       }
     },
     "blacklist": {
@@ -31888,6 +31902,18 @@
         "link": "https://www.footballfancast.com/leeds-can-replace-gruev-with-move-to-sign-page",
         "rejections": 2,
         "reason": "Routine transfer speculation linking a player to Leeds United without a confirmed bid or advanced negotiation."
+      },
+      "url:https://frenchfootballweekly.com/2026/12/27/psg-flattering-words-from-luis-enrique-for-quentin-ndjantou": {
+        "title": "PSG: flattering words from Luis Enrique for Quentin Ndjantou",
+        "link": "https://frenchfootballweekly.com/2026/12/27/psg-flattering-words-from-luis-enrique-for-quentin-ndjantou",
+        "rejections": 2,
+        "reason": "Routine press-conference comments and praise for a youth player, lacking significant news value."
+      },
+      "title:psg flattering words from luis enrique for quentin ndjantou": {
+        "title": "PSG: flattering words from Luis Enrique for Quentin Ndjantou",
+        "link": "https://frenchfootballweekly.com/2026/12/27/psg-flattering-words-from-luis-enrique-for-quentin-ndjantou",
+        "rejections": 2,
+        "reason": "Routine press-conference comments and praise for a youth player, lacking significant news value."
       }
     }
   },
