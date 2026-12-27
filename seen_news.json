@@ -1,18 +1,4 @@
 {
-  "https://www.footballfancast.com/liverpool-news-andy-robertson-rio-ngumoha-bayern-munich-transfer": {
-    "title": "Andy Robertson spotted advising Rio Ngumoha about leaving Liverpool (video)",
-    "normalized_title": "andy robertson spotted advising rio ngumoha about leaving liverpool video",
-    "source": "FootballFanCast",
-    "published": "2026-12-20T14:11:12+00:00",
-    "sent_at": "2026-12-20T14:16:14.393389+00:00"
-  },
-  "https://frenchfootballweekly.com/2026/12/20/serie-a-inter-milan-crushes-lecce": {
-    "title": "Serie A: Inter Milan crushes Lecce",
-    "normalized_title": "serie a inter milan crushes lecce",
-    "source": "French Football Weekly",
-    "published": "2026-12-20T14:20:24+00:00",
-    "sent_at": "2026-12-20T14:21:04.615647+00:00"
-  },
   "https://as.com/futbol/primera-rfef/sigue-en-directo-el-huesca-real-madrid-castilla-de-primera-rfef-f202612-d": {
     "title": "Sigue en directo el Huesca-Real Madrid Castilla de Primera RFEF",
     "normalized_title": "sigue en directo el huesca-real madrid castilla de primera rfef",
@@ -17164,6 +17150,20 @@
         "link": "https://www.101greatgoals.com/news/tip-of-the-day-hearts-chelsea-arsenal-football-treble",
         "last_score": 18,
         "last_reason": "Routine betting tips and promotional content, explicitly excluded by editorial rules."
+      },
+      "url:https://frenchfootballweekly.com/2026/12/27/villarreal-georges-mikautadze-is-driving-spain-crazy": {
+        "count": 1,
+        "title": "Villarreal: Georges Mikautadze is driving Spain crazy",
+        "link": "https://frenchfootballweekly.com/2026/12/27/villarreal-georges-mikautadze-is-driving-spain-crazy",
+        "last_score": 20,
+        "last_reason": "The summary is vague and lacks any significant news event, official transfer, or important club development."
+      },
+      "title:villarreal georges mikautadze is driving spain crazy": {
+        "count": 1,
+        "title": "Villarreal: Georges Mikautadze is driving Spain crazy",
+        "link": "https://frenchfootballweekly.com/2026/12/27/villarreal-georges-mikautadze-is-driving-spain-crazy",
+        "last_score": 20,
+        "last_reason": "The summary is vague and lacks any significant news event, official transfer, or important club development."
       }
     },
     "blacklist": {
