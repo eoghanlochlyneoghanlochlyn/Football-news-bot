@@ -1,18 +1,4 @@
 {
-  "https://thehardtackle.com/opinion/more-than-three-points-manchester-united-face-a-defining-run-after-arsenal": {
-    "title": "More than three points: Manchester United face a defining run after Arsenal",
-    "normalized_title": "more than three points manchester united face a defining run after arsenal",
-    "source": "The Hard Tackle",
-    "published": "2026-12-20T06:54:03+00:00",
-    "sent_at": "2026-12-20T07:21:12.510855+00:00"
-  },
-  "https://frenchfootballweekly.com/2026/12/20/juventus-randal-kolo-muani-makes-an-announcement-about-his-future": {
-    "title": "Juventus: Randal Kolo Muani makes an announcement about his future",
-    "normalized_title": "juventus randal kolo muani makes an announcement about his future",
-    "source": "French Football Weekly",
-    "published": "2026-12-20T07:20:22+00:00",
-    "sent_at": "2026-12-20T07:21:26.009519+00:00"
-  },
   "https://thehardtackle.com/transfer-news/2026/12/20/aston-villa-manchester-united-interested-in-lassine-sinayoko": {
     "title": "Aston Villa, Manchester United interested in Lassine Sinayoko",
     "normalized_title": "aston villa manchester united interested in lassine sinayoko",
@@ -16851,18 +16837,32 @@
         "last_reason": "Generic opinion piece and player ratings following a match, lacking material news value."
       },
       "url:https://frenchfootballweekly.com/2026/12/27/liga-sevilla-fcs-irresistible-return-to-the-top": {
-        "count": 1,
+        "count": 2,
         "title": "Liga: Sevilla FC’s irresistible return to the top",
         "link": "https://frenchfootballweekly.com/2026/12/27/liga-sevilla-fcs-irresistible-return-to-the-top",
         "last_score": 40,
-        "last_reason": "Generic editorial piece discussing Sevilla FC's historical standing and recent form without specific, hard news developments."
+        "last_reason": "Generic retrospective or opinion article about Sevilla's form, lacking specific news value or official announcements."
       },
       "title:liga sevilla fcs irresistible return to the top": {
-        "count": 1,
+        "count": 2,
         "title": "Liga: Sevilla FC’s irresistible return to the top",
         "link": "https://frenchfootballweekly.com/2026/12/27/liga-sevilla-fcs-irresistible-return-to-the-top",
         "last_score": 40,
-        "last_reason": "Generic editorial piece discussing Sevilla FC's historical standing and recent form without specific, hard news developments."
+        "last_reason": "Generic retrospective or opinion article about Sevilla's form, lacking specific news value or official announcements."
+      },
+      "url:https://as.com/futbol/videos/diomande-evacuado-de-un-concierto-en-una-imagen-terrorifica-y-lamentable-f202612-v": {
+        "count": 1,
+        "title": "Diomande, evacuado de un concierto en una imagen terrorífica y lamentable",
+        "link": "https://as.com/futbol/videos/diomande-evacuado-de-un-concierto-en-una-imagen-terrorifica-y-lamentable-f202612-v",
+        "last_score": 60,
+        "last_reason": "Incidental off-pitch news about a player being evacuated from a concert due to a crowd, lacking direct competitive or official club news significance."
+      },
+      "title:diomande evacuado de un concierto en una imagen terrorífica y lamentable": {
+        "count": 1,
+        "title": "Diomande, evacuado de un concierto en una imagen terrorífica y lamentable",
+        "link": "https://as.com/futbol/videos/diomande-evacuado-de-un-concierto-en-una-imagen-terrorifica-y-lamentable-f202612-v",
+        "last_score": 60,
+        "last_reason": "Incidental off-pitch news about a player being evacuated from a concert due to a crowd, lacking direct competitive or official club news significance."
       }
     },
     "blacklist": {
@@ -30041,6 +30041,18 @@
         "link": "https://www.footballfancast.com/worse-than-kudus-spurs-williams-barnett-heading-for-bench-bournemouth",
         "rejections": 2,
         "reason": "Generic opinion piece and player ratings following a match, lacking material news value."
+      },
+      "url:https://frenchfootballweekly.com/2026/12/27/liga-sevilla-fcs-irresistible-return-to-the-top": {
+        "title": "Liga: Sevilla FC’s irresistible return to the top",
+        "link": "https://frenchfootballweekly.com/2026/12/27/liga-sevilla-fcs-irresistible-return-to-the-top",
+        "rejections": 2,
+        "reason": "Generic retrospective or opinion article about Sevilla's form, lacking specific news value or official announcements."
+      },
+      "title:liga sevilla fcs irresistible return to the top": {
+        "title": "Liga: Sevilla FC’s irresistible return to the top",
+        "link": "https://frenchfootballweekly.com/2026/12/27/liga-sevilla-fcs-irresistible-return-to-the-top",
+        "rejections": 2,
+        "reason": "Generic retrospective or opinion article about Sevilla's form, lacking specific news value or official announcements."
       }
     }
   },
