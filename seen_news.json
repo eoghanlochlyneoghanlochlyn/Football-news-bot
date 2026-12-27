@@ -17502,18 +17502,32 @@
         "last_reason": "This is a routine transfer rumour regarding Bologna identifying a target to replace an injured player, lacking a confirmed bid, agreement, or official transfer."
       },
       "url:https://football-italia.net/roma-injury-news-wesley-and-pellegrini-recover": {
-        "count": 1,
+        "count": 2,
         "title": "Roma injury news: Wesley and Pellegrini in partial training as recovery continues",
         "link": "https://football-italia.net/roma-injury-news-wesley-and-pellegrini-recover",
         "last_score": 55,
-        "last_reason": "Routine training and recovery update for players returning to partial training, failing to meet the high news-value threshold."
+        "last_reason": "Routine training update on players returning to partial training, which does not meet the publication threshold."
       },
       "title:roma injury news wesley and pellegrini in partial training as recovery continues": {
-        "count": 1,
+        "count": 2,
         "title": "Roma injury news: Wesley and Pellegrini in partial training as recovery continues",
         "link": "https://football-italia.net/roma-injury-news-wesley-and-pellegrini-recover",
         "last_score": 55,
-        "last_reason": "Routine training and recovery update for players returning to partial training, failing to meet the high news-value threshold."
+        "last_reason": "Routine training update on players returning to partial training, which does not meet the publication threshold."
+      },
+      "url:https://www.footballfancast.com/newcastle-transfers-arthur-dias-tottenham-talks": {
+        "count": 1,
+        "title": "Newcastle hold discussions to sign Brazilian sensation who Tottenham really want",
+        "link": "https://www.footballfancast.com/newcastle-transfers-arthur-dias-tottenham-talks",
+        "last_score": 45,
+        "last_reason": "Vague transfer speculation and enquiry without a confirmed bid, signed contract, or decisive negotiation."
+      },
+      "title:newcastle hold discussions to sign brazilian sensation who tottenham really want": {
+        "count": 1,
+        "title": "Newcastle hold discussions to sign Brazilian sensation who Tottenham really want",
+        "link": "https://www.footballfancast.com/newcastle-transfers-arthur-dias-tottenham-talks",
+        "last_score": 45,
+        "last_reason": "Vague transfer speculation and enquiry without a confirmed bid, signed contract, or decisive negotiation."
       }
     },
     "blacklist": {
@@ -31940,6 +31954,18 @@
         "link": "https://football-italia.net/inter-midfielder-stankovic-eyed-by-bologna",
         "rejections": 2,
         "reason": "This is a routine transfer rumour regarding Bologna identifying a target to replace an injured player, lacking a confirmed bid, agreement, or official transfer."
+      },
+      "url:https://football-italia.net/roma-injury-news-wesley-and-pellegrini-recover": {
+        "title": "Roma injury news: Wesley and Pellegrini in partial training as recovery continues",
+        "link": "https://football-italia.net/roma-injury-news-wesley-and-pellegrini-recover",
+        "rejections": 2,
+        "reason": "Routine training update on players returning to partial training, which does not meet the publication threshold."
+      },
+      "title:roma injury news wesley and pellegrini in partial training as recovery continues": {
+        "title": "Roma injury news: Wesley and Pellegrini in partial training as recovery continues",
+        "link": "https://football-italia.net/roma-injury-news-wesley-and-pellegrini-recover",
+        "rejections": 2,
+        "reason": "Routine training update on players returning to partial training, which does not meet the publication threshold."
       }
     }
   },
