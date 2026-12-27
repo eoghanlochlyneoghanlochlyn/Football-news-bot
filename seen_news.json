@@ -17075,18 +17075,46 @@
         "last_reason": "Opinion and tactical commentary piece on a player's performance and team issues following a match, lacking hard news value."
       },
       "url:https://www.caughtoffside.com/2026/12/27/report-liverpool-chiefs-dismiss-links-24-year-old-target": {
-        "count": 1,
+        "count": 2,
         "title": "Report: Liverpool chiefs dismiss links with 24-year-old defensive target",
         "link": "https://www.caughtoffside.com/2026/12/27/report-liverpool-chiefs-dismiss-links-24-year-old-target",
-        "last_score": 68,
-        "last_reason": "A report about club chiefs dismissing speculative transfer links, which represents routine denial of rumors rather than a concrete transfer development."
+        "last_score": 58,
+        "last_reason": "Denial of routine transfer speculation and rumors, carrying little material new official news."
       },
       "title:report liverpool chiefs dismiss links with 24-year-old defensive target": {
-        "count": 1,
+        "count": 2,
         "title": "Report: Liverpool chiefs dismiss links with 24-year-old defensive target",
         "link": "https://www.caughtoffside.com/2026/12/27/report-liverpool-chiefs-dismiss-links-24-year-old-target",
-        "last_score": 68,
-        "last_reason": "A report about club chiefs dismissing speculative transfer links, which represents routine denial of rumors rather than a concrete transfer development."
+        "last_score": 58,
+        "last_reason": "Denial of routine transfer speculation and rumors, carrying little material new official news."
+      },
+      "url:https://bulinews.com/bologna-keen-activate-15m-purchase-option-for-frankfurt-star-theate": {
+        "count": 1,
+        "title": "Bologna keen to activate €15m purchase option for Frankfurt star Theate",
+        "link": "https://bulinews.com/bologna-keen-activate-15m-purchase-option-for-frankfurt-star-theate",
+        "last_score": 60,
+        "last_reason": "Vague summary indicating a club's hope to trigger a purchase option without concrete official club confirmation or agreement."
+      },
+      "title:bologna keen to activate €15m purchase option for frankfurt star theate": {
+        "count": 1,
+        "title": "Bologna keen to activate €15m purchase option for Frankfurt star Theate",
+        "link": "https://bulinews.com/bologna-keen-activate-15m-purchase-option-for-frankfurt-star-theate",
+        "last_score": 60,
+        "last_reason": "Vague summary indicating a club's hope to trigger a purchase option without concrete official club confirmation or agreement."
+      },
+      "url:https://frenchfootballweekly.com/2026/12/27/tottenham-de-zerbi-destroys-one-of-his-players": {
+        "count": 1,
+        "title": "Tottenham: De Zerbi destroys one of his players",
+        "link": "https://frenchfootballweekly.com/2026/12/27/tottenham-de-zerbi-destroys-one-of-his-players",
+        "last_score": 40,
+        "last_reason": "Routine post-match manager comments regarding a player's physical condition."
+      },
+      "title:tottenham de zerbi destroys one of his players": {
+        "count": 1,
+        "title": "Tottenham: De Zerbi destroys one of his players",
+        "link": "https://frenchfootballweekly.com/2026/12/27/tottenham-de-zerbi-destroys-one-of-his-players",
+        "last_score": 40,
+        "last_reason": "Routine post-match manager comments regarding a player's physical condition."
       }
     },
     "blacklist": {
@@ -30781,6 +30809,18 @@
         "link": "https://www.footballfancast.com/lewis-hall-newcastle-best-player-now-hes-jaissles-biggest-problem",
         "rejections": 2,
         "reason": "Opinion and tactical commentary piece on a player's performance and team issues following a match, lacking hard news value."
+      },
+      "url:https://www.caughtoffside.com/2026/12/27/report-liverpool-chiefs-dismiss-links-24-year-old-target": {
+        "title": "Report: Liverpool chiefs dismiss links with 24-year-old defensive target",
+        "link": "https://www.caughtoffside.com/2026/12/27/report-liverpool-chiefs-dismiss-links-24-year-old-target",
+        "rejections": 2,
+        "reason": "Denial of routine transfer speculation and rumors, carrying little material new official news."
+      },
+      "title:report liverpool chiefs dismiss links with 24-year-old defensive target": {
+        "title": "Report: Liverpool chiefs dismiss links with 24-year-old defensive target",
+        "link": "https://www.caughtoffside.com/2026/12/27/report-liverpool-chiefs-dismiss-links-24-year-old-target",
+        "rejections": 2,
+        "reason": "Denial of routine transfer speculation and rumors, carrying little material new official news."
       }
     }
   },
