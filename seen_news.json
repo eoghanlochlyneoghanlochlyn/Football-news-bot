@@ -1,18 +1,4 @@
 {
-  "https://www.caughtoffside.com/2026/12/20/chiesa-offered-route-back-to-serie-a-if-liverpool-terms-exit": {
-    "title": "Chiesa offered route back to Serie A if Liverpool can agree terms of his exit",
-    "normalized_title": "chiesa offered route back to serie a if liverpool can agree terms of his exit",
-    "source": "CaughtOffside",
-    "published": "2026-12-20T10:51:20+00:00",
-    "sent_at": "2026-12-20T10:56:28.298728+00:00"
-  },
-  "https://football-italia.net/fabregas-gives-verdict-on-como-performance": {
-    "title": "Fàbregas gives verdict on Como performance against Milan",
-    "normalized_title": "fàbregas gives verdict on como performance against milan",
-    "source": "Football Italia",
-    "published": "2026-12-20T10:55:00+00:00",
-    "sent_at": "2026-12-20T10:56:36.600712+00:00"
-  },
   "https://www.caughtoffside.com/2026/12/20/matheus-cunha-shock-relegation-admission-arsenal-trip": {
     "title": "Matheus Cunha makes shock relegation admission ahead of Arsenal trip",
     "normalized_title": "matheus cunha makes shock relegation admission ahead of arsenal trip",
@@ -17026,18 +17012,32 @@
         "last_reason": "Vague transfer speculation lacking concrete club-to-club negotiations or official announcements."
       },
       "url:https://www.caughtoffside.com/2026/12/27/mikel-arteta-explains-mystery-surrounding-arsenal-stars-playing-time": {
-        "count": 1,
+        "count": 2,
         "title": "Mikel Arteta explains mystery surrounding Arsenal star’s lack of playing time",
         "link": "https://www.caughtoffside.com/2026/12/27/mikel-arteta-explains-mystery-surrounding-arsenal-stars-playing-time",
-        "last_score": 58,
-        "last_reason": "Manager press-conference quotes explaining a player's lack of playing time and injury history, which falls under routine press coverage."
+        "last_score": 68,
+        "last_reason": "Routine press-conference quotes and manager explanation regarding a player's lack of playing time and minor injury setbacks."
       },
       "title:mikel arteta explains mystery surrounding arsenal stars lack of playing time": {
-        "count": 1,
+        "count": 2,
         "title": "Mikel Arteta explains mystery surrounding Arsenal star’s lack of playing time",
         "link": "https://www.caughtoffside.com/2026/12/27/mikel-arteta-explains-mystery-surrounding-arsenal-stars-playing-time",
-        "last_score": 58,
-        "last_reason": "Manager press-conference quotes explaining a player's lack of playing time and injury history, which falls under routine press coverage."
+        "last_score": 68,
+        "last_reason": "Routine press-conference quotes and manager explanation regarding a player's lack of playing time and minor injury setbacks."
+      },
+      "url:https://www.football365.com/news/tottenham-trigger-release-clause-espanyol-fernandez-accelerate-transfer": {
+        "count": 1,
+        "title": "Tottenham ready to pay £29m to seal deal for nine-goal striker as they accelerate transfer",
+        "link": "https://www.football365.com/news/tottenham-trigger-release-clause-espanyol-fernandez-accelerate-transfer",
+        "last_score": 65,
+        "last_reason": "Routine transfer speculation regarding Tottenham's potential interest in paying a release clause without confirmed bids or advanced negotiations."
+      },
+      "title:tottenham ready to pay £29m to seal deal for nine-goal striker as they accelerate transfer": {
+        "count": 1,
+        "title": "Tottenham ready to pay £29m to seal deal for nine-goal striker as they accelerate transfer",
+        "link": "https://www.football365.com/news/tottenham-trigger-release-clause-espanyol-fernandez-accelerate-transfer",
+        "last_score": 65,
+        "last_reason": "Routine transfer speculation regarding Tottenham's potential interest in paying a release clause without confirmed bids or advanced negotiations."
       }
     },
     "blacklist": {
@@ -30660,6 +30660,18 @@
         "link": "https://bulinews.com/chelsea-offer-aston-villa-loanee-alejandro-garnacho-bayern-munich",
         "rejections": 2,
         "reason": "Vague transfer speculation lacking concrete club-to-club negotiations or official announcements."
+      },
+      "url:https://www.caughtoffside.com/2026/12/27/mikel-arteta-explains-mystery-surrounding-arsenal-stars-playing-time": {
+        "title": "Mikel Arteta explains mystery surrounding Arsenal star’s lack of playing time",
+        "link": "https://www.caughtoffside.com/2026/12/27/mikel-arteta-explains-mystery-surrounding-arsenal-stars-playing-time",
+        "rejections": 2,
+        "reason": "Routine press-conference quotes and manager explanation regarding a player's lack of playing time and minor injury setbacks."
+      },
+      "title:mikel arteta explains mystery surrounding arsenal stars lack of playing time": {
+        "title": "Mikel Arteta explains mystery surrounding Arsenal star’s lack of playing time",
+        "link": "https://www.caughtoffside.com/2026/12/27/mikel-arteta-explains-mystery-surrounding-arsenal-stars-playing-time",
+        "rejections": 2,
+        "reason": "Routine press-conference quotes and manager explanation regarding a player's lack of playing time and minor injury setbacks."
       }
     }
   },
