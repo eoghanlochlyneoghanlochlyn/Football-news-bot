@@ -16653,6 +16653,34 @@
         "link": "https://as.com/futbol/primera/bisiwu-missing-f202612-n",
         "last_score": 65,
         "last_reason": "Discussing a potential loan move due to lack of playing time is routine transfer speculation rather than a completed or decisive negotiation."
+      },
+      "url:https://www.bbc.co.uk/sport/football/videos/ck9ddp7pgdj0o": {
+        "count": 1,
+        "title": "Donnarumma needs to be taken out of Man City team - Rooney",
+        "link": "https://www.bbc.co.uk/sport/football/videos/ck9ddp7pgdj0o",
+        "last_score": 53,
+        "last_reason": "Pundit opinion and commentary on whether a player should be dropped, which is generic opinion rather than hard club news."
+      },
+      "title:donnarumma needs to be taken out of man city team - rooney": {
+        "count": 1,
+        "title": "Donnarumma needs to be taken out of Man City team - Rooney",
+        "link": "https://www.bbc.co.uk/sport/football/videos/ck9ddp7pgdj0o",
+        "last_score": 53,
+        "last_reason": "Pundit opinion and commentary on whether a player should be dropped, which is generic opinion rather than hard club news."
+      },
+      "url:https://www.bbc.co.uk/sport/football/videos/c5rmmng3m09lo": {
+        "count": 1,
+        "title": "Is the injury time out law flawed?",
+        "link": "https://www.bbc.co.uk/sport/football/videos/c5rmmng3m09lo",
+        "last_score": 40,
+        "last_reason": "Pundit discussion and debate over a match rule and refereeing decision, constituting generic opinion and analysis."
+      },
+      "title:is the injury time out law flawed": {
+        "count": 1,
+        "title": "Is the injury time out law flawed?",
+        "link": "https://www.bbc.co.uk/sport/football/videos/c5rmmng3m09lo",
+        "last_score": 40,
+        "last_reason": "Pundit discussion and debate over a match rule and refereeing decision, constituting generic opinion and analysis."
       }
     },
     "blacklist": {
@@ -31297,5 +31325,12 @@
     "source": "BBC Sport",
     "published": "2026-12-26T23:02:03+00:00",
     "sent_at": "2026-12-26T23:06:24.842654+00:00"
+  },
+  "https://as.com/futbol/primera/bisiwu-missing-f202612-n": {
+    "title": "Bisiwu, missing",
+    "normalized_title": "bisiwu missing",
+    "source": "AS - Barcelona",
+    "published": "2026-12-27T00:06:33+00:00",
+    "sent_at": "2026-12-27T00:16:10.646318+00:00"
   }
 }
