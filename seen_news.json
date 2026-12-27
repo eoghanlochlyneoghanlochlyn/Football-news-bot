@@ -1,11 +1,4 @@
 {
-  "https://as.com/futbol/videos/va-camino-de-superar-a-messi-y-cristiano-los-brutales-datos-goleadores-de-raphinha-en-laliga-f202612-v": {
-    "title": "Va camino de superar a Messi y Cristiano: los brutales datos goleadores de Raphinha en LaLiga",
-    "normalized_title": "va camino de superar a messi y cristiano los brutales datos goleadores de raphinha en laliga",
-    "source": "AS - Barcelona",
-    "published": "2026-12-20T12:41:23+00:00",
-    "sent_at": "2026-12-20T12:50:56.467544+00:00"
-  },
   "https://www.footballfancast.com/fabrizio-romano-man-utd-hold-transfer-talks-jean-philippe-mateta": {
     "title": "Fabrizio Romano: Man Utd hold talks to sign £65,000-a-week star, he's keen on the move",
     "normalized_title": "fabrizio romano man utd hold talks to sign £65000-a-week star hes keen on the move",
@@ -17096,18 +17089,18 @@
         "last_reason": "The summary is too vague and lacks substantial details regarding Rio Ngumoha's statement or the Bayern Munich links."
       },
       "url:https://www.football365.com/news/chelsea-malo-gusto-final-verdict-liverpool-man-utd-january": {
-        "count": 1,
+        "count": 2,
         "title": "Chelsea reach final verdict on selling Malo Gusto to Liverpool, Man Utd in January",
         "link": "https://www.football365.com/news/chelsea-malo-gusto-final-verdict-liverpool-man-utd-january",
         "last_score": 68,
-        "last_reason": "The summary is too brief and lacks substantial details regarding the reported transfer verdict concerning Malo Gusto."
+        "last_reason": "Managerial comments on planning to keep a player amidst interest constitute routine transfer speculation and stance statements."
       },
       "title:chelsea reach final verdict on selling malo gusto to liverpool man utd in january": {
-        "count": 1,
+        "count": 2,
         "title": "Chelsea reach final verdict on selling Malo Gusto to Liverpool, Man Utd in January",
         "link": "https://www.football365.com/news/chelsea-malo-gusto-final-verdict-liverpool-man-utd-january",
         "last_score": 68,
-        "last_reason": "The summary is too brief and lacks substantial details regarding the reported transfer verdict concerning Malo Gusto."
+        "last_reason": "Managerial comments on planning to keep a player amidst interest constitute routine transfer speculation and stance statements."
       },
       "url:https://bulinews.com/bayern-players-return-next-saturday-ahead-friendly-ajax-kenya": {
         "count": 2,
@@ -17150,6 +17143,20 @@
         "link": "https://as.com/futbol/primera/david-sanchez-la-perla-de-la-fabrica-que-brilla-en-el-getafe-f202612-n",
         "last_score": 20,
         "last_reason": "Youth tournament coverage and schedule without material senior team news."
+      },
+      "url:https://thehardtackle.com/transfer-news/2026/12/27/everton-establish-contact-to-sign-sekou-koita": {
+        "count": 1,
+        "title": "Everton establish contact to sign Sekou Koita",
+        "link": "https://thehardtackle.com/transfer-news/2026/12/27/everton-establish-contact-to-sign-sekou-koita",
+        "last_score": 50,
+        "last_reason": "Initial contact for a player represents early routine transfer speculation rather than a confirmed transfer."
+      },
+      "title:everton establish contact to sign sekou koita": {
+        "count": 1,
+        "title": "Everton establish contact to sign Sekou Koita",
+        "link": "https://thehardtackle.com/transfer-news/2026/12/27/everton-establish-contact-to-sign-sekou-koita",
+        "last_score": 50,
+        "last_reason": "Initial contact for a player represents early routine transfer speculation rather than a confirmed transfer."
       }
     },
     "blacklist": {
@@ -31024,6 +31031,18 @@
         "link": "https://as.com/futbol/primera/david-sanchez-la-perla-de-la-fabrica-que-brilla-en-el-getafe-f202612-n",
         "rejections": 2,
         "reason": "Youth tournament coverage and schedule without material senior team news."
+      },
+      "url:https://www.football365.com/news/chelsea-malo-gusto-final-verdict-liverpool-man-utd-january": {
+        "title": "Chelsea reach final verdict on selling Malo Gusto to Liverpool, Man Utd in January",
+        "link": "https://www.football365.com/news/chelsea-malo-gusto-final-verdict-liverpool-man-utd-january",
+        "rejections": 2,
+        "reason": "Managerial comments on planning to keep a player amidst interest constitute routine transfer speculation and stance statements."
+      },
+      "title:chelsea reach final verdict on selling malo gusto to liverpool man utd in january": {
+        "title": "Chelsea reach final verdict on selling Malo Gusto to Liverpool, Man Utd in January",
+        "link": "https://www.football365.com/news/chelsea-malo-gusto-final-verdict-liverpool-man-utd-january",
+        "rejections": 2,
+        "reason": "Managerial comments on planning to keep a player amidst interest constitute routine transfer speculation and stance statements."
       }
     }
   },
