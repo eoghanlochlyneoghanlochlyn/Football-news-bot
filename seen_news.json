@@ -1,18 +1,4 @@
 {
-  "https://thehardtackle.com/transfer-news/2026/12/20/barcelona-real-madrid-closely-monitoring-rio-ngumoha-deal-unlikely": {
-    "title": "Barcelona, Real Madrid closely monitoring Rio Ngumoha, deal unlikely",
-    "normalized_title": "barcelona real madrid closely monitoring rio ngumoha deal unlikely",
-    "source": "The Hard Tackle",
-    "published": "2026-12-20T10:42:11+00:00",
-    "sent_at": "2026-12-20T11:21:01.310757+00:00"
-  },
-  "https://frenchfootballweekly.com/2026/12/20/psg-more-than-1000-supporters-expected-in-doha-for-the-intercontinental-cup-final": {
-    "title": "PSG: more than 1,000 supporters expected in Doha for the Intercontinental Cup final",
-    "normalized_title": "psg more than 1000 supporters expected in doha for the intercontinental cup final",
-    "source": "French Football Weekly",
-    "published": "2026-12-20T11:20:22+00:00",
-    "sent_at": "2026-12-20T11:21:20.380426+00:00"
-  },
   "https://football-italia.net/serie-b-side-catanzaro-ai-to-monitor-squad": {
     "title": "Serie B side Catanzaro to use AI to monitor squad fitness and workload",
     "normalized_title": "serie b side catanzaro to use ai to monitor squad fitness and workload",
@@ -17089,32 +17075,74 @@
         "last_reason": "Denial of routine transfer speculation and rumors, carrying little material new official news."
       },
       "url:https://bulinews.com/bologna-keen-activate-15m-purchase-option-for-frankfurt-star-theate": {
-        "count": 1,
+        "count": 2,
         "title": "Bologna keen to activate €15m purchase option for Frankfurt star Theate",
         "link": "https://bulinews.com/bologna-keen-activate-15m-purchase-option-for-frankfurt-star-theate",
-        "last_score": 60,
-        "last_reason": "Vague summary indicating a club's hope to trigger a purchase option without concrete official club confirmation or agreement."
+        "last_score": 68,
+        "last_reason": "Reports of a club's intent to activate a purchase option, but lacks an official confirmation or completed deal."
       },
       "title:bologna keen to activate €15m purchase option for frankfurt star theate": {
-        "count": 1,
+        "count": 2,
         "title": "Bologna keen to activate €15m purchase option for Frankfurt star Theate",
         "link": "https://bulinews.com/bologna-keen-activate-15m-purchase-option-for-frankfurt-star-theate",
-        "last_score": 60,
-        "last_reason": "Vague summary indicating a club's hope to trigger a purchase option without concrete official club confirmation or agreement."
+        "last_score": 68,
+        "last_reason": "Reports of a club's intent to activate a purchase option, but lacks an official confirmation or completed deal."
       },
       "url:https://frenchfootballweekly.com/2026/12/27/tottenham-de-zerbi-destroys-one-of-his-players": {
-        "count": 1,
+        "count": 2,
         "title": "Tottenham: De Zerbi destroys one of his players",
         "link": "https://frenchfootballweekly.com/2026/12/27/tottenham-de-zerbi-destroys-one-of-his-players",
         "last_score": 40,
-        "last_reason": "Routine post-match manager comments regarding a player's physical condition."
+        "last_reason": "Routine press conference comments about a player's physical condition."
       },
       "title:tottenham de zerbi destroys one of his players": {
-        "count": 1,
+        "count": 2,
         "title": "Tottenham: De Zerbi destroys one of his players",
         "link": "https://frenchfootballweekly.com/2026/12/27/tottenham-de-zerbi-destroys-one-of-his-players",
         "last_score": 40,
-        "last_reason": "Routine post-match manager comments regarding a player's physical condition."
+        "last_reason": "Routine press conference comments about a player's physical condition."
+      },
+      "url:https://football-italia.net/endrick-pushes-for-milan-drops-transfer-hint": {
+        "count": 1,
+        "title": "Endrick pushes for Milan move, drops fresh transfer hint on social media",
+        "link": "https://football-italia.net/endrick-pushes-for-milan-drops-transfer-hint",
+        "last_score": 68,
+        "last_reason": "Transfer speculation driven by social media hints and unverified push from player agents."
+      },
+      "title:endrick pushes for milan move drops fresh transfer hint on social media": {
+        "count": 1,
+        "title": "Endrick pushes for Milan move, drops fresh transfer hint on social media",
+        "link": "https://football-italia.net/endrick-pushes-for-milan-drops-transfer-hint",
+        "last_score": 68,
+        "last_reason": "Transfer speculation driven by social media hints and unverified push from player agents."
+      },
+      "url:https://as.com/futbol/segunda/vallejo-no-rebla-en-el-madrid-sufri-lesiones-por-querer-demostrar-mas-de-lo-que-tocaba-f202612-n": {
+        "count": 1,
+        "title": "Vallejo no rebla: “En el Madrid sufrí lesiones por querer demostrar más de lo que tocaba”",
+        "link": "https://as.com/futbol/segunda/vallejo-no-rebla-en-el-madrid-sufri-lesiones-por-querer-demostrar-mas-de-lo-que-tocaba-f202612-n",
+        "last_score": 45,
+        "last_reason": "Routine player interview reflecting on past career and current physical state."
+      },
+      "title:vallejo no rebla en el madrid sufrí lesiones por querer demostrar más de lo que tocaba": {
+        "count": 1,
+        "title": "Vallejo no rebla: “En el Madrid sufrí lesiones por querer demostrar más de lo que tocaba”",
+        "link": "https://as.com/futbol/segunda/vallejo-no-rebla-en-el-madrid-sufri-lesiones-por-querer-demostrar-mas-de-lo-que-tocaba-f202612-n",
+        "last_score": 45,
+        "last_reason": "Routine player interview reflecting on past career and current physical state."
+      },
+      "url:https://thehardtackle.com/transfer-news/2026/12/27/noussair-mazraoui-offered-to-galatasaray-january-deal-possible": {
+        "count": 1,
+        "title": "Noussair Mazraoui offered to Galatasaray, January deal possible",
+        "link": "https://thehardtackle.com/transfer-news/2026/12/27/noussair-mazraoui-offered-to-galatasaray-january-deal-possible",
+        "last_score": 65,
+        "last_reason": "Speculative transfer report regarding a player being offered to a club, lacking official confirmation."
+      },
+      "title:noussair mazraoui offered to galatasaray january deal possible": {
+        "count": 1,
+        "title": "Noussair Mazraoui offered to Galatasaray, January deal possible",
+        "link": "https://thehardtackle.com/transfer-news/2026/12/27/noussair-mazraoui-offered-to-galatasaray-january-deal-possible",
+        "last_score": 65,
+        "last_reason": "Speculative transfer report regarding a player being offered to a club, lacking official confirmation."
       }
     },
     "blacklist": {
@@ -30821,6 +30849,30 @@
         "link": "https://www.caughtoffside.com/2026/12/27/report-liverpool-chiefs-dismiss-links-24-year-old-target",
         "rejections": 2,
         "reason": "Denial of routine transfer speculation and rumors, carrying little material new official news."
+      },
+      "url:https://bulinews.com/bologna-keen-activate-15m-purchase-option-for-frankfurt-star-theate": {
+        "title": "Bologna keen to activate €15m purchase option for Frankfurt star Theate",
+        "link": "https://bulinews.com/bologna-keen-activate-15m-purchase-option-for-frankfurt-star-theate",
+        "rejections": 2,
+        "reason": "Reports of a club's intent to activate a purchase option, but lacks an official confirmation or completed deal."
+      },
+      "title:bologna keen to activate €15m purchase option for frankfurt star theate": {
+        "title": "Bologna keen to activate €15m purchase option for Frankfurt star Theate",
+        "link": "https://bulinews.com/bologna-keen-activate-15m-purchase-option-for-frankfurt-star-theate",
+        "rejections": 2,
+        "reason": "Reports of a club's intent to activate a purchase option, but lacks an official confirmation or completed deal."
+      },
+      "url:https://frenchfootballweekly.com/2026/12/27/tottenham-de-zerbi-destroys-one-of-his-players": {
+        "title": "Tottenham: De Zerbi destroys one of his players",
+        "link": "https://frenchfootballweekly.com/2026/12/27/tottenham-de-zerbi-destroys-one-of-his-players",
+        "rejections": 2,
+        "reason": "Routine press conference comments about a player's physical condition."
+      },
+      "title:tottenham de zerbi destroys one of his players": {
+        "title": "Tottenham: De Zerbi destroys one of his players",
+        "link": "https://frenchfootballweekly.com/2026/12/27/tottenham-de-zerbi-destroys-one-of-his-players",
+        "rejections": 2,
+        "reason": "Routine press conference comments about a player's physical condition."
       }
     }
   },
@@ -32720,5 +32772,19 @@
     "source": "CaughtOffside",
     "published": "2026-12-27T11:07:46+00:00",
     "sent_at": "2026-12-27T11:11:17.295133+00:00"
+  },
+  "https://thehardtackle.com/transfer-news/2026/12/27/alejandro-garnacho-tells-chelsea-to-end-aston-villa-loan-offered-to-bayern-munich": {
+    "title": "Alejandro Garnacho tells Chelsea to end Aston Villa loan, offered to Bayern Munich",
+    "normalized_title": "alejandro garnacho tells chelsea to end aston villa loan offered to bayern munich",
+    "source": "The Hard Tackle",
+    "published": "2026-12-27T11:22:00+00:00",
+    "sent_at": "2026-12-27T11:26:08.867360+00:00"
+  },
+  "https://thehardtackle.com/transfer-news/2026/12/27/real-madrid-define-condition-to-sell-vinicius-junior-in-january-prefer-summer-exit": {
+    "title": "Real Madrid define condition to sell Vinicius Junior in January, prefer summer exit",
+    "normalized_title": "real madrid define condition to sell vinicius junior in january prefer summer exit",
+    "source": "The Hard Tackle",
+    "published": "2026-12-27T11:22:53+00:00",
+    "sent_at": "2026-12-27T11:26:16.811525+00:00"
   }
 }
