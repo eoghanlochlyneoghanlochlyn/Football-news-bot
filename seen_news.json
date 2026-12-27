@@ -16753,18 +16753,32 @@
         "last_reason": "The story is based on subjective player ambitions and lacks concrete news value."
       },
       "url:https://thehardtackle.com/round-up/2026/12/27/aston-villa-vs-leeds-united-match-report-and-player-ratings": {
-        "count": 1,
+        "count": 2,
         "title": "Aston Villa vs Leeds United: Match Report and Player Ratings",
         "link": "https://thehardtackle.com/round-up/2026/12/27/aston-villa-vs-leeds-united-match-report-and-player-ratings",
-        "last_score": 15,
-        "last_reason": "This is a routine match report and player ratings, which are explicitly excluded from publication according to editorial guidelines."
+        "last_score": 30,
+        "last_reason": "Match report and player ratings are explicitly excluded from publication."
       },
       "title:aston villa vs leeds united match report and player ratings": {
-        "count": 1,
+        "count": 2,
         "title": "Aston Villa vs Leeds United: Match Report and Player Ratings",
         "link": "https://thehardtackle.com/round-up/2026/12/27/aston-villa-vs-leeds-united-match-report-and-player-ratings",
-        "last_score": 15,
-        "last_reason": "This is a routine match report and player ratings, which are explicitly excluded from publication according to editorial guidelines."
+        "last_score": 30,
+        "last_reason": "Match report and player ratings are explicitly excluded from publication."
+      },
+      "url:https://thehardtackle.com/transfer-news/2026/12/27/chelsea-liverpool-ready-to-hijack-manchester-united-move-for-louis-page": {
+        "count": 1,
+        "title": "Chelsea, Liverpool ready to hijack Manchester United move for Louis Page",
+        "link": "https://thehardtackle.com/transfer-news/2026/12/27/chelsea-liverpool-ready-to-hijack-manchester-united-move-for-louis-page",
+        "last_score": 53,
+        "last_reason": "Routine transfer speculation and hijacking rumours without a confirmed bid or signed contract."
+      },
+      "title:chelsea liverpool ready to hijack manchester united move for louis page": {
+        "count": 1,
+        "title": "Chelsea, Liverpool ready to hijack Manchester United move for Louis Page",
+        "link": "https://thehardtackle.com/transfer-news/2026/12/27/chelsea-liverpool-ready-to-hijack-manchester-united-move-for-louis-page",
+        "last_score": 53,
+        "last_reason": "Routine transfer speculation and hijacking rumours without a confirmed bid or signed contract."
       }
     },
     "blacklist": {
@@ -29739,6 +29753,18 @@
         "link": "https://frenchfootballweekly.com/2026/12/26/raphinha-wants-to-overtake-messi",
         "rejections": 2,
         "reason": "The story is based on subjective player ambitions and lacks concrete news value."
+      },
+      "url:https://thehardtackle.com/round-up/2026/12/27/aston-villa-vs-leeds-united-match-report-and-player-ratings": {
+        "title": "Aston Villa vs Leeds United: Match Report and Player Ratings",
+        "link": "https://thehardtackle.com/round-up/2026/12/27/aston-villa-vs-leeds-united-match-report-and-player-ratings",
+        "rejections": 2,
+        "reason": "Match report and player ratings are explicitly excluded from publication."
+      },
+      "title:aston villa vs leeds united match report and player ratings": {
+        "title": "Aston Villa vs Leeds United: Match Report and Player Ratings",
+        "link": "https://thehardtackle.com/round-up/2026/12/27/aston-villa-vs-leeds-united-match-report-and-player-ratings",
+        "rejections": 2,
+        "reason": "Match report and player ratings are explicitly excluded from publication."
       }
     }
   },
