@@ -1,25 +1,4 @@
 {
-  "https://www.caughtoffside.com/2026/12/20/liverpool-make-fresh-approach-for-exciting-south-american-forward-ahead-of-january-window": {
-    "title": "Liverpool make fresh approach for exciting South American forward ahead of January window",
-    "normalized_title": "liverpool make fresh approach for exciting south american forward ahead of january window",
-    "source": "CaughtOffside",
-    "published": "2026-12-20T17:30:00+00:00",
-    "sent_at": "2026-12-20T17:36:14.121814+00:00"
-  },
-  "https://football-italia.net/milan-eyeing-napolis-rrahmani-and-three-others": {
-    "title": "Milan eyeing Napoli’s Rrahmani and three other targets after Gila injury",
-    "normalized_title": "milan eyeing napolis rrahmani and three other targets after gila injury",
-    "source": "Football Italia",
-    "published": "2026-12-20T17:43:33+00:00",
-    "sent_at": "2026-12-20T18:06:05.275345+00:00"
-  },
-  "https://www.caughtoffside.com/2026/12/20/david-ornstein-delivers-major-man-utd-transfer-budget-update-ahead-of-january-window": {
-    "title": "David Ornstein delivers major Man Utd transfer budget update ahead of January window",
-    "normalized_title": "david ornstein delivers major man utd transfer budget update ahead of january window",
-    "source": "CaughtOffside",
-    "published": "2026-12-20T18:00:00+00:00",
-    "sent_at": "2026-12-20T18:06:14.343817+00:00"
-  },
   "https://football-italia.net/woltemade-convinces-juve-postpone-striker-hunt": {
     "title": "Woltemade form convincing Juventus to postpone search for a new striker",
     "normalized_title": "woltemade form convincing juventus to postpone search for a new striker",
@@ -17654,6 +17633,20 @@
         "link": "https://www.caughtoffside.com/2026/12/27/arsenal-target-11-g-a-bundesliga-ace-as-andrea-berta-explores-january-move",
         "last_score": 68,
         "last_reason": "Routine transfer speculation regarding general monitoring and interest without a confirmed bid or decisive negotiation."
+      },
+      "url:https://www.footballfancast.com/liverpool-transfers-alejandro-balde-barcelona-update": {
+        "count": 1,
+        "title": "Star keen on joining Liverpool with imminent talks scheduled as club now open to sale",
+        "link": "https://www.footballfancast.com/liverpool-transfers-alejandro-balde-barcelona-update",
+        "last_score": 68,
+        "last_reason": "Vague transfer rumor lacking specific player names, concrete bids, or advanced negotiations."
+      },
+      "title:star keen on joining liverpool with imminent talks scheduled as club now open to sale": {
+        "count": 1,
+        "title": "Star keen on joining Liverpool with imminent talks scheduled as club now open to sale",
+        "link": "https://www.footballfancast.com/liverpool-transfers-alejandro-balde-barcelona-update",
+        "last_score": 68,
+        "last_reason": "Vague transfer rumor lacking specific player names, concrete bids, or advanced negotiations."
       }
     },
     "blacklist": {
@@ -34225,5 +34218,19 @@
     "source": "Football Italia",
     "published": "2026-12-27T16:40:00+00:00",
     "sent_at": "2026-12-27T16:41:12.186629+00:00"
+  },
+  "https://www.bbc.co.uk/sport/football/articles/cwm221j3nvvjo": {
+    "title": "'Lethal' Joao Pedro returns in style - did Rogers predict it with FPL reveal?",
+    "normalized_title": "lethal joao pedro returns in style - did rogers predict it with fpl reveal",
+    "source": "BBC Sport",
+    "published": "2026-12-27T18:07:23+00:00",
+    "sent_at": "2026-12-27T18:16:30.548023+00:00"
+  },
+  "https://www.caughtoffside.com/2026/12/27/arsenal-target-11-g-a-bundesliga-ace-as-andrea-berta-explores-january-move": {
+    "title": "Arsenal target 11-G/A Bundesliga ace as Andrea Berta explores January move",
+    "normalized_title": "arsenal target 11-g/a bundesliga ace as andrea berta explores january move",
+    "source": "CaughtOffside",
+    "published": "2026-12-27T18:10:00+00:00",
+    "sent_at": "2026-12-27T18:16:38.941603+00:00"
   }
 }
