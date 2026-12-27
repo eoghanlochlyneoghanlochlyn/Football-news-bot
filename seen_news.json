@@ -17516,18 +17516,60 @@
         "last_reason": "Routine training update on players returning to partial training, which does not meet the publication threshold."
       },
       "url:https://www.footballfancast.com/newcastle-transfers-arthur-dias-tottenham-talks": {
-        "count": 1,
+        "count": 2,
         "title": "Newcastle hold discussions to sign Brazilian sensation who Tottenham really want",
         "link": "https://www.footballfancast.com/newcastle-transfers-arthur-dias-tottenham-talks",
         "last_score": 45,
-        "last_reason": "Vague transfer speculation and enquiry without a confirmed bid, signed contract, or decisive negotiation."
+        "last_reason": "Vague transfer enquiry and scouting reports without a formal bid, agreement, or decisive negotiation."
       },
       "title:newcastle hold discussions to sign brazilian sensation who tottenham really want": {
-        "count": 1,
+        "count": 2,
         "title": "Newcastle hold discussions to sign Brazilian sensation who Tottenham really want",
         "link": "https://www.footballfancast.com/newcastle-transfers-arthur-dias-tottenham-talks",
         "last_score": 45,
-        "last_reason": "Vague transfer speculation and enquiry without a confirmed bid, signed contract, or decisive negotiation."
+        "last_reason": "Vague transfer enquiry and scouting reports without a formal bid, agreement, or decisive negotiation."
+      },
+      "url:https://www.caughtoffside.com/2026/12/27/man-united-exit-could-be-on-the-cards-as-two-european-heavyweights-show-interest": {
+        "count": 1,
+        "title": "Man United exit could be on the cards as two European heavyweights show interest",
+        "link": "https://www.caughtoffside.com/2026/12/27/man-united-exit-could-be-on-the-cards-as-two-european-heavyweights-show-interest",
+        "last_score": 63,
+        "last_reason": "Routine transfer speculation regarding interest from intermediaries without a confirmed bid or official club negotiation."
+      },
+      "title:man united exit could be on the cards as two european heavyweights show interest": {
+        "count": 1,
+        "title": "Man United exit could be on the cards as two European heavyweights show interest",
+        "link": "https://www.caughtoffside.com/2026/12/27/man-united-exit-could-be-on-the-cards-as-two-european-heavyweights-show-interest",
+        "last_score": 63,
+        "last_reason": "Routine transfer speculation regarding interest from intermediaries without a confirmed bid or official club negotiation."
+      },
+      "url:https://www.footballfancast.com/arsenal-talks-juventus-kenan-yildiz-real-madrid-andrea-berta-antonio-nusa": {
+        "count": 1,
+        "title": "Arsenal in talks with Real Madrid target's camp as Berta offered 'dream' Nusa alternative",
+        "link": "https://www.footballfancast.com/arsenal-talks-juventus-kenan-yildiz-real-madrid-andrea-berta-antonio-nusa",
+        "last_score": 48,
+        "last_reason": "Vague report about talks with a player's camp lacking concrete official bids or advanced agreements."
+      },
+      "title:arsenal in talks with real madrid targets camp as berta offered dream nusa alternative": {
+        "count": 1,
+        "title": "Arsenal in talks with Real Madrid target's camp as Berta offered 'dream' Nusa alternative",
+        "link": "https://www.footballfancast.com/arsenal-talks-juventus-kenan-yildiz-real-madrid-andrea-berta-antonio-nusa",
+        "last_score": 48,
+        "last_reason": "Vague report about talks with a player's camp lacking concrete official bids or advanced agreements."
+      },
+      "url:https://www.101greatgoals.com/football/premier-league/watch-marcus-rashford-scores-stunning-long-range-strike-manchester-united": {
+        "count": 1,
+        "title": "WATCH: Marcus Rashford scores stunning long-range strike as Manchester United double lead",
+        "link": "https://www.101greatgoals.com/football/premier-league/watch-marcus-rashford-scores-stunning-long-range-strike-manchester-united",
+        "last_score": 38,
+        "last_reason": "Routine match highlights and goal description, which falls under excluded match-related content."
+      },
+      "title:watch marcus rashford scores stunning long-range strike as manchester united double lead": {
+        "count": 1,
+        "title": "WATCH: Marcus Rashford scores stunning long-range strike as Manchester United double lead",
+        "link": "https://www.101greatgoals.com/football/premier-league/watch-marcus-rashford-scores-stunning-long-range-strike-manchester-united",
+        "last_score": 38,
+        "last_reason": "Routine match highlights and goal description, which falls under excluded match-related content."
       }
     },
     "blacklist": {
@@ -31966,6 +32008,18 @@
         "link": "https://football-italia.net/roma-injury-news-wesley-and-pellegrini-recover",
         "rejections": 2,
         "reason": "Routine training update on players returning to partial training, which does not meet the publication threshold."
+      },
+      "url:https://www.footballfancast.com/newcastle-transfers-arthur-dias-tottenham-talks": {
+        "title": "Newcastle hold discussions to sign Brazilian sensation who Tottenham really want",
+        "link": "https://www.footballfancast.com/newcastle-transfers-arthur-dias-tottenham-talks",
+        "rejections": 2,
+        "reason": "Vague transfer enquiry and scouting reports without a formal bid, agreement, or decisive negotiation."
+      },
+      "title:newcastle hold discussions to sign brazilian sensation who tottenham really want": {
+        "title": "Newcastle hold discussions to sign Brazilian sensation who Tottenham really want",
+        "link": "https://www.footballfancast.com/newcastle-transfers-arthur-dias-tottenham-talks",
+        "rejections": 2,
+        "reason": "Vague transfer enquiry and scouting reports without a formal bid, agreement, or decisive negotiation."
       }
     }
   },
