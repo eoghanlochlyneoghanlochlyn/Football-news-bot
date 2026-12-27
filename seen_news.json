@@ -18006,32 +18006,60 @@
         "last_reason": "General transfer interest and monitoring from multiple clubs ahead of a future window, lacking concrete offers or decisive negotiations."
       },
       "url:https://www.101greatgoals.com/match-reports/crystal-palace-1-1-arsenal-report-result-goals": {
-        "count": 1,
+        "count": 2,
         "title": "Crystal Palace 1-1 Arsenal: Gunners falter as Disasi earns point after controversial Havertz strike",
         "link": "https://www.101greatgoals.com/match-reports/crystal-palace-1-1-arsenal-report-result-goals",
-        "last_score": 53,
-        "last_reason": "The supplied summary is too vague and functions as a routine match report overview rather than highlighting a significant news event meeting the threshold."
+        "last_score": 58,
+        "last_reason": "Routine match report summarizing a draw and a goal."
       },
       "title:crystal palace 1-1 arsenal gunners falter as disasi earns point after controversial havertz strike": {
-        "count": 1,
+        "count": 2,
         "title": "Crystal Palace 1-1 Arsenal: Gunners falter as Disasi earns point after controversial Havertz strike",
         "link": "https://www.101greatgoals.com/match-reports/crystal-palace-1-1-arsenal-report-result-goals",
-        "last_score": 53,
-        "last_reason": "The supplied summary is too vague and functions as a routine match report overview rather than highlighting a significant news event meeting the threshold."
+        "last_score": 58,
+        "last_reason": "Routine match report summarizing a draw and a goal."
       },
       "url:https://www.bbc.co.uk/sport/football/articles/cr744enppxeeo": {
-        "count": 1,
+        "count": 2,
         "title": "Disasi defiant, Tzolis struggles - Palace v Arsenal ratings",
         "link": "https://www.bbc.co.uk/sport/football/articles/cr744enppxeeo",
-        "last_score": 43,
-        "last_reason": "Player ratings are explicitly excluded as generic opinion and tactical analysis."
+        "last_score": 38,
+        "last_reason": "Generic player ratings and performance analysis."
       },
       "title:disasi defiant tzolis struggles - palace v arsenal ratings": {
-        "count": 1,
+        "count": 2,
         "title": "Disasi defiant, Tzolis struggles - Palace v Arsenal ratings",
         "link": "https://www.bbc.co.uk/sport/football/articles/cr744enppxeeo",
-        "last_score": 43,
-        "last_reason": "Player ratings are explicitly excluded as generic opinion and tactical analysis."
+        "last_score": 38,
+        "last_reason": "Generic player ratings and performance analysis."
+      },
+      "url:https://www.bbc.co.uk/sport/football/articles/cqn44m149vjro": {
+        "count": 1,
+        "title": "Rashford ends two-year wait for Man Utd goal - but no corner turned yet",
+        "link": "https://www.bbc.co.uk/sport/football/articles/cqn44m149vjro",
+        "last_score": 48,
+        "last_reason": "Opinion piece discussing a goal drought-ending milestone without major disciplinary, transfer, or structural news."
+      },
+      "title:rashford ends two-year wait for man utd goal - but no corner turned yet": {
+        "count": 1,
+        "title": "Rashford ends two-year wait for Man Utd goal - but no corner turned yet",
+        "link": "https://www.bbc.co.uk/sport/football/articles/cqn44m149vjro",
+        "last_score": 48,
+        "last_reason": "Opinion piece discussing a goal drought-ending milestone without major disciplinary, transfer, or structural news."
+      },
+      "url:https://frenchfootballweekly.com/2026/12/27/barca-lamine-yamal-on-vacation-in-dubai-for-10-days-but": {
+        "count": 1,
+        "title": "Barça: Lamine Yamal on vacation in Dubai for 10 days but…",
+        "link": "https://frenchfootballweekly.com/2026/12/27/barca-lamine-yamal-on-vacation-in-dubai-for-10-days-but",
+        "last_score": 53,
+        "last_reason": "Routine update about a player's vacation and hamstring recovery during a winter break without definitive injury or availability news."
+      },
+      "title:barça lamine yamal on vacation in dubai for 10 days but…": {
+        "count": 1,
+        "title": "Barça: Lamine Yamal on vacation in Dubai for 10 days but…",
+        "link": "https://frenchfootballweekly.com/2026/12/27/barca-lamine-yamal-on-vacation-in-dubai-for-10-days-but",
+        "last_score": 53,
+        "last_reason": "Routine update about a player's vacation and hamstring recovery during a winter break without definitive injury or availability news."
       }
     },
     "blacklist": {
@@ -32974,6 +33002,30 @@
         "link": "https://www.caughtoffside.com/2026/12/27/arsenal-man-united-tottenham-and-chelsea-eye-e60m-move-for-frenchman",
         "rejections": 2,
         "reason": "General transfer interest and monitoring from multiple clubs ahead of a future window, lacking concrete offers or decisive negotiations."
+      },
+      "url:https://www.101greatgoals.com/match-reports/crystal-palace-1-1-arsenal-report-result-goals": {
+        "title": "Crystal Palace 1-1 Arsenal: Gunners falter as Disasi earns point after controversial Havertz strike",
+        "link": "https://www.101greatgoals.com/match-reports/crystal-palace-1-1-arsenal-report-result-goals",
+        "rejections": 2,
+        "reason": "Routine match report summarizing a draw and a goal."
+      },
+      "title:crystal palace 1-1 arsenal gunners falter as disasi earns point after controversial havertz strike": {
+        "title": "Crystal Palace 1-1 Arsenal: Gunners falter as Disasi earns point after controversial Havertz strike",
+        "link": "https://www.101greatgoals.com/match-reports/crystal-palace-1-1-arsenal-report-result-goals",
+        "rejections": 2,
+        "reason": "Routine match report summarizing a draw and a goal."
+      },
+      "url:https://www.bbc.co.uk/sport/football/articles/cr744enppxeeo": {
+        "title": "Disasi defiant, Tzolis struggles - Palace v Arsenal ratings",
+        "link": "https://www.bbc.co.uk/sport/football/articles/cr744enppxeeo",
+        "rejections": 2,
+        "reason": "Generic player ratings and performance analysis."
+      },
+      "title:disasi defiant tzolis struggles - palace v arsenal ratings": {
+        "title": "Disasi defiant, Tzolis struggles - Palace v Arsenal ratings",
+        "link": "https://www.bbc.co.uk/sport/football/articles/cr744enppxeeo",
+        "rejections": 2,
+        "reason": "Generic player ratings and performance analysis."
       }
     }
   },
