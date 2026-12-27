@@ -1,25 +1,4 @@
 {
-  "https://as.com/futbol/primera/a-que-hora-es-el-deportivo-real-madrid-horario-tv-donde-y-como-ver-laliga-ea-sports-f202612-n": {
-    "title": "¿A qué hora es el Deportivo - Real Madrid? Horario, TV, dónde y cómo ver LaLiga EA Sports",
-    "normalized_title": "¿a qué hora es el deportivo - real madrid horario tv dónde y cómo ver laliga ea sports",
-    "source": "AS - Real Madrid",
-    "published": "2026-12-20T12:12:48+00:00",
-    "sent_at": "2026-12-20T12:21:14.002244+00:00"
-  },
-  "https://frenchfootballweekly.com/2026/12/20/zinedine-zidane-the-confessions-of-a-former-real-madrid-player": {
-    "title": "Zinédine Zidane, the confessions of a former Real Madrid player",
-    "normalized_title": "zinédine zidane the confessions of a former real madrid player",
-    "source": "French Football Weekly",
-    "published": "2026-12-20T12:20:21+00:00",
-    "sent_at": "2026-12-20T12:21:27.645142+00:00"
-  },
-  "https://www.football365.com/news/man-utd-transfer-news-joshua-zirkzee-stunning-bayern-munich-move-six-exits": {
-    "title": "Joshua Zirkzee eyed for stunning next move after Man Utd with six exits possible",
-    "normalized_title": "joshua zirkzee eyed for stunning next move after man utd with six exits possible",
-    "source": "Football365",
-    "published": "2026-12-20T12:21:54+00:00",
-    "sent_at": "2026-12-20T12:25:59.658048+00:00"
-  },
   "https://www.football365.com/news/man-utd-chances-david-beckham-completing-takeover-revealed-deal-to-be-done-glazers": {
     "title": "Man Utd: Chances of David Beckham completing takeover revealed; ‘deal could be done’ with Glazers",
     "normalized_title": "man utd chances of david beckham completing takeover revealed deal could be done with glazers",
@@ -17117,18 +17096,18 @@
         "last_reason": "Generic opinion and headline-bait summary without specific news value or verified official developments."
       },
       "url:https://frenchfootballweekly.com/2026/12/27/liverpool-rio-ngumohas-statement-which-dampens-bayern-munich": {
-        "count": 1,
+        "count": 2,
         "title": "Liverpool: Rio Ngumoha’s statement which dampens Bayern Munich",
         "link": "https://frenchfootballweekly.com/2026/12/27/liverpool-rio-ngumohas-statement-which-dampens-bayern-munich",
-        "last_score": 68,
-        "last_reason": "Vague transfer speculation regarding Bayern Munich's interest in Rio Ngumoha and a general statement."
+        "last_score": 53,
+        "last_reason": "The summary is too vague and lacks substantial details regarding Rio Ngumoha's statement or the Bayern Munich links."
       },
       "title:liverpool rio ngumohas statement which dampens bayern munich": {
-        "count": 1,
+        "count": 2,
         "title": "Liverpool: Rio Ngumoha’s statement which dampens Bayern Munich",
         "link": "https://frenchfootballweekly.com/2026/12/27/liverpool-rio-ngumohas-statement-which-dampens-bayern-munich",
-        "last_score": 68,
-        "last_reason": "Vague transfer speculation regarding Bayern Munich's interest in Rio Ngumoha and a general statement."
+        "last_score": 53,
+        "last_reason": "The summary is too vague and lacks substantial details regarding Rio Ngumoha's statement or the Bayern Munich links."
       }
     },
     "blacklist": {
@@ -30955,6 +30934,18 @@
         "link": "https://www.footballfancast.com/sunderland-luke-onien-looked-finished-now-hes-saved-le-bris-job",
         "rejections": 2,
         "reason": "Generic opinion and headline-bait summary without specific news value or verified official developments."
+      },
+      "url:https://frenchfootballweekly.com/2026/12/27/liverpool-rio-ngumohas-statement-which-dampens-bayern-munich": {
+        "title": "Liverpool: Rio Ngumoha’s statement which dampens Bayern Munich",
+        "link": "https://frenchfootballweekly.com/2026/12/27/liverpool-rio-ngumohas-statement-which-dampens-bayern-munich",
+        "rejections": 2,
+        "reason": "The summary is too vague and lacks substantial details regarding Rio Ngumoha's statement or the Bayern Munich links."
+      },
+      "title:liverpool rio ngumohas statement which dampens bayern munich": {
+        "title": "Liverpool: Rio Ngumoha’s statement which dampens Bayern Munich",
+        "link": "https://frenchfootballweekly.com/2026/12/27/liverpool-rio-ngumohas-statement-which-dampens-bayern-munich",
+        "rejections": 2,
+        "reason": "The summary is too vague and lacks substantial details regarding Rio Ngumoha's statement or the Bayern Munich links."
       }
     }
   },
@@ -32896,5 +32887,12 @@
     "source": "Football Italia",
     "published": "2026-12-27T12:06:55+00:00",
     "sent_at": "2026-12-27T12:11:15.875022+00:00"
+  },
+  "https://football-italia.net/official-lecce-confirm-calabro-new-head-coach": {
+    "title": "Official: Lecce confirm Calabro as new head coach",
+    "normalized_title": "official lecce confirm calabro as new head coach",
+    "source": "Football Italia",
+    "published": "2026-12-27T12:25:32+00:00",
+    "sent_at": "2026-12-27T12:26:20.433640+00:00"
   }
 }
