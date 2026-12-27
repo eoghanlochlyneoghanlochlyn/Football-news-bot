@@ -1,11 +1,4 @@
 {
-  "https://as.com/futbol/videos/es-un-detalle-para-quitarse-el-sombrero-con-el-lo-que-hizo-vinicius-nada-mas-aterrizar-en-a-coruna-f202612-v": {
-    "title": "Es un detalle para quitarse el sombrero con él: lo que hizo Vinicius nada más aterrizar en A Coruña",
-    "normalized_title": "es un detalle para quitarse el sombrero con él lo que hizo vinicius nada más aterrizar en a coruña",
-    "source": "AS - Real Madrid",
-    "published": "2026-12-20T12:12:20+00:00",
-    "sent_at": "2026-12-20T12:21:03.940471+00:00"
-  },
   "https://as.com/futbol/primera/a-que-hora-es-el-deportivo-real-madrid-horario-tv-donde-y-como-ver-laliga-ea-sports-f202612-n": {
     "title": "¿A qué hora es el Deportivo - Real Madrid? Horario, TV, dónde y cómo ver LaLiga EA Sports",
     "normalized_title": "¿a qué hora es el deportivo - real madrid horario tv dónde y cómo ver laliga ea sports",
@@ -17110,18 +17103,32 @@
         "last_reason": "Routine statistical review of club market value changes over the year, lacking immediate actionable news."
       },
       "url:https://www.footballfancast.com/sunderland-luke-onien-looked-finished-now-hes-saved-le-bris-job": {
-        "count": 1,
+        "count": 2,
         "title": "8/10 Sunderland star looked finished last season, now he’s saved Le Bris’ job",
         "link": "https://www.footballfancast.com/sunderland-luke-onien-looked-finished-now-hes-saved-le-bris-job",
-        "last_score": 30,
-        "last_reason": "Generic opinion and commentary piece lacking specific, verifiable news events or official announcements."
+        "last_score": 40,
+        "last_reason": "Generic opinion and headline-bait summary without specific news value or verified official developments."
       },
       "title:8/10 sunderland star looked finished last season now hes saved le bris job": {
-        "count": 1,
+        "count": 2,
         "title": "8/10 Sunderland star looked finished last season, now he’s saved Le Bris’ job",
         "link": "https://www.footballfancast.com/sunderland-luke-onien-looked-finished-now-hes-saved-le-bris-job",
-        "last_score": 30,
-        "last_reason": "Generic opinion and commentary piece lacking specific, verifiable news events or official announcements."
+        "last_score": 40,
+        "last_reason": "Generic opinion and headline-bait summary without specific news value or verified official developments."
+      },
+      "url:https://frenchfootballweekly.com/2026/12/27/liverpool-rio-ngumohas-statement-which-dampens-bayern-munich": {
+        "count": 1,
+        "title": "Liverpool: Rio Ngumoha’s statement which dampens Bayern Munich",
+        "link": "https://frenchfootballweekly.com/2026/12/27/liverpool-rio-ngumohas-statement-which-dampens-bayern-munich",
+        "last_score": 68,
+        "last_reason": "Vague transfer speculation regarding Bayern Munich's interest in Rio Ngumoha and a general statement."
+      },
+      "title:liverpool rio ngumohas statement which dampens bayern munich": {
+        "count": 1,
+        "title": "Liverpool: Rio Ngumoha’s statement which dampens Bayern Munich",
+        "link": "https://frenchfootballweekly.com/2026/12/27/liverpool-rio-ngumohas-statement-which-dampens-bayern-munich",
+        "last_score": 68,
+        "last_reason": "Vague transfer speculation regarding Bayern Munich's interest in Rio Ngumoha and a general statement."
       }
     },
     "blacklist": {
@@ -30936,6 +30943,18 @@
         "link": "https://www.transfermarkt.co.uk/wolves-3rd-chelsea-6th-which-british-clubs-lost-the-most-market-value-in-2026-/view/news/492706",
         "rejections": 2,
         "reason": "Routine statistical review of club market value changes over the year, lacking immediate actionable news."
+      },
+      "url:https://www.footballfancast.com/sunderland-luke-onien-looked-finished-now-hes-saved-le-bris-job": {
+        "title": "8/10 Sunderland star looked finished last season, now he’s saved Le Bris’ job",
+        "link": "https://www.footballfancast.com/sunderland-luke-onien-looked-finished-now-hes-saved-le-bris-job",
+        "rejections": 2,
+        "reason": "Generic opinion and headline-bait summary without specific news value or verified official developments."
+      },
+      "title:8/10 sunderland star looked finished last season now hes saved le bris job": {
+        "title": "8/10 Sunderland star looked finished last season, now he’s saved Le Bris’ job",
+        "link": "https://www.footballfancast.com/sunderland-luke-onien-looked-finished-now-hes-saved-le-bris-job",
+        "rejections": 2,
+        "reason": "Generic opinion and headline-bait summary without specific news value or verified official developments."
       }
     }
   },
