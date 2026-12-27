@@ -18118,32 +18118,32 @@
         "last_reason": "Routine match result and league position update without exceptional significance."
       },
       "url:https://www.bbc.co.uk/sport/football/videos/cx4gg49g0edyo": {
-        "count": 1,
+        "count": 2,
         "title": "Arteta unhappy with 'messy' Arsenal performance",
         "link": "https://www.bbc.co.uk/sport/football/videos/cx4gg49g0edyo",
-        "last_score": 58,
-        "last_reason": "Routine post-match manager reaction and quotes regarding a draw, which do not meet the criteria for major match-related news."
+        "last_score": 48,
+        "last_reason": "Routine post-match manager comments expressing dissatisfaction with a draw performance do not meet the high threshold for major news."
       },
       "title:arteta unhappy with messy arsenal performance": {
-        "count": 1,
+        "count": 2,
         "title": "Arteta unhappy with 'messy' Arsenal performance",
         "link": "https://www.bbc.co.uk/sport/football/videos/cx4gg49g0edyo",
-        "last_score": 58,
-        "last_reason": "Routine post-match manager reaction and quotes regarding a draw, which do not meet the criteria for major match-related news."
+        "last_score": 48,
+        "last_reason": "Routine post-match manager comments expressing dissatisfaction with a draw performance do not meet the high threshold for major news."
       },
       "url:https://www.bbc.co.uk/sport/football/videos/cqkggnrgrx58o": {
-        "count": 1,
+        "count": 2,
         "title": "Arsenal goal was handball - Frank",
         "link": "https://www.bbc.co.uk/sport/football/videos/cqkggnrgrx58o",
-        "last_score": 58,
-        "last_reason": "Routine post-match manager complaint about a refereeing decision, lacking significant disciplinary or competition-wide news value."
+        "last_score": 48,
+        "last_reason": "Routine post-match manager complaints about a refereeing decision or handball do not meet the high threshold for major news."
       },
       "title:arsenal goal was handball - frank": {
-        "count": 1,
+        "count": 2,
         "title": "Arsenal goal was handball - Frank",
         "link": "https://www.bbc.co.uk/sport/football/videos/cqkggnrgrx58o",
-        "last_score": 58,
-        "last_reason": "Routine post-match manager complaint about a refereeing decision, lacking significant disciplinary or competition-wide news value."
+        "last_score": 48,
+        "last_reason": "Routine post-match manager complaints about a refereeing decision or handball do not meet the high threshold for major news."
       }
     },
     "blacklist": {
@@ -33206,6 +33206,30 @@
         "link": "https://www.cbssports.com/soccer/news/are-manchester-united-back-red-devils-out-of-relegation-zone-nottingham-forest-win",
         "rejections": 2,
         "reason": "Routine match result and league position update without exceptional significance."
+      },
+      "url:https://www.bbc.co.uk/sport/football/videos/cx4gg49g0edyo": {
+        "title": "Arteta unhappy with 'messy' Arsenal performance",
+        "link": "https://www.bbc.co.uk/sport/football/videos/cx4gg49g0edyo",
+        "rejections": 2,
+        "reason": "Routine post-match manager comments expressing dissatisfaction with a draw performance do not meet the high threshold for major news."
+      },
+      "title:arteta unhappy with messy arsenal performance": {
+        "title": "Arteta unhappy with 'messy' Arsenal performance",
+        "link": "https://www.bbc.co.uk/sport/football/videos/cx4gg49g0edyo",
+        "rejections": 2,
+        "reason": "Routine post-match manager comments expressing dissatisfaction with a draw performance do not meet the high threshold for major news."
+      },
+      "url:https://www.bbc.co.uk/sport/football/videos/cqkggnrgrx58o": {
+        "title": "Arsenal goal was handball - Frank",
+        "link": "https://www.bbc.co.uk/sport/football/videos/cqkggnrgrx58o",
+        "rejections": 2,
+        "reason": "Routine post-match manager complaints about a refereeing decision or handball do not meet the high threshold for major news."
+      },
+      "title:arsenal goal was handball - frank": {
+        "title": "Arsenal goal was handball - Frank",
+        "link": "https://www.bbc.co.uk/sport/football/videos/cqkggnrgrx58o",
+        "rejections": 2,
+        "reason": "Routine post-match manager complaints about a refereeing decision or handball do not meet the high threshold for major news."
       }
     }
   },
