@@ -17950,18 +17950,46 @@
         "last_reason": "Vague club stance on a player's future without concrete bids or negotiations."
       },
       "url:https://www.caughtoffside.com/2026/12/27/liverpool-send-scouts-to-watch-22-year-old-sensation-on-chelsea-and-tottenham-radar": {
-        "count": 1,
+        "count": 2,
         "title": "Liverpool send scouts to watch 22-year-old sensation on Chelsea and Tottenham radar",
         "link": "https://www.caughtoffside.com/2026/12/27/liverpool-send-scouts-to-watch-22-year-old-sensation-on-chelsea-and-tottenham-radar",
-        "last_score": 68,
-        "last_reason": "Routine scouting and transfer speculation involving multiple Premier League clubs without a confirmed bid or concrete negotiation."
+        "last_score": 53,
+        "last_reason": "Routine transfer speculation regarding multiple Premier League clubs monitoring a player without concrete bids or official negotiations."
       },
       "title:liverpool send scouts to watch 22-year-old sensation on chelsea and tottenham radar": {
-        "count": 1,
+        "count": 2,
         "title": "Liverpool send scouts to watch 22-year-old sensation on Chelsea and Tottenham radar",
         "link": "https://www.caughtoffside.com/2026/12/27/liverpool-send-scouts-to-watch-22-year-old-sensation-on-chelsea-and-tottenham-radar",
-        "last_score": 68,
-        "last_reason": "Routine scouting and transfer speculation involving multiple Premier League clubs without a confirmed bid or concrete negotiation."
+        "last_score": 53,
+        "last_reason": "Routine transfer speculation regarding multiple Premier League clubs monitoring a player without concrete bids or official negotiations."
+      },
+      "url:https://www.bbc.co.uk/sport/football/articles/cwx225xx1xljo": {
+        "count": 1,
+        "title": "'I hate myself today' - Glasner 'upset' at Man Utd goals",
+        "link": "https://www.bbc.co.uk/sport/football/articles/cwx225xx1xljo",
+        "last_score": 43,
+        "last_reason": "Generic post-match quote from a manager taking blame for a defeat, lacking significant structural news."
+      },
+      "title:i hate myself today - glasner upset at man utd goals": {
+        "count": 1,
+        "title": "'I hate myself today' - Glasner 'upset' at Man Utd goals",
+        "link": "https://www.bbc.co.uk/sport/football/articles/cwx225xx1xljo",
+        "last_score": 43,
+        "last_reason": "Generic post-match quote from a manager taking blame for a defeat, lacking significant structural news."
+      },
+      "url:https://frenchfootballweekly.com/2026/12/27/real-madrid-huge-twist-in-the-future-of-franco-mastantuono": {
+        "count": 1,
+        "title": "Real Madrid: huge twist in the future of Franco Mastantuono",
+        "link": "https://frenchfootballweekly.com/2026/12/27/real-madrid-huge-twist-in-the-future-of-franco-mastantuono",
+        "last_score": 58,
+        "last_reason": "Vague summary about a player's loan trajectory without definitive club decisions or official transfer actions."
+      },
+      "title:real madrid huge twist in the future of franco mastantuono": {
+        "count": 1,
+        "title": "Real Madrid: huge twist in the future of Franco Mastantuono",
+        "link": "https://frenchfootballweekly.com/2026/12/27/real-madrid-huge-twist-in-the-future-of-franco-mastantuono",
+        "last_score": 58,
+        "last_reason": "Vague summary about a player's loan trajectory without definitive club decisions or official transfer actions."
       }
     },
     "blacklist": {
@@ -32820,6 +32848,18 @@
         "link": "https://bulinews.com/koln-take-clear-stance-mala-future-ahead-january-window",
         "rejections": 2,
         "reason": "Vague club stance on a player's future without concrete bids or negotiations."
+      },
+      "url:https://www.caughtoffside.com/2026/12/27/liverpool-send-scouts-to-watch-22-year-old-sensation-on-chelsea-and-tottenham-radar": {
+        "title": "Liverpool send scouts to watch 22-year-old sensation on Chelsea and Tottenham radar",
+        "link": "https://www.caughtoffside.com/2026/12/27/liverpool-send-scouts-to-watch-22-year-old-sensation-on-chelsea-and-tottenham-radar",
+        "rejections": 2,
+        "reason": "Routine transfer speculation regarding multiple Premier League clubs monitoring a player without concrete bids or official negotiations."
+      },
+      "title:liverpool send scouts to watch 22-year-old sensation on chelsea and tottenham radar": {
+        "title": "Liverpool send scouts to watch 22-year-old sensation on Chelsea and Tottenham radar",
+        "link": "https://www.caughtoffside.com/2026/12/27/liverpool-send-scouts-to-watch-22-year-old-sensation-on-chelsea-and-tottenham-radar",
+        "rejections": 2,
+        "reason": "Routine transfer speculation regarding multiple Premier League clubs monitoring a player without concrete bids or official negotiations."
       }
     }
   },
