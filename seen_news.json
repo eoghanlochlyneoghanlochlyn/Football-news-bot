@@ -1,18 +1,4 @@
 {
-  "https://www.fourfourtwo.com/person/player/we-beat-milan-twice-in-the-champions-league-group-stage-that-was-a-realisation-they-were-the-pinnacle-of-football-edwin-van-der-sar-on-louis-van-gaals-great-ajax-team": {
-    "title": "Edwin van der Sar on being part of Louis van Gaal’s Champions League-winning Ajax team",
-    "normalized_title": "edwin van der sar on being part of louis van gaals champions league-winning ajax team",
-    "source": "FourFourTwo",
-    "published": "2026-12-20T13:00:00+00:00",
-    "sent_at": "2026-12-20T13:06:09.053188+00:00"
-  },
-  "https://www.football365.com/news/tottenham-recommended-man-utd-target-perfect-solanke-replacement-two-alternatives": {
-    "title": "Tottenham recommended Man Utd target as perfect Dominic Solanke replacement over two alternatives",
-    "normalized_title": "tottenham recommended man utd target as perfect dominic solanke replacement over two alternatives",
-    "source": "Football365",
-    "published": "2026-12-20T13:07:42+00:00",
-    "sent_at": "2026-12-20T13:10:55.209408+00:00"
-  },
   "https://frenchfootballweekly.com/2026/12/20/bayern-munich-is-secretly-preparing-a-big-move-worth-more-than-e70-million": {
     "title": "Bayern Munich is secretly preparing a big move worth more than €70 million",
     "normalized_title": "bayern munich is secretly preparing a big move worth more than €70 million",
@@ -17173,32 +17159,32 @@
         "last_reason": "Routine transfer speculation regarding general interest and an enquiry without a bid or agreement."
       },
       "url:https://www.fourfourtwo.com/person/player/i-thought-i-was-moving-to-mainland-spain-i-didnt-realise-i-was-basically-moving-to-africa-oli-mcburnie-on-his-la-liga-experience-with-las-palmas": {
-        "count": 1,
+        "count": 2,
         "title": "Oli McBurnie on his La Liga experience with Las Palmas",
         "link": "https://www.fourfourtwo.com/person/player/i-thought-i-was-moving-to-mainland-spain-i-didnt-realise-i-was-basically-moving-to-africa-oli-mcburnie-on-his-la-liga-experience-with-las-palmas",
         "last_score": 30,
-        "last_reason": "Routine player interview reflecting on past experiences rather than a current news event."
+        "last_reason": "Routine player interview and retrospective reflections without current news value."
       },
       "title:oli mcburnie on his la liga experience with las palmas": {
-        "count": 1,
+        "count": 2,
         "title": "Oli McBurnie on his La Liga experience with Las Palmas",
         "link": "https://www.fourfourtwo.com/person/player/i-thought-i-was-moving-to-mainland-spain-i-didnt-realise-i-was-basically-moving-to-africa-oli-mcburnie-on-his-la-liga-experience-with-las-palmas",
         "last_score": 30,
-        "last_reason": "Routine player interview reflecting on past experiences rather than a current news event."
+        "last_reason": "Routine player interview and retrospective reflections without current news value."
       },
       "url:https://www.101greatgoals.com/football/coventry-v-chelsea-confirmed-team-news-line-ups": {
-        "count": 1,
+        "count": 2,
         "title": "Coventry v Chelsea: Confirmed team news and line-ups as Lampard faces former side",
         "link": "https://www.101greatgoals.com/football/coventry-v-chelsea-confirmed-team-news-line-ups",
-        "last_score": 18,
-        "last_reason": "Match-related content concerning confirmed team news and line-ups."
+        "last_score": 28,
+        "last_reason": "Match preview, team news, and confirmed lineups which are excluded from publication."
       },
       "title:coventry v chelsea confirmed team news and line-ups as lampard faces former side": {
-        "count": 1,
+        "count": 2,
         "title": "Coventry v Chelsea: Confirmed team news and line-ups as Lampard faces former side",
         "link": "https://www.101greatgoals.com/football/coventry-v-chelsea-confirmed-team-news-line-ups",
-        "last_score": 18,
-        "last_reason": "Match-related content concerning confirmed team news and line-ups."
+        "last_score": 28,
+        "last_reason": "Match preview, team news, and confirmed lineups which are excluded from publication."
       }
     },
     "blacklist": {
@@ -31133,6 +31119,30 @@
         "link": "https://football-italia.net/romano-chelsea-top-target-kone-speculation",
         "rejections": 2,
         "reason": "Speculative transfer report about a club's lack of priority interest in a player."
+      },
+      "url:https://www.fourfourtwo.com/person/player/i-thought-i-was-moving-to-mainland-spain-i-didnt-realise-i-was-basically-moving-to-africa-oli-mcburnie-on-his-la-liga-experience-with-las-palmas": {
+        "title": "Oli McBurnie on his La Liga experience with Las Palmas",
+        "link": "https://www.fourfourtwo.com/person/player/i-thought-i-was-moving-to-mainland-spain-i-didnt-realise-i-was-basically-moving-to-africa-oli-mcburnie-on-his-la-liga-experience-with-las-palmas",
+        "rejections": 2,
+        "reason": "Routine player interview and retrospective reflections without current news value."
+      },
+      "title:oli mcburnie on his la liga experience with las palmas": {
+        "title": "Oli McBurnie on his La Liga experience with Las Palmas",
+        "link": "https://www.fourfourtwo.com/person/player/i-thought-i-was-moving-to-mainland-spain-i-didnt-realise-i-was-basically-moving-to-africa-oli-mcburnie-on-his-la-liga-experience-with-las-palmas",
+        "rejections": 2,
+        "reason": "Routine player interview and retrospective reflections without current news value."
+      },
+      "url:https://www.101greatgoals.com/football/coventry-v-chelsea-confirmed-team-news-line-ups": {
+        "title": "Coventry v Chelsea: Confirmed team news and line-ups as Lampard faces former side",
+        "link": "https://www.101greatgoals.com/football/coventry-v-chelsea-confirmed-team-news-line-ups",
+        "rejections": 2,
+        "reason": "Match preview, team news, and confirmed lineups which are excluded from publication."
+      },
+      "title:coventry v chelsea confirmed team news and line-ups as lampard faces former side": {
+        "title": "Coventry v Chelsea: Confirmed team news and line-ups as Lampard faces former side",
+        "link": "https://www.101greatgoals.com/football/coventry-v-chelsea-confirmed-team-news-line-ups",
+        "rejections": 2,
+        "reason": "Match preview, team news, and confirmed lineups which are excluded from publication."
       }
     }
   },
