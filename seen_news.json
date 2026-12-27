@@ -1,11 +1,4 @@
 {
-  "https://football-italia.net/gila-breaks-silence-after-horror-knee-injury": {
-    "title": "Gila breaks silence after horror knee injury: ‘I will always be one of you’",
-    "normalized_title": "gila breaks silence after horror knee injury i will always be one of you",
-    "source": "Football Italia",
-    "published": "2026-12-20T16:29:19+00:00",
-    "sent_at": "2026-12-20T16:36:06.762575+00:00"
-  },
   "https://football-italia.net/milan-confirm-gila-surgery-inter-message": {
     "title": "Milan confirm successful Gila surgery as Inter send well wishes",
     "normalized_title": "milan confirm successful gila surgery as inter send well wishes",
@@ -17332,6 +17325,34 @@
         "link": "https://www.football365.com/news/joao-pedro-back-cole-palmer-chelsea-hope-coventry",
         "last_score": 48,
         "last_reason": "Describes a player's return and performance in a specific match rather than a major administrative, transfer, or disciplinary development."
+      },
+      "url:https://www.101greatgoals.com/football/watch-serginho-stuns-al-nassr-as-al-wasl-take-shock-lead-in-champions-league": {
+        "count": 1,
+        "title": "WATCH: Serginho stuns Al-Nassr as Al-Wasl take shock lead in Champions League",
+        "link": "https://www.101greatgoals.com/football/watch-serginho-stuns-al-nassr-as-al-wasl-take-shock-lead-in-champions-league",
+        "last_score": 30,
+        "last_reason": "Match video clip and highlight coverage, which falls under excluded match-related content."
+      },
+      "title:watch serginho stuns al-nassr as al-wasl take shock lead in champions league": {
+        "count": 1,
+        "title": "WATCH: Serginho stuns Al-Nassr as Al-Wasl take shock lead in Champions League",
+        "link": "https://www.101greatgoals.com/football/watch-serginho-stuns-al-nassr-as-al-wasl-take-shock-lead-in-champions-league",
+        "last_score": 30,
+        "last_reason": "Match video clip and highlight coverage, which falls under excluded match-related content."
+      },
+      "url:https://www.footballfancast.com/everton-transfers-roberto-fernandez-espanyol-man-united": {
+        "count": 1,
+        "title": "Everton ready to pay required price for Spain ace wanted by Man United",
+        "link": "https://www.footballfancast.com/everton-transfers-roberto-fernandez-espanyol-man-united",
+        "last_score": 48,
+        "last_reason": "Vague transfer speculation and teaser reporting without substantive details on a specific player or confirmed negotiations."
+      },
+      "title:everton ready to pay required price for spain ace wanted by man united": {
+        "count": 1,
+        "title": "Everton ready to pay required price for Spain ace wanted by Man United",
+        "link": "https://www.footballfancast.com/everton-transfers-roberto-fernandez-espanyol-man-united",
+        "last_score": 48,
+        "last_reason": "Vague transfer speculation and teaser reporting without substantive details on a specific player or confirmed negotiations."
       }
     },
     "blacklist": {
@@ -33620,5 +33641,12 @@
     "source": "CaughtOffside",
     "published": "2026-12-27T16:30:00+00:00",
     "sent_at": "2026-12-27T16:36:14.204240+00:00"
+  },
+  "https://football-italia.net/inter-midfielder-stankovic-eyed-by-bologna": {
+    "title": "Inter midfielder Stanković eyed by Bologna after Ferguson injury",
+    "normalized_title": "inter midfielder stanković eyed by bologna after ferguson injury",
+    "source": "Football Italia",
+    "published": "2026-12-27T16:40:00+00:00",
+    "sent_at": "2026-12-27T16:41:12.186629+00:00"
   }
 }
