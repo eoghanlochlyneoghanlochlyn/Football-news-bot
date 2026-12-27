@@ -1,25 +1,4 @@
 {
-  "https://www.caughtoffside.com/2026/12/20/opinion-the-arsenal-weakness-man-united-can-target": {
-    "title": "Opinion: The Arsenal weakness Man United can target despite sitting 19th",
-    "normalized_title": "opinion the arsenal weakness man united can target despite sitting 19th",
-    "source": "CaughtOffside",
-    "published": "2026-12-20T09:38:16+00:00",
-    "sent_at": "2026-12-20T09:42:15.337511+00:00"
-  },
-  "https://football-italia.net/milan-coach-amorim-reveals-what-has-changed": {
-    "title": "Milan coach Amorim reveals what has changed since he left Man Utd",
-    "normalized_title": "milan coach amorim reveals what has changed since he left man utd",
-    "source": "Football Italia",
-    "published": "2026-12-20T09:40:00+00:00",
-    "sent_at": "2026-12-20T09:42:23.144261+00:00"
-  },
-  "https://as.com/futbol/primera/laporta-mueve-el-arbol-de-haaland-f202612-n": {
-    "title": "Laporta mueve el árbol de Haaland…",
-    "normalized_title": "laporta mueve el árbol de haaland…",
-    "source": "AS - Barcelona",
-    "published": "2026-12-20T09:37:31+00:00",
-    "sent_at": "2026-12-20T09:45:54.866236+00:00"
-  },
   "https://www.caughtoffside.com/2026/12/20/latest-man-city-defender-seeks-more-minutes-contact": {
     "title": "Latest: Man City defender seeks more minutes as Juventus make contact",
     "normalized_title": "latest man city defender seeks more minutes as juventus make contact",
@@ -17005,46 +16984,46 @@
         "last_reason": "Retrospective opinion piece on past player sales without breaking news value."
       },
       "url:https://bulinews.com/galatasaray-target-move-sign-bayern-boey": {
-        "count": 1,
+        "count": 2,
         "title": "Galatasaray target move to re-sign Bayern's Boey",
         "link": "https://bulinews.com/galatasaray-target-move-sign-bayern-boey",
         "last_score": 45,
-        "last_reason": "Vague transfer interest regarding a potential January move without concrete bids or negotiations."
+        "last_reason": "Routine transfer speculation about Galatasaray considering a move for Bayern's Sacha Boey without concrete bids or advanced negotiations."
       },
       "title:galatasaray target move to re-sign bayerns boey": {
-        "count": 1,
+        "count": 2,
         "title": "Galatasaray target move to re-sign Bayern's Boey",
         "link": "https://bulinews.com/galatasaray-target-move-sign-bayern-boey",
         "last_score": 45,
-        "last_reason": "Vague transfer interest regarding a potential January move without concrete bids or negotiations."
+        "last_reason": "Routine transfer speculation about Galatasaray considering a move for Bayern's Sacha Boey without concrete bids or advanced negotiations."
       },
       "url:https://www.caughtoffside.com/2026/12/27/man-united-barcelona-competition-premier-league-goalscorer": {
-        "count": 1,
+        "count": 2,
         "title": "Man United face surprise Barcelona competition for proven Premier League goalscorer",
         "link": "https://www.caughtoffside.com/2026/12/27/man-united-barcelona-competition-premier-league-goalscorer",
         "last_score": 58,
-        "last_reason": "Speculative transfer interest regarding an expiring contract with no formal negotiations reported."
+        "last_reason": "Speculative report regarding general interest and lack of formal negotiations for Jean-Philippe Mateta."
       },
       "title:man united face surprise barcelona competition for proven premier league goalscorer": {
-        "count": 1,
+        "count": 2,
         "title": "Man United face surprise Barcelona competition for proven Premier League goalscorer",
         "link": "https://www.caughtoffside.com/2026/12/27/man-united-barcelona-competition-premier-league-goalscorer",
         "last_score": 58,
-        "last_reason": "Speculative transfer interest regarding an expiring contract with no formal negotiations reported."
+        "last_reason": "Speculative report regarding general interest and lack of formal negotiations for Jean-Philippe Mateta."
       },
       "url:https://www.football365.com/news/arsenal-liverpool-chelsea-alex-scott-transfer-romano": {
-        "count": 1,
+        "count": 2,
         "title": "Will Arsenal, Liverpool or Chelsea sign Alex Scott in January? Romano reveals all",
         "link": "https://www.football365.com/news/arsenal-liverpool-chelsea-alex-scott-transfer-romano",
         "last_score": 48,
-        "last_reason": "Routine transfer speculation regarding general interest from multiple clubs without confirmed bids or advanced talks."
+        "last_reason": "Routine transfer speculation regarding general interest from multiple clubs in Alex Scott without a formal bid or decisive development."
       },
       "title:will arsenal liverpool or chelsea sign alex scott in january romano reveals all": {
-        "count": 1,
+        "count": 2,
         "title": "Will Arsenal, Liverpool or Chelsea sign Alex Scott in January? Romano reveals all",
         "link": "https://www.football365.com/news/arsenal-liverpool-chelsea-alex-scott-transfer-romano",
         "last_score": 48,
-        "last_reason": "Routine transfer speculation regarding general interest from multiple clubs without confirmed bids or advanced talks."
+        "last_reason": "Routine transfer speculation regarding general interest from multiple clubs in Alex Scott without a formal bid or decisive development."
       }
     },
     "blacklist": {
@@ -30523,6 +30502,42 @@
         "link": "https://www.footballfancast.com/man-utd-must-regret-selling-mega-luke-shaw-upgrade",
         "rejections": 2,
         "reason": "Retrospective opinion piece on past player sales without breaking news value."
+      },
+      "url:https://bulinews.com/galatasaray-target-move-sign-bayern-boey": {
+        "title": "Galatasaray target move to re-sign Bayern's Boey",
+        "link": "https://bulinews.com/galatasaray-target-move-sign-bayern-boey",
+        "rejections": 2,
+        "reason": "Routine transfer speculation about Galatasaray considering a move for Bayern's Sacha Boey without concrete bids or advanced negotiations."
+      },
+      "title:galatasaray target move to re-sign bayerns boey": {
+        "title": "Galatasaray target move to re-sign Bayern's Boey",
+        "link": "https://bulinews.com/galatasaray-target-move-sign-bayern-boey",
+        "rejections": 2,
+        "reason": "Routine transfer speculation about Galatasaray considering a move for Bayern's Sacha Boey without concrete bids or advanced negotiations."
+      },
+      "url:https://www.caughtoffside.com/2026/12/27/man-united-barcelona-competition-premier-league-goalscorer": {
+        "title": "Man United face surprise Barcelona competition for proven Premier League goalscorer",
+        "link": "https://www.caughtoffside.com/2026/12/27/man-united-barcelona-competition-premier-league-goalscorer",
+        "rejections": 2,
+        "reason": "Speculative report regarding general interest and lack of formal negotiations for Jean-Philippe Mateta."
+      },
+      "title:man united face surprise barcelona competition for proven premier league goalscorer": {
+        "title": "Man United face surprise Barcelona competition for proven Premier League goalscorer",
+        "link": "https://www.caughtoffside.com/2026/12/27/man-united-barcelona-competition-premier-league-goalscorer",
+        "rejections": 2,
+        "reason": "Speculative report regarding general interest and lack of formal negotiations for Jean-Philippe Mateta."
+      },
+      "url:https://www.football365.com/news/arsenal-liverpool-chelsea-alex-scott-transfer-romano": {
+        "title": "Will Arsenal, Liverpool or Chelsea sign Alex Scott in January? Romano reveals all",
+        "link": "https://www.football365.com/news/arsenal-liverpool-chelsea-alex-scott-transfer-romano",
+        "rejections": 2,
+        "reason": "Routine transfer speculation regarding general interest from multiple clubs in Alex Scott without a formal bid or decisive development."
+      },
+      "title:will arsenal liverpool or chelsea sign alex scott in january romano reveals all": {
+        "title": "Will Arsenal, Liverpool or Chelsea sign Alex Scott in January? Romano reveals all",
+        "link": "https://www.football365.com/news/arsenal-liverpool-chelsea-alex-scott-transfer-romano",
+        "rejections": 2,
+        "reason": "Routine transfer speculation regarding general interest from multiple clubs in Alex Scott without a formal bid or decisive development."
       }
     }
   },
@@ -32366,5 +32381,12 @@
     "source": "Football Italia",
     "published": "2026-12-27T09:04:40+00:00",
     "sent_at": "2026-12-27T09:06:29.808448+00:00"
+  },
+  "https://www.caughtoffside.com/2026/12/27/unai-emery-confirms-major-january-exit-request-at-aston-villa": {
+    "title": "“He wants to leave”: Unai Emery confirms major January exit request at Aston Villa",
+    "normalized_title": "he wants to leave unai emery confirms major january exit request at aston villa",
+    "source": "CaughtOffside",
+    "published": "2026-12-27T09:43:33+00:00",
+    "sent_at": "2026-12-27T09:46:11.968531+00:00"
   }
 }
