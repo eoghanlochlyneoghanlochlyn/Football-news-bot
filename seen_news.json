@@ -1,11 +1,4 @@
 {
-  "https://as.com/futbol/primera/amatucci-bellingham-lo-tiene-todo-es-de-los-jugadores-mas-completos-del-mundo-f202612-n": {
-    "title": "Amatucci: “Bellingham lo tiene todo, es de los jugadores más completos del mundo”",
-    "normalized_title": "amatucci bellingham lo tiene todo es de los jugadores más completos del mundo",
-    "source": "AS - Real Madrid",
-    "published": "2026-12-20T06:24:02+00:00",
-    "sent_at": "2026-12-20T06:31:12.276078+00:00"
-  },
   "https://as.com/futbol/primera/cafu-a-endrick-si-hubiera-un-club-como-el-milan-f202612-n": {
     "title": "Cafú a Endrick: “Si hubiera un club como el Milan...”",
     "normalized_title": "cafú a endrick si hubiera un club como el milan",
@@ -16828,6 +16821,20 @@
         "link": "https://frenchfootballweekly.com/2026/12/27/psg-a-first-club-launches-an-attack-on-quentin-ndjantou",
         "last_score": 53,
         "last_reason": "Vague transfer interest without a confirmed bid, official negotiation, or signed contract."
+      },
+      "url:https://www.caughtoffside.com/2026/12/27/fabrizio-romano-delivers-fresh-update-on-liverpool-transfer-plans": {
+        "count": 1,
+        "title": "Fabrizio Romano delivers fresh update on Liverpool’s transfer plans over midfielder",
+        "link": "https://www.caughtoffside.com/2026/12/27/fabrizio-romano-delivers-fresh-update-on-liverpool-transfer-plans",
+        "last_score": 50,
+        "last_reason": "The update explicitly states that Liverpool are not pursuing an advanced deal or engaging in active negotiations for the player."
+      },
+      "title:fabrizio romano delivers fresh update on liverpools transfer plans over midfielder": {
+        "count": 1,
+        "title": "Fabrizio Romano delivers fresh update on Liverpool’s transfer plans over midfielder",
+        "link": "https://www.caughtoffside.com/2026/12/27/fabrizio-romano-delivers-fresh-update-on-liverpool-transfer-plans",
+        "last_score": 50,
+        "last_reason": "The update explicitly states that Liverpool are not pursuing an advanced deal or engaging in active negotiations for the player."
       }
     },
     "blacklist": {
