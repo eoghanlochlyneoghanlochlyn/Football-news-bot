@@ -1,18 +1,4 @@
 {
-  "https://www.bbc.co.uk/sport/football/videos/c9rkkm27rn2po": {
-    "title": "Brighton dismantle Ipswich to bring O'Neil's reign to an end",
-    "normalized_title": "brighton dismantle ipswich to bring oneils reign to an end",
-    "source": "BBC Sport",
-    "published": "2026-12-20T20:02:26+00:00",
-    "sent_at": "2026-12-20T20:11:13.656380+00:00"
-  },
-  "https://www.football365.com/news/gary-o-neil-sacked-ipswich-19th-vitor-pereira": {
-    "title": "Gary O’Neil sacked with Ipswich 19th as favourite to take over revealed",
-    "normalized_title": "gary oneil sacked with ipswich 19th as favourite to take over revealed",
-    "source": "Football365",
-    "published": "2026-12-20T20:07:14+00:00",
-    "sent_at": "2026-12-20T20:11:23.924440+00:00"
-  },
   "https://www.bbc.co.uk/sport/football/videos/cr4gn88p23xno": {
     "title": "Palace squander two-goal lead as Sunderland leave it late to earn point",
     "normalized_title": "palace squander two-goal lead as sunderland leave it late to earn point",
@@ -17950,18 +17936,32 @@
         "last_reason": "Routine transfer speculation regarding general interest from multiple clubs ahead of the window."
       },
       "url:https://bulinews.com/koln-take-clear-stance-mala-future-ahead-january-window": {
-        "count": 1,
+        "count": 2,
         "title": "Köln take clear stance on El Mala's future ahead of January window",
         "link": "https://bulinews.com/koln-take-clear-stance-mala-future-ahead-january-window",
-        "last_score": 55,
-        "last_reason": "Brief club statement on a player's future lacking detailed context or formal developments."
+        "last_score": 50,
+        "last_reason": "Vague club stance on a player's future without concrete bids or negotiations."
       },
       "title:köln take clear stance on el malas future ahead of january window": {
-        "count": 1,
+        "count": 2,
         "title": "Köln take clear stance on El Mala's future ahead of January window",
         "link": "https://bulinews.com/koln-take-clear-stance-mala-future-ahead-january-window",
-        "last_score": 55,
-        "last_reason": "Brief club statement on a player's future lacking detailed context or formal developments."
+        "last_score": 50,
+        "last_reason": "Vague club stance on a player's future without concrete bids or negotiations."
+      },
+      "url:https://www.caughtoffside.com/2026/12/27/liverpool-send-scouts-to-watch-22-year-old-sensation-on-chelsea-and-tottenham-radar": {
+        "count": 1,
+        "title": "Liverpool send scouts to watch 22-year-old sensation on Chelsea and Tottenham radar",
+        "link": "https://www.caughtoffside.com/2026/12/27/liverpool-send-scouts-to-watch-22-year-old-sensation-on-chelsea-and-tottenham-radar",
+        "last_score": 68,
+        "last_reason": "Routine scouting and transfer speculation involving multiple Premier League clubs without a confirmed bid or concrete negotiation."
+      },
+      "title:liverpool send scouts to watch 22-year-old sensation on chelsea and tottenham radar": {
+        "count": 1,
+        "title": "Liverpool send scouts to watch 22-year-old sensation on Chelsea and Tottenham radar",
+        "link": "https://www.caughtoffside.com/2026/12/27/liverpool-send-scouts-to-watch-22-year-old-sensation-on-chelsea-and-tottenham-radar",
+        "last_score": 68,
+        "last_reason": "Routine scouting and transfer speculation involving multiple Premier League clubs without a confirmed bid or concrete negotiation."
       }
     },
     "blacklist": {
@@ -32808,6 +32808,18 @@
         "link": "https://www.caughtoffside.com/2026/12/27/chelsea-and-tottenham-target-e35m-striker-after-remarkable-24-goal-breakthrough-season",
         "rejections": 2,
         "reason": "Routine transfer speculation regarding general interest from multiple clubs ahead of the window."
+      },
+      "url:https://bulinews.com/koln-take-clear-stance-mala-future-ahead-january-window": {
+        "title": "Köln take clear stance on El Mala's future ahead of January window",
+        "link": "https://bulinews.com/koln-take-clear-stance-mala-future-ahead-january-window",
+        "rejections": 2,
+        "reason": "Vague club stance on a player's future without concrete bids or negotiations."
+      },
+      "title:köln take clear stance on el malas future ahead of january window": {
+        "title": "Köln take clear stance on El Mala's future ahead of January window",
+        "link": "https://bulinews.com/koln-take-clear-stance-mala-future-ahead-january-window",
+        "rejections": 2,
+        "reason": "Vague club stance on a player's future without concrete bids or negotiations."
       }
     }
   },
