@@ -18062,18 +18062,32 @@
         "last_reason": "Vague summary about a player's vacation and hamstring issue without official medical updates or significant news value."
       },
       "url:https://www.football365.com/news/kai-havertz-benefits-arsenal-var-helping-hand-striker-falls-short": {
-        "count": 1,
+        "count": 2,
         "title": "Havertz benefits from Arsenal’s latest VAR helping hand but striker still falls short",
         "link": "https://www.football365.com/news/kai-havertz-benefits-arsenal-var-helping-hand-striker-falls-short",
-        "last_score": 30,
-        "last_reason": "Opinion-based piece regarding a match and VAR decisions rather than factual reporting of a major disciplinary or competition development."
+        "last_score": 40,
+        "last_reason": "Generic opinion and post-match commentary on a match result, failing to meet the news threshold."
       },
       "title:havertz benefits from arsenals latest var helping hand but striker still falls short": {
-        "count": 1,
+        "count": 2,
         "title": "Havertz benefits from Arsenal’s latest VAR helping hand but striker still falls short",
         "link": "https://www.football365.com/news/kai-havertz-benefits-arsenal-var-helping-hand-striker-falls-short",
-        "last_score": 30,
-        "last_reason": "Opinion-based piece regarding a match and VAR decisions rather than factual reporting of a major disciplinary or competition development."
+        "last_score": 40,
+        "last_reason": "Generic opinion and post-match commentary on a match result, failing to meet the news threshold."
+      },
+      "url:https://as.com/futbol/primera/el-psg-da-la-sorpresa-y-se-une-a-atleti-madrid-barca-y-espanyol-en-cuartos-f202612-n": {
+        "count": 1,
+        "title": "El PSG da la sorpresa y se une a Atleti, Madrid, Barça y Espanyol, en cuartos",
+        "link": "https://as.com/futbol/primera/el-psg-da-la-sorpresa-y-se-une-a-atleti-madrid-barca-y-espanyol-en-cuartos-f202612-n",
+        "last_score": 53,
+        "last_reason": "Youth tournament group stage updates and routine match results, lacking major senior team or official significance."
+      },
+      "title:el psg da la sorpresa y se une a atleti madrid barça y espanyol en cuartos": {
+        "count": 1,
+        "title": "El PSG da la sorpresa y se une a Atleti, Madrid, Barça y Espanyol, en cuartos",
+        "link": "https://as.com/futbol/primera/el-psg-da-la-sorpresa-y-se-une-a-atleti-madrid-barca-y-espanyol-en-cuartos-f202612-n",
+        "last_score": 53,
+        "last_reason": "Youth tournament group stage updates and routine match results, lacking major senior team or official significance."
       }
     },
     "blacklist": {
@@ -33064,6 +33078,18 @@
         "link": "https://frenchfootballweekly.com/2026/12/27/barca-lamine-yamal-on-vacation-in-dubai-for-10-days-but",
         "rejections": 2,
         "reason": "Vague summary about a player's vacation and hamstring issue without official medical updates or significant news value."
+      },
+      "url:https://www.football365.com/news/kai-havertz-benefits-arsenal-var-helping-hand-striker-falls-short": {
+        "title": "Havertz benefits from Arsenal’s latest VAR helping hand but striker still falls short",
+        "link": "https://www.football365.com/news/kai-havertz-benefits-arsenal-var-helping-hand-striker-falls-short",
+        "rejections": 2,
+        "reason": "Generic opinion and post-match commentary on a match result, failing to meet the news threshold."
+      },
+      "title:havertz benefits from arsenals latest var helping hand but striker still falls short": {
+        "title": "Havertz benefits from Arsenal’s latest VAR helping hand but striker still falls short",
+        "link": "https://www.football365.com/news/kai-havertz-benefits-arsenal-var-helping-hand-striker-falls-short",
+        "rejections": 2,
+        "reason": "Generic opinion and post-match commentary on a match result, failing to meet the news threshold."
       }
     }
   },
