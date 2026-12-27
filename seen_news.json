@@ -1,11 +1,4 @@
 {
-  "https://www.caughtoffside.com/2026/12/20/liverpool-star-szoboszlai-monitored-by-european-giants": {
-    "title": "Liverpool star Szoboszlai monitored by European giants months after renewal",
-    "normalized_title": "liverpool star szoboszlai monitored by european giants months after renewal",
-    "source": "CaughtOffside",
-    "published": "2026-12-20T10:38:24+00:00",
-    "sent_at": "2026-12-20T10:41:22.270286+00:00"
-  },
   "https://as.com/futbol/primera/gorrotxategi-sufre-una-fractura-nasal-tras-el-golpe-recibido-en-el-camp-nou-f202612-n": {
     "title": "Gorrotxategi sufre una fractura nasal tras el golpe recibido en el Camp Nou",
     "normalized_title": "gorrotxategi sufre una fractura nasal tras el golpe recibido en el camp nou",
@@ -17054,18 +17047,18 @@
         "last_reason": "Routine transfer speculation regarding a potential loan move for a fringe player."
       },
       "url:https://bulinews.com/chelsea-offer-aston-villa-loanee-alejandro-garnacho-bayern-munich": {
-        "count": 1,
+        "count": 2,
         "title": "Chelsea offer Aston Villa loanee Alejandro Garnacho to Bayern Munich",
         "link": "https://bulinews.com/chelsea-offer-aston-villa-loanee-alejandro-garnacho-bayern-munich",
-        "last_score": 68,
-        "last_reason": "Recycled or speculative transfer rumor regarding Chelsea offering their loanee to Bayern Munich without major official confirmation."
+        "last_score": 43,
+        "last_reason": "Vague transfer speculation lacking concrete club-to-club negotiations or official announcements."
       },
       "title:chelsea offer aston villa loanee alejandro garnacho to bayern munich": {
-        "count": 1,
+        "count": 2,
         "title": "Chelsea offer Aston Villa loanee Alejandro Garnacho to Bayern Munich",
         "link": "https://bulinews.com/chelsea-offer-aston-villa-loanee-alejandro-garnacho-bayern-munich",
-        "last_score": 68,
-        "last_reason": "Recycled or speculative transfer rumor regarding Chelsea offering their loanee to Bayern Munich without major official confirmation."
+        "last_score": 43,
+        "last_reason": "Vague transfer speculation lacking concrete club-to-club negotiations or official announcements."
       }
     },
     "blacklist": {
@@ -30676,6 +30669,18 @@
         "link": "https://bulinews.com/koln-looking-offload-8m-middlesbrough-flop",
         "rejections": 2,
         "reason": "Routine transfer speculation regarding a potential loan move for a fringe player."
+      },
+      "url:https://bulinews.com/chelsea-offer-aston-villa-loanee-alejandro-garnacho-bayern-munich": {
+        "title": "Chelsea offer Aston Villa loanee Alejandro Garnacho to Bayern Munich",
+        "link": "https://bulinews.com/chelsea-offer-aston-villa-loanee-alejandro-garnacho-bayern-munich",
+        "rejections": 2,
+        "reason": "Vague transfer speculation lacking concrete club-to-club negotiations or official announcements."
+      },
+      "title:chelsea offer aston villa loanee alejandro garnacho to bayern munich": {
+        "title": "Chelsea offer Aston Villa loanee Alejandro Garnacho to Bayern Munich",
+        "link": "https://bulinews.com/chelsea-offer-aston-villa-loanee-alejandro-garnacho-bayern-munich",
+        "rejections": 2,
+        "reason": "Vague transfer speculation lacking concrete club-to-club negotiations or official announcements."
       }
     }
   },
@@ -32547,5 +32552,12 @@
     "source": "CaughtOffside",
     "published": "2026-12-27T10:34:50+00:00",
     "sent_at": "2026-12-27T10:36:03.720425+00:00"
+  },
+  "https://www.caughtoffside.com/2026/12/27/fabregas-identifies-liverpool-attacker-potential-january-signing": {
+    "title": "Fàbregas identifies Liverpool attacker as potential January signing amid Nico Paz uncertainty",
+    "normalized_title": "fàbregas identifies liverpool attacker as potential january signing amid nico paz uncertainty",
+    "source": "CaughtOffside",
+    "published": "2026-12-27T10:43:40+00:00",
+    "sent_at": "2026-12-27T10:46:06.577677+00:00"
   }
 }
