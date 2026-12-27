@@ -1,11 +1,4 @@
 {
-  "https://www.bbc.co.uk/sport/football/articles/cx8dvz2yeprdo": {
-    "title": "Ipswich sack manager O'Neil after just six months",
-    "normalized_title": "ipswich sack manager oneil after just six months",
-    "source": "BBC Sport",
-    "published": "2026-12-20T19:43:57+00:00",
-    "sent_at": "2026-12-20T19:51:22.961684+00:00"
-  },
   "https://www.101greatgoals.com/football/premier-league/ipswich-sack-oneil-amid-10-game-winless-run": {
     "title": "Ipswich sack O’Neil amid 10-game winless run",
     "normalized_title": "ipswich sack oneil amid 10-game winless run",
@@ -17922,18 +17915,18 @@
         "last_reason": "Speculative transfer target links and routine roster planning without a concrete bid or official negotiation."
       },
       "url:https://bulinews.com/salihamidzic-reveals-why-bayern-couldn-afford-haaland-despite-60m-release-clause": {
-        "count": 1,
+        "count": 2,
         "title": "Salihamidžić reveals why Bayern couldn't afford Haaland despite €60m release clause",
         "link": "https://bulinews.com/salihamidzic-reveals-why-bayern-couldn-afford-haaland-despite-60m-release-clause",
         "last_score": 48,
-        "last_reason": "Retrospective interview comments about a past transfer window rather than current news."
+        "last_reason": "Retrospective commentary from a former club official about a past transfer window rather than current news."
       },
       "title:salihamidžić reveals why bayern couldnt afford haaland despite €60m release clause": {
-        "count": 1,
+        "count": 2,
         "title": "Salihamidžić reveals why Bayern couldn't afford Haaland despite €60m release clause",
         "link": "https://bulinews.com/salihamidzic-reveals-why-bayern-couldn-afford-haaland-despite-60m-release-clause",
         "last_score": 48,
-        "last_reason": "Retrospective interview comments about a past transfer window rather than current news."
+        "last_reason": "Retrospective commentary from a former club official about a past transfer window rather than current news."
       }
     },
     "blacklist": {
@@ -32744,6 +32737,18 @@
         "link": "https://www.footballfancast.com/spurs-can-replace-marmoush-in-january-with-deal-for-thuram",
         "rejections": 2,
         "reason": "Speculative transfer target links and routine roster planning without a concrete bid or official negotiation."
+      },
+      "url:https://bulinews.com/salihamidzic-reveals-why-bayern-couldn-afford-haaland-despite-60m-release-clause": {
+        "title": "Salihamidžić reveals why Bayern couldn't afford Haaland despite €60m release clause",
+        "link": "https://bulinews.com/salihamidzic-reveals-why-bayern-couldn-afford-haaland-despite-60m-release-clause",
+        "rejections": 2,
+        "reason": "Retrospective commentary from a former club official about a past transfer window rather than current news."
+      },
+      "title:salihamidžić reveals why bayern couldnt afford haaland despite €60m release clause": {
+        "title": "Salihamidžić reveals why Bayern couldn't afford Haaland despite €60m release clause",
+        "link": "https://bulinews.com/salihamidzic-reveals-why-bayern-couldn-afford-haaland-despite-60m-release-clause",
+        "rejections": 2,
+        "reason": "Retrospective commentary from a former club official about a past transfer window rather than current news."
       }
     }
   },
