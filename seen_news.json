@@ -1,11 +1,4 @@
 {
-  "https://football-italia.net/writing-on-wall-allegri-latest-napoli-setback": {
-    "title": "Writing on the wall for Allegri after latest Napoli setback: The disappointing numbers",
-    "normalized_title": "writing on the wall for allegri after latest napoli setback the disappointing numbers",
-    "source": "Football Italia",
-    "published": "2026-12-20T21:46:53+00:00",
-    "sent_at": "2026-12-20T21:51:16.928392+00:00"
-  },
   "https://football-italia.net/napoli-president-insults-players-live-allegri": {
     "title": "Bizarre Napoli scenes as President insults players, then calls in live to confirm Allegri",
     "normalized_title": "bizarre napoli scenes as president insults players then calls in live to confirm allegri",
@@ -18123,6 +18116,34 @@
         "link": "https://www.cbssports.com/soccer/news/are-manchester-united-back-red-devils-out-of-relegation-zone-nottingham-forest-win",
         "last_score": 58,
         "last_reason": "Routine match result and league position update without exceptional significance."
+      },
+      "url:https://www.bbc.co.uk/sport/football/videos/cx4gg49g0edyo": {
+        "count": 1,
+        "title": "Arteta unhappy with 'messy' Arsenal performance",
+        "link": "https://www.bbc.co.uk/sport/football/videos/cx4gg49g0edyo",
+        "last_score": 58,
+        "last_reason": "Routine post-match manager reaction and quotes regarding a draw, which do not meet the criteria for major match-related news."
+      },
+      "title:arteta unhappy with messy arsenal performance": {
+        "count": 1,
+        "title": "Arteta unhappy with 'messy' Arsenal performance",
+        "link": "https://www.bbc.co.uk/sport/football/videos/cx4gg49g0edyo",
+        "last_score": 58,
+        "last_reason": "Routine post-match manager reaction and quotes regarding a draw, which do not meet the criteria for major match-related news."
+      },
+      "url:https://www.bbc.co.uk/sport/football/videos/cqkggnrgrx58o": {
+        "count": 1,
+        "title": "Arsenal goal was handball - Frank",
+        "link": "https://www.bbc.co.uk/sport/football/videos/cqkggnrgrx58o",
+        "last_score": 58,
+        "last_reason": "Routine post-match manager complaint about a refereeing decision, lacking significant disciplinary or competition-wide news value."
+      },
+      "title:arsenal goal was handball - frank": {
+        "count": 1,
+        "title": "Arsenal goal was handball - Frank",
+        "link": "https://www.bbc.co.uk/sport/football/videos/cqkggnrgrx58o",
+        "last_score": 58,
+        "last_reason": "Routine post-match manager complaint about a refereeing decision, lacking significant disciplinary or competition-wide news value."
       }
     },
     "blacklist": {
