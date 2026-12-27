@@ -17530,46 +17530,60 @@
         "last_reason": "Vague transfer enquiry and scouting reports without a formal bid, agreement, or decisive negotiation."
       },
       "url:https://www.caughtoffside.com/2026/12/27/man-united-exit-could-be-on-the-cards-as-two-european-heavyweights-show-interest": {
-        "count": 1,
+        "count": 2,
         "title": "Man United exit could be on the cards as two European heavyweights show interest",
         "link": "https://www.caughtoffside.com/2026/12/27/man-united-exit-could-be-on-the-cards-as-two-european-heavyweights-show-interest",
         "last_score": 63,
-        "last_reason": "Routine transfer speculation regarding interest from intermediaries without a confirmed bid or official club negotiation."
+        "last_reason": "Routine transfer speculation regarding interest from intermediaries without concrete bids or official negotiations."
       },
       "title:man united exit could be on the cards as two european heavyweights show interest": {
-        "count": 1,
+        "count": 2,
         "title": "Man United exit could be on the cards as two European heavyweights show interest",
         "link": "https://www.caughtoffside.com/2026/12/27/man-united-exit-could-be-on-the-cards-as-two-european-heavyweights-show-interest",
         "last_score": 63,
-        "last_reason": "Routine transfer speculation regarding interest from intermediaries without a confirmed bid or official club negotiation."
+        "last_reason": "Routine transfer speculation regarding interest from intermediaries without concrete bids or official negotiations."
       },
       "url:https://www.footballfancast.com/arsenal-talks-juventus-kenan-yildiz-real-madrid-andrea-berta-antonio-nusa": {
-        "count": 1,
+        "count": 2,
         "title": "Arsenal in talks with Real Madrid target's camp as Berta offered 'dream' Nusa alternative",
         "link": "https://www.footballfancast.com/arsenal-talks-juventus-kenan-yildiz-real-madrid-andrea-berta-antonio-nusa",
         "last_score": 48,
-        "last_reason": "Vague report about talks with a player's camp lacking concrete official bids or advanced agreements."
+        "last_reason": "Vague transfer speculation lacking concrete details or official developments."
       },
       "title:arsenal in talks with real madrid targets camp as berta offered dream nusa alternative": {
-        "count": 1,
+        "count": 2,
         "title": "Arsenal in talks with Real Madrid target's camp as Berta offered 'dream' Nusa alternative",
         "link": "https://www.footballfancast.com/arsenal-talks-juventus-kenan-yildiz-real-madrid-andrea-berta-antonio-nusa",
         "last_score": 48,
-        "last_reason": "Vague report about talks with a player's camp lacking concrete official bids or advanced agreements."
+        "last_reason": "Vague transfer speculation lacking concrete details or official developments."
       },
       "url:https://www.101greatgoals.com/football/premier-league/watch-marcus-rashford-scores-stunning-long-range-strike-manchester-united": {
-        "count": 1,
+        "count": 2,
         "title": "WATCH: Marcus Rashford scores stunning long-range strike as Manchester United double lead",
         "link": "https://www.101greatgoals.com/football/premier-league/watch-marcus-rashford-scores-stunning-long-range-strike-manchester-united",
         "last_score": 38,
-        "last_reason": "Routine match highlights and goal description, which falls under excluded match-related content."
+        "last_reason": "Routine match highlights and goal reporting."
       },
       "title:watch marcus rashford scores stunning long-range strike as manchester united double lead": {
-        "count": 1,
+        "count": 2,
         "title": "WATCH: Marcus Rashford scores stunning long-range strike as Manchester United double lead",
         "link": "https://www.101greatgoals.com/football/premier-league/watch-marcus-rashford-scores-stunning-long-range-strike-manchester-united",
         "last_score": 38,
-        "last_reason": "Routine match highlights and goal description, which falls under excluded match-related content."
+        "last_reason": "Routine match highlights and goal reporting."
+      },
+      "url:https://www.caughtoffside.com/2026/12/27/tottenham-eye-bargain-move-for-in-form-24-year-old-before-release-clause-rises": {
+        "count": 1,
+        "title": "Tottenham eye bargain move for in-form 24-year-old before release clause rises",
+        "link": "https://www.caughtoffside.com/2026/12/27/tottenham-eye-bargain-move-for-in-form-24-year-old-before-release-clause-rises",
+        "last_score": 65,
+        "last_reason": "Transfer speculation regarding potential release clause activation without a confirmed deal or formal bid."
+      },
+      "title:tottenham eye bargain move for in-form 24-year-old before release clause rises": {
+        "count": 1,
+        "title": "Tottenham eye bargain move for in-form 24-year-old before release clause rises",
+        "link": "https://www.caughtoffside.com/2026/12/27/tottenham-eye-bargain-move-for-in-form-24-year-old-before-release-clause-rises",
+        "last_score": 65,
+        "last_reason": "Transfer speculation regarding potential release clause activation without a confirmed deal or formal bid."
       }
     },
     "blacklist": {
@@ -32020,6 +32034,42 @@
         "link": "https://www.footballfancast.com/newcastle-transfers-arthur-dias-tottenham-talks",
         "rejections": 2,
         "reason": "Vague transfer enquiry and scouting reports without a formal bid, agreement, or decisive negotiation."
+      },
+      "url:https://www.caughtoffside.com/2026/12/27/man-united-exit-could-be-on-the-cards-as-two-european-heavyweights-show-interest": {
+        "title": "Man United exit could be on the cards as two European heavyweights show interest",
+        "link": "https://www.caughtoffside.com/2026/12/27/man-united-exit-could-be-on-the-cards-as-two-european-heavyweights-show-interest",
+        "rejections": 2,
+        "reason": "Routine transfer speculation regarding interest from intermediaries without concrete bids or official negotiations."
+      },
+      "title:man united exit could be on the cards as two european heavyweights show interest": {
+        "title": "Man United exit could be on the cards as two European heavyweights show interest",
+        "link": "https://www.caughtoffside.com/2026/12/27/man-united-exit-could-be-on-the-cards-as-two-european-heavyweights-show-interest",
+        "rejections": 2,
+        "reason": "Routine transfer speculation regarding interest from intermediaries without concrete bids or official negotiations."
+      },
+      "url:https://www.footballfancast.com/arsenal-talks-juventus-kenan-yildiz-real-madrid-andrea-berta-antonio-nusa": {
+        "title": "Arsenal in talks with Real Madrid target's camp as Berta offered 'dream' Nusa alternative",
+        "link": "https://www.footballfancast.com/arsenal-talks-juventus-kenan-yildiz-real-madrid-andrea-berta-antonio-nusa",
+        "rejections": 2,
+        "reason": "Vague transfer speculation lacking concrete details or official developments."
+      },
+      "title:arsenal in talks with real madrid targets camp as berta offered dream nusa alternative": {
+        "title": "Arsenal in talks with Real Madrid target's camp as Berta offered 'dream' Nusa alternative",
+        "link": "https://www.footballfancast.com/arsenal-talks-juventus-kenan-yildiz-real-madrid-andrea-berta-antonio-nusa",
+        "rejections": 2,
+        "reason": "Vague transfer speculation lacking concrete details or official developments."
+      },
+      "url:https://www.101greatgoals.com/football/premier-league/watch-marcus-rashford-scores-stunning-long-range-strike-manchester-united": {
+        "title": "WATCH: Marcus Rashford scores stunning long-range strike as Manchester United double lead",
+        "link": "https://www.101greatgoals.com/football/premier-league/watch-marcus-rashford-scores-stunning-long-range-strike-manchester-united",
+        "rejections": 2,
+        "reason": "Routine match highlights and goal reporting."
+      },
+      "title:watch marcus rashford scores stunning long-range strike as manchester united double lead": {
+        "title": "WATCH: Marcus Rashford scores stunning long-range strike as Manchester United double lead",
+        "link": "https://www.101greatgoals.com/football/premier-league/watch-marcus-rashford-scores-stunning-long-range-strike-manchester-united",
+        "rejections": 2,
+        "reason": "Routine match highlights and goal reporting."
       }
     }
   },
