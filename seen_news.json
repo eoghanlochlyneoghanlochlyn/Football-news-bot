@@ -16865,18 +16865,18 @@
         "last_reason": "Incident involving a player being evacuated from a concert due to crowds, lacking significant football competition or club impact news."
       },
       "url:https://as.com/futbol/primera/el-fenomeno-fortuno-f202612-n": {
-        "count": 1,
+        "count": 2,
         "title": "El fenómeno Fortuño",
         "link": "https://as.com/futbol/primera/el-fenomeno-fortuno-f202612-n",
         "last_score": 40,
-        "last_reason": "General performance feature and praise for a goalkeeper's recent statistics, constituting routine player analysis rather than breaking news."
+        "last_reason": "Generic profile and praise piece about a player's recent performances, lacking significant hard news."
       },
       "title:el fenómeno fortuño": {
-        "count": 1,
+        "count": 2,
         "title": "El fenómeno Fortuño",
         "link": "https://as.com/futbol/primera/el-fenomeno-fortuno-f202612-n",
         "last_score": 40,
-        "last_reason": "General performance feature and praise for a goalkeeper's recent statistics, constituting routine player analysis rather than breaking news."
+        "last_reason": "Generic profile and praise piece about a player's recent performances, lacking significant hard news."
       }
     },
     "blacklist": {
@@ -30079,6 +30079,18 @@
         "link": "https://as.com/futbol/videos/diomande-evacuado-de-un-concierto-en-una-imagen-terrorifica-y-lamentable-f202612-v",
         "rejections": 2,
         "reason": "Incident involving a player being evacuated from a concert due to crowds, lacking significant football competition or club impact news."
+      },
+      "url:https://as.com/futbol/primera/el-fenomeno-fortuno-f202612-n": {
+        "title": "El fenómeno Fortuño",
+        "link": "https://as.com/futbol/primera/el-fenomeno-fortuno-f202612-n",
+        "rejections": 2,
+        "reason": "Generic profile and praise piece about a player's recent performances, lacking significant hard news."
+      },
+      "title:el fenómeno fortuño": {
+        "title": "El fenómeno Fortuño",
+        "link": "https://as.com/futbol/primera/el-fenomeno-fortuno-f202612-n",
+        "rejections": 2,
+        "reason": "Generic profile and praise piece about a player's recent performances, lacking significant hard news."
       }
     }
   },
