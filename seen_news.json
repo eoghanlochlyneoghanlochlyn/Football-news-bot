@@ -17600,18 +17600,46 @@
         "last_reason": "Routine confirmed team news and line-ups preview for an upcoming match, which is explicitly excluded from publication."
       },
       "url:https://football-italia.net/lazio-and-napoli-eye-newcastle-winger-toure": {
-        "count": 1,
+        "count": 2,
         "title": "Report: Lazio and Napoli eye Newcastle winger Touré on loan",
         "link": "https://football-italia.net/lazio-and-napoli-eye-newcastle-winger-toure",
-        "last_score": 55,
-        "last_reason": "Routine transfer speculation regarding loan interest from Lazio and Napoli, lacking a confirmed bid, agreement, or decisive negotiation."
+        "last_score": 65,
+        "last_reason": "Routine transfer speculation regarding loan interest and conditional moves without confirmed agreements."
       },
       "title:report lazio and napoli eye newcastle winger touré on loan": {
-        "count": 1,
+        "count": 2,
         "title": "Report: Lazio and Napoli eye Newcastle winger Touré on loan",
         "link": "https://football-italia.net/lazio-and-napoli-eye-newcastle-winger-toure",
-        "last_score": 55,
-        "last_reason": "Routine transfer speculation regarding loan interest from Lazio and Napoli, lacking a confirmed bid, agreement, or decisive negotiation."
+        "last_score": 65,
+        "last_reason": "Routine transfer speculation regarding loan interest and conditional moves without confirmed agreements."
+      },
+      "url:https://www.101greatgoals.com/match-reports/al-nassr-1-2-al-wasl-report-result-goals": {
+        "count": 1,
+        "title": "Al-Nassr 1-2 Al Wasl: Postecoglou’s men suffer shock defeat despite late consolation",
+        "link": "https://www.101greatgoals.com/match-reports/al-nassr-1-2-al-wasl-report-result-goals",
+        "last_score": 45,
+        "last_reason": "Match result summary lacking significant tournament-defining consequences or major news value."
+      },
+      "title:al-nassr 1-2 al wasl postecoglous men suffer shock defeat despite late consolation": {
+        "count": 1,
+        "title": "Al-Nassr 1-2 Al Wasl: Postecoglou’s men suffer shock defeat despite late consolation",
+        "link": "https://www.101greatgoals.com/match-reports/al-nassr-1-2-al-wasl-report-result-goals",
+        "last_score": 45,
+        "last_reason": "Match result summary lacking significant tournament-defining consequences or major news value."
+      },
+      "url:https://www.footballfancast.com/celtic-transfers-marseille-martin-oneill-simon-ebonog-january-bid": {
+        "count": 1,
+        "title": "Celtic pipping Marseille to January deal with seven-figure bid prepared",
+        "link": "https://www.footballfancast.com/celtic-transfers-marseille-martin-oneill-simon-ebonog-january-bid",
+        "last_score": 40,
+        "last_reason": "Speculative transfer report about a potential future bid and competition between clubs without a confirmed deal."
+      },
+      "title:celtic pipping marseille to january deal with seven-figure bid prepared": {
+        "count": 1,
+        "title": "Celtic pipping Marseille to January deal with seven-figure bid prepared",
+        "link": "https://www.footballfancast.com/celtic-transfers-marseille-martin-oneill-simon-ebonog-january-bid",
+        "last_score": 40,
+        "last_reason": "Speculative transfer report about a potential future bid and competition between clubs without a confirmed deal."
       }
     },
     "blacklist": {
@@ -32122,6 +32150,18 @@
         "link": "https://www.101greatgoals.com/football/premier-league/crystal-palace-v-arsenal-confirmed-team-news-line-ups",
         "rejections": 2,
         "reason": "Routine confirmed team news and line-ups preview for an upcoming match, which is explicitly excluded from publication."
+      },
+      "url:https://football-italia.net/lazio-and-napoli-eye-newcastle-winger-toure": {
+        "title": "Report: Lazio and Napoli eye Newcastle winger Touré on loan",
+        "link": "https://football-italia.net/lazio-and-napoli-eye-newcastle-winger-toure",
+        "rejections": 2,
+        "reason": "Routine transfer speculation regarding loan interest and conditional moves without confirmed agreements."
+      },
+      "title:report lazio and napoli eye newcastle winger touré on loan": {
+        "title": "Report: Lazio and Napoli eye Newcastle winger Touré on loan",
+        "link": "https://football-italia.net/lazio-and-napoli-eye-newcastle-winger-toure",
+        "rejections": 2,
+        "reason": "Routine transfer speculation regarding loan interest and conditional moves without confirmed agreements."
       }
     }
   },
