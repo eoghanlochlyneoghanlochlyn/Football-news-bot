@@ -1,18 +1,4 @@
 {
-  "https://football-italia.net/serie-b-side-catanzaro-ai-to-monitor-squad": {
-    "title": "Serie B side Catanzaro to use AI to monitor squad fitness and workload",
-    "normalized_title": "serie b side catanzaro to use ai to monitor squad fitness and workload",
-    "source": "Football Italia",
-    "published": "2026-12-20T11:25:00+00:00",
-    "sent_at": "2026-12-20T11:26:22.986465+00:00"
-  },
-  "https://thehardtackle.com/reactions/joe-cole-rates-arsenal-chances-of-signing-vinicius-junior-in-january": {
-    "title": "Joe Cole rates Arsenal chances of signing Vinicius Junior in January",
-    "normalized_title": "joe cole rates arsenal chances of signing vinicius junior in january",
-    "source": "The Hard Tackle",
-    "published": "2026-12-20T11:02:54+00:00",
-    "sent_at": "2026-12-20T11:31:11.954604+00:00"
-  },
   "https://football-italia.net/serie-a-liveblog-atalanta-napoli-fiorentina-bo": {
     "title": "Serie A Liveblog: Atalanta-Napoli, Fiorentina-Bologna, Torino-Cagliari and more",
     "normalized_title": "serie a liveblog atalanta-napoli fiorentina-bologna torino-cagliari and more",
@@ -17117,32 +17103,74 @@
         "last_reason": "Transfer speculation driven by social media hints and unverified push from player agents."
       },
       "url:https://as.com/futbol/segunda/vallejo-no-rebla-en-el-madrid-sufri-lesiones-por-querer-demostrar-mas-de-lo-que-tocaba-f202612-n": {
-        "count": 1,
+        "count": 2,
         "title": "Vallejo no rebla: “En el Madrid sufrí lesiones por querer demostrar más de lo que tocaba”",
         "link": "https://as.com/futbol/segunda/vallejo-no-rebla-en-el-madrid-sufri-lesiones-por-querer-demostrar-mas-de-lo-que-tocaba-f202612-n",
-        "last_score": 45,
-        "last_reason": "Routine player interview reflecting on past career and current physical state."
+        "last_score": 40,
+        "last_reason": "Routine player interview looking back at past injuries and career at Real Madrid."
       },
       "title:vallejo no rebla en el madrid sufrí lesiones por querer demostrar más de lo que tocaba": {
-        "count": 1,
+        "count": 2,
         "title": "Vallejo no rebla: “En el Madrid sufrí lesiones por querer demostrar más de lo que tocaba”",
         "link": "https://as.com/futbol/segunda/vallejo-no-rebla-en-el-madrid-sufri-lesiones-por-querer-demostrar-mas-de-lo-que-tocaba-f202612-n",
-        "last_score": 45,
-        "last_reason": "Routine player interview reflecting on past career and current physical state."
+        "last_score": 40,
+        "last_reason": "Routine player interview looking back at past injuries and career at Real Madrid."
       },
       "url:https://thehardtackle.com/transfer-news/2026/12/27/noussair-mazraoui-offered-to-galatasaray-january-deal-possible": {
-        "count": 1,
+        "count": 2,
         "title": "Noussair Mazraoui offered to Galatasaray, January deal possible",
         "link": "https://thehardtackle.com/transfer-news/2026/12/27/noussair-mazraoui-offered-to-galatasaray-january-deal-possible",
-        "last_score": 65,
-        "last_reason": "Speculative transfer report regarding a player being offered to a club, lacking official confirmation."
+        "last_score": 62,
+        "last_reason": "Unsubstantiated transfer rumour about Noussair Mazraoui being offered to Galatasaray."
       },
       "title:noussair mazraoui offered to galatasaray january deal possible": {
-        "count": 1,
+        "count": 2,
         "title": "Noussair Mazraoui offered to Galatasaray, January deal possible",
         "link": "https://thehardtackle.com/transfer-news/2026/12/27/noussair-mazraoui-offered-to-galatasaray-january-deal-possible",
-        "last_score": 65,
-        "last_reason": "Speculative transfer report regarding a player being offered to a club, lacking official confirmation."
+        "last_score": 62,
+        "last_reason": "Unsubstantiated transfer rumour about Noussair Mazraoui being offered to Galatasaray."
+      },
+      "url:https://thehardtackle.com/transfer-news/2026/12/27/alejandro-garnacho-tells-chelsea-to-end-aston-villa-loan-offered-to-bayern-munich": {
+        "count": 1,
+        "title": "Alejandro Garnacho tells Chelsea to end Aston Villa loan, offered to Bayern Munich",
+        "link": "https://thehardtackle.com/transfer-news/2026/12/27/alejandro-garnacho-tells-chelsea-to-end-aston-villa-loan-offered-to-bayern-munich",
+        "last_score": 68,
+        "last_reason": "Recycled or speculative transfer claims regarding Alejandro Garnacho wanting to terminate his loan."
+      },
+      "title:alejandro garnacho tells chelsea to end aston villa loan offered to bayern munich": {
+        "count": 1,
+        "title": "Alejandro Garnacho tells Chelsea to end Aston Villa loan, offered to Bayern Munich",
+        "link": "https://thehardtackle.com/transfer-news/2026/12/27/alejandro-garnacho-tells-chelsea-to-end-aston-villa-loan-offered-to-bayern-munich",
+        "last_score": 68,
+        "last_reason": "Recycled or speculative transfer claims regarding Alejandro Garnacho wanting to terminate his loan."
+      },
+      "url:https://thehardtackle.com/transfer-news/2026/12/27/real-madrid-define-condition-to-sell-vinicius-junior-in-january-prefer-summer-exit": {
+        "count": 1,
+        "title": "Real Madrid define condition to sell Vinicius Junior in January, prefer summer exit",
+        "link": "https://thehardtackle.com/transfer-news/2026/12/27/real-madrid-define-condition-to-sell-vinicius-junior-in-january-prefer-summer-exit",
+        "last_score": 68,
+        "last_reason": "Speculative transfer report regarding Vinicius Junior without official confirmation."
+      },
+      "title:real madrid define condition to sell vinicius junior in january prefer summer exit": {
+        "count": 1,
+        "title": "Real Madrid define condition to sell Vinicius Junior in January, prefer summer exit",
+        "link": "https://thehardtackle.com/transfer-news/2026/12/27/real-madrid-define-condition-to-sell-vinicius-junior-in-january-prefer-summer-exit",
+        "last_score": 68,
+        "last_reason": "Speculative transfer report regarding Vinicius Junior without official confirmation."
+      },
+      "url:https://www.football365.com/news/arsenal-transfer-news-kenan-yildiz-ramp-up-signing-juventus-nusa-alternative": {
+        "count": 1,
+        "title": "Arsenal ramp up ‘dream’ £84m attacking signing – it’s not Antonio Nusa",
+        "link": "https://www.football365.com/news/arsenal-transfer-news-kenan-yildiz-ramp-up-signing-juventus-nusa-alternative",
+        "last_score": 63,
+        "last_reason": "Vague transfer speculation regarding Arsenal making enquiries for an unnamed expensive forward."
+      },
+      "title:arsenal ramp up dream £84m attacking signing – its not antonio nusa": {
+        "count": 1,
+        "title": "Arsenal ramp up ‘dream’ £84m attacking signing – it’s not Antonio Nusa",
+        "link": "https://www.football365.com/news/arsenal-transfer-news-kenan-yildiz-ramp-up-signing-juventus-nusa-alternative",
+        "last_score": 63,
+        "last_reason": "Vague transfer speculation regarding Arsenal making enquiries for an unnamed expensive forward."
       }
     },
     "blacklist": {
@@ -30873,6 +30901,30 @@
         "link": "https://frenchfootballweekly.com/2026/12/27/tottenham-de-zerbi-destroys-one-of-his-players",
         "rejections": 2,
         "reason": "Routine press conference comments about a player's physical condition."
+      },
+      "url:https://as.com/futbol/segunda/vallejo-no-rebla-en-el-madrid-sufri-lesiones-por-querer-demostrar-mas-de-lo-que-tocaba-f202612-n": {
+        "title": "Vallejo no rebla: “En el Madrid sufrí lesiones por querer demostrar más de lo que tocaba”",
+        "link": "https://as.com/futbol/segunda/vallejo-no-rebla-en-el-madrid-sufri-lesiones-por-querer-demostrar-mas-de-lo-que-tocaba-f202612-n",
+        "rejections": 2,
+        "reason": "Routine player interview looking back at past injuries and career at Real Madrid."
+      },
+      "title:vallejo no rebla en el madrid sufrí lesiones por querer demostrar más de lo que tocaba": {
+        "title": "Vallejo no rebla: “En el Madrid sufrí lesiones por querer demostrar más de lo que tocaba”",
+        "link": "https://as.com/futbol/segunda/vallejo-no-rebla-en-el-madrid-sufri-lesiones-por-querer-demostrar-mas-de-lo-que-tocaba-f202612-n",
+        "rejections": 2,
+        "reason": "Routine player interview looking back at past injuries and career at Real Madrid."
+      },
+      "url:https://thehardtackle.com/transfer-news/2026/12/27/noussair-mazraoui-offered-to-galatasaray-january-deal-possible": {
+        "title": "Noussair Mazraoui offered to Galatasaray, January deal possible",
+        "link": "https://thehardtackle.com/transfer-news/2026/12/27/noussair-mazraoui-offered-to-galatasaray-january-deal-possible",
+        "rejections": 2,
+        "reason": "Unsubstantiated transfer rumour about Noussair Mazraoui being offered to Galatasaray."
+      },
+      "title:noussair mazraoui offered to galatasaray january deal possible": {
+        "title": "Noussair Mazraoui offered to Galatasaray, January deal possible",
+        "link": "https://thehardtackle.com/transfer-news/2026/12/27/noussair-mazraoui-offered-to-galatasaray-january-deal-possible",
+        "rejections": 2,
+        "reason": "Unsubstantiated transfer rumour about Noussair Mazraoui being offered to Galatasaray."
       }
     }
   },
@@ -32786,5 +32838,12 @@
     "source": "The Hard Tackle",
     "published": "2026-12-27T11:22:53+00:00",
     "sent_at": "2026-12-27T11:26:16.811525+00:00"
+  },
+  "https://football-italia.net/inzaghi-wife-breaks-silence-surgery-back-4": {
+    "title": "Inzaghi’s wife reveals Al-Hilal coach’s return date after emergency surgery",
+    "normalized_title": "inzaghis wife reveals al-hilal coachs return date after emergency surgery",
+    "source": "Football Italia",
+    "published": "2026-12-27T11:26:08+00:00",
+    "sent_at": "2026-12-27T11:31:20.036811+00:00"
   }
 }
