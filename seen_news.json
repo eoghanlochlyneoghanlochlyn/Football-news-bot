@@ -16627,18 +16627,18 @@
         "last_reason": "Routine post-match comments regarding player form and potential rest are not significant club decisions or official news."
       },
       "url:https://as.com/futbol/primera/la-version-nico-williams-30-vuela-en-san-mames-f202612-n": {
-        "count": 1,
+        "count": 2,
         "title": "La versión Nico Williams 3.0 vuela en San Mamés",
         "link": "https://as.com/futbol/primera/la-version-nico-williams-30-vuela-en-san-mames-f202612-n",
-        "last_score": 40,
-        "last_reason": "Routine transfer speculation regarding PSG's interest combined with general player performance analysis does not meet the threshold for concrete transfer developments."
+        "last_score": 45,
+        "last_reason": "The article is a general performance and fitness appraisal of Nico Williams rather than a confirmed transfer development or significant club decision."
       },
       "title:la versión nico williams 30 vuela en san mamés": {
-        "count": 1,
+        "count": 2,
         "title": "La versión Nico Williams 3.0 vuela en San Mamés",
         "link": "https://as.com/futbol/primera/la-version-nico-williams-30-vuela-en-san-mames-f202612-n",
-        "last_score": 40,
-        "last_reason": "Routine transfer speculation regarding PSG's interest combined with general player performance analysis does not meet the threshold for concrete transfer developments."
+        "last_score": 45,
+        "last_reason": "The article is a general performance and fitness appraisal of Nico Williams rather than a confirmed transfer development or significant club decision."
       }
     },
     "blacklist": {
@@ -29505,6 +29505,18 @@
         "link": "https://www.bbc.co.uk/sport/articles/cv366e94dpn1o",
         "rejections": 2,
         "reason": "Routine post-match comments regarding player form and potential rest are not significant club decisions or official news."
+      },
+      "url:https://as.com/futbol/primera/la-version-nico-williams-30-vuela-en-san-mames-f202612-n": {
+        "title": "La versión Nico Williams 3.0 vuela en San Mamés",
+        "link": "https://as.com/futbol/primera/la-version-nico-williams-30-vuela-en-san-mames-f202612-n",
+        "rejections": 2,
+        "reason": "The article is a general performance and fitness appraisal of Nico Williams rather than a confirmed transfer development or significant club decision."
+      },
+      "title:la versión nico williams 30 vuela en san mamés": {
+        "title": "La versión Nico Williams 3.0 vuela en San Mamés",
+        "link": "https://as.com/futbol/primera/la-version-nico-williams-30-vuela-en-san-mames-f202612-n",
+        "rejections": 2,
+        "reason": "The article is a general performance and fitness appraisal of Nico Williams rather than a confirmed transfer development or significant club decision."
       }
     }
   },
