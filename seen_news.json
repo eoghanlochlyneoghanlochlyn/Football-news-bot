@@ -1,11 +1,4 @@
 {
-  "https://as.com/futbol/primera-rfef/sigue-en-directo-el-huesca-real-madrid-castilla-de-primera-rfef-f202612-d": {
-    "title": "Sigue en directo el Huesca-Real Madrid Castilla de Primera RFEF",
-    "normalized_title": "sigue en directo el huesca-real madrid castilla de primera rfef",
-    "source": "AS - Real Madrid",
-    "published": "2026-12-20T14:26:23+00:00",
-    "sent_at": "2026-12-20T14:31:08.845859+00:00"
-  },
   "https://bulinews.com/2-bundesliga-darmstadt-claim-convincing-victory-over-greuther-furth-end-year-high": {
     "title": "2. Bundesliga: Darmstadt claim convincing victory over Greuther Fürth to end year on a high",
     "normalized_title": "2 bundesliga darmstadt claim convincing victory over greuther fürth to end year on a high",
@@ -17166,18 +17159,32 @@
         "last_reason": "Vague summary without significant new developments regarding Georges Mikautadze's past transfer."
       },
       "url:https://www.101greatgoals.com/news/watch-joao-pedro-fires-chelsea-ahead-coventry": {
-        "count": 1,
+        "count": 2,
         "title": "WATCH: Joao Pedro fires Chelsea ahead against Coventry after brilliant Malo Gusto assist",
         "link": "https://www.101greatgoals.com/news/watch-joao-pedro-fires-chelsea-ahead-coventry",
         "last_score": 38,
-        "last_reason": "Routine in-game match development report covering a goal during a live fixture."
+        "last_reason": "In-match highlight/goal report, excluded per match coverage rules."
       },
       "title:watch joao pedro fires chelsea ahead against coventry after brilliant malo gusto assist": {
-        "count": 1,
+        "count": 2,
         "title": "WATCH: Joao Pedro fires Chelsea ahead against Coventry after brilliant Malo Gusto assist",
         "link": "https://www.101greatgoals.com/news/watch-joao-pedro-fires-chelsea-ahead-coventry",
         "last_score": 38,
-        "last_reason": "Routine in-game match development report covering a goal during a live fixture."
+        "last_reason": "In-match highlight/goal report, excluded per match coverage rules."
+      },
+      "url:https://www.football365.com/match-preview/crystal-palace-vs-arsenal-prediction-gunners-to-secure-a-narrow-win-at-selhurst-park": {
+        "count": 1,
+        "title": "Crystal Palace vs Arsenal prediction: Gunners to secure a narrow win at Selhurst Park",
+        "link": "https://www.football365.com/match-preview/crystal-palace-vs-arsenal-prediction-gunners-to-secure-a-narrow-win-at-selhurst-park",
+        "last_score": 28,
+        "last_reason": "Routine match prediction and preview, explicitly excluded."
+      },
+      "title:crystal palace vs arsenal prediction gunners to secure a narrow win at selhurst park": {
+        "count": 1,
+        "title": "Crystal Palace vs Arsenal prediction: Gunners to secure a narrow win at Selhurst Park",
+        "link": "https://www.football365.com/match-preview/crystal-palace-vs-arsenal-prediction-gunners-to-secure-a-narrow-win-at-selhurst-park",
+        "last_score": 28,
+        "last_reason": "Routine match prediction and preview, explicitly excluded."
       }
     },
     "blacklist": {
@@ -31196,6 +31203,18 @@
         "link": "https://frenchfootballweekly.com/2026/12/27/villarreal-georges-mikautadze-is-driving-spain-crazy",
         "rejections": 2,
         "reason": "Vague summary without significant new developments regarding Georges Mikautadze's past transfer."
+      },
+      "url:https://www.101greatgoals.com/news/watch-joao-pedro-fires-chelsea-ahead-coventry": {
+        "title": "WATCH: Joao Pedro fires Chelsea ahead against Coventry after brilliant Malo Gusto assist",
+        "link": "https://www.101greatgoals.com/news/watch-joao-pedro-fires-chelsea-ahead-coventry",
+        "rejections": 2,
+        "reason": "In-match highlight/goal report, excluded per match coverage rules."
+      },
+      "title:watch joao pedro fires chelsea ahead against coventry after brilliant malo gusto assist": {
+        "title": "WATCH: Joao Pedro fires Chelsea ahead against Coventry after brilliant Malo Gusto assist",
+        "link": "https://www.101greatgoals.com/news/watch-joao-pedro-fires-chelsea-ahead-coventry",
+        "rejections": 2,
+        "reason": "In-match highlight/goal report, excluded per match coverage rules."
       }
     }
   },
@@ -33165,5 +33184,12 @@
     "source": "Football Italia",
     "published": "2026-12-27T13:45:25+00:00",
     "sent_at": "2026-12-27T13:56:20.358108+00:00"
+  },
+  "https://football-italia.net/liverpool-outcast-chiesa-eyes-serie-a-return": {
+    "title": "Liverpool outcast Chiesa eyes Serie A return as Roma circle",
+    "normalized_title": "liverpool outcast chiesa eyes serie a return as roma circle",
+    "source": "Football Italia",
+    "published": "2026-12-27T14:30:00+00:00",
+    "sent_at": "2026-12-27T14:31:29.170469+00:00"
   }
 }
