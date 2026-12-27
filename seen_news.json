@@ -1,25 +1,4 @@
 {
-  "https://as.com/futbol/primera/joan-garcia-y-livakovic-protagonistas-inesperados-f202612-n": {
-    "title": "Joan García y Livakovic, protagonistas inesperados",
-    "normalized_title": "joan garcía y livakovic protagonistas inesperados",
-    "source": "AS - Barcelona",
-    "published": "2026-12-20T07:59:19+00:00",
-    "sent_at": "2026-12-20T08:11:02.002066+00:00"
-  },
-  "https://bulinews.com/raumfuture": {
-    "title": "Raum yet to decide on RB Leipzig contract offer amid links to Juventus, Milan and Man United",
-    "normalized_title": "raum yet to decide on rb leipzig contract offer amid links to juventus milan and man united",
-    "source": "Bulinews",
-    "published": "2026-12-20T08:10:00+00:00",
-    "sent_at": "2026-12-20T08:11:10.293776+00:00"
-  },
-  "https://www.footballfancast.com/better-than-ajala-mavropanos-west-ham-morato-undroppable": {
-    "title": "Better than Ajala & Mavropanos: 9/10 West Ham star just made himself undroppable",
-    "normalized_title": "better than ajala & mavropanos 9/10 west ham star just made himself undroppable",
-    "source": "FootballFanCast",
-    "published": "2026-12-20T08:10:12+00:00",
-    "sent_at": "2026-12-20T08:11:18.474622+00:00"
-  },
   "https://frenchfootballweekly.com/2026/12/20/liga-jose-mourinho-breaks-pep-guardiolas-winning-record": {
     "title": "Liga: José Mourinho breaks Pep Guardiola’s winning record",
     "normalized_title": "liga josé mourinho breaks pep guardiolas winning record",
@@ -16865,46 +16844,46 @@
         "last_reason": "This is a routine football quiz and trivia article, which is excluded from publication."
       },
       "url:https://www.footballfancast.com/worse-than-mukasa-west-ham-golambeckis-heading-for-bench-norwich": {
-        "count": 1,
+        "count": 2,
         "title": "Worse than Mukasa: 4/10 West Ham star is heading for the bench after Norwich",
         "link": "https://www.footballfancast.com/worse-than-mukasa-west-ham-golambeckis-heading-for-bench-norwich",
-        "last_score": 20,
-        "last_reason": "Generic opinion and tactical speculation about a player potentially being dropped to the bench."
+        "last_score": 30,
+        "last_reason": "Generic opinion piece and tactical suggestion about dropping a player after a match, lacking material news value."
       },
       "title:worse than mukasa 4/10 west ham star is heading for the bench after norwich": {
-        "count": 1,
+        "count": 2,
         "title": "Worse than Mukasa: 4/10 West Ham star is heading for the bench after Norwich",
         "link": "https://www.footballfancast.com/worse-than-mukasa-west-ham-golambeckis-heading-for-bench-norwich",
-        "last_score": 20,
-        "last_reason": "Generic opinion and tactical speculation about a player potentially being dropped to the bench."
+        "last_score": 30,
+        "last_reason": "Generic opinion piece and tactical suggestion about dropping a player after a match, lacking material news value."
       },
       "url:https://www.footballfancast.com/crystal-palace-flop-is-becoming-a-worse-signing-than-naouirou-ahamada": {
-        "count": 1,
+        "count": 2,
         "title": "Crystal Palace flop is becoming a worse signing than Naouirou Ahamada",
         "link": "https://www.footballfancast.com/crystal-palace-flop-is-becoming-a-worse-signing-than-naouirou-ahamada",
-        "last_score": 15,
-        "last_reason": "Opinion-based editorial commentary evaluating past player signings, containing no hard news."
+        "last_score": 20,
+        "last_reason": "Opinionated subjective commentary criticizing a past player signing, lacking concrete news value."
       },
       "title:crystal palace flop is becoming a worse signing than naouirou ahamada": {
-        "count": 1,
+        "count": 2,
         "title": "Crystal Palace flop is becoming a worse signing than Naouirou Ahamada",
         "link": "https://www.footballfancast.com/crystal-palace-flop-is-becoming-a-worse-signing-than-naouirou-ahamada",
-        "last_score": 15,
-        "last_reason": "Opinion-based editorial commentary evaluating past player signings, containing no hard news."
+        "last_score": 20,
+        "last_reason": "Opinionated subjective commentary criticizing a past player signing, lacking concrete news value."
       },
       "url:https://www.footballfancast.com/chelsea-have-already-signed-a-more-exciting-talent-than-estevao": {
-        "count": 1,
+        "count": 2,
         "title": "Chelsea have already signed a more exciting talent than Estevao",
         "link": "https://www.footballfancast.com/chelsea-have-already-signed-a-more-exciting-talent-than-estevao",
-        "last_score": 23,
-        "last_reason": "Generic opinion piece and speculative comparison of player talents rather than a confirmed news event."
+        "last_score": 33,
+        "last_reason": "Opinion-based editorial content comparing player talents rather than reporting a factual news event."
       },
       "title:chelsea have already signed a more exciting talent than estevao": {
-        "count": 1,
+        "count": 2,
         "title": "Chelsea have already signed a more exciting talent than Estevao",
         "link": "https://www.footballfancast.com/chelsea-have-already-signed-a-more-exciting-talent-than-estevao",
-        "last_score": 23,
-        "last_reason": "Generic opinion piece and speculative comparison of player talents rather than a confirmed news event."
+        "last_score": 33,
+        "last_reason": "Opinion-based editorial content comparing player talents rather than reporting a factual news event."
       }
     },
     "blacklist": {
@@ -30143,6 +30122,42 @@
         "link": "https://www.fourfourtwo.com/quiz/pre-match-poser-no-59",
         "rejections": 2,
         "reason": "This is a routine football quiz and trivia article, which is excluded from publication."
+      },
+      "url:https://www.footballfancast.com/worse-than-mukasa-west-ham-golambeckis-heading-for-bench-norwich": {
+        "title": "Worse than Mukasa: 4/10 West Ham star is heading for the bench after Norwich",
+        "link": "https://www.footballfancast.com/worse-than-mukasa-west-ham-golambeckis-heading-for-bench-norwich",
+        "rejections": 2,
+        "reason": "Generic opinion piece and tactical suggestion about dropping a player after a match, lacking material news value."
+      },
+      "title:worse than mukasa 4/10 west ham star is heading for the bench after norwich": {
+        "title": "Worse than Mukasa: 4/10 West Ham star is heading for the bench after Norwich",
+        "link": "https://www.footballfancast.com/worse-than-mukasa-west-ham-golambeckis-heading-for-bench-norwich",
+        "rejections": 2,
+        "reason": "Generic opinion piece and tactical suggestion about dropping a player after a match, lacking material news value."
+      },
+      "url:https://www.footballfancast.com/crystal-palace-flop-is-becoming-a-worse-signing-than-naouirou-ahamada": {
+        "title": "Crystal Palace flop is becoming a worse signing than Naouirou Ahamada",
+        "link": "https://www.footballfancast.com/crystal-palace-flop-is-becoming-a-worse-signing-than-naouirou-ahamada",
+        "rejections": 2,
+        "reason": "Opinionated subjective commentary criticizing a past player signing, lacking concrete news value."
+      },
+      "title:crystal palace flop is becoming a worse signing than naouirou ahamada": {
+        "title": "Crystal Palace flop is becoming a worse signing than Naouirou Ahamada",
+        "link": "https://www.footballfancast.com/crystal-palace-flop-is-becoming-a-worse-signing-than-naouirou-ahamada",
+        "rejections": 2,
+        "reason": "Opinionated subjective commentary criticizing a past player signing, lacking concrete news value."
+      },
+      "url:https://www.footballfancast.com/chelsea-have-already-signed-a-more-exciting-talent-than-estevao": {
+        "title": "Chelsea have already signed a more exciting talent than Estevao",
+        "link": "https://www.footballfancast.com/chelsea-have-already-signed-a-more-exciting-talent-than-estevao",
+        "rejections": 2,
+        "reason": "Opinion-based editorial content comparing player talents rather than reporting a factual news event."
+      },
+      "title:chelsea have already signed a more exciting talent than estevao": {
+        "title": "Chelsea have already signed a more exciting talent than Estevao",
+        "link": "https://www.footballfancast.com/chelsea-have-already-signed-a-more-exciting-talent-than-estevao",
+        "rejections": 2,
+        "reason": "Opinion-based editorial content comparing player talents rather than reporting a factual news event."
       }
     }
   },
