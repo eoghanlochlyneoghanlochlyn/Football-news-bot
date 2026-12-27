@@ -1,18 +1,4 @@
 {
-  "https://www.football365.com/news/man-utd-chances-david-beckham-completing-takeover-revealed-deal-to-be-done-glazers": {
-    "title": "Man Utd: Chances of David Beckham completing takeover revealed; ‘deal could be done’ with Glazers",
-    "normalized_title": "man utd chances of david beckham completing takeover revealed deal could be done with glazers",
-    "source": "Football365",
-    "published": "2026-12-20T12:35:57+00:00",
-    "sent_at": "2026-12-20T12:41:18.729824+00:00"
-  },
-  "https://www.101greatgoals.com/football/premier-league/tip-of-the-day-big-wins-for-arsenal-and-brighton": {
-    "title": "Tip of the Day: Big wins for Arsenal and Brighton",
-    "normalized_title": "tip of the day big wins for arsenal and brighton",
-    "source": "101 Great Goals",
-    "published": "2026-12-20T12:40:36+00:00",
-    "sent_at": "2026-12-20T12:41:26.640356+00:00"
-  },
   "https://as.com/futbol/videos/va-camino-de-superar-a-messi-y-cristiano-los-brutales-datos-goleadores-de-raphinha-en-laliga-f202612-v": {
     "title": "Va camino de superar a Messi y Cristiano: los brutales datos goleadores de Raphinha en LaLiga",
     "normalized_title": "va camino de superar a messi y cristiano los brutales datos goleadores de raphinha en laliga",
@@ -17152,18 +17138,18 @@
         "last_reason": "Routine squad status report on a loaned youth player losing his starting spot."
       },
       "url:https://as.com/futbol/primera/david-sanchez-la-perla-de-la-fabrica-que-brilla-en-el-getafe-f202612-n": {
-        "count": 1,
+        "count": 2,
         "title": "David Sánchez, la perla de La Fábrica que brilla en el Getafe",
         "link": "https://as.com/futbol/primera/david-sanchez-la-perla-de-la-fabrica-que-brilla-en-el-getafe-f202612-n",
-        "last_score": 10,
-        "last_reason": "Generic youth tournament match coverage and schedule details without significant senior news value."
+        "last_score": 20,
+        "last_reason": "Youth tournament coverage and schedule without material senior team news."
       },
       "title:david sánchez la perla de la fábrica que brilla en el getafe": {
-        "count": 1,
+        "count": 2,
         "title": "David Sánchez, la perla de La Fábrica que brilla en el Getafe",
         "link": "https://as.com/futbol/primera/david-sanchez-la-perla-de-la-fabrica-que-brilla-en-el-getafe-f202612-n",
-        "last_score": 10,
-        "last_reason": "Generic youth tournament match coverage and schedule details without significant senior news value."
+        "last_score": 20,
+        "last_reason": "Youth tournament coverage and schedule without material senior team news."
       }
     },
     "blacklist": {
@@ -31026,6 +31012,18 @@
         "link": "https://as.com/futbol/internacional/kochen-se-diluye-en-dinamarca-f202612-n",
         "rejections": 2,
         "reason": "Routine squad status report on a loaned youth player losing his starting spot."
+      },
+      "url:https://as.com/futbol/primera/david-sanchez-la-perla-de-la-fabrica-que-brilla-en-el-getafe-f202612-n": {
+        "title": "David Sánchez, la perla de La Fábrica que brilla en el Getafe",
+        "link": "https://as.com/futbol/primera/david-sanchez-la-perla-de-la-fabrica-que-brilla-en-el-getafe-f202612-n",
+        "rejections": 2,
+        "reason": "Youth tournament coverage and schedule without material senior team news."
+      },
+      "title:david sánchez la perla de la fábrica que brilla en el getafe": {
+        "title": "David Sánchez, la perla de La Fábrica que brilla en el Getafe",
+        "link": "https://as.com/futbol/primera/david-sanchez-la-perla-de-la-fabrica-que-brilla-en-el-getafe-f202612-n",
+        "rejections": 2,
+        "reason": "Youth tournament coverage and schedule without material senior team news."
       }
     }
   },
