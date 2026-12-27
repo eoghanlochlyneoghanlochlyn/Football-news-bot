@@ -17178,6 +17178,48 @@
         "link": "https://bulinews.com/worked-really-well-together-fullkrug-fondly-recalls-werder-partnership-birmingham-ducksch",
         "last_score": 20,
         "last_reason": "Generic player interview and nostalgic comments about a former partnership, lacking news value."
+      },
+      "url:https://as.com/futbol/primera/la-locura-tiene-un-nombre-hugo-galdeano-el-hijo-de-apono-y-estrella-del-barca-f202612-n": {
+        "count": 1,
+        "title": "La locura tiene un nombre: Hugo Galdeano, el hijo de Apoño y estrella del Barça",
+        "link": "https://as.com/futbol/primera/la-locura-tiene-un-nombre-hugo-galdeano-el-hijo-de-apono-y-estrella-del-barca-f202612-n",
+        "last_score": 28,
+        "last_reason": "Youth tournament coverage focused on a young player and match schedules, lacking senior team news value."
+      },
+      "title:la locura tiene un nombre hugo galdeano el hijo de apoño y estrella del barça": {
+        "count": 1,
+        "title": "La locura tiene un nombre: Hugo Galdeano, el hijo de Apoño y estrella del Barça",
+        "link": "https://as.com/futbol/primera/la-locura-tiene-un-nombre-hugo-galdeano-el-hijo-de-apono-y-estrella-del-barca-f202612-n",
+        "last_score": 28,
+        "last_reason": "Youth tournament coverage focused on a young player and match schedules, lacking senior team news value."
+      },
+      "url:https://bulinews.com/salihamidzic-musiala": {
+        "count": 1,
+        "title": "Salihamidžić reveals how Bayern managed to sign Jamal Musiala from Chelsea",
+        "link": "https://bulinews.com/salihamidzic-musiala",
+        "last_score": 48,
+        "last_reason": "Retrospective interview detailing a past transfer from years ago rather than a current major development."
+      },
+      "title:salihamidžić reveals how bayern managed to sign jamal musiala from chelsea": {
+        "count": 1,
+        "title": "Salihamidžić reveals how Bayern managed to sign Jamal Musiala from Chelsea",
+        "link": "https://bulinews.com/salihamidzic-musiala",
+        "last_score": 48,
+        "last_reason": "Retrospective interview detailing a past transfer from years ago rather than a current major development."
+      },
+      "url:https://www.101greatgoals.com/football/al-nassr-v-al-wasl-confirmed-team-news-line-ups": {
+        "count": 1,
+        "title": "Al-Nassr v Al-Wasl: Confirmed team news and line-ups for Champions League clash",
+        "link": "https://www.101greatgoals.com/football/al-nassr-v-al-wasl-confirmed-team-news-line-ups",
+        "last_score": 10,
+        "last_reason": "Routine team news and confirmed lineups for an upcoming match, explicitly excluded by guidelines."
+      },
+      "title:al-nassr v al-wasl confirmed team news and line-ups for champions league clash": {
+        "count": 1,
+        "title": "Al-Nassr v Al-Wasl: Confirmed team news and line-ups for Champions League clash",
+        "link": "https://www.101greatgoals.com/football/al-nassr-v-al-wasl-confirmed-team-news-line-ups",
+        "last_score": 10,
+        "last_reason": "Routine team news and confirmed lineups for an upcoming match, explicitly excluded by guidelines."
       }
     },
     "blacklist": {
@@ -33232,5 +33274,12 @@
     "source": "Football Italia",
     "published": "2026-12-27T14:30:00+00:00",
     "sent_at": "2026-12-27T14:31:29.170469+00:00"
+  },
+  "https://football-italia.net/inter-open-door-to-stones-exit-everton": {
+    "title": "Inter open door to Stones exit as Everton talks continue",
+    "normalized_title": "inter open door to stones exit as everton talks continue",
+    "source": "Football Italia",
+    "published": "2026-12-27T15:00:00+00:00",
+    "sent_at": "2026-12-27T15:01:31.432446+00:00"
   }
 }
