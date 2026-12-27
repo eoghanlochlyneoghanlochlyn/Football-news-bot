@@ -17831,32 +17831,32 @@
         "last_reason": "Routine post-match manager reaction regarding a defeat."
       },
       "url:https://www.bbc.co.uk/sport/football/videos/cwr775eg352lo": {
-        "count": 1,
+        "count": 2,
         "title": "Pochettino 'so happy' with win over Forest",
         "link": "https://www.bbc.co.uk/sport/football/videos/cwr775eg352lo",
-        "last_score": 45,
-        "last_reason": "Routine post-match manager reaction expressing happiness after a win."
+        "last_score": 40,
+        "last_reason": "Routine post-match quote from a manager following a standard league win."
       },
       "title:pochettino so happy with win over forest": {
-        "count": 1,
+        "count": 2,
         "title": "Pochettino 'so happy' with win over Forest",
         "link": "https://www.bbc.co.uk/sport/football/videos/cwr775eg352lo",
-        "last_score": 45,
-        "last_reason": "Routine post-match manager reaction expressing happiness after a win."
+        "last_score": 40,
+        "last_reason": "Routine post-match quote from a manager following a standard league win."
       },
       "url:https://frenchfootballweekly.com/2026/12/27/karim-adeyemi-should-still-cost-fc-barcelona-dearly": {
-        "count": 1,
+        "count": 2,
         "title": "Karim Adeyemi should still cost FC Barcelona dearly",
         "link": "https://frenchfootballweekly.com/2026/12/27/karim-adeyemi-should-still-cost-fc-barcelona-dearly",
-        "last_score": 48,
-        "last_reason": "Vague transfer speculation and general commentary without any confirmed deal or decisive negotiation."
+        "last_score": 43,
+        "last_reason": "Vague transfer speculation and opinion piece lacking concrete bids, negotiations, or official confirmation."
       },
       "title:karim adeyemi should still cost fc barcelona dearly": {
-        "count": 1,
+        "count": 2,
         "title": "Karim Adeyemi should still cost FC Barcelona dearly",
         "link": "https://frenchfootballweekly.com/2026/12/27/karim-adeyemi-should-still-cost-fc-barcelona-dearly",
-        "last_score": 48,
-        "last_reason": "Vague transfer speculation and general commentary without any confirmed deal or decisive negotiation."
+        "last_score": 43,
+        "last_reason": "Vague transfer speculation and opinion piece lacking concrete bids, negotiations, or official confirmation."
       }
     },
     "blacklist": {
@@ -32595,6 +32595,30 @@
         "link": "https://www.bbc.co.uk/sport/football/videos/cqg778zl7rg4o",
         "rejections": 2,
         "reason": "Routine post-match manager reaction regarding a defeat."
+      },
+      "url:https://www.bbc.co.uk/sport/football/videos/cwr775eg352lo": {
+        "title": "Pochettino 'so happy' with win over Forest",
+        "link": "https://www.bbc.co.uk/sport/football/videos/cwr775eg352lo",
+        "rejections": 2,
+        "reason": "Routine post-match quote from a manager following a standard league win."
+      },
+      "title:pochettino so happy with win over forest": {
+        "title": "Pochettino 'so happy' with win over Forest",
+        "link": "https://www.bbc.co.uk/sport/football/videos/cwr775eg352lo",
+        "rejections": 2,
+        "reason": "Routine post-match quote from a manager following a standard league win."
+      },
+      "url:https://frenchfootballweekly.com/2026/12/27/karim-adeyemi-should-still-cost-fc-barcelona-dearly": {
+        "title": "Karim Adeyemi should still cost FC Barcelona dearly",
+        "link": "https://frenchfootballweekly.com/2026/12/27/karim-adeyemi-should-still-cost-fc-barcelona-dearly",
+        "rejections": 2,
+        "reason": "Vague transfer speculation and opinion piece lacking concrete bids, negotiations, or official confirmation."
+      },
+      "title:karim adeyemi should still cost fc barcelona dearly": {
+        "title": "Karim Adeyemi should still cost FC Barcelona dearly",
+        "link": "https://frenchfootballweekly.com/2026/12/27/karim-adeyemi-should-still-cost-fc-barcelona-dearly",
+        "rejections": 2,
+        "reason": "Vague transfer speculation and opinion piece lacking concrete bids, negotiations, or official confirmation."
       }
     }
   },
