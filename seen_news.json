@@ -16907,18 +16907,46 @@
         "last_reason": "Routine transfer speculation regarding multiple clubs tracking an in-demand young player without a confirmed bid or agreement."
       },
       "url:https://www.caughtoffside.com/2026/12/27/romano-delivers-fresh-man-united-transfer-blow-nunez": {
-        "count": 1,
+        "count": 2,
         "title": "‘Not preparing for any move’: Romano delivers fresh Man United transfer blow",
         "link": "https://www.caughtoffside.com/2026/12/27/romano-delivers-fresh-man-united-transfer-blow-nunez",
-        "last_score": 53,
-        "last_reason": "Speculative transfer report playing down a potential move and confirming a player is expected to stay at his current club."
+        "last_score": 63,
+        "last_reason": "Routine transfer denial and speculation regarding a player remaining at his current club, lacking concrete negotiations or a finalized move."
       },
       "title:not preparing for any move romano delivers fresh man united transfer blow": {
-        "count": 1,
+        "count": 2,
         "title": "‘Not preparing for any move’: Romano delivers fresh Man United transfer blow",
         "link": "https://www.caughtoffside.com/2026/12/27/romano-delivers-fresh-man-united-transfer-blow-nunez",
-        "last_score": 53,
-        "last_reason": "Speculative transfer report playing down a potential move and confirming a player is expected to stay at his current club."
+        "last_score": 63,
+        "last_reason": "Routine transfer denial and speculation regarding a player remaining at his current club, lacking concrete negotiations or a finalized move."
+      },
+      "url:https://football-italia.net/todays-papers-yildiz-psg-roma-juve-man-united": {
+        "count": 1,
+        "title": "Today’s Papers – PSG pounce on Yildiz as Roma and Juve battle for Man Utd defender",
+        "link": "https://football-italia.net/todays-papers-yildiz-psg-roma-juve-man-united",
+        "last_score": 68,
+        "last_reason": "A routine press roundup containing various speculative transfer links and rumors without official confirmation."
+      },
+      "title:todays papers – psg pounce on yildiz as roma and juve battle for man utd defender": {
+        "count": 1,
+        "title": "Today’s Papers – PSG pounce on Yildiz as Roma and Juve battle for Man Utd defender",
+        "link": "https://football-italia.net/todays-papers-yildiz-psg-roma-juve-man-united",
+        "last_score": 68,
+        "last_reason": "A routine press roundup containing various speculative transfer links and rumors without official confirmation."
+      },
+      "url:https://www.football365.com/news/man-utd-mazraoui-offered-galatasaray-fenerbahce-leave-january": {
+        "count": 1,
+        "title": "Man Utd star offered to two European giants with £17m defender set to leave in January",
+        "link": "https://www.football365.com/news/man-utd-mazraoui-offered-galatasaray-fenerbahce-leave-january",
+        "last_score": 58,
+        "last_reason": "Vague speculative report about a player being offered to clubs without detailed or official confirmation."
+      },
+      "title:man utd star offered to two european giants with £17m defender set to leave in january": {
+        "count": 1,
+        "title": "Man Utd star offered to two European giants with £17m defender set to leave in January",
+        "link": "https://www.football365.com/news/man-utd-mazraoui-offered-galatasaray-fenerbahce-leave-january",
+        "last_score": 58,
+        "last_reason": "Vague speculative report about a player being offered to clubs without detailed or official confirmation."
       }
     },
     "blacklist": {
@@ -30205,6 +30233,18 @@
         "link": "https://frenchfootballweekly.com/2026/12/27/we-are-convinced-we-can-beat-them-cunhas-crazy-prediction-before-facing-arsenal",
         "rejections": 2,
         "reason": "Routine pre-match quote and opinion piece lacking definitive news value."
+      },
+      "url:https://www.caughtoffside.com/2026/12/27/romano-delivers-fresh-man-united-transfer-blow-nunez": {
+        "title": "‘Not preparing for any move’: Romano delivers fresh Man United transfer blow",
+        "link": "https://www.caughtoffside.com/2026/12/27/romano-delivers-fresh-man-united-transfer-blow-nunez",
+        "rejections": 2,
+        "reason": "Routine transfer denial and speculation regarding a player remaining at his current club, lacking concrete negotiations or a finalized move."
+      },
+      "title:not preparing for any move romano delivers fresh man united transfer blow": {
+        "title": "‘Not preparing for any move’: Romano delivers fresh Man United transfer blow",
+        "link": "https://www.caughtoffside.com/2026/12/27/romano-delivers-fresh-man-united-transfer-blow-nunez",
+        "rejections": 2,
+        "reason": "Routine transfer denial and speculation regarding a player remaining at his current club, lacking concrete negotiations or a finalized move."
       }
     }
   },
