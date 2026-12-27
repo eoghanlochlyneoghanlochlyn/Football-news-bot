@@ -18034,32 +18034,46 @@
         "last_reason": "Generic player ratings and performance analysis."
       },
       "url:https://www.bbc.co.uk/sport/football/articles/cqn44m149vjro": {
-        "count": 1,
+        "count": 2,
         "title": "Rashford ends two-year wait for Man Utd goal - but no corner turned yet",
         "link": "https://www.bbc.co.uk/sport/football/articles/cqn44m149vjro",
-        "last_score": 48,
-        "last_reason": "Opinion piece discussing a goal drought-ending milestone without major disciplinary, transfer, or structural news."
+        "last_score": 63,
+        "last_reason": "The summary discusses a match performance and opinion rather than a major official development, serious injury, or decisive news."
       },
       "title:rashford ends two-year wait for man utd goal - but no corner turned yet": {
-        "count": 1,
+        "count": 2,
         "title": "Rashford ends two-year wait for Man Utd goal - but no corner turned yet",
         "link": "https://www.bbc.co.uk/sport/football/articles/cqn44m149vjro",
-        "last_score": 48,
-        "last_reason": "Opinion piece discussing a goal drought-ending milestone without major disciplinary, transfer, or structural news."
+        "last_score": 63,
+        "last_reason": "The summary discusses a match performance and opinion rather than a major official development, serious injury, or decisive news."
       },
       "url:https://frenchfootballweekly.com/2026/12/27/barca-lamine-yamal-on-vacation-in-dubai-for-10-days-but": {
-        "count": 1,
+        "count": 2,
         "title": "Barça: Lamine Yamal on vacation in Dubai for 10 days but…",
         "link": "https://frenchfootballweekly.com/2026/12/27/barca-lamine-yamal-on-vacation-in-dubai-for-10-days-but",
-        "last_score": 53,
-        "last_reason": "Routine update about a player's vacation and hamstring recovery during a winter break without definitive injury or availability news."
+        "last_score": 48,
+        "last_reason": "Vague summary about a player's vacation and hamstring issue without official medical updates or significant news value."
       },
       "title:barça lamine yamal on vacation in dubai for 10 days but…": {
-        "count": 1,
+        "count": 2,
         "title": "Barça: Lamine Yamal on vacation in Dubai for 10 days but…",
         "link": "https://frenchfootballweekly.com/2026/12/27/barca-lamine-yamal-on-vacation-in-dubai-for-10-days-but",
-        "last_score": 53,
-        "last_reason": "Routine update about a player's vacation and hamstring recovery during a winter break without definitive injury or availability news."
+        "last_score": 48,
+        "last_reason": "Vague summary about a player's vacation and hamstring issue without official medical updates or significant news value."
+      },
+      "url:https://www.football365.com/news/kai-havertz-benefits-arsenal-var-helping-hand-striker-falls-short": {
+        "count": 1,
+        "title": "Havertz benefits from Arsenal’s latest VAR helping hand but striker still falls short",
+        "link": "https://www.football365.com/news/kai-havertz-benefits-arsenal-var-helping-hand-striker-falls-short",
+        "last_score": 30,
+        "last_reason": "Opinion-based piece regarding a match and VAR decisions rather than factual reporting of a major disciplinary or competition development."
+      },
+      "title:havertz benefits from arsenals latest var helping hand but striker still falls short": {
+        "count": 1,
+        "title": "Havertz benefits from Arsenal’s latest VAR helping hand but striker still falls short",
+        "link": "https://www.football365.com/news/kai-havertz-benefits-arsenal-var-helping-hand-striker-falls-short",
+        "last_score": 30,
+        "last_reason": "Opinion-based piece regarding a match and VAR decisions rather than factual reporting of a major disciplinary or competition development."
       }
     },
     "blacklist": {
@@ -33026,6 +33040,30 @@
         "link": "https://www.bbc.co.uk/sport/football/articles/cr744enppxeeo",
         "rejections": 2,
         "reason": "Generic player ratings and performance analysis."
+      },
+      "url:https://www.bbc.co.uk/sport/football/articles/cqn44m149vjro": {
+        "title": "Rashford ends two-year wait for Man Utd goal - but no corner turned yet",
+        "link": "https://www.bbc.co.uk/sport/football/articles/cqn44m149vjro",
+        "rejections": 2,
+        "reason": "The summary discusses a match performance and opinion rather than a major official development, serious injury, or decisive news."
+      },
+      "title:rashford ends two-year wait for man utd goal - but no corner turned yet": {
+        "title": "Rashford ends two-year wait for Man Utd goal - but no corner turned yet",
+        "link": "https://www.bbc.co.uk/sport/football/articles/cqn44m149vjro",
+        "rejections": 2,
+        "reason": "The summary discusses a match performance and opinion rather than a major official development, serious injury, or decisive news."
+      },
+      "url:https://frenchfootballweekly.com/2026/12/27/barca-lamine-yamal-on-vacation-in-dubai-for-10-days-but": {
+        "title": "Barça: Lamine Yamal on vacation in Dubai for 10 days but…",
+        "link": "https://frenchfootballweekly.com/2026/12/27/barca-lamine-yamal-on-vacation-in-dubai-for-10-days-but",
+        "rejections": 2,
+        "reason": "Vague summary about a player's vacation and hamstring issue without official medical updates or significant news value."
+      },
+      "title:barça lamine yamal on vacation in dubai for 10 days but…": {
+        "title": "Barça: Lamine Yamal on vacation in Dubai for 10 days but…",
+        "link": "https://frenchfootballweekly.com/2026/12/27/barca-lamine-yamal-on-vacation-in-dubai-for-10-days-but",
+        "rejections": 2,
+        "reason": "Vague summary about a player's vacation and hamstring issue without official medical updates or significant news value."
       }
     }
   },
