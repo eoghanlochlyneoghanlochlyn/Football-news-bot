@@ -17614,32 +17614,46 @@
         "last_reason": "Routine transfer speculation regarding loan interest and conditional moves without confirmed agreements."
       },
       "url:https://www.101greatgoals.com/match-reports/al-nassr-1-2-al-wasl-report-result-goals": {
-        "count": 1,
+        "count": 2,
         "title": "Al-Nassr 1-2 Al Wasl: Postecoglou’s men suffer shock defeat despite late consolation",
         "link": "https://www.101greatgoals.com/match-reports/al-nassr-1-2-al-wasl-report-result-goals",
-        "last_score": 45,
-        "last_reason": "Match result summary lacking significant tournament-defining consequences or major news value."
+        "last_score": 50,
+        "last_reason": "Routine match result and summary coverage of an AFC Champions League game."
       },
       "title:al-nassr 1-2 al wasl postecoglous men suffer shock defeat despite late consolation": {
-        "count": 1,
+        "count": 2,
         "title": "Al-Nassr 1-2 Al Wasl: Postecoglou’s men suffer shock defeat despite late consolation",
         "link": "https://www.101greatgoals.com/match-reports/al-nassr-1-2-al-wasl-report-result-goals",
-        "last_score": 45,
-        "last_reason": "Match result summary lacking significant tournament-defining consequences or major news value."
+        "last_score": 50,
+        "last_reason": "Routine match result and summary coverage of an AFC Champions League game."
       },
       "url:https://www.footballfancast.com/celtic-transfers-marseille-martin-oneill-simon-ebonog-january-bid": {
-        "count": 1,
+        "count": 2,
         "title": "Celtic pipping Marseille to January deal with seven-figure bid prepared",
         "link": "https://www.footballfancast.com/celtic-transfers-marseille-martin-oneill-simon-ebonog-january-bid",
-        "last_score": 40,
-        "last_reason": "Speculative transfer report about a potential future bid and competition between clubs without a confirmed deal."
+        "last_score": 45,
+        "last_reason": "Speculative transfer report regarding a potential January bid and competition between clubs."
       },
       "title:celtic pipping marseille to january deal with seven-figure bid prepared": {
-        "count": 1,
+        "count": 2,
         "title": "Celtic pipping Marseille to January deal with seven-figure bid prepared",
         "link": "https://www.footballfancast.com/celtic-transfers-marseille-martin-oneill-simon-ebonog-january-bid",
-        "last_score": 40,
-        "last_reason": "Speculative transfer report about a potential future bid and competition between clubs without a confirmed deal."
+        "last_score": 45,
+        "last_reason": "Speculative transfer report regarding a potential January bid and competition between clubs."
+      },
+      "url:https://www.caughtoffside.com/2026/12/27/arsenal-target-11-g-a-bundesliga-ace-as-andrea-berta-explores-january-move": {
+        "count": 1,
+        "title": "Arsenal target 11-G/A Bundesliga ace as Andrea Berta explores January move",
+        "link": "https://www.caughtoffside.com/2026/12/27/arsenal-target-11-g-a-bundesliga-ace-as-andrea-berta-explores-january-move",
+        "last_score": 68,
+        "last_reason": "Routine transfer speculation regarding general monitoring and interest without a confirmed bid or decisive negotiation."
+      },
+      "title:arsenal target 11-g/a bundesliga ace as andrea berta explores january move": {
+        "count": 1,
+        "title": "Arsenal target 11-G/A Bundesliga ace as Andrea Berta explores January move",
+        "link": "https://www.caughtoffside.com/2026/12/27/arsenal-target-11-g-a-bundesliga-ace-as-andrea-berta-explores-january-move",
+        "last_score": 68,
+        "last_reason": "Routine transfer speculation regarding general monitoring and interest without a confirmed bid or decisive negotiation."
       }
     },
     "blacklist": {
@@ -32162,6 +32176,30 @@
         "link": "https://football-italia.net/lazio-and-napoli-eye-newcastle-winger-toure",
         "rejections": 2,
         "reason": "Routine transfer speculation regarding loan interest and conditional moves without confirmed agreements."
+      },
+      "url:https://www.101greatgoals.com/match-reports/al-nassr-1-2-al-wasl-report-result-goals": {
+        "title": "Al-Nassr 1-2 Al Wasl: Postecoglou’s men suffer shock defeat despite late consolation",
+        "link": "https://www.101greatgoals.com/match-reports/al-nassr-1-2-al-wasl-report-result-goals",
+        "rejections": 2,
+        "reason": "Routine match result and summary coverage of an AFC Champions League game."
+      },
+      "title:al-nassr 1-2 al wasl postecoglous men suffer shock defeat despite late consolation": {
+        "title": "Al-Nassr 1-2 Al Wasl: Postecoglou’s men suffer shock defeat despite late consolation",
+        "link": "https://www.101greatgoals.com/match-reports/al-nassr-1-2-al-wasl-report-result-goals",
+        "rejections": 2,
+        "reason": "Routine match result and summary coverage of an AFC Champions League game."
+      },
+      "url:https://www.footballfancast.com/celtic-transfers-marseille-martin-oneill-simon-ebonog-january-bid": {
+        "title": "Celtic pipping Marseille to January deal with seven-figure bid prepared",
+        "link": "https://www.footballfancast.com/celtic-transfers-marseille-martin-oneill-simon-ebonog-january-bid",
+        "rejections": 2,
+        "reason": "Speculative transfer report regarding a potential January bid and competition between clubs."
+      },
+      "title:celtic pipping marseille to january deal with seven-figure bid prepared": {
+        "title": "Celtic pipping Marseille to January deal with seven-figure bid prepared",
+        "link": "https://www.footballfancast.com/celtic-transfers-marseille-martin-oneill-simon-ebonog-january-bid",
+        "rejections": 2,
+        "reason": "Speculative transfer report regarding a potential January bid and competition between clubs."
       }
     }
   },
