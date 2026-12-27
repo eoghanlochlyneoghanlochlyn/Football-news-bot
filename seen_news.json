@@ -18076,46 +18076,60 @@
         "last_reason": "Youth/academy tournament group stage report does not meet the threshold for major senior club news."
       },
       "url:https://www.bbc.co.uk/sport/football/videos/cm5y1777qqrpo": {
-        "count": 1,
+        "count": 2,
         "title": "Joao Pedro scores hat-trick as Chelsea win at Coventry",
         "link": "https://www.bbc.co.uk/sport/football/videos/cm5y1777qqrpo",
-        "last_score": 48,
-        "last_reason": "Routine match result and summary."
+        "last_score": 53,
+        "last_reason": "Standard match report covering a routine win and hat-trick without exceptional news value."
       },
       "title:joao pedro scores hat-trick as chelsea win at coventry": {
-        "count": 1,
+        "count": 2,
         "title": "Joao Pedro scores hat-trick as Chelsea win at Coventry",
         "link": "https://www.bbc.co.uk/sport/football/videos/cm5y1777qqrpo",
-        "last_score": 48,
-        "last_reason": "Routine match result and summary."
+        "last_score": 53,
+        "last_reason": "Standard match report covering a routine win and hat-trick without exceptional news value."
       },
       "url:https://www.bbc.co.uk/sport/football/videos/cr3wg3339eeyo": {
-        "count": 1,
+        "count": 2,
         "title": "Rashford scores stunner as Man Utd beat Forest",
         "link": "https://www.bbc.co.uk/sport/football/videos/cr3wg3339eeyo",
-        "last_score": 48,
-        "last_reason": "Routine match result and summary."
+        "last_score": 58,
+        "last_reason": "Routine match result reporting a standard league fixture win."
       },
       "title:rashford scores stunner as man utd beat forest": {
-        "count": 1,
+        "count": 2,
         "title": "Rashford scores stunner as Man Utd beat Forest",
         "link": "https://www.bbc.co.uk/sport/football/videos/cr3wg3339eeyo",
-        "last_score": 48,
-        "last_reason": "Routine match result and summary."
+        "last_score": 58,
+        "last_reason": "Routine match result reporting a standard league fixture win."
       },
       "url:https://www.bbc.co.uk/sport/football/videos/c3n0lwww9nkno": {
-        "count": 1,
+        "count": 2,
         "title": "Disasi header earns Palace deserved draw against Arsenal",
         "link": "https://www.bbc.co.uk/sport/football/videos/c3n0lwww9nkno",
-        "last_score": 48,
-        "last_reason": "Routine match result and summary."
+        "last_score": 63,
+        "last_reason": "Standard match report of a league draw affecting league standings, lacking major breaking news value."
       },
       "title:disasi header earns palace deserved draw against arsenal": {
-        "count": 1,
+        "count": 2,
         "title": "Disasi header earns Palace deserved draw against Arsenal",
         "link": "https://www.bbc.co.uk/sport/football/videos/c3n0lwww9nkno",
-        "last_score": 48,
-        "last_reason": "Routine match result and summary."
+        "last_score": 63,
+        "last_reason": "Standard match report of a league draw affecting league standings, lacking major breaking news value."
+      },
+      "url:https://www.cbssports.com/soccer/news/are-manchester-united-back-red-devils-out-of-relegation-zone-nottingham-forest-win": {
+        "count": 1,
+        "title": "Are Manchester United back? Red Devils climb out of relegation zone with Nottingham Forest win",
+        "link": "https://www.cbssports.com/soccer/news/are-manchester-united-back-red-devils-out-of-relegation-zone-nottingham-forest-win",
+        "last_score": 58,
+        "last_reason": "Routine match result and summary, does not meet the high threshold for distinctiveness."
+      },
+      "title:are manchester united back red devils climb out of relegation zone with nottingham forest win": {
+        "count": 1,
+        "title": "Are Manchester United back? Red Devils climb out of relegation zone with Nottingham Forest win",
+        "link": "https://www.cbssports.com/soccer/news/are-manchester-united-back-red-devils-out-of-relegation-zone-nottingham-forest-win",
+        "last_score": 58,
+        "last_reason": "Routine match result and summary, does not meet the high threshold for distinctiveness."
       }
     },
     "blacklist": {
@@ -33130,6 +33144,42 @@
         "link": "https://as.com/futbol/primera/el-psg-da-la-sorpresa-y-se-une-a-atleti-madrid-barca-y-espanyol-en-cuartos-f202612-n",
         "rejections": 2,
         "reason": "Youth/academy tournament group stage report does not meet the threshold for major senior club news."
+      },
+      "url:https://www.bbc.co.uk/sport/football/videos/cm5y1777qqrpo": {
+        "title": "Joao Pedro scores hat-trick as Chelsea win at Coventry",
+        "link": "https://www.bbc.co.uk/sport/football/videos/cm5y1777qqrpo",
+        "rejections": 2,
+        "reason": "Standard match report covering a routine win and hat-trick without exceptional news value."
+      },
+      "title:joao pedro scores hat-trick as chelsea win at coventry": {
+        "title": "Joao Pedro scores hat-trick as Chelsea win at Coventry",
+        "link": "https://www.bbc.co.uk/sport/football/videos/cm5y1777qqrpo",
+        "rejections": 2,
+        "reason": "Standard match report covering a routine win and hat-trick without exceptional news value."
+      },
+      "url:https://www.bbc.co.uk/sport/football/videos/cr3wg3339eeyo": {
+        "title": "Rashford scores stunner as Man Utd beat Forest",
+        "link": "https://www.bbc.co.uk/sport/football/videos/cr3wg3339eeyo",
+        "rejections": 2,
+        "reason": "Routine match result reporting a standard league fixture win."
+      },
+      "title:rashford scores stunner as man utd beat forest": {
+        "title": "Rashford scores stunner as Man Utd beat Forest",
+        "link": "https://www.bbc.co.uk/sport/football/videos/cr3wg3339eeyo",
+        "rejections": 2,
+        "reason": "Routine match result reporting a standard league fixture win."
+      },
+      "url:https://www.bbc.co.uk/sport/football/videos/c3n0lwww9nkno": {
+        "title": "Disasi header earns Palace deserved draw against Arsenal",
+        "link": "https://www.bbc.co.uk/sport/football/videos/c3n0lwww9nkno",
+        "rejections": 2,
+        "reason": "Standard match report of a league draw affecting league standings, lacking major breaking news value."
+      },
+      "title:disasi header earns palace deserved draw against arsenal": {
+        "title": "Disasi header earns Palace deserved draw against Arsenal",
+        "link": "https://www.bbc.co.uk/sport/football/videos/c3n0lwww9nkno",
+        "rejections": 2,
+        "reason": "Standard match report of a league draw affecting league standings, lacking major breaking news value."
       }
     }
   },
