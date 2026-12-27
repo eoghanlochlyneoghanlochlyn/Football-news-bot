@@ -17817,18 +17817,46 @@
         "last_reason": "Former player commentary and opinions on manager remarks regarding a goalkeeper, constituting generic punditry rather than hard news."
       },
       "url:https://www.bbc.co.uk/sport/football/videos/cqg778zl7rg4o": {
-        "count": 1,
+        "count": 2,
         "title": "Set up 'not good enough' - Glasner takes blame for Man Utd defeat",
         "link": "https://www.bbc.co.uk/sport/football/videos/cqg778zl7rg4o",
-        "last_score": 48,
-        "last_reason": "Post-match manager reaction and tactical admission after a routine league defeat, lacking major structural news."
+        "last_score": 53,
+        "last_reason": "Routine post-match manager reaction regarding a defeat."
       },
       "title:set up not good enough - glasner takes blame for man utd defeat": {
-        "count": 1,
+        "count": 2,
         "title": "Set up 'not good enough' - Glasner takes blame for Man Utd defeat",
         "link": "https://www.bbc.co.uk/sport/football/videos/cqg778zl7rg4o",
+        "last_score": 53,
+        "last_reason": "Routine post-match manager reaction regarding a defeat."
+      },
+      "url:https://www.bbc.co.uk/sport/football/videos/cwr775eg352lo": {
+        "count": 1,
+        "title": "Pochettino 'so happy' with win over Forest",
+        "link": "https://www.bbc.co.uk/sport/football/videos/cwr775eg352lo",
+        "last_score": 45,
+        "last_reason": "Routine post-match manager reaction expressing happiness after a win."
+      },
+      "title:pochettino so happy with win over forest": {
+        "count": 1,
+        "title": "Pochettino 'so happy' with win over Forest",
+        "link": "https://www.bbc.co.uk/sport/football/videos/cwr775eg352lo",
+        "last_score": 45,
+        "last_reason": "Routine post-match manager reaction expressing happiness after a win."
+      },
+      "url:https://frenchfootballweekly.com/2026/12/27/karim-adeyemi-should-still-cost-fc-barcelona-dearly": {
+        "count": 1,
+        "title": "Karim Adeyemi should still cost FC Barcelona dearly",
+        "link": "https://frenchfootballweekly.com/2026/12/27/karim-adeyemi-should-still-cost-fc-barcelona-dearly",
         "last_score": 48,
-        "last_reason": "Post-match manager reaction and tactical admission after a routine league defeat, lacking major structural news."
+        "last_reason": "Vague transfer speculation and general commentary without any confirmed deal or decisive negotiation."
+      },
+      "title:karim adeyemi should still cost fc barcelona dearly": {
+        "count": 1,
+        "title": "Karim Adeyemi should still cost FC Barcelona dearly",
+        "link": "https://frenchfootballweekly.com/2026/12/27/karim-adeyemi-should-still-cost-fc-barcelona-dearly",
+        "last_score": 48,
+        "last_reason": "Vague transfer speculation and general commentary without any confirmed deal or decisive negotiation."
       }
     },
     "blacklist": {
@@ -32555,6 +32583,18 @@
         "link": "https://football-italia.net/zenga-slams-man-city-coach-maresca-donnarumma",
         "rejections": 2,
         "reason": "Former player commentary and opinions on manager remarks regarding a goalkeeper, constituting generic punditry rather than hard news."
+      },
+      "url:https://www.bbc.co.uk/sport/football/videos/cqg778zl7rg4o": {
+        "title": "Set up 'not good enough' - Glasner takes blame for Man Utd defeat",
+        "link": "https://www.bbc.co.uk/sport/football/videos/cqg778zl7rg4o",
+        "rejections": 2,
+        "reason": "Routine post-match manager reaction regarding a defeat."
+      },
+      "title:set up not good enough - glasner takes blame for man utd defeat": {
+        "title": "Set up 'not good enough' - Glasner takes blame for Man Utd defeat",
+        "link": "https://www.bbc.co.uk/sport/football/videos/cqg778zl7rg4o",
+        "rejections": 2,
+        "reason": "Routine post-match manager reaction regarding a defeat."
       }
     }
   },
