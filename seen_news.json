@@ -1,32 +1,4 @@
 {
-  "https://as.com/futbol/primera/sarabia-ya-gana-derbis-f202612-n": {
-    "title": "Sarabia ya gana derbis",
-    "normalized_title": "sarabia ya gana derbis",
-    "source": "AS - Barcelona",
-    "published": "2026-12-20T14:53:15+00:00",
-    "sent_at": "2026-12-20T15:01:25.016304+00:00"
-  },
-  "https://www.football365.com/news/man-utd-ornstein-predicts-two-big-january-signings-reveals-huge-budget-update": {
-    "title": "Man Utd: Ornstein predicts two ‘big’ January signings; reveals huge budget update – ‘they can go further’",
-    "normalized_title": "man utd ornstein predicts two big january signings reveals huge budget update – they can go further",
-    "source": "Football365",
-    "published": "2026-12-20T15:00:22+00:00",
-    "sent_at": "2026-12-20T15:01:39.141881+00:00"
-  },
-  "https://football-italia.net/paratici-fiorentina-not-afraid-continue-vanoli": {
-    "title": "Paratici: ‘Fiorentina not afraid of relegation, certainly continue with Vanoli’",
-    "normalized_title": "paratici fiorentina not afraid of relegation certainly continue with vanoli",
-    "source": "Football Italia",
-    "published": "2026-12-20T15:03:39+00:00",
-    "sent_at": "2026-12-20T15:05:55.281441+00:00"
-  },
-  "https://www.football365.com/news/trent-alexander-arnold-desperate-liverpool-real-madrid": {
-    "title": "Trent Alexander-Arnold ‘desperate’ for Liverpool return after Real Madrid ‘mistake’",
-    "normalized_title": "trent alexander-arnold desperate for liverpool return after real madrid mistake",
-    "source": "Football365",
-    "published": "2026-12-20T15:04:28+00:00",
-    "sent_at": "2026-12-20T15:06:01.954148+00:00"
-  },
   "https://thehardtackle.com/transfer-news/2026/12/20/chelsea-barcelona-real-madrid-vying-for-rudy-matondo": {
     "title": "Chelsea, Barcelona, Real Madrid vying for Rudy Matondo",
     "normalized_title": "chelsea barcelona real madrid vying for rudy matondo",
@@ -17180,46 +17152,46 @@
         "last_reason": "Generic player interview and nostalgic comments about a former partnership, lacking news value."
       },
       "url:https://as.com/futbol/primera/la-locura-tiene-un-nombre-hugo-galdeano-el-hijo-de-apono-y-estrella-del-barca-f202612-n": {
-        "count": 1,
+        "count": 2,
         "title": "La locura tiene un nombre: Hugo Galdeano, el hijo de Apoño y estrella del Barça",
         "link": "https://as.com/futbol/primera/la-locura-tiene-un-nombre-hugo-galdeano-el-hijo-de-apono-y-estrella-del-barca-f202612-n",
-        "last_score": 28,
-        "last_reason": "Youth tournament coverage focused on a young player and match schedules, lacking senior team news value."
+        "last_score": 38,
+        "last_reason": "Youth tournament coverage focusing on player popularity and match schedules, lacking senior team news value."
       },
       "title:la locura tiene un nombre hugo galdeano el hijo de apoño y estrella del barça": {
-        "count": 1,
+        "count": 2,
         "title": "La locura tiene un nombre: Hugo Galdeano, el hijo de Apoño y estrella del Barça",
         "link": "https://as.com/futbol/primera/la-locura-tiene-un-nombre-hugo-galdeano-el-hijo-de-apono-y-estrella-del-barca-f202612-n",
-        "last_score": 28,
-        "last_reason": "Youth tournament coverage focused on a young player and match schedules, lacking senior team news value."
+        "last_score": 38,
+        "last_reason": "Youth tournament coverage focusing on player popularity and match schedules, lacking senior team news value."
       },
       "url:https://bulinews.com/salihamidzic-musiala": {
-        "count": 1,
+        "count": 2,
         "title": "Salihamidžić reveals how Bayern managed to sign Jamal Musiala from Chelsea",
         "link": "https://bulinews.com/salihamidzic-musiala",
         "last_score": 48,
-        "last_reason": "Retrospective interview detailing a past transfer from years ago rather than a current major development."
+        "last_reason": "Retrospective interview about a past transfer rather than current breaking transfer news."
       },
       "title:salihamidžić reveals how bayern managed to sign jamal musiala from chelsea": {
-        "count": 1,
+        "count": 2,
         "title": "Salihamidžić reveals how Bayern managed to sign Jamal Musiala from Chelsea",
         "link": "https://bulinews.com/salihamidzic-musiala",
         "last_score": 48,
-        "last_reason": "Retrospective interview detailing a past transfer from years ago rather than a current major development."
+        "last_reason": "Retrospective interview about a past transfer rather than current breaking transfer news."
       },
       "url:https://www.101greatgoals.com/football/al-nassr-v-al-wasl-confirmed-team-news-line-ups": {
-        "count": 1,
+        "count": 2,
         "title": "Al-Nassr v Al-Wasl: Confirmed team news and line-ups for Champions League clash",
         "link": "https://www.101greatgoals.com/football/al-nassr-v-al-wasl-confirmed-team-news-line-ups",
-        "last_score": 10,
-        "last_reason": "Routine team news and confirmed lineups for an upcoming match, explicitly excluded by guidelines."
+        "last_score": 20,
+        "last_reason": "Routine team news and confirmed line-ups previewing an upcoming match."
       },
       "title:al-nassr v al-wasl confirmed team news and line-ups for champions league clash": {
-        "count": 1,
+        "count": 2,
         "title": "Al-Nassr v Al-Wasl: Confirmed team news and line-ups for Champions League clash",
         "link": "https://www.101greatgoals.com/football/al-nassr-v-al-wasl-confirmed-team-news-line-ups",
-        "last_score": 10,
-        "last_reason": "Routine team news and confirmed lineups for an upcoming match, explicitly excluded by guidelines."
+        "last_score": 20,
+        "last_reason": "Routine team news and confirmed line-ups previewing an upcoming match."
       }
     },
     "blacklist": {
@@ -31298,6 +31270,42 @@
         "link": "https://bulinews.com/worked-really-well-together-fullkrug-fondly-recalls-werder-partnership-birmingham-ducksch",
         "rejections": 2,
         "reason": "Generic player interview and nostalgic comments about a former partnership, lacking news value."
+      },
+      "url:https://as.com/futbol/primera/la-locura-tiene-un-nombre-hugo-galdeano-el-hijo-de-apono-y-estrella-del-barca-f202612-n": {
+        "title": "La locura tiene un nombre: Hugo Galdeano, el hijo de Apoño y estrella del Barça",
+        "link": "https://as.com/futbol/primera/la-locura-tiene-un-nombre-hugo-galdeano-el-hijo-de-apono-y-estrella-del-barca-f202612-n",
+        "rejections": 2,
+        "reason": "Youth tournament coverage focusing on player popularity and match schedules, lacking senior team news value."
+      },
+      "title:la locura tiene un nombre hugo galdeano el hijo de apoño y estrella del barça": {
+        "title": "La locura tiene un nombre: Hugo Galdeano, el hijo de Apoño y estrella del Barça",
+        "link": "https://as.com/futbol/primera/la-locura-tiene-un-nombre-hugo-galdeano-el-hijo-de-apono-y-estrella-del-barca-f202612-n",
+        "rejections": 2,
+        "reason": "Youth tournament coverage focusing on player popularity and match schedules, lacking senior team news value."
+      },
+      "url:https://bulinews.com/salihamidzic-musiala": {
+        "title": "Salihamidžić reveals how Bayern managed to sign Jamal Musiala from Chelsea",
+        "link": "https://bulinews.com/salihamidzic-musiala",
+        "rejections": 2,
+        "reason": "Retrospective interview about a past transfer rather than current breaking transfer news."
+      },
+      "title:salihamidžić reveals how bayern managed to sign jamal musiala from chelsea": {
+        "title": "Salihamidžić reveals how Bayern managed to sign Jamal Musiala from Chelsea",
+        "link": "https://bulinews.com/salihamidzic-musiala",
+        "rejections": 2,
+        "reason": "Retrospective interview about a past transfer rather than current breaking transfer news."
+      },
+      "url:https://www.101greatgoals.com/football/al-nassr-v-al-wasl-confirmed-team-news-line-ups": {
+        "title": "Al-Nassr v Al-Wasl: Confirmed team news and line-ups for Champions League clash",
+        "link": "https://www.101greatgoals.com/football/al-nassr-v-al-wasl-confirmed-team-news-line-ups",
+        "rejections": 2,
+        "reason": "Routine team news and confirmed line-ups previewing an upcoming match."
+      },
+      "title:al-nassr v al-wasl confirmed team news and line-ups for champions league clash": {
+        "title": "Al-Nassr v Al-Wasl: Confirmed team news and line-ups for Champions League clash",
+        "link": "https://www.101greatgoals.com/football/al-nassr-v-al-wasl-confirmed-team-news-line-ups",
+        "rejections": 2,
+        "reason": "Routine team news and confirmed line-ups previewing an upcoming match."
       }
     }
   },
