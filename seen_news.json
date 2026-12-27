@@ -1,11 +1,4 @@
 {
-  "https://frenchfootballweekly.com/2026/12/20/liga-jose-mourinho-breaks-pep-guardiolas-winning-record": {
-    "title": "Liga: José Mourinho breaks Pep Guardiola’s winning record",
-    "normalized_title": "liga josé mourinho breaks pep guardiolas winning record",
-    "source": "French Football Weekly",
-    "published": "2026-12-20T08:20:21+00:00",
-    "sent_at": "2026-12-20T08:20:58.185445+00:00"
-  },
   "https://www.football365.com/news/man-utd-reach-verdict-signing-tottenham-star-30m-january-spurs-accept-offer": {
     "title": "Man Utd reach verdict on signing Tottenham star for £30m in January with Spurs to ‘accept offer’",
     "normalized_title": "man utd reach verdict on signing tottenham star for £30m in january with spurs to accept offer",
@@ -16886,18 +16879,18 @@
         "last_reason": "Opinion-based editorial content comparing player talents rather than reporting a factual news event."
       },
       "url:https://frenchfootballweekly.com/2026/12/27/we-are-convinced-we-can-beat-them-cunhas-crazy-prediction-before-facing-arsenal": {
-        "count": 1,
+        "count": 2,
         "title": "“We are convinced we can beat them”: Cunha’s crazy prediction before facing Arsenal",
         "link": "https://frenchfootballweekly.com/2026/12/27/we-are-convinced-we-can-beat-them-cunhas-crazy-prediction-before-facing-arsenal",
-        "last_score": 43,
-        "last_reason": "The article consists of routine pre-match quotes and speculation rather than a significant news event."
+        "last_score": 38,
+        "last_reason": "Routine pre-match quote and opinion piece lacking definitive news value."
       },
       "title:we are convinced we can beat them cunhas crazy prediction before facing arsenal": {
-        "count": 1,
+        "count": 2,
         "title": "“We are convinced we can beat them”: Cunha’s crazy prediction before facing Arsenal",
         "link": "https://frenchfootballweekly.com/2026/12/27/we-are-convinced-we-can-beat-them-cunhas-crazy-prediction-before-facing-arsenal",
-        "last_score": 43,
-        "last_reason": "The article consists of routine pre-match quotes and speculation rather than a significant news event."
+        "last_score": 38,
+        "last_reason": "Routine pre-match quote and opinion piece lacking definitive news value."
       }
     },
     "blacklist": {
@@ -30172,6 +30165,18 @@
         "link": "https://www.footballfancast.com/chelsea-have-already-signed-a-more-exciting-talent-than-estevao",
         "rejections": 2,
         "reason": "Opinion-based editorial content comparing player talents rather than reporting a factual news event."
+      },
+      "url:https://frenchfootballweekly.com/2026/12/27/we-are-convinced-we-can-beat-them-cunhas-crazy-prediction-before-facing-arsenal": {
+        "title": "“We are convinced we can beat them”: Cunha’s crazy prediction before facing Arsenal",
+        "link": "https://frenchfootballweekly.com/2026/12/27/we-are-convinced-we-can-beat-them-cunhas-crazy-prediction-before-facing-arsenal",
+        "rejections": 2,
+        "reason": "Routine pre-match quote and opinion piece lacking definitive news value."
+      },
+      "title:we are convinced we can beat them cunhas crazy prediction before facing arsenal": {
+        "title": "“We are convinced we can beat them”: Cunha’s crazy prediction before facing Arsenal",
+        "link": "https://frenchfootballweekly.com/2026/12/27/we-are-convinced-we-can-beat-them-cunhas-crazy-prediction-before-facing-arsenal",
+        "rejections": 2,
+        "reason": "Routine pre-match quote and opinion piece lacking definitive news value."
       }
     }
   },
@@ -31980,5 +31985,12 @@
     "source": "Football365",
     "published": "2026-12-27T07:55:17+00:00",
     "sent_at": "2026-12-27T08:06:10.878831+00:00"
+  },
+  "https://www.caughtoffside.com/2026/12/27/latest-liverpool-threaten-hijack-man-united-move-english-player": {
+    "title": "Latest: Liverpool threaten to hijack Man United move for in-demand English player",
+    "normalized_title": "latest liverpool threaten to hijack man united move for in-demand english player",
+    "source": "CaughtOffside",
+    "published": "2026-12-27T08:25:15+00:00",
+    "sent_at": "2026-12-27T08:26:47.894667+00:00"
   }
 }
