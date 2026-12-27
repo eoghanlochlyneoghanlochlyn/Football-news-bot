@@ -18258,11 +18258,11 @@
         "last_reason": "Generic tactical analysis and opinion piece about a player's performance."
       },
       "url:https://www.bbc.co.uk/sport/football/articles/ck86634eg437o": {
-        "count": 1,
-        "title": "Two wins and no clean sheets in nine - Arsenal keep giving title rivals hope",
+        "count": 2,
+        "title": "Two wins and no clean sheets in nine - Arsenal keep giving other clubs hope",
         "link": "https://www.bbc.co.uk/sport/football/articles/ck86634eg437o",
-        "last_score": 38,
-        "last_reason": "Generic team performance analysis and editorial commentary rather than breaking news."
+        "last_score": 43,
+        "last_reason": "The article is a generic opinion piece analyzing Arsenal's defensive form and title chances rather than reporting a major new event or official club decision."
       },
       "title:two wins and no clean sheets in nine - arsenal keep giving title rivals hope": {
         "count": 1,
@@ -18270,6 +18270,13 @@
         "link": "https://www.bbc.co.uk/sport/football/articles/ck86634eg437o",
         "last_score": 38,
         "last_reason": "Generic team performance analysis and editorial commentary rather than breaking news."
+      },
+      "title:two wins and no clean sheets in nine - arsenal keep giving other clubs hope": {
+        "count": 2,
+        "title": "Two wins and no clean sheets in nine - Arsenal keep giving other clubs hope",
+        "link": "https://www.bbc.co.uk/sport/football/articles/ck86634eg437o",
+        "last_score": 43,
+        "last_reason": "The article is a generic opinion piece analyzing Arsenal's defensive form and title chances rather than reporting a major new event or official club decision."
       }
     },
     "blacklist": {
@@ -33452,6 +33459,18 @@
         "link": "https://www.bbc.co.uk/sport/football/videos/cmn00ygz8y07o",
         "rejections": 2,
         "reason": "Generic tactical analysis and opinion piece about a player's performance."
+      },
+      "url:https://www.bbc.co.uk/sport/football/articles/ck86634eg437o": {
+        "title": "Two wins and no clean sheets in nine - Arsenal keep giving other clubs hope",
+        "link": "https://www.bbc.co.uk/sport/football/articles/ck86634eg437o",
+        "rejections": 2,
+        "reason": "The article is a generic opinion piece analyzing Arsenal's defensive form and title chances rather than reporting a major new event or official club decision."
+      },
+      "title:two wins and no clean sheets in nine - arsenal keep giving other clubs hope": {
+        "title": "Two wins and no clean sheets in nine - Arsenal keep giving other clubs hope",
+        "link": "https://www.bbc.co.uk/sport/football/articles/ck86634eg437o",
+        "rejections": 2,
+        "reason": "The article is a generic opinion piece analyzing Arsenal's defensive form and title chances rather than reporting a major new event or official club decision."
       }
     }
   },
