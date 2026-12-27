@@ -1,11 +1,4 @@
 {
-  "https://www.football365.com/news/arsenal-tipped-sign-newcastle-star-shock-antonio-nusa-alternative-decision-reached": {
-    "title": "Arsenal tipped to sign Newcastle star as shock Antonio Nusa alternative with firm decision reached",
-    "normalized_title": "arsenal tipped to sign newcastle star as shock antonio nusa alternative with firm decision reached",
-    "source": "Football365",
-    "published": "2026-12-20T08:01:05+00:00",
-    "sent_at": "2026-12-20T08:06:06.569596+00:00"
-  },
   "https://as.com/futbol/primera/joan-garcia-y-livakovic-protagonistas-inesperados-f202612-n": {
     "title": "Joan García y Livakovic, protagonistas inesperados",
     "normalized_title": "joan garcía y livakovic protagonistas inesperados",
@@ -16844,32 +16837,74 @@
         "last_reason": "Generic profile and praise piece about a player's recent performances, lacking significant hard news."
       },
       "url:https://www.football365.com/news/man-utd-transfer-green-light-juventus-kelly": {
-        "count": 1,
+        "count": 2,
         "title": "£25m Man Utd transfer given green light as shock Serie A target comes to the fore",
         "link": "https://www.football365.com/news/man-utd-transfer-green-light-juventus-kelly",
-        "last_score": 53,
-        "last_reason": "Vague transfer speculation lacking specific negotiations, official statements, or material details."
+        "last_score": 48,
+        "last_reason": "Vague transfer rumour regarding Manchester United and Lloyd Kelly without concrete official confirmation or decisive bid details."
       },
       "title:£25m man utd transfer given green light as shock serie a target comes to the fore": {
-        "count": 1,
+        "count": 2,
         "title": "£25m Man Utd transfer given green light as shock Serie A target comes to the fore",
         "link": "https://www.football365.com/news/man-utd-transfer-green-light-juventus-kelly",
-        "last_score": 53,
-        "last_reason": "Vague transfer speculation lacking specific negotiations, official statements, or material details."
+        "last_score": 48,
+        "last_reason": "Vague transfer rumour regarding Manchester United and Lloyd Kelly without concrete official confirmation or decisive bid details."
       },
       "url:https://www.fourfourtwo.com/quiz/pre-match-poser-no-59": {
-        "count": 1,
+        "count": 2,
         "title": "Pre-Match Poser no.59: Can you answer this elite-level football quiz question?",
         "link": "https://www.fourfourtwo.com/quiz/pre-match-poser-no-59",
         "last_score": 10,
-        "last_reason": "Football trivia quiz content, which is explicitly excluded from publication."
+        "last_reason": "This is a routine football quiz and trivia article, which is excluded from publication."
       },
       "title:pre-match poser no59 can you answer this elite-level football quiz question": {
-        "count": 1,
+        "count": 2,
         "title": "Pre-Match Poser no.59: Can you answer this elite-level football quiz question?",
         "link": "https://www.fourfourtwo.com/quiz/pre-match-poser-no-59",
         "last_score": 10,
-        "last_reason": "Football trivia quiz content, which is explicitly excluded from publication."
+        "last_reason": "This is a routine football quiz and trivia article, which is excluded from publication."
+      },
+      "url:https://www.footballfancast.com/worse-than-mukasa-west-ham-golambeckis-heading-for-bench-norwich": {
+        "count": 1,
+        "title": "Worse than Mukasa: 4/10 West Ham star is heading for the bench after Norwich",
+        "link": "https://www.footballfancast.com/worse-than-mukasa-west-ham-golambeckis-heading-for-bench-norwich",
+        "last_score": 20,
+        "last_reason": "Generic opinion and tactical speculation about a player potentially being dropped to the bench."
+      },
+      "title:worse than mukasa 4/10 west ham star is heading for the bench after norwich": {
+        "count": 1,
+        "title": "Worse than Mukasa: 4/10 West Ham star is heading for the bench after Norwich",
+        "link": "https://www.footballfancast.com/worse-than-mukasa-west-ham-golambeckis-heading-for-bench-norwich",
+        "last_score": 20,
+        "last_reason": "Generic opinion and tactical speculation about a player potentially being dropped to the bench."
+      },
+      "url:https://www.footballfancast.com/crystal-palace-flop-is-becoming-a-worse-signing-than-naouirou-ahamada": {
+        "count": 1,
+        "title": "Crystal Palace flop is becoming a worse signing than Naouirou Ahamada",
+        "link": "https://www.footballfancast.com/crystal-palace-flop-is-becoming-a-worse-signing-than-naouirou-ahamada",
+        "last_score": 15,
+        "last_reason": "Opinion-based editorial commentary evaluating past player signings, containing no hard news."
+      },
+      "title:crystal palace flop is becoming a worse signing than naouirou ahamada": {
+        "count": 1,
+        "title": "Crystal Palace flop is becoming a worse signing than Naouirou Ahamada",
+        "link": "https://www.footballfancast.com/crystal-palace-flop-is-becoming-a-worse-signing-than-naouirou-ahamada",
+        "last_score": 15,
+        "last_reason": "Opinion-based editorial commentary evaluating past player signings, containing no hard news."
+      },
+      "url:https://www.footballfancast.com/chelsea-have-already-signed-a-more-exciting-talent-than-estevao": {
+        "count": 1,
+        "title": "Chelsea have already signed a more exciting talent than Estevao",
+        "link": "https://www.footballfancast.com/chelsea-have-already-signed-a-more-exciting-talent-than-estevao",
+        "last_score": 23,
+        "last_reason": "Generic opinion piece and speculative comparison of player talents rather than a confirmed news event."
+      },
+      "title:chelsea have already signed a more exciting talent than estevao": {
+        "count": 1,
+        "title": "Chelsea have already signed a more exciting talent than Estevao",
+        "link": "https://www.footballfancast.com/chelsea-have-already-signed-a-more-exciting-talent-than-estevao",
+        "last_score": 23,
+        "last_reason": "Generic opinion piece and speculative comparison of player talents rather than a confirmed news event."
       }
     },
     "blacklist": {
@@ -30084,6 +30119,30 @@
         "link": "https://as.com/futbol/primera/el-fenomeno-fortuno-f202612-n",
         "rejections": 2,
         "reason": "Generic profile and praise piece about a player's recent performances, lacking significant hard news."
+      },
+      "url:https://www.football365.com/news/man-utd-transfer-green-light-juventus-kelly": {
+        "title": "£25m Man Utd transfer given green light as shock Serie A target comes to the fore",
+        "link": "https://www.football365.com/news/man-utd-transfer-green-light-juventus-kelly",
+        "rejections": 2,
+        "reason": "Vague transfer rumour regarding Manchester United and Lloyd Kelly without concrete official confirmation or decisive bid details."
+      },
+      "title:£25m man utd transfer given green light as shock serie a target comes to the fore": {
+        "title": "£25m Man Utd transfer given green light as shock Serie A target comes to the fore",
+        "link": "https://www.football365.com/news/man-utd-transfer-green-light-juventus-kelly",
+        "rejections": 2,
+        "reason": "Vague transfer rumour regarding Manchester United and Lloyd Kelly without concrete official confirmation or decisive bid details."
+      },
+      "url:https://www.fourfourtwo.com/quiz/pre-match-poser-no-59": {
+        "title": "Pre-Match Poser no.59: Can you answer this elite-level football quiz question?",
+        "link": "https://www.fourfourtwo.com/quiz/pre-match-poser-no-59",
+        "rejections": 2,
+        "reason": "This is a routine football quiz and trivia article, which is excluded from publication."
+      },
+      "title:pre-match poser no59 can you answer this elite-level football quiz question": {
+        "title": "Pre-Match Poser no.59: Can you answer this elite-level football quiz question?",
+        "link": "https://www.fourfourtwo.com/quiz/pre-match-poser-no-59",
+        "rejections": 2,
+        "reason": "This is a routine football quiz and trivia article, which is excluded from publication."
       }
     }
   },
