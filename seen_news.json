@@ -1,25 +1,4 @@
 {
-  "https://www.caughtoffside.com/2026/12/20/phil-foden-to-leave-man-city-for-bayern-munich-update": {
-    "title": "Phil Foden to leave Man City for Bayern Munich? Plettenberg issues latest update",
-    "normalized_title": "phil foden to leave man city for bayern munich plettenberg issues latest update",
-    "source": "CaughtOffside",
-    "published": "2026-12-20T11:36:27+00:00",
-    "sent_at": "2026-12-20T11:41:18.696823+00:00"
-  },
-  "https://bulinews.com/confirmed-2-bundesliga-lineups-darmstadt-98-greuther-furth": {
-    "title": "Confirmed 2. Bundesliga lineups: SV Darmstadt 98 vs. Greuther Fürth",
-    "normalized_title": "confirmed 2 bundesliga lineups sv darmstadt 98 vs greuther fürth",
-    "source": "Bulinews",
-    "published": "2026-12-20T11:38:00+00:00",
-    "sent_at": "2026-12-20T11:41:32.659136+00:00"
-  },
-  "https://football-italia.net/juventus-eye-move-for-atalanta-bernasconi": {
-    "title": "Juventus eye move for Atalanta left-back Bernasconi",
-    "normalized_title": "juventus eye move for atalanta left-back bernasconi",
-    "source": "Football Italia",
-    "published": "2026-12-20T11:40:00+00:00",
-    "sent_at": "2026-12-20T11:41:49.437968+00:00"
-  },
   "https://bulinews.com/confirmed-2-bundesliga-lineups-hannover-96-1-kaiserslautern": {
     "title": "Confirmed 2. Bundesliga lineups: Hannover 96 vs. 1. FC Kaiserslautern",
     "normalized_title": "confirmed 2 bundesliga lineups hannover 96 vs 1 fc kaiserslautern",
@@ -17173,18 +17152,18 @@
         "last_reason": "The report discusses routine transfer speculation and interest from Como regarding Federico Chiesa without confirmed negotiations or a completed deal."
       },
       "url:https://www.football365.com/news/man-utd-marcus-rashford-psg-bayern-munich-reaches-exit-decision": {
-        "count": 1,
+        "count": 2,
         "title": "Marcus Rashford: PSG join Bayern Munich in race after Man Utd star reaches exit decision",
         "link": "https://www.football365.com/news/man-utd-marcus-rashford-psg-bayern-munich-reaches-exit-decision",
-        "last_score": 63,
-        "last_reason": "Vague speculative report about PSG joining the race for Marcus Rashford without any official bids or confirmed club actions."
+        "last_score": 68,
+        "last_reason": "Recycled transfer speculation about Marcus Rashford's potential exit and general interest from PSG and Bayern Munich."
       },
       "title:marcus rashford psg join bayern munich in race after man utd star reaches exit decision": {
-        "count": 1,
+        "count": 2,
         "title": "Marcus Rashford: PSG join Bayern Munich in race after Man Utd star reaches exit decision",
         "link": "https://www.football365.com/news/man-utd-marcus-rashford-psg-bayern-munich-reaches-exit-decision",
-        "last_score": 63,
-        "last_reason": "Vague speculative report about PSG joining the race for Marcus Rashford without any official bids or confirmed club actions."
+        "last_score": 68,
+        "last_reason": "Recycled transfer speculation about Marcus Rashford's potential exit and general interest from PSG and Bayern Munich."
       }
     },
     "blacklist": {
@@ -30963,6 +30942,18 @@
         "link": "https://www.football365.com/news/arsenal-transfer-news-kenan-yildiz-ramp-up-signing-juventus-nusa-alternative",
         "rejections": 2,
         "reason": "Anonymous speculative report about Arsenal making fresh enquiries for an unnamed forward without concrete official details."
+      },
+      "url:https://www.football365.com/news/man-utd-marcus-rashford-psg-bayern-munich-reaches-exit-decision": {
+        "title": "Marcus Rashford: PSG join Bayern Munich in race after Man Utd star reaches exit decision",
+        "link": "https://www.football365.com/news/man-utd-marcus-rashford-psg-bayern-munich-reaches-exit-decision",
+        "rejections": 2,
+        "reason": "Recycled transfer speculation about Marcus Rashford's potential exit and general interest from PSG and Bayern Munich."
+      },
+      "title:marcus rashford psg join bayern munich in race after man utd star reaches exit decision": {
+        "title": "Marcus Rashford: PSG join Bayern Munich in race after Man Utd star reaches exit decision",
+        "link": "https://www.football365.com/news/man-utd-marcus-rashford-psg-bayern-munich-reaches-exit-decision",
+        "rejections": 2,
+        "reason": "Recycled transfer speculation about Marcus Rashford's potential exit and general interest from PSG and Bayern Munich."
       }
     }
   },
