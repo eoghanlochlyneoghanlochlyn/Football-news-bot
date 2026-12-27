@@ -16683,18 +16683,18 @@
         "last_reason": "Pundit discussion and opinion on a match law and refereeing incident rather than an official rule change or governance decision."
       },
       "url:https://frenchfootballweekly.com/2026/12/26/real-madrid-endrick-has-made-up-his-mind": {
-        "count": 1,
+        "count": 2,
         "title": "Real Madrid: Endrick has made up his mind…",
         "link": "https://frenchfootballweekly.com/2026/12/26/real-madrid-endrick-has-made-up-his-mind",
-        "last_score": 48,
-        "last_reason": "Vague speculation and opinion regarding Endrick's potential winter transfer stance rather than a confirmed development."
+        "last_score": 53,
+        "last_reason": "The summary states that Endrick leaving in the winter transfer window is unlikely, lacking a definitive decision, official agreement, or material newsworthy development."
       },
       "title:real madrid endrick has made up his mind…": {
-        "count": 1,
+        "count": 2,
         "title": "Real Madrid: Endrick has made up his mind…",
         "link": "https://frenchfootballweekly.com/2026/12/26/real-madrid-endrick-has-made-up-his-mind",
-        "last_score": 48,
-        "last_reason": "Vague speculation and opinion regarding Endrick's potential winter transfer stance rather than a confirmed development."
+        "last_score": 53,
+        "last_reason": "The summary states that Endrick leaving in the winter transfer window is unlikely, lacking a definitive decision, official agreement, or material newsworthy development."
       }
     },
     "blacklist": {
@@ -29597,6 +29597,18 @@
         "link": "https://www.bbc.co.uk/sport/football/videos/c5rmmng3m09lo",
         "rejections": 2,
         "reason": "Pundit discussion and opinion on a match law and refereeing incident rather than an official rule change or governance decision."
+      },
+      "url:https://frenchfootballweekly.com/2026/12/26/real-madrid-endrick-has-made-up-his-mind": {
+        "title": "Real Madrid: Endrick has made up his mind…",
+        "link": "https://frenchfootballweekly.com/2026/12/26/real-madrid-endrick-has-made-up-his-mind",
+        "rejections": 2,
+        "reason": "The summary states that Endrick leaving in the winter transfer window is unlikely, lacking a definitive decision, official agreement, or material newsworthy development."
+      },
+      "title:real madrid endrick has made up his mind…": {
+        "title": "Real Madrid: Endrick has made up his mind…",
+        "link": "https://frenchfootballweekly.com/2026/12/26/real-madrid-endrick-has-made-up-his-mind",
+        "rejections": 2,
+        "reason": "The summary states that Endrick leaving in the winter transfer window is unlikely, lacking a definitive decision, official agreement, or material newsworthy development."
       }
     }
   },
