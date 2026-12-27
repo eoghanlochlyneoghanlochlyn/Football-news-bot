@@ -18174,18 +18174,32 @@
         "last_reason": "The article discusses routine team management and player involvement rather than a major definitive transfer, injury, or disciplinary sanction."
       },
       "url:https://as.com/videos/acb/el-palau-se-canso-vean-la-pitada-y-panolada-tras-el-repaso-del-real-madrid-al-barca-f202612-v": {
-        "count": 1,
+        "count": 2,
         "title": "El Palau se cansó: vean la pitada y pañolada tras el repaso del Real Madrid al Barça",
         "link": "https://as.com/videos/acb/el-palau-se-canso-vean-la-pitada-y-panolada-tras-el-repaso-del-real-madrid-al-barca-f202612-v",
-        "last_score": 58,
-        "last_reason": "The summary lacks significant standalone football news value beyond standard match reactions and promotional material."
+        "last_score": 23,
+        "last_reason": "This describes a basketball match result and fan reaction, not football news."
       },
       "title:el palau se cansó vean la pitada y pañolada tras el repaso del real madrid al barça": {
-        "count": 1,
+        "count": 2,
         "title": "El Palau se cansó: vean la pitada y pañolada tras el repaso del Real Madrid al Barça",
         "link": "https://as.com/videos/acb/el-palau-se-canso-vean-la-pitada-y-panolada-tras-el-repaso-del-real-madrid-al-barca-f202612-v",
-        "last_score": 58,
-        "last_reason": "The summary lacks significant standalone football news value beyond standard match reactions and promotional material."
+        "last_score": 23,
+        "last_reason": "This describes a basketball match result and fan reaction, not football news."
+      },
+      "url:https://as.com/videos/acb/infinito-llull-a-sus-39-anos-y-hace-esto-en-su-clasico-numero-126-f202612-v": {
+        "count": 1,
+        "title": "Infinito Llull: a sus 39 años y hace esto en su Clásico número 126",
+        "link": "https://as.com/videos/acb/infinito-llull-a-sus-39-anos-y-hace-esto-en-su-clasico-numero-126-f202612-v",
+        "last_score": 15,
+        "last_reason": "This is a basketball match report and promotional content, not football news."
+      },
+      "title:infinito llull a sus 39 años y hace esto en su clásico número 126": {
+        "count": 1,
+        "title": "Infinito Llull: a sus 39 años y hace esto en su Clásico número 126",
+        "link": "https://as.com/videos/acb/infinito-llull-a-sus-39-anos-y-hace-esto-en-su-clasico-numero-126-f202612-v",
+        "last_score": 15,
+        "last_reason": "This is a basketball match report and promotional content, not football news."
       }
     },
     "blacklist": {
@@ -33296,6 +33310,18 @@
         "link": "https://frenchfootballweekly.com/2026/12/27/manchester-city-enzo-maresca-further-calms-the-fire-around-rayan-cherki",
         "rejections": 2,
         "reason": "The article discusses routine team management and player involvement rather than a major definitive transfer, injury, or disciplinary sanction."
+      },
+      "url:https://as.com/videos/acb/el-palau-se-canso-vean-la-pitada-y-panolada-tras-el-repaso-del-real-madrid-al-barca-f202612-v": {
+        "title": "El Palau se cansó: vean la pitada y pañolada tras el repaso del Real Madrid al Barça",
+        "link": "https://as.com/videos/acb/el-palau-se-canso-vean-la-pitada-y-panolada-tras-el-repaso-del-real-madrid-al-barca-f202612-v",
+        "rejections": 2,
+        "reason": "This describes a basketball match result and fan reaction, not football news."
+      },
+      "title:el palau se cansó vean la pitada y pañolada tras el repaso del real madrid al barça": {
+        "title": "El Palau se cansó: vean la pitada y pañolada tras el repaso del Real Madrid al Barça",
+        "link": "https://as.com/videos/acb/el-palau-se-canso-vean-la-pitada-y-panolada-tras-el-repaso-del-real-madrid-al-barca-f202612-v",
+        "rejections": 2,
+        "reason": "This describes a basketball match result and fan reaction, not football news."
       }
     }
   },
