@@ -1,11 +1,4 @@
 {
-  "https://www.caughtoffside.com/2026/12/20/van-dijk-emerges-as-top-target-of-european-giants-liverpool": {
-    "title": "Van Dijk emerges as top target of European giants amid contract uncertainty at Liverpool",
-    "normalized_title": "van dijk emerges as top target of european giants amid contract uncertainty at liverpool",
-    "source": "CaughtOffside",
-    "published": "2026-12-20T10:24:11+00:00",
-    "sent_at": "2026-12-20T10:26:12.380578+00:00"
-  },
   "https://football-italia.net/serie-a-official-line-ups-fiorentina-bologna": {
     "title": "Serie A official line-ups: Fiorentina vs. Bologna",
     "normalized_title": "serie a official line-ups fiorentina vs bologna",
@@ -17054,18 +17047,18 @@
         "last_reason": "The summary lacks specific details regarding PSG's stadium decision, making it too vague to meet the importance threshold."
       },
       "url:https://bulinews.com/koln-looking-offload-8m-middlesbrough-flop": {
-        "count": 1,
+        "count": 2,
         "title": "Köln looking to offload €8m Middlesbrough flop in January",
         "link": "https://bulinews.com/koln-looking-offload-8m-middlesbrough-flop",
-        "last_score": 45,
-        "last_reason": "Routine transfer speculation regarding a potential loan move for an out-of-favour player does not meet the high-value threshold."
+        "last_score": 60,
+        "last_reason": "Routine transfer speculation regarding a potential loan move for a fringe player."
       },
       "title:köln looking to offload €8m middlesbrough flop in january": {
-        "count": 1,
+        "count": 2,
         "title": "Köln looking to offload €8m Middlesbrough flop in January",
         "link": "https://bulinews.com/koln-looking-offload-8m-middlesbrough-flop",
-        "last_score": 45,
-        "last_reason": "Routine transfer speculation regarding a potential loan move for an out-of-favour player does not meet the high-value threshold."
+        "last_score": 60,
+        "last_reason": "Routine transfer speculation regarding a potential loan move for a fringe player."
       }
     },
     "blacklist": {
@@ -30664,6 +30657,18 @@
         "link": "https://frenchfootballweekly.com/2026/12/27/psg-has-made-a-strong-decision-for-its-future-stadium",
         "rejections": 2,
         "reason": "The summary lacks specific details regarding PSG's stadium decision, making it too vague to meet the importance threshold."
+      },
+      "url:https://bulinews.com/koln-looking-offload-8m-middlesbrough-flop": {
+        "title": "Köln looking to offload €8m Middlesbrough flop in January",
+        "link": "https://bulinews.com/koln-looking-offload-8m-middlesbrough-flop",
+        "rejections": 2,
+        "reason": "Routine transfer speculation regarding a potential loan move for a fringe player."
+      },
+      "title:köln looking to offload €8m middlesbrough flop in january": {
+        "title": "Köln looking to offload €8m Middlesbrough flop in January",
+        "link": "https://bulinews.com/koln-looking-offload-8m-middlesbrough-flop",
+        "rejections": 2,
+        "reason": "Routine transfer speculation regarding a potential loan move for a fringe player."
       }
     }
   },
