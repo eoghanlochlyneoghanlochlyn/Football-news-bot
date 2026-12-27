@@ -17985,32 +17985,32 @@
         "last_reason": "Speculative tactical opinion piece lacking concrete club or transfer news."
       },
       "url:https://www.football365.com/news/liverpool-preparing-official-move-alejandro-balde-barcelona": {
-        "count": 1,
+        "count": 2,
         "title": "Liverpool preparing official move for Barcelona star as Spanish giant feelings known",
         "link": "https://www.football365.com/news/liverpool-preparing-official-move-alejandro-balde-barcelona",
         "last_score": 53,
-        "last_reason": "Routine transfer speculation about Liverpool preparing a move without an official bid or completed deal."
+        "last_reason": "Routine transfer speculation about a player being monitored without any official bid or advanced negotiations."
       },
       "title:liverpool preparing official move for barcelona star as spanish giant feelings known": {
-        "count": 1,
+        "count": 2,
         "title": "Liverpool preparing official move for Barcelona star as Spanish giant feelings known",
         "link": "https://www.football365.com/news/liverpool-preparing-official-move-alejandro-balde-barcelona",
         "last_score": 53,
-        "last_reason": "Routine transfer speculation about Liverpool preparing a move without an official bid or completed deal."
+        "last_reason": "Routine transfer speculation about a player being monitored without any official bid or advanced negotiations."
       },
       "url:https://www.caughtoffside.com/2026/12/27/arsenal-man-united-tottenham-and-chelsea-eye-e60m-move-for-frenchman": {
-        "count": 1,
+        "count": 2,
         "title": "Arsenal, Man United, Tottenham and Chelsea eye €60m move for Frenchman",
         "link": "https://www.caughtoffside.com/2026/12/27/arsenal-man-united-tottenham-and-chelsea-eye-e60m-move-for-frenchman",
-        "last_score": 58,
-        "last_reason": "Vague transfer interest from multiple Premier League clubs regarding Marcus Thuram without any official bid or advanced agreement."
+        "last_score": 48,
+        "last_reason": "General transfer interest and monitoring from multiple clubs ahead of a future window, lacking concrete offers or decisive negotiations."
       },
       "title:arsenal man united tottenham and chelsea eye €60m move for frenchman": {
-        "count": 1,
+        "count": 2,
         "title": "Arsenal, Man United, Tottenham and Chelsea eye €60m move for Frenchman",
         "link": "https://www.caughtoffside.com/2026/12/27/arsenal-man-united-tottenham-and-chelsea-eye-e60m-move-for-frenchman",
-        "last_score": 58,
-        "last_reason": "Vague transfer interest from multiple Premier League clubs regarding Marcus Thuram without any official bid or advanced agreement."
+        "last_score": 48,
+        "last_reason": "General transfer interest and monitoring from multiple clubs ahead of a future window, lacking concrete offers or decisive negotiations."
       }
     },
     "blacklist": {
@@ -32929,6 +32929,30 @@
         "link": "https://www.footballfancast.com/liverpool-jeremie-frimpong-the-key-to-unlocking-barcola",
         "rejections": 2,
         "reason": "Speculative tactical opinion piece lacking concrete club or transfer news."
+      },
+      "url:https://www.football365.com/news/liverpool-preparing-official-move-alejandro-balde-barcelona": {
+        "title": "Liverpool preparing official move for Barcelona star as Spanish giant feelings known",
+        "link": "https://www.football365.com/news/liverpool-preparing-official-move-alejandro-balde-barcelona",
+        "rejections": 2,
+        "reason": "Routine transfer speculation about a player being monitored without any official bid or advanced negotiations."
+      },
+      "title:liverpool preparing official move for barcelona star as spanish giant feelings known": {
+        "title": "Liverpool preparing official move for Barcelona star as Spanish giant feelings known",
+        "link": "https://www.football365.com/news/liverpool-preparing-official-move-alejandro-balde-barcelona",
+        "rejections": 2,
+        "reason": "Routine transfer speculation about a player being monitored without any official bid or advanced negotiations."
+      },
+      "url:https://www.caughtoffside.com/2026/12/27/arsenal-man-united-tottenham-and-chelsea-eye-e60m-move-for-frenchman": {
+        "title": "Arsenal, Man United, Tottenham and Chelsea eye €60m move for Frenchman",
+        "link": "https://www.caughtoffside.com/2026/12/27/arsenal-man-united-tottenham-and-chelsea-eye-e60m-move-for-frenchman",
+        "rejections": 2,
+        "reason": "General transfer interest and monitoring from multiple clubs ahead of a future window, lacking concrete offers or decisive negotiations."
+      },
+      "title:arsenal man united tottenham and chelsea eye €60m move for frenchman": {
+        "title": "Arsenal, Man United, Tottenham and Chelsea eye €60m move for Frenchman",
+        "link": "https://www.caughtoffside.com/2026/12/27/arsenal-man-united-tottenham-and-chelsea-eye-e60m-move-for-frenchman",
+        "rejections": 2,
+        "reason": "General transfer interest and monitoring from multiple clubs ahead of a future window, lacking concrete offers or decisive negotiations."
       }
     }
   },
