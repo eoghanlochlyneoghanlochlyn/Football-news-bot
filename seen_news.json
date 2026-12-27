@@ -17096,18 +17096,18 @@
         "last_reason": "Unsubstantiated transfer rumour about Noussair Mazraoui being offered to Galatasaray."
       },
       "url:https://thehardtackle.com/transfer-news/2026/12/27/alejandro-garnacho-tells-chelsea-to-end-aston-villa-loan-offered-to-bayern-munich": {
-        "count": 1,
+        "count": 2,
         "title": "Alejandro Garnacho tells Chelsea to end Aston Villa loan, offered to Bayern Munich",
         "link": "https://thehardtackle.com/transfer-news/2026/12/27/alejandro-garnacho-tells-chelsea-to-end-aston-villa-loan-offered-to-bayern-munich",
         "last_score": 68,
-        "last_reason": "Recycled or speculative transfer claims regarding Alejandro Garnacho wanting to terminate his loan."
+        "last_reason": "Relies on speculative reporting regarding loan termination requests and offers to other clubs without official confirmation."
       },
       "title:alejandro garnacho tells chelsea to end aston villa loan offered to bayern munich": {
-        "count": 1,
+        "count": 2,
         "title": "Alejandro Garnacho tells Chelsea to end Aston Villa loan, offered to Bayern Munich",
         "link": "https://thehardtackle.com/transfer-news/2026/12/27/alejandro-garnacho-tells-chelsea-to-end-aston-villa-loan-offered-to-bayern-munich",
         "last_score": 68,
-        "last_reason": "Recycled or speculative transfer claims regarding Alejandro Garnacho wanting to terminate his loan."
+        "last_reason": "Relies on speculative reporting regarding loan termination requests and offers to other clubs without official confirmation."
       },
       "url:https://thehardtackle.com/transfer-news/2026/12/27/real-madrid-define-condition-to-sell-vinicius-junior-in-january-prefer-summer-exit": {
         "count": 2,
@@ -30954,6 +30954,18 @@
         "link": "https://www.football365.com/news/man-utd-marcus-rashford-psg-bayern-munich-reaches-exit-decision",
         "rejections": 2,
         "reason": "Recycled transfer speculation about Marcus Rashford's potential exit and general interest from PSG and Bayern Munich."
+      },
+      "url:https://thehardtackle.com/transfer-news/2026/12/27/alejandro-garnacho-tells-chelsea-to-end-aston-villa-loan-offered-to-bayern-munich": {
+        "title": "Alejandro Garnacho tells Chelsea to end Aston Villa loan, offered to Bayern Munich",
+        "link": "https://thehardtackle.com/transfer-news/2026/12/27/alejandro-garnacho-tells-chelsea-to-end-aston-villa-loan-offered-to-bayern-munich",
+        "rejections": 2,
+        "reason": "Relies on speculative reporting regarding loan termination requests and offers to other clubs without official confirmation."
+      },
+      "title:alejandro garnacho tells chelsea to end aston villa loan offered to bayern munich": {
+        "title": "Alejandro Garnacho tells Chelsea to end Aston Villa loan, offered to Bayern Munich",
+        "link": "https://thehardtackle.com/transfer-news/2026/12/27/alejandro-garnacho-tells-chelsea-to-end-aston-villa-loan-offered-to-bayern-munich",
+        "rejections": 2,
+        "reason": "Relies on speculative reporting regarding loan termination requests and offers to other clubs without official confirmation."
       }
     }
   },
@@ -32881,5 +32893,12 @@
     "source": "Football365",
     "published": "2026-12-27T11:26:43+00:00",
     "sent_at": "2026-12-27T11:35:53.535082+00:00"
+  },
+  "https://football-italia.net/donnarumma-considers-serie-a-return-inter": {
+    "title": "Report: Donnarumma seriously considering Serie A return amid Inter links",
+    "normalized_title": "report donnarumma seriously considering serie a return amid inter links",
+    "source": "Football Italia",
+    "published": "2026-12-27T11:49:33+00:00",
+    "sent_at": "2026-12-27T11:51:10.259770+00:00"
   }
 }
