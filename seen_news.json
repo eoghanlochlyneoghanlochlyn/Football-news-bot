@@ -1,18 +1,4 @@
 {
-  "https://football-italia.net/milan-como-referee-marinelli-slammed-by-press": {
-    "title": "Milan-Como referee Marinelli slammed by Italian media: ‘A disaster’",
-    "normalized_title": "milan-como referee marinelli slammed by italian media a disaster",
-    "source": "Football Italia",
-    "published": "2026-12-20T10:15:00+00:00",
-    "sent_at": "2026-12-20T10:16:23.167602+00:00"
-  },
-  "https://www.caughtoffside.com/2026/12/20/man-united-land-roma-striker-malen-in-january": {
-    "title": "Man United learn what it would take to land Roma striker Malen in January",
-    "normalized_title": "man united learn what it would take to land roma striker malen in january",
-    "source": "CaughtOffside",
-    "published": "2026-12-20T10:19:14+00:00",
-    "sent_at": "2026-12-20T10:20:57.165720+00:00"
-  },
   "https://www.football365.com/news/six-man-utd-stars-leave-january-shock-swap-deal-on-first-pochettino-signing": {
     "title": "SIX Man Utd stars could leave in January with shock swap deal ON for potential first Pochettino signing",
     "normalized_title": "six man utd stars could leave in january with shock swap deal on for potential first pochettino signing",
@@ -17040,32 +17026,46 @@
         "last_reason": "Routine transfer speculation about a fresh approach without a confirmed bid or official club statement."
       },
       "url:https://as.com/futbol/internacional/vuelve-aranda-ex-del-castilla-y-rey-del-regate-de-portugal-f202612-n": {
-        "count": 1,
+        "count": 2,
         "title": "Vuelve Aranda, ex del Castilla y ‘rey del regate’ de Portugal",
         "link": "https://as.com/futbol/internacional/vuelve-aranda-ex-del-castilla-y-rey-del-regate-de-portugal-f202612-n",
-        "last_score": 55,
-        "last_reason": "Feature about a former Real Madrid Castilla player scoring a hat-trick after returning from injury, lacking major overarching news value."
+        "last_score": 40,
+        "last_reason": "This is a player performance and return update from injury for a former Castilla player, which does not meet the major news threshold."
       },
       "title:vuelve aranda ex del castilla y rey del regate de portugal": {
-        "count": 1,
+        "count": 2,
         "title": "Vuelve Aranda, ex del Castilla y ‘rey del regate’ de Portugal",
         "link": "https://as.com/futbol/internacional/vuelve-aranda-ex-del-castilla-y-rey-del-regate-de-portugal-f202612-n",
-        "last_score": 55,
-        "last_reason": "Feature about a former Real Madrid Castilla player scoring a hat-trick after returning from injury, lacking major overarching news value."
+        "last_score": 40,
+        "last_reason": "This is a player performance and return update from injury for a former Castilla player, which does not meet the major news threshold."
       },
       "url:https://www.caughtoffside.com/2026/12/27/arsenal-liverpool-scout-one-of-the-best-spaniards": {
-        "count": 1,
+        "count": 2,
         "title": "Arsenal and Liverpool scout “one of the best” Spaniards with a €60m release clause",
         "link": "https://www.caughtoffside.com/2026/12/27/arsenal-liverpool-scout-one-of-the-best-spaniards",
-        "last_score": 58,
-        "last_reason": "Routine scouting report and speculative interest from multiple clubs without a formal bid or negotiation."
+        "last_score": 53,
+        "last_reason": "General scouting interest and release clause mentions without a concrete bid or official negotiation."
       },
       "title:arsenal and liverpool scout one of the best spaniards with a €60m release clause": {
-        "count": 1,
+        "count": 2,
         "title": "Arsenal and Liverpool scout “one of the best” Spaniards with a €60m release clause",
         "link": "https://www.caughtoffside.com/2026/12/27/arsenal-liverpool-scout-one-of-the-best-spaniards",
-        "last_score": 58,
-        "last_reason": "Routine scouting report and speculative interest from multiple clubs without a formal bid or negotiation."
+        "last_score": 53,
+        "last_reason": "General scouting interest and release clause mentions without a concrete bid or official negotiation."
+      },
+      "url:https://frenchfootballweekly.com/2026/12/27/psg-has-made-a-strong-decision-for-its-future-stadium": {
+        "count": 1,
+        "title": "PSG has made a strong decision for its future stadium",
+        "link": "https://frenchfootballweekly.com/2026/12/27/psg-has-made-a-strong-decision-for-its-future-stadium",
+        "last_score": 68,
+        "last_reason": "The summary states that a decision on PSG's future stadium is not immediate, lacking definitive news value."
+      },
+      "title:psg has made a strong decision for its future stadium": {
+        "count": 1,
+        "title": "PSG has made a strong decision for its future stadium",
+        "link": "https://frenchfootballweekly.com/2026/12/27/psg-has-made-a-strong-decision-for-its-future-stadium",
+        "last_score": 68,
+        "last_reason": "The summary states that a decision on PSG's future stadium is not immediate, lacking definitive news value."
       }
     },
     "blacklist": {
@@ -30628,6 +30628,30 @@
         "link": "https://thehardtackle.com/transfer-news/2026/12/27/liverpool-make-fresh-approach-for-yankuba-minteh-move",
         "rejections": 2,
         "reason": "Routine transfer speculation about a fresh approach without a confirmed bid or official club statement."
+      },
+      "url:https://as.com/futbol/internacional/vuelve-aranda-ex-del-castilla-y-rey-del-regate-de-portugal-f202612-n": {
+        "title": "Vuelve Aranda, ex del Castilla y ‘rey del regate’ de Portugal",
+        "link": "https://as.com/futbol/internacional/vuelve-aranda-ex-del-castilla-y-rey-del-regate-de-portugal-f202612-n",
+        "rejections": 2,
+        "reason": "This is a player performance and return update from injury for a former Castilla player, which does not meet the major news threshold."
+      },
+      "title:vuelve aranda ex del castilla y rey del regate de portugal": {
+        "title": "Vuelve Aranda, ex del Castilla y ‘rey del regate’ de Portugal",
+        "link": "https://as.com/futbol/internacional/vuelve-aranda-ex-del-castilla-y-rey-del-regate-de-portugal-f202612-n",
+        "rejections": 2,
+        "reason": "This is a player performance and return update from injury for a former Castilla player, which does not meet the major news threshold."
+      },
+      "url:https://www.caughtoffside.com/2026/12/27/arsenal-liverpool-scout-one-of-the-best-spaniards": {
+        "title": "Arsenal and Liverpool scout “one of the best” Spaniards with a €60m release clause",
+        "link": "https://www.caughtoffside.com/2026/12/27/arsenal-liverpool-scout-one-of-the-best-spaniards",
+        "rejections": 2,
+        "reason": "General scouting interest and release clause mentions without a concrete bid or official negotiation."
+      },
+      "title:arsenal and liverpool scout one of the best spaniards with a €60m release clause": {
+        "title": "Arsenal and Liverpool scout “one of the best” Spaniards with a €60m release clause",
+        "link": "https://www.caughtoffside.com/2026/12/27/arsenal-liverpool-scout-one-of-the-best-spaniards",
+        "rejections": 2,
+        "reason": "General scouting interest and release clause mentions without a concrete bid or official negotiation."
       }
     }
   },
