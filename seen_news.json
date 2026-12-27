@@ -1,18 +1,4 @@
 {
-  "https://football-italia.net/serie-a-liveblog-atalanta-napoli-fiorentina-bo": {
-    "title": "Serie A Liveblog: Atalanta-Napoli, Fiorentina-Bologna, Torino-Cagliari and more",
-    "normalized_title": "serie a liveblog atalanta-napoli fiorentina-bologna torino-cagliari and more",
-    "source": "Football Italia",
-    "published": "2026-12-20T11:26:28+00:00",
-    "sent_at": "2026-12-20T11:31:39.414844+00:00"
-  },
-  "https://as.com/futbol/lamine-consigue-un-dia-mas-de-vacaciones-a-la-plantilla-f202612-n": {
-    "title": "Lamine ‘consigue’ un día más de vacaciones a la plantilla",
-    "normalized_title": "lamine consigue un día más de vacaciones a la plantilla",
-    "source": "AS - Barcelona",
-    "published": "2026-12-20T11:28:34+00:00",
-    "sent_at": "2026-12-20T11:31:49.250612+00:00"
-  },
   "https://www.caughtoffside.com/2026/12/20/phil-foden-to-leave-man-city-for-bayern-munich-update": {
     "title": "Phil Foden to leave Man City for Bayern Munich? Plettenberg issues latest update",
     "normalized_title": "phil foden to leave man city for bayern munich plettenberg issues latest update",
@@ -17145,32 +17131,32 @@
         "last_reason": "Recycled or speculative transfer claims regarding Alejandro Garnacho wanting to terminate his loan."
       },
       "url:https://thehardtackle.com/transfer-news/2026/12/27/real-madrid-define-condition-to-sell-vinicius-junior-in-january-prefer-summer-exit": {
-        "count": 1,
+        "count": 2,
         "title": "Real Madrid define condition to sell Vinicius Junior in January, prefer summer exit",
         "link": "https://thehardtackle.com/transfer-news/2026/12/27/real-madrid-define-condition-to-sell-vinicius-junior-in-january-prefer-summer-exit",
-        "last_score": 68,
-        "last_reason": "Speculative transfer report regarding Vinicius Junior without official confirmation."
+        "last_score": 70,
+        "last_reason": "Vague speculative report regarding conditions for a potential Vinicius Junior transfer to Arsenal."
       },
       "title:real madrid define condition to sell vinicius junior in january prefer summer exit": {
-        "count": 1,
+        "count": 2,
         "title": "Real Madrid define condition to sell Vinicius Junior in January, prefer summer exit",
         "link": "https://thehardtackle.com/transfer-news/2026/12/27/real-madrid-define-condition-to-sell-vinicius-junior-in-january-prefer-summer-exit",
-        "last_score": 68,
-        "last_reason": "Speculative transfer report regarding Vinicius Junior without official confirmation."
+        "last_score": 70,
+        "last_reason": "Vague speculative report regarding conditions for a potential Vinicius Junior transfer to Arsenal."
       },
       "url:https://www.football365.com/news/arsenal-transfer-news-kenan-yildiz-ramp-up-signing-juventus-nusa-alternative": {
-        "count": 1,
+        "count": 2,
         "title": "Arsenal ramp up ‘dream’ £84m attacking signing – it’s not Antonio Nusa",
         "link": "https://www.football365.com/news/arsenal-transfer-news-kenan-yildiz-ramp-up-signing-juventus-nusa-alternative",
-        "last_score": 63,
-        "last_reason": "Vague transfer speculation regarding Arsenal making enquiries for an unnamed expensive forward."
+        "last_score": 68,
+        "last_reason": "Anonymous speculative report about Arsenal making fresh enquiries for an unnamed forward without concrete official details."
       },
       "title:arsenal ramp up dream £84m attacking signing – its not antonio nusa": {
-        "count": 1,
+        "count": 2,
         "title": "Arsenal ramp up ‘dream’ £84m attacking signing – it’s not Antonio Nusa",
         "link": "https://www.football365.com/news/arsenal-transfer-news-kenan-yildiz-ramp-up-signing-juventus-nusa-alternative",
-        "last_score": 63,
-        "last_reason": "Vague transfer speculation regarding Arsenal making enquiries for an unnamed expensive forward."
+        "last_score": 68,
+        "last_reason": "Anonymous speculative report about Arsenal making fresh enquiries for an unnamed forward without concrete official details."
       }
     },
     "blacklist": {
@@ -30925,6 +30911,30 @@
         "link": "https://thehardtackle.com/transfer-news/2026/12/27/noussair-mazraoui-offered-to-galatasaray-january-deal-possible",
         "rejections": 2,
         "reason": "Unsubstantiated transfer rumour about Noussair Mazraoui being offered to Galatasaray."
+      },
+      "url:https://thehardtackle.com/transfer-news/2026/12/27/real-madrid-define-condition-to-sell-vinicius-junior-in-january-prefer-summer-exit": {
+        "title": "Real Madrid define condition to sell Vinicius Junior in January, prefer summer exit",
+        "link": "https://thehardtackle.com/transfer-news/2026/12/27/real-madrid-define-condition-to-sell-vinicius-junior-in-january-prefer-summer-exit",
+        "rejections": 2,
+        "reason": "Vague speculative report regarding conditions for a potential Vinicius Junior transfer to Arsenal."
+      },
+      "title:real madrid define condition to sell vinicius junior in january prefer summer exit": {
+        "title": "Real Madrid define condition to sell Vinicius Junior in January, prefer summer exit",
+        "link": "https://thehardtackle.com/transfer-news/2026/12/27/real-madrid-define-condition-to-sell-vinicius-junior-in-january-prefer-summer-exit",
+        "rejections": 2,
+        "reason": "Vague speculative report regarding conditions for a potential Vinicius Junior transfer to Arsenal."
+      },
+      "url:https://www.football365.com/news/arsenal-transfer-news-kenan-yildiz-ramp-up-signing-juventus-nusa-alternative": {
+        "title": "Arsenal ramp up ‘dream’ £84m attacking signing – it’s not Antonio Nusa",
+        "link": "https://www.football365.com/news/arsenal-transfer-news-kenan-yildiz-ramp-up-signing-juventus-nusa-alternative",
+        "rejections": 2,
+        "reason": "Anonymous speculative report about Arsenal making fresh enquiries for an unnamed forward without concrete official details."
+      },
+      "title:arsenal ramp up dream £84m attacking signing – its not antonio nusa": {
+        "title": "Arsenal ramp up ‘dream’ £84m attacking signing – it’s not Antonio Nusa",
+        "link": "https://www.football365.com/news/arsenal-transfer-news-kenan-yildiz-ramp-up-signing-juventus-nusa-alternative",
+        "rejections": 2,
+        "reason": "Anonymous speculative report about Arsenal making fresh enquiries for an unnamed forward without concrete official details."
       }
     }
   },
@@ -32845,5 +32855,12 @@
     "source": "Football Italia",
     "published": "2026-12-27T11:26:08+00:00",
     "sent_at": "2026-12-27T11:31:20.036811+00:00"
+  },
+  "https://www.football365.com/news/man-utd-marcus-rashford-psg-bayern-munich-reaches-exit-decision": {
+    "title": "Marcus Rashford: PSG join Bayern Munich in race after Man Utd star reaches exit decision",
+    "normalized_title": "marcus rashford psg join bayern munich in race after man utd star reaches exit decision",
+    "source": "Football365",
+    "published": "2026-12-27T11:26:43+00:00",
+    "sent_at": "2026-12-27T11:35:53.535082+00:00"
   }
 }
