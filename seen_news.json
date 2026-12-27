@@ -16795,18 +16795,18 @@
         "last_reason": "Match reports and player ratings are excluded editorial types."
       },
       "url:https://frenchfootballweekly.com/2026/12/27/the-price-that-will-make-rb-leipzig-fall-for-antonio-nusa": {
-        "count": 1,
+        "count": 2,
         "title": "The price that will make RB Leipzig fall for Antonio Nusa",
         "link": "https://frenchfootballweekly.com/2026/12/27/the-price-that-will-make-rb-leipzig-fall-for-antonio-nusa",
-        "last_score": 35,
-        "last_reason": "Contains routine transfer speculation and subjective pricing comments rather than a confirmed bid or decisive negotiation."
+        "last_score": 45,
+        "last_reason": "The text contains routine transfer speculation and club statements about keeping a player, failing to meet the significance threshold."
       },
       "title:the price that will make rb leipzig fall for antonio nusa": {
-        "count": 1,
+        "count": 2,
         "title": "The price that will make RB Leipzig fall for Antonio Nusa",
         "link": "https://frenchfootballweekly.com/2026/12/27/the-price-that-will-make-rb-leipzig-fall-for-antonio-nusa",
-        "last_score": 35,
-        "last_reason": "Contains routine transfer speculation and subjective pricing comments rather than a confirmed bid or decisive negotiation."
+        "last_score": 45,
+        "last_reason": "The text contains routine transfer speculation and club statements about keeping a player, failing to meet the significance threshold."
       }
     },
     "blacklist": {
@@ -29817,6 +29817,18 @@
         "link": "https://thehardtackle.com/round-up/2026/12/27/hull-city-vs-liverpool-match-report-and-player-ratings",
         "rejections": 2,
         "reason": "Match reports and player ratings are excluded editorial types."
+      },
+      "url:https://frenchfootballweekly.com/2026/12/27/the-price-that-will-make-rb-leipzig-fall-for-antonio-nusa": {
+        "title": "The price that will make RB Leipzig fall for Antonio Nusa",
+        "link": "https://frenchfootballweekly.com/2026/12/27/the-price-that-will-make-rb-leipzig-fall-for-antonio-nusa",
+        "rejections": 2,
+        "reason": "The text contains routine transfer speculation and club statements about keeping a player, failing to meet the significance threshold."
+      },
+      "title:the price that will make rb leipzig fall for antonio nusa": {
+        "title": "The price that will make RB Leipzig fall for Antonio Nusa",
+        "link": "https://frenchfootballweekly.com/2026/12/27/the-price-that-will-make-rb-leipzig-fall-for-antonio-nusa",
+        "rejections": 2,
+        "reason": "The text contains routine transfer speculation and club statements about keeping a player, failing to meet the significance threshold."
       }
     }
   },
