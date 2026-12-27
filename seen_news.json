@@ -16697,18 +16697,18 @@
         "last_reason": "The summary states that Endrick leaving in the winter transfer window is unlikely, lacking a definitive decision, official agreement, or material newsworthy development."
       },
       "url:https://frenchfootballweekly.com/2026/12/26/manchester-united-take-action-for-mohamed-simakan": {
-        "count": 1,
+        "count": 2,
         "title": "Manchester United take action for Mohamed Simakan",
         "link": "https://frenchfootballweekly.com/2026/12/26/manchester-united-take-action-for-mohamed-simakan",
-        "last_score": 53,
-        "last_reason": "Vague transfer interest without confirmed bids, negotiations, or a completed deal."
+        "last_score": 58,
+        "last_reason": "The text describes vague transfer interest and a general sporting situation without reporting a confirmed bid, signed contract, or decisive negotiation."
       },
       "title:manchester united take action for mohamed simakan": {
-        "count": 1,
+        "count": 2,
         "title": "Manchester United take action for Mohamed Simakan",
         "link": "https://frenchfootballweekly.com/2026/12/26/manchester-united-take-action-for-mohamed-simakan",
-        "last_score": 53,
-        "last_reason": "Vague transfer interest without confirmed bids, negotiations, or a completed deal."
+        "last_score": 58,
+        "last_reason": "The text describes vague transfer interest and a general sporting situation without reporting a confirmed bid, signed contract, or decisive negotiation."
       }
     },
     "blacklist": {
@@ -29635,6 +29635,18 @@
         "link": "https://as.com/futbol/primera/bisiwu-missing-f202612-n",
         "rejections": 2,
         "reason": "The article discusses potential loan discussions for a youth player due to a lack of minutes, which is standard transfer speculation and does not constitute a finalized or decisive major transfer agreement."
+      },
+      "url:https://frenchfootballweekly.com/2026/12/26/manchester-united-take-action-for-mohamed-simakan": {
+        "title": "Manchester United take action for Mohamed Simakan",
+        "link": "https://frenchfootballweekly.com/2026/12/26/manchester-united-take-action-for-mohamed-simakan",
+        "rejections": 2,
+        "reason": "The text describes vague transfer interest and a general sporting situation without reporting a confirmed bid, signed contract, or decisive negotiation."
+      },
+      "title:manchester united take action for mohamed simakan": {
+        "title": "Manchester United take action for Mohamed Simakan",
+        "link": "https://frenchfootballweekly.com/2026/12/26/manchester-united-take-action-for-mohamed-simakan",
+        "rejections": 2,
+        "reason": "The text describes vague transfer interest and a general sporting situation without reporting a confirmed bid, signed contract, or decisive negotiation."
       }
     }
   },
