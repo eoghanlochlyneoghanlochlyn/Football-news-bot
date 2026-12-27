@@ -1,11 +1,4 @@
 {
-  "https://www.footballfancast.com/as-bad-as-solanke-spurs-kudus-is-bench-bound-after-liverpool": {
-    "title": "As bad as Solanke: 4/10 Spurs star is bench-bound after losing the ball 28x",
-    "normalized_title": "as bad as solanke 4/10 spurs star is bench-bound after losing the ball 28x",
-    "source": "FootballFanCast",
-    "published": "2026-12-20T07:15:12+00:00",
-    "sent_at": "2026-12-20T07:16:05.587799+00:00"
-  },
   "https://thehardtackle.com/opinion/more-than-three-points-manchester-united-face-a-defining-run-after-arsenal": {
     "title": "More than three points: Manchester United face a defining run after Arsenal",
     "normalized_title": "more than three points manchester united face a defining run after arsenal",
@@ -16856,6 +16849,20 @@
         "link": "https://www.footballfancast.com/worse-than-kudus-spurs-williams-barnett-heading-for-bench-bournemouth",
         "last_score": 30,
         "last_reason": "Generic opinion piece and player ratings following a match, lacking material news value."
+      },
+      "url:https://frenchfootballweekly.com/2026/12/27/liga-sevilla-fcs-irresistible-return-to-the-top": {
+        "count": 1,
+        "title": "Liga: Sevilla FC’s irresistible return to the top",
+        "link": "https://frenchfootballweekly.com/2026/12/27/liga-sevilla-fcs-irresistible-return-to-the-top",
+        "last_score": 40,
+        "last_reason": "Generic editorial piece discussing Sevilla FC's historical standing and recent form without specific, hard news developments."
+      },
+      "title:liga sevilla fcs irresistible return to the top": {
+        "count": 1,
+        "title": "Liga: Sevilla FC’s irresistible return to the top",
+        "link": "https://frenchfootballweekly.com/2026/12/27/liga-sevilla-fcs-irresistible-return-to-the-top",
+        "last_score": 40,
+        "last_reason": "Generic editorial piece discussing Sevilla FC's historical standing and recent form without specific, hard news developments."
       }
     },
     "blacklist": {
@@ -31821,5 +31828,19 @@
     "source": "CaughtOffside",
     "published": "2026-12-27T06:38:49+00:00",
     "sent_at": "2026-12-27T06:41:19.952334+00:00"
+  },
+  "https://www.caughtoffside.com/2026/12/27/real-madrid-willing-to-pay-compensation-man-united-talent": {
+    "title": "Real Madrid willing to pay above standard compensation for Man United talent",
+    "normalized_title": "real madrid willing to pay above standard compensation for man united talent",
+    "source": "CaughtOffside",
+    "published": "2026-12-27T07:19:11+00:00",
+    "sent_at": "2026-12-27T07:21:08.557646+00:00"
+  },
+  "https://as.com/futbol/videos/diomande-evacuado-de-un-concierto-en-una-imagen-terrorifica-y-lamentable-f202612-v": {
+    "title": "Diomande, evacuado de un concierto en una imagen terrorífica y lamentable",
+    "normalized_title": "diomande evacuado de un concierto en una imagen terrorífica y lamentable",
+    "source": "AS - Real Madrid",
+    "published": "2026-12-27T07:19:26+00:00",
+    "sent_at": "2026-12-27T07:21:16.009168+00:00"
   }
 }
