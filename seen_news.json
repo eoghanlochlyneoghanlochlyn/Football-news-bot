@@ -17152,18 +17152,32 @@
         "last_reason": "Routine betting tips and promotional content, explicitly excluded by editorial rules."
       },
       "url:https://frenchfootballweekly.com/2026/12/27/villarreal-georges-mikautadze-is-driving-spain-crazy": {
-        "count": 1,
+        "count": 2,
         "title": "Villarreal: Georges Mikautadze is driving Spain crazy",
         "link": "https://frenchfootballweekly.com/2026/12/27/villarreal-georges-mikautadze-is-driving-spain-crazy",
-        "last_score": 20,
-        "last_reason": "The summary is vague and lacks any significant news event, official transfer, or important club development."
+        "last_score": 45,
+        "last_reason": "Vague summary without significant new developments regarding Georges Mikautadze's past transfer."
       },
       "title:villarreal georges mikautadze is driving spain crazy": {
-        "count": 1,
+        "count": 2,
         "title": "Villarreal: Georges Mikautadze is driving Spain crazy",
         "link": "https://frenchfootballweekly.com/2026/12/27/villarreal-georges-mikautadze-is-driving-spain-crazy",
-        "last_score": 20,
-        "last_reason": "The summary is vague and lacks any significant news event, official transfer, or important club development."
+        "last_score": 45,
+        "last_reason": "Vague summary without significant new developments regarding Georges Mikautadze's past transfer."
+      },
+      "url:https://www.101greatgoals.com/news/watch-joao-pedro-fires-chelsea-ahead-coventry": {
+        "count": 1,
+        "title": "WATCH: Joao Pedro fires Chelsea ahead against Coventry after brilliant Malo Gusto assist",
+        "link": "https://www.101greatgoals.com/news/watch-joao-pedro-fires-chelsea-ahead-coventry",
+        "last_score": 38,
+        "last_reason": "Routine in-game match development report covering a goal during a live fixture."
+      },
+      "title:watch joao pedro fires chelsea ahead against coventry after brilliant malo gusto assist": {
+        "count": 1,
+        "title": "WATCH: Joao Pedro fires Chelsea ahead against Coventry after brilliant Malo Gusto assist",
+        "link": "https://www.101greatgoals.com/news/watch-joao-pedro-fires-chelsea-ahead-coventry",
+        "last_score": 38,
+        "last_reason": "Routine in-game match development report covering a goal during a live fixture."
       }
     },
     "blacklist": {
@@ -31170,6 +31184,18 @@
         "link": "https://www.101greatgoals.com/news/tip-of-the-day-hearts-chelsea-arsenal-football-treble",
         "rejections": 2,
         "reason": "Routine betting tips and promotional content, explicitly excluded by editorial rules."
+      },
+      "url:https://frenchfootballweekly.com/2026/12/27/villarreal-georges-mikautadze-is-driving-spain-crazy": {
+        "title": "Villarreal: Georges Mikautadze is driving Spain crazy",
+        "link": "https://frenchfootballweekly.com/2026/12/27/villarreal-georges-mikautadze-is-driving-spain-crazy",
+        "rejections": 2,
+        "reason": "Vague summary without significant new developments regarding Georges Mikautadze's past transfer."
+      },
+      "title:villarreal georges mikautadze is driving spain crazy": {
+        "title": "Villarreal: Georges Mikautadze is driving Spain crazy",
+        "link": "https://frenchfootballweekly.com/2026/12/27/villarreal-georges-mikautadze-is-driving-spain-crazy",
+        "rejections": 2,
+        "reason": "Vague summary without significant new developments regarding Georges Mikautadze's past transfer."
       }
     }
   },
