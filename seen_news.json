@@ -17124,32 +17124,46 @@
         "last_reason": "The summary is too brief and lacks substantial details regarding the reported transfer verdict concerning Malo Gusto."
       },
       "url:https://bulinews.com/bayern-players-return-next-saturday-ahead-friendly-ajax-kenya": {
-        "count": 1,
+        "count": 2,
         "title": "Bayern players to return next Saturday ahead of friendly with Ajax in Kenya",
         "link": "https://bulinews.com/bayern-players-return-next-saturday-ahead-friendly-ajax-kenya",
-        "last_score": 48,
-        "last_reason": "Routine training and schedule update regarding Bayern players returning for a friendly, lacking major news value."
+        "last_score": 18,
+        "last_reason": "Routine training and schedule update about players returning to training and a friendly match."
       },
       "title:bayern players to return next saturday ahead of friendly with ajax in kenya": {
-        "count": 1,
+        "count": 2,
         "title": "Bayern players to return next Saturday ahead of friendly with Ajax in Kenya",
         "link": "https://bulinews.com/bayern-players-return-next-saturday-ahead-friendly-ajax-kenya",
-        "last_score": 48,
-        "last_reason": "Routine training and schedule update regarding Bayern players returning for a friendly, lacking major news value."
+        "last_score": 18,
+        "last_reason": "Routine training and schedule update about players returning to training and a friendly match."
       },
       "url:https://as.com/futbol/internacional/kochen-se-diluye-en-dinamarca-f202612-n": {
-        "count": 1,
+        "count": 2,
         "title": "Kochen se diluye en Dinamarca",
         "link": "https://as.com/futbol/internacional/kochen-se-diluye-en-dinamarca-f202612-n",
-        "last_score": 45,
-        "last_reason": "Routine player status update concerning Barcelona loanee Diego Kochen losing his starting spot in Denmark, which falls below the threshold for major news."
+        "last_score": 20,
+        "last_reason": "Routine squad status report on a loaned youth player losing his starting spot."
       },
       "title:kochen se diluye en dinamarca": {
-        "count": 1,
+        "count": 2,
         "title": "Kochen se diluye en Dinamarca",
         "link": "https://as.com/futbol/internacional/kochen-se-diluye-en-dinamarca-f202612-n",
-        "last_score": 45,
-        "last_reason": "Routine player status update concerning Barcelona loanee Diego Kochen losing his starting spot in Denmark, which falls below the threshold for major news."
+        "last_score": 20,
+        "last_reason": "Routine squad status report on a loaned youth player losing his starting spot."
+      },
+      "url:https://as.com/futbol/primera/david-sanchez-la-perla-de-la-fabrica-que-brilla-en-el-getafe-f202612-n": {
+        "count": 1,
+        "title": "David Sánchez, la perla de La Fábrica que brilla en el Getafe",
+        "link": "https://as.com/futbol/primera/david-sanchez-la-perla-de-la-fabrica-que-brilla-en-el-getafe-f202612-n",
+        "last_score": 10,
+        "last_reason": "Generic youth tournament match coverage and schedule details without significant senior news value."
+      },
+      "title:david sánchez la perla de la fábrica que brilla en el getafe": {
+        "count": 1,
+        "title": "David Sánchez, la perla de La Fábrica que brilla en el Getafe",
+        "link": "https://as.com/futbol/primera/david-sanchez-la-perla-de-la-fabrica-que-brilla-en-el-getafe-f202612-n",
+        "last_score": 10,
+        "last_reason": "Generic youth tournament match coverage and schedule details without significant senior news value."
       }
     },
     "blacklist": {
@@ -30988,6 +31002,30 @@
         "link": "https://frenchfootballweekly.com/2026/12/27/liverpool-rio-ngumohas-statement-which-dampens-bayern-munich",
         "rejections": 2,
         "reason": "The summary is too vague and lacks substantial details regarding Rio Ngumoha's statement or the Bayern Munich links."
+      },
+      "url:https://bulinews.com/bayern-players-return-next-saturday-ahead-friendly-ajax-kenya": {
+        "title": "Bayern players to return next Saturday ahead of friendly with Ajax in Kenya",
+        "link": "https://bulinews.com/bayern-players-return-next-saturday-ahead-friendly-ajax-kenya",
+        "rejections": 2,
+        "reason": "Routine training and schedule update about players returning to training and a friendly match."
+      },
+      "title:bayern players to return next saturday ahead of friendly with ajax in kenya": {
+        "title": "Bayern players to return next Saturday ahead of friendly with Ajax in Kenya",
+        "link": "https://bulinews.com/bayern-players-return-next-saturday-ahead-friendly-ajax-kenya",
+        "rejections": 2,
+        "reason": "Routine training and schedule update about players returning to training and a friendly match."
+      },
+      "url:https://as.com/futbol/internacional/kochen-se-diluye-en-dinamarca-f202612-n": {
+        "title": "Kochen se diluye en Dinamarca",
+        "link": "https://as.com/futbol/internacional/kochen-se-diluye-en-dinamarca-f202612-n",
+        "rejections": 2,
+        "reason": "Routine squad status report on a loaned youth player losing his starting spot."
+      },
+      "title:kochen se diluye en dinamarca": {
+        "title": "Kochen se diluye en Dinamarca",
+        "link": "https://as.com/futbol/internacional/kochen-se-diluye-en-dinamarca-f202612-n",
+        "rejections": 2,
+        "reason": "Routine squad status report on a loaned youth player losing his starting spot."
       }
     }
   },
@@ -32943,5 +32981,12 @@
     "source": "Football365",
     "published": "2026-12-27T12:29:51+00:00",
     "sent_at": "2026-12-27T12:36:03.335797+00:00"
+  },
+  "https://football-italia.net/marotta-refuse-rule-out-january-signing-inter": {
+    "title": "Marotta refuses to rule out January signing: ‘Inter can’t keep conceding so many goals’",
+    "normalized_title": "marotta refuses to rule out january signing inter cant keep conceding so many goals",
+    "source": "Football Italia",
+    "published": "2026-12-27T12:40:45+00:00",
+    "sent_at": "2026-12-27T12:41:19.922857+00:00"
   }
 }
