@@ -17936,18 +17936,32 @@
         "last_reason": "Vague manager comments addressing media reports and speculation without confirming any concrete bids or negotiations."
       },
       "url:https://www.caughtoffside.com/2026/12/27/chelsea-and-tottenham-target-e35m-striker-after-remarkable-24-goal-breakthrough-season": {
-        "count": 1,
+        "count": 2,
         "title": "Chelsea and Tottenham target €35m striker after remarkable 24-goal breakthrough season",
         "link": "https://www.caughtoffside.com/2026/12/27/chelsea-and-tottenham-target-e35m-striker-after-remarkable-24-goal-breakthrough-season",
         "last_score": 53,
-        "last_reason": "Routine transfer speculation regarding general interest from multiple clubs ahead of the January window."
+        "last_reason": "Routine transfer speculation regarding general interest from multiple clubs ahead of the window."
       },
       "title:chelsea and tottenham target €35m striker after remarkable 24-goal breakthrough season": {
-        "count": 1,
+        "count": 2,
         "title": "Chelsea and Tottenham target €35m striker after remarkable 24-goal breakthrough season",
         "link": "https://www.caughtoffside.com/2026/12/27/chelsea-and-tottenham-target-e35m-striker-after-remarkable-24-goal-breakthrough-season",
         "last_score": 53,
-        "last_reason": "Routine transfer speculation regarding general interest from multiple clubs ahead of the January window."
+        "last_reason": "Routine transfer speculation regarding general interest from multiple clubs ahead of the window."
+      },
+      "url:https://bulinews.com/koln-take-clear-stance-mala-future-ahead-january-window": {
+        "count": 1,
+        "title": "Köln take clear stance on El Mala's future ahead of January window",
+        "link": "https://bulinews.com/koln-take-clear-stance-mala-future-ahead-january-window",
+        "last_score": 55,
+        "last_reason": "Brief club statement on a player's future lacking detailed context or formal developments."
+      },
+      "title:köln take clear stance on el malas future ahead of january window": {
+        "count": 1,
+        "title": "Köln take clear stance on El Mala's future ahead of January window",
+        "link": "https://bulinews.com/koln-take-clear-stance-mala-future-ahead-january-window",
+        "last_score": 55,
+        "last_reason": "Brief club statement on a player's future lacking detailed context or formal developments."
       }
     },
     "blacklist": {
@@ -32782,6 +32796,18 @@
         "link": "https://bulinews.com/things-happen-football-clubs-pochettino-addresses-bayern-interest-rashford",
         "rejections": 2,
         "reason": "Vague manager comments addressing media reports and speculation without confirming any concrete bids or negotiations."
+      },
+      "url:https://www.caughtoffside.com/2026/12/27/chelsea-and-tottenham-target-e35m-striker-after-remarkable-24-goal-breakthrough-season": {
+        "title": "Chelsea and Tottenham target €35m striker after remarkable 24-goal breakthrough season",
+        "link": "https://www.caughtoffside.com/2026/12/27/chelsea-and-tottenham-target-e35m-striker-after-remarkable-24-goal-breakthrough-season",
+        "rejections": 2,
+        "reason": "Routine transfer speculation regarding general interest from multiple clubs ahead of the window."
+      },
+      "title:chelsea and tottenham target €35m striker after remarkable 24-goal breakthrough season": {
+        "title": "Chelsea and Tottenham target €35m striker after remarkable 24-goal breakthrough season",
+        "link": "https://www.caughtoffside.com/2026/12/27/chelsea-and-tottenham-target-e35m-striker-after-remarkable-24-goal-breakthrough-season",
+        "rejections": 2,
+        "reason": "Routine transfer speculation regarding general interest from multiple clubs ahead of the window."
       }
     }
   },
