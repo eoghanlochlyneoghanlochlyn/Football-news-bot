@@ -17201,18 +17201,18 @@
         "last_reason": "The summary lacks specific details about an official bid or decisive negotiation, constituting routine transfer speculation."
       },
       "url:https://www.football365.com/news/arsenal-formal-offer-fernandes-vasco-da-gama-transfer": {
-        "count": 1,
+        "count": 2,
         "title": "Arsenal ‘formal offer’ claim made as ‘genuine’ interest in Brazilian forward turns into ‘open war’",
         "link": "https://www.football365.com/news/arsenal-formal-offer-fernandes-vasco-da-gama-transfer",
         "last_score": 63,
-        "last_reason": "The report mentions genuine interest and a claim of a formal offer, but lacks confirmation or decisive negotiation details to meet the threshold."
+        "last_reason": "The report is based on vague transfer speculation and unverified claims about general interest rather than a confirmed bid or decisive negotiation."
       },
       "title:arsenal formal offer claim made as genuine interest in brazilian forward turns into open war": {
-        "count": 1,
+        "count": 2,
         "title": "Arsenal ‘formal offer’ claim made as ‘genuine’ interest in Brazilian forward turns into ‘open war’",
         "link": "https://www.football365.com/news/arsenal-formal-offer-fernandes-vasco-da-gama-transfer",
         "last_score": 63,
-        "last_reason": "The report mentions genuine interest and a claim of a formal offer, but lacks confirmation or decisive negotiation details to meet the threshold."
+        "last_reason": "The report is based on vague transfer speculation and unverified claims about general interest rather than a confirmed bid or decisive negotiation."
       }
     },
     "blacklist": {
@@ -31183,6 +31183,18 @@
         "link": "https://frenchfootballweekly.com/2026/12/27/como-demands-a-fortune-for-one-of-his-revelations",
         "rejections": 2,
         "reason": "The summary lacks specific details about an official bid or decisive negotiation, constituting routine transfer speculation."
+      },
+      "url:https://www.football365.com/news/arsenal-formal-offer-fernandes-vasco-da-gama-transfer": {
+        "title": "Arsenal ‘formal offer’ claim made as ‘genuine’ interest in Brazilian forward turns into ‘open war’",
+        "link": "https://www.football365.com/news/arsenal-formal-offer-fernandes-vasco-da-gama-transfer",
+        "rejections": 2,
+        "reason": "The report is based on vague transfer speculation and unverified claims about general interest rather than a confirmed bid or decisive negotiation."
+      },
+      "title:arsenal formal offer claim made as genuine interest in brazilian forward turns into open war": {
+        "title": "Arsenal ‘formal offer’ claim made as ‘genuine’ interest in Brazilian forward turns into ‘open war’",
+        "link": "https://www.football365.com/news/arsenal-formal-offer-fernandes-vasco-da-gama-transfer",
+        "rejections": 2,
+        "reason": "The report is based on vague transfer speculation and unverified claims about general interest rather than a confirmed bid or decisive negotiation."
       }
     }
   },
