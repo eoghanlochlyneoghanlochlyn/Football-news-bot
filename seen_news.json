@@ -18230,18 +18230,32 @@
         "last_reason": "Manager post-match complaints about a refereeing decision or VAR are routine match reactions, not major news."
       },
       "url:https://frenchfootballweekly.com/2026/12/27/french-team-paul-pogbas-nostalgic-post-on-the-incredible-1993-generation": {
-        "count": 1,
+        "count": 2,
         "title": "French team: Paul Pogba’s nostalgic post on the incredible 1993 generation",
         "link": "https://frenchfootballweekly.com/2026/12/27/french-team-paul-pogbas-nostalgic-post-on-the-incredible-1993-generation",
         "last_score": 15,
-        "last_reason": "Routine social media post about a past generation, lacking any significant news value."
+        "last_reason": "The story is a social media nostalgic post about past generations and carries no actual news value."
       },
       "title:french team paul pogbas nostalgic post on the incredible 1993 generation": {
-        "count": 1,
+        "count": 2,
         "title": "French team: Paul Pogba’s nostalgic post on the incredible 1993 generation",
         "link": "https://frenchfootballweekly.com/2026/12/27/french-team-paul-pogbas-nostalgic-post-on-the-incredible-1993-generation",
         "last_score": 15,
-        "last_reason": "Routine social media post about a past generation, lacking any significant news value."
+        "last_reason": "The story is a social media nostalgic post about past generations and carries no actual news value."
+      },
+      "url:https://www.bbc.co.uk/sport/football/videos/cmn00ygz8y07o": {
+        "count": 1,
+        "title": "How Rashford gave Man Utd something different in number nine role",
+        "link": "https://www.bbc.co.uk/sport/football/videos/cmn00ygz8y07o",
+        "last_score": 28,
+        "last_reason": "The article is a tactical analysis and pundit opinion piece rather than a significant news development."
+      },
+      "title:how rashford gave man utd something different in number nine role": {
+        "count": 1,
+        "title": "How Rashford gave Man Utd something different in number nine role",
+        "link": "https://www.bbc.co.uk/sport/football/videos/cmn00ygz8y07o",
+        "last_score": 28,
+        "last_reason": "The article is a tactical analysis and pundit opinion piece rather than a significant news development."
       }
     },
     "blacklist": {
@@ -33400,6 +33414,18 @@
         "link": "https://www.bbc.co.uk/sport/football/articles/cqrkkej1kjmro",
         "rejections": 2,
         "reason": "Manager post-match complaints about a refereeing decision or VAR are routine match reactions, not major news."
+      },
+      "url:https://frenchfootballweekly.com/2026/12/27/french-team-paul-pogbas-nostalgic-post-on-the-incredible-1993-generation": {
+        "title": "French team: Paul Pogba’s nostalgic post on the incredible 1993 generation",
+        "link": "https://frenchfootballweekly.com/2026/12/27/french-team-paul-pogbas-nostalgic-post-on-the-incredible-1993-generation",
+        "rejections": 2,
+        "reason": "The story is a social media nostalgic post about past generations and carries no actual news value."
+      },
+      "title:french team paul pogbas nostalgic post on the incredible 1993 generation": {
+        "title": "French team: Paul Pogba’s nostalgic post on the incredible 1993 generation",
+        "link": "https://frenchfootballweekly.com/2026/12/27/french-team-paul-pogbas-nostalgic-post-on-the-incredible-1993-generation",
+        "rejections": 2,
+        "reason": "The story is a social media nostalgic post about past generations and carries no actual news value."
       }
     }
   },
