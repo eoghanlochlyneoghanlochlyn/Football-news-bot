@@ -16781,18 +16781,32 @@
         "last_reason": "The article discusses routine transfer speculation and rival interest in a player without any official bids, signed contracts, or decisive negotiations reported."
       },
       "url:https://thehardtackle.com/round-up/2026/12/27/hull-city-vs-liverpool-match-report-and-player-ratings": {
-        "count": 1,
+        "count": 2,
         "title": "Hull City vs Liverpool: Match Report and Player Ratings",
         "link": "https://thehardtackle.com/round-up/2026/12/27/hull-city-vs-liverpool-match-report-and-player-ratings",
-        "last_score": 38,
-        "last_reason": "The article is a routine match report and player ratings, which falls under excluded generic content."
+        "last_score": 28,
+        "last_reason": "Match reports and player ratings are excluded editorial types."
       },
       "title:hull city vs liverpool match report and player ratings": {
-        "count": 1,
+        "count": 2,
         "title": "Hull City vs Liverpool: Match Report and Player Ratings",
         "link": "https://thehardtackle.com/round-up/2026/12/27/hull-city-vs-liverpool-match-report-and-player-ratings",
-        "last_score": 38,
-        "last_reason": "The article is a routine match report and player ratings, which falls under excluded generic content."
+        "last_score": 28,
+        "last_reason": "Match reports and player ratings are excluded editorial types."
+      },
+      "url:https://frenchfootballweekly.com/2026/12/27/the-price-that-will-make-rb-leipzig-fall-for-antonio-nusa": {
+        "count": 1,
+        "title": "The price that will make RB Leipzig fall for Antonio Nusa",
+        "link": "https://frenchfootballweekly.com/2026/12/27/the-price-that-will-make-rb-leipzig-fall-for-antonio-nusa",
+        "last_score": 35,
+        "last_reason": "Contains routine transfer speculation and subjective pricing comments rather than a confirmed bid or decisive negotiation."
+      },
+      "title:the price that will make rb leipzig fall for antonio nusa": {
+        "count": 1,
+        "title": "The price that will make RB Leipzig fall for Antonio Nusa",
+        "link": "https://frenchfootballweekly.com/2026/12/27/the-price-that-will-make-rb-leipzig-fall-for-antonio-nusa",
+        "last_score": 35,
+        "last_reason": "Contains routine transfer speculation and subjective pricing comments rather than a confirmed bid or decisive negotiation."
       }
     },
     "blacklist": {
@@ -29791,6 +29805,18 @@
         "link": "https://thehardtackle.com/transfer-news/2026/12/27/chelsea-liverpool-ready-to-hijack-manchester-united-move-for-louis-page",
         "rejections": 2,
         "reason": "The article discusses routine transfer speculation and rival interest in a player without any official bids, signed contracts, or decisive negotiations reported."
+      },
+      "url:https://thehardtackle.com/round-up/2026/12/27/hull-city-vs-liverpool-match-report-and-player-ratings": {
+        "title": "Hull City vs Liverpool: Match Report and Player Ratings",
+        "link": "https://thehardtackle.com/round-up/2026/12/27/hull-city-vs-liverpool-match-report-and-player-ratings",
+        "rejections": 2,
+        "reason": "Match reports and player ratings are excluded editorial types."
+      },
+      "title:hull city vs liverpool match report and player ratings": {
+        "title": "Hull City vs Liverpool: Match Report and Player Ratings",
+        "link": "https://thehardtackle.com/round-up/2026/12/27/hull-city-vs-liverpool-match-report-and-player-ratings",
+        "rejections": 2,
+        "reason": "Match reports and player ratings are excluded editorial types."
       }
     }
   },
