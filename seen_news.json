@@ -1,11 +1,4 @@
 {
-  "https://as.com/futbol/primera/cafu-a-endrick-si-hubiera-un-club-como-el-milan-f202612-n": {
-    "title": "Cafú a Endrick: “Si hubiera un club como el Milan...”",
-    "normalized_title": "cafú a endrick si hubiera un club como el milan",
-    "source": "AS - Real Madrid",
-    "published": "2026-12-20T06:33:10+00:00",
-    "sent_at": "2026-12-20T06:35:57.767955+00:00"
-  },
   "https://www.caughtoffside.com/2026/12/20/pochettino-praises-man-united-player-unbelievable-attitude": {
     "title": "Pochettino praises Man United player’s ‘unbelievable’ attitude before Arsenal clash",
     "normalized_title": "pochettino praises man united players unbelievable attitude before arsenal clash",
@@ -16823,18 +16816,18 @@
         "last_reason": "Vague transfer interest without a confirmed bid, official negotiation, or signed contract."
       },
       "url:https://www.caughtoffside.com/2026/12/27/fabrizio-romano-delivers-fresh-update-on-liverpool-transfer-plans": {
-        "count": 1,
+        "count": 2,
         "title": "Fabrizio Romano delivers fresh update on Liverpool’s transfer plans over midfielder",
         "link": "https://www.caughtoffside.com/2026/12/27/fabrizio-romano-delivers-fresh-update-on-liverpool-transfer-plans",
-        "last_score": 50,
-        "last_reason": "The update explicitly states that Liverpool are not pursuing an advanced deal or engaging in active negotiations for the player."
+        "last_score": 65,
+        "last_reason": "Routine transfer speculation and denial by a journalist stating that Liverpool are not pursuing an advanced deal for Joe Willock."
       },
       "title:fabrizio romano delivers fresh update on liverpools transfer plans over midfielder": {
-        "count": 1,
+        "count": 2,
         "title": "Fabrizio Romano delivers fresh update on Liverpool’s transfer plans over midfielder",
         "link": "https://www.caughtoffside.com/2026/12/27/fabrizio-romano-delivers-fresh-update-on-liverpool-transfer-plans",
-        "last_score": 50,
-        "last_reason": "The update explicitly states that Liverpool are not pursuing an advanced deal or engaging in active negotiations for the player."
+        "last_score": 65,
+        "last_reason": "Routine transfer speculation and denial by a journalist stating that Liverpool are not pursuing an advanced deal for Joe Willock."
       }
     },
     "blacklist": {
@@ -29905,6 +29898,18 @@
         "link": "https://frenchfootballweekly.com/2026/12/27/psg-a-first-club-launches-an-attack-on-quentin-ndjantou",
         "rejections": 2,
         "reason": "Vague transfer interest without a confirmed bid, official negotiation, or signed contract."
+      },
+      "url:https://www.caughtoffside.com/2026/12/27/fabrizio-romano-delivers-fresh-update-on-liverpool-transfer-plans": {
+        "title": "Fabrizio Romano delivers fresh update on Liverpool’s transfer plans over midfielder",
+        "link": "https://www.caughtoffside.com/2026/12/27/fabrizio-romano-delivers-fresh-update-on-liverpool-transfer-plans",
+        "rejections": 2,
+        "reason": "Routine transfer speculation and denial by a journalist stating that Liverpool are not pursuing an advanced deal for Joe Willock."
+      },
+      "title:fabrizio romano delivers fresh update on liverpools transfer plans over midfielder": {
+        "title": "Fabrizio Romano delivers fresh update on Liverpool’s transfer plans over midfielder",
+        "link": "https://www.caughtoffside.com/2026/12/27/fabrizio-romano-delivers-fresh-update-on-liverpool-transfer-plans",
+        "rejections": 2,
+        "reason": "Routine transfer speculation and denial by a journalist stating that Liverpool are not pursuing an advanced deal for Joe Willock."
       }
     }
   },
@@ -31685,5 +31690,12 @@
     "source": "CaughtOffside",
     "published": "2026-12-27T06:29:06+00:00",
     "sent_at": "2026-12-27T06:31:23.781518+00:00"
+  },
+  "https://www.caughtoffside.com/2026/12/27/made-contact-agents-romano-transfer-update-man-united": {
+    "title": "“Made contact with the agents” – Romano issues major transfer update on Man United",
+    "normalized_title": "made contact with the agents – romano issues major transfer update on man united",
+    "source": "CaughtOffside",
+    "published": "2026-12-27T06:38:49+00:00",
+    "sent_at": "2026-12-27T06:41:19.952334+00:00"
   }
 }
