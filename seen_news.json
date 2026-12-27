@@ -16641,18 +16641,18 @@
         "last_reason": "The article is a general performance and fitness appraisal of Nico Williams rather than a confirmed transfer development or significant club decision."
       },
       "url:https://as.com/futbol/primera/bisiwu-missing-f202612-n": {
-        "count": 1,
+        "count": 2,
         "title": "Bisiwu, missing",
         "link": "https://as.com/futbol/primera/bisiwu-missing-f202612-n",
         "last_score": 65,
-        "last_reason": "Discussing a potential loan move due to lack of playing time is routine transfer speculation rather than a completed or decisive negotiation."
+        "last_reason": "The article discusses potential loan discussions for a youth player due to a lack of minutes, which is standard transfer speculation and does not constitute a finalized or decisive major transfer agreement."
       },
       "title:bisiwu missing": {
-        "count": 1,
+        "count": 2,
         "title": "Bisiwu, missing",
         "link": "https://as.com/futbol/primera/bisiwu-missing-f202612-n",
         "last_score": 65,
-        "last_reason": "Discussing a potential loan move due to lack of playing time is routine transfer speculation rather than a completed or decisive negotiation."
+        "last_reason": "The article discusses potential loan discussions for a youth player due to a lack of minutes, which is standard transfer speculation and does not constitute a finalized or decisive major transfer agreement."
       },
       "url:https://www.bbc.co.uk/sport/football/videos/ck9ddp7pgdj0o": {
         "count": 2,
@@ -29609,6 +29609,18 @@
         "link": "https://frenchfootballweekly.com/2026/12/26/real-madrid-endrick-has-made-up-his-mind",
         "rejections": 2,
         "reason": "The summary states that Endrick leaving in the winter transfer window is unlikely, lacking a definitive decision, official agreement, or material newsworthy development."
+      },
+      "url:https://as.com/futbol/primera/bisiwu-missing-f202612-n": {
+        "title": "Bisiwu, missing",
+        "link": "https://as.com/futbol/primera/bisiwu-missing-f202612-n",
+        "rejections": 2,
+        "reason": "The article discusses potential loan discussions for a youth player due to a lack of minutes, which is standard transfer speculation and does not constitute a finalized or decisive major transfer agreement."
+      },
+      "title:bisiwu missing": {
+        "title": "Bisiwu, missing",
+        "link": "https://as.com/futbol/primera/bisiwu-missing-f202612-n",
+        "rejections": 2,
+        "reason": "The article discusses potential loan discussions for a youth player due to a lack of minutes, which is standard transfer speculation and does not constitute a finalized or decisive major transfer agreement."
       }
     }
   },
