@@ -17488,18 +17488,18 @@
         "last_reason": "Routine press-conference comments and praise for a youth player, lacking significant news value."
       },
       "url:https://football-italia.net/inter-midfielder-stankovic-eyed-by-bologna": {
-        "count": 1,
+        "count": 2,
         "title": "Inter midfielder Stanković eyed by Bologna after Ferguson injury",
         "link": "https://football-italia.net/inter-midfielder-stankovic-eyed-by-bologna",
         "last_score": 63,
-        "last_reason": "Routine transfer speculation regarding a potential loan move without a confirmed bid or agreement."
+        "last_reason": "This is a routine transfer rumour regarding Bologna identifying a target to replace an injured player, lacking a confirmed bid, agreement, or official transfer."
       },
       "title:inter midfielder stanković eyed by bologna after ferguson injury": {
-        "count": 1,
+        "count": 2,
         "title": "Inter midfielder Stanković eyed by Bologna after Ferguson injury",
         "link": "https://football-italia.net/inter-midfielder-stankovic-eyed-by-bologna",
         "last_score": 63,
-        "last_reason": "Routine transfer speculation regarding a potential loan move without a confirmed bid or agreement."
+        "last_reason": "This is a routine transfer rumour regarding Bologna identifying a target to replace an injured player, lacking a confirmed bid, agreement, or official transfer."
       }
     },
     "blacklist": {
@@ -31914,6 +31914,18 @@
         "link": "https://frenchfootballweekly.com/2026/12/27/psg-flattering-words-from-luis-enrique-for-quentin-ndjantou",
         "rejections": 2,
         "reason": "Routine press-conference comments and praise for a youth player, lacking significant news value."
+      },
+      "url:https://football-italia.net/inter-midfielder-stankovic-eyed-by-bologna": {
+        "title": "Inter midfielder Stanković eyed by Bologna after Ferguson injury",
+        "link": "https://football-italia.net/inter-midfielder-stankovic-eyed-by-bologna",
+        "rejections": 2,
+        "reason": "This is a routine transfer rumour regarding Bologna identifying a target to replace an injured player, lacking a confirmed bid, agreement, or official transfer."
+      },
+      "title:inter midfielder stanković eyed by bologna after ferguson injury": {
+        "title": "Inter midfielder Stanković eyed by Bologna after Ferguson injury",
+        "link": "https://football-italia.net/inter-midfielder-stankovic-eyed-by-bologna",
+        "rejections": 2,
+        "reason": "This is a routine transfer rumour regarding Bologna identifying a target to replace an injured player, lacking a confirmed bid, agreement, or official transfer."
       }
     }
   },
