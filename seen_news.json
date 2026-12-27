@@ -17327,32 +17327,32 @@
         "last_reason": "Describes a player's return and performance in a specific match rather than a major administrative, transfer, or disciplinary development."
       },
       "url:https://www.101greatgoals.com/football/watch-serginho-stuns-al-nassr-as-al-wasl-take-shock-lead-in-champions-league": {
-        "count": 1,
+        "count": 2,
         "title": "WATCH: Serginho stuns Al-Nassr as Al-Wasl take shock lead in Champions League",
         "link": "https://www.101greatgoals.com/football/watch-serginho-stuns-al-nassr-as-al-wasl-take-shock-lead-in-champions-league",
         "last_score": 30,
-        "last_reason": "Match video clip and highlight coverage, which falls under excluded match-related content."
+        "last_reason": "Routine match video highlight and goal description."
       },
       "title:watch serginho stuns al-nassr as al-wasl take shock lead in champions league": {
-        "count": 1,
+        "count": 2,
         "title": "WATCH: Serginho stuns Al-Nassr as Al-Wasl take shock lead in Champions League",
         "link": "https://www.101greatgoals.com/football/watch-serginho-stuns-al-nassr-as-al-wasl-take-shock-lead-in-champions-league",
         "last_score": 30,
-        "last_reason": "Match video clip and highlight coverage, which falls under excluded match-related content."
+        "last_reason": "Routine match video highlight and goal description."
       },
       "url:https://www.footballfancast.com/everton-transfers-roberto-fernandez-espanyol-man-united": {
-        "count": 1,
+        "count": 2,
         "title": "Everton ready to pay required price for Spain ace wanted by Man United",
         "link": "https://www.footballfancast.com/everton-transfers-roberto-fernandez-espanyol-man-united",
         "last_score": 48,
-        "last_reason": "Vague transfer speculation and teaser reporting without substantive details on a specific player or confirmed negotiations."
+        "last_reason": "Vague transfer speculation lacking specific names or confirmed concrete bids."
       },
       "title:everton ready to pay required price for spain ace wanted by man united": {
-        "count": 1,
+        "count": 2,
         "title": "Everton ready to pay required price for Spain ace wanted by Man United",
         "link": "https://www.footballfancast.com/everton-transfers-roberto-fernandez-espanyol-man-united",
         "last_score": 48,
-        "last_reason": "Vague transfer speculation and teaser reporting without substantive details on a specific player or confirmed negotiations."
+        "last_reason": "Vague transfer speculation lacking specific names or confirmed concrete bids."
       }
     },
     "blacklist": {
@@ -31623,6 +31623,30 @@
         "link": "https://football-italia.net/croatia-coach-backs-kovacic-to-leave-man-city",
         "rejections": 2,
         "reason": "Speculative comments from a national team coach regarding an expiring contract and general rumours without a confirmed club bid."
+      },
+      "url:https://www.101greatgoals.com/football/watch-serginho-stuns-al-nassr-as-al-wasl-take-shock-lead-in-champions-league": {
+        "title": "WATCH: Serginho stuns Al-Nassr as Al-Wasl take shock lead in Champions League",
+        "link": "https://www.101greatgoals.com/football/watch-serginho-stuns-al-nassr-as-al-wasl-take-shock-lead-in-champions-league",
+        "rejections": 2,
+        "reason": "Routine match video highlight and goal description."
+      },
+      "title:watch serginho stuns al-nassr as al-wasl take shock lead in champions league": {
+        "title": "WATCH: Serginho stuns Al-Nassr as Al-Wasl take shock lead in Champions League",
+        "link": "https://www.101greatgoals.com/football/watch-serginho-stuns-al-nassr-as-al-wasl-take-shock-lead-in-champions-league",
+        "rejections": 2,
+        "reason": "Routine match video highlight and goal description."
+      },
+      "url:https://www.footballfancast.com/everton-transfers-roberto-fernandez-espanyol-man-united": {
+        "title": "Everton ready to pay required price for Spain ace wanted by Man United",
+        "link": "https://www.footballfancast.com/everton-transfers-roberto-fernandez-espanyol-man-united",
+        "rejections": 2,
+        "reason": "Vague transfer speculation lacking specific names or confirmed concrete bids."
+      },
+      "title:everton ready to pay required price for spain ace wanted by man united": {
+        "title": "Everton ready to pay required price for Spain ace wanted by Man United",
+        "link": "https://www.footballfancast.com/everton-transfers-roberto-fernandez-espanyol-man-united",
+        "rejections": 2,
+        "reason": "Vague transfer speculation lacking specific names or confirmed concrete bids."
       }
     }
   },
