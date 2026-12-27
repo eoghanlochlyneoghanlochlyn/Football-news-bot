@@ -17166,46 +17166,46 @@
         "last_reason": "Routine match prediction and team news preview, explicitly excluded by editorial rules."
       },
       "url:https://www.football365.com/news/liverpool-barcelona-balde-u-turn-january-transfer-man-utd": {
-        "count": 1,
+        "count": 2,
         "title": "Liverpool: Barcelona star Balde makes U-turn on Reds transfer amid Man Utd interest",
         "link": "https://www.football365.com/news/liverpool-barcelona-balde-u-turn-january-transfer-man-utd",
-        "last_score": 48,
-        "last_reason": "Vague transfer speculation about a player rejecting interest to stay at their current club."
+        "last_score": 53,
+        "last_reason": "Routine transfer speculation regarding a player rejecting interest to stay at their current club."
       },
       "title:liverpool barcelona star balde makes u-turn on reds transfer amid man utd interest": {
-        "count": 1,
+        "count": 2,
         "title": "Liverpool: Barcelona star Balde makes U-turn on Reds transfer amid Man Utd interest",
         "link": "https://www.football365.com/news/liverpool-barcelona-balde-u-turn-january-transfer-man-utd",
-        "last_score": 48,
-        "last_reason": "Vague transfer speculation about a player rejecting interest to stay at their current club."
+        "last_score": 53,
+        "last_reason": "Routine transfer speculation regarding a player rejecting interest to stay at their current club."
       },
       "url:https://www.football365.com/news/tottenham-new-secret-weapon-piero-ausilio-marcus-thuram": {
-        "count": 1,
+        "count": 2,
         "title": "Tottenham have new secret weapon with chase for in-form Serie A striker on",
         "link": "https://www.football365.com/news/tottenham-new-secret-weapon-piero-ausilio-marcus-thuram",
-        "last_score": 30,
-        "last_reason": "Vague transfer report lacking specific details or concrete developments."
+        "last_score": 40,
+        "last_reason": "Vague transfer speculation about Tottenham chasing an unnamed Serie A striker without concrete bids or advanced negotiations."
       },
       "title:tottenham have new secret weapon with chase for in-form serie a striker on": {
-        "count": 1,
+        "count": 2,
         "title": "Tottenham have new secret weapon with chase for in-form Serie A striker on",
         "link": "https://www.football365.com/news/tottenham-new-secret-weapon-piero-ausilio-marcus-thuram",
-        "last_score": 30,
-        "last_reason": "Vague transfer report lacking specific details or concrete developments."
+        "last_score": 40,
+        "last_reason": "Vague transfer speculation about Tottenham chasing an unnamed Serie A striker without concrete bids or advanced negotiations."
       },
       "url:https://bulinews.com/worked-really-well-together-fullkrug-fondly-recalls-werder-partnership-birmingham-ducksch": {
-        "count": 1,
+        "count": 2,
         "title": "“We worked really well together” – Füllkrug fondly recalls Werder partnership with Birmingham’s Ducksch",
         "link": "https://bulinews.com/worked-really-well-together-fullkrug-fondly-recalls-werder-partnership-birmingham-ducksch",
-        "last_score": 10,
-        "last_reason": "Routine nostalgic interview quotes, explicitly excluded by editorial rules."
+        "last_score": 20,
+        "last_reason": "Generic player interview and nostalgic comments about a former partnership, lacking news value."
       },
       "title:we worked really well together – füllkrug fondly recalls werder partnership with birminghams ducksch": {
-        "count": 1,
+        "count": 2,
         "title": "“We worked really well together” – Füllkrug fondly recalls Werder partnership with Birmingham’s Ducksch",
         "link": "https://bulinews.com/worked-really-well-together-fullkrug-fondly-recalls-werder-partnership-birmingham-ducksch",
-        "last_score": 10,
-        "last_reason": "Routine nostalgic interview quotes, explicitly excluded by editorial rules."
+        "last_score": 20,
+        "last_reason": "Generic player interview and nostalgic comments about a former partnership, lacking news value."
       }
     },
     "blacklist": {
@@ -31248,6 +31248,42 @@
         "link": "https://www.football365.com/match-preview/crystal-palace-vs-arsenal-prediction-gunners-to-secure-a-narrow-win-at-selhurst-park",
         "rejections": 2,
         "reason": "Routine match prediction and team news preview, explicitly excluded by editorial rules."
+      },
+      "url:https://www.football365.com/news/liverpool-barcelona-balde-u-turn-january-transfer-man-utd": {
+        "title": "Liverpool: Barcelona star Balde makes U-turn on Reds transfer amid Man Utd interest",
+        "link": "https://www.football365.com/news/liverpool-barcelona-balde-u-turn-january-transfer-man-utd",
+        "rejections": 2,
+        "reason": "Routine transfer speculation regarding a player rejecting interest to stay at their current club."
+      },
+      "title:liverpool barcelona star balde makes u-turn on reds transfer amid man utd interest": {
+        "title": "Liverpool: Barcelona star Balde makes U-turn on Reds transfer amid Man Utd interest",
+        "link": "https://www.football365.com/news/liverpool-barcelona-balde-u-turn-january-transfer-man-utd",
+        "rejections": 2,
+        "reason": "Routine transfer speculation regarding a player rejecting interest to stay at their current club."
+      },
+      "url:https://www.football365.com/news/tottenham-new-secret-weapon-piero-ausilio-marcus-thuram": {
+        "title": "Tottenham have new secret weapon with chase for in-form Serie A striker on",
+        "link": "https://www.football365.com/news/tottenham-new-secret-weapon-piero-ausilio-marcus-thuram",
+        "rejections": 2,
+        "reason": "Vague transfer speculation about Tottenham chasing an unnamed Serie A striker without concrete bids or advanced negotiations."
+      },
+      "title:tottenham have new secret weapon with chase for in-form serie a striker on": {
+        "title": "Tottenham have new secret weapon with chase for in-form Serie A striker on",
+        "link": "https://www.football365.com/news/tottenham-new-secret-weapon-piero-ausilio-marcus-thuram",
+        "rejections": 2,
+        "reason": "Vague transfer speculation about Tottenham chasing an unnamed Serie A striker without concrete bids or advanced negotiations."
+      },
+      "url:https://bulinews.com/worked-really-well-together-fullkrug-fondly-recalls-werder-partnership-birmingham-ducksch": {
+        "title": "“We worked really well together” – Füllkrug fondly recalls Werder partnership with Birmingham’s Ducksch",
+        "link": "https://bulinews.com/worked-really-well-together-fullkrug-fondly-recalls-werder-partnership-birmingham-ducksch",
+        "rejections": 2,
+        "reason": "Generic player interview and nostalgic comments about a former partnership, lacking news value."
+      },
+      "title:we worked really well together – füllkrug fondly recalls werder partnership with birminghams ducksch": {
+        "title": "“We worked really well together” – Füllkrug fondly recalls Werder partnership with Birmingham’s Ducksch",
+        "link": "https://bulinews.com/worked-really-well-together-fullkrug-fondly-recalls-werder-partnership-birmingham-ducksch",
+        "rejections": 2,
+        "reason": "Generic player interview and nostalgic comments about a former partnership, lacking news value."
       }
     }
   },
