@@ -1,18 +1,4 @@
 {
-  "https://thehardtackle.com/transfer-news/2026/12/20/trabzonspor-in-advanced-talks-to-sign-richarlison-after-everton-interest": {
-    "title": "Trabzonspor in advanced talks to sign Richarlison after Everton interest",
-    "normalized_title": "trabzonspor in advanced talks to sign richarlison after everton interest",
-    "source": "The Hard Tackle",
-    "published": "2026-12-20T12:48:51+00:00",
-    "sent_at": "2026-12-20T13:05:53.190445+00:00"
-  },
-  "https://thehardtackle.com/transfer-news/2026/12/20/bayern-munich-rule-out-january-move-for-phil-foden": {
-    "title": "Bayern Munich rule out January move for Phil Foden",
-    "normalized_title": "bayern munich rule out january move for phil foden",
-    "source": "The Hard Tackle",
-    "published": "2026-12-20T12:48:53+00:00",
-    "sent_at": "2026-12-20T13:06:00.651296+00:00"
-  },
   "https://www.fourfourtwo.com/person/player/we-beat-milan-twice-in-the-champions-league-group-stage-that-was-a-realisation-they-were-the-pinnacle-of-football-edwin-van-der-sar-on-louis-van-gaals-great-ajax-team": {
     "title": "Edwin van der Sar on being part of Louis van Gaal’s Champions League-winning Ajax team",
     "normalized_title": "edwin van der sar on being part of louis van gaals champions league-winning ajax team",
@@ -17159,18 +17145,60 @@
         "last_reason": "Vague transfer roundup and speculation without concrete completed deals or official bids."
       },
       "url:https://football-italia.net/romano-chelsea-top-target-kone-speculation": {
-        "count": 1,
+        "count": 2,
         "title": "Why Roma star Koné is not a transfer priority for Chelsea in January",
         "link": "https://football-italia.net/romano-chelsea-top-target-kone-speculation",
-        "last_score": 58,
-        "last_reason": "Report on a club's transfer stance and cooled interest regarding a player, lacking a formal bid or completed transfer."
+        "last_score": 48,
+        "last_reason": "Speculative transfer report about a club's lack of priority interest in a player."
       },
       "title:why roma star koné is not a transfer priority for chelsea in january": {
-        "count": 1,
+        "count": 2,
         "title": "Why Roma star Koné is not a transfer priority for Chelsea in January",
         "link": "https://football-italia.net/romano-chelsea-top-target-kone-speculation",
-        "last_score": 58,
-        "last_reason": "Report on a club's transfer stance and cooled interest regarding a player, lacking a formal bid or completed transfer."
+        "last_score": 48,
+        "last_reason": "Speculative transfer report about a club's lack of priority interest in a player."
+      },
+      "url:https://football-italia.net/man-united-stance-transfer-dorgu-juventus-roma": {
+        "count": 1,
+        "title": "Man United’s stance revealed as Juventus and Roma enquire about Dorgu",
+        "link": "https://football-italia.net/man-united-stance-transfer-dorgu-juventus-roma",
+        "last_score": 68,
+        "last_reason": "Routine transfer speculation regarding general interest and an enquiry without a bid or agreement."
+      },
+      "title:man uniteds stance revealed as juventus and roma enquire about dorgu": {
+        "count": 1,
+        "title": "Man United’s stance revealed as Juventus and Roma enquire about Dorgu",
+        "link": "https://football-italia.net/man-united-stance-transfer-dorgu-juventus-roma",
+        "last_score": 68,
+        "last_reason": "Routine transfer speculation regarding general interest and an enquiry without a bid or agreement."
+      },
+      "url:https://www.fourfourtwo.com/person/player/i-thought-i-was-moving-to-mainland-spain-i-didnt-realise-i-was-basically-moving-to-africa-oli-mcburnie-on-his-la-liga-experience-with-las-palmas": {
+        "count": 1,
+        "title": "Oli McBurnie on his La Liga experience with Las Palmas",
+        "link": "https://www.fourfourtwo.com/person/player/i-thought-i-was-moving-to-mainland-spain-i-didnt-realise-i-was-basically-moving-to-africa-oli-mcburnie-on-his-la-liga-experience-with-las-palmas",
+        "last_score": 30,
+        "last_reason": "Routine player interview reflecting on past experiences rather than a current news event."
+      },
+      "title:oli mcburnie on his la liga experience with las palmas": {
+        "count": 1,
+        "title": "Oli McBurnie on his La Liga experience with Las Palmas",
+        "link": "https://www.fourfourtwo.com/person/player/i-thought-i-was-moving-to-mainland-spain-i-didnt-realise-i-was-basically-moving-to-africa-oli-mcburnie-on-his-la-liga-experience-with-las-palmas",
+        "last_score": 30,
+        "last_reason": "Routine player interview reflecting on past experiences rather than a current news event."
+      },
+      "url:https://www.101greatgoals.com/football/coventry-v-chelsea-confirmed-team-news-line-ups": {
+        "count": 1,
+        "title": "Coventry v Chelsea: Confirmed team news and line-ups as Lampard faces former side",
+        "link": "https://www.101greatgoals.com/football/coventry-v-chelsea-confirmed-team-news-line-ups",
+        "last_score": 18,
+        "last_reason": "Match-related content concerning confirmed team news and line-ups."
+      },
+      "title:coventry v chelsea confirmed team news and line-ups as lampard faces former side": {
+        "count": 1,
+        "title": "Coventry v Chelsea: Confirmed team news and line-ups as Lampard faces former side",
+        "link": "https://www.101greatgoals.com/football/coventry-v-chelsea-confirmed-team-news-line-ups",
+        "last_score": 18,
+        "last_reason": "Match-related content concerning confirmed team news and line-ups."
       }
     },
     "blacklist": {
@@ -31093,6 +31121,18 @@
         "link": "https://www.transfermarkt.co.uk/premier-league-transfer-latest-newcastle-want-bundesliga-striker-barco-set-for-serie-a-move/view/news/488436",
         "rejections": 2,
         "reason": "Vague transfer roundup and speculation without concrete completed deals or official bids."
+      },
+      "url:https://football-italia.net/romano-chelsea-top-target-kone-speculation": {
+        "title": "Why Roma star Koné is not a transfer priority for Chelsea in January",
+        "link": "https://football-italia.net/romano-chelsea-top-target-kone-speculation",
+        "rejections": 2,
+        "reason": "Speculative transfer report about a club's lack of priority interest in a player."
+      },
+      "title:why roma star koné is not a transfer priority for chelsea in january": {
+        "title": "Why Roma star Koné is not a transfer priority for Chelsea in January",
+        "link": "https://football-italia.net/romano-chelsea-top-target-kone-speculation",
+        "rejections": 2,
+        "reason": "Speculative transfer report about a club's lack of priority interest in a player."
       }
     }
   },
