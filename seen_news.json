@@ -1,11 +1,4 @@
 {
-  "https://as.com/motor/motociclismo/marquez-ahora-tengo-que-entender-que-es-la-vida-f202612-n": {
-    "title": "Márquez: “Ahora tengo que entender qué es la vida”",
-    "normalized_title": "márquez ahora tengo que entender qué es la vida",
-    "source": "AS - Barcelona",
-    "published": "2026-12-20T11:50:57+00:00",
-    "sent_at": "2026-12-20T12:06:14.952883+00:00"
-  },
   "https://as.com/futbol/copa_del_rey/el-real-madrid-no-pidio-cambiar-el-escenario-del-partido-ante-el-europa-f202612-n": {
     "title": "El Real Madrid no pidió cambiar el escenario del partido ante el Europa",
     "normalized_title": "el real madrid no pidió cambiar el escenario del partido ante el europa",
@@ -17117,18 +17110,18 @@
         "last_reason": "Recycled transfer speculation about Marcus Rashford's potential exit and general interest from PSG and Bayern Munich."
       },
       "url:https://www.transfermarkt.co.uk/wolves-3rd-chelsea-6th-which-british-clubs-lost-the-most-market-value-in-2026-/view/news/492706": {
-        "count": 1,
+        "count": 2,
         "title": "Wolves 3rd Chelsea 6th: Clubs to lose most market value in 2026",
         "link": "https://www.transfermarkt.co.uk/wolves-3rd-chelsea-6th-which-british-clubs-lost-the-most-market-value-in-2026-/view/news/492706",
-        "last_score": 38,
-        "last_reason": "General end-of-year market value rankings and statistics lack a specific actionable news event or development."
+        "last_score": 48,
+        "last_reason": "Routine statistical review of club market value changes over the year, lacking immediate actionable news."
       },
       "title:wolves 3rd chelsea 6th clubs to lose most market value in 2026": {
-        "count": 1,
+        "count": 2,
         "title": "Wolves 3rd Chelsea 6th: Clubs to lose most market value in 2026",
         "link": "https://www.transfermarkt.co.uk/wolves-3rd-chelsea-6th-which-british-clubs-lost-the-most-market-value-in-2026-/view/news/492706",
-        "last_score": 38,
-        "last_reason": "General end-of-year market value rankings and statistics lack a specific actionable news event or development."
+        "last_score": 48,
+        "last_reason": "Routine statistical review of club market value changes over the year, lacking immediate actionable news."
       }
     },
     "blacklist": {
@@ -30931,6 +30924,18 @@
         "link": "https://thehardtackle.com/transfer-news/2026/12/27/alejandro-garnacho-tells-chelsea-to-end-aston-villa-loan-offered-to-bayern-munich",
         "rejections": 2,
         "reason": "Relies on speculative reporting regarding loan termination requests and offers to other clubs without official confirmation."
+      },
+      "url:https://www.transfermarkt.co.uk/wolves-3rd-chelsea-6th-which-british-clubs-lost-the-most-market-value-in-2026-/view/news/492706": {
+        "title": "Wolves 3rd Chelsea 6th: Clubs to lose most market value in 2026",
+        "link": "https://www.transfermarkt.co.uk/wolves-3rd-chelsea-6th-which-british-clubs-lost-the-most-market-value-in-2026-/view/news/492706",
+        "rejections": 2,
+        "reason": "Routine statistical review of club market value changes over the year, lacking immediate actionable news."
+      },
+      "title:wolves 3rd chelsea 6th clubs to lose most market value in 2026": {
+        "title": "Wolves 3rd Chelsea 6th: Clubs to lose most market value in 2026",
+        "link": "https://www.transfermarkt.co.uk/wolves-3rd-chelsea-6th-which-british-clubs-lost-the-most-market-value-in-2026-/view/news/492706",
+        "rejections": 2,
+        "reason": "Routine statistical review of club market value changes over the year, lacking immediate actionable news."
       }
     }
   },
@@ -32865,5 +32870,12 @@
     "source": "Football Italia",
     "published": "2026-12-27T11:49:33+00:00",
     "sent_at": "2026-12-27T11:51:10.259770+00:00"
+  },
+  "https://football-italia.net/man-united-stance-transfer-dorgu-juventus-roma": {
+    "title": "Man United’s stance revealed as Juventus and Roma enquire about Dorgu",
+    "normalized_title": "man uniteds stance revealed as juventus and roma enquire about dorgu",
+    "source": "Football Italia",
+    "published": "2026-12-27T12:06:55+00:00",
+    "sent_at": "2026-12-27T12:11:15.875022+00:00"
   }
 }
