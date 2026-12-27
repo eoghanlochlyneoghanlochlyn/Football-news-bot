@@ -16711,18 +16711,18 @@
         "last_reason": "The text describes vague transfer interest and a general sporting situation without reporting a confirmed bid, signed contract, or decisive negotiation."
       },
       "url:https://as.com/baloncesto/esas-si-son-navidades-la-forma-en-la-que-marcelo-y-neymar-jr-pasaron-la-fecha-juntos-f202612-v": {
-        "count": 1,
+        "count": 2,
         "title": "¡Esas si son navidades! La forma en la que Marcelo y Neymar Jr. pasaron la fecha juntos",
         "link": "https://as.com/baloncesto/esas-si-son-navidades-la-forma-en-la-que-marcelo-y-neymar-jr-pasaron-la-fecha-juntos-f202612-v",
         "last_score": 15,
-        "last_reason": "The article is a lifestyle/social media piece about players spending holidays together and does not contain any significant football news."
+        "last_reason": "The story is about a casual holiday video of players playing football and does not contain any material news value, official transfers, or important club developments."
       },
       "title:¡esas si son navidades la forma en la que marcelo y neymar jr pasaron la fecha juntos": {
-        "count": 1,
+        "count": 2,
         "title": "¡Esas si son navidades! La forma en la que Marcelo y Neymar Jr. pasaron la fecha juntos",
         "link": "https://as.com/baloncesto/esas-si-son-navidades-la-forma-en-la-que-marcelo-y-neymar-jr-pasaron-la-fecha-juntos-f202612-v",
         "last_score": 15,
-        "last_reason": "The article is a lifestyle/social media piece about players spending holidays together and does not contain any significant football news."
+        "last_reason": "The story is about a casual holiday video of players playing football and does not contain any material news value, official transfers, or important club developments."
       }
     },
     "blacklist": {
@@ -29661,6 +29661,18 @@
         "link": "https://frenchfootballweekly.com/2026/12/26/manchester-united-take-action-for-mohamed-simakan",
         "rejections": 2,
         "reason": "The text describes vague transfer interest and a general sporting situation without reporting a confirmed bid, signed contract, or decisive negotiation."
+      },
+      "url:https://as.com/baloncesto/esas-si-son-navidades-la-forma-en-la-que-marcelo-y-neymar-jr-pasaron-la-fecha-juntos-f202612-v": {
+        "title": "¡Esas si son navidades! La forma en la que Marcelo y Neymar Jr. pasaron la fecha juntos",
+        "link": "https://as.com/baloncesto/esas-si-son-navidades-la-forma-en-la-que-marcelo-y-neymar-jr-pasaron-la-fecha-juntos-f202612-v",
+        "rejections": 2,
+        "reason": "The story is about a casual holiday video of players playing football and does not contain any material news value, official transfers, or important club developments."
+      },
+      "title:¡esas si son navidades la forma en la que marcelo y neymar jr pasaron la fecha juntos": {
+        "title": "¡Esas si son navidades! La forma en la que Marcelo y Neymar Jr. pasaron la fecha juntos",
+        "link": "https://as.com/baloncesto/esas-si-son-navidades-la-forma-en-la-que-marcelo-y-neymar-jr-pasaron-la-fecha-juntos-f202612-v",
+        "rejections": 2,
+        "reason": "The story is about a casual holiday video of players playing football and does not contain any material news value, official transfers, or important club developments."
       }
     }
   },
