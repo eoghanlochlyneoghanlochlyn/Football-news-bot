@@ -16739,18 +16739,18 @@
         "last_reason": "This is a routine press-conference quote and speculative opinion regarding future coaching potentials, which lacks genuine news value."
       },
       "url:https://frenchfootballweekly.com/2026/12/26/raphinha-wants-to-overtake-messi": {
-        "count": 1,
+        "count": 2,
         "title": "Raphinha wants to overtake Messi!",
         "link": "https://frenchfootballweekly.com/2026/12/26/raphinha-wants-to-overtake-messi",
-        "last_score": 43,
-        "last_reason": "The story is based on subjective aspirations and lacks concrete news value, acting more like generic player commentary."
+        "last_score": 38,
+        "last_reason": "The story is based on subjective player ambitions and lacks concrete news value."
       },
       "title:raphinha wants to overtake messi": {
-        "count": 1,
+        "count": 2,
         "title": "Raphinha wants to overtake Messi!",
         "link": "https://frenchfootballweekly.com/2026/12/26/raphinha-wants-to-overtake-messi",
-        "last_score": 43,
-        "last_reason": "The story is based on subjective aspirations and lacks concrete news value, acting more like generic player commentary."
+        "last_score": 38,
+        "last_reason": "The story is based on subjective player ambitions and lacks concrete news value."
       }
     },
     "blacklist": {
@@ -29713,6 +29713,18 @@
         "link": "https://frenchfootballweekly.com/2026/12/26/psg-players-in-whom-luis-enrique-sees-future-coaches",
         "rejections": 2,
         "reason": "This is a routine press-conference quote and speculative opinion regarding future coaching potentials, which lacks genuine news value."
+      },
+      "url:https://frenchfootballweekly.com/2026/12/26/raphinha-wants-to-overtake-messi": {
+        "title": "Raphinha wants to overtake Messi!",
+        "link": "https://frenchfootballweekly.com/2026/12/26/raphinha-wants-to-overtake-messi",
+        "rejections": 2,
+        "reason": "The story is based on subjective player ambitions and lacks concrete news value."
+      },
+      "title:raphinha wants to overtake messi": {
+        "title": "Raphinha wants to overtake Messi!",
+        "link": "https://frenchfootballweekly.com/2026/12/26/raphinha-wants-to-overtake-messi",
+        "rejections": 2,
+        "reason": "The story is based on subjective player ambitions and lacks concrete news value."
       }
     }
   },
