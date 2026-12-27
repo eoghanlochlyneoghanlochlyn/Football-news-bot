@@ -16725,18 +16725,18 @@
         "last_reason": "The story is about a casual holiday video of players playing football and does not contain any material news value, official transfers, or important club developments."
       },
       "url:https://frenchfootballweekly.com/2026/12/26/psg-players-in-whom-luis-enrique-sees-future-coaches": {
-        "count": 1,
+        "count": 2,
         "title": "PSG players in whom Luis Enrique sees future coaches",
         "link": "https://frenchfootballweekly.com/2026/12/26/psg-players-in-whom-luis-enrique-sees-future-coaches",
         "last_score": 23,
-        "last_reason": "Routine press conference quotes and speculative opinions about players' future careers do not meet the publication threshold."
+        "last_reason": "This is a routine press-conference quote and speculative opinion regarding future coaching potentials, which lacks genuine news value."
       },
       "title:psg players in whom luis enrique sees future coaches": {
-        "count": 1,
+        "count": 2,
         "title": "PSG players in whom Luis Enrique sees future coaches",
         "link": "https://frenchfootballweekly.com/2026/12/26/psg-players-in-whom-luis-enrique-sees-future-coaches",
         "last_score": 23,
-        "last_reason": "Routine press conference quotes and speculative opinions about players' future careers do not meet the publication threshold."
+        "last_reason": "This is a routine press-conference quote and speculative opinion regarding future coaching potentials, which lacks genuine news value."
       }
     },
     "blacklist": {
@@ -29687,6 +29687,18 @@
         "link": "https://as.com/baloncesto/esas-si-son-navidades-la-forma-en-la-que-marcelo-y-neymar-jr-pasaron-la-fecha-juntos-f202612-v",
         "rejections": 2,
         "reason": "The story is about a casual holiday video of players playing football and does not contain any material news value, official transfers, or important club developments."
+      },
+      "url:https://frenchfootballweekly.com/2026/12/26/psg-players-in-whom-luis-enrique-sees-future-coaches": {
+        "title": "PSG players in whom Luis Enrique sees future coaches",
+        "link": "https://frenchfootballweekly.com/2026/12/26/psg-players-in-whom-luis-enrique-sees-future-coaches",
+        "rejections": 2,
+        "reason": "This is a routine press-conference quote and speculative opinion regarding future coaching potentials, which lacks genuine news value."
+      },
+      "title:psg players in whom luis enrique sees future coaches": {
+        "title": "PSG players in whom Luis Enrique sees future coaches",
+        "link": "https://frenchfootballweekly.com/2026/12/26/psg-players-in-whom-luis-enrique-sees-future-coaches",
+        "rejections": 2,
+        "reason": "This is a routine press-conference quote and speculative opinion regarding future coaching potentials, which lacks genuine news value."
       }
     }
   },
