@@ -17775,18 +17775,18 @@
         "last_reason": "Routine match report and league table update, falling under excluded match coverage."
       },
       "url:https://www.bbc.co.uk/sport/football/articles/cwm221j3nvvjo": {
-        "count": 1,
+        "count": 2,
         "title": "'Lethal' Joao Pedro returns in style - did Rogers predict it with FPL reveal?",
         "link": "https://www.bbc.co.uk/sport/football/articles/cwm221j3nvvjo",
-        "last_score": 35,
-        "last_reason": "Routine player return and goal coverage combined with FPL content, lacks sufficient news weight."
+        "last_score": 60,
+        "last_reason": "The item focuses on a player's return from injury and a fantasy football reference, lacking major standalone news significance."
       },
       "title:lethal joao pedro returns in style - did rogers predict it with fpl reveal": {
-        "count": 1,
+        "count": 2,
         "title": "'Lethal' Joao Pedro returns in style - did Rogers predict it with FPL reveal?",
         "link": "https://www.bbc.co.uk/sport/football/articles/cwm221j3nvvjo",
-        "last_score": 35,
-        "last_reason": "Routine player return and goal coverage combined with FPL content, lacks sufficient news weight."
+        "last_score": 60,
+        "last_reason": "The item focuses on a player's return from injury and a fantasy football reference, lacking major standalone news significance."
       }
     },
     "blacklist": {
@@ -32465,6 +32465,18 @@
         "link": "https://www.101greatgoals.com/match-reports/manchester-united-2-0-nottingham-forest-report-result-goals",
         "rejections": 2,
         "reason": "Routine match report and league table update, falling under excluded match coverage."
+      },
+      "url:https://www.bbc.co.uk/sport/football/articles/cwm221j3nvvjo": {
+        "title": "'Lethal' Joao Pedro returns in style - did Rogers predict it with FPL reveal?",
+        "link": "https://www.bbc.co.uk/sport/football/articles/cwm221j3nvvjo",
+        "rejections": 2,
+        "reason": "The item focuses on a player's return from injury and a fantasy football reference, lacking major standalone news significance."
+      },
+      "title:lethal joao pedro returns in style - did rogers predict it with fpl reveal": {
+        "title": "'Lethal' Joao Pedro returns in style - did Rogers predict it with FPL reveal?",
+        "link": "https://www.bbc.co.uk/sport/football/articles/cwm221j3nvvjo",
+        "rejections": 2,
+        "reason": "The item focuses on a player's return from injury and a fantasy football reference, lacking major standalone news significance."
       }
     }
   },
