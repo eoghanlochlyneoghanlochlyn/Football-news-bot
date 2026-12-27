@@ -16851,18 +16851,32 @@
         "last_reason": "Generic retrospective or opinion article about Sevilla's form, lacking specific news value or official announcements."
       },
       "url:https://as.com/futbol/videos/diomande-evacuado-de-un-concierto-en-una-imagen-terrorifica-y-lamentable-f202612-v": {
-        "count": 1,
+        "count": 2,
         "title": "Diomande, evacuado de un concierto en una imagen terrorífica y lamentable",
         "link": "https://as.com/futbol/videos/diomande-evacuado-de-un-concierto-en-una-imagen-terrorifica-y-lamentable-f202612-v",
-        "last_score": 60,
-        "last_reason": "Incidental off-pitch news about a player being evacuated from a concert due to a crowd, lacking direct competitive or official club news significance."
+        "last_score": 45,
+        "last_reason": "Incident involving a player being evacuated from a concert due to crowds, lacking significant football competition or club impact news."
       },
       "title:diomande evacuado de un concierto en una imagen terrorífica y lamentable": {
-        "count": 1,
+        "count": 2,
         "title": "Diomande, evacuado de un concierto en una imagen terrorífica y lamentable",
         "link": "https://as.com/futbol/videos/diomande-evacuado-de-un-concierto-en-una-imagen-terrorifica-y-lamentable-f202612-v",
-        "last_score": 60,
-        "last_reason": "Incidental off-pitch news about a player being evacuated from a concert due to a crowd, lacking direct competitive or official club news significance."
+        "last_score": 45,
+        "last_reason": "Incident involving a player being evacuated from a concert due to crowds, lacking significant football competition or club impact news."
+      },
+      "url:https://as.com/futbol/primera/el-fenomeno-fortuno-f202612-n": {
+        "count": 1,
+        "title": "El fenómeno Fortuño",
+        "link": "https://as.com/futbol/primera/el-fenomeno-fortuno-f202612-n",
+        "last_score": 40,
+        "last_reason": "General performance feature and praise for a goalkeeper's recent statistics, constituting routine player analysis rather than breaking news."
+      },
+      "title:el fenómeno fortuño": {
+        "count": 1,
+        "title": "El fenómeno Fortuño",
+        "link": "https://as.com/futbol/primera/el-fenomeno-fortuno-f202612-n",
+        "last_score": 40,
+        "last_reason": "General performance feature and praise for a goalkeeper's recent statistics, constituting routine player analysis rather than breaking news."
       }
     },
     "blacklist": {
@@ -30053,6 +30067,18 @@
         "link": "https://frenchfootballweekly.com/2026/12/27/liga-sevilla-fcs-irresistible-return-to-the-top",
         "rejections": 2,
         "reason": "Generic retrospective or opinion article about Sevilla's form, lacking specific news value or official announcements."
+      },
+      "url:https://as.com/futbol/videos/diomande-evacuado-de-un-concierto-en-una-imagen-terrorifica-y-lamentable-f202612-v": {
+        "title": "Diomande, evacuado de un concierto en una imagen terrorífica y lamentable",
+        "link": "https://as.com/futbol/videos/diomande-evacuado-de-un-concierto-en-una-imagen-terrorifica-y-lamentable-f202612-v",
+        "rejections": 2,
+        "reason": "Incident involving a player being evacuated from a concert due to crowds, lacking significant football competition or club impact news."
+      },
+      "title:diomande evacuado de un concierto en una imagen terrorífica y lamentable": {
+        "title": "Diomande, evacuado de un concierto en una imagen terrorífica y lamentable",
+        "link": "https://as.com/futbol/videos/diomande-evacuado-de-un-concierto-en-una-imagen-terrorifica-y-lamentable-f202612-v",
+        "rejections": 2,
+        "reason": "Incident involving a player being evacuated from a concert due to crowds, lacking significant football competition or club impact news."
       }
     }
   },
