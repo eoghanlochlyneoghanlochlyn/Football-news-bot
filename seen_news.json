@@ -16809,32 +16809,32 @@
         "last_reason": "The text contains routine transfer speculation and club statements about keeping a player, failing to meet the significance threshold."
       },
       "url:https://thehardtackle.com/reactions/roberto-fernandez-open-to-premier-league-move-as-arsenal-join-race-manchester-united-unlikely-to-proceed": {
-        "count": 1,
+        "count": 2,
         "title": "Roberto Fernandez open to Premier League move as Arsenal join race, Manchester United unlikely to proceed",
         "link": "https://thehardtackle.com/reactions/roberto-fernandez-open-to-premier-league-move-as-arsenal-join-race-manchester-united-unlikely-to-proceed",
         "last_score": 58,
-        "last_reason": "Routine transfer speculation linking a player to a club without any official bid, signed contract, or decisive negotiation."
+        "last_reason": "Routine transfer speculation involving vague interest without an official bid or concrete agreement."
       },
       "title:roberto fernandez open to premier league move as arsenal join race manchester united unlikely to proceed": {
-        "count": 1,
+        "count": 2,
         "title": "Roberto Fernandez open to Premier League move as Arsenal join race, Manchester United unlikely to proceed",
         "link": "https://thehardtackle.com/reactions/roberto-fernandez-open-to-premier-league-move-as-arsenal-join-race-manchester-united-unlikely-to-proceed",
         "last_score": 58,
-        "last_reason": "Routine transfer speculation linking a player to a club without any official bid, signed contract, or decisive negotiation."
+        "last_reason": "Routine transfer speculation involving vague interest without an official bid or concrete agreement."
       },
       "url:https://thehardtackle.com/transfer-news/2026/12/27/chelsea-rule-out-january-move-for-manu-kone": {
-        "count": 1,
+        "count": 2,
         "title": "Chelsea rule out January move for Manu Kone",
         "link": "https://thehardtackle.com/transfer-news/2026/12/27/chelsea-rule-out-january-move-for-manu-kone",
         "last_score": 53,
-        "last_reason": "Reports of a club ruling out a potential transfer window move represent negative speculation rather than a major official transfer development."
+        "last_reason": "Routine report ruling out a potential transfer move without a decisive negotiation or official club announcement."
       },
       "title:chelsea rule out january move for manu kone": {
-        "count": 1,
+        "count": 2,
         "title": "Chelsea rule out January move for Manu Kone",
         "link": "https://thehardtackle.com/transfer-news/2026/12/27/chelsea-rule-out-january-move-for-manu-kone",
         "last_score": 53,
-        "last_reason": "Reports of a club ruling out a potential transfer window move represent negative speculation rather than a major official transfer development."
+        "last_reason": "Routine report ruling out a potential transfer move without a decisive negotiation or official club announcement."
       }
     },
     "blacklist": {
@@ -29857,6 +29857,30 @@
         "link": "https://frenchfootballweekly.com/2026/12/27/the-price-that-will-make-rb-leipzig-fall-for-antonio-nusa",
         "rejections": 2,
         "reason": "The text contains routine transfer speculation and club statements about keeping a player, failing to meet the significance threshold."
+      },
+      "url:https://thehardtackle.com/reactions/roberto-fernandez-open-to-premier-league-move-as-arsenal-join-race-manchester-united-unlikely-to-proceed": {
+        "title": "Roberto Fernandez open to Premier League move as Arsenal join race, Manchester United unlikely to proceed",
+        "link": "https://thehardtackle.com/reactions/roberto-fernandez-open-to-premier-league-move-as-arsenal-join-race-manchester-united-unlikely-to-proceed",
+        "rejections": 2,
+        "reason": "Routine transfer speculation involving vague interest without an official bid or concrete agreement."
+      },
+      "title:roberto fernandez open to premier league move as arsenal join race manchester united unlikely to proceed": {
+        "title": "Roberto Fernandez open to Premier League move as Arsenal join race, Manchester United unlikely to proceed",
+        "link": "https://thehardtackle.com/reactions/roberto-fernandez-open-to-premier-league-move-as-arsenal-join-race-manchester-united-unlikely-to-proceed",
+        "rejections": 2,
+        "reason": "Routine transfer speculation involving vague interest without an official bid or concrete agreement."
+      },
+      "url:https://thehardtackle.com/transfer-news/2026/12/27/chelsea-rule-out-january-move-for-manu-kone": {
+        "title": "Chelsea rule out January move for Manu Kone",
+        "link": "https://thehardtackle.com/transfer-news/2026/12/27/chelsea-rule-out-january-move-for-manu-kone",
+        "rejections": 2,
+        "reason": "Routine report ruling out a potential transfer move without a decisive negotiation or official club announcement."
+      },
+      "title:chelsea rule out january move for manu kone": {
+        "title": "Chelsea rule out January move for Manu Kone",
+        "link": "https://thehardtackle.com/transfer-news/2026/12/27/chelsea-rule-out-january-move-for-manu-kone",
+        "rejections": 2,
+        "reason": "Routine report ruling out a potential transfer move without a decisive negotiation or official club announcement."
       }
     }
   },
