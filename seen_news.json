@@ -1,32 +1,4 @@
 {
-  "https://www.footballfancast.com/fabrizio-romano-man-utd-hold-transfer-talks-jean-philippe-mateta": {
-    "title": "Fabrizio Romano: Man Utd hold talks to sign £65,000-a-week star, he's keen on the move",
-    "normalized_title": "fabrizio romano man utd hold talks to sign £65000-a-week star hes keen on the move",
-    "source": "FootballFanCast",
-    "published": "2026-12-20T12:45:50+00:00",
-    "sent_at": "2026-12-20T12:51:05.012155+00:00"
-  },
-  "https://www.footballfancast.com/newcastle-enter-transfer-race-to-sign-john-stones-crystal-palace": {
-    "title": "Newcastle enter race for £119,000-a-week Crystal Palace target with same agent as Barnes",
-    "normalized_title": "newcastle enter race for £119000-a-week crystal palace target with same agent as barnes",
-    "source": "FootballFanCast",
-    "published": "2026-12-20T12:48:40+00:00",
-    "sent_at": "2026-12-20T12:51:20.244251+00:00"
-  },
-  "https://bulinews.com/leipzig-open-talks-over-potential-transfer-ryan-augusto": {
-    "title": "RB Leipzig open talks over potential transfer of Ryan Augusto",
-    "normalized_title": "rb leipzig open talks over potential transfer of ryan augusto",
-    "source": "Bulinews",
-    "published": "2026-12-20T12:50:00+00:00",
-    "sent_at": "2026-12-20T12:51:29.663211+00:00"
-  },
-  "https://football-italia.net/caqueret-death-threats-gila-injury-ac-milan": {
-    "title": "Caqueret death threats after Gila injury and apology to Milan defender",
-    "normalized_title": "caqueret death threats after gila injury and apology to milan defender",
-    "source": "Football Italia",
-    "published": "2026-12-20T12:54:51+00:00",
-    "sent_at": "2026-12-20T12:55:50.621703+00:00"
-  },
   "https://thehardtackle.com/transfer-news/2026/12/20/trabzonspor-in-advanced-talks-to-sign-richarlison-after-everton-interest": {
     "title": "Trabzonspor in advanced talks to sign Richarlison after Everton interest",
     "normalized_title": "trabzonspor in advanced talks to sign richarlison after everton interest",
@@ -17145,18 +17117,46 @@
         "last_reason": "Youth tournament coverage and schedule without material senior team news."
       },
       "url:https://thehardtackle.com/transfer-news/2026/12/27/everton-establish-contact-to-sign-sekou-koita": {
-        "count": 1,
+        "count": 2,
         "title": "Everton establish contact to sign Sekou Koita",
         "link": "https://thehardtackle.com/transfer-news/2026/12/27/everton-establish-contact-to-sign-sekou-koita",
-        "last_score": 50,
-        "last_reason": "Initial contact for a player represents early routine transfer speculation rather than a confirmed transfer."
+        "last_score": 60,
+        "last_reason": "Involves early contact and speculation regarding a backup striker rather than a completed deal or confirmed bid."
       },
       "title:everton establish contact to sign sekou koita": {
-        "count": 1,
+        "count": 2,
         "title": "Everton establish contact to sign Sekou Koita",
         "link": "https://thehardtackle.com/transfer-news/2026/12/27/everton-establish-contact-to-sign-sekou-koita",
+        "last_score": 60,
+        "last_reason": "Involves early contact and speculation regarding a backup striker rather than a completed deal or confirmed bid."
+      },
+      "url:https://football-italia.net/marotta-refuse-rule-out-january-signing-inter": {
+        "count": 1,
+        "title": "Marotta refuses to rule out January signing: ‘Inter can’t keep conceding so many goals’",
+        "link": "https://football-italia.net/marotta-refuse-rule-out-january-signing-inter",
+        "last_score": 70,
+        "last_reason": "Contains general club comments and reflections from the president rather than a definitive transfer or club decision."
+      },
+      "title:marotta refuses to rule out january signing inter cant keep conceding so many goals": {
+        "count": 1,
+        "title": "Marotta refuses to rule out January signing: ‘Inter can’t keep conceding so many goals’",
+        "link": "https://football-italia.net/marotta-refuse-rule-out-january-signing-inter",
+        "last_score": 70,
+        "last_reason": "Contains general club comments and reflections from the president rather than a definitive transfer or club decision."
+      },
+      "url:https://www.transfermarkt.co.uk/premier-league-transfer-latest-newcastle-want-bundesliga-striker-barco-set-for-serie-a-move/view/news/488436": {
+        "count": 1,
+        "title": "Premier League transfer LATEST: Newcastle want Bundesliga striker, Barco set for Serie A move",
+        "link": "https://www.transfermarkt.co.uk/premier-league-transfer-latest-newcastle-want-bundesliga-striker-barco-set-for-serie-a-move/view/news/488436",
         "last_score": 50,
-        "last_reason": "Initial contact for a player represents early routine transfer speculation rather than a confirmed transfer."
+        "last_reason": "Broad summary of summer spending and vague transfer links rather than concrete, confirmed news."
+      },
+      "title:premier league transfer latest newcastle want bundesliga striker barco set for serie a move": {
+        "count": 1,
+        "title": "Premier League transfer LATEST: Newcastle want Bundesliga striker, Barco set for Serie A move",
+        "link": "https://www.transfermarkt.co.uk/premier-league-transfer-latest-newcastle-want-bundesliga-striker-barco-set-for-serie-a-move/view/news/488436",
+        "last_score": 50,
+        "last_reason": "Broad summary of summer spending and vague transfer links rather than concrete, confirmed news."
       }
     },
     "blacklist": {
@@ -31043,6 +31043,18 @@
         "link": "https://www.football365.com/news/chelsea-malo-gusto-final-verdict-liverpool-man-utd-january",
         "rejections": 2,
         "reason": "Managerial comments on planning to keep a player amidst interest constitute routine transfer speculation and stance statements."
+      },
+      "url:https://thehardtackle.com/transfer-news/2026/12/27/everton-establish-contact-to-sign-sekou-koita": {
+        "title": "Everton establish contact to sign Sekou Koita",
+        "link": "https://thehardtackle.com/transfer-news/2026/12/27/everton-establish-contact-to-sign-sekou-koita",
+        "rejections": 2,
+        "reason": "Involves early contact and speculation regarding a backup striker rather than a completed deal or confirmed bid."
+      },
+      "title:everton establish contact to sign sekou koita": {
+        "title": "Everton establish contact to sign Sekou Koita",
+        "link": "https://thehardtackle.com/transfer-news/2026/12/27/everton-establish-contact-to-sign-sekou-koita",
+        "rejections": 2,
+        "reason": "Involves early contact and speculation regarding a backup striker rather than a completed deal or confirmed bid."
       }
     }
   },
