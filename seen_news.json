@@ -1,11 +1,4 @@
 {
-  "https://www.bbc.co.uk/sport/football/articles/c9m22nxnnl0eo": {
-    "title": "Another collapse and a worrying injury - Palace rue latest costly finale",
-    "normalized_title": "another collapse and a worrying injury - palace rue latest costly finale",
-    "source": "BBC Sport",
-    "published": "2026-12-20T19:13:16+00:00",
-    "sent_at": "2026-12-20T19:16:10.262017+00:00"
-  },
   "https://football-italia.net/manna-napoli-need-players-100-per-cent-focused": {
     "title": "Manna: ‘Napoli need players 100 per cent focused’ as Rrahmani and De Bruyne absent",
     "normalized_title": "manna napoli need players 100 per cent focused as rrahmani and de bruyne absent",
@@ -17796,32 +17789,46 @@
         "last_reason": "Managerial comments confirming a player will stay do not constitute a completed transfer, major bid, or club decision of sufficient magnitude to meet the threshold."
       },
       "url:https://www.football365.com/news/roy-keane-marcus-rashford-man-utd-hero-gary-neville-out": {
-        "count": 1,
+        "count": 2,
         "title": "Keane tells Rashford he can be Man Utd ‘hero’ but Neville wants him ‘out’ with Bayern Munich sniffing",
         "link": "https://www.football365.com/news/roy-keane-marcus-rashford-man-utd-hero-gary-neville-out",
-        "last_score": 43,
-        "last_reason": "Routine pundit opinions and contrasting views on Marcus Rashford do not constitute a major club decision or official transfer news."
+        "last_score": 38,
+        "last_reason": "Pundit opinions and commentary on Marcus Rashford without any official club decision or concrete transfer development."
       },
       "title:keane tells rashford he can be man utd hero but neville wants him out with bayern munich sniffing": {
-        "count": 1,
+        "count": 2,
         "title": "Keane tells Rashford he can be Man Utd ‘hero’ but Neville wants him ‘out’ with Bayern Munich sniffing",
         "link": "https://www.football365.com/news/roy-keane-marcus-rashford-man-utd-hero-gary-neville-out",
-        "last_score": 43,
-        "last_reason": "Routine pundit opinions and contrasting views on Marcus Rashford do not constitute a major club decision or official transfer news."
+        "last_score": 38,
+        "last_reason": "Pundit opinions and commentary on Marcus Rashford without any official club decision or concrete transfer development."
       },
       "url:https://football-italia.net/zenga-slams-man-city-coach-maresca-donnarumma": {
-        "count": 1,
+        "count": 2,
         "title": "Zenga slams Man City coach Maresca for Donnarumma comments",
         "link": "https://football-italia.net/zenga-slams-man-city-coach-maresca-donnarumma",
-        "last_score": 48,
-        "last_reason": "Pundit commentary and media reactions regarding a manager's comments on a goalkeeper represent routine opinion rather than a major news event."
+        "last_score": 43,
+        "last_reason": "Former player commentary and opinions on manager remarks regarding a goalkeeper, constituting generic punditry rather than hard news."
       },
       "title:zenga slams man city coach maresca for donnarumma comments": {
-        "count": 1,
+        "count": 2,
         "title": "Zenga slams Man City coach Maresca for Donnarumma comments",
         "link": "https://football-italia.net/zenga-slams-man-city-coach-maresca-donnarumma",
+        "last_score": 43,
+        "last_reason": "Former player commentary and opinions on manager remarks regarding a goalkeeper, constituting generic punditry rather than hard news."
+      },
+      "url:https://www.bbc.co.uk/sport/football/videos/cqg778zl7rg4o": {
+        "count": 1,
+        "title": "Set up 'not good enough' - Glasner takes blame for Man Utd defeat",
+        "link": "https://www.bbc.co.uk/sport/football/videos/cqg778zl7rg4o",
         "last_score": 48,
-        "last_reason": "Pundit commentary and media reactions regarding a manager's comments on a goalkeeper represent routine opinion rather than a major news event."
+        "last_reason": "Post-match manager reaction and tactical admission after a routine league defeat, lacking major structural news."
+      },
+      "title:set up not good enough - glasner takes blame for man utd defeat": {
+        "count": 1,
+        "title": "Set up 'not good enough' - Glasner takes blame for Man Utd defeat",
+        "link": "https://www.bbc.co.uk/sport/football/videos/cqg778zl7rg4o",
+        "last_score": 48,
+        "last_reason": "Post-match manager reaction and tactical admission after a routine league defeat, lacking major structural news."
       }
     },
     "blacklist": {
@@ -32524,6 +32531,30 @@
         "link": "https://football-italia.net/chiellini-backs-scaroni-time-to-stop-looking",
         "rejections": 2,
         "reason": "Administrative election comments and executive disagreements within a national federation represent routine institutional politics rather than a major governance crisis or decisive development."
+      },
+      "url:https://www.football365.com/news/roy-keane-marcus-rashford-man-utd-hero-gary-neville-out": {
+        "title": "Keane tells Rashford he can be Man Utd ‘hero’ but Neville wants him ‘out’ with Bayern Munich sniffing",
+        "link": "https://www.football365.com/news/roy-keane-marcus-rashford-man-utd-hero-gary-neville-out",
+        "rejections": 2,
+        "reason": "Pundit opinions and commentary on Marcus Rashford without any official club decision or concrete transfer development."
+      },
+      "title:keane tells rashford he can be man utd hero but neville wants him out with bayern munich sniffing": {
+        "title": "Keane tells Rashford he can be Man Utd ‘hero’ but Neville wants him ‘out’ with Bayern Munich sniffing",
+        "link": "https://www.football365.com/news/roy-keane-marcus-rashford-man-utd-hero-gary-neville-out",
+        "rejections": 2,
+        "reason": "Pundit opinions and commentary on Marcus Rashford without any official club decision or concrete transfer development."
+      },
+      "url:https://football-italia.net/zenga-slams-man-city-coach-maresca-donnarumma": {
+        "title": "Zenga slams Man City coach Maresca for Donnarumma comments",
+        "link": "https://football-italia.net/zenga-slams-man-city-coach-maresca-donnarumma",
+        "rejections": 2,
+        "reason": "Former player commentary and opinions on manager remarks regarding a goalkeeper, constituting generic punditry rather than hard news."
+      },
+      "title:zenga slams man city coach maresca for donnarumma comments": {
+        "title": "Zenga slams Man City coach Maresca for Donnarumma comments",
+        "link": "https://football-italia.net/zenga-slams-man-city-coach-maresca-donnarumma",
+        "rejections": 2,
+        "reason": "Former player commentary and opinions on manager remarks regarding a goalkeeper, constituting generic punditry rather than hard news."
       }
     }
   },
