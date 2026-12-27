@@ -1,25 +1,4 @@
 {
-  "https://www.football365.com/news/man-utd-xi-promotion-heroes-stepney-macari": {
-    "title": "Man Utd XI of promotion heroes features Stepney and Macari",
-    "normalized_title": "man utd xi of promotion heroes features stepney and macari",
-    "source": "Football365",
-    "published": "2026-12-20T06:55:31+00:00",
-    "sent_at": "2026-12-20T07:01:30.051392+00:00"
-  },
-  "https://www.caughtoffside.com/2026/12/20/tottenham-yet-to-make-contact-over-striker": {
-    "title": "Tottenham yet to make contact over striker with €100m release clause",
-    "normalized_title": "tottenham yet to make contact over striker with €100m release clause",
-    "source": "CaughtOffside",
-    "published": "2026-12-20T06:58:35+00:00",
-    "sent_at": "2026-12-20T07:01:43.839882+00:00"
-  },
-  "https://football-italia.net/football-italia-juventus-shock-roma-reaction": {
-    "title": "Football Italia Show: Juventus shock Roma, reaction from the Olimpico",
-    "normalized_title": "football italia show juventus shock roma reaction from the olimpico",
-    "source": "Football Italia",
-    "published": "2026-12-20T07:00:00+00:00",
-    "sent_at": "2026-12-20T07:01:53.486882+00:00"
-  },
   "https://www.footballfancast.com/saved-by-gakpo-liverpool-isak-is-bench-bound": {
     "title": "Saved by Gakpo: Liverpool star who lost the ball every 2 touches is bench-bound",
     "normalized_title": "saved by gakpo liverpool star who lost the ball every 2 touches is bench-bound",
@@ -16851,18 +16830,18 @@
         "last_reason": "Brief speculative report about a club ruling out a potential transfer target without a concrete bid or official development."
       },
       "url:https://www.fourfourtwo.com/person/coaches-managers/what-its-like-to-be-a-football-manager-who-gets-sacked-at-christmas": {
-        "count": 1,
+        "count": 2,
         "title": "What it’s like to be a football manager who gets sacked at Christmas?",
         "link": "https://www.fourfourtwo.com/person/coaches-managers/what-its-like-to-be-a-football-manager-who-gets-sacked-at-christmas",
         "last_score": 40,
-        "last_reason": "Evergreen feature and interview about Christmas sackings rather than a breaking club decision or official managerial appointment."
+        "last_reason": "Retrospective and general feature article about managers sacked at Christmas, lacking hard new developmental facts about a current major club decision."
       },
       "title:what its like to be a football manager who gets sacked at christmas": {
-        "count": 1,
+        "count": 2,
         "title": "What it’s like to be a football manager who gets sacked at Christmas?",
         "link": "https://www.fourfourtwo.com/person/coaches-managers/what-its-like-to-be-a-football-manager-who-gets-sacked-at-christmas",
         "last_score": 40,
-        "last_reason": "Evergreen feature and interview about Christmas sackings rather than a breaking club decision or official managerial appointment."
+        "last_reason": "Retrospective and general feature article about managers sacked at Christmas, lacking hard new developmental facts about a current major club decision."
       }
     },
     "blacklist": {
@@ -30005,6 +29984,18 @@
         "link": "https://thehardtackle.com/transfer-news/2026/12/27/chelsea-rule-out-antonio-nusa-move-amid-arsenal-links",
         "rejections": 2,
         "reason": "Brief speculative report about a club ruling out a potential transfer target without a concrete bid or official development."
+      },
+      "url:https://www.fourfourtwo.com/person/coaches-managers/what-its-like-to-be-a-football-manager-who-gets-sacked-at-christmas": {
+        "title": "What it’s like to be a football manager who gets sacked at Christmas?",
+        "link": "https://www.fourfourtwo.com/person/coaches-managers/what-its-like-to-be-a-football-manager-who-gets-sacked-at-christmas",
+        "rejections": 2,
+        "reason": "Retrospective and general feature article about managers sacked at Christmas, lacking hard new developmental facts about a current major club decision."
+      },
+      "title:what its like to be a football manager who gets sacked at christmas": {
+        "title": "What it’s like to be a football manager who gets sacked at Christmas?",
+        "link": "https://www.fourfourtwo.com/person/coaches-managers/what-its-like-to-be-a-football-manager-who-gets-sacked-at-christmas",
+        "rejections": 2,
+        "reason": "Retrospective and general feature article about managers sacked at Christmas, lacking hard new developmental facts about a current major club decision."
       }
     }
   },
