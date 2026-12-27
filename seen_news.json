@@ -17964,18 +17964,18 @@
         "last_reason": "Routine transfer speculation regarding multiple Premier League clubs monitoring a player without concrete bids or official negotiations."
       },
       "url:https://www.bbc.co.uk/sport/football/articles/cwx225xx1xljo": {
-        "count": 1,
+        "count": 2,
         "title": "'I hate myself today' - Glasner 'upset' at Man Utd goals",
         "link": "https://www.bbc.co.uk/sport/football/articles/cwx225xx1xljo",
-        "last_score": 43,
-        "last_reason": "Generic post-match quote from a manager taking blame for a defeat, lacking significant structural news."
+        "last_score": 48,
+        "last_reason": "Generic post-match reaction and quotes from a manager following a defeat, lacking significant structural news."
       },
       "title:i hate myself today - glasner upset at man utd goals": {
-        "count": 1,
+        "count": 2,
         "title": "'I hate myself today' - Glasner 'upset' at Man Utd goals",
         "link": "https://www.bbc.co.uk/sport/football/articles/cwx225xx1xljo",
-        "last_score": 43,
-        "last_reason": "Generic post-match quote from a manager taking blame for a defeat, lacking significant structural news."
+        "last_score": 48,
+        "last_reason": "Generic post-match reaction and quotes from a manager following a defeat, lacking significant structural news."
       },
       "url:https://frenchfootballweekly.com/2026/12/27/real-madrid-huge-twist-in-the-future-of-franco-mastantuono": {
         "count": 1,
@@ -32860,6 +32860,18 @@
         "link": "https://www.caughtoffside.com/2026/12/27/liverpool-send-scouts-to-watch-22-year-old-sensation-on-chelsea-and-tottenham-radar",
         "rejections": 2,
         "reason": "Routine transfer speculation regarding multiple Premier League clubs monitoring a player without concrete bids or official negotiations."
+      },
+      "url:https://www.bbc.co.uk/sport/football/articles/cwx225xx1xljo": {
+        "title": "'I hate myself today' - Glasner 'upset' at Man Utd goals",
+        "link": "https://www.bbc.co.uk/sport/football/articles/cwx225xx1xljo",
+        "rejections": 2,
+        "reason": "Generic post-match reaction and quotes from a manager following a defeat, lacking significant structural news."
+      },
+      "title:i hate myself today - glasner upset at man utd goals": {
+        "title": "'I hate myself today' - Glasner 'upset' at Man Utd goals",
+        "link": "https://www.bbc.co.uk/sport/football/articles/cwx225xx1xljo",
+        "rejections": 2,
+        "reason": "Generic post-match reaction and quotes from a manager following a defeat, lacking significant structural news."
       }
     }
   },
@@ -34927,5 +34939,12 @@
     "source": "Football Italia",
     "published": "2026-12-27T19:56:00+00:00",
     "sent_at": "2026-12-27T20:01:50.797140+00:00"
+  },
+  "https://frenchfootballweekly.com/2026/12/27/real-madrid-huge-twist-in-the-future-of-franco-mastantuono": {
+    "title": "Real Madrid: huge twist in the future of Franco Mastantuono",
+    "normalized_title": "real madrid huge twist in the future of franco mastantuono",
+    "source": "French Football Weekly",
+    "published": "2026-12-27T20:20:21+00:00",
+    "sent_at": "2026-12-27T20:26:08.025816+00:00"
   }
 }
