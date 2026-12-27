@@ -1,18 +1,4 @@
 {
-  "https://www.fourfourtwo.com/person/player/im-at-a-massive-football-club-leeds-can-go-as-far-as-it-wants-but-we-have-to-take-things-step-by-step-jayden-bogle-on-feeling-at-home-and-the-scale-of-leeds-uniteds-ambitions": {
-    "title": "Jayden Bogle on feeling at home and the scale of Leeds United’s ambitions",
-    "normalized_title": "jayden bogle on feeling at home and the scale of leeds uniteds ambitions",
-    "source": "FourFourTwo",
-    "published": "2026-12-20T10:00:00+00:00",
-    "sent_at": "2026-12-20T10:01:15.648105+00:00"
-  },
-  "https://football-italia.net/dybala-rallies-roma-teammates-after-juventus": {
-    "title": "Dybala rallies Roma teammates after Juventus thrashing",
-    "normalized_title": "dybala rallies roma teammates after juventus thrashing",
-    "source": "Football Italia",
-    "published": "2026-12-20T10:00:00+00:00",
-    "sent_at": "2026-12-20T10:01:40.820811+00:00"
-  },
   "https://football-italia.net/milan-como-referee-marinelli-slammed-by-press": {
     "title": "Milan-Como referee Marinelli slammed by Italian media: ‘A disaster’",
     "normalized_title": "milan-como referee marinelli slammed by italian media a disaster",
@@ -16998,18 +16984,60 @@
         "last_reason": "Routine transfer speculation regarding general interest from multiple clubs in Alex Scott without a formal bid or decisive development."
       },
       "url:https://www.football365.com/news/man-utd-romano-schlotterbeck-transfer-update-true": {
-        "count": 1,
+        "count": 2,
         "title": "Romano gives huge Schlotterbeck to Man Utd transfer update: ‘It’s true’",
         "link": "https://www.football365.com/news/man-utd-romano-schlotterbeck-transfer-update-true",
-        "last_score": 58,
-        "last_reason": "Vague transfer interest in Nico Schlotterbeck without confirmed bids, negotiations, or official developments."
+        "last_score": 53,
+        "last_reason": "This is speculative long-term transfer interest for 2027 without a formal bid or negotiation."
       },
       "title:romano gives huge schlotterbeck to man utd transfer update its true": {
-        "count": 1,
+        "count": 2,
         "title": "Romano gives huge Schlotterbeck to Man Utd transfer update: ‘It’s true’",
         "link": "https://www.football365.com/news/man-utd-romano-schlotterbeck-transfer-update-true",
+        "last_score": 53,
+        "last_reason": "This is speculative long-term transfer interest for 2027 without a formal bid or negotiation."
+      },
+      "url:https://www.fourfourtwo.com/person/player/we-should-have-won-with-technology-in-this-day-and-age-thats-a-goal-martin-keown-on-how-his-big-moment-for-england-for-ruined": {
+        "count": 1,
+        "title": "Martin Keown on how his big moment for England for ruined",
+        "link": "https://www.fourfourtwo.com/person/player/we-should-have-won-with-technology-in-this-day-and-age-thats-a-goal-martin-keown-on-how-his-big-moment-for-england-for-ruined",
+        "last_score": 20,
+        "last_reason": "This is a retrospective, nostalgic opinion and interview piece about a past event, lacking current news value."
+      },
+      "title:martin keown on how his big moment for england for ruined": {
+        "count": 1,
+        "title": "Martin Keown on how his big moment for England for ruined",
+        "link": "https://www.fourfourtwo.com/person/player/we-should-have-won-with-technology-in-this-day-and-age-thats-a-goal-martin-keown-on-how-his-big-moment-for-england-for-ruined",
+        "last_score": 20,
+        "last_reason": "This is a retrospective, nostalgic opinion and interview piece about a past event, lacking current news value."
+      },
+      "url:https://thehardtackle.com/transfer-news/2026/12/27/antonio-nusa-in-contact-with-arsenal-players-amid-growing-links": {
+        "count": 1,
+        "title": "Antonio Nusa in contact with Arsenal players amid growing links",
+        "link": "https://thehardtackle.com/transfer-news/2026/12/27/antonio-nusa-in-contact-with-arsenal-players-amid-growing-links",
+        "last_score": 43,
+        "last_reason": "The story is based on vague links and player contact rumours rather than concrete negotiations or official bids."
+      },
+      "title:antonio nusa in contact with arsenal players amid growing links": {
+        "count": 1,
+        "title": "Antonio Nusa in contact with Arsenal players amid growing links",
+        "link": "https://thehardtackle.com/transfer-news/2026/12/27/antonio-nusa-in-contact-with-arsenal-players-amid-growing-links",
+        "last_score": 43,
+        "last_reason": "The story is based on vague links and player contact rumours rather than concrete negotiations or official bids."
+      },
+      "url:https://thehardtackle.com/transfer-news/2026/12/27/liverpool-make-fresh-approach-for-yankuba-minteh-move": {
+        "count": 1,
+        "title": "Liverpool make fresh approach for Yankuba Minteh move",
+        "link": "https://thehardtackle.com/transfer-news/2026/12/27/liverpool-make-fresh-approach-for-yankuba-minteh-move",
         "last_score": 58,
-        "last_reason": "Vague transfer interest in Nico Schlotterbeck without confirmed bids, negotiations, or official developments."
+        "last_reason": "Reports of a fresh approach without confirmed bids, agreement, or official club statements do not meet the high news threshold."
+      },
+      "title:liverpool make fresh approach for yankuba minteh move": {
+        "count": 1,
+        "title": "Liverpool make fresh approach for Yankuba Minteh move",
+        "link": "https://thehardtackle.com/transfer-news/2026/12/27/liverpool-make-fresh-approach-for-yankuba-minteh-move",
+        "last_score": 58,
+        "last_reason": "Reports of a fresh approach without confirmed bids, agreement, or official club statements do not meet the high news threshold."
       }
     },
     "blacklist": {
@@ -30524,6 +30552,18 @@
         "link": "https://www.football365.com/news/arsenal-liverpool-chelsea-alex-scott-transfer-romano",
         "rejections": 2,
         "reason": "Routine transfer speculation regarding general interest from multiple clubs in Alex Scott without a formal bid or decisive development."
+      },
+      "url:https://www.football365.com/news/man-utd-romano-schlotterbeck-transfer-update-true": {
+        "title": "Romano gives huge Schlotterbeck to Man Utd transfer update: ‘It’s true’",
+        "link": "https://www.football365.com/news/man-utd-romano-schlotterbeck-transfer-update-true",
+        "rejections": 2,
+        "reason": "This is speculative long-term transfer interest for 2027 without a formal bid or negotiation."
+      },
+      "title:romano gives huge schlotterbeck to man utd transfer update its true": {
+        "title": "Romano gives huge Schlotterbeck to Man Utd transfer update: ‘It’s true’",
+        "link": "https://www.football365.com/news/man-utd-romano-schlotterbeck-transfer-update-true",
+        "rejections": 2,
+        "reason": "This is speculative long-term transfer interest for 2027 without a formal bid or negotiation."
       }
     }
   },
@@ -32374,5 +32414,12 @@
     "source": "CaughtOffside",
     "published": "2026-12-27T09:43:33+00:00",
     "sent_at": "2026-12-27T09:46:11.968531+00:00"
+  },
+  "https://thehardtackle.com/transfer-news/2026/12/27/bayern-munich-make-approach-for-marcus-rashford-move-manchester-united-define-condition-for-exit": {
+    "title": "Bayern Munich make approach for Marcus Rashford move, Manchester United define condition for exit",
+    "normalized_title": "bayern munich make approach for marcus rashford move manchester united define condition for exit",
+    "source": "The Hard Tackle",
+    "published": "2026-12-27T10:03:39+00:00",
+    "sent_at": "2026-12-27T10:06:04.366767+00:00"
   }
 }
