@@ -1,67 +1,4 @@
 {
-  "https://frenchfootballweekly.com/2026/12/20/bayern-munich-is-secretly-preparing-a-big-move-worth-more-than-e70-million": {
-    "title": "Bayern Munich is secretly preparing a big move worth more than €70 million",
-    "normalized_title": "bayern munich is secretly preparing a big move worth more than €70 million",
-    "source": "French Football Weekly",
-    "published": "2026-12-20T13:20:21+00:00",
-    "sent_at": "2026-12-20T13:21:09.991482+00:00"
-  },
-  "https://football-italia.net/serie-a-fiorentina-1-3-bologna-viola-collapse": {
-    "title": "Serie A | Fiorentina 1-3 Bologna: Viola collapse after red card",
-    "normalized_title": "serie a | fiorentina 1-3 bologna viola collapse after red card",
-    "source": "Football Italia",
-    "published": "2026-12-20T13:29:52+00:00",
-    "sent_at": "2026-12-20T13:31:05.587368+00:00"
-  },
-  "https://www.fourfourtwo.com/competition/watch-arsenal-vs-manchester-united-premier-league-2026-27-free": {
-    "title": "Watch Arsenal vs Manchester United for FREE: Live streams",
-    "normalized_title": "watch arsenal vs manchester united for free live streams",
-    "source": "FourFourTwo",
-    "published": "2026-12-20T13:30:00+00:00",
-    "sent_at": "2026-12-20T13:35:49.800579+00:00"
-  },
-  "https://bulinews.com/vincent-kompany-named-kicker-personality-the-year-for-2026": {
-    "title": "Vincent Kompany named Kicker Personality of the Year for 2026",
-    "normalized_title": "vincent kompany named kicker personality of the year for 2026",
-    "source": "Bulinews",
-    "published": "2026-12-20T13:31:00+00:00",
-    "sent_at": "2026-12-20T13:35:57.503977+00:00"
-  },
-  "https://www.101greatgoals.com/football/premier-league/premier-league-team-news-fresh-injury-blow-for-brobbey": {
-    "title": "Premier League team news: Fresh injury blow for Brobbey",
-    "normalized_title": "premier league team news fresh injury blow for brobbey",
-    "source": "101 Great Goals",
-    "published": "2026-12-20T13:31:13+00:00",
-    "sent_at": "2026-12-20T13:36:04.587979+00:00"
-  },
-  "https://www.footballfancast.com/liverpool-andy-robertson-rio-ngumoha-agrees-bayern-munich-terms": {
-    "title": "Andy Robertson's advice to Rio Ngumoha after Liverpool teenager agrees Bayern Munich terms",
-    "normalized_title": "andy robertsons advice to rio ngumoha after liverpool teenager agrees bayern munich terms",
-    "source": "FootballFanCast",
-    "published": "2026-12-20T13:34:11+00:00",
-    "sent_at": "2026-12-20T13:36:17.829535+00:00"
-  },
-  "https://bulinews.com/confirmed-lineups-freiburg-vfb-stuttgart-1": {
-    "title": "Confirmed lineups: SC Freiburg vs. VfB Stuttgart",
-    "normalized_title": "confirmed lineups sc freiburg vs vfb stuttgart",
-    "source": "Bulinews",
-    "published": "2026-12-20T13:40:00+00:00",
-    "sent_at": "2026-12-20T13:40:56.453568+00:00"
-  },
-  "https://football-italia.net/official-lecce-and-di-francesco-end-contract": {
-    "title": "Official: Lecce and Di Francesco end contract by mutual consent",
-    "normalized_title": "official lecce and di francesco end contract by mutual consent",
-    "source": "Football Italia",
-    "published": "2026-12-20T13:44:37+00:00",
-    "sent_at": "2026-12-20T13:46:01.545013+00:00"
-  },
-  "https://www.football365.com/news/liverpool-rio-ngumoha-bayern-munich-on-one-reason-ready-move-january-claim": {
-    "title": "Liverpool: Rio Ngumoha to Bayern Munich ON for one reason amid ‘ready to move in January’ claim",
-    "normalized_title": "liverpool rio ngumoha to bayern munich on for one reason amid ready to move in january claim",
-    "source": "Football365",
-    "published": "2026-12-20T13:45:59+00:00",
-    "sent_at": "2026-12-20T13:51:01.166102+00:00"
-  },
   "https://www.caughtoffside.com/2026/12/20/man-utd-and-tottenham-offered-chance-to-sign-27-goal-european-goalscoring-sensation": {
     "title": "Man Utd and Tottenham offered chance to sign 27-goal European goalscoring sensation",
     "normalized_title": "man utd and tottenham offered chance to sign 27-goal european goalscoring sensation",
@@ -17229,18 +17166,18 @@
         "last_reason": "This is a match-day viewing and streaming guide, which is explicitly excluded from publication according to editorial rules."
       },
       "url:https://www.101greatgoals.com/news/tip-of-the-day-hearts-chelsea-arsenal-football-treble": {
-        "count": 1,
+        "count": 2,
         "title": "Tip of the Day: Hearts, Chelsea and Arsenal feature in Sunday’s football treble",
         "link": "https://www.101greatgoals.com/news/tip-of-the-day-hearts-chelsea-arsenal-football-treble",
-        "last_score": 23,
-        "last_reason": "This is a routine betting tip and promotional content, which does not meet the publication threshold."
+        "last_score": 18,
+        "last_reason": "Routine betting tips and promotional content, explicitly excluded by editorial rules."
       },
       "title:tip of the day hearts chelsea and arsenal feature in sundays football treble": {
-        "count": 1,
+        "count": 2,
         "title": "Tip of the Day: Hearts, Chelsea and Arsenal feature in Sunday’s football treble",
         "link": "https://www.101greatgoals.com/news/tip-of-the-day-hearts-chelsea-arsenal-football-treble",
-        "last_score": 23,
-        "last_reason": "This is a routine betting tip and promotional content, which does not meet the publication threshold."
+        "last_score": 18,
+        "last_reason": "Routine betting tips and promotional content, explicitly excluded by editorial rules."
       }
     },
     "blacklist": {
@@ -31235,6 +31172,18 @@
         "link": "https://www.fourfourtwo.com/competition/watch-manchester-united-vs-nottingham-forest-premier-league-2026-27-free",
         "rejections": 2,
         "reason": "This is a match-day viewing and streaming guide, which is explicitly excluded from publication according to editorial rules."
+      },
+      "url:https://www.101greatgoals.com/news/tip-of-the-day-hearts-chelsea-arsenal-football-treble": {
+        "title": "Tip of the Day: Hearts, Chelsea and Arsenal feature in Sunday’s football treble",
+        "link": "https://www.101greatgoals.com/news/tip-of-the-day-hearts-chelsea-arsenal-football-treble",
+        "rejections": 2,
+        "reason": "Routine betting tips and promotional content, explicitly excluded by editorial rules."
+      },
+      "title:tip of the day hearts chelsea and arsenal feature in sundays football treble": {
+        "title": "Tip of the Day: Hearts, Chelsea and Arsenal feature in Sunday’s football treble",
+        "link": "https://www.101greatgoals.com/news/tip-of-the-day-hearts-chelsea-arsenal-football-treble",
+        "rejections": 2,
+        "reason": "Routine betting tips and promotional content, explicitly excluded by editorial rules."
       }
     }
   },
@@ -33197,5 +33146,12 @@
     "source": "Football Italia",
     "published": "2026-12-27T12:40:45+00:00",
     "sent_at": "2026-12-27T12:41:19.922857+00:00"
+  },
+  "https://football-italia.net/juventus-open-door-to-yildiz-sale-psg": {
+    "title": "Juventus drop ‘untouchable’ tag on Yildiz as PSG circle",
+    "normalized_title": "juventus drop untouchable tag on yildiz as psg circle",
+    "source": "Football Italia",
+    "published": "2026-12-27T13:45:25+00:00",
+    "sent_at": "2026-12-27T13:56:20.358108+00:00"
   }
 }
