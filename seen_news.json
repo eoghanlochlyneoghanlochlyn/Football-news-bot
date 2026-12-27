@@ -1,11 +1,4 @@
 {
-  "https://football-italia.net/serie-a-atalanta-2-2-napoli-thrilling-draw": {
-    "title": "Serie A | Atalanta 2-2 Napoli: Partenopei twice pegged back in thrilling draw",
-    "normalized_title": "serie a | atalanta 2-2 napoli partenopei twice pegged back in thrilling draw",
-    "source": "Football Italia",
-    "published": "2026-12-20T21:40:50+00:00",
-    "sent_at": "2026-12-20T21:51:08.805479+00:00"
-  },
   "https://football-italia.net/writing-on-wall-allegri-latest-napoli-setback": {
     "title": "Writing on the wall for Allegri after latest Napoli setback: The disappointing numbers",
     "normalized_title": "writing on the wall for allegri after latest napoli setback the disappointing numbers",
@@ -18118,18 +18111,18 @@
         "last_reason": "Standard match report of a league draw affecting league standings, lacking major breaking news value."
       },
       "url:https://www.cbssports.com/soccer/news/are-manchester-united-back-red-devils-out-of-relegation-zone-nottingham-forest-win": {
-        "count": 1,
+        "count": 2,
         "title": "Are Manchester United back? Red Devils climb out of relegation zone with Nottingham Forest win",
         "link": "https://www.cbssports.com/soccer/news/are-manchester-united-back-red-devils-out-of-relegation-zone-nottingham-forest-win",
         "last_score": 58,
-        "last_reason": "Routine match result and summary, does not meet the high threshold for distinctiveness."
+        "last_reason": "Routine match result and league position update without exceptional significance."
       },
       "title:are manchester united back red devils climb out of relegation zone with nottingham forest win": {
-        "count": 1,
+        "count": 2,
         "title": "Are Manchester United back? Red Devils climb out of relegation zone with Nottingham Forest win",
         "link": "https://www.cbssports.com/soccer/news/are-manchester-united-back-red-devils-out-of-relegation-zone-nottingham-forest-win",
         "last_score": 58,
-        "last_reason": "Routine match result and summary, does not meet the high threshold for distinctiveness."
+        "last_reason": "Routine match result and league position update without exceptional significance."
       }
     },
     "blacklist": {
@@ -33180,6 +33173,18 @@
         "link": "https://www.bbc.co.uk/sport/football/videos/c3n0lwww9nkno",
         "rejections": 2,
         "reason": "Standard match report of a league draw affecting league standings, lacking major breaking news value."
+      },
+      "url:https://www.cbssports.com/soccer/news/are-manchester-united-back-red-devils-out-of-relegation-zone-nottingham-forest-win": {
+        "title": "Are Manchester United back? Red Devils climb out of relegation zone with Nottingham Forest win",
+        "link": "https://www.cbssports.com/soccer/news/are-manchester-united-back-red-devils-out-of-relegation-zone-nottingham-forest-win",
+        "rejections": 2,
+        "reason": "Routine match result and league position update without exceptional significance."
+      },
+      "title:are manchester united back red devils climb out of relegation zone with nottingham forest win": {
+        "title": "Are Manchester United back? Red Devils climb out of relegation zone with Nottingham Forest win",
+        "link": "https://www.cbssports.com/soccer/news/are-manchester-united-back-red-devils-out-of-relegation-zone-nottingham-forest-win",
+        "rejections": 2,
+        "reason": "Routine match result and league position update without exceptional significance."
       }
     }
   },
