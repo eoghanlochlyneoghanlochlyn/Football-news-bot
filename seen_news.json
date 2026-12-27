@@ -1,32 +1,4 @@
 {
-  "https://football-italia.net/todays-papers-spallettis-juventus-silence-roma": {
-    "title": "Today’s Papers – Spalletti’s Juventus silence Roma, Gila season over",
-    "normalized_title": "todays papers – spallettis juventus silence roma gila season over",
-    "source": "Football Italia",
-    "published": "2026-12-20T09:00:15+00:00",
-    "sent_at": "2026-12-20T09:01:18.220419+00:00"
-  },
-  "https://as.com/futbol/primera/deportivo-de-la-coruna-real-madrid-en-directo-laliga-ea-sports-hoy-en-vivo-f202612-d": {
-    "title": "Deportivo de la Coruña - Real Madrid, en directo: LaLiga EA Sports, hoy en vivo",
-    "normalized_title": "deportivo de la coruña - real madrid en directo laliga ea sports hoy en vivo",
-    "source": "AS - Real Madrid",
-    "published": "2026-12-20T08:59:43+00:00",
-    "sent_at": "2026-12-20T09:05:48.401418+00:00"
-  },
-  "https://www.fourfourtwo.com/competition/how-to-watch-charlton-v-arsenal-wsl-2026-27": {
-    "title": "How to watch Charlton v Arsenal: Live streams and TV channels for WSL clash",
-    "normalized_title": "how to watch charlton v arsenal live streams and tv channels for wsl clash",
-    "source": "FourFourTwo",
-    "published": "2026-12-20T09:00:00+00:00",
-    "sent_at": "2026-12-20T09:05:56.151543+00:00"
-  },
-  "https://www.fourfourtwo.com/person/player/the-dirtiest-team-ive-played-against-how-estudiantes-used-the-dark-arts-to-kick-george-best-and-manchester-united-off-their-perch": {
-    "title": "How Estudiantes used the dark arts to kick George Best and Manchester United off their perch",
-    "normalized_title": "how estudiantes used the dark arts to kick george best and manchester united off their perch",
-    "source": "FourFourTwo",
-    "published": "2026-12-20T09:00:00+00:00",
-    "sent_at": "2026-12-20T09:06:04.354839+00:00"
-  },
   "https://www.footballfancast.com/because-of-barnes-newcastle-toure-looks-finished-after-brentford": {
     "title": "Because of Barnes: £42m Newcastle star looks finished at SJP after Brentford",
     "normalized_title": "because of barnes £42m newcastle star looks finished at sjp after brentford",
@@ -17031,6 +17003,34 @@
         "link": "https://football-italia.net/maresca-donnarumma-rest-latest-howler",
         "last_score": 68,
         "last_reason": "Discusses post-match manager comments regarding a player's recent mistakes and potential rest, which falls under routine press conference reactions rather than a definitive club decision or disciplinary action."
+      },
+      "url:https://www.fourfourtwo.com/team/i-was-rejected-nine-times-as-a-youngster-then-i-found-myself-winning-the-world-cup-again-with-pele-handing-me-the-trophy-i-could-never-have-imagined-it-cafu-on-his-incredible-career": {
+        "count": 1,
+        "title": "Cafu on his incredible career, including playing in three consecutive World Cup finals",
+        "link": "https://www.fourfourtwo.com/team/i-was-rejected-nine-times-as-a-youngster-then-i-found-myself-winning-the-world-cup-again-with-pele-handing-me-the-trophy-i-could-never-have-imagined-it-cafu-on-his-incredible-career",
+        "last_score": 30,
+        "last_reason": "Retrospective interview piece about Cafu's career, lacking immediate hard news value."
+      },
+      "title:cafu on his incredible career including playing in three consecutive world cup finals": {
+        "count": 1,
+        "title": "Cafu on his incredible career, including playing in three consecutive World Cup finals",
+        "link": "https://www.fourfourtwo.com/team/i-was-rejected-nine-times-as-a-youngster-then-i-found-myself-winning-the-world-cup-again-with-pele-handing-me-the-trophy-i-could-never-have-imagined-it-cafu-on-his-incredible-career",
+        "last_score": 30,
+        "last_reason": "Retrospective interview piece about Cafu's career, lacking immediate hard news value."
+      },
+      "url:https://www.football365.com/news/man-utd-transfer-romano-rennes-decision-selling-aboubakar-nagida": {
+        "count": 1,
+        "title": "Man Utd transfer: Romano reveals Rennes decision on selling Aboubakar Nagida to Red Devils",
+        "link": "https://www.football365.com/news/man-utd-transfer-romano-rennes-decision-selling-aboubakar-nagida",
+        "last_score": 58,
+        "last_reason": "Recycled or vague interest report regarding Manchester United and Mahamadou Nagida without a concrete bid."
+      },
+      "title:man utd transfer romano reveals rennes decision on selling aboubakar nagida to red devils": {
+        "count": 1,
+        "title": "Man Utd transfer: Romano reveals Rennes decision on selling Aboubakar Nagida to Red Devils",
+        "link": "https://www.football365.com/news/man-utd-transfer-romano-rennes-decision-selling-aboubakar-nagida",
+        "last_score": 58,
+        "last_reason": "Recycled or vague interest report regarding Manchester United and Mahamadou Nagida without a concrete bid."
       }
     },
     "blacklist": {
@@ -32285,5 +32285,12 @@
     "source": "Football Italia",
     "published": "2026-12-27T08:49:56+00:00",
     "sent_at": "2026-12-27T08:51:01.422951+00:00"
+  },
+  "https://football-italia.net/psg-opening-offer-yildiz-juventus-ask-price": {
+    "title": "PSG ready to send opening offer for Yildiz as Juventus set asking price",
+    "normalized_title": "psg ready to send opening offer for yildiz as juventus set asking price",
+    "source": "Football Italia",
+    "published": "2026-12-27T09:04:40+00:00",
+    "sent_at": "2026-12-27T09:06:29.808448+00:00"
   }
 }
