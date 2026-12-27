@@ -1,25 +1,4 @@
 {
-  "https://as.com/futbol/recreativo-de-huelva-20-anos-de-una-tragedia-y-una-hazana-inolvidables-f202612-n": {
-    "title": "Recreativo de Huelva: 20 años de una tragedia y una hazaña inolvidables",
-    "normalized_title": "recreativo de huelva 20 años de una tragedia y una hazaña inolvidables",
-    "source": "AS - Real Madrid",
-    "published": "2026-12-20T10:42:19+00:00",
-    "sent_at": "2026-12-20T10:50:59.856908+00:00"
-  },
-  "https://as.com/futbol/primera/que-hay-detras-de-los-pitos-a-marquez-en-el-camp-nou-f202612-n": {
-    "title": "Qué hay detrás de los pitos a Márquez en el Camp Nou",
-    "normalized_title": "qué hay detrás de los pitos a márquez en el camp nou",
-    "source": "AS - Barcelona",
-    "published": "2026-12-20T10:42:58+00:00",
-    "sent_at": "2026-12-20T10:51:15.121880+00:00"
-  },
-  "https://www.football365.com/news/tottenham-transfer-news-rodrigo-bentancur-reaches-decision-exit-boca-juniors-return": {
-    "title": "Rodrigo Bentancur reaches decision on Tottenham exit amid shock Boca Juniors link",
-    "normalized_title": "rodrigo bentancur reaches decision on tottenham exit amid shock boca juniors link",
-    "source": "Football365",
-    "published": "2026-12-20T10:46:53+00:00",
-    "sent_at": "2026-12-20T10:51:27.779057+00:00"
-  },
   "https://www.caughtoffside.com/2026/12/20/chiesa-offered-route-back-to-serie-a-if-liverpool-terms-exit": {
     "title": "Chiesa offered route back to Serie A if Liverpool can agree terms of his exit",
     "normalized_title": "chiesa offered route back to serie a if liverpool can agree terms of his exit",
@@ -17045,6 +17024,20 @@
         "link": "https://bulinews.com/chelsea-offer-aston-villa-loanee-alejandro-garnacho-bayern-munich",
         "last_score": 43,
         "last_reason": "Vague transfer speculation lacking concrete club-to-club negotiations or official announcements."
+      },
+      "url:https://www.caughtoffside.com/2026/12/27/mikel-arteta-explains-mystery-surrounding-arsenal-stars-playing-time": {
+        "count": 1,
+        "title": "Mikel Arteta explains mystery surrounding Arsenal star’s lack of playing time",
+        "link": "https://www.caughtoffside.com/2026/12/27/mikel-arteta-explains-mystery-surrounding-arsenal-stars-playing-time",
+        "last_score": 58,
+        "last_reason": "Manager press-conference quotes explaining a player's lack of playing time and injury history, which falls under routine press coverage."
+      },
+      "title:mikel arteta explains mystery surrounding arsenal stars lack of playing time": {
+        "count": 1,
+        "title": "Mikel Arteta explains mystery surrounding Arsenal star’s lack of playing time",
+        "link": "https://www.caughtoffside.com/2026/12/27/mikel-arteta-explains-mystery-surrounding-arsenal-stars-playing-time",
+        "last_score": 58,
+        "last_reason": "Manager press-conference quotes explaining a player's lack of playing time and injury history, which falls under routine press coverage."
       }
     },
     "blacklist": {
@@ -32545,5 +32538,12 @@
     "source": "CaughtOffside",
     "published": "2026-12-27T10:43:40+00:00",
     "sent_at": "2026-12-27T10:46:06.577677+00:00"
+  },
+  "https://www.football365.com/news/tottenham-trigger-release-clause-espanyol-fernandez-accelerate-transfer": {
+    "title": "Tottenham ready to pay £29m to seal deal for nine-goal striker as they accelerate transfer",
+    "normalized_title": "tottenham ready to pay £29m to seal deal for nine-goal striker as they accelerate transfer",
+    "source": "Football365",
+    "published": "2026-12-27T10:50:18+00:00",
+    "sent_at": "2026-12-27T10:55:59.983179+00:00"
   }
 }
