@@ -17978,18 +17978,18 @@
         "last_reason": "Generic post-match reaction and quotes from a manager following a defeat, lacking significant structural news."
       },
       "url:https://frenchfootballweekly.com/2026/12/27/real-madrid-huge-twist-in-the-future-of-franco-mastantuono": {
-        "count": 1,
+        "count": 2,
         "title": "Real Madrid: huge twist in the future of Franco Mastantuono",
         "link": "https://frenchfootballweekly.com/2026/12/27/real-madrid-huge-twist-in-the-future-of-franco-mastantuono",
-        "last_score": 58,
-        "last_reason": "Vague summary about a player's loan trajectory without definitive club decisions or official transfer actions."
+        "last_score": 53,
+        "last_reason": "Vague clickbait headline and summary about Franco Mastantuono's future without concrete developments or details."
       },
       "title:real madrid huge twist in the future of franco mastantuono": {
-        "count": 1,
+        "count": 2,
         "title": "Real Madrid: huge twist in the future of Franco Mastantuono",
         "link": "https://frenchfootballweekly.com/2026/12/27/real-madrid-huge-twist-in-the-future-of-franco-mastantuono",
-        "last_score": 58,
-        "last_reason": "Vague summary about a player's loan trajectory without definitive club decisions or official transfer actions."
+        "last_score": 53,
+        "last_reason": "Vague clickbait headline and summary about Franco Mastantuono's future without concrete developments or details."
       }
     },
     "blacklist": {
@@ -32872,6 +32872,18 @@
         "link": "https://www.bbc.co.uk/sport/football/articles/cwx225xx1xljo",
         "rejections": 2,
         "reason": "Generic post-match reaction and quotes from a manager following a defeat, lacking significant structural news."
+      },
+      "url:https://frenchfootballweekly.com/2026/12/27/real-madrid-huge-twist-in-the-future-of-franco-mastantuono": {
+        "title": "Real Madrid: huge twist in the future of Franco Mastantuono",
+        "link": "https://frenchfootballweekly.com/2026/12/27/real-madrid-huge-twist-in-the-future-of-franco-mastantuono",
+        "rejections": 2,
+        "reason": "Vague clickbait headline and summary about Franco Mastantuono's future without concrete developments or details."
+      },
+      "title:real madrid huge twist in the future of franco mastantuono": {
+        "title": "Real Madrid: huge twist in the future of Franco Mastantuono",
+        "link": "https://frenchfootballweekly.com/2026/12/27/real-madrid-huge-twist-in-the-future-of-franco-mastantuono",
+        "rejections": 2,
+        "reason": "Vague clickbait headline and summary about Franco Mastantuono's future without concrete developments or details."
       }
     }
   },
