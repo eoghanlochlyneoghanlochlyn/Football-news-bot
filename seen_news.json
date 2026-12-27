@@ -1,18 +1,4 @@
 {
-  "https://bulinews.com/frankfurt-enquire-sporting-defender-georgios-vagiannidis": {
-    "title": "Frankfurt enquire about Sporting defender ahead of January window",
-    "normalized_title": "frankfurt enquire about sporting defender ahead of january window",
-    "source": "Bulinews",
-    "published": "2026-12-20T20:46:00+00:00",
-    "sent_at": "2026-12-20T21:21:06.281112+00:00"
-  },
-  "https://football-italia.net/video-why-mctominay-goal-needed-long-var-check": {
-    "title": "Video: Why McTominay goal needed long VAR check for Atalanta 1-2 Napoli",
-    "normalized_title": "video why mctominay goal needed long var check for atalanta 1-2 napoli",
-    "source": "Football Italia",
-    "published": "2026-12-20T20:53:44+00:00",
-    "sent_at": "2026-12-20T21:31:24.797325+00:00"
-  },
   "https://football-italia.net/serie-a-atalanta-2-2-napoli-thrilling-draw": {
     "title": "Serie A | Atalanta 2-2 Napoli: Partenopei twice pegged back in thrilling draw",
     "normalized_title": "serie a | atalanta 2-2 napoli partenopei twice pegged back in thrilling draw",
@@ -18076,18 +18062,60 @@
         "last_reason": "Generic opinion and post-match commentary on a match result, failing to meet the news threshold."
       },
       "url:https://as.com/futbol/primera/el-psg-da-la-sorpresa-y-se-une-a-atleti-madrid-barca-y-espanyol-en-cuartos-f202612-n": {
-        "count": 1,
+        "count": 2,
         "title": "El PSG da la sorpresa y se une a Atleti, Madrid, Barça y Espanyol, en cuartos",
         "link": "https://as.com/futbol/primera/el-psg-da-la-sorpresa-y-se-une-a-atleti-madrid-barca-y-espanyol-en-cuartos-f202612-n",
-        "last_score": 53,
-        "last_reason": "Youth tournament group stage updates and routine match results, lacking major senior team or official significance."
+        "last_score": 38,
+        "last_reason": "Youth/academy tournament group stage report does not meet the threshold for major senior club news."
       },
       "title:el psg da la sorpresa y se une a atleti madrid barça y espanyol en cuartos": {
-        "count": 1,
+        "count": 2,
         "title": "El PSG da la sorpresa y se une a Atleti, Madrid, Barça y Espanyol, en cuartos",
         "link": "https://as.com/futbol/primera/el-psg-da-la-sorpresa-y-se-une-a-atleti-madrid-barca-y-espanyol-en-cuartos-f202612-n",
-        "last_score": 53,
-        "last_reason": "Youth tournament group stage updates and routine match results, lacking major senior team or official significance."
+        "last_score": 38,
+        "last_reason": "Youth/academy tournament group stage report does not meet the threshold for major senior club news."
+      },
+      "url:https://www.bbc.co.uk/sport/football/videos/cm5y1777qqrpo": {
+        "count": 1,
+        "title": "Joao Pedro scores hat-trick as Chelsea win at Coventry",
+        "link": "https://www.bbc.co.uk/sport/football/videos/cm5y1777qqrpo",
+        "last_score": 48,
+        "last_reason": "Routine match result and summary."
+      },
+      "title:joao pedro scores hat-trick as chelsea win at coventry": {
+        "count": 1,
+        "title": "Joao Pedro scores hat-trick as Chelsea win at Coventry",
+        "link": "https://www.bbc.co.uk/sport/football/videos/cm5y1777qqrpo",
+        "last_score": 48,
+        "last_reason": "Routine match result and summary."
+      },
+      "url:https://www.bbc.co.uk/sport/football/videos/cr3wg3339eeyo": {
+        "count": 1,
+        "title": "Rashford scores stunner as Man Utd beat Forest",
+        "link": "https://www.bbc.co.uk/sport/football/videos/cr3wg3339eeyo",
+        "last_score": 48,
+        "last_reason": "Routine match result and summary."
+      },
+      "title:rashford scores stunner as man utd beat forest": {
+        "count": 1,
+        "title": "Rashford scores stunner as Man Utd beat Forest",
+        "link": "https://www.bbc.co.uk/sport/football/videos/cr3wg3339eeyo",
+        "last_score": 48,
+        "last_reason": "Routine match result and summary."
+      },
+      "url:https://www.bbc.co.uk/sport/football/videos/c3n0lwww9nkno": {
+        "count": 1,
+        "title": "Disasi header earns Palace deserved draw against Arsenal",
+        "link": "https://www.bbc.co.uk/sport/football/videos/c3n0lwww9nkno",
+        "last_score": 48,
+        "last_reason": "Routine match result and summary."
+      },
+      "title:disasi header earns palace deserved draw against arsenal": {
+        "count": 1,
+        "title": "Disasi header earns Palace deserved draw against Arsenal",
+        "link": "https://www.bbc.co.uk/sport/football/videos/c3n0lwww9nkno",
+        "last_score": 48,
+        "last_reason": "Routine match result and summary."
       }
     },
     "blacklist": {
@@ -33090,6 +33118,18 @@
         "link": "https://www.football365.com/news/kai-havertz-benefits-arsenal-var-helping-hand-striker-falls-short",
         "rejections": 2,
         "reason": "Generic opinion and post-match commentary on a match result, failing to meet the news threshold."
+      },
+      "url:https://as.com/futbol/primera/el-psg-da-la-sorpresa-y-se-une-a-atleti-madrid-barca-y-espanyol-en-cuartos-f202612-n": {
+        "title": "El PSG da la sorpresa y se une a Atleti, Madrid, Barça y Espanyol, en cuartos",
+        "link": "https://as.com/futbol/primera/el-psg-da-la-sorpresa-y-se-une-a-atleti-madrid-barca-y-espanyol-en-cuartos-f202612-n",
+        "rejections": 2,
+        "reason": "Youth/academy tournament group stage report does not meet the threshold for major senior club news."
+      },
+      "title:el psg da la sorpresa y se une a atleti madrid barça y espanyol en cuartos": {
+        "title": "El PSG da la sorpresa y se une a Atleti, Madrid, Barça y Espanyol, en cuartos",
+        "link": "https://as.com/futbol/primera/el-psg-da-la-sorpresa-y-se-une-a-atleti-madrid-barca-y-espanyol-en-cuartos-f202612-n",
+        "rejections": 2,
+        "reason": "Youth/academy tournament group stage report does not meet the threshold for major senior club news."
       }
     }
   },
@@ -35178,5 +35218,12 @@
     "source": "BBC Sport",
     "published": "2026-12-27T21:11:37+00:00",
     "sent_at": "2026-12-27T21:16:26.693907+00:00"
+  },
+  "https://www.caughtoffside.com/2026/12/27/liverpool-receive-green-light-for-january-move-after-23-year-old-gives-transfer-approval": {
+    "title": "Liverpool receive green light for January move after 23-year-old gives transfer approval",
+    "normalized_title": "liverpool receive green light for january move after 23-year-old gives transfer approval",
+    "source": "CaughtOffside",
+    "published": "2026-12-27T21:30:00+00:00",
+    "sent_at": "2026-12-27T21:36:16.295070+00:00"
   }
 }
