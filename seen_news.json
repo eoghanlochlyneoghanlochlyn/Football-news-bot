@@ -18244,18 +18244,32 @@
         "last_reason": "The story is a social media nostalgic post about past generations and carries no actual news value."
       },
       "url:https://www.bbc.co.uk/sport/football/videos/cmn00ygz8y07o": {
-        "count": 1,
+        "count": 2,
         "title": "How Rashford gave Man Utd something different in number nine role",
         "link": "https://www.bbc.co.uk/sport/football/videos/cmn00ygz8y07o",
-        "last_score": 28,
-        "last_reason": "The article is a tactical analysis and pundit opinion piece rather than a significant news development."
+        "last_score": 33,
+        "last_reason": "Generic tactical analysis and opinion piece about a player's performance."
       },
       "title:how rashford gave man utd something different in number nine role": {
-        "count": 1,
+        "count": 2,
         "title": "How Rashford gave Man Utd something different in number nine role",
         "link": "https://www.bbc.co.uk/sport/football/videos/cmn00ygz8y07o",
-        "last_score": 28,
-        "last_reason": "The article is a tactical analysis and pundit opinion piece rather than a significant news development."
+        "last_score": 33,
+        "last_reason": "Generic tactical analysis and opinion piece about a player's performance."
+      },
+      "url:https://www.bbc.co.uk/sport/football/articles/ck86634eg437o": {
+        "count": 1,
+        "title": "Two wins and no clean sheets in nine - Arsenal keep giving title rivals hope",
+        "link": "https://www.bbc.co.uk/sport/football/articles/ck86634eg437o",
+        "last_score": 38,
+        "last_reason": "Generic team performance analysis and editorial commentary rather than breaking news."
+      },
+      "title:two wins and no clean sheets in nine - arsenal keep giving title rivals hope": {
+        "count": 1,
+        "title": "Two wins and no clean sheets in nine - Arsenal keep giving title rivals hope",
+        "link": "https://www.bbc.co.uk/sport/football/articles/ck86634eg437o",
+        "last_score": 38,
+        "last_reason": "Generic team performance analysis and editorial commentary rather than breaking news."
       }
     },
     "blacklist": {
@@ -33426,6 +33440,18 @@
         "link": "https://frenchfootballweekly.com/2026/12/27/french-team-paul-pogbas-nostalgic-post-on-the-incredible-1993-generation",
         "rejections": 2,
         "reason": "The story is a social media nostalgic post about past generations and carries no actual news value."
+      },
+      "url:https://www.bbc.co.uk/sport/football/videos/cmn00ygz8y07o": {
+        "title": "How Rashford gave Man Utd something different in number nine role",
+        "link": "https://www.bbc.co.uk/sport/football/videos/cmn00ygz8y07o",
+        "rejections": 2,
+        "reason": "Generic tactical analysis and opinion piece about a player's performance."
+      },
+      "title:how rashford gave man utd something different in number nine role": {
+        "title": "How Rashford gave Man Utd something different in number nine role",
+        "link": "https://www.bbc.co.uk/sport/football/videos/cmn00ygz8y07o",
+        "rejections": 2,
+        "reason": "Generic tactical analysis and opinion piece about a player's performance."
       }
     }
   },
