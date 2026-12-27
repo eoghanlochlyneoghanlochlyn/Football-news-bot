@@ -17122,6 +17122,34 @@
         "link": "https://www.football365.com/news/chelsea-malo-gusto-final-verdict-liverpool-man-utd-january",
         "last_score": 68,
         "last_reason": "The summary is too brief and lacks substantial details regarding the reported transfer verdict concerning Malo Gusto."
+      },
+      "url:https://bulinews.com/bayern-players-return-next-saturday-ahead-friendly-ajax-kenya": {
+        "count": 1,
+        "title": "Bayern players to return next Saturday ahead of friendly with Ajax in Kenya",
+        "link": "https://bulinews.com/bayern-players-return-next-saturday-ahead-friendly-ajax-kenya",
+        "last_score": 48,
+        "last_reason": "Routine training and schedule update regarding Bayern players returning for a friendly, lacking major news value."
+      },
+      "title:bayern players to return next saturday ahead of friendly with ajax in kenya": {
+        "count": 1,
+        "title": "Bayern players to return next Saturday ahead of friendly with Ajax in Kenya",
+        "link": "https://bulinews.com/bayern-players-return-next-saturday-ahead-friendly-ajax-kenya",
+        "last_score": 48,
+        "last_reason": "Routine training and schedule update regarding Bayern players returning for a friendly, lacking major news value."
+      },
+      "url:https://as.com/futbol/internacional/kochen-se-diluye-en-dinamarca-f202612-n": {
+        "count": 1,
+        "title": "Kochen se diluye en Dinamarca",
+        "link": "https://as.com/futbol/internacional/kochen-se-diluye-en-dinamarca-f202612-n",
+        "last_score": 45,
+        "last_reason": "Routine player status update concerning Barcelona loanee Diego Kochen losing his starting spot in Denmark, which falls below the threshold for major news."
+      },
+      "title:kochen se diluye en dinamarca": {
+        "count": 1,
+        "title": "Kochen se diluye en Dinamarca",
+        "link": "https://as.com/futbol/internacional/kochen-se-diluye-en-dinamarca-f202612-n",
+        "last_score": 45,
+        "last_reason": "Routine player status update concerning Barcelona loanee Diego Kochen losing his starting spot in Denmark, which falls below the threshold for major news."
       }
     },
     "blacklist": {
@@ -32908,5 +32936,12 @@
     "source": "Football Italia",
     "published": "2026-12-27T12:25:32+00:00",
     "sent_at": "2026-12-27T12:26:20.433640+00:00"
+  },
+  "https://www.football365.com/news/chelsea-malo-gusto-final-verdict-liverpool-man-utd-january": {
+    "title": "Chelsea reach final verdict on selling Malo Gusto to Liverpool, Man Utd in January",
+    "normalized_title": "chelsea reach final verdict on selling malo gusto to liverpool man utd in january",
+    "source": "Football365",
+    "published": "2026-12-27T12:29:51+00:00",
+    "sent_at": "2026-12-27T12:36:03.335797+00:00"
   }
 }
