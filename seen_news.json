@@ -17733,18 +17733,46 @@
         "last_reason": "Vague transfer rumour without concrete bids or negotiations."
       },
       "url:https://www.football365.com/news/manchester-united-nottingham-forest-relegation-premier-league": {
-        "count": 1,
+        "count": 2,
         "title": "Manchester United might actually survive after all thanks to sides like rubbish Nottingham Forest",
         "link": "https://www.football365.com/news/manchester-united-nottingham-forest-relegation-premier-league",
-        "last_score": 23,
-        "last_reason": "Generic opinion piece rather than hard news."
+        "last_score": 38,
+        "last_reason": "Generic opinion and commentary piece without substantive news value."
       },
       "title:manchester united might actually survive after all thanks to sides like rubbish nottingham forest": {
-        "count": 1,
+        "count": 2,
         "title": "Manchester United might actually survive after all thanks to sides like rubbish Nottingham Forest",
         "link": "https://www.football365.com/news/manchester-united-nottingham-forest-relegation-premier-league",
-        "last_score": 23,
-        "last_reason": "Generic opinion piece rather than hard news."
+        "last_score": 38,
+        "last_reason": "Generic opinion and commentary piece without substantive news value."
+      },
+      "url:https://www.bbc.co.uk/sport/football/articles/cwyvv44ddpyqo": {
+        "count": 1,
+        "title": "Rashford on target in vital Man Utd win - how they rated at Old Trafford",
+        "link": "https://www.bbc.co.uk/sport/football/articles/cwyvv44ddpyqo",
+        "last_score": 28,
+        "last_reason": "Match ratings and routine report which are excluded by editorial rules."
+      },
+      "title:rashford on target in vital man utd win - how they rated at old trafford": {
+        "count": 1,
+        "title": "Rashford on target in vital Man Utd win - how they rated at Old Trafford",
+        "link": "https://www.bbc.co.uk/sport/football/articles/cwyvv44ddpyqo",
+        "last_score": 28,
+        "last_reason": "Match ratings and routine report which are excluded by editorial rules."
+      },
+      "url:https://www.101greatgoals.com/match-reports/manchester-united-2-0-nottingham-forest-report-result-goals": {
+        "count": 1,
+        "title": "Manchester United 2-0 Nottingham Forest: Rashford ends Premier League goal drought as Red Devils climb out of relegation zone",
+        "link": "https://www.101greatgoals.com/match-reports/manchester-united-2-0-nottingham-forest-report-result-goals",
+        "last_score": 33,
+        "last_reason": "Routine match result and wrap-up summary without distinctive news value."
+      },
+      "title:manchester united 2-0 nottingham forest rashford ends premier league goal drought as red devils climb out of relegation zone": {
+        "count": 1,
+        "title": "Manchester United 2-0 Nottingham Forest: Rashford ends Premier League goal drought as Red Devils climb out of relegation zone",
+        "link": "https://www.101greatgoals.com/match-reports/manchester-united-2-0-nottingham-forest-report-result-goals",
+        "last_score": 33,
+        "last_reason": "Routine match result and wrap-up summary without distinctive news value."
       }
     },
     "blacklist": {
@@ -32387,6 +32415,18 @@
         "link": "https://frenchfootballweekly.com/2026/12/27/a-nine-figure-transfer-for-psg",
         "rejections": 2,
         "reason": "Vague transfer rumour without concrete bids or negotiations."
+      },
+      "url:https://www.football365.com/news/manchester-united-nottingham-forest-relegation-premier-league": {
+        "title": "Manchester United might actually survive after all thanks to sides like rubbish Nottingham Forest",
+        "link": "https://www.football365.com/news/manchester-united-nottingham-forest-relegation-premier-league",
+        "rejections": 2,
+        "reason": "Generic opinion and commentary piece without substantive news value."
+      },
+      "title:manchester united might actually survive after all thanks to sides like rubbish nottingham forest": {
+        "title": "Manchester United might actually survive after all thanks to sides like rubbish Nottingham Forest",
+        "link": "https://www.football365.com/news/manchester-united-nottingham-forest-relegation-premier-league",
+        "rejections": 2,
+        "reason": "Generic opinion and commentary piece without substantive news value."
       }
     }
   },
