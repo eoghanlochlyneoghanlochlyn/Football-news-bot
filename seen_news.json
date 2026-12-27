@@ -1,25 +1,4 @@
 {
-  "https://bulinews.com/2-bundesliga-darmstadt-claim-convincing-victory-over-greuther-furth-end-year-high": {
-    "title": "2. Bundesliga: Darmstadt claim convincing victory over Greuther Fürth to end year on a high",
-    "normalized_title": "2 bundesliga darmstadt claim convincing victory over greuther fürth to end year on a high",
-    "source": "Bulinews",
-    "published": "2026-12-20T14:28:00+00:00",
-    "sent_at": "2026-12-20T14:31:18.881352+00:00"
-  },
-  "https://bulinews.com/2-bundesliga-heidenheim-end-2026-comeback-win-over-braunschweig": {
-    "title": "2. Bundesliga: Heidenheim end 2026 with comeback win over Braunschweig",
-    "normalized_title": "2 bundesliga heidenheim end 2026 with comeback win over braunschweig",
-    "source": "Bulinews",
-    "published": "2026-12-20T14:32:00+00:00",
-    "sent_at": "2026-12-20T14:35:54.594360+00:00"
-  },
-  "https://www.football365.com/news/man-utd-striker-offer-revealed-green-light-january-transfer-pochettino-priority": {
-    "title": "Man Utd striker offer revealed with green light given for January transfer as Mauricio Pochettino priority",
-    "normalized_title": "man utd striker offer revealed with green light given for january transfer as mauricio pochettino priority",
-    "source": "Football365",
-    "published": "2026-12-20T14:32:50+00:00",
-    "sent_at": "2026-12-20T14:36:04.429416+00:00"
-  },
   "https://football-italia.net/fiorentina-fans-stage-angry-protest-defeat": {
     "title": "Fiorentina fans stage angry protest after 3-1 defeat",
     "normalized_title": "fiorentina fans stage angry protest after 3-1 defeat",
@@ -17173,18 +17152,60 @@
         "last_reason": "In-match highlight/goal report, excluded per match coverage rules."
       },
       "url:https://www.football365.com/match-preview/crystal-palace-vs-arsenal-prediction-gunners-to-secure-a-narrow-win-at-selhurst-park": {
-        "count": 1,
+        "count": 2,
         "title": "Crystal Palace vs Arsenal prediction: Gunners to secure a narrow win at Selhurst Park",
         "link": "https://www.football365.com/match-preview/crystal-palace-vs-arsenal-prediction-gunners-to-secure-a-narrow-win-at-selhurst-park",
-        "last_score": 28,
-        "last_reason": "Routine match prediction and preview, explicitly excluded."
+        "last_score": 23,
+        "last_reason": "Routine match prediction and team news preview, explicitly excluded by editorial rules."
       },
       "title:crystal palace vs arsenal prediction gunners to secure a narrow win at selhurst park": {
-        "count": 1,
+        "count": 2,
         "title": "Crystal Palace vs Arsenal prediction: Gunners to secure a narrow win at Selhurst Park",
         "link": "https://www.football365.com/match-preview/crystal-palace-vs-arsenal-prediction-gunners-to-secure-a-narrow-win-at-selhurst-park",
-        "last_score": 28,
-        "last_reason": "Routine match prediction and preview, explicitly excluded."
+        "last_score": 23,
+        "last_reason": "Routine match prediction and team news preview, explicitly excluded by editorial rules."
+      },
+      "url:https://www.football365.com/news/liverpool-barcelona-balde-u-turn-january-transfer-man-utd": {
+        "count": 1,
+        "title": "Liverpool: Barcelona star Balde makes U-turn on Reds transfer amid Man Utd interest",
+        "link": "https://www.football365.com/news/liverpool-barcelona-balde-u-turn-january-transfer-man-utd",
+        "last_score": 48,
+        "last_reason": "Vague transfer speculation about a player rejecting interest to stay at their current club."
+      },
+      "title:liverpool barcelona star balde makes u-turn on reds transfer amid man utd interest": {
+        "count": 1,
+        "title": "Liverpool: Barcelona star Balde makes U-turn on Reds transfer amid Man Utd interest",
+        "link": "https://www.football365.com/news/liverpool-barcelona-balde-u-turn-january-transfer-man-utd",
+        "last_score": 48,
+        "last_reason": "Vague transfer speculation about a player rejecting interest to stay at their current club."
+      },
+      "url:https://www.football365.com/news/tottenham-new-secret-weapon-piero-ausilio-marcus-thuram": {
+        "count": 1,
+        "title": "Tottenham have new secret weapon with chase for in-form Serie A striker on",
+        "link": "https://www.football365.com/news/tottenham-new-secret-weapon-piero-ausilio-marcus-thuram",
+        "last_score": 30,
+        "last_reason": "Vague transfer report lacking specific details or concrete developments."
+      },
+      "title:tottenham have new secret weapon with chase for in-form serie a striker on": {
+        "count": 1,
+        "title": "Tottenham have new secret weapon with chase for in-form Serie A striker on",
+        "link": "https://www.football365.com/news/tottenham-new-secret-weapon-piero-ausilio-marcus-thuram",
+        "last_score": 30,
+        "last_reason": "Vague transfer report lacking specific details or concrete developments."
+      },
+      "url:https://bulinews.com/worked-really-well-together-fullkrug-fondly-recalls-werder-partnership-birmingham-ducksch": {
+        "count": 1,
+        "title": "“We worked really well together” – Füllkrug fondly recalls Werder partnership with Birmingham’s Ducksch",
+        "link": "https://bulinews.com/worked-really-well-together-fullkrug-fondly-recalls-werder-partnership-birmingham-ducksch",
+        "last_score": 10,
+        "last_reason": "Routine nostalgic interview quotes, explicitly excluded by editorial rules."
+      },
+      "title:we worked really well together – füllkrug fondly recalls werder partnership with birminghams ducksch": {
+        "count": 1,
+        "title": "“We worked really well together” – Füllkrug fondly recalls Werder partnership with Birmingham’s Ducksch",
+        "link": "https://bulinews.com/worked-really-well-together-fullkrug-fondly-recalls-werder-partnership-birmingham-ducksch",
+        "last_score": 10,
+        "last_reason": "Routine nostalgic interview quotes, explicitly excluded by editorial rules."
       }
     },
     "blacklist": {
@@ -31215,6 +31236,18 @@
         "link": "https://www.101greatgoals.com/news/watch-joao-pedro-fires-chelsea-ahead-coventry",
         "rejections": 2,
         "reason": "In-match highlight/goal report, excluded per match coverage rules."
+      },
+      "url:https://www.football365.com/match-preview/crystal-palace-vs-arsenal-prediction-gunners-to-secure-a-narrow-win-at-selhurst-park": {
+        "title": "Crystal Palace vs Arsenal prediction: Gunners to secure a narrow win at Selhurst Park",
+        "link": "https://www.football365.com/match-preview/crystal-palace-vs-arsenal-prediction-gunners-to-secure-a-narrow-win-at-selhurst-park",
+        "rejections": 2,
+        "reason": "Routine match prediction and team news preview, explicitly excluded by editorial rules."
+      },
+      "title:crystal palace vs arsenal prediction gunners to secure a narrow win at selhurst park": {
+        "title": "Crystal Palace vs Arsenal prediction: Gunners to secure a narrow win at Selhurst Park",
+        "link": "https://www.football365.com/match-preview/crystal-palace-vs-arsenal-prediction-gunners-to-secure-a-narrow-win-at-selhurst-park",
+        "rejections": 2,
+        "reason": "Routine match prediction and team news preview, explicitly excluded by editorial rules."
       }
     }
   },
