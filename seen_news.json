@@ -1,11 +1,4 @@
 {
-  "https://www.bbc.co.uk/sport/football/articles/cj200r4ev26po": {
-    "title": "Man Utd hit rock bottom but Pochettino sure 'disaster' only temporary",
-    "normalized_title": "man utd hit rock bottom but pochettino sure disaster only temporary",
-    "source": "BBC Sport",
-    "published": "2026-12-20T21:04:39+00:00",
-    "sent_at": "2026-12-20T21:16:05.036855+00:00"
-  },
   "https://bulinews.com/frankfurt-enquire-sporting-defender-georgios-vagiannidis": {
     "title": "Frankfurt enquire about Sporting defender ahead of January window",
     "normalized_title": "frankfurt enquire about sporting defender ahead of january window",
@@ -18025,6 +18018,20 @@
         "link": "https://www.101greatgoals.com/match-reports/crystal-palace-1-1-arsenal-report-result-goals",
         "last_score": 53,
         "last_reason": "The supplied summary is too vague and functions as a routine match report overview rather than highlighting a significant news event meeting the threshold."
+      },
+      "url:https://www.bbc.co.uk/sport/football/articles/cr744enppxeeo": {
+        "count": 1,
+        "title": "Disasi defiant, Tzolis struggles - Palace v Arsenal ratings",
+        "link": "https://www.bbc.co.uk/sport/football/articles/cr744enppxeeo",
+        "last_score": 43,
+        "last_reason": "Player ratings are explicitly excluded as generic opinion and tactical analysis."
+      },
+      "title:disasi defiant tzolis struggles - palace v arsenal ratings": {
+        "count": 1,
+        "title": "Disasi defiant, Tzolis struggles - Palace v Arsenal ratings",
+        "link": "https://www.bbc.co.uk/sport/football/articles/cr744enppxeeo",
+        "last_score": 43,
+        "last_reason": "Player ratings are explicitly excluded as generic opinion and tactical analysis."
       }
     },
     "blacklist": {
@@ -35041,5 +35048,19 @@
     "source": "French Football Weekly",
     "published": "2026-12-27T20:20:21+00:00",
     "sent_at": "2026-12-27T20:26:08.025816+00:00"
+  },
+  "https://www.101greatgoals.com/match-reports/crystal-palace-1-1-arsenal-report-result-goals": {
+    "title": "Crystal Palace 1-1 Arsenal: Gunners falter as Disasi earns point after controversial Havertz strike",
+    "normalized_title": "crystal palace 1-1 arsenal gunners falter as disasi earns point after controversial havertz strike",
+    "source": "101 Great Goals",
+    "published": "2026-12-27T21:08:03+00:00",
+    "sent_at": "2026-12-27T21:16:15.276283+00:00"
+  },
+  "https://www.bbc.co.uk/sport/football/articles/cqn44m149vjro": {
+    "title": "Rashford ends two-year wait for Man Utd goal - but no corner turned yet",
+    "normalized_title": "rashford ends two-year wait for man utd goal - but no corner turned yet",
+    "source": "BBC Sport",
+    "published": "2026-12-27T21:11:37+00:00",
+    "sent_at": "2026-12-27T21:16:26.693907+00:00"
   }
 }
