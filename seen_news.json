@@ -18461,32 +18461,32 @@
         "last_reason": "The summary relies on vague speculation about winter transfer window plans without concrete bids, negotiations, or official announcements."
       },
       "url:https://thehardtackle.com/transfer-news/2026/12/28/bayern-munich-psg-sounded-out-for-marcus-rashford-move-deal-being-considered": {
-        "count": 1,
+        "count": 2,
         "title": "Bayern Munich, PSG sounded out for Marcus Rashford move, deal being considered",
         "link": "https://thehardtackle.com/transfer-news/2026/12/28/bayern-munich-psg-sounded-out-for-marcus-rashford-move-deal-being-considered",
         "last_score": 58,
-        "last_reason": "Routine transfer speculation regarding interest from Bayern Munich and PSG without any confirmed bids or negotiations."
+        "last_reason": "Routine transfer speculation regarding interest from Bayern Munich and PSG without any official bids or confirmed negotiations."
       },
       "title:bayern munich psg sounded out for marcus rashford move deal being considered": {
-        "count": 1,
+        "count": 2,
         "title": "Bayern Munich, PSG sounded out for Marcus Rashford move, deal being considered",
         "link": "https://thehardtackle.com/transfer-news/2026/12/28/bayern-munich-psg-sounded-out-for-marcus-rashford-move-deal-being-considered",
         "last_score": 58,
-        "last_reason": "Routine transfer speculation regarding interest from Bayern Munich and PSG without any confirmed bids or negotiations."
+        "last_reason": "Routine transfer speculation regarding interest from Bayern Munich and PSG without any official bids or confirmed negotiations."
       },
       "url:https://thehardtackle.com/news/2026/12/28/fulham-dreaming-of-eddie-howe-as-alvaro-arbeloa-replacement-vitor-pereira-also-eyed": {
-        "count": 1,
+        "count": 2,
         "title": "Fulham dreaming of Eddie Howe as Alvaro Arbeloa replacement, Vitor Pereira also eyed",
         "link": "https://thehardtackle.com/news/2026/12/28/fulham-dreaming-of-eddie-howe-as-alvaro-arbeloa-replacement-vitor-pereira-also-eyed",
-        "last_score": 40,
-        "last_reason": "Speculative managerial gossip and dreams of appointment without any official club decision or concrete negotiations."
+        "last_score": 45,
+        "last_reason": "Pure managerial speculation and dream targets without any actual club decision, dismissal, or formal approach."
       },
       "title:fulham dreaming of eddie howe as alvaro arbeloa replacement vitor pereira also eyed": {
-        "count": 1,
+        "count": 2,
         "title": "Fulham dreaming of Eddie Howe as Alvaro Arbeloa replacement, Vitor Pereira also eyed",
         "link": "https://thehardtackle.com/news/2026/12/28/fulham-dreaming-of-eddie-howe-as-alvaro-arbeloa-replacement-vitor-pereira-also-eyed",
-        "last_score": 40,
-        "last_reason": "Speculative managerial gossip and dreams of appointment without any official club decision or concrete negotiations."
+        "last_score": 45,
+        "last_reason": "Pure managerial speculation and dream targets without any actual club decision, dismissal, or formal approach."
       }
     },
     "blacklist": {
@@ -33837,6 +33837,30 @@
         "link": "https://frenchfootballweekly.com/2026/12/28/man-utd-pochettino-cash-in-the-winter-transfer-window",
         "rejections": 2,
         "reason": "The summary relies on vague speculation about winter transfer window plans without concrete bids, negotiations, or official announcements."
+      },
+      "url:https://thehardtackle.com/transfer-news/2026/12/28/bayern-munich-psg-sounded-out-for-marcus-rashford-move-deal-being-considered": {
+        "title": "Bayern Munich, PSG sounded out for Marcus Rashford move, deal being considered",
+        "link": "https://thehardtackle.com/transfer-news/2026/12/28/bayern-munich-psg-sounded-out-for-marcus-rashford-move-deal-being-considered",
+        "rejections": 2,
+        "reason": "Routine transfer speculation regarding interest from Bayern Munich and PSG without any official bids or confirmed negotiations."
+      },
+      "title:bayern munich psg sounded out for marcus rashford move deal being considered": {
+        "title": "Bayern Munich, PSG sounded out for Marcus Rashford move, deal being considered",
+        "link": "https://thehardtackle.com/transfer-news/2026/12/28/bayern-munich-psg-sounded-out-for-marcus-rashford-move-deal-being-considered",
+        "rejections": 2,
+        "reason": "Routine transfer speculation regarding interest from Bayern Munich and PSG without any official bids or confirmed negotiations."
+      },
+      "url:https://thehardtackle.com/news/2026/12/28/fulham-dreaming-of-eddie-howe-as-alvaro-arbeloa-replacement-vitor-pereira-also-eyed": {
+        "title": "Fulham dreaming of Eddie Howe as Alvaro Arbeloa replacement, Vitor Pereira also eyed",
+        "link": "https://thehardtackle.com/news/2026/12/28/fulham-dreaming-of-eddie-howe-as-alvaro-arbeloa-replacement-vitor-pereira-also-eyed",
+        "rejections": 2,
+        "reason": "Pure managerial speculation and dream targets without any actual club decision, dismissal, or formal approach."
+      },
+      "title:fulham dreaming of eddie howe as alvaro arbeloa replacement vitor pereira also eyed": {
+        "title": "Fulham dreaming of Eddie Howe as Alvaro Arbeloa replacement, Vitor Pereira also eyed",
+        "link": "https://thehardtackle.com/news/2026/12/28/fulham-dreaming-of-eddie-howe-as-alvaro-arbeloa-replacement-vitor-pereira-also-eyed",
+        "rejections": 2,
+        "reason": "Pure managerial speculation and dream targets without any actual club decision, dismissal, or formal approach."
       }
     }
   },
