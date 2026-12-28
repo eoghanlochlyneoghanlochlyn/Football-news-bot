@@ -18909,18 +18909,46 @@
         "last_reason": "Routine transfer speculation regarding vague interest and denied talks rather than a concrete bid or official agreement."
       },
       "url:https://www.caughtoffside.com/2026/12/28/just-in-man-united-chelsea-dealt-blow-21-year-old-striker": {
-        "count": 1,
+        "count": 2,
         "title": "Just in: Man United and Chelsea dealt blow in pursuit of 21-year-old striker",
         "link": "https://www.caughtoffside.com/2026/12/28/just-in-man-united-chelsea-dealt-blow-21-year-old-striker",
-        "last_score": 68,
-        "last_reason": "Transfer speculation about a club deciding against selling a player in the near future, lacking an official bid or completed deal."
+        "last_score": 63,
+        "last_reason": "Routine transfer speculation regarding a player's potential move and club stance without a confirmed bid or agreement."
       },
       "title:just in man united and chelsea dealt blow in pursuit of 21-year-old striker": {
-        "count": 1,
+        "count": 2,
         "title": "Just in: Man United and Chelsea dealt blow in pursuit of 21-year-old striker",
         "link": "https://www.caughtoffside.com/2026/12/28/just-in-man-united-chelsea-dealt-blow-21-year-old-striker",
+        "last_score": 63,
+        "last_reason": "Routine transfer speculation regarding a player's potential move and club stance without a confirmed bid or agreement."
+      },
+      "url:https://as.com/futbol/el-dia-que-cambio-la-carrera-de-raphinha-f202612-n": {
+        "count": 1,
+        "title": "El día que cambió la carrera de Raphinha",
+        "link": "https://as.com/futbol/el-dia-que-cambio-la-carrera-de-raphinha-f202612-n",
+        "last_score": 30,
+        "last_reason": "Retrospective tactical and career feature article without hard news value."
+      },
+      "title:el día que cambió la carrera de raphinha": {
+        "count": 1,
+        "title": "El día que cambió la carrera de Raphinha",
+        "link": "https://as.com/futbol/el-dia-que-cambio-la-carrera-de-raphinha-f202612-n",
+        "last_score": 30,
+        "last_reason": "Retrospective tactical and career feature article without hard news value."
+      },
+      "url:https://www.caughtoffside.com/2026/12/28/chelsea-could-offer-favourable-transfer-terms-garnacho-exit": {
+        "count": 1,
+        "title": "Chelsea could offer favourable transfer terms to facilitate Alejandro Garnacho exit",
+        "link": "https://www.caughtoffside.com/2026/12/28/chelsea-could-offer-favourable-transfer-terms-garnacho-exit",
         "last_score": 68,
-        "last_reason": "Transfer speculation about a club deciding against selling a player in the near future, lacking an official bid or completed deal."
+        "last_reason": "Speculative transfer reports and enquiries regarding a loan exit, lacking a confirmed agreement or official bid."
+      },
+      "title:chelsea could offer favourable transfer terms to facilitate alejandro garnacho exit": {
+        "count": 1,
+        "title": "Chelsea could offer favourable transfer terms to facilitate Alejandro Garnacho exit",
+        "link": "https://www.caughtoffside.com/2026/12/28/chelsea-could-offer-favourable-transfer-terms-garnacho-exit",
+        "last_score": 68,
+        "last_reason": "Speculative transfer reports and enquiries regarding a loan exit, lacking a confirmed agreement or official bid."
       }
     },
     "blacklist": {
@@ -34691,15 +34719,20 @@
         "link": "https://www.caughtoffside.com/2026/12/28/report-arsenal-handed-fresh-encouragement-serie-a-star",
         "rejections": 2,
         "reason": "Routine transfer speculation regarding vague interest and denied talks rather than a concrete bid or official agreement."
+      },
+      "url:https://www.caughtoffside.com/2026/12/28/just-in-man-united-chelsea-dealt-blow-21-year-old-striker": {
+        "title": "Just in: Man United and Chelsea dealt blow in pursuit of 21-year-old striker",
+        "link": "https://www.caughtoffside.com/2026/12/28/just-in-man-united-chelsea-dealt-blow-21-year-old-striker",
+        "rejections": 2,
+        "reason": "Routine transfer speculation regarding a player's potential move and club stance without a confirmed bid or agreement."
+      },
+      "title:just in man united and chelsea dealt blow in pursuit of 21-year-old striker": {
+        "title": "Just in: Man United and Chelsea dealt blow in pursuit of 21-year-old striker",
+        "link": "https://www.caughtoffside.com/2026/12/28/just-in-man-united-chelsea-dealt-blow-21-year-old-striker",
+        "rejections": 2,
+        "reason": "Routine transfer speculation regarding a player's potential move and club stance without a confirmed bid or agreement."
       }
     }
-  },
-  "https://www.football365.com/news/liverpool-romano-working-on-camara-monaco-realistic-january-transfer": {
-    "title": "Romano reveals Liverpool are ‘working on’ £58m signing in ‘realistic’ January transfer",
-    "normalized_title": "romano reveals liverpool are working on £58m signing in realistic january transfer",
-    "source": "Football365",
-    "published": "2026-12-21T08:48:33+00:00",
-    "sent_at": "2026-12-21T08:51:14.357057+00:00"
   },
   "https://football-italia.net/how-allegri-responded-de-laurentiis-phone-call": {
     "title": "How Allegri responded to De Laurentiis’ phone call live on TV",
