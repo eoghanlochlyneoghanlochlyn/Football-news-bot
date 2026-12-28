@@ -18517,18 +18517,18 @@
         "last_reason": "The story covers a charity gala dinner held by the Real Madrid Foundation, which is a promotional and social event rather than significant sporting news."
       },
       "url:https://www.caughtoffside.com/2026/12/28/romano-defender-man-united-recruitment-chief-wants-sign": {
-        "count": 1,
+        "count": 2,
         "title": "“Top player”: Romano names defender Man United recruitment chief wants to sign",
         "link": "https://www.caughtoffside.com/2026/12/28/romano-defender-man-united-recruitment-chief-wants-sign",
         "last_score": 68,
-        "last_reason": "This is routine transfer speculation about potential interest and internal recruitment discussions without a confirmed bid or decisive negotiation."
+        "last_reason": "The report only covers routine transfer interest and internal exploration without a confirmed bid, agreement, or decisive negotiation."
       },
       "title:top player romano names defender man united recruitment chief wants to sign": {
-        "count": 1,
+        "count": 2,
         "title": "“Top player”: Romano names defender Man United recruitment chief wants to sign",
         "link": "https://www.caughtoffside.com/2026/12/28/romano-defender-man-united-recruitment-chief-wants-sign",
         "last_score": 68,
-        "last_reason": "This is routine transfer speculation about potential interest and internal recruitment discussions without a confirmed bid or decisive negotiation."
+        "last_reason": "The report only covers routine transfer interest and internal exploration without a confirmed bid, agreement, or decisive negotiation."
       }
     },
     "blacklist": {
@@ -33963,15 +33963,20 @@
         "link": "https://as.com/futbol/primera/el-real-madrid-mas-solidario-f202612-n",
         "rejections": 2,
         "reason": "The story covers a charity gala dinner held by the Real Madrid Foundation, which is a promotional and social event rather than significant sporting news."
+      },
+      "url:https://www.caughtoffside.com/2026/12/28/romano-defender-man-united-recruitment-chief-wants-sign": {
+        "title": "“Top player”: Romano names defender Man United recruitment chief wants to sign",
+        "link": "https://www.caughtoffside.com/2026/12/28/romano-defender-man-united-recruitment-chief-wants-sign",
+        "rejections": 2,
+        "reason": "The report only covers routine transfer interest and internal exploration without a confirmed bid, agreement, or decisive negotiation."
+      },
+      "title:top player romano names defender man united recruitment chief wants to sign": {
+        "title": "“Top player”: Romano names defender Man United recruitment chief wants to sign",
+        "link": "https://www.caughtoffside.com/2026/12/28/romano-defender-man-united-recruitment-chief-wants-sign",
+        "rejections": 2,
+        "reason": "The report only covers routine transfer interest and internal exploration without a confirmed bid, agreement, or decisive negotiation."
       }
     }
-  },
-  "https://www.caughtoffside.com/2026/12/21/bruno-fernandes-big-man-united-claim-after-latest-defeat": {
-    "title": "“It won’t happen” – Bruno Fernandes makes big Man United claim after latest defeat",
-    "normalized_title": "it wont happen – bruno fernandes makes big man united claim after latest defeat",
-    "source": "CaughtOffside",
-    "published": "2026-12-21T06:34:17+00:00",
-    "sent_at": "2026-12-21T06:41:18.146015+00:00"
   },
   "https://thehardtackle.com/transfer-news/2026/12/21/manchester-united-increasingly-unlikely-to-sign-donyell-malen-in-january": {
     "title": "Manchester United increasingly unlikely to sign Donyell Malen in January",
