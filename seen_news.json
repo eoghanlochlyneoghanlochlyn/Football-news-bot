@@ -20295,46 +20295,74 @@
         "last_reason": "Vague transfer interest and routine speculation without advanced negotiations or official bids."
       },
       "url:https://www.footballfancast.com/leeds-can-replace-gruev-by-unleashing-thorp-arch-cresswell": {
-        "count": 1,
+        "count": 2,
         "title": "Leeds can finally replace Gruev by unleashing Thorp Arch teen",
         "link": "https://www.footballfancast.com/leeds-can-replace-gruev-by-unleashing-thorp-arch-cresswell",
         "last_score": 30,
-        "last_reason": "Opinion piece/tactical speculation about replacing a player with a youth prospect, lacking hard news value."
+        "last_reason": "Opinion piece/speculation about squad rotation and youth players, containing no concrete news or official club announcements."
       },
       "title:leeds can finally replace gruev by unleashing thorp arch teen": {
-        "count": 1,
+        "count": 2,
         "title": "Leeds can finally replace Gruev by unleashing Thorp Arch teen",
         "link": "https://www.footballfancast.com/leeds-can-replace-gruev-by-unleashing-thorp-arch-cresswell",
         "last_score": 30,
-        "last_reason": "Opinion piece/tactical speculation about replacing a player with a youth prospect, lacking hard news value."
+        "last_reason": "Opinion piece/speculation about squad rotation and youth players, containing no concrete news or official club announcements."
       },
       "url:https://www.footballfancast.com/everton-next-manager-eddie-howe-david-moyes-stance": {
-        "count": 1,
+        "count": 2,
         "title": "Everton decision-makers set sights on English manager with David Moyes stance clear",
         "link": "https://www.footballfancast.com/everton-next-manager-eddie-howe-david-moyes-stance",
-        "last_score": 45,
-        "last_reason": "Vague speculation regarding Everton owners' thoughts on David Moyes without confirmed club action or official announcements."
+        "last_score": 55,
+        "last_reason": "Vague report about owners having second thoughts and potential successors, lacking definitive decisions or official club statements."
       },
       "title:everton decision-makers set sights on english manager with david moyes stance clear": {
-        "count": 1,
+        "count": 2,
         "title": "Everton decision-makers set sights on English manager with David Moyes stance clear",
         "link": "https://www.footballfancast.com/everton-next-manager-eddie-howe-david-moyes-stance",
-        "last_score": 45,
-        "last_reason": "Vague speculation regarding Everton owners' thoughts on David Moyes without confirmed club action or official announcements."
+        "last_score": 55,
+        "last_reason": "Vague report about owners having second thoughts and potential successors, lacking definitive decisions or official club statements."
       },
       "url:https://frenchfootballweekly.com/2026/12/28/lecce-wants-to-entrust-its-bench-to-leonardo-bonucci": {
-        "count": 1,
+        "count": 2,
         "title": "Lecce wants to entrust its bench to Leonardo Bonucci",
         "link": "https://frenchfootballweekly.com/2026/12/28/lecce-wants-to-entrust-its-bench-to-leonardo-bonucci",
-        "last_score": 68,
-        "last_reason": "Preliminary report that Lecce wants to hire Leonardo Bonucci as head coach, but lacks sufficient confirmed details of a finalized appointment."
+        "last_score": 60,
+        "last_reason": "Speculative report that a club wants to hire a retired player as head coach, with no official appointment confirmed in the text."
       },
       "title:lecce wants to entrust its bench to leonardo bonucci": {
-        "count": 1,
+        "count": 2,
         "title": "Lecce wants to entrust its bench to Leonardo Bonucci",
         "link": "https://frenchfootballweekly.com/2026/12/28/lecce-wants-to-entrust-its-bench-to-leonardo-bonucci",
+        "last_score": 60,
+        "last_reason": "Speculative report that a club wants to hire a retired player as head coach, with no official appointment confirmed in the text."
+      },
+      "url:https://football-italia.net/napoli-manna-invite-besiktas-rrahmani-politano": {
+        "count": 1,
+        "title": "Napoli director Manna inviting Besiktas bids for Rrahmani and Politano",
+        "link": "https://football-italia.net/napoli-manna-invite-besiktas-rrahmani-politano",
         "last_score": 68,
-        "last_reason": "Preliminary report that Lecce wants to hire Leonardo Bonucci as head coach, but lacks sufficient confirmed details of a finalized appointment."
+        "last_reason": "Reports ongoing discussions and comments from a director regarding a potential transfer valuation, but no formal agreement or signed transfer has occurred."
+      },
+      "title:napoli director manna inviting besiktas bids for rrahmani and politano": {
+        "count": 1,
+        "title": "Napoli director Manna inviting Besiktas bids for Rrahmani and Politano",
+        "link": "https://football-italia.net/napoli-manna-invite-besiktas-rrahmani-politano",
+        "last_score": 68,
+        "last_reason": "Reports ongoing discussions and comments from a director regarding a potential transfer valuation, but no formal agreement or signed transfer has occurred."
+      },
+      "url:https://bulinews.com/german-source-confirms-dortmund-interest-lazio-midfielder": {
+        "count": 1,
+        "title": "German source confirms Dortmund's interest in Lazio midfielder",
+        "link": "https://bulinews.com/german-source-confirms-dortmund-interest-lazio-midfielder",
+        "last_score": 40,
+        "last_reason": "Vague mention of interest in a midfielder without details of a concrete offer, negotiation, or official development."
+      },
+      "title:german source confirms dortmunds interest in lazio midfielder": {
+        "count": 1,
+        "title": "German source confirms Dortmund's interest in Lazio midfielder",
+        "link": "https://bulinews.com/german-source-confirms-dortmund-interest-lazio-midfielder",
+        "last_score": 40,
+        "last_reason": "Vague mention of interest in a midfielder without details of a concrete offer, negotiation, or official development."
       }
     },
     "blacklist": {
@@ -37221,6 +37249,42 @@
         "link": "https://www.footballfancast.com/tottenham-very-keen-on-signing-arthur-dias-agent-transfer-talks",
         "rejections": 2,
         "reason": "Vague transfer interest and routine speculation without advanced negotiations or official bids."
+      },
+      "url:https://www.footballfancast.com/leeds-can-replace-gruev-by-unleashing-thorp-arch-cresswell": {
+        "title": "Leeds can finally replace Gruev by unleashing Thorp Arch teen",
+        "link": "https://www.footballfancast.com/leeds-can-replace-gruev-by-unleashing-thorp-arch-cresswell",
+        "rejections": 2,
+        "reason": "Opinion piece/speculation about squad rotation and youth players, containing no concrete news or official club announcements."
+      },
+      "title:leeds can finally replace gruev by unleashing thorp arch teen": {
+        "title": "Leeds can finally replace Gruev by unleashing Thorp Arch teen",
+        "link": "https://www.footballfancast.com/leeds-can-replace-gruev-by-unleashing-thorp-arch-cresswell",
+        "rejections": 2,
+        "reason": "Opinion piece/speculation about squad rotation and youth players, containing no concrete news or official club announcements."
+      },
+      "url:https://www.footballfancast.com/everton-next-manager-eddie-howe-david-moyes-stance": {
+        "title": "Everton decision-makers set sights on English manager with David Moyes stance clear",
+        "link": "https://www.footballfancast.com/everton-next-manager-eddie-howe-david-moyes-stance",
+        "rejections": 2,
+        "reason": "Vague report about owners having second thoughts and potential successors, lacking definitive decisions or official club statements."
+      },
+      "title:everton decision-makers set sights on english manager with david moyes stance clear": {
+        "title": "Everton decision-makers set sights on English manager with David Moyes stance clear",
+        "link": "https://www.footballfancast.com/everton-next-manager-eddie-howe-david-moyes-stance",
+        "rejections": 2,
+        "reason": "Vague report about owners having second thoughts and potential successors, lacking definitive decisions or official club statements."
+      },
+      "url:https://frenchfootballweekly.com/2026/12/28/lecce-wants-to-entrust-its-bench-to-leonardo-bonucci": {
+        "title": "Lecce wants to entrust its bench to Leonardo Bonucci",
+        "link": "https://frenchfootballweekly.com/2026/12/28/lecce-wants-to-entrust-its-bench-to-leonardo-bonucci",
+        "rejections": 2,
+        "reason": "Speculative report that a club wants to hire a retired player as head coach, with no official appointment confirmed in the text."
+      },
+      "title:lecce wants to entrust its bench to leonardo bonucci": {
+        "title": "Lecce wants to entrust its bench to Leonardo Bonucci",
+        "link": "https://frenchfootballweekly.com/2026/12/28/lecce-wants-to-entrust-its-bench-to-leonardo-bonucci",
+        "rejections": 2,
+        "reason": "Speculative report that a club wants to hire a retired player as head coach, with no official appointment confirmed in the text."
       }
     }
   },
