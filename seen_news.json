@@ -18307,46 +18307,46 @@
         "last_reason": "The article discusses attendance at a gala event, award nominations, and a player's recovery status without detailing a definitive new official transfer, major club decision, or critical milestone news."
       },
       "url:https://as.com/futbol/primera/flick-se-frota-las-manos-f202612-n": {
-        "count": 1,
+        "count": 2,
         "title": "Flick se frota las manos",
         "link": "https://as.com/futbol/primera/flick-se-frota-las-manos-f202612-n",
         "last_score": 65,
-        "last_reason": "Routine training and expected player return updates for an upcoming match do not meet the major news threshold."
+        "last_reason": "The summary discusses expected returns to training for an upcoming match, which falls under routine team news rather than a confirmed major injury or squad availability update."
       },
       "title:flick se frota las manos": {
-        "count": 1,
+        "count": 2,
         "title": "Flick se frota las manos",
         "link": "https://as.com/futbol/primera/flick-se-frota-las-manos-f202612-n",
         "last_score": 65,
-        "last_reason": "Routine training and expected player return updates for an upcoming match do not meet the major news threshold."
+        "last_reason": "The summary discusses expected returns to training for an upcoming match, which falls under routine team news rather than a confirmed major injury or squad availability update."
       },
       "url:https://as.com/futbol/primera/el-muro-antes-del-muro-f202612-n": {
-        "count": 1,
+        "count": 2,
         "title": "El muro antes del muro",
         "link": "https://as.com/futbol/primera/el-muro-antes-del-muro-f202612-n",
-        "last_score": 50,
-        "last_reason": "Generic opinion and tactical analysis piece about a team's defensive partnership."
+        "last_score": 40,
+        "last_reason": "The article is a tactical evaluation and opinion piece about the performance of central defenders, lacking any hard news event."
       },
       "title:el muro antes del muro": {
-        "count": 1,
+        "count": 2,
         "title": "El muro antes del muro",
         "link": "https://as.com/futbol/primera/el-muro-antes-del-muro-f202612-n",
-        "last_score": 50,
-        "last_reason": "Generic opinion and tactical analysis piece about a team's defensive partnership."
+        "last_score": 40,
+        "last_reason": "The article is a tactical evaluation and opinion piece about the performance of central defenders, lacking any hard news event."
       },
       "url:https://as.com/futbol/primera/vinicius-crecen-los-problemas-f202612-n": {
-        "count": 1,
+        "count": 2,
         "title": "Vinicius, crecen los problemas",
         "link": "https://as.com/futbol/primera/vinicius-crecen-los-problemas-f202612-n",
         "last_score": 30,
-        "last_reason": "Based on a fan opinion poll rather than official club decisions or actual transfer news."
+        "last_reason": "The item is based on a reader opinion poll regarding a player's future and role, which constitutes generic fan opinion rather than a factual news development."
       },
       "title:vinicius crecen los problemas": {
-        "count": 1,
+        "count": 2,
         "title": "Vinicius, crecen los problemas",
         "link": "https://as.com/futbol/primera/vinicius-crecen-los-problemas-f202612-n",
         "last_score": 30,
-        "last_reason": "Based on a fan opinion poll rather than official club decisions or actual transfer news."
+        "last_reason": "The item is based on a reader opinion poll regarding a player's future and role, which constitutes generic fan opinion rather than a factual news development."
       }
     },
     "blacklist": {
@@ -33565,6 +33565,42 @@
         "link": "https://as.com/futbol/primera/dia-lamine-en-dubai-f202612-n",
         "rejections": 2,
         "reason": "The article discusses attendance at a gala event, award nominations, and a player's recovery status without detailing a definitive new official transfer, major club decision, or critical milestone news."
+      },
+      "url:https://as.com/futbol/primera/flick-se-frota-las-manos-f202612-n": {
+        "title": "Flick se frota las manos",
+        "link": "https://as.com/futbol/primera/flick-se-frota-las-manos-f202612-n",
+        "rejections": 2,
+        "reason": "The summary discusses expected returns to training for an upcoming match, which falls under routine team news rather than a confirmed major injury or squad availability update."
+      },
+      "title:flick se frota las manos": {
+        "title": "Flick se frota las manos",
+        "link": "https://as.com/futbol/primera/flick-se-frota-las-manos-f202612-n",
+        "rejections": 2,
+        "reason": "The summary discusses expected returns to training for an upcoming match, which falls under routine team news rather than a confirmed major injury or squad availability update."
+      },
+      "url:https://as.com/futbol/primera/el-muro-antes-del-muro-f202612-n": {
+        "title": "El muro antes del muro",
+        "link": "https://as.com/futbol/primera/el-muro-antes-del-muro-f202612-n",
+        "rejections": 2,
+        "reason": "The article is a tactical evaluation and opinion piece about the performance of central defenders, lacking any hard news event."
+      },
+      "title:el muro antes del muro": {
+        "title": "El muro antes del muro",
+        "link": "https://as.com/futbol/primera/el-muro-antes-del-muro-f202612-n",
+        "rejections": 2,
+        "reason": "The article is a tactical evaluation and opinion piece about the performance of central defenders, lacking any hard news event."
+      },
+      "url:https://as.com/futbol/primera/vinicius-crecen-los-problemas-f202612-n": {
+        "title": "Vinicius, crecen los problemas",
+        "link": "https://as.com/futbol/primera/vinicius-crecen-los-problemas-f202612-n",
+        "rejections": 2,
+        "reason": "The item is based on a reader opinion poll regarding a player's future and role, which constitutes generic fan opinion rather than a factual news development."
+      },
+      "title:vinicius crecen los problemas": {
+        "title": "Vinicius, crecen los problemas",
+        "link": "https://as.com/futbol/primera/vinicius-crecen-los-problemas-f202612-n",
+        "rejections": 2,
+        "reason": "The item is based on a reader opinion poll regarding a player's future and role, which constitutes generic fan opinion rather than a factual news development."
       }
     }
   },
