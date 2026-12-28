@@ -18279,18 +18279,18 @@
         "last_reason": "The article is a generic opinion piece analyzing Arsenal's defensive form and title chances rather than reporting a major new event or official club decision."
       },
       "url:https://frenchfootballweekly.com/2026/12/27/ousmane-dembele-will-reunite-with-a-former-teammate-of-the-france-team-against-milizac": {
-        "count": 1,
+        "count": 2,
         "title": "Ousmane Dembélé will reunite with a former teammate of the France team against Milizac",
         "link": "https://frenchfootballweekly.com/2026/12/27/ousmane-dembele-will-reunite-with-a-former-teammate-of-the-france-team-against-milizac",
         "last_score": 35,
-        "last_reason": "Routine match preview trivia regarding a player reunion, lacking significant news value."
+        "last_reason": "The article discusses a trivial reunion in a cup match rather than a significant news event, failing to meet the importance threshold."
       },
       "title:ousmane dembélé will reunite with a former teammate of the france team against milizac": {
-        "count": 1,
+        "count": 2,
         "title": "Ousmane Dembélé will reunite with a former teammate of the France team against Milizac",
         "link": "https://frenchfootballweekly.com/2026/12/27/ousmane-dembele-will-reunite-with-a-former-teammate-of-the-france-team-against-milizac",
         "last_score": 35,
-        "last_reason": "Routine match preview trivia regarding a player reunion, lacking significant news value."
+        "last_reason": "The article discusses a trivial reunion in a cup match rather than a significant news event, failing to meet the importance threshold."
       }
     },
     "blacklist": {
@@ -33485,6 +33485,18 @@
         "link": "https://www.bbc.co.uk/sport/football/articles/ck86634eg437o",
         "rejections": 2,
         "reason": "The article is a generic opinion piece analyzing Arsenal's defensive form and title chances rather than reporting a major new event or official club decision."
+      },
+      "url:https://frenchfootballweekly.com/2026/12/27/ousmane-dembele-will-reunite-with-a-former-teammate-of-the-france-team-against-milizac": {
+        "title": "Ousmane Dembélé will reunite with a former teammate of the France team against Milizac",
+        "link": "https://frenchfootballweekly.com/2026/12/27/ousmane-dembele-will-reunite-with-a-former-teammate-of-the-france-team-against-milizac",
+        "rejections": 2,
+        "reason": "The article discusses a trivial reunion in a cup match rather than a significant news event, failing to meet the importance threshold."
+      },
+      "title:ousmane dembélé will reunite with a former teammate of the france team against milizac": {
+        "title": "Ousmane Dembélé will reunite with a former teammate of the France team against Milizac",
+        "link": "https://frenchfootballweekly.com/2026/12/27/ousmane-dembele-will-reunite-with-a-former-teammate-of-the-france-team-against-milizac",
+        "rejections": 2,
+        "reason": "The article discusses a trivial reunion in a cup match rather than a significant news event, failing to meet the importance threshold."
       }
     }
   },
