@@ -18727,18 +18727,32 @@
         "last_reason": "Routine post-match player defense and comments from a teammate do not meet the threshold for major news."
       },
       "url:https://www.football365.com/news/liverpool-abandoned-transfer-model-slow-unconfident-isak-wrong": {
-        "count": 1,
+        "count": 2,
         "title": "Liverpool abandoned transfer model to use slow, unconfident Alexander Isak wrong",
         "link": "https://www.football365.com/news/liverpool-abandoned-transfer-model-slow-unconfident-isak-wrong",
-        "last_score": 43,
-        "last_reason": "This is a tactical opinion and performance critique, which falls under generic opinion and analysis rather than a confirmed transfer or major news event."
+        "last_score": 28,
+        "last_reason": "This is a generic opinion piece analyzing a player's form and tactical fit, not an official transfer or major breaking news."
       },
       "title:liverpool abandoned transfer model to use slow unconfident alexander isak wrong": {
-        "count": 1,
+        "count": 2,
         "title": "Liverpool abandoned transfer model to use slow, unconfident Alexander Isak wrong",
         "link": "https://www.football365.com/news/liverpool-abandoned-transfer-model-slow-unconfident-isak-wrong",
-        "last_score": 43,
-        "last_reason": "This is a tactical opinion and performance critique, which falls under generic opinion and analysis rather than a confirmed transfer or major news event."
+        "last_score": 28,
+        "last_reason": "This is a generic opinion piece analyzing a player's form and tactical fit, not an official transfer or major breaking news."
+      },
+      "url:https://www.fourfourtwo.com/quiz/quiz-can-you-identify-these-clubs-from-just-their-sponsors": {
+        "count": 1,
+        "title": "Quiz! Can you identify these clubs from just their sponsors?",
+        "link": "https://www.fourfourtwo.com/quiz/quiz-can-you-identify-these-clubs-from-just-their-sponsors",
+        "last_score": 10,
+        "last_reason": "This is a trivia quiz article, which falls under prohibited content."
+      },
+      "title:quiz can you identify these clubs from just their sponsors": {
+        "count": 1,
+        "title": "Quiz! Can you identify these clubs from just their sponsors?",
+        "link": "https://www.fourfourtwo.com/quiz/quiz-can-you-identify-these-clubs-from-just-their-sponsors",
+        "last_score": 10,
+        "last_reason": "This is a trivia quiz article, which falls under prohibited content."
       }
     },
     "blacklist": {
@@ -34353,6 +34367,18 @@
         "link": "https://www.caughtoffside.com/2026/12/28/alisson-defends-struggling-liverpool-player-after-hull-city-draw",
         "rejections": 2,
         "reason": "Routine post-match player defense and comments from a teammate do not meet the threshold for major news."
+      },
+      "url:https://www.football365.com/news/liverpool-abandoned-transfer-model-slow-unconfident-isak-wrong": {
+        "title": "Liverpool abandoned transfer model to use slow, unconfident Alexander Isak wrong",
+        "link": "https://www.football365.com/news/liverpool-abandoned-transfer-model-slow-unconfident-isak-wrong",
+        "rejections": 2,
+        "reason": "This is a generic opinion piece analyzing a player's form and tactical fit, not an official transfer or major breaking news."
+      },
+      "title:liverpool abandoned transfer model to use slow unconfident alexander isak wrong": {
+        "title": "Liverpool abandoned transfer model to use slow, unconfident Alexander Isak wrong",
+        "link": "https://www.football365.com/news/liverpool-abandoned-transfer-model-slow-unconfident-isak-wrong",
+        "rejections": 2,
+        "reason": "This is a generic opinion piece analyzing a player's form and tactical fit, not an official transfer or major breaking news."
       }
     }
   },
