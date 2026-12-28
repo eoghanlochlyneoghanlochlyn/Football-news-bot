@@ -1,46 +1,4 @@
 {
-  "https://football-italia.net/napoli-president-insults-players-live-allegri": {
-    "title": "Bizarre Napoli scenes as President insults players, then calls in live to confirm Allegri",
-    "normalized_title": "bizarre napoli scenes as president insults players then calls in live to confirm allegri",
-    "source": "Football Italia",
-    "published": "2026-12-20T22:16:27+00:00",
-    "sent_at": "2026-12-20T22:21:02.137829+00:00"
-  },
-  "https://frenchfootballweekly.com/2026/12/20/real-madrid-the-remarkable-story-of-jj-gabriel-at-the-bernabeu": {
-    "title": "Real Madrid: the remarkable story of JJ Gabriel at the Bernabéu",
-    "normalized_title": "real madrid the remarkable story of jj gabriel at the bernabéu",
-    "source": "French Football Weekly",
-    "published": "2026-12-20T22:20:22+00:00",
-    "sent_at": "2026-12-20T22:21:12.167718+00:00"
-  },
-  "https://football-italia.net/napoli-de-laurentiis-insults-lang-marin-ferra": {
-    "title": "Napoli President De Laurentiis hurls insults at Lang, Marin and Ferrara",
-    "normalized_title": "napoli president de laurentiis hurls insults at lang marin and ferrara",
-    "source": "Football Italia",
-    "published": "2026-12-20T22:38:32+00:00",
-    "sent_at": "2026-12-20T22:41:14.131225+00:00"
-  },
-  "https://www.cbssports.com/soccer/news/napoli-owner-aurelio-de-laurentiis-calls-tv-show-massimiliano-allegris-job-status": {
-    "title": "Napoli owner Aurelio De Laurentiis calls TV show to confirm Massimiliano Allegri's job status",
-    "normalized_title": "napoli owner aurelio de laurentiis calls tv show to confirm massimiliano allegris job status",
-    "source": "CBS Sports",
-    "published": "2026-12-20T22:47:28+00:00",
-    "sent_at": "2026-12-20T23:41:10.759419+00:00"
-  },
-  "https://as.com/audio/podcast/tangana-fc/el-real-madrid-despide-el-2026-con-victoria-pero-sin-luces-f202612-n": {
-    "title": "El Real Madrid despide el 2026 con victoria pero sin luces",
-    "normalized_title": "el real madrid despide el 2026 con victoria pero sin luces",
-    "source": "AS - Real Madrid",
-    "published": "2026-12-20T23:38:40+00:00",
-    "sent_at": "2026-12-21T00:31:11.794976+00:00"
-  },
-  "https://frenchfootballweekly.com/2026/12/21/real-madrid-ferland-mendy-made-his-comeback-after-225-days": {
-    "title": "Real Madrid: Ferland Mendy made his comeback after 225 days",
-    "normalized_title": "real madrid ferland mendy made his comeback after 225 days",
-    "source": "French Football Weekly",
-    "published": "2026-12-21T05:20:21+00:00",
-    "sent_at": "2026-12-21T05:21:01.059543+00:00"
-  },
   "_editorial_state": {
     "rejections": {
       "url:https://www.fourfourtwo.com/quiz/quickfire-quiz-271": {
@@ -18517,32 +18475,32 @@
         "last_reason": "The item is a general weekend roundup of matches and contains no significant news or official developments."
       },
       "url:https://www.footballfancast.com/worse-than-havertz-arsenal-tzolis-heading-for-bench-after-palace": {
-        "count": 1,
+        "count": 2,
         "title": "Worse than Havertz: 4/10 Arsenal star is heading for the bench after Palace",
         "link": "https://www.footballfancast.com/worse-than-havertz-arsenal-tzolis-heading-for-bench-after-palace",
         "last_score": 38,
-        "last_reason": "Opinion piece and player critique regarding an Arsenal match performance, lacking major news value."
+        "last_reason": "Generic opinion and player ratings piece based on a match."
       },
       "title:worse than havertz 4/10 arsenal star is heading for the bench after palace": {
-        "count": 1,
+        "count": 2,
         "title": "Worse than Havertz: 4/10 Arsenal star is heading for the bench after Palace",
         "link": "https://www.footballfancast.com/worse-than-havertz-arsenal-tzolis-heading-for-bench-after-palace",
         "last_score": 38,
-        "last_reason": "Opinion piece and player critique regarding an Arsenal match performance, lacking major news value."
+        "last_reason": "Generic opinion and player ratings piece based on a match."
       },
       "url:https://www.footballfancast.com/good-as-fernandes-man-utd-maguire-embarrassed-delap-nottingham-forest": {
-        "count": 1,
+        "count": 2,
         "title": "As good as Fernandes: Man Utd star embarrassed Delap vs Nottingham Forest",
         "link": "https://www.footballfancast.com/good-as-fernandes-man-utd-maguire-embarrassed-delap-nottingham-forest",
         "last_score": 43,
-        "last_reason": "Opinion-based comparison of player performances following a match, lacking official transfer, injury, or club decision news."
+        "last_reason": "Generic opinion and performance comparison piece following a match."
       },
       "title:as good as fernandes man utd star embarrassed delap vs nottingham forest": {
-        "count": 1,
+        "count": 2,
         "title": "As good as Fernandes: Man Utd star embarrassed Delap vs Nottingham Forest",
         "link": "https://www.footballfancast.com/good-as-fernandes-man-utd-maguire-embarrassed-delap-nottingham-forest",
         "last_score": 43,
-        "last_reason": "Opinion-based comparison of player performances following a match, lacking official transfer, injury, or club decision news."
+        "last_reason": "Generic opinion and performance comparison piece following a match."
       }
     },
     "blacklist": {
@@ -33941,15 +33899,32 @@
         "link": "https://bulinews.com/european-roundup-bayern-linked-rashford-and-havertz-break-ducks-hurzeler-brighton-flying-high",
         "rejections": 2,
         "reason": "The item is a general weekend roundup of matches and contains no significant news or official developments."
+      },
+      "url:https://www.footballfancast.com/worse-than-havertz-arsenal-tzolis-heading-for-bench-after-palace": {
+        "title": "Worse than Havertz: 4/10 Arsenal star is heading for the bench after Palace",
+        "link": "https://www.footballfancast.com/worse-than-havertz-arsenal-tzolis-heading-for-bench-after-palace",
+        "rejections": 2,
+        "reason": "Generic opinion and player ratings piece based on a match."
+      },
+      "title:worse than havertz 4/10 arsenal star is heading for the bench after palace": {
+        "title": "Worse than Havertz: 4/10 Arsenal star is heading for the bench after Palace",
+        "link": "https://www.footballfancast.com/worse-than-havertz-arsenal-tzolis-heading-for-bench-after-palace",
+        "rejections": 2,
+        "reason": "Generic opinion and player ratings piece based on a match."
+      },
+      "url:https://www.footballfancast.com/good-as-fernandes-man-utd-maguire-embarrassed-delap-nottingham-forest": {
+        "title": "As good as Fernandes: Man Utd star embarrassed Delap vs Nottingham Forest",
+        "link": "https://www.footballfancast.com/good-as-fernandes-man-utd-maguire-embarrassed-delap-nottingham-forest",
+        "rejections": 2,
+        "reason": "Generic opinion and performance comparison piece following a match."
+      },
+      "title:as good as fernandes man utd star embarrassed delap vs nottingham forest": {
+        "title": "As good as Fernandes: Man Utd star embarrassed Delap vs Nottingham Forest",
+        "link": "https://www.footballfancast.com/good-as-fernandes-man-utd-maguire-embarrassed-delap-nottingham-forest",
+        "rejections": 2,
+        "reason": "Generic opinion and performance comparison piece following a match."
       }
     }
-  },
-  "https://bulinews.com/schalke-ayhan-living-the-dream-after-dramatic-late-winner-against-gladbach": {
-    "title": "Schalke’s Ayhan living the dream after dramatic late winner against Gladbach",
-    "normalized_title": "schalkes ayhan living the dream after dramatic late winner against gladbach",
-    "source": "Bulinews",
-    "published": "2026-12-21T06:15:00+00:00",
-    "sent_at": "2026-12-21T06:21:05.367879+00:00"
   },
   "https://www.caughtoffside.com/2026/12/21/bruno-fernandes-big-man-united-claim-after-latest-defeat": {
     "title": "“It won’t happen” – Bruno Fernandes makes big Man United claim after latest defeat",
@@ -36036,5 +36011,12 @@
     "source": "CaughtOffside",
     "published": "2026-12-27T21:30:00+00:00",
     "sent_at": "2026-12-27T21:36:16.295070+00:00"
+  },
+  "https://thehardtackle.com/transfer-news/2026/12/28/manchester-city-reach-verbal-agreement-to-sign-junior-holmes-from-girona": {
+    "title": "Manchester City reach verbal agreement to sign Junior Holmes from Girona",
+    "normalized_title": "manchester city reach verbal agreement to sign junior holmes from girona",
+    "source": "The Hard Tackle",
+    "published": "2026-12-28T05:52:39+00:00",
+    "sent_at": "2026-12-28T06:21:17.836289+00:00"
   }
 }
