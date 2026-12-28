@@ -19385,18 +19385,32 @@
         "last_reason": "Speculative article discussing potential sanctions facing Manchester City and how it might affect a player's future, lacking a concrete governance decision."
       },
       "url:https://frenchfootballweekly.com/2026/12/28/fc-barcelona-joao-cancelo-is-in-the-sights-of-the-spanish-federation": {
-        "count": 1,
+        "count": 2,
         "title": "FC Barcelona: João Cancelo is in the sights of the Spanish Federation",
         "link": "https://frenchfootballweekly.com/2026/12/28/fc-barcelona-joao-cancelo-is-in-the-sights-of-the-spanish-federation",
-        "last_score": 68,
-        "last_reason": "Incomplete summary detailing a red card and disciplinary attention, lacking sufficient context on major sanctions."
+        "last_score": 48,
+        "last_reason": "Summary is cut off and incomplete, lacking sufficient details to establish importance."
       },
       "title:fc barcelona joão cancelo is in the sights of the spanish federation": {
-        "count": 1,
+        "count": 2,
         "title": "FC Barcelona: João Cancelo is in the sights of the Spanish Federation",
         "link": "https://frenchfootballweekly.com/2026/12/28/fc-barcelona-joao-cancelo-is-in-the-sights-of-the-spanish-federation",
-        "last_score": 68,
-        "last_reason": "Incomplete summary detailing a red card and disciplinary attention, lacking sufficient context on major sanctions."
+        "last_score": 48,
+        "last_reason": "Summary is cut off and incomplete, lacking sufficient details to establish importance."
+      },
+      "url:https://bulinews.com/what-take-for-bayern-munich-sign-marcus-rashford-manchester-united": {
+        "count": 1,
+        "title": "What it would take for Bayern Munich to sign Marcus Rashford from Manchester United",
+        "link": "https://bulinews.com/what-take-for-bayern-munich-sign-marcus-rashford-manchester-united",
+        "last_score": 53,
+        "last_reason": "Vague speculation and conditional requirements regarding a potential transfer without concrete talks or bids."
+      },
+      "title:what it would take for bayern munich to sign marcus rashford from manchester united": {
+        "count": 1,
+        "title": "What it would take for Bayern Munich to sign Marcus Rashford from Manchester United",
+        "link": "https://bulinews.com/what-take-for-bayern-munich-sign-marcus-rashford-manchester-united",
+        "last_score": 53,
+        "last_reason": "Vague speculation and conditional requirements regarding a potential transfer without concrete talks or bids."
       }
     },
     "blacklist": {
@@ -35539,6 +35553,18 @@
         "link": "https://as.com/futbol/internacional/tensa-espera-por-haaland-f202612-n",
         "rejections": 2,
         "reason": "Speculative article discussing potential sanctions facing Manchester City and how it might affect a player's future, lacking a concrete governance decision."
+      },
+      "url:https://frenchfootballweekly.com/2026/12/28/fc-barcelona-joao-cancelo-is-in-the-sights-of-the-spanish-federation": {
+        "title": "FC Barcelona: João Cancelo is in the sights of the Spanish Federation",
+        "link": "https://frenchfootballweekly.com/2026/12/28/fc-barcelona-joao-cancelo-is-in-the-sights-of-the-spanish-federation",
+        "rejections": 2,
+        "reason": "Summary is cut off and incomplete, lacking sufficient details to establish importance."
+      },
+      "title:fc barcelona joão cancelo is in the sights of the spanish federation": {
+        "title": "FC Barcelona: João Cancelo is in the sights of the Spanish Federation",
+        "link": "https://frenchfootballweekly.com/2026/12/28/fc-barcelona-joao-cancelo-is-in-the-sights-of-the-spanish-federation",
+        "rejections": 2,
+        "reason": "Summary is cut off and incomplete, lacking sufficient details to establish importance."
       }
     }
   },
@@ -37648,5 +37674,12 @@
     "source": "French Football Weekly",
     "published": "2026-12-28T11:20:21+00:00",
     "sent_at": "2026-12-28T11:21:05.599976+00:00"
+  },
+  "https://football-italia.net/roma-january-transfer-plans-hinge-chelsea": {
+    "title": "Roma’s January transfer plans hinge on Chelsea decisions",
+    "normalized_title": "romas january transfer plans hinge on chelsea decisions",
+    "source": "Football Italia",
+    "published": "2026-12-28T11:32:46+00:00",
+    "sent_at": "2026-12-28T11:36:10.914605+00:00"
   }
 }
