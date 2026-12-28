@@ -20771,18 +20771,46 @@
         "last_reason": "Routine pundit opinion and speculation linking a player to a club without confirmed talks or bids."
       },
       "url:https://as.com/futbol/videos/el-feo-gesto-de-los-jugadores-franceses-tras-ganar-al-barcelona-en-los-cuartos-de-laliga-futures-f202612-v": {
-        "count": 1,
+        "count": 2,
         "title": "El feo gesto de los jugadores franceses tras ganar al Barcelona en los cuartos de LaLiga Futures",
         "link": "https://as.com/futbol/videos/el-feo-gesto-de-los-jugadores-franceses-tras-ganar-al-barcelona-en-los-cuartos-de-laliga-futures-f202612-v",
-        "last_score": 48,
-        "last_reason": "Youth tournament incident report lacking material impact on senior team competitions or major governance."
+        "last_score": 38,
+        "last_reason": "Vague report about a youth tournament match gesture without significant sporting impact."
       },
       "title:el feo gesto de los jugadores franceses tras ganar al barcelona en los cuartos de laliga futures": {
-        "count": 1,
+        "count": 2,
         "title": "El feo gesto de los jugadores franceses tras ganar al Barcelona en los cuartos de LaLiga Futures",
         "link": "https://as.com/futbol/videos/el-feo-gesto-de-los-jugadores-franceses-tras-ganar-al-barcelona-en-los-cuartos-de-laliga-futures-f202612-v",
-        "last_score": 48,
-        "last_reason": "Youth tournament incident report lacking material impact on senior team competitions or major governance."
+        "last_score": 38,
+        "last_reason": "Vague report about a youth tournament match gesture without significant sporting impact."
+      },
+      "url:https://football-italia.net/rabiot-not-ready-for-milan-comeback-jan-2": {
+        "count": 1,
+        "title": "Rabiot not ready for Milan comeback on January 2",
+        "link": "https://football-italia.net/rabiot-not-ready-for-milan-comeback-jan-2",
+        "last_score": 53,
+        "last_reason": "Routine player injury and training availability update ahead of an upcoming league match."
+      },
+      "title:rabiot not ready for milan comeback on january 2": {
+        "count": 1,
+        "title": "Rabiot not ready for Milan comeback on January 2",
+        "link": "https://football-italia.net/rabiot-not-ready-for-milan-comeback-jan-2",
+        "last_score": 53,
+        "last_reason": "Routine player injury and training availability update ahead of an upcoming league match."
+      },
+      "url:https://www.101greatgoals.com/football/la-liga/ronaldo-backs-mbappe-to-win-ballon-dor-in-an-easy-way-after-globe-soccer-awards-win": {
+        "count": 1,
+        "title": "Ronaldo backs Mbappe to win Ballon d’Or ‘in an easy way’ after Globe Soccer Awards win",
+        "link": "https://www.101greatgoals.com/football/la-liga/ronaldo-backs-mbappe-to-win-ballon-dor-in-an-easy-way-after-globe-soccer-awards-win",
+        "last_score": 28,
+        "last_reason": "Generic opinion and award reaction quotes."
+      },
+      "title:ronaldo backs mbappe to win ballon dor in an easy way after globe soccer awards win": {
+        "count": 1,
+        "title": "Ronaldo backs Mbappe to win Ballon d’Or ‘in an easy way’ after Globe Soccer Awards win",
+        "link": "https://www.101greatgoals.com/football/la-liga/ronaldo-backs-mbappe-to-win-ballon-dor-in-an-easy-way-after-globe-soccer-awards-win",
+        "last_score": 28,
+        "last_reason": "Generic opinion and award reaction quotes."
       }
     },
     "blacklist": {
@@ -38077,6 +38105,18 @@
         "link": "https://bulinews.com/makes-sense-matthaus-backs-bayern-move-for-rashford",
         "rejections": 2,
         "reason": "Routine pundit opinion and speculation linking a player to a club without confirmed talks or bids."
+      },
+      "url:https://as.com/futbol/videos/el-feo-gesto-de-los-jugadores-franceses-tras-ganar-al-barcelona-en-los-cuartos-de-laliga-futures-f202612-v": {
+        "title": "El feo gesto de los jugadores franceses tras ganar al Barcelona en los cuartos de LaLiga Futures",
+        "link": "https://as.com/futbol/videos/el-feo-gesto-de-los-jugadores-franceses-tras-ganar-al-barcelona-en-los-cuartos-de-laliga-futures-f202612-v",
+        "rejections": 2,
+        "reason": "Vague report about a youth tournament match gesture without significant sporting impact."
+      },
+      "title:el feo gesto de los jugadores franceses tras ganar al barcelona en los cuartos de laliga futures": {
+        "title": "El feo gesto de los jugadores franceses tras ganar al Barcelona en los cuartos de LaLiga Futures",
+        "link": "https://as.com/futbol/videos/el-feo-gesto-de-los-jugadores-franceses-tras-ganar-al-barcelona-en-los-cuartos-de-laliga-futures-f202612-v",
+        "rejections": 2,
+        "reason": "Vague report about a youth tournament match gesture without significant sporting impact."
       }
     }
   },
