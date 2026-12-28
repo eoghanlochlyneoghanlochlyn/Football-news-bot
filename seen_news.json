@@ -20701,46 +20701,60 @@
         "last_reason": "Speculative link and routine transfer rumour regarding Jeremie Frimpong and Borussia Dortmund."
       },
       "url:https://www.cbssports.com/soccer/news/womens-ballon-dor-power-rankings-shaw-guijarro-lead-the-way-at-years-end": {
-        "count": 1,
+        "count": 2,
         "title": "Women's Ballon d'Or power rankings: Shaw, Guijarro lead the way at year's end",
         "link": "https://www.cbssports.com/soccer/news/womens-ballon-dor-power-rankings-shaw-guijarro-lead-the-way-at-years-end",
-        "last_score": 30,
-        "last_reason": "Routine power rankings and end-of-year review with no material news event."
+        "last_score": 40,
+        "last_reason": "Routine rankings and awards lists without decisive news value."
       },
       "title:womens ballon dor power rankings shaw guijarro lead the way at years end": {
-        "count": 1,
+        "count": 2,
         "title": "Women's Ballon d'Or power rankings: Shaw, Guijarro lead the way at year's end",
         "link": "https://www.cbssports.com/soccer/news/womens-ballon-dor-power-rankings-shaw-guijarro-lead-the-way-at-years-end",
-        "last_score": 30,
-        "last_reason": "Routine power rankings and end-of-year review with no material news event."
+        "last_score": 40,
+        "last_reason": "Routine rankings and awards lists without decisive news value."
       },
       "url:https://www.bbc.co.uk/sport/football/articles/c6jrr8v1y9e5o": {
-        "count": 1,
+        "count": 2,
         "title": "Everton owners at heart of crisis - but Moyes must also take blame",
         "link": "https://www.bbc.co.uk/sport/football/articles/c6jrr8v1y9e5o",
         "last_score": 45,
-        "last_reason": "General opinion piece and analysis on Everton's ownership and management rather than a concrete club decision or news event."
+        "last_reason": "Generic opinion piece discussing club ownership and managerial pressure."
       },
       "title:everton owners at heart of crisis - but moyes must also take blame": {
-        "count": 1,
+        "count": 2,
         "title": "Everton owners at heart of crisis - but Moyes must also take blame",
         "link": "https://www.bbc.co.uk/sport/football/articles/c6jrr8v1y9e5o",
         "last_score": 45,
-        "last_reason": "General opinion piece and analysis on Everton's ownership and management rather than a concrete club decision or news event."
+        "last_reason": "Generic opinion piece discussing club ownership and managerial pressure."
       },
       "url:https://www.caughtoffside.com/2026/12/28/euro-outfits-latest-decision-could-open-the-door-for-tottenham-to-sign-13-goal-striker": {
-        "count": 1,
+        "count": 2,
         "title": "Euro outfit’s latest decision could open the door for Tottenham to sign 13-goal striker",
         "link": "https://www.caughtoffside.com/2026/12/28/euro-outfits-latest-decision-could-open-the-door-for-tottenham-to-sign-13-goal-striker",
-        "last_score": 55,
-        "last_reason": "Speculative transfer interest and scouting reports without an official bid or decisive negotiation."
+        "last_score": 60,
+        "last_reason": "Speculative transfer report regarding Tottenham's interest in Eintracht Frankfurt's striker."
       },
       "title:euro outfits latest decision could open the door for tottenham to sign 13-goal striker": {
-        "count": 1,
+        "count": 2,
         "title": "Euro outfit’s latest decision could open the door for Tottenham to sign 13-goal striker",
         "link": "https://www.caughtoffside.com/2026/12/28/euro-outfits-latest-decision-could-open-the-door-for-tottenham-to-sign-13-goal-striker",
-        "last_score": 55,
-        "last_reason": "Speculative transfer interest and scouting reports without an official bid or decisive negotiation."
+        "last_score": 60,
+        "last_reason": "Speculative transfer report regarding Tottenham's interest in Eintracht Frankfurt's striker."
+      },
+      "url:https://www.football365.com/news/man-utd-move-spurs-star-blocked-de-zerbi-three-other-january-transfers-ruled-out": {
+        "count": 1,
+        "title": "De Zerbi reveals decision on selling £35m Spurs star to Man Utd as three other January transfers ruled out",
+        "link": "https://www.football365.com/news/man-utd-move-spurs-star-blocked-de-zerbi-three-other-january-transfers-ruled-out",
+        "last_score": 58,
+        "last_reason": "Routine manager comments on potential transfer speculation and rumors."
+      },
+      "title:de zerbi reveals decision on selling £35m spurs star to man utd as three other january transfers ruled out": {
+        "count": 1,
+        "title": "De Zerbi reveals decision on selling £35m Spurs star to Man Utd as three other January transfers ruled out",
+        "link": "https://www.football365.com/news/man-utd-move-spurs-star-blocked-de-zerbi-three-other-january-transfers-ruled-out",
+        "last_score": 58,
+        "last_reason": "Routine manager comments on potential transfer speculation and rumors."
       }
     },
     "blacklist": {
@@ -37975,6 +37989,42 @@
         "link": "https://bulinews.com/dortmund-linked-january-move-for-liverpool-frimpong",
         "rejections": 2,
         "reason": "Speculative link and routine transfer rumour regarding Jeremie Frimpong and Borussia Dortmund."
+      },
+      "url:https://www.cbssports.com/soccer/news/womens-ballon-dor-power-rankings-shaw-guijarro-lead-the-way-at-years-end": {
+        "title": "Women's Ballon d'Or power rankings: Shaw, Guijarro lead the way at year's end",
+        "link": "https://www.cbssports.com/soccer/news/womens-ballon-dor-power-rankings-shaw-guijarro-lead-the-way-at-years-end",
+        "rejections": 2,
+        "reason": "Routine rankings and awards lists without decisive news value."
+      },
+      "title:womens ballon dor power rankings shaw guijarro lead the way at years end": {
+        "title": "Women's Ballon d'Or power rankings: Shaw, Guijarro lead the way at year's end",
+        "link": "https://www.cbssports.com/soccer/news/womens-ballon-dor-power-rankings-shaw-guijarro-lead-the-way-at-years-end",
+        "rejections": 2,
+        "reason": "Routine rankings and awards lists without decisive news value."
+      },
+      "url:https://www.bbc.co.uk/sport/football/articles/c6jrr8v1y9e5o": {
+        "title": "Everton owners at heart of crisis - but Moyes must also take blame",
+        "link": "https://www.bbc.co.uk/sport/football/articles/c6jrr8v1y9e5o",
+        "rejections": 2,
+        "reason": "Generic opinion piece discussing club ownership and managerial pressure."
+      },
+      "title:everton owners at heart of crisis - but moyes must also take blame": {
+        "title": "Everton owners at heart of crisis - but Moyes must also take blame",
+        "link": "https://www.bbc.co.uk/sport/football/articles/c6jrr8v1y9e5o",
+        "rejections": 2,
+        "reason": "Generic opinion piece discussing club ownership and managerial pressure."
+      },
+      "url:https://www.caughtoffside.com/2026/12/28/euro-outfits-latest-decision-could-open-the-door-for-tottenham-to-sign-13-goal-striker": {
+        "title": "Euro outfit’s latest decision could open the door for Tottenham to sign 13-goal striker",
+        "link": "https://www.caughtoffside.com/2026/12/28/euro-outfits-latest-decision-could-open-the-door-for-tottenham-to-sign-13-goal-striker",
+        "rejections": 2,
+        "reason": "Speculative transfer report regarding Tottenham's interest in Eintracht Frankfurt's striker."
+      },
+      "title:euro outfits latest decision could open the door for tottenham to sign 13-goal striker": {
+        "title": "Euro outfit’s latest decision could open the door for Tottenham to sign 13-goal striker",
+        "link": "https://www.caughtoffside.com/2026/12/28/euro-outfits-latest-decision-could-open-the-door-for-tottenham-to-sign-13-goal-striker",
+        "rejections": 2,
+        "reason": "Speculative transfer report regarding Tottenham's interest in Eintracht Frankfurt's striker."
       }
     }
   },
