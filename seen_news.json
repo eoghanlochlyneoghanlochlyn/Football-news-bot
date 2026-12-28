@@ -18405,18 +18405,18 @@
         "last_reason": "The report only discusses vague interest and routine transfer speculation without any confirmed bid, official negotiation, or signed contract."
       },
       "url:https://frenchfootballweekly.com/2026/12/27/deportivo-la-coruna-real-madrid-the-official-line-ups": {
-        "count": 1,
+        "count": 2,
         "title": "Deportivo La Coruna-Real Madrid: the official line-ups",
         "link": "https://frenchfootballweekly.com/2026/12/27/deportivo-la-coruna-real-madrid-the-official-line-ups",
-        "last_score": 18,
-        "last_reason": "Routine match preview and official line-ups announcement, which is explicitly excluded from publication."
+        "last_score": 23,
+        "last_reason": "The supplied item is a routine match preview containing official lineups, which is explicitly excluded from publication."
       },
       "title:deportivo la coruna-real madrid the official line-ups": {
-        "count": 1,
+        "count": 2,
         "title": "Deportivo La Coruna-Real Madrid: the official line-ups",
         "link": "https://frenchfootballweekly.com/2026/12/27/deportivo-la-coruna-real-madrid-the-official-line-ups",
-        "last_score": 18,
-        "last_reason": "Routine match preview and official line-ups announcement, which is explicitly excluded from publication."
+        "last_score": 23,
+        "last_reason": "The supplied item is a routine match preview containing official lineups, which is explicitly excluded from publication."
       }
     },
     "blacklist": {
@@ -33719,6 +33719,18 @@
         "link": "https://frenchfootballweekly.com/2026/12/27/atletico-de-madrid-an-italian-club-looks-at-robin-le-normand",
         "rejections": 2,
         "reason": "The report only discusses vague interest and routine transfer speculation without any confirmed bid, official negotiation, or signed contract."
+      },
+      "url:https://frenchfootballweekly.com/2026/12/27/deportivo-la-coruna-real-madrid-the-official-line-ups": {
+        "title": "Deportivo La Coruna-Real Madrid: the official line-ups",
+        "link": "https://frenchfootballweekly.com/2026/12/27/deportivo-la-coruna-real-madrid-the-official-line-ups",
+        "rejections": 2,
+        "reason": "The supplied item is a routine match preview containing official lineups, which is explicitly excluded from publication."
+      },
+      "title:deportivo la coruna-real madrid the official line-ups": {
+        "title": "Deportivo La Coruna-Real Madrid: the official line-ups",
+        "link": "https://frenchfootballweekly.com/2026/12/27/deportivo-la-coruna-real-madrid-the-official-line-ups",
+        "rejections": 2,
+        "reason": "The supplied item is a routine match preview containing official lineups, which is explicitly excluded from publication."
       }
     }
   },
