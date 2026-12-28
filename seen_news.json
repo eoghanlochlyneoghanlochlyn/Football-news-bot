@@ -20239,32 +20239,46 @@
         "last_reason": "Generic retrospective interview and quotes from Paolo Maldini providing an all-time ideal XI, lacking breaking news."
       },
       "url:https://as.com/futbol/internacional/cristiano-si-sigue-asi-mbappe-sera-balon-de-oro-f202612-n": {
-        "count": 1,
+        "count": 2,
         "title": "Cristiano: “Si sigue así, Mbappé será Balón de Oro”",
         "link": "https://as.com/futbol/internacional/cristiano-si-sigue-asi-mbappe-sera-balon-de-oro-f202612-n",
         "last_score": 40,
-        "last_reason": "Routine event dialogue and praise between Cristiano Ronaldo and Kylian Mbappé at an awards gala without material news value."
+        "last_reason": "Routine event quotes and mutual praise between Cristiano Ronaldo and Kylian Mbappé at an awards gala, lacking substantial news value."
       },
       "title:cristiano si sigue así mbappé será balón de oro": {
-        "count": 1,
+        "count": 2,
         "title": "Cristiano: “Si sigue así, Mbappé será Balón de Oro”",
         "link": "https://as.com/futbol/internacional/cristiano-si-sigue-asi-mbappe-sera-balon-de-oro-f202612-n",
         "last_score": 40,
-        "last_reason": "Routine event dialogue and praise between Cristiano Ronaldo and Kylian Mbappé at an awards gala without material news value."
+        "last_reason": "Routine event quotes and mutual praise between Cristiano Ronaldo and Kylian Mbappé at an awards gala, lacking substantial news value."
       },
       "url:https://www.caughtoffside.com/2026/12/28/de-zerbi-approves-surprise-january-move-for-33-year-old-veteran-to-fix-tottenham-problems": {
-        "count": 1,
+        "count": 2,
         "title": "De Zerbi approves surprise January move for 33-year-old veteran to fix Tottenham problems",
         "link": "https://www.caughtoffside.com/2026/12/28/de-zerbi-approves-surprise-january-move-for-33-year-old-veteran-to-fix-tottenham-problems",
         "last_score": 60,
-        "last_reason": "Unsubstantiated transfer rumour about Tottenham tracking Mauro Icardi, lacking concrete official bids or advanced negotiations."
+        "last_reason": "Speculative transfer report from CaughtOffside about Tottenham and Roberto De Zerbi monitoring Mauro Icardi."
       },
       "title:de zerbi approves surprise january move for 33-year-old veteran to fix tottenham problems": {
-        "count": 1,
+        "count": 2,
         "title": "De Zerbi approves surprise January move for 33-year-old veteran to fix Tottenham problems",
         "link": "https://www.caughtoffside.com/2026/12/28/de-zerbi-approves-surprise-january-move-for-33-year-old-veteran-to-fix-tottenham-problems",
         "last_score": 60,
-        "last_reason": "Unsubstantiated transfer rumour about Tottenham tracking Mauro Icardi, lacking concrete official bids or advanced negotiations."
+        "last_reason": "Speculative transfer report from CaughtOffside about Tottenham and Roberto De Zerbi monitoring Mauro Icardi."
+      },
+      "url:https://www.fourfourtwo.com/person/player/juventus-signed-me-and-immediately-said-i-had-to-go-to-lazio-or-catania-michael-laudrup-on-his-culture-shock-move-to-italy-learning-the-language-from-sylvester-stallone-and-why-he-was-forced-to-spend-two-years-at-lazio": {
+        "count": 1,
+        "title": "'Juventus signed me and immediately said I had to go to Lazio or Catania' Michael Laudrup on his culture-shock move to Italy, learning the language from Sylvester Stallone and why he was forced to spend two years at Lazio",
+        "link": "https://www.fourfourtwo.com/person/player/juventus-signed-me-and-immediately-said-i-had-to-go-to-lazio-or-catania-michael-laudrup-on-his-culture-shock-move-to-italy-learning-the-language-from-sylvester-stallone-and-why-he-was-forced-to-spend-two-years-at-lazio",
+        "last_score": 38,
+        "last_reason": "Retrospective historical interview and career reflections from Michael Laudrup, which constitute evergreen content rather than current news."
+      },
+      "title:juventus signed me and immediately said i had to go to lazio or catania michael laudrup on his culture-shock move to italy learning the language from sylvester stallone and why he was forced to spend two years at lazio": {
+        "count": 1,
+        "title": "'Juventus signed me and immediately said I had to go to Lazio or Catania' Michael Laudrup on his culture-shock move to Italy, learning the language from Sylvester Stallone and why he was forced to spend two years at Lazio",
+        "link": "https://www.fourfourtwo.com/person/player/juventus-signed-me-and-immediately-said-i-had-to-go-to-lazio-or-catania-michael-laudrup-on-his-culture-shock-move-to-italy-learning-the-language-from-sylvester-stallone-and-why-he-was-forced-to-spend-two-years-at-lazio",
+        "last_score": 38,
+        "last_reason": "Retrospective historical interview and career reflections from Michael Laudrup, which constitute evergreen content rather than current news."
       }
     },
     "blacklist": {
@@ -37103,6 +37117,30 @@
         "link": "https://football-italia.net/maldini-pick-ideal-xi-praise-baresi-leadership",
         "rejections": 2,
         "reason": "Generic retrospective interview and quotes from Paolo Maldini providing an all-time ideal XI, lacking breaking news."
+      },
+      "url:https://as.com/futbol/internacional/cristiano-si-sigue-asi-mbappe-sera-balon-de-oro-f202612-n": {
+        "title": "Cristiano: “Si sigue así, Mbappé será Balón de Oro”",
+        "link": "https://as.com/futbol/internacional/cristiano-si-sigue-asi-mbappe-sera-balon-de-oro-f202612-n",
+        "rejections": 2,
+        "reason": "Routine event quotes and mutual praise between Cristiano Ronaldo and Kylian Mbappé at an awards gala, lacking substantial news value."
+      },
+      "title:cristiano si sigue así mbappé será balón de oro": {
+        "title": "Cristiano: “Si sigue así, Mbappé será Balón de Oro”",
+        "link": "https://as.com/futbol/internacional/cristiano-si-sigue-asi-mbappe-sera-balon-de-oro-f202612-n",
+        "rejections": 2,
+        "reason": "Routine event quotes and mutual praise between Cristiano Ronaldo and Kylian Mbappé at an awards gala, lacking substantial news value."
+      },
+      "url:https://www.caughtoffside.com/2026/12/28/de-zerbi-approves-surprise-january-move-for-33-year-old-veteran-to-fix-tottenham-problems": {
+        "title": "De Zerbi approves surprise January move for 33-year-old veteran to fix Tottenham problems",
+        "link": "https://www.caughtoffside.com/2026/12/28/de-zerbi-approves-surprise-january-move-for-33-year-old-veteran-to-fix-tottenham-problems",
+        "rejections": 2,
+        "reason": "Speculative transfer report from CaughtOffside about Tottenham and Roberto De Zerbi monitoring Mauro Icardi."
+      },
+      "title:de zerbi approves surprise january move for 33-year-old veteran to fix tottenham problems": {
+        "title": "De Zerbi approves surprise January move for 33-year-old veteran to fix Tottenham problems",
+        "link": "https://www.caughtoffside.com/2026/12/28/de-zerbi-approves-surprise-january-move-for-33-year-old-veteran-to-fix-tottenham-problems",
+        "rejections": 2,
+        "reason": "Speculative transfer report from CaughtOffside about Tottenham and Roberto De Zerbi monitoring Mauro Icardi."
       }
     }
   },
