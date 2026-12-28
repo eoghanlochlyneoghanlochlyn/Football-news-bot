@@ -20918,46 +20918,46 @@
         "last_reason": "Routine transfer speculation and vague interest without concrete negotiations or offers."
       },
       "url:https://www.footballfancast.com/arsenal-working-on-deal-to-sign-a-bigger-talent-than-vinicius-junior": {
-        "count": 1,
+        "count": 2,
         "title": "Arsenal working on deal to sign an even bigger talent than Vinicius Junior",
         "link": "https://www.footballfancast.com/arsenal-working-on-deal-to-sign-a-bigger-talent-than-vinicius-junior",
-        "last_score": 38,
-        "last_reason": "Vague transfer speculation lacking confirmed bids, signed contracts, or decisive negotiations."
+        "last_score": 48,
+        "last_reason": "Routine transfer speculation without concrete offers or official negotiations."
       },
       "title:arsenal working on deal to sign an even bigger talent than vinicius junior": {
-        "count": 1,
+        "count": 2,
         "title": "Arsenal working on deal to sign an even bigger talent than Vinicius Junior",
         "link": "https://www.footballfancast.com/arsenal-working-on-deal-to-sign-a-bigger-talent-than-vinicius-junior",
-        "last_score": 38,
-        "last_reason": "Vague transfer speculation lacking confirmed bids, signed contracts, or decisive negotiations."
+        "last_score": 48,
+        "last_reason": "Routine transfer speculation without concrete offers or official negotiations."
       },
       "url:https://www.footballfancast.com/man-utd-enter-talks-to-sign-the-perfect-harry-maguire-upgrade": {
-        "count": 1,
+        "count": 2,
         "title": "Man Utd enter talks to sign the perfect Harry Maguire upgrade",
         "link": "https://www.footballfancast.com/man-utd-enter-talks-to-sign-the-perfect-harry-maguire-upgrade",
-        "last_score": 38,
-        "last_reason": "Speculative transfer report regarding defensive reinforcements without official or advanced talks."
+        "last_score": 53,
+        "last_reason": "Vague transfer rumour regarding defensive reinforcements without confirmed bids or agreements."
       },
       "title:man utd enter talks to sign the perfect harry maguire upgrade": {
-        "count": 1,
+        "count": 2,
         "title": "Man Utd enter talks to sign the perfect Harry Maguire upgrade",
         "link": "https://www.footballfancast.com/man-utd-enter-talks-to-sign-the-perfect-harry-maguire-upgrade",
-        "last_score": 38,
-        "last_reason": "Speculative transfer report regarding defensive reinforcements without official or advanced talks."
+        "last_score": 53,
+        "last_reason": "Vague transfer rumour regarding defensive reinforcements without confirmed bids or agreements."
       },
       "url:https://www.footballfancast.com/liverpool-can-upgrade-on-gakpo-bid-sign-schjelderup-january": {
-        "count": 1,
+        "count": 2,
         "title": "Liverpool can upgrade on Gakpo with bid to sign £42m star in January",
         "link": "https://www.footballfancast.com/liverpool-can-upgrade-on-gakpo-bid-sign-schjelderup-january",
-        "last_score": 38,
-        "last_reason": "Speculative transfer article discussing potential squad upgrades rather than a confirmed bid or concrete negotiation."
+        "last_score": 53,
+        "last_reason": "Speculative consideration of a transfer without any concrete bid or decisive negotiation mentioned."
       },
       "title:liverpool can upgrade on gakpo with bid to sign £42m star in january": {
-        "count": 1,
+        "count": 2,
         "title": "Liverpool can upgrade on Gakpo with bid to sign £42m star in January",
         "link": "https://www.footballfancast.com/liverpool-can-upgrade-on-gakpo-bid-sign-schjelderup-january",
-        "last_score": 38,
-        "last_reason": "Speculative transfer article discussing potential squad upgrades rather than a confirmed bid or concrete negotiation."
+        "last_score": 53,
+        "last_reason": "Speculative consideration of a transfer without any concrete bid or decisive negotiation mentioned."
       }
     },
     "blacklist": {
@@ -38360,6 +38360,42 @@
         "link": "https://www.footballfancast.com/spurs-enter-talks-to-sign-a-mega-james-maddison-upgrade-in-january",
         "rejections": 2,
         "reason": "Routine transfer speculation and vague interest without concrete negotiations or offers."
+      },
+      "url:https://www.footballfancast.com/arsenal-working-on-deal-to-sign-a-bigger-talent-than-vinicius-junior": {
+        "title": "Arsenal working on deal to sign an even bigger talent than Vinicius Junior",
+        "link": "https://www.footballfancast.com/arsenal-working-on-deal-to-sign-a-bigger-talent-than-vinicius-junior",
+        "rejections": 2,
+        "reason": "Routine transfer speculation without concrete offers or official negotiations."
+      },
+      "title:arsenal working on deal to sign an even bigger talent than vinicius junior": {
+        "title": "Arsenal working on deal to sign an even bigger talent than Vinicius Junior",
+        "link": "https://www.footballfancast.com/arsenal-working-on-deal-to-sign-a-bigger-talent-than-vinicius-junior",
+        "rejections": 2,
+        "reason": "Routine transfer speculation without concrete offers or official negotiations."
+      },
+      "url:https://www.footballfancast.com/man-utd-enter-talks-to-sign-the-perfect-harry-maguire-upgrade": {
+        "title": "Man Utd enter talks to sign the perfect Harry Maguire upgrade",
+        "link": "https://www.footballfancast.com/man-utd-enter-talks-to-sign-the-perfect-harry-maguire-upgrade",
+        "rejections": 2,
+        "reason": "Vague transfer rumour regarding defensive reinforcements without confirmed bids or agreements."
+      },
+      "title:man utd enter talks to sign the perfect harry maguire upgrade": {
+        "title": "Man Utd enter talks to sign the perfect Harry Maguire upgrade",
+        "link": "https://www.footballfancast.com/man-utd-enter-talks-to-sign-the-perfect-harry-maguire-upgrade",
+        "rejections": 2,
+        "reason": "Vague transfer rumour regarding defensive reinforcements without confirmed bids or agreements."
+      },
+      "url:https://www.footballfancast.com/liverpool-can-upgrade-on-gakpo-bid-sign-schjelderup-january": {
+        "title": "Liverpool can upgrade on Gakpo with bid to sign £42m star in January",
+        "link": "https://www.footballfancast.com/liverpool-can-upgrade-on-gakpo-bid-sign-schjelderup-january",
+        "rejections": 2,
+        "reason": "Speculative consideration of a transfer without any concrete bid or decisive negotiation mentioned."
+      },
+      "title:liverpool can upgrade on gakpo with bid to sign £42m star in january": {
+        "title": "Liverpool can upgrade on Gakpo with bid to sign £42m star in January",
+        "link": "https://www.footballfancast.com/liverpool-can-upgrade-on-gakpo-bid-sign-schjelderup-january",
+        "rejections": 2,
+        "reason": "Speculative consideration of a transfer without any concrete bid or decisive negotiation mentioned."
       }
     }
   },
