@@ -18685,32 +18685,46 @@
         "last_reason": "Routine transfer speculation about general interest from multiple clubs without any confirmed bid or decisive negotiation."
       },
       "url:https://www.football365.com/news/roy-keane-sends-huge-warning-arsenal-marquee-january-signing-demanded": {
-        "count": 1,
+        "count": 2,
         "title": "Roy Keane sends Arsenal huge warning with marquee January signing demanded – ‘cut that out’",
         "link": "https://www.football365.com/news/roy-keane-sends-huge-warning-arsenal-marquee-january-signing-demanded",
         "last_score": 43,
-        "last_reason": "Pundit opinions and generic criticism following a match do not meet the news threshold for major club decisions or official news."
+        "last_reason": "Generic pundit opinion and warning regarding Arsenal, failing to meet the significance threshold."
       },
       "title:roy keane sends arsenal huge warning with marquee january signing demanded – cut that out": {
-        "count": 1,
+        "count": 2,
         "title": "Roy Keane sends Arsenal huge warning with marquee January signing demanded – ‘cut that out’",
         "link": "https://www.football365.com/news/roy-keane-sends-huge-warning-arsenal-marquee-january-signing-demanded",
         "last_score": 43,
-        "last_reason": "Pundit opinions and generic criticism following a match do not meet the news threshold for major club decisions or official news."
+        "last_reason": "Generic pundit opinion and warning regarding Arsenal, failing to meet the significance threshold."
       },
       "url:https://www.footballfancast.com/everton-transfers-inter-milan-talks-john-stones-january": {
-        "count": 1,
+        "count": 2,
         "title": "Everton in talks with former star over re-joining in January via representatives",
         "link": "https://www.footballfancast.com/everton-transfers-inter-milan-talks-john-stones-january",
-        "last_score": 50,
-        "last_reason": "Vague transfer talk about talks through representatives without naming the specific player or providing concrete agreement details."
+        "last_score": 40,
+        "last_reason": "Vague transfer speculation about Everton talks without confirmed negotiations or official status."
       },
       "title:everton in talks with former star over re-joining in january via representatives": {
-        "count": 1,
+        "count": 2,
         "title": "Everton in talks with former star over re-joining in January via representatives",
         "link": "https://www.footballfancast.com/everton-transfers-inter-milan-talks-john-stones-january",
-        "last_score": 50,
-        "last_reason": "Vague transfer talk about talks through representatives without naming the specific player or providing concrete agreement details."
+        "last_score": 40,
+        "last_reason": "Vague transfer speculation about Everton talks without confirmed negotiations or official status."
+      },
+      "url:https://www.caughtoffside.com/2026/12/28/alisson-defends-struggling-liverpool-player-after-hull-city-draw": {
+        "count": 1,
+        "title": "“He was unlucky”: Alisson defends struggling Liverpool player after Hull City draw",
+        "link": "https://www.caughtoffside.com/2026/12/28/alisson-defends-struggling-liverpool-player-after-hull-city-draw",
+        "last_score": 53,
+        "last_reason": "Routine post-match player quotes and defence of a teammate after a match, lacking major news value."
+      },
+      "title:he was unlucky alisson defends struggling liverpool player after hull city draw": {
+        "count": 1,
+        "title": "“He was unlucky”: Alisson defends struggling Liverpool player after Hull City draw",
+        "link": "https://www.caughtoffside.com/2026/12/28/alisson-defends-struggling-liverpool-player-after-hull-city-draw",
+        "last_score": 53,
+        "last_reason": "Routine post-match player quotes and defence of a teammate after a match, lacking major news value."
       }
     },
     "blacklist": {
@@ -34289,6 +34303,30 @@
         "link": "https://thehardtackle.com/transfer-news/2026/12/28/arsenal-aston-villa-liverpool-keeping-tabs-on-jon-martin",
         "rejections": 2,
         "reason": "Routine transfer speculation about general interest from multiple clubs without any confirmed bid or decisive negotiation."
+      },
+      "url:https://www.football365.com/news/roy-keane-sends-huge-warning-arsenal-marquee-january-signing-demanded": {
+        "title": "Roy Keane sends Arsenal huge warning with marquee January signing demanded – ‘cut that out’",
+        "link": "https://www.football365.com/news/roy-keane-sends-huge-warning-arsenal-marquee-january-signing-demanded",
+        "rejections": 2,
+        "reason": "Generic pundit opinion and warning regarding Arsenal, failing to meet the significance threshold."
+      },
+      "title:roy keane sends arsenal huge warning with marquee january signing demanded – cut that out": {
+        "title": "Roy Keane sends Arsenal huge warning with marquee January signing demanded – ‘cut that out’",
+        "link": "https://www.football365.com/news/roy-keane-sends-huge-warning-arsenal-marquee-january-signing-demanded",
+        "rejections": 2,
+        "reason": "Generic pundit opinion and warning regarding Arsenal, failing to meet the significance threshold."
+      },
+      "url:https://www.footballfancast.com/everton-transfers-inter-milan-talks-john-stones-january": {
+        "title": "Everton in talks with former star over re-joining in January via representatives",
+        "link": "https://www.footballfancast.com/everton-transfers-inter-milan-talks-john-stones-january",
+        "rejections": 2,
+        "reason": "Vague transfer speculation about Everton talks without confirmed negotiations or official status."
+      },
+      "title:everton in talks with former star over re-joining in january via representatives": {
+        "title": "Everton in talks with former star over re-joining in January via representatives",
+        "link": "https://www.footballfancast.com/everton-transfers-inter-milan-talks-john-stones-january",
+        "rejections": 2,
+        "reason": "Vague transfer speculation about Everton talks without confirmed negotiations or official status."
       }
     }
   },
