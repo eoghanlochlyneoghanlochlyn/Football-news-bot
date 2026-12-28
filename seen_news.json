@@ -20113,32 +20113,46 @@
         "last_reason": "Match predictions and routine commentary, explicitly excluded."
       },
       "url:https://frenchfootballweekly.com/2026/12/28/a-new-coach-for-algeria": {
-        "count": 1,
+        "count": 2,
         "title": "A new coach for Algeria!",
         "link": "https://frenchfootballweekly.com/2026/12/28/a-new-coach-for-algeria",
-        "last_score": 60,
-        "last_reason": "The text states Leonardo Jardim 'should take charge' as expected for several weeks, lacking an official confirmation."
+        "last_score": 68,
+        "last_reason": "The report states Leonardo Jardim 'should take charge' of Algeria, indicating a prospective or expected appointment rather than a finalized, official deal."
       },
       "title:a new coach for algeria": {
-        "count": 1,
+        "count": 2,
         "title": "A new coach for Algeria!",
         "link": "https://frenchfootballweekly.com/2026/12/28/a-new-coach-for-algeria",
-        "last_score": 60,
-        "last_reason": "The text states Leonardo Jardim 'should take charge' as expected for several weeks, lacking an official confirmation."
+        "last_score": 68,
+        "last_reason": "The report states Leonardo Jardim 'should take charge' of Algeria, indicating a prospective or expected appointment rather than a finalized, official deal."
       },
       "url:https://www.footballfancast.com/hell-make-rashford-unstoppable-man-utd-working-on-deal-to-sign-nagida": {
-        "count": 1,
+        "count": 2,
         "title": "He’ll make Rashford unstoppable: Man Utd working on deal to sign £35m star",
         "link": "https://www.footballfancast.com/hell-make-rashford-unstoppable-man-utd-working-on-deal-to-sign-nagida",
-        "last_score": 43,
-        "last_reason": "Speculative transfer article lacking concrete official bids or advanced negotiations."
+        "last_score": 53,
+        "last_reason": "Routine transfer speculation and clickbait regarding Manchester United working on a deal for an unspecified player."
       },
       "title:hell make rashford unstoppable man utd working on deal to sign £35m star": {
-        "count": 1,
+        "count": 2,
         "title": "He’ll make Rashford unstoppable: Man Utd working on deal to sign £35m star",
         "link": "https://www.footballfancast.com/hell-make-rashford-unstoppable-man-utd-working-on-deal-to-sign-nagida",
-        "last_score": 43,
-        "last_reason": "Speculative transfer article lacking concrete official bids or advanced negotiations."
+        "last_score": 53,
+        "last_reason": "Routine transfer speculation and clickbait regarding Manchester United working on a deal for an unspecified player."
+      },
+      "url:https://www.football365.com/news/everton-eddie-howe-appointment-david-moyes-sack-decision-looms": {
+        "count": 1,
+        "title": "Everton ‘serious’ about appointing Eddie Howe as David Moyes sack decision looms",
+        "link": "https://www.football365.com/news/everton-eddie-howe-appointment-david-moyes-sack-decision-looms",
+        "last_score": 67,
+        "last_reason": "Speculative managerial link regarding Everton identifying Eddie Howe as a target pending a potential future sack decision for David Moyes."
+      },
+      "title:everton serious about appointing eddie howe as david moyes sack decision looms": {
+        "count": 1,
+        "title": "Everton ‘serious’ about appointing Eddie Howe as David Moyes sack decision looms",
+        "link": "https://www.football365.com/news/everton-eddie-howe-appointment-david-moyes-sack-decision-looms",
+        "last_score": 67,
+        "last_reason": "Speculative managerial link regarding Everton identifying Eddie Howe as a target pending a potential future sack decision for David Moyes."
       }
     },
     "blacklist": {
@@ -36869,6 +36883,30 @@
         "link": "https://www.101greatgoals.com/football/premier-league/premier-league-predictions-victories-for-top-three-and-another-win-for-manchester-united-as-villa-leapfrog-liverpool",
         "rejections": 2,
         "reason": "Match predictions and routine commentary, explicitly excluded."
+      },
+      "url:https://frenchfootballweekly.com/2026/12/28/a-new-coach-for-algeria": {
+        "title": "A new coach for Algeria!",
+        "link": "https://frenchfootballweekly.com/2026/12/28/a-new-coach-for-algeria",
+        "rejections": 2,
+        "reason": "The report states Leonardo Jardim 'should take charge' of Algeria, indicating a prospective or expected appointment rather than a finalized, official deal."
+      },
+      "title:a new coach for algeria": {
+        "title": "A new coach for Algeria!",
+        "link": "https://frenchfootballweekly.com/2026/12/28/a-new-coach-for-algeria",
+        "rejections": 2,
+        "reason": "The report states Leonardo Jardim 'should take charge' of Algeria, indicating a prospective or expected appointment rather than a finalized, official deal."
+      },
+      "url:https://www.footballfancast.com/hell-make-rashford-unstoppable-man-utd-working-on-deal-to-sign-nagida": {
+        "title": "He’ll make Rashford unstoppable: Man Utd working on deal to sign £35m star",
+        "link": "https://www.footballfancast.com/hell-make-rashford-unstoppable-man-utd-working-on-deal-to-sign-nagida",
+        "rejections": 2,
+        "reason": "Routine transfer speculation and clickbait regarding Manchester United working on a deal for an unspecified player."
+      },
+      "title:hell make rashford unstoppable man utd working on deal to sign £35m star": {
+        "title": "He’ll make Rashford unstoppable: Man Utd working on deal to sign £35m star",
+        "link": "https://www.footballfancast.com/hell-make-rashford-unstoppable-man-utd-working-on-deal-to-sign-nagida",
+        "rejections": 2,
+        "reason": "Routine transfer speculation and clickbait regarding Manchester United working on a deal for an unspecified player."
       }
     }
   },
