@@ -18601,18 +18601,18 @@
         "last_reason": "Vague speculation about scouting and youth recruitment interest without concrete bids or advanced negotiations."
       },
       "url:https://as.com/futbol/videos/el-crack-del-barca-que-se-viene-y-al-que-todos-sacan-una-cabeza-vean-esta-accion-y-entenderan-f202612-v": {
-        "count": 1,
+        "count": 2,
         "title": "El crack del Barça que se viene y al que todos sacan una cabeza: vean esta acción y entenderán",
         "link": "https://as.com/futbol/videos/el-crack-del-barca-que-se-viene-y-al-que-todos-sacan-una-cabeza-vean-esta-accion-y-entenderan-f202612-v",
         "last_score": 38,
-        "last_reason": "Routine youth tournament highlight and promotional content, lacks significant news value."
+        "last_reason": "This is a youth tournament highlight reel and promotional content, not a major news event meeting the threshold."
       },
       "title:el crack del barça que se viene y al que todos sacan una cabeza vean esta acción y entenderán": {
-        "count": 1,
+        "count": 2,
         "title": "El crack del Barça que se viene y al que todos sacan una cabeza: vean esta acción y entenderán",
         "link": "https://as.com/futbol/videos/el-crack-del-barca-que-se-viene-y-al-que-todos-sacan-una-cabeza-vean-esta-accion-y-entenderan-f202612-v",
         "last_score": 38,
-        "last_reason": "Routine youth tournament highlight and promotional content, lacks significant news value."
+        "last_reason": "This is a youth tournament highlight reel and promotional content, not a major news event meeting the threshold."
       },
       "url:https://www.footballfancast.com/spurs-can-sign-tel-upgrade-in-bid-for-premier-league-gakpo": {
         "count": 2,
@@ -18657,18 +18657,18 @@
         "last_reason": "Routine squad announcement for an upcoming match does not meet the publication threshold."
       },
       "url:https://thehardtackle.com/opinion/rashford-and-more-tht-fpl-top-transfer-tips-gameweek-18": {
-        "count": 1,
+        "count": 2,
         "title": "Rashford and more – THT FPL Top Transfer Tips: Gameweek 18",
         "link": "https://thehardtackle.com/opinion/rashford-and-more-tht-fpl-top-transfer-tips-gameweek-18",
         "last_score": 10,
-        "last_reason": "Fantasy football transfer tips and advice are explicitly excluded content."
+        "last_reason": "This is a fantasy football transfer tips article, which falls under prohibited content."
       },
       "title:rashford and more – tht fpl top transfer tips gameweek 18": {
-        "count": 1,
+        "count": 2,
         "title": "Rashford and more – THT FPL Top Transfer Tips: Gameweek 18",
         "link": "https://thehardtackle.com/opinion/rashford-and-more-tht-fpl-top-transfer-tips-gameweek-18",
         "last_score": 10,
-        "last_reason": "Fantasy football transfer tips and advice are explicitly excluded content."
+        "last_reason": "This is a fantasy football transfer tips article, which falls under prohibited content."
       }
     },
     "blacklist": {
@@ -34211,6 +34211,30 @@
         "link": "https://frenchfootballweekly.com/2026/12/28/psg-a-reshuffled-group-with-several-young-people-to-challenge-milizac",
         "rejections": 2,
         "reason": "Routine squad announcement for an upcoming match does not meet the publication threshold."
+      },
+      "url:https://as.com/futbol/videos/el-crack-del-barca-que-se-viene-y-al-que-todos-sacan-una-cabeza-vean-esta-accion-y-entenderan-f202612-v": {
+        "title": "El crack del Barça que se viene y al que todos sacan una cabeza: vean esta acción y entenderán",
+        "link": "https://as.com/futbol/videos/el-crack-del-barca-que-se-viene-y-al-que-todos-sacan-una-cabeza-vean-esta-accion-y-entenderan-f202612-v",
+        "rejections": 2,
+        "reason": "This is a youth tournament highlight reel and promotional content, not a major news event meeting the threshold."
+      },
+      "title:el crack del barça que se viene y al que todos sacan una cabeza vean esta acción y entenderán": {
+        "title": "El crack del Barça que se viene y al que todos sacan una cabeza: vean esta acción y entenderán",
+        "link": "https://as.com/futbol/videos/el-crack-del-barca-que-se-viene-y-al-que-todos-sacan-una-cabeza-vean-esta-accion-y-entenderan-f202612-v",
+        "rejections": 2,
+        "reason": "This is a youth tournament highlight reel and promotional content, not a major news event meeting the threshold."
+      },
+      "url:https://thehardtackle.com/opinion/rashford-and-more-tht-fpl-top-transfer-tips-gameweek-18": {
+        "title": "Rashford and more – THT FPL Top Transfer Tips: Gameweek 18",
+        "link": "https://thehardtackle.com/opinion/rashford-and-more-tht-fpl-top-transfer-tips-gameweek-18",
+        "rejections": 2,
+        "reason": "This is a fantasy football transfer tips article, which falls under prohibited content."
+      },
+      "title:rashford and more – tht fpl top transfer tips gameweek 18": {
+        "title": "Rashford and more – THT FPL Top Transfer Tips: Gameweek 18",
+        "link": "https://thehardtackle.com/opinion/rashford-and-more-tht-fpl-top-transfer-tips-gameweek-18",
+        "rejections": 2,
+        "reason": "This is a fantasy football transfer tips article, which falls under prohibited content."
       }
     }
   },
