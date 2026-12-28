@@ -18629,32 +18629,46 @@
         "last_reason": "Vague speculation regarding a generic Tottenham transfer interest without concrete negotiations or offers."
       },
       "url:https://www.football365.com/news/gary-neville-brutally-blasts-embarrassing-man-utd-star-deserved-red-card-forest": {
-        "count": 1,
+        "count": 2,
         "title": "Gary Neville brutally blasts ’embarrassing’ Man Utd star who deserved red card vs Forest – ‘massive stain’",
         "link": "https://www.football365.com/news/gary-neville-brutally-blasts-embarrassing-man-utd-star-deserved-red-card-forest",
-        "last_score": 38,
-        "last_reason": "Pundit opinion and criticism of a player's performance following a match, which constitutes generic commentary."
+        "last_score": 53,
+        "last_reason": "Pundit opinion and criticism of a player do not meet the threshold for important news."
       },
       "title:gary neville brutally blasts embarrassing man utd star who deserved red card vs forest – massive stain": {
-        "count": 1,
+        "count": 2,
         "title": "Gary Neville brutally blasts ’embarrassing’ Man Utd star who deserved red card vs Forest – ‘massive stain’",
         "link": "https://www.football365.com/news/gary-neville-brutally-blasts-embarrassing-man-utd-star-deserved-red-card-forest",
-        "last_score": 38,
-        "last_reason": "Pundit opinion and criticism of a player's performance following a match, which constitutes generic commentary."
+        "last_score": 53,
+        "last_reason": "Pundit opinion and criticism of a player do not meet the threshold for important news."
       },
       "url:https://frenchfootballweekly.com/2026/12/28/psg-a-reshuffled-group-with-several-young-people-to-challenge-milizac": {
-        "count": 1,
+        "count": 2,
         "title": "PSG: a reshuffled group with several young people to challenge Milizac",
         "link": "https://frenchfootballweekly.com/2026/12/28/psg-a-reshuffled-group-with-several-young-people-to-challenge-milizac",
         "last_score": 48,
-        "last_reason": "Routine squad selection announcement for an upcoming match, which falls under squad previews rather than major news."
+        "last_reason": "Routine squad announcement for an upcoming match does not meet the publication threshold."
       },
       "title:psg a reshuffled group with several young people to challenge milizac": {
-        "count": 1,
+        "count": 2,
         "title": "PSG: a reshuffled group with several young people to challenge Milizac",
         "link": "https://frenchfootballweekly.com/2026/12/28/psg-a-reshuffled-group-with-several-young-people-to-challenge-milizac",
         "last_score": 48,
-        "last_reason": "Routine squad selection announcement for an upcoming match, which falls under squad previews rather than major news."
+        "last_reason": "Routine squad announcement for an upcoming match does not meet the publication threshold."
+      },
+      "url:https://thehardtackle.com/opinion/rashford-and-more-tht-fpl-top-transfer-tips-gameweek-18": {
+        "count": 1,
+        "title": "Rashford and more – THT FPL Top Transfer Tips: Gameweek 18",
+        "link": "https://thehardtackle.com/opinion/rashford-and-more-tht-fpl-top-transfer-tips-gameweek-18",
+        "last_score": 10,
+        "last_reason": "Fantasy football transfer tips and advice are explicitly excluded content."
+      },
+      "title:rashford and more – tht fpl top transfer tips gameweek 18": {
+        "count": 1,
+        "title": "Rashford and more – THT FPL Top Transfer Tips: Gameweek 18",
+        "link": "https://thehardtackle.com/opinion/rashford-and-more-tht-fpl-top-transfer-tips-gameweek-18",
+        "last_score": 10,
+        "last_reason": "Fantasy football transfer tips and advice are explicitly excluded content."
       }
     },
     "blacklist": {
@@ -34173,6 +34187,30 @@
         "link": "https://www.footballfancast.com/spurs-can-sign-tel-upgrade-in-bid-for-premier-league-gakpo",
         "rejections": 2,
         "reason": "Vague speculation regarding a generic Tottenham transfer interest without concrete negotiations or offers."
+      },
+      "url:https://www.football365.com/news/gary-neville-brutally-blasts-embarrassing-man-utd-star-deserved-red-card-forest": {
+        "title": "Gary Neville brutally blasts ’embarrassing’ Man Utd star who deserved red card vs Forest – ‘massive stain’",
+        "link": "https://www.football365.com/news/gary-neville-brutally-blasts-embarrassing-man-utd-star-deserved-red-card-forest",
+        "rejections": 2,
+        "reason": "Pundit opinion and criticism of a player do not meet the threshold for important news."
+      },
+      "title:gary neville brutally blasts embarrassing man utd star who deserved red card vs forest – massive stain": {
+        "title": "Gary Neville brutally blasts ’embarrassing’ Man Utd star who deserved red card vs Forest – ‘massive stain’",
+        "link": "https://www.football365.com/news/gary-neville-brutally-blasts-embarrassing-man-utd-star-deserved-red-card-forest",
+        "rejections": 2,
+        "reason": "Pundit opinion and criticism of a player do not meet the threshold for important news."
+      },
+      "url:https://frenchfootballweekly.com/2026/12/28/psg-a-reshuffled-group-with-several-young-people-to-challenge-milizac": {
+        "title": "PSG: a reshuffled group with several young people to challenge Milizac",
+        "link": "https://frenchfootballweekly.com/2026/12/28/psg-a-reshuffled-group-with-several-young-people-to-challenge-milizac",
+        "rejections": 2,
+        "reason": "Routine squad announcement for an upcoming match does not meet the publication threshold."
+      },
+      "title:psg a reshuffled group with several young people to challenge milizac": {
+        "title": "PSG: a reshuffled group with several young people to challenge Milizac",
+        "link": "https://frenchfootballweekly.com/2026/12/28/psg-a-reshuffled-group-with-several-young-people-to-challenge-milizac",
+        "rejections": 2,
+        "reason": "Routine squad announcement for an upcoming match does not meet the publication threshold."
       }
     }
   },
