@@ -19455,18 +19455,32 @@
         "last_reason": "Routine intermediary offering and speculation involving multiple clubs without a confirmed deal."
       },
       "url:https://www.football365.com/news/premier-league-winners-losers-arbeloa-moyes-sacks-arsenal": {
-        "count": 1,
+        "count": 2,
         "title": "Moyes, Arbeloa sacks coming as Arsenal slammed but Man Utd celebrate with Sunderland",
         "link": "https://www.football365.com/news/premier-league-winners-losers-arbeloa-moyes-sacks-arsenal",
         "last_score": 48,
-        "last_reason": "General opinion and speculative commentary regarding upcoming sacks without official announcements."
+        "last_reason": "Generic headline and summary discussing speculative sack race status without specific actionable news or official confirmation."
       },
       "title:moyes arbeloa sacks coming as arsenal slammed but man utd celebrate with sunderland": {
-        "count": 1,
+        "count": 2,
         "title": "Moyes, Arbeloa sacks coming as Arsenal slammed but Man Utd celebrate with Sunderland",
         "link": "https://www.football365.com/news/premier-league-winners-losers-arbeloa-moyes-sacks-arsenal",
         "last_score": 48,
-        "last_reason": "General opinion and speculative commentary regarding upcoming sacks without official announcements."
+        "last_reason": "Generic headline and summary discussing speculative sack race status without specific actionable news or official confirmation."
+      },
+      "url:https://www.football365.com/news/tottenham-accelerate-sign-chosen-top-striker-target-january-verdict-reached-joining": {
+        "count": 1,
+        "title": "Tottenham ‘accelerate’ to sign chosen top striker target in January with verdict reached on joining",
+        "link": "https://www.football365.com/news/tottenham-accelerate-sign-chosen-top-striker-target-january-verdict-reached-joining",
+        "last_score": 50,
+        "last_reason": "Vague transfer speculation regarding Tottenham accelerating a move for Samu Omorodion without a confirmed bid or advanced formal agreement."
+      },
+      "title:tottenham accelerate to sign chosen top striker target in january with verdict reached on joining": {
+        "count": 1,
+        "title": "Tottenham ‘accelerate’ to sign chosen top striker target in January with verdict reached on joining",
+        "link": "https://www.football365.com/news/tottenham-accelerate-sign-chosen-top-striker-target-january-verdict-reached-joining",
+        "last_score": 50,
+        "last_reason": "Vague transfer speculation regarding Tottenham accelerating a move for Samu Omorodion without a confirmed bid or advanced formal agreement."
       }
     },
     "blacklist": {
@@ -35669,6 +35683,18 @@
         "link": "https://thehardtackle.com/transfer-news/2026/12/28/lloyd-kelly-offered-to-manchester-united-crystal-palace-eagles-unlikely-to-launch-move",
         "rejections": 2,
         "reason": "Routine intermediary offering and speculation involving multiple clubs without a confirmed deal."
+      },
+      "url:https://www.football365.com/news/premier-league-winners-losers-arbeloa-moyes-sacks-arsenal": {
+        "title": "Moyes, Arbeloa sacks coming as Arsenal slammed but Man Utd celebrate with Sunderland",
+        "link": "https://www.football365.com/news/premier-league-winners-losers-arbeloa-moyes-sacks-arsenal",
+        "rejections": 2,
+        "reason": "Generic headline and summary discussing speculative sack race status without specific actionable news or official confirmation."
+      },
+      "title:moyes arbeloa sacks coming as arsenal slammed but man utd celebrate with sunderland": {
+        "title": "Moyes, Arbeloa sacks coming as Arsenal slammed but Man Utd celebrate with Sunderland",
+        "link": "https://www.football365.com/news/premier-league-winners-losers-arbeloa-moyes-sacks-arsenal",
+        "rejections": 2,
+        "reason": "Generic headline and summary discussing speculative sack race status without specific actionable news or official confirmation."
       }
     }
   },
@@ -37799,5 +37825,12 @@
     "source": "Football Italia",
     "published": "2026-12-28T11:51:25+00:00",
     "sent_at": "2026-12-28T11:56:05.954020+00:00"
+  },
+  "https://football-italia.net/serie-b-pisa-set-appoint-stankovic-new-coach": {
+    "title": "Serie B side Pisa set to appoint Stankovic as new coach",
+    "normalized_title": "serie b side pisa set to appoint stankovic as new coach",
+    "source": "Football Italia",
+    "published": "2026-12-28T12:04:43+00:00",
+    "sent_at": "2026-12-28T12:06:05.213462+00:00"
   }
 }
