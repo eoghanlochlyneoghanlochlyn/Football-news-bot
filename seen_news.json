@@ -20617,18 +20617,18 @@
         "last_reason": "Routine transfer speculation about a player's intention to stay at their current club."
       },
       "url:https://www.101greatgoals.com/football/premier-league/marmoush-set-for-tottenham-return-following-de-zerbi-criticism": {
-        "count": 1,
+        "count": 2,
         "title": "Marmoush set for Tottenham return following De Zerbi criticism",
         "link": "https://www.101greatgoals.com/football/premier-league/marmoush-set-for-tottenham-return-following-de-zerbi-criticism",
         "last_score": 40,
-        "last_reason": "Vague and brief report lacking sufficient detail or concrete news value."
+        "last_reason": "The summary is too vague and lacks concrete details regarding an important official development, competition news, or verified transfer action."
       },
       "title:marmoush set for tottenham return following de zerbi criticism": {
-        "count": 1,
+        "count": 2,
         "title": "Marmoush set for Tottenham return following De Zerbi criticism",
         "link": "https://www.101greatgoals.com/football/premier-league/marmoush-set-for-tottenham-return-following-de-zerbi-criticism",
         "last_score": 40,
-        "last_reason": "Vague and brief report lacking sufficient detail or concrete news value."
+        "last_reason": "The summary is too vague and lacks concrete details regarding an important official development, competition news, or verified transfer action."
       }
     },
     "blacklist": {
@@ -37779,6 +37779,18 @@
         "link": "https://www.caughtoffside.com/2026/12/28/11-g-a-in-16-matches-tottenham-target-makes-transfer-decision-amid-growing-january-interest",
         "rejections": 2,
         "reason": "Routine transfer speculation about a player's intention to stay at their current club."
+      },
+      "url:https://www.101greatgoals.com/football/premier-league/marmoush-set-for-tottenham-return-following-de-zerbi-criticism": {
+        "title": "Marmoush set for Tottenham return following De Zerbi criticism",
+        "link": "https://www.101greatgoals.com/football/premier-league/marmoush-set-for-tottenham-return-following-de-zerbi-criticism",
+        "rejections": 2,
+        "reason": "The summary is too vague and lacks concrete details regarding an important official development, competition news, or verified transfer action."
+      },
+      "title:marmoush set for tottenham return following de zerbi criticism": {
+        "title": "Marmoush set for Tottenham return following De Zerbi criticism",
+        "link": "https://www.101greatgoals.com/football/premier-league/marmoush-set-for-tottenham-return-following-de-zerbi-criticism",
+        "rejections": 2,
+        "reason": "The summary is too vague and lacks concrete details regarding an important official development, competition news, or verified transfer action."
       }
     }
   },
