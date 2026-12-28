@@ -21030,18 +21030,32 @@
         "last_reason": "Routine transfer speculation about a possible replacement based on hypothetical future departures."
       },
       "url:https://www.football365.com/news/ranking-premier-league-title-winning-forward-lines-century": {
-        "count": 1,
+        "count": 2,
         "title": "Arsenal to Arsenal: Ranking Premier League title-winning forward lines this century",
         "link": "https://www.football365.com/news/ranking-premier-league-title-winning-forward-lines-century",
-        "last_score": 28,
-        "last_reason": "Generic opinion piece ranking historical forward lines, containing no concrete news."
+        "last_score": 23,
+        "last_reason": "This is a generic opinion piece ranking historical forward lines and does not report a significant news event."
       },
       "title:arsenal to arsenal ranking premier league title-winning forward lines this century": {
-        "count": 1,
+        "count": 2,
         "title": "Arsenal to Arsenal: Ranking Premier League title-winning forward lines this century",
         "link": "https://www.football365.com/news/ranking-premier-league-title-winning-forward-lines-century",
-        "last_score": 28,
-        "last_reason": "Generic opinion piece ranking historical forward lines, containing no concrete news."
+        "last_score": 23,
+        "last_reason": "This is a generic opinion piece ranking historical forward lines and does not report a significant news event."
+      },
+      "url:https://www.football365.com/news/arsenal-myles-lewis-skelly-manchester-united-january-transfer-latest": {
+        "count": 1,
+        "title": "Arsenal decide how much they want Man Utd to pay for Myles Lewis-Skelly",
+        "link": "https://www.football365.com/news/arsenal-myles-lewis-skelly-manchester-united-january-transfer-latest",
+        "last_score": 48,
+        "last_reason": "The summary relies on vague transfer speculation regarding a potential fee without a confirmed bid, agreement, or official club statement."
+      },
+      "title:arsenal decide how much they want man utd to pay for myles lewis-skelly": {
+        "count": 1,
+        "title": "Arsenal decide how much they want Man Utd to pay for Myles Lewis-Skelly",
+        "link": "https://www.football365.com/news/arsenal-myles-lewis-skelly-manchester-united-january-transfer-latest",
+        "last_score": 48,
+        "last_reason": "The summary relies on vague transfer speculation regarding a potential fee without a confirmed bid, agreement, or official club statement."
       }
     },
     "blacklist": {
@@ -38540,6 +38554,18 @@
         "link": "https://bulinews.com/leipzig-identify-possible-nusa-replacement-ajax-ace-gloukh",
         "rejections": 2,
         "reason": "Routine transfer speculation about a possible replacement based on hypothetical future departures."
+      },
+      "url:https://www.football365.com/news/ranking-premier-league-title-winning-forward-lines-century": {
+        "title": "Arsenal to Arsenal: Ranking Premier League title-winning forward lines this century",
+        "link": "https://www.football365.com/news/ranking-premier-league-title-winning-forward-lines-century",
+        "rejections": 2,
+        "reason": "This is a generic opinion piece ranking historical forward lines and does not report a significant news event."
+      },
+      "title:arsenal to arsenal ranking premier league title-winning forward lines this century": {
+        "title": "Arsenal to Arsenal: Ranking Premier League title-winning forward lines this century",
+        "link": "https://www.football365.com/news/ranking-premier-league-title-winning-forward-lines-century",
+        "rejections": 2,
+        "reason": "This is a generic opinion piece ranking historical forward lines and does not report a significant news event."
       }
     }
   },
