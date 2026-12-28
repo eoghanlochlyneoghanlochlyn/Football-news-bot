@@ -19145,6 +19145,34 @@
         "link": "https://www.fourfourtwo.com/person/coaches-managers/henry-winter-everton-fans-are-losing-patience-but-sacking-david-moyes-now-would-be-a-mistake",
         "last_score": 45,
         "last_reason": "Opinion piece discussing fan sentiment and whether Everton should keep or sack David Moyes, lacking an official club announcement or decisive news event."
+      },
+      "url:https://as.com/futbol/internacional/paratici-mastantuono-tenemos-una-excelente-relacion-con-el-real-madrid-f202612-n": {
+        "count": 1,
+        "title": "Paratici: “¿Mastantuono? Tenemos una excelente relación con el Real Madrid”",
+        "link": "https://as.com/futbol/internacional/paratici-mastantuono-tenemos-una-excelente-relacion-con-el-real-madrid-f202612-n",
+        "last_score": 58,
+        "last_reason": "Vague comments from a sporting director regarding transfer rumours without concrete bids or advanced negotiations."
+      },
+      "title:paratici ¿mastantuono tenemos una excelente relación con el real madrid": {
+        "count": 1,
+        "title": "Paratici: “¿Mastantuono? Tenemos una excelente relación con el Real Madrid”",
+        "link": "https://as.com/futbol/internacional/paratici-mastantuono-tenemos-una-excelente-relacion-con-el-real-madrid-f202612-n",
+        "last_score": 58,
+        "last_reason": "Vague comments from a sporting director regarding transfer rumours without concrete bids or advanced negotiations."
+      },
+      "url:https://frenchfootballweekly.com/2026/12/28/why-did-everything-go-wrong-between-kevin-de-bruyne-and-naples": {
+        "count": 1,
+        "title": "Why did everything go wrong between Kevin de Bruyne and Naples?",
+        "link": "https://frenchfootballweekly.com/2026/12/28/why-did-everything-go-wrong-between-kevin-de-bruyne-and-naples",
+        "last_score": 30,
+        "last_reason": "Generic retrospective analysis or opinion piece about a past transfer rather than breaking news."
+      },
+      "title:why did everything go wrong between kevin de bruyne and naples": {
+        "count": 1,
+        "title": "Why did everything go wrong between Kevin de Bruyne and Naples?",
+        "link": "https://frenchfootballweekly.com/2026/12/28/why-did-everything-go-wrong-between-kevin-de-bruyne-and-naples",
+        "last_score": 30,
+        "last_reason": "Generic retrospective analysis or opinion piece about a past transfer rather than breaking news."
       }
     },
     "blacklist": {
@@ -35110,13 +35138,6 @@
       }
     }
   },
-  "https://football-italia.net/orsato-gila-unlucky-caqueret-no-red-card": {
-    "title": "Orsato: Gila was ‘unlucky’, why Caqueret avoided red card",
-    "normalized_title": "orsato gila was unlucky why caqueret avoided red card",
-    "source": "Football Italia",
-    "published": "2026-12-21T10:13:02+00:00",
-    "sent_at": "2026-12-21T10:16:19.157626+00:00"
-  },
   "https://football-italia.net/newspaper-milan-top-3-targets-replace-gila": {
     "title": "Newspaper names Milan’s three top targets to replace Gila",
     "normalized_title": "newspaper names milans three top targets to replace gila",
@@ -37202,5 +37223,12 @@
     "source": "AS - Real Madrid",
     "published": "2026-12-28T10:08:02+00:00",
     "sent_at": "2026-12-28T10:16:26.794358+00:00"
+  },
+  "https://www.caughtoffside.com/2026/12/28/report-arsenal-want-key-assurances-before-sanctioning-transfer": {
+    "title": "Report: Arsenal want key assurances before sanctioning blockbuster €100m transfer",
+    "normalized_title": "report arsenal want key assurances before sanctioning blockbuster €100m transfer",
+    "source": "CaughtOffside",
+    "published": "2026-12-28T10:20:14+00:00",
+    "sent_at": "2026-12-28T10:21:20.904837+00:00"
   }
 }
