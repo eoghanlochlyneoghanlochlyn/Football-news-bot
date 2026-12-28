@@ -20211,18 +20211,32 @@
         "last_reason": "The summary is too vague and lacks substantial details regarding Barcelona's actual verdict or concrete offers."
       },
       "url:https://football-italia.net/football-italia-show-donnarumma-yildiz-italy": {
-        "count": 1,
+        "count": 2,
         "title": "Football Italia Show: Donnarumma and Yildiz’s dilemmas, Italy’s spark still missing",
         "link": "https://football-italia.net/football-italia-show-donnarumma-yildiz-italy",
-        "last_score": 40,
-        "last_reason": "Generic podcast and discussion show preview covering various rumors rather than breaking news."
+        "last_score": 50,
+        "last_reason": "Podcast overview and discussion piece covering general rumors and future speculations without hard news."
       },
       "title:football italia show donnarumma and yildizs dilemmas italys spark still missing": {
-        "count": 1,
+        "count": 2,
         "title": "Football Italia Show: Donnarumma and Yildiz’s dilemmas, Italy’s spark still missing",
         "link": "https://football-italia.net/football-italia-show-donnarumma-yildiz-italy",
+        "last_score": 50,
+        "last_reason": "Podcast overview and discussion piece covering general rumors and future speculations without hard news."
+      },
+      "url:https://football-italia.net/maldini-pick-ideal-xi-praise-baresi-leadership": {
+        "count": 1,
+        "title": "Maldini picks Ideal XI, praise for Baresi ‘leadership’ and ‘surprised’ by two giants",
+        "link": "https://football-italia.net/maldini-pick-ideal-xi-praise-baresi-leadership",
         "last_score": 40,
-        "last_reason": "Generic podcast and discussion show preview covering various rumors rather than breaking news."
+        "last_reason": "Historical reflections and ideal XI choice by Paolo Maldini, containing no material news."
+      },
+      "title:maldini picks ideal xi praise for baresi leadership and surprised by two giants": {
+        "count": 1,
+        "title": "Maldini picks Ideal XI, praise for Baresi ‘leadership’ and ‘surprised’ by two giants",
+        "link": "https://football-italia.net/maldini-pick-ideal-xi-praise-baresi-leadership",
+        "last_score": 40,
+        "last_reason": "Historical reflections and ideal XI choice by Paolo Maldini, containing no material news."
       }
     },
     "blacklist": {
@@ -37025,6 +37039,18 @@
         "link": "https://www.football365.com/news/romano-barcelona-verdict-selling-balde-liverpool-man-utd-january",
         "rejections": 2,
         "reason": "The summary is too vague and lacks substantial details regarding Barcelona's actual verdict or concrete offers."
+      },
+      "url:https://football-italia.net/football-italia-show-donnarumma-yildiz-italy": {
+        "title": "Football Italia Show: Donnarumma and Yildiz’s dilemmas, Italy’s spark still missing",
+        "link": "https://football-italia.net/football-italia-show-donnarumma-yildiz-italy",
+        "rejections": 2,
+        "reason": "Podcast overview and discussion piece covering general rumors and future speculations without hard news."
+      },
+      "title:football italia show donnarumma and yildizs dilemmas italys spark still missing": {
+        "title": "Football Italia Show: Donnarumma and Yildiz’s dilemmas, Italy’s spark still missing",
+        "link": "https://football-italia.net/football-italia-show-donnarumma-yildiz-italy",
+        "rejections": 2,
+        "reason": "Podcast overview and discussion piece covering general rumors and future speculations without hard news."
       }
     }
   },
