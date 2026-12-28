@@ -20057,18 +20057,60 @@
         "last_reason": "Routine transfer speculation regarding interest from Paris FC and Roma for a fringe player."
       },
       "url:https://www.caughtoffside.com/2026/12/28/tottenham-dream-of-a-move-for-exciting-young-100m-rated-french-sensation": {
-        "count": 1,
+        "count": 2,
         "title": "Tottenham dream of a move for exciting young £100m-rated French sensation",
         "link": "https://www.caughtoffside.com/2026/12/28/tottenham-dream-of-a-move-for-exciting-young-100m-rated-french-sensation",
-        "last_score": 40,
-        "last_reason": "Routine transfer speculation regarding Tottenham's interest and 'dream' target without a confirmed bid or advanced negotiation."
+        "last_score": 50,
+        "last_reason": "Routine speculative transfer report about Tottenham dreaming of signing Eli Junior Kroupi without an actual bid or agreement."
       },
       "title:tottenham dream of a move for exciting young £100m-rated french sensation": {
-        "count": 1,
+        "count": 2,
         "title": "Tottenham dream of a move for exciting young £100m-rated French sensation",
         "link": "https://www.caughtoffside.com/2026/12/28/tottenham-dream-of-a-move-for-exciting-young-100m-rated-french-sensation",
-        "last_score": 40,
-        "last_reason": "Routine transfer speculation regarding Tottenham's interest and 'dream' target without a confirmed bid or advanced negotiation."
+        "last_score": 50,
+        "last_reason": "Routine speculative transfer report about Tottenham dreaming of signing Eli Junior Kroupi without an actual bid or agreement."
+      },
+      "url:https://thehardtackle.com/transfer-news/2026/12/28/brighton-hove-albion-increasingly-open-to-yankuba-minteh-sale": {
+        "count": 1,
+        "title": "Brighton & Hove Albion increasingly open to Yankuba Minteh sale",
+        "link": "https://thehardtackle.com/transfer-news/2026/12/28/brighton-hove-albion-increasingly-open-to-yankuba-minteh-sale",
+        "last_score": 65,
+        "last_reason": "Speculation regarding Brighton being open to selling Yankuba Minteh and potential Liverpool interest lacks a confirmed bid or agreement."
+      },
+      "title:brighton & hove albion increasingly open to yankuba minteh sale": {
+        "count": 1,
+        "title": "Brighton & Hove Albion increasingly open to Yankuba Minteh sale",
+        "link": "https://thehardtackle.com/transfer-news/2026/12/28/brighton-hove-albion-increasingly-open-to-yankuba-minteh-sale",
+        "last_score": 65,
+        "last_reason": "Speculation regarding Brighton being open to selling Yankuba Minteh and potential Liverpool interest lacks a confirmed bid or agreement."
+      },
+      "url:https://www.football365.com/news/opinion-alonso-orders-chelsea-paraiah-apoligise-coventry-solution-more-simple": {
+        "count": 1,
+        "title": "Alonso orders Chelsea pariah to ‘apologise’ after Coventry win but there’s only one solution",
+        "link": "https://www.football365.com/news/opinion-alonso-orders-chelsea-paraiah-apoligise-coventry-solution-more-simple",
+        "last_score": 48,
+        "last_reason": "Vague tabloid commentary and post-match remarks regarding a Chelsea player and manager without clear factual significance."
+      },
+      "title:alonso orders chelsea pariah to apologise after coventry win but theres only one solution": {
+        "count": 1,
+        "title": "Alonso orders Chelsea pariah to ‘apologise’ after Coventry win but there’s only one solution",
+        "link": "https://www.football365.com/news/opinion-alonso-orders-chelsea-paraiah-apoligise-coventry-solution-more-simple",
+        "last_score": 48,
+        "last_reason": "Vague tabloid commentary and post-match remarks regarding a Chelsea player and manager without clear factual significance."
+      },
+      "url:https://www.101greatgoals.com/football/premier-league/premier-league-predictions-victories-for-top-three-and-another-win-for-manchester-united-as-villa-leapfrog-liverpool": {
+        "count": 1,
+        "title": "Premier League Predictions: Victories for top three and another win for Manchester United as Villa leapfrog Liverpool",
+        "link": "https://www.101greatgoals.com/football/premier-league/premier-league-predictions-victories-for-top-three-and-another-win-for-manchester-united-as-villa-leapfrog-liverpool",
+        "last_score": 18,
+        "last_reason": "Routine match predictions and previews which are explicitly excluded from publication."
+      },
+      "title:premier league predictions victories for top three and another win for manchester united as villa leapfrog liverpool": {
+        "count": 1,
+        "title": "Premier League Predictions: Victories for top three and another win for Manchester United as Villa leapfrog Liverpool",
+        "link": "https://www.101greatgoals.com/football/premier-league/premier-league-predictions-victories-for-top-three-and-another-win-for-manchester-united-as-villa-leapfrog-liverpool",
+        "last_score": 18,
+        "last_reason": "Routine match predictions and previews which are explicitly excluded from publication."
       }
     },
     "blacklist": {
@@ -36751,6 +36793,18 @@
         "link": "https://football-italia.net/report-luis-henrique-targeted-paris-fc-roma",
         "rejections": 2,
         "reason": "Routine transfer speculation regarding interest from Paris FC and Roma for a fringe player."
+      },
+      "url:https://www.caughtoffside.com/2026/12/28/tottenham-dream-of-a-move-for-exciting-young-100m-rated-french-sensation": {
+        "title": "Tottenham dream of a move for exciting young £100m-rated French sensation",
+        "link": "https://www.caughtoffside.com/2026/12/28/tottenham-dream-of-a-move-for-exciting-young-100m-rated-french-sensation",
+        "rejections": 2,
+        "reason": "Routine speculative transfer report about Tottenham dreaming of signing Eli Junior Kroupi without an actual bid or agreement."
+      },
+      "title:tottenham dream of a move for exciting young £100m-rated french sensation": {
+        "title": "Tottenham dream of a move for exciting young £100m-rated French sensation",
+        "link": "https://www.caughtoffside.com/2026/12/28/tottenham-dream-of-a-move-for-exciting-young-100m-rated-french-sensation",
+        "rejections": 2,
+        "reason": "Routine speculative transfer report about Tottenham dreaming of signing Eli Junior Kroupi without an actual bid or agreement."
       }
     }
   },
@@ -38874,5 +38928,12 @@
     "source": "Football Italia",
     "published": "2026-12-28T15:53:23+00:00",
     "sent_at": "2026-12-28T15:56:07.269633+00:00"
+  },
+  "https://www.football365.com/news/everton-eddie-howe-appointment-david-moyes-sack-decision-looms": {
+    "title": "Everton ‘serious’ about appointing Eddie Howe as David Moyes sack decision looms",
+    "normalized_title": "everton serious about appointing eddie howe as david moyes sack decision looms",
+    "source": "Football365",
+    "published": "2026-12-28T16:04:58+00:00",
+    "sent_at": "2026-12-28T16:06:27.271136+00:00"
   }
 }
