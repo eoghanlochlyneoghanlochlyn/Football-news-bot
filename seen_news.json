@@ -20799,11 +20799,11 @@
         "last_reason": "Routine player injury and training availability update ahead of an upcoming league match."
       },
       "url:https://www.101greatgoals.com/football/la-liga/ronaldo-backs-mbappe-to-win-ballon-dor-in-an-easy-way-after-globe-soccer-awards-win": {
-        "count": 1,
-        "title": "Ronaldo backs Mbappe to win Ballon d’Or ‘in an easy way’ after Globe Soccer Awards win",
+        "count": 2,
+        "title": "Ronaldo backs Mbappe to win Ballon d’Or ‘in a easy way’ after Globe Soccer Awards win",
         "link": "https://www.101greatgoals.com/football/la-liga/ronaldo-backs-mbappe-to-win-ballon-dor-in-an-easy-way-after-globe-soccer-awards-win",
-        "last_score": 28,
-        "last_reason": "Generic opinion and award reaction quotes."
+        "last_score": 38,
+        "last_reason": "Ronaldo's quote backing Mbappe to win the Ballon d'Or is generic opinion and commentary without actionable news value."
       },
       "title:ronaldo backs mbappe to win ballon dor in an easy way after globe soccer awards win": {
         "count": 1,
@@ -20811,6 +20811,41 @@
         "link": "https://www.101greatgoals.com/football/la-liga/ronaldo-backs-mbappe-to-win-ballon-dor-in-an-easy-way-after-globe-soccer-awards-win",
         "last_score": 28,
         "last_reason": "Generic opinion and award reaction quotes."
+      },
+      "title:ronaldo backs mbappe to win ballon dor in a easy way after globe soccer awards win": {
+        "count": 2,
+        "title": "Ronaldo backs Mbappe to win Ballon d’Or ‘in a easy way’ after Globe Soccer Awards win",
+        "link": "https://www.101greatgoals.com/football/la-liga/ronaldo-backs-mbappe-to-win-ballon-dor-in-an-easy-way-after-globe-soccer-awards-win",
+        "last_score": 38,
+        "last_reason": "Ronaldo's quote backing Mbappe to win the Ballon d'Or is generic opinion and commentary without actionable news value."
+      },
+      "url:https://www.football365.com/match-preview/hull-vs-leeds-prediction-the-tigers-to-continue-their-unbeaten-home-record": {
+        "count": 1,
+        "title": "Hull vs Leeds prediction: The Tigers to continue their unbeaten home record",
+        "link": "https://www.football365.com/match-preview/hull-vs-leeds-prediction-the-tigers-to-continue-their-unbeaten-home-record",
+        "last_score": 10,
+        "last_reason": "Routine match prediction and team news preview."
+      },
+      "title:hull vs leeds prediction the tigers to continue their unbeaten home record": {
+        "count": 1,
+        "title": "Hull vs Leeds prediction: The Tigers to continue their unbeaten home record",
+        "link": "https://www.football365.com/match-preview/hull-vs-leeds-prediction-the-tigers-to-continue-their-unbeaten-home-record",
+        "last_score": 10,
+        "last_reason": "Routine match prediction and team news preview."
+      },
+      "url:https://www.caughtoffside.com/2026/12/28/he-could-be-the-one-rooney-identifies-dream-signing-to-spearhead-man-utd-revival": {
+        "count": 1,
+        "title": "“He could be the one”: Rooney identifies dream signing to spearhead Man Utd revival",
+        "link": "https://www.caughtoffside.com/2026/12/28/he-could-be-the-one-rooney-identifies-dream-signing-to-spearhead-man-utd-revival",
+        "last_score": 28,
+        "last_reason": "Pundit opinion and speculation by Wayne Rooney regarding Jude Bellingham joining Manchester United, not a concrete transfer development."
+      },
+      "title:he could be the one rooney identifies dream signing to spearhead man utd revival": {
+        "count": 1,
+        "title": "“He could be the one”: Rooney identifies dream signing to spearhead Man Utd revival",
+        "link": "https://www.caughtoffside.com/2026/12/28/he-could-be-the-one-rooney-identifies-dream-signing-to-spearhead-man-utd-revival",
+        "last_score": 28,
+        "last_reason": "Pundit opinion and speculation by Wayne Rooney regarding Jude Bellingham joining Manchester United, not a concrete transfer development."
       }
     },
     "blacklist": {
@@ -38117,6 +38152,18 @@
         "link": "https://as.com/futbol/videos/el-feo-gesto-de-los-jugadores-franceses-tras-ganar-al-barcelona-en-los-cuartos-de-laliga-futures-f202612-v",
         "rejections": 2,
         "reason": "Vague report about a youth tournament match gesture without significant sporting impact."
+      },
+      "url:https://www.101greatgoals.com/football/la-liga/ronaldo-backs-mbappe-to-win-ballon-dor-in-an-easy-way-after-globe-soccer-awards-win": {
+        "title": "Ronaldo backs Mbappe to win Ballon d’Or ‘in a easy way’ after Globe Soccer Awards win",
+        "link": "https://www.101greatgoals.com/football/la-liga/ronaldo-backs-mbappe-to-win-ballon-dor-in-an-easy-way-after-globe-soccer-awards-win",
+        "rejections": 2,
+        "reason": "Ronaldo's quote backing Mbappe to win the Ballon d'Or is generic opinion and commentary without actionable news value."
+      },
+      "title:ronaldo backs mbappe to win ballon dor in a easy way after globe soccer awards win": {
+        "title": "Ronaldo backs Mbappe to win Ballon d’Or ‘in a easy way’ after Globe Soccer Awards win",
+        "link": "https://www.101greatgoals.com/football/la-liga/ronaldo-backs-mbappe-to-win-ballon-dor-in-an-easy-way-after-globe-soccer-awards-win",
+        "rejections": 2,
+        "reason": "Ronaldo's quote backing Mbappe to win the Ballon d'Or is generic opinion and commentary without actionable news value."
       }
     }
   },
