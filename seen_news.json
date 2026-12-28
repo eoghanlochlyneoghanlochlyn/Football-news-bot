@@ -18573,18 +18573,32 @@
         "last_reason": "Routine transfer speculation regarding a potential loan move dependent on a manager's approval, lacking an official agreement or decisive negotiation."
       },
       "url:https://www.fourfourtwo.com/competition/dont-listen-to-the-naysayers-the-premier-league-is-as-exciting-as-ever": {
-        "count": 1,
+        "count": 2,
         "title": "The Premier League is as exciting as ever - this is why",
         "link": "https://www.fourfourtwo.com/competition/dont-listen-to-the-naysayers-the-premier-league-is-as-exciting-as-ever",
-        "last_score": 15,
-        "last_reason": "Generic opinion piece and tactical analysis discussing the excitement and competitiveness of the Premier League season without containing any hard news events, official transfers, or club decisions."
+        "last_score": 25,
+        "last_reason": "Generic opinion piece discussing the competitiveness of the Premier League without reporting a specific news event."
       },
       "title:the premier league is as exciting as ever - this is why": {
-        "count": 1,
+        "count": 2,
         "title": "The Premier League is as exciting as ever - this is why",
         "link": "https://www.fourfourtwo.com/competition/dont-listen-to-the-naysayers-the-premier-league-is-as-exciting-as-ever",
-        "last_score": 15,
-        "last_reason": "Generic opinion piece and tactical analysis discussing the excitement and competitiveness of the Premier League season without containing any hard news events, official transfers, or club decisions."
+        "last_score": 25,
+        "last_reason": "Generic opinion piece discussing the competitiveness of the Premier League without reporting a specific news event."
+      },
+      "url:https://www.footballfancast.com/liverpool-now-ready-to-sign-louis-page-ahead-of-man-utd": {
+        "count": 1,
+        "title": "Liverpool now ready to sign the next Jude Bellingham ahead of Man Utd",
+        "link": "https://www.footballfancast.com/liverpool-now-ready-to-sign-louis-page-ahead-of-man-utd",
+        "last_score": 48,
+        "last_reason": "Vague transfer speculation regarding unspecified young players without official bids, signed contracts, or decisive negotiations."
+      },
+      "title:liverpool now ready to sign the next jude bellingham ahead of man utd": {
+        "count": 1,
+        "title": "Liverpool now ready to sign the next Jude Bellingham ahead of Man Utd",
+        "link": "https://www.footballfancast.com/liverpool-now-ready-to-sign-louis-page-ahead-of-man-utd",
+        "last_score": 48,
+        "last_reason": "Vague transfer speculation regarding unspecified young players without official bids, signed contracts, or decisive negotiations."
       }
     },
     "blacklist": {
@@ -34055,6 +34069,18 @@
         "link": "https://www.caughtoffside.com/2026/12/28/ian-wright-urges-arsenal-to-make-january-addition",
         "rejections": 2,
         "reason": "Generic pundit opinion and advice from Ian Wright urging the club to make January signings following a match result, which does not constitute concrete news."
+      },
+      "url:https://www.fourfourtwo.com/competition/dont-listen-to-the-naysayers-the-premier-league-is-as-exciting-as-ever": {
+        "title": "The Premier League is as exciting as ever - this is why",
+        "link": "https://www.fourfourtwo.com/competition/dont-listen-to-the-naysayers-the-premier-league-is-as-exciting-as-ever",
+        "rejections": 2,
+        "reason": "Generic opinion piece discussing the competitiveness of the Premier League without reporting a specific news event."
+      },
+      "title:the premier league is as exciting as ever - this is why": {
+        "title": "The Premier League is as exciting as ever - this is why",
+        "link": "https://www.fourfourtwo.com/competition/dont-listen-to-the-naysayers-the-premier-league-is-as-exciting-as-ever",
+        "rejections": 2,
+        "reason": "Generic opinion piece discussing the competitiveness of the Premier League without reporting a specific news event."
       }
     }
   },
