@@ -19539,18 +19539,32 @@
         "last_reason": "Summary is too vague and lacks specific transfer details regarding the reported contact involving Amad Diallo."
       },
       "url:https://www.footballfancast.com/liverpool-and-aston-villa-racing-to-sign-jon-martin-transfer-iraola": {
-        "count": 1,
+        "count": 2,
         "title": "Liverpool and Aston Villa racing to sign £50m star with same agent as Iraola",
         "link": "https://www.footballfancast.com/liverpool-and-aston-villa-racing-to-sign-jon-martin-transfer-iraola",
         "last_score": 58,
-        "last_reason": "Routine transfer speculation linking Liverpool and Aston Villa to Jon Martin without a confirmed bid or advanced negotiation."
+        "last_reason": "Speculative transfer link between Liverpool, Aston Villa, and Jon Martin without concrete bids or negotiations."
       },
       "title:liverpool and aston villa racing to sign £50m star with same agent as iraola": {
-        "count": 1,
+        "count": 2,
         "title": "Liverpool and Aston Villa racing to sign £50m star with same agent as Iraola",
         "link": "https://www.footballfancast.com/liverpool-and-aston-villa-racing-to-sign-jon-martin-transfer-iraola",
         "last_score": 58,
-        "last_reason": "Routine transfer speculation linking Liverpool and Aston Villa to Jon Martin without a confirmed bid or advanced negotiation."
+        "last_reason": "Speculative transfer link between Liverpool, Aston Villa, and Jon Martin without concrete bids or negotiations."
+      },
+      "url:https://www.footballfancast.com/newcastle-officially-make-transfer-bid-arthur-dias-leading-race": {
+        "count": 1,
+        "title": "Newcastle officially make £19m bid for three-cap international, they're leading the race",
+        "link": "https://www.footballfancast.com/newcastle-officially-make-transfer-bid-arthur-dias-leading-race",
+        "last_score": 60,
+        "last_reason": "Vague transfer rumour regarding a £19m bid for Arthur Dias lacking sufficient substantive reporting."
+      },
+      "title:newcastle officially make £19m bid for three-cap international theyre leading the race": {
+        "count": 1,
+        "title": "Newcastle officially make £19m bid for three-cap international, they're leading the race",
+        "link": "https://www.footballfancast.com/newcastle-officially-make-transfer-bid-arthur-dias-leading-race",
+        "last_score": 60,
+        "last_reason": "Vague transfer rumour regarding a £19m bid for Arthur Dias lacking sufficient substantive reporting."
       }
     },
     "blacklist": {
@@ -35825,15 +35839,20 @@
         "link": "https://www.football365.com/news/romano-reveals-man-utd-psg-calls-shock-transfer",
         "rejections": 2,
         "reason": "Summary is too vague and lacks specific transfer details regarding the reported contact involving Amad Diallo."
+      },
+      "url:https://www.footballfancast.com/liverpool-and-aston-villa-racing-to-sign-jon-martin-transfer-iraola": {
+        "title": "Liverpool and Aston Villa racing to sign £50m star with same agent as Iraola",
+        "link": "https://www.footballfancast.com/liverpool-and-aston-villa-racing-to-sign-jon-martin-transfer-iraola",
+        "rejections": 2,
+        "reason": "Speculative transfer link between Liverpool, Aston Villa, and Jon Martin without concrete bids or negotiations."
+      },
+      "title:liverpool and aston villa racing to sign £50m star with same agent as iraola": {
+        "title": "Liverpool and Aston Villa racing to sign £50m star with same agent as Iraola",
+        "link": "https://www.footballfancast.com/liverpool-and-aston-villa-racing-to-sign-jon-martin-transfer-iraola",
+        "rejections": 2,
+        "reason": "Speculative transfer link between Liverpool, Aston Villa, and Jon Martin without concrete bids or negotiations."
       }
     }
-  },
-  "https://www.footballfancast.com/mateta-alternative-man-utd-hold-transfer-talks-vangelis-pavlidis": {
-    "title": "Mateta alternative: Man Utd hold talks to sign \"one of the best strikers in Europe\"",
-    "normalized_title": "mateta alternative man utd hold talks to sign one of the best strikers in europe",
-    "source": "FootballFanCast",
-    "published": "2026-12-21T12:40:12+00:00",
-    "sent_at": "2026-12-21T12:41:10.665869+00:00"
   },
   "https://football-italia.net/supercoppa-italiana-inter-lazio-san-siro-rules": {
     "title": "Supercoppa Italiana: Why Inter vs Lazio is at San Siro, extra time and penalty rules",
