@@ -20860,6 +20860,20 @@
         "link": "https://as.com/futbol/primera/la-juve-tratara-de-frenar-en-semis-a-un-madrid-que-golea-y-el-betis-a-un-psg-que-asusta-f202612-n",
         "last_score": 53,
         "last_reason": "Youth tournament preview and schedule updates lack significant senior professional news value."
+      },
+      "url:https://frenchfootballweekly.com/2026/12/28/kylian-mbappe-voted-best-striker-of-the-year-at-the-globe-soccer-awards": {
+        "count": 1,
+        "title": "Kylian Mbappé voted best striker of the year at the Globe Soccer Awards",
+        "link": "https://frenchfootballweekly.com/2026/12/28/kylian-mbappe-voted-best-striker-of-the-year-at-the-globe-soccer-awards",
+        "last_score": 60,
+        "last_reason": "Awards ceremony recognition (Globe Soccer Awards) which falls under promotional or routine event news rather than core competitive developments."
+      },
+      "title:kylian mbappé voted best striker of the year at the globe soccer awards": {
+        "count": 1,
+        "title": "Kylian Mbappé voted best striker of the year at the Globe Soccer Awards",
+        "link": "https://frenchfootballweekly.com/2026/12/28/kylian-mbappe-voted-best-striker-of-the-year-at-the-globe-soccer-awards",
+        "last_score": 60,
+        "last_reason": "Awards ceremony recognition (Globe Soccer Awards) which falls under promotional or routine event news rather than core competitive developments."
       }
     },
     "blacklist": {
@@ -38217,13 +38231,6 @@
       }
     }
   },
-  "https://football-italia.net/report-kovacic-offered-to-milan-free-agent": {
-    "title": "Report Kovacic offered to Milan, but only interested in Manchester City veteran as free agent",
-    "normalized_title": "report kovacic offered to milan but only interested in manchester city veteran as free agent",
-    "source": "Football Italia",
-    "published": "2026-12-21T20:23:49+00:00",
-    "sent_at": "2026-12-21T20:25:59.503895+00:00"
-  },
   "https://football-italia.net/report-emerson-palmieri-agent-met-juventus": {
     "title": "Report Emerson Palmieri agent met with Juventus for January 2027 bargain",
     "normalized_title": "report emerson palmieri agent met with juventus for january 2027 bargain",
@@ -40358,5 +40365,12 @@
     "source": "Football Italia",
     "published": "2026-12-28T19:41:09+00:00",
     "sent_at": "2026-12-28T19:46:12.670952+00:00"
+  },
+  "https://as.com/futbol/internacional/la-presion-del-milan-por-endrick-es-muy-fuerte-f202612-n": {
+    "title": "“La presión del Milan por Endrick es muy fuerte”",
+    "normalized_title": "la presión del milan por endrick es muy fuerte",
+    "source": "AS - Real Madrid",
+    "published": "2026-12-28T20:20:16+00:00",
+    "sent_at": "2026-12-28T20:26:12.936821+00:00"
   }
 }
