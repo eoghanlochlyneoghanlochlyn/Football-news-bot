@@ -19049,18 +19049,32 @@
         "last_reason": "Speculative opinion piece regarding a player's future based on team form."
       },
       "url:https://as.com/futbol/internacional/de-la-vibora-lo-mejor-para-mi-salud-era-irme-del-madrid-f202612-n": {
-        "count": 1,
+        "count": 2,
         "title": "De la Víbora: “Lo mejor para mi salud era irme del Madrid”",
         "link": "https://as.com/futbol/internacional/de-la-vibora-lo-mejor-para-mi-salud-era-irme-del-madrid-f202612-n",
-        "last_score": 40,
-        "last_reason": "Routine retrospective interview with a former youth player about his past departure."
+        "last_score": 45,
+        "last_reason": "A retrospective interview with a former Real Madrid academy player now playing university football in the US, lacking immediate hard news."
       },
       "title:de la víbora lo mejor para mi salud era irme del madrid": {
-        "count": 1,
+        "count": 2,
         "title": "De la Víbora: “Lo mejor para mi salud era irme del Madrid”",
         "link": "https://as.com/futbol/internacional/de-la-vibora-lo-mejor-para-mi-salud-era-irme-del-madrid-f202612-n",
-        "last_score": 40,
-        "last_reason": "Routine retrospective interview with a former youth player about his past departure."
+        "last_score": 45,
+        "last_reason": "A retrospective interview with a former Real Madrid academy player now playing university football in the US, lacking immediate hard news."
+      },
+      "url:https://www.football365.com/news/man-utd-two-reasons-u-turn-priority-signing-growing-belief-pochettino-starter": {
+        "count": 1,
+        "title": "Man Utd make U-turn on ‘priority’ signing for TWO reasons amid ‘growing belief’ in Pochettino starter",
+        "link": "https://www.football365.com/news/man-utd-two-reasons-u-turn-priority-signing-growing-belief-pochettino-starter",
+        "last_score": 38,
+        "last_reason": "Vague speculative headline and summary about Manchester United making a transfer U-turn without concrete details."
+      },
+      "title:man utd make u-turn on priority signing for two reasons amid growing belief in pochettino starter": {
+        "count": 1,
+        "title": "Man Utd make U-turn on ‘priority’ signing for TWO reasons amid ‘growing belief’ in Pochettino starter",
+        "link": "https://www.football365.com/news/man-utd-two-reasons-u-turn-priority-signing-growing-belief-pochettino-starter",
+        "last_score": 38,
+        "last_reason": "Vague speculative headline and summary about Manchester United making a transfer U-turn without concrete details."
       }
     },
     "blacklist": {
@@ -34939,15 +34953,20 @@
         "link": "https://www.footballfancast.com/chukwuani-could-be-reason-rangers-devlin-ibrox-career-ends",
         "rejections": 2,
         "reason": "Speculative opinion piece regarding a player's future based on team form."
+      },
+      "url:https://as.com/futbol/internacional/de-la-vibora-lo-mejor-para-mi-salud-era-irme-del-madrid-f202612-n": {
+        "title": "De la Víbora: “Lo mejor para mi salud era irme del Madrid”",
+        "link": "https://as.com/futbol/internacional/de-la-vibora-lo-mejor-para-mi-salud-era-irme-del-madrid-f202612-n",
+        "rejections": 2,
+        "reason": "A retrospective interview with a former Real Madrid academy player now playing university football in the US, lacking immediate hard news."
+      },
+      "title:de la víbora lo mejor para mi salud era irme del madrid": {
+        "title": "De la Víbora: “Lo mejor para mi salud era irme del Madrid”",
+        "link": "https://as.com/futbol/internacional/de-la-vibora-lo-mejor-para-mi-salud-era-irme-del-madrid-f202612-n",
+        "rejections": 2,
+        "reason": "A retrospective interview with a former Real Madrid academy player now playing university football in the US, lacking immediate hard news."
       }
     }
-  },
-  "https://frenchfootballweekly.com/2026/12/21/its-done-for-kylian-mbappe": {
-    "title": "It’s done for Kylian Mbappé",
-    "normalized_title": "its done for kylian mbappé",
-    "source": "French Football Weekly",
-    "published": "2026-12-21T09:20:20+00:00",
-    "sent_at": "2026-12-21T09:21:09.342756+00:00"
   },
   "https://football-italia.net/orsato-gila-unlucky-caqueret-no-red-card": {
     "title": "Orsato: Gila was ‘unlucky’, why Caqueret avoided red card",
@@ -36999,5 +37018,19 @@
     "source": "Football Italia",
     "published": "2026-12-28T09:01:08+00:00",
     "sent_at": "2026-12-28T09:01:39.580586+00:00"
+  },
+  "https://football-italia.net/paratici-warns-mastantuono-fiorentina-madrid": {
+    "title": "Paratici warns Mastantuono, confirms Fiorentina talks with Real Madrid",
+    "normalized_title": "paratici warns mastantuono confirms fiorentina talks with real madrid",
+    "source": "Football Italia",
+    "published": "2026-12-28T09:16:51+00:00",
+    "sent_at": "2026-12-28T09:21:20.580299+00:00"
+  },
+  "https://frenchfootballweekly.com/2026/12/28/arsenal-to-recall-ethan-nwaneri": {
+    "title": "Arsenal to recall Ethan Nwaneri",
+    "normalized_title": "arsenal to recall ethan nwaneri",
+    "source": "French Football Weekly",
+    "published": "2026-12-28T09:20:20+00:00",
+    "sent_at": "2026-12-28T09:21:28.702362+00:00"
   }
 }
