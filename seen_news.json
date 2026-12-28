@@ -19819,46 +19819,60 @@
         "last_reason": "Routine match preview with probable line-ups, explicitly excluded from publication."
       },
       "url:https://www.football365.com/news/liverpool-told-cancel-agreed-balde-transfer-sign-pl-star-shock-alternative": {
-        "count": 1,
+        "count": 2,
         "title": "Liverpool told to cancel agreed Balde transfer and sign PL star as shock alternative for one reason",
         "link": "https://www.football365.com/news/liverpool-told-cancel-agreed-balde-transfer-sign-pl-star-shock-alternative",
-        "last_score": 28,
-        "last_reason": "Opinion and external advice given to a club regarding a potential transfer, lacking concrete negotiation news."
+        "last_score": 38,
+        "last_reason": "Routine opinion piece offering speculation about Liverpool and Alejandro Balde."
       },
       "title:liverpool told to cancel agreed balde transfer and sign pl star as shock alternative for one reason": {
-        "count": 1,
+        "count": 2,
         "title": "Liverpool told to cancel agreed Balde transfer and sign PL star as shock alternative for one reason",
         "link": "https://www.football365.com/news/liverpool-told-cancel-agreed-balde-transfer-sign-pl-star-shock-alternative",
-        "last_score": 28,
-        "last_reason": "Opinion and external advice given to a club regarding a potential transfer, lacking concrete negotiation news."
+        "last_score": 38,
+        "last_reason": "Routine opinion piece offering speculation about Liverpool and Alejandro Balde."
       },
       "url:https://www.caughtoffside.com/2026/12/28/cody-gakpo-tottenham-transfer-paul-okeefe-january-update": {
-        "count": 1,
+        "count": 2,
         "title": "Paul O’Keefe shares Cody Gakpo to Tottenham transfer update",
         "link": "https://www.caughtoffside.com/2026/12/28/cody-gakpo-tottenham-transfer-paul-okeefe-january-update",
-        "last_score": 35,
-        "last_reason": "Routine transfer rumor debunked by an insider, concluding that a January move is unrealistic."
+        "last_score": 40,
+        "last_reason": "Transfer speculation and pundit commentary regarding Cody Gakpo, confirming a January deal is unrealistic."
       },
       "title:paul okeefe shares cody gakpo to tottenham transfer update": {
-        "count": 1,
+        "count": 2,
         "title": "Paul O’Keefe shares Cody Gakpo to Tottenham transfer update",
         "link": "https://www.caughtoffside.com/2026/12/28/cody-gakpo-tottenham-transfer-paul-okeefe-january-update",
-        "last_score": 35,
-        "last_reason": "Routine transfer rumor debunked by an insider, concluding that a January move is unrealistic."
+        "last_score": 40,
+        "last_reason": "Transfer speculation and pundit commentary regarding Cody Gakpo, confirming a January deal is unrealistic."
       },
       "url:https://www.football365.com/news/spurs-keep-bidding-liverpool-cody-gakpo-until-deal-finally-agreed": {
-        "count": 1,
+        "count": 2,
         "title": "Tottenham to keep bidding and bidding for Liverpool star until deal finally agreed",
         "link": "https://www.football365.com/news/spurs-keep-bidding-liverpool-cody-gakpo-until-deal-finally-agreed",
-        "last_score": 33,
-        "last_reason": "Vague speculation about future bids without a concrete, confirmed offer or negotiation development."
+        "last_score": 38,
+        "last_reason": "Vague speculative report without concrete bids or official negotiations."
       },
       "title:tottenham to keep bidding and bidding for liverpool star until deal finally agreed": {
-        "count": 1,
+        "count": 2,
         "title": "Tottenham to keep bidding and bidding for Liverpool star until deal finally agreed",
         "link": "https://www.football365.com/news/spurs-keep-bidding-liverpool-cody-gakpo-until-deal-finally-agreed",
-        "last_score": 33,
-        "last_reason": "Vague speculation about future bids without a concrete, confirmed offer or negotiation development."
+        "last_score": 38,
+        "last_reason": "Vague speculative report without concrete bids or official negotiations."
+      },
+      "url:https://www.101greatgoals.com/match-previews/premier-league-matches/everton-v-manchester-city-preview-expected-line-ups-stats-and-where-to-watch": {
+        "count": 1,
+        "title": "Everton v Manchester City: Preview, expected line-ups, stats and where to watch",
+        "link": "https://www.101greatgoals.com/match-previews/premier-league-matches/everton-v-manchester-city-preview-expected-line-ups-stats-and-where-to-watch",
+        "last_score": 18,
+        "last_reason": "Routine match preview and expected line-ups guide."
+      },
+      "title:everton v manchester city preview expected line-ups stats and where to watch": {
+        "count": 1,
+        "title": "Everton v Manchester City: Preview, expected line-ups, stats and where to watch",
+        "link": "https://www.101greatgoals.com/match-previews/premier-league-matches/everton-v-manchester-city-preview-expected-line-ups-stats-and-where-to-watch",
+        "last_score": 18,
+        "last_reason": "Routine match preview and expected line-ups guide."
       }
     },
     "blacklist": {
@@ -36349,15 +36363,44 @@
         "link": "https://frenchfootballweekly.com/2026/12/28/milizac-psg-probable-line-ups",
         "rejections": 2,
         "reason": "Routine match preview with probable line-ups, explicitly excluded from publication."
+      },
+      "url:https://www.football365.com/news/liverpool-told-cancel-agreed-balde-transfer-sign-pl-star-shock-alternative": {
+        "title": "Liverpool told to cancel agreed Balde transfer and sign PL star as shock alternative for one reason",
+        "link": "https://www.football365.com/news/liverpool-told-cancel-agreed-balde-transfer-sign-pl-star-shock-alternative",
+        "rejections": 2,
+        "reason": "Routine opinion piece offering speculation about Liverpool and Alejandro Balde."
+      },
+      "title:liverpool told to cancel agreed balde transfer and sign pl star as shock alternative for one reason": {
+        "title": "Liverpool told to cancel agreed Balde transfer and sign PL star as shock alternative for one reason",
+        "link": "https://www.football365.com/news/liverpool-told-cancel-agreed-balde-transfer-sign-pl-star-shock-alternative",
+        "rejections": 2,
+        "reason": "Routine opinion piece offering speculation about Liverpool and Alejandro Balde."
+      },
+      "url:https://www.caughtoffside.com/2026/12/28/cody-gakpo-tottenham-transfer-paul-okeefe-january-update": {
+        "title": "Paul O’Keefe shares Cody Gakpo to Tottenham transfer update",
+        "link": "https://www.caughtoffside.com/2026/12/28/cody-gakpo-tottenham-transfer-paul-okeefe-january-update",
+        "rejections": 2,
+        "reason": "Transfer speculation and pundit commentary regarding Cody Gakpo, confirming a January deal is unrealistic."
+      },
+      "title:paul okeefe shares cody gakpo to tottenham transfer update": {
+        "title": "Paul O’Keefe shares Cody Gakpo to Tottenham transfer update",
+        "link": "https://www.caughtoffside.com/2026/12/28/cody-gakpo-tottenham-transfer-paul-okeefe-january-update",
+        "rejections": 2,
+        "reason": "Transfer speculation and pundit commentary regarding Cody Gakpo, confirming a January deal is unrealistic."
+      },
+      "url:https://www.football365.com/news/spurs-keep-bidding-liverpool-cody-gakpo-until-deal-finally-agreed": {
+        "title": "Tottenham to keep bidding and bidding for Liverpool star until deal finally agreed",
+        "link": "https://www.football365.com/news/spurs-keep-bidding-liverpool-cody-gakpo-until-deal-finally-agreed",
+        "rejections": 2,
+        "reason": "Vague speculative report without concrete bids or official negotiations."
+      },
+      "title:tottenham to keep bidding and bidding for liverpool star until deal finally agreed": {
+        "title": "Tottenham to keep bidding and bidding for Liverpool star until deal finally agreed",
+        "link": "https://www.football365.com/news/spurs-keep-bidding-liverpool-cody-gakpo-until-deal-finally-agreed",
+        "rejections": 2,
+        "reason": "Vague speculative report without concrete bids or official negotiations."
       }
     }
-  },
-  "https://www.cbssports.com/soccer/news/roberto-martinez-takes-usmnt-job-puzzle-of-american-soccer-we-want-to-take-risks": {
-    "title": "Roberto Martinez takes on USMNT job and 'puzzle' of American soccer: 'We want to take risks'",
-    "normalized_title": "roberto martinez takes on usmnt job and puzzle of american soccer we want to take risks",
-    "source": "CBS Sports",
-    "published": "2026-12-21T14:03:11+00:00",
-    "sent_at": "2026-12-21T14:26:20.592321+00:00"
   },
   "https://football-italia.net/report-chiesa-eager-for-serie-a-liverpool": {
     "title": "Report Chiesa eager for Serie A after Liverpool nightmare, will keep Besiktas waiting",
@@ -38472,5 +38515,12 @@
     "source": "Bulinews",
     "published": "2026-12-28T14:24:00+00:00",
     "sent_at": "2026-12-28T14:26:46.173339+00:00"
+  },
+  "https://football-italia.net/report-donnarumma-agent-met-inter-man-city": {
+    "title": "Report Donnarumma agent met Inter, plan to leave Manchester City for free",
+    "normalized_title": "report donnarumma agent met inter plan to leave manchester city for free",
+    "source": "Football Italia",
+    "published": "2026-12-28T14:31:47+00:00",
+    "sent_at": "2026-12-28T14:36:15.606278+00:00"
   }
 }
