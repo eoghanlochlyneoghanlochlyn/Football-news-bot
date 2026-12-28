@@ -20862,18 +20862,46 @@
         "last_reason": "Youth tournament preview and schedule updates lack significant senior professional news value."
       },
       "url:https://frenchfootballweekly.com/2026/12/28/kylian-mbappe-voted-best-striker-of-the-year-at-the-globe-soccer-awards": {
-        "count": 1,
+        "count": 2,
         "title": "Kylian Mbappé voted best striker of the year at the Globe Soccer Awards",
         "link": "https://frenchfootballweekly.com/2026/12/28/kylian-mbappe-voted-best-striker-of-the-year-at-the-globe-soccer-awards",
-        "last_score": 60,
-        "last_reason": "Awards ceremony recognition (Globe Soccer Awards) which falls under promotional or routine event news rather than core competitive developments."
+        "last_score": 40,
+        "last_reason": "Routine individual award win (Globe Soccer Awards) which lacks major competitive news value."
       },
       "title:kylian mbappé voted best striker of the year at the globe soccer awards": {
-        "count": 1,
+        "count": 2,
         "title": "Kylian Mbappé voted best striker of the year at the Globe Soccer Awards",
         "link": "https://frenchfootballweekly.com/2026/12/28/kylian-mbappe-voted-best-striker-of-the-year-at-the-globe-soccer-awards",
-        "last_score": 60,
-        "last_reason": "Awards ceremony recognition (Globe Soccer Awards) which falls under promotional or routine event news rather than core competitive developments."
+        "last_score": 40,
+        "last_reason": "Routine individual award win (Globe Soccer Awards) which lacks major competitive news value."
+      },
+      "url:https://as.com/futbol/internacional/la-presion-del-milan-por-endrick-es-muy-fuerte-f202612-n": {
+        "count": 1,
+        "title": "“La presión del Milan por Endrick es muy fuerte”",
+        "link": "https://as.com/futbol/internacional/la-presion-del-milan-por-endrick-es-muy-fuerte-f202612-n",
+        "last_score": 63,
+        "last_reason": "Recycled transfer speculation and intermediary comments regarding general interest without a confirmed bid or agreement."
+      },
+      "title:la presión del milan por endrick es muy fuerte": {
+        "count": 1,
+        "title": "“La presión del Milan por Endrick es muy fuerte”",
+        "link": "https://as.com/futbol/internacional/la-presion-del-milan-por-endrick-es-muy-fuerte-f202612-n",
+        "last_score": 63,
+        "last_reason": "Recycled transfer speculation and intermediary comments regarding general interest without a confirmed bid or agreement."
+      },
+      "url:https://www.footballfancast.com/fabrizio-romano-colleague-everton-transfers-roberto-fernandez": {
+        "count": 1,
+        "title": "Fabrizio Romano's colleague: Everton submit bid for striker as they wait for answer",
+        "link": "https://www.footballfancast.com/fabrizio-romano-colleague-everton-transfers-roberto-fernandez",
+        "last_score": 45,
+        "last_reason": "Vague transfer report mentioning a submitted bid without naming the player or providing concrete official details."
+      },
+      "title:fabrizio romanos colleague everton submit bid for striker as they wait for answer": {
+        "count": 1,
+        "title": "Fabrizio Romano's colleague: Everton submit bid for striker as they wait for answer",
+        "link": "https://www.footballfancast.com/fabrizio-romano-colleague-everton-transfers-roberto-fernandez",
+        "last_score": 45,
+        "last_reason": "Vague transfer report mentioning a submitted bid without naming the player or providing concrete official details."
       }
     },
     "blacklist": {
@@ -38228,6 +38256,18 @@
         "link": "https://as.com/futbol/primera/la-juve-tratara-de-frenar-en-semis-a-un-madrid-que-golea-y-el-betis-a-un-psg-que-asusta-f202612-n",
         "rejections": 2,
         "reason": "Youth tournament preview and schedule updates lack significant senior professional news value."
+      },
+      "url:https://frenchfootballweekly.com/2026/12/28/kylian-mbappe-voted-best-striker-of-the-year-at-the-globe-soccer-awards": {
+        "title": "Kylian Mbappé voted best striker of the year at the Globe Soccer Awards",
+        "link": "https://frenchfootballweekly.com/2026/12/28/kylian-mbappe-voted-best-striker-of-the-year-at-the-globe-soccer-awards",
+        "rejections": 2,
+        "reason": "Routine individual award win (Globe Soccer Awards) which lacks major competitive news value."
+      },
+      "title:kylian mbappé voted best striker of the year at the globe soccer awards": {
+        "title": "Kylian Mbappé voted best striker of the year at the Globe Soccer Awards",
+        "link": "https://frenchfootballweekly.com/2026/12/28/kylian-mbappe-voted-best-striker-of-the-year-at-the-globe-soccer-awards",
+        "rejections": 2,
+        "reason": "Routine individual award win (Globe Soccer Awards) which lacks major competitive news value."
       }
     }
   },
