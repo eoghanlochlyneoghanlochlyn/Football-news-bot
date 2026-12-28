@@ -19791,18 +19791,18 @@
         "last_reason": "Transfer speculation and contingency planning concerning Bayern Munich monitoring Marcus Rashford and Rio Ngumoha, without a confirmed deal."
       },
       "url:https://football-italia.net/capello-verdict-zirkzee-como-endrick-milan": {
-        "count": 1,
+        "count": 2,
         "title": "Capello gives verdict on Zirkzee to Como and Endrick to Milan",
         "link": "https://football-italia.net/capello-verdict-zirkzee-como-endrick-milan",
         "last_score": 48,
-        "last_reason": "Generic pundit opinions and routine commentary from Fabio Capello on potential transfer targets."
+        "last_reason": "Routine expert opinions and commentary from Fabio Capello on potential transfer speculations without any confirmed deals."
       },
       "title:capello gives verdict on zirkzee to como and endrick to milan": {
-        "count": 1,
+        "count": 2,
         "title": "Capello gives verdict on Zirkzee to Como and Endrick to Milan",
         "link": "https://football-italia.net/capello-verdict-zirkzee-como-endrick-milan",
         "last_score": 48,
-        "last_reason": "Generic pundit opinions and routine commentary from Fabio Capello on potential transfer targets."
+        "last_reason": "Routine expert opinions and commentary from Fabio Capello on potential transfer speculations without any confirmed deals."
       }
     },
     "blacklist": {
@@ -36269,15 +36269,20 @@
         "link": "https://www.caughtoffside.com/2026/12/28/rio-ngumoha-liverpool-contract-florian-plettenberg-bayern-munich-update",
         "rejections": 2,
         "reason": "Transfer speculation and contingency planning concerning Bayern Munich monitoring Marcus Rashford and Rio Ngumoha, without a confirmed deal."
+      },
+      "url:https://football-italia.net/capello-verdict-zirkzee-como-endrick-milan": {
+        "title": "Capello gives verdict on Zirkzee to Como and Endrick to Milan",
+        "link": "https://football-italia.net/capello-verdict-zirkzee-como-endrick-milan",
+        "rejections": 2,
+        "reason": "Routine expert opinions and commentary from Fabio Capello on potential transfer speculations without any confirmed deals."
+      },
+      "title:capello gives verdict on zirkzee to como and endrick to milan": {
+        "title": "Capello gives verdict on Zirkzee to Como and Endrick to Milan",
+        "link": "https://football-italia.net/capello-verdict-zirkzee-como-endrick-milan",
+        "rejections": 2,
+        "reason": "Routine expert opinions and commentary from Fabio Capello on potential transfer speculations without any confirmed deals."
       }
     }
-  },
-  "https://www.caughtoffside.com/2026/12/21/richarlison-tottenham-trabzonspor-transfer-agreement-fabrizio-romano": {
-    "title": "Richarlison verbally agrees Tottenham exit as three key transfer details emerge",
-    "normalized_title": "richarlison verbally agrees tottenham exit as three key transfer details emerge",
-    "source": "CaughtOffside",
-    "published": "2026-12-21T14:00:07+00:00",
-    "sent_at": "2026-12-21T14:06:04.105915+00:00"
   },
   "https://www.101greatgoals.com/football/internationals/breaking-united-states-name-martinez-as-boss-to-replace-pochettino": {
     "title": "BREAKING: United States name Martinez as boss to replace Pochettino",
