@@ -19077,18 +19077,18 @@
         "last_reason": "The summary is too vague and lacks concrete details regarding Manchester United's alleged transfer U-turn."
       },
       "url:https://frenchfootballweekly.com/2026/12/28/arsenal-to-recall-ethan-nwaneri": {
-        "count": 1,
+        "count": 2,
         "title": "Arsenal to recall Ethan Nwaneri",
         "link": "https://frenchfootballweekly.com/2026/12/28/arsenal-to-recall-ethan-nwaneri",
         "last_score": 48,
-        "last_reason": "Summary is too brief and lacks essential details or official confirmation regarding Ethan Nwaneri's reported recall from Borussia Dortmund."
+        "last_reason": "The summary is too vague and lacks sufficient detail regarding the reported recall of Ethan Nwaneri."
       },
       "title:arsenal to recall ethan nwaneri": {
-        "count": 1,
+        "count": 2,
         "title": "Arsenal to recall Ethan Nwaneri",
         "link": "https://frenchfootballweekly.com/2026/12/28/arsenal-to-recall-ethan-nwaneri",
         "last_score": 48,
-        "last_reason": "Summary is too brief and lacks essential details or official confirmation regarding Ethan Nwaneri's reported recall from Borussia Dortmund."
+        "last_reason": "The summary is too vague and lacks sufficient detail regarding the reported recall of Ethan Nwaneri."
       },
       "url:https://www.caughtoffside.com/2026/12/28/man-city-face-uncertainty-over-gianluigi-donnarumma-future": {
         "count": 1,
@@ -35005,6 +35005,18 @@
         "link": "https://www.football365.com/news/man-utd-two-reasons-u-turn-priority-signing-growing-belief-pochettino-starter",
         "rejections": 2,
         "reason": "The summary is too vague and lacks concrete details regarding Manchester United's alleged transfer U-turn."
+      },
+      "url:https://frenchfootballweekly.com/2026/12/28/arsenal-to-recall-ethan-nwaneri": {
+        "title": "Arsenal to recall Ethan Nwaneri",
+        "link": "https://frenchfootballweekly.com/2026/12/28/arsenal-to-recall-ethan-nwaneri",
+        "rejections": 2,
+        "reason": "The summary is too vague and lacks sufficient detail regarding the reported recall of Ethan Nwaneri."
+      },
+      "title:arsenal to recall ethan nwaneri": {
+        "title": "Arsenal to recall Ethan Nwaneri",
+        "link": "https://frenchfootballweekly.com/2026/12/28/arsenal-to-recall-ethan-nwaneri",
+        "rejections": 2,
+        "reason": "The summary is too vague and lacks sufficient detail regarding the reported recall of Ethan Nwaneri."
       }
     }
   },
@@ -37079,5 +37091,19 @@
     "source": "CaughtOffside",
     "published": "2026-12-28T09:27:00+00:00",
     "sent_at": "2026-12-28T09:36:16.692309+00:00"
+  },
+  "https://www.caughtoffside.com/2026/12/28/man-city-face-uncertainty-over-gianluigi-donnarumma-future": {
+    "title": "Man City face uncertainty over Gianluigi Donnarumma’s future amid Serie A interest",
+    "normalized_title": "man city face uncertainty over gianluigi donnarummas future amid serie a interest",
+    "source": "CaughtOffside",
+    "published": "2026-12-28T09:30:44+00:00",
+    "sent_at": "2026-12-28T09:41:15.199594+00:00"
+  },
+  "https://www.caughtoffside.com/2026/12/28/fabrizio-romano-drops-fresh-update-man-united-amad-diallo": {
+    "title": "Fabrizio Romano drops fresh update on struggling Man United star Amad Diallo",
+    "normalized_title": "fabrizio romano drops fresh update on struggling man united star amad diallo",
+    "source": "CaughtOffside",
+    "published": "2026-12-28T09:37:28+00:00",
+    "sent_at": "2026-12-28T09:41:23.443144+00:00"
   }
 }
