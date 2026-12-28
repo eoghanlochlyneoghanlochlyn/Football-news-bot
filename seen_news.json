@@ -21002,18 +21002,18 @@
         "last_reason": "Routine transfer speculation based on a player changing agencies, lacking a confirmed bid or decisive negotiation."
       },
       "url:https://frenchfootballweekly.com/2026/12/28/vinicius-junior-at-psg-the-lights-are-red": {
-        "count": 1,
+        "count": 2,
         "title": "Vinicius Júnior at PSG, the lights are red",
         "link": "https://frenchfootballweekly.com/2026/12/28/vinicius-junior-at-psg-the-lights-are-red",
         "last_score": 43,
-        "last_reason": "The story discusses speculative transfer rumours regarding Vinicius Junior moving to PSG, which lacks official confirmation or major decisive developments."
+        "last_reason": "The text discusses speculative transfer rumours regarding a January move with no official or decisive developments."
       },
       "title:vinicius júnior at psg the lights are red": {
-        "count": 1,
+        "count": 2,
         "title": "Vinicius Júnior at PSG, the lights are red",
         "link": "https://frenchfootballweekly.com/2026/12/28/vinicius-junior-at-psg-the-lights-are-red",
         "last_score": 43,
-        "last_reason": "The story discusses speculative transfer rumours regarding Vinicius Junior moving to PSG, which lacks official confirmation or major decisive developments."
+        "last_reason": "The text discusses speculative transfer rumours regarding a January move with no official or decisive developments."
       }
     },
     "blacklist": {
@@ -38488,6 +38488,18 @@
         "link": "https://as.com/futbol/el-guino-definitivo-de-thiago-pitarch-al-racing-f202612-n",
         "rejections": 2,
         "reason": "The item describes social media activity and expectations rather than a confirmed official transfer announcement."
+      },
+      "url:https://frenchfootballweekly.com/2026/12/28/vinicius-junior-at-psg-the-lights-are-red": {
+        "title": "Vinicius Júnior at PSG, the lights are red",
+        "link": "https://frenchfootballweekly.com/2026/12/28/vinicius-junior-at-psg-the-lights-are-red",
+        "rejections": 2,
+        "reason": "The text discusses speculative transfer rumours regarding a January move with no official or decisive developments."
+      },
+      "title:vinicius júnior at psg the lights are red": {
+        "title": "Vinicius Júnior at PSG, the lights are red",
+        "link": "https://frenchfootballweekly.com/2026/12/28/vinicius-junior-at-psg-the-lights-are-red",
+        "rejections": 2,
+        "reason": "The text discusses speculative transfer rumours regarding a January move with no official or decisive developments."
       }
     }
   },
