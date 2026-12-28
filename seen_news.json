@@ -19581,32 +19581,74 @@
         "last_reason": "Generic opinion piece and column without hard news value."
       },
       "url:https://thehardtackle.com/transfer-news/2026/12/28/alejandro-balde-agrees-to-join-liverpool-bid-being-prepared": {
-        "count": 1,
+        "count": 2,
         "title": "Alejandro Balde agrees to join Liverpool, bid being prepared",
         "link": "https://thehardtackle.com/transfer-news/2026/12/28/alejandro-balde-agrees-to-join-liverpool-bid-being-prepared",
-        "last_score": 53,
-        "last_reason": "Vague transfer claim regarding Alejandro Balde without official or substantiated confirmation."
+        "last_score": 48,
+        "last_reason": "Vague transfer speculation lacking official confirmation or credible negotiation details."
       },
       "title:alejandro balde agrees to join liverpool bid being prepared": {
-        "count": 1,
+        "count": 2,
         "title": "Alejandro Balde agrees to join Liverpool, bid being prepared",
         "link": "https://thehardtackle.com/transfer-news/2026/12/28/alejandro-balde-agrees-to-join-liverpool-bid-being-prepared",
-        "last_score": 53,
-        "last_reason": "Vague transfer claim regarding Alejandro Balde without official or substantiated confirmation."
+        "last_score": 48,
+        "last_reason": "Vague transfer speculation lacking official confirmation or credible negotiation details."
       },
       "url:https://football-italia.net/capello-juventus-turn-down-psg-offer-yildiz": {
-        "count": 1,
+        "count": 2,
         "title": "Capello hopes Juventus ‘turn down PSG offer’ for Yildiz",
         "link": "https://football-italia.net/capello-juventus-turn-down-psg-offer-yildiz",
-        "last_score": 48,
-        "last_reason": "Contains quotes and opinions from Fabio Capello regarding transfer speculation, not a confirmed deal or formal offer."
+        "last_score": 53,
+        "last_reason": "Speculative report regarding potential PSG interest and personal opinions from a former coach rather than a confirmed transfer development."
       },
       "title:capello hopes juventus turn down psg offer for yildiz": {
-        "count": 1,
+        "count": 2,
         "title": "Capello hopes Juventus ‘turn down PSG offer’ for Yildiz",
         "link": "https://football-italia.net/capello-juventus-turn-down-psg-offer-yildiz",
-        "last_score": 48,
-        "last_reason": "Contains quotes and opinions from Fabio Capello regarding transfer speculation, not a confirmed deal or formal offer."
+        "last_score": 53,
+        "last_reason": "Speculative report regarding potential PSG interest and personal opinions from a former coach rather than a confirmed transfer development."
+      },
+      "url:https://as.com/futbol/primera/aconsejaria-a-endrick-que-espere-hasta-el-verano-para-decidir-su-futuro-f202612-n": {
+        "count": 1,
+        "title": "“Aconsejaría a Endrick que espere hasta el verano para decidir su futuro”",
+        "link": "https://as.com/futbol/primera/aconsejaria-a-endrick-que-espere-hasta-el-verano-para-decidir-su-futuro-f202612-n",
+        "last_score": 30,
+        "last_reason": "Generic interview and commentary from Palmeiras' youth director about Endrick, containing no actionable news."
+      },
+      "title:aconsejaría a endrick que espere hasta el verano para decidir su futuro": {
+        "count": 1,
+        "title": "“Aconsejaría a Endrick que espere hasta el verano para decidir su futuro”",
+        "link": "https://as.com/futbol/primera/aconsejaria-a-endrick-que-espere-hasta-el-verano-para-decidir-su-futuro-f202612-n",
+        "last_score": 30,
+        "last_reason": "Generic interview and commentary from Palmeiras' youth director about Endrick, containing no actionable news."
+      },
+      "url:https://as.com/futbol/globe-soccer-awards-en-directo-gala-y-premiados-en-vivo-f202612-d": {
+        "count": 1,
+        "title": "Globe Soccer Awards, en directo: gala y premiados en vivo",
+        "link": "https://as.com/futbol/globe-soccer-awards-en-directo-gala-y-premiados-en-vivo-f202612-d",
+        "last_score": 20,
+        "last_reason": "Live coverage and updates of an awards gala, which does not constitute standalone football news of high importance."
+      },
+      "title:globe soccer awards en directo gala y premiados en vivo": {
+        "count": 1,
+        "title": "Globe Soccer Awards, en directo: gala y premiados en vivo",
+        "link": "https://as.com/futbol/globe-soccer-awards-en-directo-gala-y-premiados-en-vivo-f202612-d",
+        "last_score": 20,
+        "last_reason": "Live coverage and updates of an awards gala, which does not constitute standalone football news of high importance."
+      },
+      "url:https://www.football365.com/news/man-utd-considering-signing-711-goal-striker-robert-lewandowski-said-yes-january-move": {
+        "count": 1,
+        "title": "Man Utd considering signing 711-goal striker who’s said YES to January move",
+        "link": "https://www.football365.com/news/man-utd-considering-signing-711-goal-striker-robert-lewandowski-said-yes-january-move",
+        "last_score": 43,
+        "last_reason": "Vague and sensationalized transfer rumour lacking specific club actions or confirmed bids."
+      },
+      "title:man utd considering signing 711-goal striker whos said yes to january move": {
+        "count": 1,
+        "title": "Man Utd considering signing 711-goal striker who’s said YES to January move",
+        "link": "https://www.football365.com/news/man-utd-considering-signing-711-goal-striker-robert-lewandowski-said-yes-january-move",
+        "last_score": 43,
+        "last_reason": "Vague and sensationalized transfer rumour lacking specific club actions or confirmed bids."
       }
     },
     "blacklist": {
@@ -35917,6 +35959,30 @@
         "link": "https://as.com/opinion/mou-y-thiago-saben-que-no-es-casualidad-f202612-n",
         "rejections": 2,
         "reason": "Generic opinion piece and column without hard news value."
+      },
+      "url:https://thehardtackle.com/transfer-news/2026/12/28/alejandro-balde-agrees-to-join-liverpool-bid-being-prepared": {
+        "title": "Alejandro Balde agrees to join Liverpool, bid being prepared",
+        "link": "https://thehardtackle.com/transfer-news/2026/12/28/alejandro-balde-agrees-to-join-liverpool-bid-being-prepared",
+        "rejections": 2,
+        "reason": "Vague transfer speculation lacking official confirmation or credible negotiation details."
+      },
+      "title:alejandro balde agrees to join liverpool bid being prepared": {
+        "title": "Alejandro Balde agrees to join Liverpool, bid being prepared",
+        "link": "https://thehardtackle.com/transfer-news/2026/12/28/alejandro-balde-agrees-to-join-liverpool-bid-being-prepared",
+        "rejections": 2,
+        "reason": "Vague transfer speculation lacking official confirmation or credible negotiation details."
+      },
+      "url:https://football-italia.net/capello-juventus-turn-down-psg-offer-yildiz": {
+        "title": "Capello hopes Juventus ‘turn down PSG offer’ for Yildiz",
+        "link": "https://football-italia.net/capello-juventus-turn-down-psg-offer-yildiz",
+        "rejections": 2,
+        "reason": "Speculative report regarding potential PSG interest and personal opinions from a former coach rather than a confirmed transfer development."
+      },
+      "title:capello hopes juventus turn down psg offer for yildiz": {
+        "title": "Capello hopes Juventus ‘turn down PSG offer’ for Yildiz",
+        "link": "https://football-italia.net/capello-juventus-turn-down-psg-offer-yildiz",
+        "rejections": 2,
+        "reason": "Speculative report regarding potential PSG interest and personal opinions from a former coach rather than a confirmed transfer development."
       }
     }
   },
