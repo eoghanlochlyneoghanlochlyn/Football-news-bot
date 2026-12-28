@@ -19553,32 +19553,60 @@
         "last_reason": "Speculative transfer link between Liverpool, Aston Villa, and Jon Martin without concrete bids or negotiations."
       },
       "url:https://www.footballfancast.com/newcastle-officially-make-transfer-bid-arthur-dias-leading-race": {
-        "count": 1,
+        "count": 2,
         "title": "Newcastle officially make £19m bid for three-cap international, they're leading the race",
         "link": "https://www.footballfancast.com/newcastle-officially-make-transfer-bid-arthur-dias-leading-race",
-        "last_score": 60,
-        "last_reason": "Vague transfer rumour regarding a £19m bid for Arthur Dias lacking sufficient substantive reporting."
+        "last_score": 50,
+        "last_reason": "Brief mention of a bid for Arthur Dias without sufficient conclusive detail to meet publication threshold."
       },
       "title:newcastle officially make £19m bid for three-cap international theyre leading the race": {
-        "count": 1,
+        "count": 2,
         "title": "Newcastle officially make £19m bid for three-cap international, they're leading the race",
         "link": "https://www.footballfancast.com/newcastle-officially-make-transfer-bid-arthur-dias-leading-race",
-        "last_score": 60,
-        "last_reason": "Vague transfer rumour regarding a £19m bid for Arthur Dias lacking sufficient substantive reporting."
+        "last_score": 50,
+        "last_reason": "Brief mention of a bid for Arthur Dias without sufficient conclusive detail to meet publication threshold."
       },
       "url:https://as.com/opinion/mou-y-thiago-saben-que-no-es-casualidad-f202612-n": {
-        "count": 1,
+        "count": 2,
         "title": "Mou y Thiago saben que no es casualidad",
         "link": "https://as.com/opinion/mou-y-thiago-saben-que-no-es-casualidad-f202612-n",
-        "last_score": 20,
-        "last_reason": "Opinion piece/column about working in Santander and covering Real Madrid, lacking hard news value."
+        "last_score": 10,
+        "last_reason": "Generic opinion piece and column without hard news value."
       },
       "title:mou y thiago saben que no es casualidad": {
-        "count": 1,
+        "count": 2,
         "title": "Mou y Thiago saben que no es casualidad",
         "link": "https://as.com/opinion/mou-y-thiago-saben-que-no-es-casualidad-f202612-n",
-        "last_score": 20,
-        "last_reason": "Opinion piece/column about working in Santander and covering Real Madrid, lacking hard news value."
+        "last_score": 10,
+        "last_reason": "Generic opinion piece and column without hard news value."
+      },
+      "url:https://thehardtackle.com/transfer-news/2026/12/28/alejandro-balde-agrees-to-join-liverpool-bid-being-prepared": {
+        "count": 1,
+        "title": "Alejandro Balde agrees to join Liverpool, bid being prepared",
+        "link": "https://thehardtackle.com/transfer-news/2026/12/28/alejandro-balde-agrees-to-join-liverpool-bid-being-prepared",
+        "last_score": 53,
+        "last_reason": "Vague transfer claim regarding Alejandro Balde without official or substantiated confirmation."
+      },
+      "title:alejandro balde agrees to join liverpool bid being prepared": {
+        "count": 1,
+        "title": "Alejandro Balde agrees to join Liverpool, bid being prepared",
+        "link": "https://thehardtackle.com/transfer-news/2026/12/28/alejandro-balde-agrees-to-join-liverpool-bid-being-prepared",
+        "last_score": 53,
+        "last_reason": "Vague transfer claim regarding Alejandro Balde without official or substantiated confirmation."
+      },
+      "url:https://football-italia.net/capello-juventus-turn-down-psg-offer-yildiz": {
+        "count": 1,
+        "title": "Capello hopes Juventus ‘turn down PSG offer’ for Yildiz",
+        "link": "https://football-italia.net/capello-juventus-turn-down-psg-offer-yildiz",
+        "last_score": 48,
+        "last_reason": "Contains quotes and opinions from Fabio Capello regarding transfer speculation, not a confirmed deal or formal offer."
+      },
+      "title:capello hopes juventus turn down psg offer for yildiz": {
+        "count": 1,
+        "title": "Capello hopes Juventus ‘turn down PSG offer’ for Yildiz",
+        "link": "https://football-italia.net/capello-juventus-turn-down-psg-offer-yildiz",
+        "last_score": 48,
+        "last_reason": "Contains quotes and opinions from Fabio Capello regarding transfer speculation, not a confirmed deal or formal offer."
       }
     },
     "blacklist": {
@@ -35865,6 +35893,30 @@
         "link": "https://www.footballfancast.com/liverpool-and-aston-villa-racing-to-sign-jon-martin-transfer-iraola",
         "rejections": 2,
         "reason": "Speculative transfer link between Liverpool, Aston Villa, and Jon Martin without concrete bids or negotiations."
+      },
+      "url:https://www.footballfancast.com/newcastle-officially-make-transfer-bid-arthur-dias-leading-race": {
+        "title": "Newcastle officially make £19m bid for three-cap international, they're leading the race",
+        "link": "https://www.footballfancast.com/newcastle-officially-make-transfer-bid-arthur-dias-leading-race",
+        "rejections": 2,
+        "reason": "Brief mention of a bid for Arthur Dias without sufficient conclusive detail to meet publication threshold."
+      },
+      "title:newcastle officially make £19m bid for three-cap international theyre leading the race": {
+        "title": "Newcastle officially make £19m bid for three-cap international, they're leading the race",
+        "link": "https://www.footballfancast.com/newcastle-officially-make-transfer-bid-arthur-dias-leading-race",
+        "rejections": 2,
+        "reason": "Brief mention of a bid for Arthur Dias without sufficient conclusive detail to meet publication threshold."
+      },
+      "url:https://as.com/opinion/mou-y-thiago-saben-que-no-es-casualidad-f202612-n": {
+        "title": "Mou y Thiago saben que no es casualidad",
+        "link": "https://as.com/opinion/mou-y-thiago-saben-que-no-es-casualidad-f202612-n",
+        "rejections": 2,
+        "reason": "Generic opinion piece and column without hard news value."
+      },
+      "title:mou y thiago saben que no es casualidad": {
+        "title": "Mou y Thiago saben que no es casualidad",
+        "link": "https://as.com/opinion/mou-y-thiago-saben-que-no-es-casualidad-f202612-n",
+        "rejections": 2,
+        "reason": "Generic opinion piece and column without hard news value."
       }
     }
   },
