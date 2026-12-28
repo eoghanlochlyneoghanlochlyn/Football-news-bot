@@ -19803,6 +19803,20 @@
         "link": "https://football-italia.net/capello-verdict-zirkzee-como-endrick-milan",
         "last_score": 48,
         "last_reason": "Routine expert opinions and commentary from Fabio Capello on potential transfer speculations without any confirmed deals."
+      },
+      "url:https://frenchfootballweekly.com/2026/12/28/milizac-psg-probable-line-ups": {
+        "count": 1,
+        "title": "Milizac – PSG: probable line-ups",
+        "link": "https://frenchfootballweekly.com/2026/12/28/milizac-psg-probable-line-ups",
+        "last_score": 28,
+        "last_reason": "Routine match preview focusing on probable lineups, which does not meet the publication threshold."
+      },
+      "title:milizac – psg probable line-ups": {
+        "count": 1,
+        "title": "Milizac – PSG: probable line-ups",
+        "link": "https://frenchfootballweekly.com/2026/12/28/milizac-psg-probable-line-ups",
+        "last_score": 28,
+        "last_reason": "Routine match preview focusing on probable lineups, which does not meet the publication threshold."
       }
     },
     "blacklist": {
@@ -38390,5 +38404,12 @@
     "source": "AS - Real Madrid",
     "published": "2026-12-28T14:08:01+00:00",
     "sent_at": "2026-12-28T14:11:23.902175+00:00"
+  },
+  "https://football-italia.net/napoli-meetings-andre-de-bruyne-rrahmani": {
+    "title": "Napoli meetings today for Andre, De Bruyne and Rrahmani big decisions",
+    "normalized_title": "napoli meetings today for andre de bruyne and rrahmani big decisions",
+    "source": "Football Italia",
+    "published": "2026-12-28T14:19:00+00:00",
+    "sent_at": "2026-12-28T14:21:34.674259+00:00"
   }
 }
