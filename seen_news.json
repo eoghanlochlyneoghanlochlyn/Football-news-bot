@@ -19147,32 +19147,32 @@
         "last_reason": "Opinion piece discussing fan sentiment and whether Everton should keep or sack David Moyes, lacking an official club announcement or decisive news event."
       },
       "url:https://as.com/futbol/internacional/paratici-mastantuono-tenemos-una-excelente-relacion-con-el-real-madrid-f202612-n": {
-        "count": 1,
+        "count": 2,
         "title": "Paratici: “¿Mastantuono? Tenemos una excelente relación con el Real Madrid”",
         "link": "https://as.com/futbol/internacional/paratici-mastantuono-tenemos-una-excelente-relacion-con-el-real-madrid-f202612-n",
-        "last_score": 58,
-        "last_reason": "Vague comments from a sporting director regarding transfer rumours without concrete bids or advanced negotiations."
+        "last_score": 48,
+        "last_reason": "Routine sporting director quotes regarding transfer speculation and relationship with Real Madrid."
       },
       "title:paratici ¿mastantuono tenemos una excelente relación con el real madrid": {
-        "count": 1,
+        "count": 2,
         "title": "Paratici: “¿Mastantuono? Tenemos una excelente relación con el Real Madrid”",
         "link": "https://as.com/futbol/internacional/paratici-mastantuono-tenemos-una-excelente-relacion-con-el-real-madrid-f202612-n",
-        "last_score": 58,
-        "last_reason": "Vague comments from a sporting director regarding transfer rumours without concrete bids or advanced negotiations."
+        "last_score": 48,
+        "last_reason": "Routine sporting director quotes regarding transfer speculation and relationship with Real Madrid."
       },
       "url:https://frenchfootballweekly.com/2026/12/28/why-did-everything-go-wrong-between-kevin-de-bruyne-and-naples": {
-        "count": 1,
+        "count": 2,
         "title": "Why did everything go wrong between Kevin de Bruyne and Naples?",
         "link": "https://frenchfootballweekly.com/2026/12/28/why-did-everything-go-wrong-between-kevin-de-bruyne-and-naples",
         "last_score": 30,
-        "last_reason": "Generic retrospective analysis or opinion piece about a past transfer rather than breaking news."
+        "last_reason": "Generic opinion or editorial retrospective piece without concrete news value."
       },
       "title:why did everything go wrong between kevin de bruyne and naples": {
-        "count": 1,
+        "count": 2,
         "title": "Why did everything go wrong between Kevin de Bruyne and Naples?",
         "link": "https://frenchfootballweekly.com/2026/12/28/why-did-everything-go-wrong-between-kevin-de-bruyne-and-naples",
         "last_score": 30,
-        "last_reason": "Generic retrospective analysis or opinion piece about a past transfer rather than breaking news."
+        "last_reason": "Generic opinion or editorial retrospective piece without concrete news value."
       }
     },
     "blacklist": {
@@ -35135,6 +35135,30 @@
         "link": "https://www.fourfourtwo.com/person/coaches-managers/henry-winter-everton-fans-are-losing-patience-but-sacking-david-moyes-now-would-be-a-mistake",
         "rejections": 2,
         "reason": "Opinion piece discussing fan sentiment and whether Everton should keep or sack David Moyes, lacking an official club announcement or decisive news event."
+      },
+      "url:https://as.com/futbol/internacional/paratici-mastantuono-tenemos-una-excelente-relacion-con-el-real-madrid-f202612-n": {
+        "title": "Paratici: “¿Mastantuono? Tenemos una excelente relación con el Real Madrid”",
+        "link": "https://as.com/futbol/internacional/paratici-mastantuono-tenemos-una-excelente-relacion-con-el-real-madrid-f202612-n",
+        "rejections": 2,
+        "reason": "Routine sporting director quotes regarding transfer speculation and relationship with Real Madrid."
+      },
+      "title:paratici ¿mastantuono tenemos una excelente relación con el real madrid": {
+        "title": "Paratici: “¿Mastantuono? Tenemos una excelente relación con el Real Madrid”",
+        "link": "https://as.com/futbol/internacional/paratici-mastantuono-tenemos-una-excelente-relacion-con-el-real-madrid-f202612-n",
+        "rejections": 2,
+        "reason": "Routine sporting director quotes regarding transfer speculation and relationship with Real Madrid."
+      },
+      "url:https://frenchfootballweekly.com/2026/12/28/why-did-everything-go-wrong-between-kevin-de-bruyne-and-naples": {
+        "title": "Why did everything go wrong between Kevin de Bruyne and Naples?",
+        "link": "https://frenchfootballweekly.com/2026/12/28/why-did-everything-go-wrong-between-kevin-de-bruyne-and-naples",
+        "rejections": 2,
+        "reason": "Generic opinion or editorial retrospective piece without concrete news value."
+      },
+      "title:why did everything go wrong between kevin de bruyne and naples": {
+        "title": "Why did everything go wrong between Kevin de Bruyne and Naples?",
+        "link": "https://frenchfootballweekly.com/2026/12/28/why-did-everything-go-wrong-between-kevin-de-bruyne-and-naples",
+        "rejections": 2,
+        "reason": "Generic opinion or editorial retrospective piece without concrete news value."
       }
     }
   },
@@ -37230,5 +37254,12 @@
     "source": "CaughtOffside",
     "published": "2026-12-28T10:20:14+00:00",
     "sent_at": "2026-12-28T10:21:20.904837+00:00"
+  },
+  "https://www.caughtoffside.com/2026/12/28/liverpool-yankuba-minteh-transfer-boost-brighton-january": {
+    "title": "Liverpool make fresh move for £60m star who dreams of joining them as club now open to selling",
+    "normalized_title": "liverpool make fresh move for £60m star who dreams of joining them as club now open to selling",
+    "source": "CaughtOffside",
+    "published": "2026-12-28T10:25:20+00:00",
+    "sent_at": "2026-12-28T10:26:22.038342+00:00"
   }
 }
