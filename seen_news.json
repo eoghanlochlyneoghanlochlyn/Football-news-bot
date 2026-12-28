@@ -20820,32 +20820,32 @@
         "last_reason": "Ronaldo's quote backing Mbappe to win the Ballon d'Or is generic opinion and commentary without actionable news value."
       },
       "url:https://www.football365.com/match-preview/hull-vs-leeds-prediction-the-tigers-to-continue-their-unbeaten-home-record": {
-        "count": 1,
+        "count": 2,
         "title": "Hull vs Leeds prediction: The Tigers to continue their unbeaten home record",
         "link": "https://www.football365.com/match-preview/hull-vs-leeds-prediction-the-tigers-to-continue-their-unbeaten-home-record",
-        "last_score": 10,
-        "last_reason": "Routine match prediction and team news preview."
+        "last_score": 0,
+        "last_reason": "This is a routine match prediction and preview, which is explicitly excluded from publication."
       },
       "title:hull vs leeds prediction the tigers to continue their unbeaten home record": {
-        "count": 1,
+        "count": 2,
         "title": "Hull vs Leeds prediction: The Tigers to continue their unbeaten home record",
         "link": "https://www.football365.com/match-preview/hull-vs-leeds-prediction-the-tigers-to-continue-their-unbeaten-home-record",
-        "last_score": 10,
-        "last_reason": "Routine match prediction and team news preview."
+        "last_score": 0,
+        "last_reason": "This is a routine match prediction and preview, which is explicitly excluded from publication."
       },
       "url:https://www.caughtoffside.com/2026/12/28/he-could-be-the-one-rooney-identifies-dream-signing-to-spearhead-man-utd-revival": {
-        "count": 1,
+        "count": 2,
         "title": "“He could be the one”: Rooney identifies dream signing to spearhead Man Utd revival",
         "link": "https://www.caughtoffside.com/2026/12/28/he-could-be-the-one-rooney-identifies-dream-signing-to-spearhead-man-utd-revival",
         "last_score": 28,
-        "last_reason": "Pundit opinion and speculation by Wayne Rooney regarding Jude Bellingham joining Manchester United, not a concrete transfer development."
+        "last_reason": "This is a pundit's opinion and speculation about a dream signing rather than a concrete transfer development or official negotiation."
       },
       "title:he could be the one rooney identifies dream signing to spearhead man utd revival": {
-        "count": 1,
+        "count": 2,
         "title": "“He could be the one”: Rooney identifies dream signing to spearhead Man Utd revival",
         "link": "https://www.caughtoffside.com/2026/12/28/he-could-be-the-one-rooney-identifies-dream-signing-to-spearhead-man-utd-revival",
         "last_score": 28,
-        "last_reason": "Pundit opinion and speculation by Wayne Rooney regarding Jude Bellingham joining Manchester United, not a concrete transfer development."
+        "last_reason": "This is a pundit's opinion and speculation about a dream signing rather than a concrete transfer development or official negotiation."
       }
     },
     "blacklist": {
@@ -38164,6 +38164,30 @@
         "link": "https://www.101greatgoals.com/football/la-liga/ronaldo-backs-mbappe-to-win-ballon-dor-in-an-easy-way-after-globe-soccer-awards-win",
         "rejections": 2,
         "reason": "Ronaldo's quote backing Mbappe to win the Ballon d'Or is generic opinion and commentary without actionable news value."
+      },
+      "url:https://www.football365.com/match-preview/hull-vs-leeds-prediction-the-tigers-to-continue-their-unbeaten-home-record": {
+        "title": "Hull vs Leeds prediction: The Tigers to continue their unbeaten home record",
+        "link": "https://www.football365.com/match-preview/hull-vs-leeds-prediction-the-tigers-to-continue-their-unbeaten-home-record",
+        "rejections": 2,
+        "reason": "This is a routine match prediction and preview, which is explicitly excluded from publication."
+      },
+      "title:hull vs leeds prediction the tigers to continue their unbeaten home record": {
+        "title": "Hull vs Leeds prediction: The Tigers to continue their unbeaten home record",
+        "link": "https://www.football365.com/match-preview/hull-vs-leeds-prediction-the-tigers-to-continue-their-unbeaten-home-record",
+        "rejections": 2,
+        "reason": "This is a routine match prediction and preview, which is explicitly excluded from publication."
+      },
+      "url:https://www.caughtoffside.com/2026/12/28/he-could-be-the-one-rooney-identifies-dream-signing-to-spearhead-man-utd-revival": {
+        "title": "“He could be the one”: Rooney identifies dream signing to spearhead Man Utd revival",
+        "link": "https://www.caughtoffside.com/2026/12/28/he-could-be-the-one-rooney-identifies-dream-signing-to-spearhead-man-utd-revival",
+        "rejections": 2,
+        "reason": "This is a pundit's opinion and speculation about a dream signing rather than a concrete transfer development or official negotiation."
+      },
+      "title:he could be the one rooney identifies dream signing to spearhead man utd revival": {
+        "title": "“He could be the one”: Rooney identifies dream signing to spearhead Man Utd revival",
+        "link": "https://www.caughtoffside.com/2026/12/28/he-could-be-the-one-rooney-identifies-dream-signing-to-spearhead-man-utd-revival",
+        "rejections": 2,
+        "reason": "This is a pundit's opinion and speculation about a dream signing rather than a concrete transfer development or official negotiation."
       }
     }
   },
