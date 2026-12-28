@@ -18867,32 +18867,46 @@
         "last_reason": "Routine match report of a league win over Nottingham without extraordinary significance."
       },
       "url:https://www.caughtoffside.com/2026/12/28/gary-neville-urges-man-united-to-sanction-january-exit": {
-        "count": 1,
+        "count": 2,
         "title": "“It’s ended”: Gary Neville urges Man United to sanction January exit",
         "link": "https://www.caughtoffside.com/2026/12/28/gary-neville-urges-man-united-to-sanction-january-exit",
-        "last_score": 48,
-        "last_reason": "The item consists of pundit opinion and commentary from Gary Neville urging a transfer, rather than any official club decision or concrete negotiation."
+        "last_score": 58,
+        "last_reason": "Gary Neville's personal opinion and media commentary regarding a player's potential exit do not constitute a confirmed transfer or official club decision."
       },
       "title:its ended gary neville urges man united to sanction january exit": {
-        "count": 1,
+        "count": 2,
         "title": "“It’s ended”: Gary Neville urges Man United to sanction January exit",
         "link": "https://www.caughtoffside.com/2026/12/28/gary-neville-urges-man-united-to-sanction-january-exit",
-        "last_score": 48,
-        "last_reason": "The item consists of pundit opinion and commentary from Gary Neville urging a transfer, rather than any official club decision or concrete negotiation."
+        "last_score": 58,
+        "last_reason": "Gary Neville's personal opinion and media commentary regarding a player's potential exit do not constitute a confirmed transfer or official club decision."
       },
       "url:https://as.com/futbol/primera/los-retos-de-mbappe-para-2027-f202612-n": {
-        "count": 1,
+        "count": 2,
         "title": "Los retos de Mbappé para 2027",
         "link": "https://as.com/futbol/primera/los-retos-de-mbappe-para-2027-f202612-n",
-        "last_score": 35,
-        "last_reason": "The article is a general review and forward-looking piece regarding a player's personal goals and past achievements, lacking immediate breaking news value."
+        "last_score": 40,
+        "last_reason": "The article is a general year-in-review opinion piece discussing future challenges rather than a breaking news event or immediate milestone."
       },
       "title:los retos de mbappé para 2027": {
-        "count": 1,
+        "count": 2,
         "title": "Los retos de Mbappé para 2027",
         "link": "https://as.com/futbol/primera/los-retos-de-mbappe-para-2027-f202612-n",
-        "last_score": 35,
-        "last_reason": "The article is a general review and forward-looking piece regarding a player's personal goals and past achievements, lacking immediate breaking news value."
+        "last_score": 40,
+        "last_reason": "The article is a general year-in-review opinion piece discussing future challenges rather than a breaking news event or immediate milestone."
+      },
+      "url:https://www.caughtoffside.com/2026/12/28/report-arsenal-handed-fresh-encouragement-serie-a-star": {
+        "count": 1,
+        "title": "Report: Arsenal handed fresh encouragement in pursuit of €100m Serie A star",
+        "link": "https://www.caughtoffside.com/2026/12/28/report-arsenal-handed-fresh-encouragement-serie-a-star",
+        "last_score": 63,
+        "last_reason": "The item discusses routine transfer speculation and denied negotiations without any confirmed bids or decisive agreements."
+      },
+      "title:report arsenal handed fresh encouragement in pursuit of €100m serie a star": {
+        "count": 1,
+        "title": "Report: Arsenal handed fresh encouragement in pursuit of €100m Serie A star",
+        "link": "https://www.caughtoffside.com/2026/12/28/report-arsenal-handed-fresh-encouragement-serie-a-star",
+        "last_score": 63,
+        "last_reason": "The item discusses routine transfer speculation and denied negotiations without any confirmed bids or decisive agreements."
       }
     },
     "blacklist": {
@@ -34627,6 +34641,30 @@
         "link": "https://football-italia.net/todays-papers-yildiz-juventus-inter-donnarumma",
         "rejections": 2,
         "reason": "The text contains a compilation of various newspaper speculations, unverified transfer rumours, and general interest stories without any confirmed bids or official agreements."
+      },
+      "url:https://www.caughtoffside.com/2026/12/28/gary-neville-urges-man-united-to-sanction-january-exit": {
+        "title": "“It’s ended”: Gary Neville urges Man United to sanction January exit",
+        "link": "https://www.caughtoffside.com/2026/12/28/gary-neville-urges-man-united-to-sanction-january-exit",
+        "rejections": 2,
+        "reason": "Gary Neville's personal opinion and media commentary regarding a player's potential exit do not constitute a confirmed transfer or official club decision."
+      },
+      "title:its ended gary neville urges man united to sanction january exit": {
+        "title": "“It’s ended”: Gary Neville urges Man United to sanction January exit",
+        "link": "https://www.caughtoffside.com/2026/12/28/gary-neville-urges-man-united-to-sanction-january-exit",
+        "rejections": 2,
+        "reason": "Gary Neville's personal opinion and media commentary regarding a player's potential exit do not constitute a confirmed transfer or official club decision."
+      },
+      "url:https://as.com/futbol/primera/los-retos-de-mbappe-para-2027-f202612-n": {
+        "title": "Los retos de Mbappé para 2027",
+        "link": "https://as.com/futbol/primera/los-retos-de-mbappe-para-2027-f202612-n",
+        "rejections": 2,
+        "reason": "The article is a general year-in-review opinion piece discussing future challenges rather than a breaking news event or immediate milestone."
+      },
+      "title:los retos de mbappé para 2027": {
+        "title": "Los retos de Mbappé para 2027",
+        "link": "https://as.com/futbol/primera/los-retos-de-mbappe-para-2027-f202612-n",
+        "rejections": 2,
+        "reason": "The article is a general year-in-review opinion piece discussing future challenges rather than a breaking news event or immediate milestone."
       }
     }
   },
