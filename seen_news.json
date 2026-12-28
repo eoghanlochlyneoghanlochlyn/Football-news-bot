@@ -18671,18 +18671,46 @@
         "last_reason": "This is a fantasy football transfer tips article, which falls under prohibited content."
       },
       "url:https://thehardtackle.com/transfer-news/2026/12/28/arsenal-aston-villa-liverpool-keeping-tabs-on-jon-martin": {
-        "count": 1,
+        "count": 2,
         "title": "Arsenal, Aston Villa, Liverpool keeping tabs on Jon Martin",
         "link": "https://thehardtackle.com/transfer-news/2026/12/28/arsenal-aston-villa-liverpool-keeping-tabs-on-jon-martin",
-        "last_score": 43,
-        "last_reason": "This is routine transfer speculation regarding vague interest from multiple clubs without any official bid, negotiation, or signed contract."
+        "last_score": 53,
+        "last_reason": "Routine transfer speculation about general interest from multiple clubs without any confirmed bid or decisive negotiation."
       },
       "title:arsenal aston villa liverpool keeping tabs on jon martin": {
-        "count": 1,
+        "count": 2,
         "title": "Arsenal, Aston Villa, Liverpool keeping tabs on Jon Martin",
         "link": "https://thehardtackle.com/transfer-news/2026/12/28/arsenal-aston-villa-liverpool-keeping-tabs-on-jon-martin",
+        "last_score": 53,
+        "last_reason": "Routine transfer speculation about general interest from multiple clubs without any confirmed bid or decisive negotiation."
+      },
+      "url:https://www.football365.com/news/roy-keane-sends-huge-warning-arsenal-marquee-january-signing-demanded": {
+        "count": 1,
+        "title": "Roy Keane sends Arsenal huge warning with marquee January signing demanded – ‘cut that out’",
+        "link": "https://www.football365.com/news/roy-keane-sends-huge-warning-arsenal-marquee-january-signing-demanded",
         "last_score": 43,
-        "last_reason": "This is routine transfer speculation regarding vague interest from multiple clubs without any official bid, negotiation, or signed contract."
+        "last_reason": "Pundit opinions and generic criticism following a match do not meet the news threshold for major club decisions or official news."
+      },
+      "title:roy keane sends arsenal huge warning with marquee january signing demanded – cut that out": {
+        "count": 1,
+        "title": "Roy Keane sends Arsenal huge warning with marquee January signing demanded – ‘cut that out’",
+        "link": "https://www.football365.com/news/roy-keane-sends-huge-warning-arsenal-marquee-january-signing-demanded",
+        "last_score": 43,
+        "last_reason": "Pundit opinions and generic criticism following a match do not meet the news threshold for major club decisions or official news."
+      },
+      "url:https://www.footballfancast.com/everton-transfers-inter-milan-talks-john-stones-january": {
+        "count": 1,
+        "title": "Everton in talks with former star over re-joining in January via representatives",
+        "link": "https://www.footballfancast.com/everton-transfers-inter-milan-talks-john-stones-january",
+        "last_score": 50,
+        "last_reason": "Vague transfer talk about talks through representatives without naming the specific player or providing concrete agreement details."
+      },
+      "title:everton in talks with former star over re-joining in january via representatives": {
+        "count": 1,
+        "title": "Everton in talks with former star over re-joining in January via representatives",
+        "link": "https://www.footballfancast.com/everton-transfers-inter-milan-talks-john-stones-january",
+        "last_score": 50,
+        "last_reason": "Vague transfer talk about talks through representatives without naming the specific player or providing concrete agreement details."
       }
     },
     "blacklist": {
@@ -34249,6 +34277,18 @@
         "link": "https://thehardtackle.com/opinion/rashford-and-more-tht-fpl-top-transfer-tips-gameweek-18",
         "rejections": 2,
         "reason": "This is a fantasy football transfer tips article, which falls under prohibited content."
+      },
+      "url:https://thehardtackle.com/transfer-news/2026/12/28/arsenal-aston-villa-liverpool-keeping-tabs-on-jon-martin": {
+        "title": "Arsenal, Aston Villa, Liverpool keeping tabs on Jon Martin",
+        "link": "https://thehardtackle.com/transfer-news/2026/12/28/arsenal-aston-villa-liverpool-keeping-tabs-on-jon-martin",
+        "rejections": 2,
+        "reason": "Routine transfer speculation about general interest from multiple clubs without any confirmed bid or decisive negotiation."
+      },
+      "title:arsenal aston villa liverpool keeping tabs on jon martin": {
+        "title": "Arsenal, Aston Villa, Liverpool keeping tabs on Jon Martin",
+        "link": "https://thehardtackle.com/transfer-news/2026/12/28/arsenal-aston-villa-liverpool-keeping-tabs-on-jon-martin",
+        "rejections": 2,
+        "reason": "Routine transfer speculation about general interest from multiple clubs without any confirmed bid or decisive negotiation."
       }
     }
   },
