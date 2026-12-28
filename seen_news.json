@@ -18489,32 +18489,32 @@
         "last_reason": "Pure managerial speculation and dream targets without any actual club decision, dismissal, or formal approach."
       },
       "url:https://www.fourfourtwo.com/quiz/quickfire-quiz-276": {
-        "count": 1,
+        "count": 2,
         "title": "Quickfire Quiz 276: Can you answer 10 questions in 90 seconds?",
         "link": "https://www.fourfourtwo.com/quiz/quickfire-quiz-276",
         "last_score": 0,
-        "last_reason": "The item is a routine football trivia quiz and promotional content, which is explicitly excluded from publication."
+        "last_reason": "The item is a routine football trivia quiz and does not contain any actual news value."
       },
       "title:quickfire quiz 276 can you answer 10 questions in 90 seconds": {
-        "count": 1,
+        "count": 2,
         "title": "Quickfire Quiz 276: Can you answer 10 questions in 90 seconds?",
         "link": "https://www.fourfourtwo.com/quiz/quickfire-quiz-276",
         "last_score": 0,
-        "last_reason": "The item is a routine football trivia quiz and promotional content, which is explicitly excluded from publication."
+        "last_reason": "The item is a routine football trivia quiz and does not contain any actual news value."
       },
       "url:https://bulinews.com/european-roundup-bayern-linked-rashford-and-havertz-break-ducks-hurzeler-brighton-flying-high": {
-        "count": 1,
+        "count": 2,
         "title": "European Roundup: Bayern-linked Rashford and Havertz break ducks, Hürzeler’s Brighton flying high",
         "link": "https://bulinews.com/european-roundup-bayern-linked-rashford-and-havertz-break-ducks-hurzeler-brighton-flying-high",
-        "last_score": 28,
-        "last_reason": "The item is a generic festive period football roundup lacking any major official transfers, club decisions, or decisive news."
+        "last_score": 8,
+        "last_reason": "The item is a general weekend roundup of matches and contains no significant news or official developments."
       },
       "title:european roundup bayern-linked rashford and havertz break ducks hürzelers brighton flying high": {
-        "count": 1,
+        "count": 2,
         "title": "European Roundup: Bayern-linked Rashford and Havertz break ducks, Hürzeler’s Brighton flying high",
         "link": "https://bulinews.com/european-roundup-bayern-linked-rashford-and-havertz-break-ducks-hurzeler-brighton-flying-high",
-        "last_score": 28,
-        "last_reason": "The item is a generic festive period football roundup lacking any major official transfers, club decisions, or decisive news."
+        "last_score": 8,
+        "last_reason": "The item is a general weekend roundup of matches and contains no significant news or official developments."
       }
     },
     "blacklist": {
@@ -33889,6 +33889,30 @@
         "link": "https://thehardtackle.com/news/2026/12/28/fulham-dreaming-of-eddie-howe-as-alvaro-arbeloa-replacement-vitor-pereira-also-eyed",
         "rejections": 2,
         "reason": "Pure managerial speculation and dream targets without any actual club decision, dismissal, or formal approach."
+      },
+      "url:https://www.fourfourtwo.com/quiz/quickfire-quiz-276": {
+        "title": "Quickfire Quiz 276: Can you answer 10 questions in 90 seconds?",
+        "link": "https://www.fourfourtwo.com/quiz/quickfire-quiz-276",
+        "rejections": 2,
+        "reason": "The item is a routine football trivia quiz and does not contain any actual news value."
+      },
+      "title:quickfire quiz 276 can you answer 10 questions in 90 seconds": {
+        "title": "Quickfire Quiz 276: Can you answer 10 questions in 90 seconds?",
+        "link": "https://www.fourfourtwo.com/quiz/quickfire-quiz-276",
+        "rejections": 2,
+        "reason": "The item is a routine football trivia quiz and does not contain any actual news value."
+      },
+      "url:https://bulinews.com/european-roundup-bayern-linked-rashford-and-havertz-break-ducks-hurzeler-brighton-flying-high": {
+        "title": "European Roundup: Bayern-linked Rashford and Havertz break ducks, Hürzeler’s Brighton flying high",
+        "link": "https://bulinews.com/european-roundup-bayern-linked-rashford-and-havertz-break-ducks-hurzeler-brighton-flying-high",
+        "rejections": 2,
+        "reason": "The item is a general weekend roundup of matches and contains no significant news or official developments."
+      },
+      "title:european roundup bayern-linked rashford and havertz break ducks hürzelers brighton flying high": {
+        "title": "European Roundup: Bayern-linked Rashford and Havertz break ducks, Hürzeler’s Brighton flying high",
+        "link": "https://bulinews.com/european-roundup-bayern-linked-rashford-and-havertz-break-ducks-hurzeler-brighton-flying-high",
+        "rejections": 2,
+        "reason": "The item is a general weekend roundup of matches and contains no significant news or official developments."
       }
     }
   },
