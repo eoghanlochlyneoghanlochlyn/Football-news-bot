@@ -20848,18 +20848,18 @@
         "last_reason": "This is a pundit's opinion and speculation about a dream signing rather than a concrete transfer development or official negotiation."
       },
       "url:https://as.com/futbol/primera/la-juve-tratara-de-frenar-en-semis-a-un-madrid-que-golea-y-el-betis-a-un-psg-que-asusta-f202612-n": {
-        "count": 1,
+        "count": 2,
         "title": "La Juve tratará de frenar en semis a un Madrid que golea y el Betis, a un PSG que asusta",
         "link": "https://as.com/futbol/primera/la-juve-tratara-de-frenar-en-semis-a-un-madrid-que-golea-y-el-betis-a-un-psg-que-asusta-f202612-n",
-        "last_score": 48,
-        "last_reason": "Covers youth tournament fixtures and match previews/results (LaLiga FC Futures), which lack senior professional news significance."
+        "last_score": 53,
+        "last_reason": "Youth tournament preview and schedule updates lack significant senior professional news value."
       },
       "title:la juve tratará de frenar en semis a un madrid que golea y el betis a un psg que asusta": {
-        "count": 1,
+        "count": 2,
         "title": "La Juve tratará de frenar en semis a un Madrid que golea y el Betis, a un PSG que asusta",
         "link": "https://as.com/futbol/primera/la-juve-tratara-de-frenar-en-semis-a-un-madrid-que-golea-y-el-betis-a-un-psg-que-asusta-f202612-n",
-        "last_score": 48,
-        "last_reason": "Covers youth tournament fixtures and match previews/results (LaLiga FC Futures), which lack senior professional news significance."
+        "last_score": 53,
+        "last_reason": "Youth tournament preview and schedule updates lack significant senior professional news value."
       }
     },
     "blacklist": {
@@ -38202,6 +38202,18 @@
         "link": "https://www.caughtoffside.com/2026/12/28/he-could-be-the-one-rooney-identifies-dream-signing-to-spearhead-man-utd-revival",
         "rejections": 2,
         "reason": "This is a pundit's opinion and speculation about a dream signing rather than a concrete transfer development or official negotiation."
+      },
+      "url:https://as.com/futbol/primera/la-juve-tratara-de-frenar-en-semis-a-un-madrid-que-golea-y-el-betis-a-un-psg-que-asusta-f202612-n": {
+        "title": "La Juve tratará de frenar en semis a un Madrid que golea y el Betis, a un PSG que asusta",
+        "link": "https://as.com/futbol/primera/la-juve-tratara-de-frenar-en-semis-a-un-madrid-que-golea-y-el-betis-a-un-psg-que-asusta-f202612-n",
+        "rejections": 2,
+        "reason": "Youth tournament preview and schedule updates lack significant senior professional news value."
+      },
+      "title:la juve tratará de frenar en semis a un madrid que golea y el betis a un psg que asusta": {
+        "title": "La Juve tratará de frenar en semis a un Madrid que golea y el Betis, a un PSG que asusta",
+        "link": "https://as.com/futbol/primera/la-juve-tratara-de-frenar-en-semis-a-un-madrid-que-golea-y-el-betis-a-un-psg-que-asusta-f202612-n",
+        "rejections": 2,
+        "reason": "Youth tournament preview and schedule updates lack significant senior professional news value."
       }
     }
   },
