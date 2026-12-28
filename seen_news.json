@@ -19091,18 +19091,18 @@
         "last_reason": "The summary is too vague and lacks sufficient detail regarding the reported recall of Ethan Nwaneri."
       },
       "url:https://www.caughtoffside.com/2026/12/28/man-city-face-uncertainty-over-gianluigi-donnarumma-future": {
-        "count": 1,
+        "count": 2,
         "title": "Man City face uncertainty over Gianluigi Donnarumma’s future amid Serie A interest",
         "link": "https://www.caughtoffside.com/2026/12/28/man-city-face-uncertainty-over-gianluigi-donnarumma-future",
         "last_score": 68,
-        "last_reason": "General speculation regarding Inter Milan's interest combined with routine managerial comments about player rotation."
+        "last_reason": "Speculative interest from Inter Milan in Gianluigi Donnarumma combined with routine managerial quotes about rotation."
       },
       "title:man city face uncertainty over gianluigi donnarummas future amid serie a interest": {
-        "count": 1,
+        "count": 2,
         "title": "Man City face uncertainty over Gianluigi Donnarumma’s future amid Serie A interest",
         "link": "https://www.caughtoffside.com/2026/12/28/man-city-face-uncertainty-over-gianluigi-donnarumma-future",
         "last_score": 68,
-        "last_reason": "General speculation regarding Inter Milan's interest combined with routine managerial comments about player rotation."
+        "last_reason": "Speculative interest from Inter Milan in Gianluigi Donnarumma combined with routine managerial quotes about rotation."
       },
       "url:https://www.football365.com/news/arsenal-now-actively-working-signing-tottenham-striker-target-wants-join": {
         "count": 2,
@@ -19131,6 +19131,20 @@
         "link": "https://www.fourfourtwo.com/person/coaches-managers/frank-lampard-has-no-delusions-about-coventry-citys-reality-but-turning-positives-into-points-is-paramount",
         "last_score": 30,
         "last_reason": "Generic manager commentary, historical context, and post-match recap following Coventry City's defeat against Chelsea."
+      },
+      "url:https://www.fourfourtwo.com/person/coaches-managers/henry-winter-everton-fans-are-losing-patience-but-sacking-david-moyes-now-would-be-a-mistake": {
+        "count": 1,
+        "title": "HENRY WINTER: Everton fans are losing patience but sacking David Moyes now would be a mistake",
+        "link": "https://www.fourfourtwo.com/person/coaches-managers/henry-winter-everton-fans-are-losing-patience-but-sacking-david-moyes-now-would-be-a-mistake",
+        "last_score": 45,
+        "last_reason": "Generic opinion piece and columnist commentary regarding Everton's ownership situation and David Moyes' future."
+      },
+      "title:henry winter everton fans are losing patience but sacking david moyes now would be a mistake": {
+        "count": 1,
+        "title": "HENRY WINTER: Everton fans are losing patience but sacking David Moyes now would be a mistake",
+        "link": "https://www.fourfourtwo.com/person/coaches-managers/henry-winter-everton-fans-are-losing-patience-but-sacking-david-moyes-now-would-be-a-mistake",
+        "last_score": 45,
+        "last_reason": "Generic opinion piece and columnist commentary regarding Everton's ownership situation and David Moyes' future."
       }
     },
     "blacklist": {
@@ -35069,6 +35083,18 @@
         "link": "https://www.fourfourtwo.com/person/coaches-managers/frank-lampard-has-no-delusions-about-coventry-citys-reality-but-turning-positives-into-points-is-paramount",
         "rejections": 2,
         "reason": "Generic manager commentary, historical context, and post-match recap following Coventry City's defeat against Chelsea."
+      },
+      "url:https://www.caughtoffside.com/2026/12/28/man-city-face-uncertainty-over-gianluigi-donnarumma-future": {
+        "title": "Man City face uncertainty over Gianluigi Donnarumma’s future amid Serie A interest",
+        "link": "https://www.caughtoffside.com/2026/12/28/man-city-face-uncertainty-over-gianluigi-donnarumma-future",
+        "rejections": 2,
+        "reason": "Speculative interest from Inter Milan in Gianluigi Donnarumma combined with routine managerial quotes about rotation."
+      },
+      "title:man city face uncertainty over gianluigi donnarummas future amid serie a interest": {
+        "title": "Man City face uncertainty over Gianluigi Donnarumma’s future amid Serie A interest",
+        "link": "https://www.caughtoffside.com/2026/12/28/man-city-face-uncertainty-over-gianluigi-donnarumma-future",
+        "rejections": 2,
+        "reason": "Speculative interest from Inter Milan in Gianluigi Donnarumma combined with routine managerial quotes about rotation."
       }
     }
   },
