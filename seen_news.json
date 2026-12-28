@@ -19525,18 +19525,32 @@
         "last_reason": "Vague comments about winter departures without specific player names, bids, or concrete transfer agreements."
       },
       "url:https://www.football365.com/news/romano-reveals-man-utd-psg-calls-shock-transfer": {
-        "count": 1,
+        "count": 2,
         "title": "Romano reveals Man Utd, PSG ‘calls’ for shock transfer as January deal will be sealed on one condition",
         "link": "https://www.football365.com/news/romano-reveals-man-utd-psg-calls-shock-transfer",
         "last_score": 68,
-        "last_reason": "The summary mentions general contact and conditions for a potential transfer without confirming a concrete agreement or bid."
+        "last_reason": "Summary is too vague and lacks specific transfer details regarding the reported contact involving Amad Diallo."
       },
       "title:romano reveals man utd psg calls for shock transfer as january deal will be sealed on one condition": {
-        "count": 1,
+        "count": 2,
         "title": "Romano reveals Man Utd, PSG ‘calls’ for shock transfer as January deal will be sealed on one condition",
         "link": "https://www.football365.com/news/romano-reveals-man-utd-psg-calls-shock-transfer",
         "last_score": 68,
-        "last_reason": "The summary mentions general contact and conditions for a potential transfer without confirming a concrete agreement or bid."
+        "last_reason": "Summary is too vague and lacks specific transfer details regarding the reported contact involving Amad Diallo."
+      },
+      "url:https://www.footballfancast.com/liverpool-and-aston-villa-racing-to-sign-jon-martin-transfer-iraola": {
+        "count": 1,
+        "title": "Liverpool and Aston Villa racing to sign £50m star with same agent as Iraola",
+        "link": "https://www.footballfancast.com/liverpool-and-aston-villa-racing-to-sign-jon-martin-transfer-iraola",
+        "last_score": 58,
+        "last_reason": "Routine transfer speculation linking Liverpool and Aston Villa to Jon Martin without a confirmed bid or advanced negotiation."
+      },
+      "title:liverpool and aston villa racing to sign £50m star with same agent as iraola": {
+        "count": 1,
+        "title": "Liverpool and Aston Villa racing to sign £50m star with same agent as Iraola",
+        "link": "https://www.footballfancast.com/liverpool-and-aston-villa-racing-to-sign-jon-martin-transfer-iraola",
+        "last_score": 58,
+        "last_reason": "Routine transfer speculation linking Liverpool and Aston Villa to Jon Martin without a confirmed bid or advanced negotiation."
       }
     },
     "blacklist": {
@@ -35799,15 +35813,20 @@
         "link": "https://frenchfootballweekly.com/2026/12/28/manchester-city-enzo-maresca-opens-the-door-to-departures-this-winter",
         "rejections": 2,
         "reason": "Vague comments about winter departures without specific player names, bids, or concrete transfer agreements."
+      },
+      "url:https://www.football365.com/news/romano-reveals-man-utd-psg-calls-shock-transfer": {
+        "title": "Romano reveals Man Utd, PSG ‘calls’ for shock transfer as January deal will be sealed on one condition",
+        "link": "https://www.football365.com/news/romano-reveals-man-utd-psg-calls-shock-transfer",
+        "rejections": 2,
+        "reason": "Summary is too vague and lacks specific transfer details regarding the reported contact involving Amad Diallo."
+      },
+      "title:romano reveals man utd psg calls for shock transfer as january deal will be sealed on one condition": {
+        "title": "Romano reveals Man Utd, PSG ‘calls’ for shock transfer as January deal will be sealed on one condition",
+        "link": "https://www.football365.com/news/romano-reveals-man-utd-psg-calls-shock-transfer",
+        "rejections": 2,
+        "reason": "Summary is too vague and lacks specific transfer details regarding the reported contact involving Amad Diallo."
       }
     }
-  },
-  "https://www.football365.com/news/liverpool-submit-offer-real-madrid-endrick-mourinho-reacts": {
-    "title": "Liverpool ‘submit offer’ for Real Madrid star as Jose Mourinho reacts to potential exit",
-    "normalized_title": "liverpool submit offer for real madrid star as jose mourinho reacts to potential exit",
-    "source": "Football365",
-    "published": "2026-12-21T12:31:14+00:00",
-    "sent_at": "2026-12-21T12:36:00.927713+00:00"
   },
   "https://www.footballfancast.com/mateta-alternative-man-utd-hold-transfer-talks-vangelis-pavlidis": {
     "title": "Mateta alternative: Man Utd hold talks to sign \"one of the best strikers in Europe\"",
@@ -37936,5 +37955,12 @@
     "source": "Football365",
     "published": "2026-12-28T12:30:44+00:00",
     "sent_at": "2026-12-28T12:31:47.695204+00:00"
+  },
+  "https://www.footballfancast.com/newcastle-officially-make-transfer-bid-arthur-dias-leading-race": {
+    "title": "Newcastle officially make £19m bid for three-cap international, they're leading the race",
+    "normalized_title": "newcastle officially make £19m bid for three-cap international theyre leading the race",
+    "source": "FootballFanCast",
+    "published": "2026-12-28T12:40:12+00:00",
+    "sent_at": "2026-12-28T12:41:17.489027+00:00"
   }
 }
