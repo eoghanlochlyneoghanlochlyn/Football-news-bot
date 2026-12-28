@@ -20876,18 +20876,18 @@
         "last_reason": "Routine individual award win (Globe Soccer Awards) which lacks major competitive news value."
       },
       "url:https://as.com/futbol/internacional/la-presion-del-milan-por-endrick-es-muy-fuerte-f202612-n": {
-        "count": 1,
+        "count": 2,
         "title": "“La presión del Milan por Endrick es muy fuerte”",
         "link": "https://as.com/futbol/internacional/la-presion-del-milan-por-endrick-es-muy-fuerte-f202612-n",
-        "last_score": 63,
-        "last_reason": "Recycled transfer speculation and intermediary comments regarding general interest without a confirmed bid or agreement."
+        "last_score": 48,
+        "last_reason": "Relies on general transfer speculation and intermediary comments about interest rather than a confirmed bid, signed contract, or decisive negotiation."
       },
       "title:la presión del milan por endrick es muy fuerte": {
-        "count": 1,
+        "count": 2,
         "title": "“La presión del Milan por Endrick es muy fuerte”",
         "link": "https://as.com/futbol/internacional/la-presion-del-milan-por-endrick-es-muy-fuerte-f202612-n",
-        "last_score": 63,
-        "last_reason": "Recycled transfer speculation and intermediary comments regarding general interest without a confirmed bid or agreement."
+        "last_score": 48,
+        "last_reason": "Relies on general transfer speculation and intermediary comments about interest rather than a confirmed bid, signed contract, or decisive negotiation."
       },
       "url:https://www.footballfancast.com/fabrizio-romano-colleague-everton-transfers-roberto-fernandez": {
         "count": 2,
@@ -20902,6 +20902,20 @@
         "link": "https://www.footballfancast.com/fabrizio-romano-colleague-everton-transfers-roberto-fernandez",
         "last_score": 60,
         "last_reason": "Vague transfer report lacking specific details on the player involved, making it a speculative recruitment update."
+      },
+      "url:https://www.footballfancast.com/spurs-enter-talks-to-sign-a-mega-james-maddison-upgrade-in-january": {
+        "count": 1,
+        "title": "Spurs enter talks to sign a mega James Maddison upgrade in January",
+        "link": "https://www.footballfancast.com/spurs-enter-talks-to-sign-a-mega-james-maddison-upgrade-in-january",
+        "last_score": 30,
+        "last_reason": "Vague transfer speculation regarding potential January signings without official confirmation or concrete negotiations."
+      },
+      "title:spurs enter talks to sign a mega james maddison upgrade in january": {
+        "count": 1,
+        "title": "Spurs enter talks to sign a mega James Maddison upgrade in January",
+        "link": "https://www.footballfancast.com/spurs-enter-talks-to-sign-a-mega-james-maddison-upgrade-in-january",
+        "last_score": 30,
+        "last_reason": "Vague transfer speculation regarding potential January signings without official confirmation or concrete negotiations."
       }
     },
     "blacklist": {
@@ -38280,6 +38294,18 @@
         "link": "https://www.footballfancast.com/fabrizio-romano-colleague-everton-transfers-roberto-fernandez",
         "rejections": 2,
         "reason": "Vague transfer report lacking specific details on the player involved, making it a speculative recruitment update."
+      },
+      "url:https://as.com/futbol/internacional/la-presion-del-milan-por-endrick-es-muy-fuerte-f202612-n": {
+        "title": "“La presión del Milan por Endrick es muy fuerte”",
+        "link": "https://as.com/futbol/internacional/la-presion-del-milan-por-endrick-es-muy-fuerte-f202612-n",
+        "rejections": 2,
+        "reason": "Relies on general transfer speculation and intermediary comments about interest rather than a confirmed bid, signed contract, or decisive negotiation."
+      },
+      "title:la presión del milan por endrick es muy fuerte": {
+        "title": "“La presión del Milan por Endrick es muy fuerte”",
+        "link": "https://as.com/futbol/internacional/la-presion-del-milan-por-endrick-es-muy-fuerte-f202612-n",
+        "rejections": 2,
+        "reason": "Relies on general transfer speculation and intermediary comments about interest rather than a confirmed bid, signed contract, or decisive negotiation."
       }
     }
   },
