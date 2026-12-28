@@ -19749,18 +19749,18 @@
         "last_reason": "Non-football content regarding American football betting tips."
       },
       "url:https://www.football365.com/news/fabrizio-romano-reveals-arsenal-decision-reached-selling-myles-lewis-skelly-january": {
-        "count": 1,
+        "count": 2,
         "title": "Fabrizio Romano reveals Arsenal decision reached on selling Myles Lewis-Skelly in January",
         "link": "https://www.football365.com/news/fabrizio-romano-reveals-arsenal-decision-reached-selling-myles-lewis-skelly-january",
-        "last_score": 68,
-        "last_reason": "Vague transfer speculation regarding a player's potential sale without concrete details or a confirmed agreement."
+        "last_score": 58,
+        "last_reason": "Vague transfer speculation and reporting on internal messages without a concrete bid, agreement, or official transfer."
       },
       "title:fabrizio romano reveals arsenal decision reached on selling myles lewis-skelly in january": {
-        "count": 1,
+        "count": 2,
         "title": "Fabrizio Romano reveals Arsenal decision reached on selling Myles Lewis-Skelly in January",
         "link": "https://www.football365.com/news/fabrizio-romano-reveals-arsenal-decision-reached-selling-myles-lewis-skelly-january",
-        "last_score": 68,
-        "last_reason": "Vague transfer speculation regarding a player's potential sale without concrete details or a confirmed agreement."
+        "last_score": 58,
+        "last_reason": "Vague transfer speculation and reporting on internal messages without a concrete bid, agreement, or official transfer."
       }
     },
     "blacklist": {
@@ -36191,15 +36191,20 @@
         "link": "https://www.101greatgoals.com/news/tip-of-the-day-lions-to-beat-giants-in-key-nfc-clash",
         "rejections": 2,
         "reason": "Non-football content regarding American football betting tips."
+      },
+      "url:https://www.football365.com/news/fabrizio-romano-reveals-arsenal-decision-reached-selling-myles-lewis-skelly-january": {
+        "title": "Fabrizio Romano reveals Arsenal decision reached on selling Myles Lewis-Skelly in January",
+        "link": "https://www.football365.com/news/fabrizio-romano-reveals-arsenal-decision-reached-selling-myles-lewis-skelly-january",
+        "rejections": 2,
+        "reason": "Vague transfer speculation and reporting on internal messages without a concrete bid, agreement, or official transfer."
+      },
+      "title:fabrizio romano reveals arsenal decision reached on selling myles lewis-skelly in january": {
+        "title": "Fabrizio Romano reveals Arsenal decision reached on selling Myles Lewis-Skelly in January",
+        "link": "https://www.football365.com/news/fabrizio-romano-reveals-arsenal-decision-reached-selling-myles-lewis-skelly-january",
+        "rejections": 2,
+        "reason": "Vague transfer speculation and reporting on internal messages without a concrete bid, agreement, or official transfer."
       }
     }
-  },
-  "https://www.101greatgoals.com/news/transfers/richarlison-to-snub-manchester-united-after-giving-green-light-to-trabzonspor-switch": {
-    "title": "Richarlison to snub Manchester United after giving green light to Trabzonspor switch",
-    "normalized_title": "richarlison to snub manchester united after giving green light to trabzonspor switch",
-    "source": "101 Great Goals",
-    "published": "2026-12-21T13:27:31+00:00",
-    "sent_at": "2026-12-21T13:31:33.737714+00:00"
   },
   "https://football-italia.net/commission-lazio-and-monza-unable-to-spend-jan": {
     "title": "Commission decides Lazio and Monza unable to spend in January transfer window",
@@ -38307,5 +38312,12 @@
     "source": "Football Italia",
     "published": "2026-12-28T13:06:50+00:00",
     "sent_at": "2026-12-28T13:11:12.848436+00:00"
+  },
+  "https://football-italia.net/1-obstacle-inter-pursuit-donnarumma-man-city": {
+    "title": "One potential obstacle in Inter’s pursuit of under-fire Man City star Donnarumma",
+    "normalized_title": "one potential obstacle in inters pursuit of under-fire man city star donnarumma",
+    "source": "Football Italia",
+    "published": "2026-12-28T13:35:46+00:00",
+    "sent_at": "2026-12-28T13:36:08.524200+00:00"
   }
 }
