@@ -20183,18 +20183,18 @@
         "last_reason": "Routine predictions and pundit match content, which are explicitly excluded."
       },
       "url:https://www.caughtoffside.com/2026/12/28/pochettino-wants-to-take-him-to-united-insider-drops-surprising-man-united-transfer-news": {
-        "count": 1,
+        "count": 2,
         "title": "“Pochettino wants to take him to United”: Insider drops surprising Man United transfer news",
         "link": "https://www.caughtoffside.com/2026/12/28/pochettino-wants-to-take-him-to-united-insider-drops-surprising-man-united-transfer-news",
-        "last_score": 70,
-        "last_reason": "Rumoured interest and insider commentary regarding a potential move for Conor Gallagher do not represent a concrete bid or official transfer development."
+        "last_score": 68,
+        "last_reason": "Vague transfer speculation regarding Conor Gallagher and Manchester United based on podcast comments."
       },
       "title:pochettino wants to take him to united insider drops surprising man united transfer news": {
-        "count": 1,
+        "count": 2,
         "title": "“Pochettino wants to take him to United”: Insider drops surprising Man United transfer news",
         "link": "https://www.caughtoffside.com/2026/12/28/pochettino-wants-to-take-him-to-united-insider-drops-surprising-man-united-transfer-news",
-        "last_score": 70,
-        "last_reason": "Rumoured interest and insider commentary regarding a potential move for Conor Gallagher do not represent a concrete bid or official transfer development."
+        "last_score": 68,
+        "last_reason": "Vague transfer speculation regarding Conor Gallagher and Manchester United based on podcast comments."
       },
       "url:https://www.football365.com/news/romano-barcelona-verdict-selling-balde-liverpool-man-utd-january": {
         "count": 2,
@@ -20225,18 +20225,46 @@
         "last_reason": "Podcast overview and discussion piece covering general rumors and future speculations without hard news."
       },
       "url:https://football-italia.net/maldini-pick-ideal-xi-praise-baresi-leadership": {
-        "count": 1,
+        "count": 2,
         "title": "Maldini picks Ideal XI, praise for Baresi ‘leadership’ and ‘surprised’ by two giants",
         "link": "https://football-italia.net/maldini-pick-ideal-xi-praise-baresi-leadership",
-        "last_score": 40,
-        "last_reason": "Historical reflections and ideal XI choice by Paolo Maldini, containing no material news."
+        "last_score": 45,
+        "last_reason": "Generic retrospective interview and quotes from Paolo Maldini providing an all-time ideal XI, lacking breaking news."
       },
       "title:maldini picks ideal xi praise for baresi leadership and surprised by two giants": {
-        "count": 1,
+        "count": 2,
         "title": "Maldini picks Ideal XI, praise for Baresi ‘leadership’ and ‘surprised’ by two giants",
         "link": "https://football-italia.net/maldini-pick-ideal-xi-praise-baresi-leadership",
+        "last_score": 45,
+        "last_reason": "Generic retrospective interview and quotes from Paolo Maldini providing an all-time ideal XI, lacking breaking news."
+      },
+      "url:https://as.com/futbol/internacional/cristiano-si-sigue-asi-mbappe-sera-balon-de-oro-f202612-n": {
+        "count": 1,
+        "title": "Cristiano: “Si sigue así, Mbappé será Balón de Oro”",
+        "link": "https://as.com/futbol/internacional/cristiano-si-sigue-asi-mbappe-sera-balon-de-oro-f202612-n",
         "last_score": 40,
-        "last_reason": "Historical reflections and ideal XI choice by Paolo Maldini, containing no material news."
+        "last_reason": "Routine event dialogue and praise between Cristiano Ronaldo and Kylian Mbappé at an awards gala without material news value."
+      },
+      "title:cristiano si sigue así mbappé será balón de oro": {
+        "count": 1,
+        "title": "Cristiano: “Si sigue así, Mbappé será Balón de Oro”",
+        "link": "https://as.com/futbol/internacional/cristiano-si-sigue-asi-mbappe-sera-balon-de-oro-f202612-n",
+        "last_score": 40,
+        "last_reason": "Routine event dialogue and praise between Cristiano Ronaldo and Kylian Mbappé at an awards gala without material news value."
+      },
+      "url:https://www.caughtoffside.com/2026/12/28/de-zerbi-approves-surprise-january-move-for-33-year-old-veteran-to-fix-tottenham-problems": {
+        "count": 1,
+        "title": "De Zerbi approves surprise January move for 33-year-old veteran to fix Tottenham problems",
+        "link": "https://www.caughtoffside.com/2026/12/28/de-zerbi-approves-surprise-january-move-for-33-year-old-veteran-to-fix-tottenham-problems",
+        "last_score": 60,
+        "last_reason": "Unsubstantiated transfer rumour about Tottenham tracking Mauro Icardi, lacking concrete official bids or advanced negotiations."
+      },
+      "title:de zerbi approves surprise january move for 33-year-old veteran to fix tottenham problems": {
+        "count": 1,
+        "title": "De Zerbi approves surprise January move for 33-year-old veteran to fix Tottenham problems",
+        "link": "https://www.caughtoffside.com/2026/12/28/de-zerbi-approves-surprise-january-move-for-33-year-old-veteran-to-fix-tottenham-problems",
+        "last_score": 60,
+        "last_reason": "Unsubstantiated transfer rumour about Tottenham tracking Mauro Icardi, lacking concrete official bids or advanced negotiations."
       }
     },
     "blacklist": {
@@ -37051,15 +37079,32 @@
         "link": "https://football-italia.net/football-italia-show-donnarumma-yildiz-italy",
         "rejections": 2,
         "reason": "Podcast overview and discussion piece covering general rumors and future speculations without hard news."
+      },
+      "url:https://www.caughtoffside.com/2026/12/28/pochettino-wants-to-take-him-to-united-insider-drops-surprising-man-united-transfer-news": {
+        "title": "“Pochettino wants to take him to United”: Insider drops surprising Man United transfer news",
+        "link": "https://www.caughtoffside.com/2026/12/28/pochettino-wants-to-take-him-to-united-insider-drops-surprising-man-united-transfer-news",
+        "rejections": 2,
+        "reason": "Vague transfer speculation regarding Conor Gallagher and Manchester United based on podcast comments."
+      },
+      "title:pochettino wants to take him to united insider drops surprising man united transfer news": {
+        "title": "“Pochettino wants to take him to United”: Insider drops surprising Man United transfer news",
+        "link": "https://www.caughtoffside.com/2026/12/28/pochettino-wants-to-take-him-to-united-insider-drops-surprising-man-united-transfer-news",
+        "rejections": 2,
+        "reason": "Vague transfer speculation regarding Conor Gallagher and Manchester United based on podcast comments."
+      },
+      "url:https://football-italia.net/maldini-pick-ideal-xi-praise-baresi-leadership": {
+        "title": "Maldini picks Ideal XI, praise for Baresi ‘leadership’ and ‘surprised’ by two giants",
+        "link": "https://football-italia.net/maldini-pick-ideal-xi-praise-baresi-leadership",
+        "rejections": 2,
+        "reason": "Generic retrospective interview and quotes from Paolo Maldini providing an all-time ideal XI, lacking breaking news."
+      },
+      "title:maldini picks ideal xi praise for baresi leadership and surprised by two giants": {
+        "title": "Maldini picks Ideal XI, praise for Baresi ‘leadership’ and ‘surprised’ by two giants",
+        "link": "https://football-italia.net/maldini-pick-ideal-xi-praise-baresi-leadership",
+        "rejections": 2,
+        "reason": "Generic retrospective interview and quotes from Paolo Maldini providing an all-time ideal XI, lacking breaking news."
       }
     }
-  },
-  "https://thehardtackle.com/transfer-news/2026/12/21/trabzonspor-set-to-sign-richarlison-as-deal-agreed": {
-    "title": "Trabzonspor set to sign Richarlison as deal agreed",
-    "normalized_title": "trabzonspor set to sign richarlison as deal agreed",
-    "source": "The Hard Tackle",
-    "published": "2026-12-21T16:30:46+00:00",
-    "sent_at": "2026-12-21T16:56:16.328027+00:00"
   },
   "https://www.caughtoffside.com/2026/12/21/moyes-wants-fresh-competition-for-barry-with-20-year-old-bundesliga-talent-on-evertons-radar": {
     "title": "Moyes wants fresh competition for Barry with 20-year-old Bundesliga talent on Everton’s radar",
