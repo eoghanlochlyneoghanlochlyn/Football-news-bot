@@ -19973,18 +19973,18 @@
         "last_reason": "Routine match preview containing predicted lineups and tactics, explicitly excluded."
       },
       "url:https://www.fourfourtwo.com/tactic/why-arsenal-need-to-be-more-like-hull-city-to-save-their-premier-league-title-defence": {
-        "count": 1,
+        "count": 2,
         "title": "Why Arsenal need to be more like Hull City to save their Premier League title defence",
         "link": "https://www.fourfourtwo.com/tactic/why-arsenal-need-to-be-more-like-hull-city-to-save-their-premier-league-title-defence",
-        "last_score": 18,
-        "last_reason": "Opinion piece/tactical analysis regarding Arsenal's performance and strategy."
+        "last_score": 28,
+        "last_reason": "Opinion piece and tactical commentary on Arsenal's style of play, which falls under generic analysis and opinion."
       },
       "title:why arsenal need to be more like hull city to save their premier league title defence": {
-        "count": 1,
+        "count": 2,
         "title": "Why Arsenal need to be more like Hull City to save their Premier League title defence",
         "link": "https://www.fourfourtwo.com/tactic/why-arsenal-need-to-be-more-like-hull-city-to-save-their-premier-league-title-defence",
-        "last_score": 18,
-        "last_reason": "Opinion piece/tactical analysis regarding Arsenal's performance and strategy."
+        "last_score": 28,
+        "last_reason": "Opinion piece and tactical commentary on Arsenal's style of play, which falls under generic analysis and opinion."
       }
     },
     "blacklist": {
@@ -36595,6 +36595,18 @@
         "link": "https://thehardtackle.com/round-up/2026/12/28/hull-city-vs-leeds-united-preview-prediction-probable-lineups-tactics-team-news-key-stats",
         "rejections": 2,
         "reason": "Routine match preview containing predicted lineups and tactics, explicitly excluded."
+      },
+      "url:https://www.fourfourtwo.com/tactic/why-arsenal-need-to-be-more-like-hull-city-to-save-their-premier-league-title-defence": {
+        "title": "Why Arsenal need to be more like Hull City to save their Premier League title defence",
+        "link": "https://www.fourfourtwo.com/tactic/why-arsenal-need-to-be-more-like-hull-city-to-save-their-premier-league-title-defence",
+        "rejections": 2,
+        "reason": "Opinion piece and tactical commentary on Arsenal's style of play, which falls under generic analysis and opinion."
+      },
+      "title:why arsenal need to be more like hull city to save their premier league title defence": {
+        "title": "Why Arsenal need to be more like Hull City to save their Premier League title defence",
+        "link": "https://www.fourfourtwo.com/tactic/why-arsenal-need-to-be-more-like-hull-city-to-save-their-premier-league-title-defence",
+        "rejections": 2,
+        "reason": "Opinion piece and tactical commentary on Arsenal's style of play, which falls under generic analysis and opinion."
       }
     }
   },
