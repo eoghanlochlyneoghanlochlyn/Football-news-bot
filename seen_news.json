@@ -18895,18 +18895,32 @@
         "last_reason": "The article is a general year-in-review opinion piece discussing future challenges rather than a breaking news event or immediate milestone."
       },
       "url:https://www.caughtoffside.com/2026/12/28/report-arsenal-handed-fresh-encouragement-serie-a-star": {
-        "count": 1,
+        "count": 2,
         "title": "Report: Arsenal handed fresh encouragement in pursuit of €100m Serie A star",
         "link": "https://www.caughtoffside.com/2026/12/28/report-arsenal-handed-fresh-encouragement-serie-a-star",
         "last_score": 63,
-        "last_reason": "The item discusses routine transfer speculation and denied negotiations without any confirmed bids or decisive agreements."
+        "last_reason": "Routine transfer speculation regarding vague interest and denied talks rather than a concrete bid or official agreement."
       },
       "title:report arsenal handed fresh encouragement in pursuit of €100m serie a star": {
-        "count": 1,
+        "count": 2,
         "title": "Report: Arsenal handed fresh encouragement in pursuit of €100m Serie A star",
         "link": "https://www.caughtoffside.com/2026/12/28/report-arsenal-handed-fresh-encouragement-serie-a-star",
         "last_score": 63,
-        "last_reason": "The item discusses routine transfer speculation and denied negotiations without any confirmed bids or decisive agreements."
+        "last_reason": "Routine transfer speculation regarding vague interest and denied talks rather than a concrete bid or official agreement."
+      },
+      "url:https://www.caughtoffside.com/2026/12/28/just-in-man-united-chelsea-dealt-blow-21-year-old-striker": {
+        "count": 1,
+        "title": "Just in: Man United and Chelsea dealt blow in pursuit of 21-year-old striker",
+        "link": "https://www.caughtoffside.com/2026/12/28/just-in-man-united-chelsea-dealt-blow-21-year-old-striker",
+        "last_score": 68,
+        "last_reason": "Transfer speculation about a club deciding against selling a player in the near future, lacking an official bid or completed deal."
+      },
+      "title:just in man united and chelsea dealt blow in pursuit of 21-year-old striker": {
+        "count": 1,
+        "title": "Just in: Man United and Chelsea dealt blow in pursuit of 21-year-old striker",
+        "link": "https://www.caughtoffside.com/2026/12/28/just-in-man-united-chelsea-dealt-blow-21-year-old-striker",
+        "last_score": 68,
+        "last_reason": "Transfer speculation about a club deciding against selling a player in the near future, lacking an official bid or completed deal."
       }
     },
     "blacklist": {
@@ -34665,6 +34679,18 @@
         "link": "https://as.com/futbol/primera/los-retos-de-mbappe-para-2027-f202612-n",
         "rejections": 2,
         "reason": "The article is a general year-in-review opinion piece discussing future challenges rather than a breaking news event or immediate milestone."
+      },
+      "url:https://www.caughtoffside.com/2026/12/28/report-arsenal-handed-fresh-encouragement-serie-a-star": {
+        "title": "Report: Arsenal handed fresh encouragement in pursuit of €100m Serie A star",
+        "link": "https://www.caughtoffside.com/2026/12/28/report-arsenal-handed-fresh-encouragement-serie-a-star",
+        "rejections": 2,
+        "reason": "Routine transfer speculation regarding vague interest and denied talks rather than a concrete bid or official agreement."
+      },
+      "title:report arsenal handed fresh encouragement in pursuit of €100m serie a star": {
+        "title": "Report: Arsenal handed fresh encouragement in pursuit of €100m Serie A star",
+        "link": "https://www.caughtoffside.com/2026/12/28/report-arsenal-handed-fresh-encouragement-serie-a-star",
+        "rejections": 2,
+        "reason": "Routine transfer speculation regarding vague interest and denied talks rather than a concrete bid or official agreement."
       }
     }
   },
