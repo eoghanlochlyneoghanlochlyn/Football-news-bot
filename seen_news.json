@@ -19427,32 +19427,32 @@
         "last_reason": "Spam or unrelated promotional content (online casino/slots)."
       },
       "url:https://thehardtackle.com/transfer-news/2026/12/28/wataru-endo-set-to-leave-liverpool-next-summer-clubs-making-approach": {
-        "count": 1,
+        "count": 2,
         "title": "Wataru Endo set to leave Liverpool next summer, clubs making approach",
         "link": "https://thehardtackle.com/transfer-news/2026/12/28/wataru-endo-set-to-leave-liverpool-next-summer-clubs-making-approach",
-        "last_score": 53,
-        "last_reason": "Routine transfer speculation regarding future departure and vague interest."
+        "last_score": 63,
+        "last_reason": "Routine transfer speculation regarding a player leaving next summer."
       },
       "title:wataru endo set to leave liverpool next summer clubs making approach": {
-        "count": 1,
+        "count": 2,
         "title": "Wataru Endo set to leave Liverpool next summer, clubs making approach",
         "link": "https://thehardtackle.com/transfer-news/2026/12/28/wataru-endo-set-to-leave-liverpool-next-summer-clubs-making-approach",
-        "last_score": 53,
-        "last_reason": "Routine transfer speculation regarding future departure and vague interest."
+        "last_score": 63,
+        "last_reason": "Routine transfer speculation regarding a player leaving next summer."
       },
       "url:https://thehardtackle.com/transfer-news/2026/12/28/lloyd-kelly-offered-to-manchester-united-crystal-palace-eagles-unlikely-to-launch-move": {
-        "count": 1,
+        "count": 2,
         "title": "Lloyd Kelly offered to Manchester United, Crystal Palace; Eagles unlikely to launch move",
         "link": "https://thehardtackle.com/transfer-news/2026/12/28/lloyd-kelly-offered-to-manchester-united-crystal-palace-eagles-unlikely-to-launch-move",
-        "last_score": 58,
-        "last_reason": "Unsubstantiated intermediary offer report without concrete agreement."
+        "last_score": 68,
+        "last_reason": "Routine intermediary offering and speculation involving multiple clubs without a confirmed deal."
       },
       "title:lloyd kelly offered to manchester united crystal palace eagles unlikely to launch move": {
-        "count": 1,
+        "count": 2,
         "title": "Lloyd Kelly offered to Manchester United, Crystal Palace; Eagles unlikely to launch move",
         "link": "https://thehardtackle.com/transfer-news/2026/12/28/lloyd-kelly-offered-to-manchester-united-crystal-palace-eagles-unlikely-to-launch-move",
-        "last_score": 58,
-        "last_reason": "Unsubstantiated intermediary offer report without concrete agreement."
+        "last_score": 68,
+        "last_reason": "Routine intermediary offering and speculation involving multiple clubs without a confirmed deal."
       }
     },
     "blacklist": {
@@ -35631,6 +35631,30 @@
         "link": "https://football-italia.net/pgslot",
         "rejections": 2,
         "reason": "Spam or unrelated promotional content (online casino/slots)."
+      },
+      "url:https://thehardtackle.com/transfer-news/2026/12/28/wataru-endo-set-to-leave-liverpool-next-summer-clubs-making-approach": {
+        "title": "Wataru Endo set to leave Liverpool next summer, clubs making approach",
+        "link": "https://thehardtackle.com/transfer-news/2026/12/28/wataru-endo-set-to-leave-liverpool-next-summer-clubs-making-approach",
+        "rejections": 2,
+        "reason": "Routine transfer speculation regarding a player leaving next summer."
+      },
+      "title:wataru endo set to leave liverpool next summer clubs making approach": {
+        "title": "Wataru Endo set to leave Liverpool next summer, clubs making approach",
+        "link": "https://thehardtackle.com/transfer-news/2026/12/28/wataru-endo-set-to-leave-liverpool-next-summer-clubs-making-approach",
+        "rejections": 2,
+        "reason": "Routine transfer speculation regarding a player leaving next summer."
+      },
+      "url:https://thehardtackle.com/transfer-news/2026/12/28/lloyd-kelly-offered-to-manchester-united-crystal-palace-eagles-unlikely-to-launch-move": {
+        "title": "Lloyd Kelly offered to Manchester United, Crystal Palace; Eagles unlikely to launch move",
+        "link": "https://thehardtackle.com/transfer-news/2026/12/28/lloyd-kelly-offered-to-manchester-united-crystal-palace-eagles-unlikely-to-launch-move",
+        "rejections": 2,
+        "reason": "Routine intermediary offering and speculation involving multiple clubs without a confirmed deal."
+      },
+      "title:lloyd kelly offered to manchester united crystal palace eagles unlikely to launch move": {
+        "title": "Lloyd Kelly offered to Manchester United, Crystal Palace; Eagles unlikely to launch move",
+        "link": "https://thehardtackle.com/transfer-news/2026/12/28/lloyd-kelly-offered-to-manchester-united-crystal-palace-eagles-unlikely-to-launch-move",
+        "rejections": 2,
+        "reason": "Routine intermediary offering and speculation involving multiple clubs without a confirmed deal."
       }
     }
   },
@@ -37754,5 +37778,12 @@
     "source": "The Hard Tackle",
     "published": "2026-12-28T11:02:25+00:00",
     "sent_at": "2026-12-28T11:51:37.905178+00:00"
+  },
+  "https://football-italia.net/everton-and-aston-villa-inter-stones-jones": {
+    "title": "Everton and Aston Villa emerge as Inter set to listen to offers for Stones and Jones",
+    "normalized_title": "everton and aston villa emerge as inter set to listen to offers for stones and jones",
+    "source": "Football Italia",
+    "published": "2026-12-28T11:51:25+00:00",
+    "sent_at": "2026-12-28T11:56:05.954020+00:00"
   }
 }
