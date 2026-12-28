@@ -20890,18 +20890,18 @@
         "last_reason": "Recycled transfer speculation and intermediary comments regarding general interest without a confirmed bid or agreement."
       },
       "url:https://www.footballfancast.com/fabrizio-romano-colleague-everton-transfers-roberto-fernandez": {
-        "count": 1,
+        "count": 2,
         "title": "Fabrizio Romano's colleague: Everton submit bid for striker as they wait for answer",
         "link": "https://www.footballfancast.com/fabrizio-romano-colleague-everton-transfers-roberto-fernandez",
-        "last_score": 45,
-        "last_reason": "Vague transfer report mentioning a submitted bid without naming the player or providing concrete official details."
+        "last_score": 60,
+        "last_reason": "Vague transfer report lacking specific details on the player involved, making it a speculative recruitment update."
       },
       "title:fabrizio romanos colleague everton submit bid for striker as they wait for answer": {
-        "count": 1,
+        "count": 2,
         "title": "Fabrizio Romano's colleague: Everton submit bid for striker as they wait for answer",
         "link": "https://www.footballfancast.com/fabrizio-romano-colleague-everton-transfers-roberto-fernandez",
-        "last_score": 45,
-        "last_reason": "Vague transfer report mentioning a submitted bid without naming the player or providing concrete official details."
+        "last_score": 60,
+        "last_reason": "Vague transfer report lacking specific details on the player involved, making it a speculative recruitment update."
       }
     },
     "blacklist": {
@@ -38268,6 +38268,18 @@
         "link": "https://frenchfootballweekly.com/2026/12/28/kylian-mbappe-voted-best-striker-of-the-year-at-the-globe-soccer-awards",
         "rejections": 2,
         "reason": "Routine individual award win (Globe Soccer Awards) which lacks major competitive news value."
+      },
+      "url:https://www.footballfancast.com/fabrizio-romano-colleague-everton-transfers-roberto-fernandez": {
+        "title": "Fabrizio Romano's colleague: Everton submit bid for striker as they wait for answer",
+        "link": "https://www.footballfancast.com/fabrizio-romano-colleague-everton-transfers-roberto-fernandez",
+        "rejections": 2,
+        "reason": "Vague transfer report lacking specific details on the player involved, making it a speculative recruitment update."
+      },
+      "title:fabrizio romanos colleague everton submit bid for striker as they wait for answer": {
+        "title": "Fabrizio Romano's colleague: Everton submit bid for striker as they wait for answer",
+        "link": "https://www.footballfancast.com/fabrizio-romano-colleague-everton-transfers-roberto-fernandez",
+        "rejections": 2,
+        "reason": "Vague transfer report lacking specific details on the player involved, making it a speculative recruitment update."
       }
     }
   },
