@@ -20960,18 +20960,18 @@
         "last_reason": "Speculative consideration of a transfer without any concrete bid or decisive negotiation mentioned."
       },
       "url:https://frenchfootballweekly.com/2026/12/28/psg-who-is-younes-idder-the-young-titi-who-is-gaining-ground-in-luis-enriques-plans": {
-        "count": 1,
+        "count": 2,
         "title": "PSG: who is Younes Idder, the young Titi who is gaining ground in Luis Enrique’s plans?",
         "link": "https://frenchfootballweekly.com/2026/12/28/psg-who-is-younes-idder-the-young-titi-who-is-gaining-ground-in-luis-enriques-plans",
-        "last_score": 43,
-        "last_reason": "Routine youth development update and profile, lacks significant news value such as a major debut, official signing, or decisive squad change."
+        "last_score": 48,
+        "last_reason": "Generic feature article discussing a young player gaining ground in training plans without a major official squad decision or concrete news event."
       },
       "title:psg who is younes idder the young titi who is gaining ground in luis enriques plans": {
-        "count": 1,
+        "count": 2,
         "title": "PSG: who is Younes Idder, the young Titi who is gaining ground in Luis Enrique’s plans?",
         "link": "https://frenchfootballweekly.com/2026/12/28/psg-who-is-younes-idder-the-young-titi-who-is-gaining-ground-in-luis-enriques-plans",
-        "last_score": 43,
-        "last_reason": "Routine youth development update and profile, lacks significant news value such as a major debut, official signing, or decisive squad change."
+        "last_score": 48,
+        "last_reason": "Generic feature article discussing a young player gaining ground in training plans without a major official squad decision or concrete news event."
       }
     },
     "blacklist": {
@@ -38410,22 +38410,20 @@
         "link": "https://www.footballfancast.com/liverpool-can-upgrade-on-gakpo-bid-sign-schjelderup-january",
         "rejections": 2,
         "reason": "Speculative consideration of a transfer without any concrete bid or decisive negotiation mentioned."
+      },
+      "url:https://frenchfootballweekly.com/2026/12/28/psg-who-is-younes-idder-the-young-titi-who-is-gaining-ground-in-luis-enriques-plans": {
+        "title": "PSG: who is Younes Idder, the young Titi who is gaining ground in Luis Enrique’s plans?",
+        "link": "https://frenchfootballweekly.com/2026/12/28/psg-who-is-younes-idder-the-young-titi-who-is-gaining-ground-in-luis-enriques-plans",
+        "rejections": 2,
+        "reason": "Generic feature article discussing a young player gaining ground in training plans without a major official squad decision or concrete news event."
+      },
+      "title:psg who is younes idder the young titi who is gaining ground in luis enriques plans": {
+        "title": "PSG: who is Younes Idder, the young Titi who is gaining ground in Luis Enrique’s plans?",
+        "link": "https://frenchfootballweekly.com/2026/12/28/psg-who-is-younes-idder-the-young-titi-who-is-gaining-ground-in-luis-enriques-plans",
+        "rejections": 2,
+        "reason": "Generic feature article discussing a young player gaining ground in training plans without a major official squad decision or concrete news event."
       }
     }
-  },
-  "https://football-italia.net/report-emerson-palmieri-agent-met-juventus": {
-    "title": "Report Emerson Palmieri agent met with Juventus for January 2027 bargain",
-    "normalized_title": "report emerson palmieri agent met with juventus for january 2027 bargain",
-    "source": "Football Italia",
-    "published": "2026-12-21T20:48:29+00:00",
-    "sent_at": "2026-12-21T20:51:47.095679+00:00"
-  },
-  "https://www.caughtoffside.com/2026/12/21/liverpool-endrick-loan-offer-real-madrid-january-transfer": {
-    "title": "Liverpool submit initial offer for Real Madrid star with 16 G/A in 21 games who wants to leave in January",
-    "normalized_title": "liverpool submit initial offer for real madrid star with 16 g/a in 21 games who wants to leave in january",
-    "source": "CaughtOffside",
-    "published": "2026-12-21T20:51:16+00:00",
-    "sent_at": "2026-12-21T20:56:13.709906+00:00"
   },
   "https://www.bbc.co.uk/sport/football/articles/cwlyyn435g1xo": {
     "title": "Man City appeal hearing concludes with outcome expected in January",
@@ -40554,5 +40552,12 @@
     "source": "AS - Real Madrid",
     "published": "2026-12-28T20:20:16+00:00",
     "sent_at": "2026-12-28T20:26:12.936821+00:00"
+  },
+  "https://as.com/futbol/el-guino-definitivo-de-thiago-pitarch-al-racing-f202612-n": {
+    "title": "El guiño definitivo de Thiago Pitarch al Racing",
+    "normalized_title": "el guiño definitivo de thiago pitarch al racing",
+    "source": "AS - Real Madrid",
+    "published": "2026-12-28T21:19:51+00:00",
+    "sent_at": "2026-12-28T21:26:03.813995+00:00"
   }
 }
