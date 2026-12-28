@@ -19413,18 +19413,46 @@
         "last_reason": "The summary is extremely vague and speculative regarding what it would take for Bayern Munich to sign Marcus Rashford, lacking concrete negotiation details."
       },
       "url:https://football-italia.net/pgslot": {
-        "count": 1,
+        "count": 2,
         "title": "สล็อตเว็บตรง PGSLOT ทางเข้าเล่นคาสิโนและบาคาร่า True Wallet",
         "link": "https://football-italia.net/pgslot",
         "last_score": 0,
-        "last_reason": "Spam or promotional content unrelated to football."
+        "last_reason": "Spam or unrelated promotional content (online casino/slots)."
       },
       "title:สล็อตเว็บตรง pgslot ทางเข้าเล่นคาสิโนและบาคาร่า true wallet": {
-        "count": 1,
+        "count": 2,
         "title": "สล็อตเว็บตรง PGSLOT ทางเข้าเล่นคาสิโนและบาคาร่า True Wallet",
         "link": "https://football-italia.net/pgslot",
         "last_score": 0,
-        "last_reason": "Spam or promotional content unrelated to football."
+        "last_reason": "Spam or unrelated promotional content (online casino/slots)."
+      },
+      "url:https://thehardtackle.com/transfer-news/2026/12/28/wataru-endo-set-to-leave-liverpool-next-summer-clubs-making-approach": {
+        "count": 1,
+        "title": "Wataru Endo set to leave Liverpool next summer, clubs making approach",
+        "link": "https://thehardtackle.com/transfer-news/2026/12/28/wataru-endo-set-to-leave-liverpool-next-summer-clubs-making-approach",
+        "last_score": 53,
+        "last_reason": "Routine transfer speculation regarding future departure and vague interest."
+      },
+      "title:wataru endo set to leave liverpool next summer clubs making approach": {
+        "count": 1,
+        "title": "Wataru Endo set to leave Liverpool next summer, clubs making approach",
+        "link": "https://thehardtackle.com/transfer-news/2026/12/28/wataru-endo-set-to-leave-liverpool-next-summer-clubs-making-approach",
+        "last_score": 53,
+        "last_reason": "Routine transfer speculation regarding future departure and vague interest."
+      },
+      "url:https://thehardtackle.com/transfer-news/2026/12/28/lloyd-kelly-offered-to-manchester-united-crystal-palace-eagles-unlikely-to-launch-move": {
+        "count": 1,
+        "title": "Lloyd Kelly offered to Manchester United, Crystal Palace; Eagles unlikely to launch move",
+        "link": "https://thehardtackle.com/transfer-news/2026/12/28/lloyd-kelly-offered-to-manchester-united-crystal-palace-eagles-unlikely-to-launch-move",
+        "last_score": 58,
+        "last_reason": "Unsubstantiated intermediary offer report without concrete agreement."
+      },
+      "title:lloyd kelly offered to manchester united crystal palace eagles unlikely to launch move": {
+        "count": 1,
+        "title": "Lloyd Kelly offered to Manchester United, Crystal Palace; Eagles unlikely to launch move",
+        "link": "https://thehardtackle.com/transfer-news/2026/12/28/lloyd-kelly-offered-to-manchester-united-crystal-palace-eagles-unlikely-to-launch-move",
+        "last_score": 58,
+        "last_reason": "Unsubstantiated intermediary offer report without concrete agreement."
       }
     },
     "blacklist": {
@@ -35591,15 +35619,20 @@
         "link": "https://bulinews.com/what-take-for-bayern-munich-sign-marcus-rashford-manchester-united",
         "rejections": 2,
         "reason": "The summary is extremely vague and speculative regarding what it would take for Bayern Munich to sign Marcus Rashford, lacking concrete negotiation details."
+      },
+      "url:https://football-italia.net/pgslot": {
+        "title": "สล็อตเว็บตรง PGSLOT ทางเข้าเล่นคาสิโนและบาคาร่า True Wallet",
+        "link": "https://football-italia.net/pgslot",
+        "rejections": 2,
+        "reason": "Spam or unrelated promotional content (online casino/slots)."
+      },
+      "title:สล็อตเว็บตรง pgslot ทางเข้าเล่นคาสิโนและบาคาร่า true wallet": {
+        "title": "สล็อตเว็บตรง PGSLOT ทางเข้าเล่นคาสิโนและบาคาร่า True Wallet",
+        "link": "https://football-italia.net/pgslot",
+        "rejections": 2,
+        "reason": "Spam or unrelated promotional content (online casino/slots)."
       }
     }
-  },
-  "https://football-italia.net/juventus-learn-asking-price-for-woltemade": {
-    "title": "Juventus learn asking price for in-form Woltemade but considering options",
-    "normalized_title": "juventus learn asking price for in-form woltemade but considering options",
-    "source": "Football Italia",
-    "published": "2026-12-21T11:46:37+00:00",
-    "sent_at": "2026-12-21T11:51:16.179659+00:00"
   },
   "https://football-italia.net/roma-1-week-off-3-losses-fans-boos": {
     "title": "Roma given a week off after three straight defeats and fans’ boos",
@@ -37714,5 +37747,12 @@
     "source": "AS - Real Madrid",
     "published": "2026-12-28T11:42:09+00:00",
     "sent_at": "2026-12-28T11:46:45.195871+00:00"
+  },
+  "https://thehardtackle.com/transfer-news/2026/12/28/chelsea-aston-villa-in-talks-to-end-alejandro-garnacho-loan": {
+    "title": "Chelsea, Aston Villa in talks to end Alejandro Garnacho loan",
+    "normalized_title": "chelsea aston villa in talks to end alejandro garnacho loan",
+    "source": "The Hard Tackle",
+    "published": "2026-12-28T11:02:25+00:00",
+    "sent_at": "2026-12-28T11:51:37.905178+00:00"
   }
 }
