@@ -19623,18 +19623,18 @@
         "last_reason": "Routine interview and advice regarding a player's future, lacking decisive transfer news."
       },
       "url:https://as.com/futbol/globe-soccer-awards-en-directo-gala-y-premiados-en-vivo-f202612-d": {
-        "count": 1,
+        "count": 2,
         "title": "Globe Soccer Awards, en directo: gala y premiados en vivo",
         "link": "https://as.com/futbol/globe-soccer-awards-en-directo-gala-y-premiados-en-vivo-f202612-d",
         "last_score": 20,
-        "last_reason": "Live coverage and updates of an awards gala, which does not constitute standalone football news of high importance."
+        "last_reason": "Live coverage of an awards gala does not meet news publication thresholds."
       },
       "title:globe soccer awards en directo gala y premiados en vivo": {
-        "count": 1,
+        "count": 2,
         "title": "Globe Soccer Awards, en directo: gala y premiados en vivo",
         "link": "https://as.com/futbol/globe-soccer-awards-en-directo-gala-y-premiados-en-vivo-f202612-d",
         "last_score": 20,
-        "last_reason": "Live coverage and updates of an awards gala, which does not constitute standalone football news of high importance."
+        "last_reason": "Live coverage of an awards gala does not meet news publication thresholds."
       },
       "url:https://www.football365.com/news/man-utd-considering-signing-711-goal-striker-robert-lewandowski-said-yes-january-move": {
         "count": 2,
@@ -19651,18 +19651,32 @@
         "last_reason": "Vague transfer speculation about a striker considering a move, lacking official confirmation or concrete bids."
       },
       "url:https://www.fourfourtwo.com/person/player/i-want-to-help-fulham-produce-more-england-internationals-tom-cairney-on-mentoring-josh-king-eyeing-a-testimonial-and-one-last-wembley-dream": {
-        "count": 1,
+        "count": 2,
         "title": "'I want to help Fulham produce more England internationals' Tom Cairney on mentoring Josh King, eyeing a testimonial and one last Wembley dream",
         "link": "https://www.fourfourtwo.com/person/player/i-want-to-help-fulham-produce-more-england-internationals-tom-cairney-on-mentoring-josh-king-eyeing-a-testimonial-and-one-last-wembley-dream",
-        "last_score": 30,
-        "last_reason": "Routine player interview discussing career reflections and future hopes, not constituting a major news event."
+        "last_score": 40,
+        "last_reason": "Routine player interview discussing future goals and career reflections rather than hard news."
       },
       "title:i want to help fulham produce more england internationals tom cairney on mentoring josh king eyeing a testimonial and one last wembley dream": {
-        "count": 1,
+        "count": 2,
         "title": "'I want to help Fulham produce more England internationals' Tom Cairney on mentoring Josh King, eyeing a testimonial and one last Wembley dream",
         "link": "https://www.fourfourtwo.com/person/player/i-want-to-help-fulham-produce-more-england-internationals-tom-cairney-on-mentoring-josh-king-eyeing-a-testimonial-and-one-last-wembley-dream",
-        "last_score": 30,
-        "last_reason": "Routine player interview discussing career reflections and future hopes, not constituting a major news event."
+        "last_score": 40,
+        "last_reason": "Routine player interview discussing future goals and career reflections rather than hard news."
+      },
+      "url:https://www.football365.com/news/alejandro-balde-liverpool-over-man-utd-barcelona-decision-hansi-flick": {
+        "count": 1,
+        "title": "Barcelona star wants to join Liverpool over Man Utd in January as Hansi Flick makes transfer decision",
+        "link": "https://www.football365.com/news/alejandro-balde-liverpool-over-man-utd-barcelona-decision-hansi-flick",
+        "last_score": 53,
+        "last_reason": "Vague transfer speculation regarding an unnamed Barcelona star and unnamed clubs without formal bids or club confirmation."
+      },
+      "title:barcelona star wants to join liverpool over man utd in january as hansi flick makes transfer decision": {
+        "count": 1,
+        "title": "Barcelona star wants to join Liverpool over Man Utd in January as Hansi Flick makes transfer decision",
+        "link": "https://www.football365.com/news/alejandro-balde-liverpool-over-man-utd-barcelona-decision-hansi-flick",
+        "last_score": 53,
+        "last_reason": "Vague transfer speculation regarding an unnamed Barcelona star and unnamed clubs without formal bids or club confirmation."
       }
     },
     "blacklist": {
@@ -36021,6 +36035,30 @@
         "link": "https://www.football365.com/news/man-utd-considering-signing-711-goal-striker-robert-lewandowski-said-yes-january-move",
         "rejections": 2,
         "reason": "Vague transfer speculation about a striker considering a move, lacking official confirmation or concrete bids."
+      },
+      "url:https://as.com/futbol/globe-soccer-awards-en-directo-gala-y-premiados-en-vivo-f202612-d": {
+        "title": "Globe Soccer Awards, en directo: gala y premiados en vivo",
+        "link": "https://as.com/futbol/globe-soccer-awards-en-directo-gala-y-premiados-en-vivo-f202612-d",
+        "rejections": 2,
+        "reason": "Live coverage of an awards gala does not meet news publication thresholds."
+      },
+      "title:globe soccer awards en directo gala y premiados en vivo": {
+        "title": "Globe Soccer Awards, en directo: gala y premiados en vivo",
+        "link": "https://as.com/futbol/globe-soccer-awards-en-directo-gala-y-premiados-en-vivo-f202612-d",
+        "rejections": 2,
+        "reason": "Live coverage of an awards gala does not meet news publication thresholds."
+      },
+      "url:https://www.fourfourtwo.com/person/player/i-want-to-help-fulham-produce-more-england-internationals-tom-cairney-on-mentoring-josh-king-eyeing-a-testimonial-and-one-last-wembley-dream": {
+        "title": "'I want to help Fulham produce more England internationals' Tom Cairney on mentoring Josh King, eyeing a testimonial and one last Wembley dream",
+        "link": "https://www.fourfourtwo.com/person/player/i-want-to-help-fulham-produce-more-england-internationals-tom-cairney-on-mentoring-josh-king-eyeing-a-testimonial-and-one-last-wembley-dream",
+        "rejections": 2,
+        "reason": "Routine player interview discussing future goals and career reflections rather than hard news."
+      },
+      "title:i want to help fulham produce more england internationals tom cairney on mentoring josh king eyeing a testimonial and one last wembley dream": {
+        "title": "'I want to help Fulham produce more England internationals' Tom Cairney on mentoring Josh King, eyeing a testimonial and one last Wembley dream",
+        "link": "https://www.fourfourtwo.com/person/player/i-want-to-help-fulham-produce-more-england-internationals-tom-cairney-on-mentoring-josh-king-eyeing-a-testimonial-and-one-last-wembley-dream",
+        "rejections": 2,
+        "reason": "Routine player interview discussing future goals and career reflections rather than hard news."
       }
     }
   },
@@ -38151,5 +38189,12 @@
     "source": "FootballFanCast",
     "published": "2026-12-28T12:40:12+00:00",
     "sent_at": "2026-12-28T12:41:17.489027+00:00"
+  },
+  "https://football-italia.net/lecce-unveil-emoational-calabro-no-gps-here": {
+    "title": "Lecce unveil emotional Calabro: ‘I don’t need a GPS’ to get here",
+    "normalized_title": "lecce unveil emotional calabro i dont need a gps to get here",
+    "source": "Football Italia",
+    "published": "2026-12-28T13:06:50+00:00",
+    "sent_at": "2026-12-28T13:11:12.848436+00:00"
   }
 }
