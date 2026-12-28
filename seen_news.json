@@ -18587,18 +18587,46 @@
         "last_reason": "Generic opinion piece discussing the competitiveness of the Premier League without reporting a specific news event."
       },
       "url:https://www.footballfancast.com/liverpool-now-ready-to-sign-louis-page-ahead-of-man-utd": {
-        "count": 1,
+        "count": 2,
         "title": "Liverpool now ready to sign the next Jude Bellingham ahead of Man Utd",
         "link": "https://www.footballfancast.com/liverpool-now-ready-to-sign-louis-page-ahead-of-man-utd",
         "last_score": 48,
-        "last_reason": "Vague transfer speculation regarding unspecified young players without official bids, signed contracts, or decisive negotiations."
+        "last_reason": "Vague speculation about scouting and youth recruitment interest without concrete bids or advanced negotiations."
       },
       "title:liverpool now ready to sign the next jude bellingham ahead of man utd": {
-        "count": 1,
+        "count": 2,
         "title": "Liverpool now ready to sign the next Jude Bellingham ahead of Man Utd",
         "link": "https://www.footballfancast.com/liverpool-now-ready-to-sign-louis-page-ahead-of-man-utd",
         "last_score": 48,
-        "last_reason": "Vague transfer speculation regarding unspecified young players without official bids, signed contracts, or decisive negotiations."
+        "last_reason": "Vague speculation about scouting and youth recruitment interest without concrete bids or advanced negotiations."
+      },
+      "url:https://as.com/futbol/videos/el-crack-del-barca-que-se-viene-y-al-que-todos-sacan-una-cabeza-vean-esta-accion-y-entenderan-f202612-v": {
+        "count": 1,
+        "title": "El crack del Barça que se viene y al que todos sacan una cabeza: vean esta acción y entenderán",
+        "link": "https://as.com/futbol/videos/el-crack-del-barca-que-se-viene-y-al-que-todos-sacan-una-cabeza-vean-esta-accion-y-entenderan-f202612-v",
+        "last_score": 38,
+        "last_reason": "Routine youth tournament highlight and promotional content, lacks significant news value."
+      },
+      "title:el crack del barça que se viene y al que todos sacan una cabeza vean esta acción y entenderán": {
+        "count": 1,
+        "title": "El crack del Barça que se viene y al que todos sacan una cabeza: vean esta acción y entenderán",
+        "link": "https://as.com/futbol/videos/el-crack-del-barca-que-se-viene-y-al-que-todos-sacan-una-cabeza-vean-esta-accion-y-entenderan-f202612-v",
+        "last_score": 38,
+        "last_reason": "Routine youth tournament highlight and promotional content, lacks significant news value."
+      },
+      "url:https://www.footballfancast.com/spurs-can-sign-tel-upgrade-in-bid-for-premier-league-gakpo": {
+        "count": 1,
+        "title": "How Spurs can sign a Tel upgrade in bid for Premier League star",
+        "link": "https://www.footballfancast.com/spurs-can-sign-tel-upgrade-in-bid-for-premier-league-gakpo",
+        "last_score": 35,
+        "last_reason": "Speculative transfer interest report without confirmed bids, negotiations, or official club actions."
+      },
+      "title:how spurs can sign a tel upgrade in bid for premier league star": {
+        "count": 1,
+        "title": "How Spurs can sign a Tel upgrade in bid for Premier League star",
+        "link": "https://www.footballfancast.com/spurs-can-sign-tel-upgrade-in-bid-for-premier-league-gakpo",
+        "last_score": 35,
+        "last_reason": "Speculative transfer interest report without confirmed bids, negotiations, or official club actions."
       }
     },
     "blacklist": {
@@ -34081,22 +34109,20 @@
         "link": "https://www.fourfourtwo.com/competition/dont-listen-to-the-naysayers-the-premier-league-is-as-exciting-as-ever",
         "rejections": 2,
         "reason": "Generic opinion piece discussing the competitiveness of the Premier League without reporting a specific news event."
+      },
+      "url:https://www.footballfancast.com/liverpool-now-ready-to-sign-louis-page-ahead-of-man-utd": {
+        "title": "Liverpool now ready to sign the next Jude Bellingham ahead of Man Utd",
+        "link": "https://www.footballfancast.com/liverpool-now-ready-to-sign-louis-page-ahead-of-man-utd",
+        "rejections": 2,
+        "reason": "Vague speculation about scouting and youth recruitment interest without concrete bids or advanced negotiations."
+      },
+      "title:liverpool now ready to sign the next jude bellingham ahead of man utd": {
+        "title": "Liverpool now ready to sign the next Jude Bellingham ahead of Man Utd",
+        "link": "https://www.footballfancast.com/liverpool-now-ready-to-sign-louis-page-ahead-of-man-utd",
+        "rejections": 2,
+        "reason": "Vague speculation about scouting and youth recruitment interest without concrete bids or advanced negotiations."
       }
     }
-  },
-  "https://thehardtackle.com/transfer-news/2026/12/21/manchester-united-increasingly-unlikely-to-sign-donyell-malen-in-january": {
-    "title": "Manchester United increasingly unlikely to sign Donyell Malen in January",
-    "normalized_title": "manchester united increasingly unlikely to sign donyell malen in january",
-    "source": "The Hard Tackle",
-    "published": "2026-12-21T06:54:13+00:00",
-    "sent_at": "2026-12-21T06:56:03.050385+00:00"
-  },
-  "https://www.caughtoffside.com/2026/12/21/bayern-munich-signing-liverpool-attacker-possibility-soon": {
-    "title": "Bayern Munich feel signing Liverpool attacker could become a possibility soon",
-    "normalized_title": "bayern munich feel signing liverpool attacker could become a possibility soon",
-    "source": "CaughtOffside",
-    "published": "2026-12-21T07:02:34+00:00",
-    "sent_at": "2026-12-21T07:06:16.801905+00:00"
   },
   "https://www.football-espana.net/2026/12/21/mbappe-double-and-bellingham-goal-give-real-madrid-a-3-0-win-at-deportivo": {
     "title": "Mbappé scores twice and Courtois makes seven saves as Real Madrid win 3-0 at Deportivo",
