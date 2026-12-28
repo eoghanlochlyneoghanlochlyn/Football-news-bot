@@ -19063,18 +19063,18 @@
         "last_reason": "A retrospective interview with a former Real Madrid academy player now playing university football in the US, lacking immediate hard news."
       },
       "url:https://www.football365.com/news/man-utd-two-reasons-u-turn-priority-signing-growing-belief-pochettino-starter": {
-        "count": 1,
+        "count": 2,
         "title": "Man Utd make U-turn on ‘priority’ signing for TWO reasons amid ‘growing belief’ in Pochettino starter",
         "link": "https://www.football365.com/news/man-utd-two-reasons-u-turn-priority-signing-growing-belief-pochettino-starter",
-        "last_score": 38,
-        "last_reason": "Vague speculative headline and summary about Manchester United making a transfer U-turn without concrete details."
+        "last_score": 48,
+        "last_reason": "The summary is too vague and lacks concrete details regarding Manchester United's alleged transfer U-turn."
       },
       "title:man utd make u-turn on priority signing for two reasons amid growing belief in pochettino starter": {
-        "count": 1,
+        "count": 2,
         "title": "Man Utd make U-turn on ‘priority’ signing for TWO reasons amid ‘growing belief’ in Pochettino starter",
         "link": "https://www.football365.com/news/man-utd-two-reasons-u-turn-priority-signing-growing-belief-pochettino-starter",
-        "last_score": 38,
-        "last_reason": "Vague speculative headline and summary about Manchester United making a transfer U-turn without concrete details."
+        "last_score": 48,
+        "last_reason": "The summary is too vague and lacks concrete details regarding Manchester United's alleged transfer U-turn."
       }
     },
     "blacklist": {
@@ -34965,6 +34965,18 @@
         "link": "https://as.com/futbol/internacional/de-la-vibora-lo-mejor-para-mi-salud-era-irme-del-madrid-f202612-n",
         "rejections": 2,
         "reason": "A retrospective interview with a former Real Madrid academy player now playing university football in the US, lacking immediate hard news."
+      },
+      "url:https://www.football365.com/news/man-utd-two-reasons-u-turn-priority-signing-growing-belief-pochettino-starter": {
+        "title": "Man Utd make U-turn on ‘priority’ signing for TWO reasons amid ‘growing belief’ in Pochettino starter",
+        "link": "https://www.football365.com/news/man-utd-two-reasons-u-turn-priority-signing-growing-belief-pochettino-starter",
+        "rejections": 2,
+        "reason": "The summary is too vague and lacks concrete details regarding Manchester United's alleged transfer U-turn."
+      },
+      "title:man utd make u-turn on priority signing for two reasons amid growing belief in pochettino starter": {
+        "title": "Man Utd make U-turn on ‘priority’ signing for TWO reasons amid ‘growing belief’ in Pochettino starter",
+        "link": "https://www.football365.com/news/man-utd-two-reasons-u-turn-priority-signing-growing-belief-pochettino-starter",
+        "rejections": 2,
+        "reason": "The summary is too vague and lacks concrete details regarding Manchester United's alleged transfer U-turn."
       }
     }
   },
