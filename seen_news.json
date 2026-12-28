@@ -19665,18 +19665,18 @@
         "last_reason": "Routine player interview discussing future goals and career reflections rather than hard news."
       },
       "url:https://www.football365.com/news/alejandro-balde-liverpool-over-man-utd-barcelona-decision-hansi-flick": {
-        "count": 1,
+        "count": 2,
         "title": "Barcelona star wants to join Liverpool over Man Utd in January as Hansi Flick makes transfer decision",
         "link": "https://www.football365.com/news/alejandro-balde-liverpool-over-man-utd-barcelona-decision-hansi-flick",
-        "last_score": 53,
-        "last_reason": "Vague transfer speculation regarding an unnamed Barcelona star and unnamed clubs without formal bids or club confirmation."
+        "last_score": 48,
+        "last_reason": "Vague transfer speculation regarding a frustrated player wanting to join Liverpool over Manchester United."
       },
       "title:barcelona star wants to join liverpool over man utd in january as hansi flick makes transfer decision": {
-        "count": 1,
+        "count": 2,
         "title": "Barcelona star wants to join Liverpool over Man Utd in January as Hansi Flick makes transfer decision",
         "link": "https://www.football365.com/news/alejandro-balde-liverpool-over-man-utd-barcelona-decision-hansi-flick",
-        "last_score": 53,
-        "last_reason": "Vague transfer speculation regarding an unnamed Barcelona star and unnamed clubs without formal bids or club confirmation."
+        "last_score": 48,
+        "last_reason": "Vague transfer speculation regarding a frustrated player wanting to join Liverpool over Manchester United."
       }
     },
     "blacklist": {
@@ -36059,6 +36059,18 @@
         "link": "https://www.fourfourtwo.com/person/player/i-want-to-help-fulham-produce-more-england-internationals-tom-cairney-on-mentoring-josh-king-eyeing-a-testimonial-and-one-last-wembley-dream",
         "rejections": 2,
         "reason": "Routine player interview discussing future goals and career reflections rather than hard news."
+      },
+      "url:https://www.football365.com/news/alejandro-balde-liverpool-over-man-utd-barcelona-decision-hansi-flick": {
+        "title": "Barcelona star wants to join Liverpool over Man Utd in January as Hansi Flick makes transfer decision",
+        "link": "https://www.football365.com/news/alejandro-balde-liverpool-over-man-utd-barcelona-decision-hansi-flick",
+        "rejections": 2,
+        "reason": "Vague transfer speculation regarding a frustrated player wanting to join Liverpool over Manchester United."
+      },
+      "title:barcelona star wants to join liverpool over man utd in january as hansi flick makes transfer decision": {
+        "title": "Barcelona star wants to join Liverpool over Man Utd in January as Hansi Flick makes transfer decision",
+        "link": "https://www.football365.com/news/alejandro-balde-liverpool-over-man-utd-barcelona-decision-hansi-flick",
+        "rejections": 2,
+        "reason": "Vague transfer speculation regarding a frustrated player wanting to join Liverpool over Manchester United."
       }
     }
   },
