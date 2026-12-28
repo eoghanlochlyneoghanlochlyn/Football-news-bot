@@ -19315,18 +19315,18 @@
         "last_reason": "Generic player performance list and team of the week feature, lacking significant news value."
       },
       "url:https://bulinews.com/kofane-targets-premier-league-move-amid-interest-everton-and-other-english-clubs": {
-        "count": 1,
+        "count": 2,
         "title": "Leverkusen star targets Premier League move amid interest from Everton and other English clubs",
         "link": "https://bulinews.com/kofane-targets-premier-league-move-amid-interest-everton-and-other-english-clubs",
-        "last_score": 40,
-        "last_reason": "Vague summer transfer interest in a player without concrete negotiations or official club stances."
+        "last_score": 60,
+        "last_reason": "Vague transfer interest regarding a summer move without official negotiations or concrete offers."
       },
       "title:leverkusen star targets premier league move amid interest from everton and other english clubs": {
-        "count": 1,
+        "count": 2,
         "title": "Leverkusen star targets Premier League move amid interest from Everton and other English clubs",
         "link": "https://bulinews.com/kofane-targets-premier-league-move-amid-interest-everton-and-other-english-clubs",
-        "last_score": 40,
-        "last_reason": "Vague summer transfer interest in a player without concrete negotiations or official club stances."
+        "last_score": 60,
+        "last_reason": "Vague transfer interest regarding a summer move without official negotiations or concrete offers."
       }
     },
     "blacklist": {
@@ -35397,6 +35397,18 @@
         "link": "https://www.football365.com/news/premier-league-worst-xi-matchday-17-boxing-day-leeds-everton-fulham-coventry-crystal-palace",
         "rejections": 2,
         "reason": "Generic player performance list and team of the week feature, lacking significant news value."
+      },
+      "url:https://bulinews.com/kofane-targets-premier-league-move-amid-interest-everton-and-other-english-clubs": {
+        "title": "Leverkusen star targets Premier League move amid interest from Everton and other English clubs",
+        "link": "https://bulinews.com/kofane-targets-premier-league-move-amid-interest-everton-and-other-english-clubs",
+        "rejections": 2,
+        "reason": "Vague transfer interest regarding a summer move without official negotiations or concrete offers."
+      },
+      "title:leverkusen star targets premier league move amid interest from everton and other english clubs": {
+        "title": "Leverkusen star targets Premier League move amid interest from Everton and other English clubs",
+        "link": "https://bulinews.com/kofane-targets-premier-league-move-amid-interest-everton-and-other-english-clubs",
+        "rejections": 2,
+        "reason": "Vague transfer interest regarding a summer move without official negotiations or concrete offers."
       }
     }
   },
@@ -37499,5 +37511,12 @@
     "source": "Football365",
     "published": "2026-12-28T11:14:54+00:00",
     "sent_at": "2026-12-28T11:16:16.927011+00:00"
+  },
+  "https://frenchfootballweekly.com/2026/12/28/fc-barcelona-joao-cancelo-is-in-the-sights-of-the-spanish-federation": {
+    "title": "FC Barcelona: João Cancelo is in the sights of the Spanish Federation",
+    "normalized_title": "fc barcelona joão cancelo is in the sights of the spanish federation",
+    "source": "French Football Weekly",
+    "published": "2026-12-28T11:20:21+00:00",
+    "sent_at": "2026-12-28T11:21:05.599976+00:00"
   }
 }
