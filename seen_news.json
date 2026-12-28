@@ -20043,18 +20043,18 @@
         "last_reason": "Routine transfer speculation regarding a potential loan move without any official agreement or completed deal."
       },
       "url:https://football-italia.net/report-luis-henrique-targeted-paris-fc-roma": {
-        "count": 1,
+        "count": 2,
         "title": "Report Luis Henrique targeted by Paris FC and Roma after Inter struggle",
         "link": "https://football-italia.net/report-luis-henrique-targeted-paris-fc-roma",
-        "last_score": 58,
-        "last_reason": "Unconfirmed transfer interest and speculation regarding a player seeking an exit."
+        "last_score": 63,
+        "last_reason": "Routine transfer speculation regarding interest from Paris FC and Roma for a fringe player."
       },
       "title:report luis henrique targeted by paris fc and roma after inter struggle": {
-        "count": 1,
+        "count": 2,
         "title": "Report Luis Henrique targeted by Paris FC and Roma after Inter struggle",
         "link": "https://football-italia.net/report-luis-henrique-targeted-paris-fc-roma",
-        "last_score": 58,
-        "last_reason": "Unconfirmed transfer interest and speculation regarding a player seeking an exit."
+        "last_score": 63,
+        "last_reason": "Routine transfer speculation regarding interest from Paris FC and Roma for a fringe player."
       }
     },
     "blacklist": {
@@ -36725,15 +36725,20 @@
         "link": "https://www.caughtoffside.com/2026/12/28/tottenham-evanilson-junior-kroupi-transfer-paul-okeefe",
         "rejections": 2,
         "reason": "Routine transfer interest and speculation regarding potential striker targets ahead of the transfer window."
+      },
+      "url:https://football-italia.net/report-luis-henrique-targeted-paris-fc-roma": {
+        "title": "Report Luis Henrique targeted by Paris FC and Roma after Inter struggle",
+        "link": "https://football-italia.net/report-luis-henrique-targeted-paris-fc-roma",
+        "rejections": 2,
+        "reason": "Routine transfer speculation regarding interest from Paris FC and Roma for a fringe player."
+      },
+      "title:report luis henrique targeted by paris fc and roma after inter struggle": {
+        "title": "Report Luis Henrique targeted by Paris FC and Roma after Inter struggle",
+        "link": "https://football-italia.net/report-luis-henrique-targeted-paris-fc-roma",
+        "rejections": 2,
+        "reason": "Routine transfer speculation regarding interest from Paris FC and Roma for a fringe player."
       }
     }
-  },
-  "https://football-italia.net/tresoldi-targeted-bayern-munich-germany-italy": {
-    "title": "Tresoldi targeted by Bayern Munich, as Germany try to shield 22-year-old from Italy temptation",
-    "normalized_title": "tresoldi targeted by bayern munich as germany try to shield 22-year-old from italy temptation",
-    "source": "Football Italia",
-    "published": "2026-12-21T15:46:45+00:00",
-    "sent_at": "2026-12-21T15:51:31.215724+00:00"
   },
   "https://www.caughtoffside.com/2026/12/21/federico-chiesa-liverpool-january-exit-fabrizio-romano-serie-a": {
     "title": "‘Ready to leave the club’: Fabrizio Romano confirms Liverpool fan favourite has made January transfer decision",
@@ -38848,5 +38853,12 @@
     "source": "CaughtOffside",
     "published": "2026-12-28T15:30:44+00:00",
     "sent_at": "2026-12-28T15:41:26.100053+00:00"
+  },
+  "https://football-italia.net/david-neres-12m-palmeiras-inter-want-anguissa": {
+    "title": "Report David Neres receives €12m Palmeiras offer, while Inter want Anguissa",
+    "normalized_title": "report david neres receives €12m palmeiras offer while inter want anguissa",
+    "source": "Football Italia",
+    "published": "2026-12-28T15:53:23+00:00",
+    "sent_at": "2026-12-28T15:56:07.269633+00:00"
   }
 }
