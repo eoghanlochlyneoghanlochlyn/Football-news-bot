@@ -18503,18 +18503,18 @@
         "last_reason": "Generic opinion and performance comparison piece following a match."
       },
       "url:https://as.com/futbol/primera/el-real-madrid-mas-solidario-f202612-n": {
-        "count": 1,
+        "count": 2,
         "title": "El Real Madrid más solidario",
         "link": "https://as.com/futbol/primera/el-real-madrid-mas-solidario-f202612-n",
-        "last_score": 48,
-        "last_reason": "Covers a charitable gala event for the Real Madrid Foundation, which lacks competitive football news value."
+        "last_score": 58,
+        "last_reason": "The story covers a charity gala dinner held by the Real Madrid Foundation, which is a promotional and social event rather than significant sporting news."
       },
       "title:el real madrid más solidario": {
-        "count": 1,
+        "count": 2,
         "title": "El Real Madrid más solidario",
         "link": "https://as.com/futbol/primera/el-real-madrid-mas-solidario-f202612-n",
-        "last_score": 48,
-        "last_reason": "Covers a charitable gala event for the Real Madrid Foundation, which lacks competitive football news value."
+        "last_score": 58,
+        "last_reason": "The story covers a charity gala dinner held by the Real Madrid Foundation, which is a promotional and social event rather than significant sporting news."
       }
     },
     "blacklist": {
@@ -33937,6 +33937,18 @@
         "link": "https://www.footballfancast.com/good-as-fernandes-man-utd-maguire-embarrassed-delap-nottingham-forest",
         "rejections": 2,
         "reason": "Generic opinion and performance comparison piece following a match."
+      },
+      "url:https://as.com/futbol/primera/el-real-madrid-mas-solidario-f202612-n": {
+        "title": "El Real Madrid más solidario",
+        "link": "https://as.com/futbol/primera/el-real-madrid-mas-solidario-f202612-n",
+        "rejections": 2,
+        "reason": "The story covers a charity gala dinner held by the Real Madrid Foundation, which is a promotional and social event rather than significant sporting news."
+      },
+      "title:el real madrid más solidario": {
+        "title": "El Real Madrid más solidario",
+        "link": "https://as.com/futbol/primera/el-real-madrid-mas-solidario-f202612-n",
+        "rejections": 2,
+        "reason": "The story covers a charity gala dinner held by the Real Madrid Foundation, which is a promotional and social event rather than significant sporting news."
       }
     }
   },
