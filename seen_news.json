@@ -19399,18 +19399,18 @@
         "last_reason": "Summary is cut off and incomplete, lacking sufficient details to establish importance."
       },
       "url:https://bulinews.com/what-take-for-bayern-munich-sign-marcus-rashford-manchester-united": {
-        "count": 1,
+        "count": 2,
         "title": "What it would take for Bayern Munich to sign Marcus Rashford from Manchester United",
         "link": "https://bulinews.com/what-take-for-bayern-munich-sign-marcus-rashford-manchester-united",
         "last_score": 53,
-        "last_reason": "Vague speculation and conditional requirements regarding a potential transfer without concrete talks or bids."
+        "last_reason": "The summary is extremely vague and speculative regarding what it would take for Bayern Munich to sign Marcus Rashford, lacking concrete negotiation details."
       },
       "title:what it would take for bayern munich to sign marcus rashford from manchester united": {
-        "count": 1,
+        "count": 2,
         "title": "What it would take for Bayern Munich to sign Marcus Rashford from Manchester United",
         "link": "https://bulinews.com/what-take-for-bayern-munich-sign-marcus-rashford-manchester-united",
         "last_score": 53,
-        "last_reason": "Vague speculation and conditional requirements regarding a potential transfer without concrete talks or bids."
+        "last_reason": "The summary is extremely vague and speculative regarding what it would take for Bayern Munich to sign Marcus Rashford, lacking concrete negotiation details."
       }
     },
     "blacklist": {
@@ -35565,6 +35565,18 @@
         "link": "https://frenchfootballweekly.com/2026/12/28/fc-barcelona-joao-cancelo-is-in-the-sights-of-the-spanish-federation",
         "rejections": 2,
         "reason": "Summary is cut off and incomplete, lacking sufficient details to establish importance."
+      },
+      "url:https://bulinews.com/what-take-for-bayern-munich-sign-marcus-rashford-manchester-united": {
+        "title": "What it would take for Bayern Munich to sign Marcus Rashford from Manchester United",
+        "link": "https://bulinews.com/what-take-for-bayern-munich-sign-marcus-rashford-manchester-united",
+        "rejections": 2,
+        "reason": "The summary is extremely vague and speculative regarding what it would take for Bayern Munich to sign Marcus Rashford, lacking concrete negotiation details."
+      },
+      "title:what it would take for bayern munich to sign marcus rashford from manchester united": {
+        "title": "What it would take for Bayern Munich to sign Marcus Rashford from Manchester United",
+        "link": "https://bulinews.com/what-take-for-bayern-munich-sign-marcus-rashford-manchester-united",
+        "rejections": 2,
+        "reason": "The summary is extremely vague and speculative regarding what it would take for Bayern Munich to sign Marcus Rashford, lacking concrete negotiation details."
       }
     }
   },
