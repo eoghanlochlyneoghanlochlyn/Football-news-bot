@@ -19119,18 +19119,18 @@
         "last_reason": "Summary is too brief and lacks concrete details of a signed deal or formal bid."
       },
       "url:https://www.fourfourtwo.com/person/coaches-managers/frank-lampard-has-no-delusions-about-coventry-citys-reality-but-turning-positives-into-points-is-paramount": {
-        "count": 1,
+        "count": 2,
         "title": "Frank Lampard has no delusions about Coventry City’s reality, but turning positives into points is paramount",
         "link": "https://www.fourfourtwo.com/person/coaches-managers/frank-lampard-has-no-delusions-about-coventry-citys-reality-but-turning-positives-into-points-is-paramount",
         "last_score": 30,
-        "last_reason": "Generic managerial review and retrospective article after a match, lacking hard news value."
+        "last_reason": "Generic manager commentary, historical context, and post-match recap following Coventry City's defeat against Chelsea."
       },
       "title:frank lampard has no delusions about coventry citys reality but turning positives into points is paramount": {
-        "count": 1,
+        "count": 2,
         "title": "Frank Lampard has no delusions about Coventry City’s reality, but turning positives into points is paramount",
         "link": "https://www.fourfourtwo.com/person/coaches-managers/frank-lampard-has-no-delusions-about-coventry-citys-reality-but-turning-positives-into-points-is-paramount",
         "last_score": 30,
-        "last_reason": "Generic managerial review and retrospective article after a match, lacking hard news value."
+        "last_reason": "Generic manager commentary, historical context, and post-match recap following Coventry City's defeat against Chelsea."
       }
     },
     "blacklist": {
@@ -35057,6 +35057,18 @@
         "link": "https://www.football365.com/news/arsenal-now-actively-working-signing-tottenham-striker-target-wants-join",
         "rejections": 2,
         "reason": "Summary is too brief and lacks concrete details of a signed deal or formal bid."
+      },
+      "url:https://www.fourfourtwo.com/person/coaches-managers/frank-lampard-has-no-delusions-about-coventry-citys-reality-but-turning-positives-into-points-is-paramount": {
+        "title": "Frank Lampard has no delusions about Coventry City’s reality, but turning positives into points is paramount",
+        "link": "https://www.fourfourtwo.com/person/coaches-managers/frank-lampard-has-no-delusions-about-coventry-citys-reality-but-turning-positives-into-points-is-paramount",
+        "rejections": 2,
+        "reason": "Generic manager commentary, historical context, and post-match recap following Coventry City's defeat against Chelsea."
+      },
+      "title:frank lampard has no delusions about coventry citys reality but turning positives into points is paramount": {
+        "title": "Frank Lampard has no delusions about Coventry City’s reality, but turning positives into points is paramount",
+        "link": "https://www.fourfourtwo.com/person/coaches-managers/frank-lampard-has-no-delusions-about-coventry-citys-reality-but-turning-positives-into-points-is-paramount",
+        "rejections": 2,
+        "reason": "Generic manager commentary, historical context, and post-match recap following Coventry City's defeat against Chelsea."
       }
     }
   },
