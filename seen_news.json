@@ -20155,18 +20155,18 @@
         "last_reason": "Speculative managerial link regarding Everton identifying Eddie Howe as a target pending a potential future sack decision for David Moyes."
       },
       "url:https://frenchfootballweekly.com/2026/12/28/either-next-summer-or-summer-2028-michael-olises-fearsome-prediction-about-the-future": {
-        "count": 1,
+        "count": 2,
         "title": "“Either next summer or summer 2028”: Michael Olise’s fearsome prediction about the future",
         "link": "https://frenchfootballweekly.com/2026/12/28/either-next-summer-or-summer-2028-michael-olises-fearsome-prediction-about-the-future",
-        "last_score": 40,
-        "last_reason": "Recycled speculation and general comments about Michael Olise's future without a concrete news event."
+        "last_score": 30,
+        "last_reason": "Vague commentary and speculation regarding Michael Olise's future without a concrete transfer development or official club action."
       },
       "title:either next summer or summer 2028 michael olises fearsome prediction about the future": {
-        "count": 1,
+        "count": 2,
         "title": "“Either next summer or summer 2028”: Michael Olise’s fearsome prediction about the future",
         "link": "https://frenchfootballweekly.com/2026/12/28/either-next-summer-or-summer-2028-michael-olises-fearsome-prediction-about-the-future",
-        "last_score": 40,
-        "last_reason": "Recycled speculation and general comments about Michael Olise's future without a concrete news event."
+        "last_score": 30,
+        "last_reason": "Vague commentary and speculation regarding Michael Olise's future without a concrete transfer development or official club action."
       }
     },
     "blacklist": {
@@ -36921,6 +36921,18 @@
         "link": "https://www.footballfancast.com/hell-make-rashford-unstoppable-man-utd-working-on-deal-to-sign-nagida",
         "rejections": 2,
         "reason": "Routine transfer speculation and clickbait regarding Manchester United working on a deal for an unspecified player."
+      },
+      "url:https://frenchfootballweekly.com/2026/12/28/either-next-summer-or-summer-2028-michael-olises-fearsome-prediction-about-the-future": {
+        "title": "“Either next summer or summer 2028”: Michael Olise’s fearsome prediction about the future",
+        "link": "https://frenchfootballweekly.com/2026/12/28/either-next-summer-or-summer-2028-michael-olises-fearsome-prediction-about-the-future",
+        "rejections": 2,
+        "reason": "Vague commentary and speculation regarding Michael Olise's future without a concrete transfer development or official club action."
+      },
+      "title:either next summer or summer 2028 michael olises fearsome prediction about the future": {
+        "title": "“Either next summer or summer 2028”: Michael Olise’s fearsome prediction about the future",
+        "link": "https://frenchfootballweekly.com/2026/12/28/either-next-summer-or-summer-2028-michael-olises-fearsome-prediction-about-the-future",
+        "rejections": 2,
+        "reason": "Vague commentary and speculation regarding Michael Olise's future without a concrete transfer development or official club action."
       }
     }
   },
@@ -39037,5 +39049,12 @@
     "source": "Football365",
     "published": "2026-12-28T16:04:58+00:00",
     "sent_at": "2026-12-28T16:06:27.271136+00:00"
+  },
+  "https://football-italia.net/kenan-yildiz-given-e120m-price-tag-psg-arsenal": {
+    "title": "Kenan Yildiz given €120m price tag amid PSG and Arsenal interest",
+    "normalized_title": "kenan yildiz given €120m price tag amid psg and arsenal interest",
+    "source": "Football Italia",
+    "published": "2026-12-28T16:22:57+00:00",
+    "sent_at": "2026-12-28T16:26:53.151895+00:00"
   }
 }
