@@ -18713,18 +18713,18 @@
         "last_reason": "Vague transfer speculation about Everton talks without confirmed negotiations or official status."
       },
       "url:https://www.caughtoffside.com/2026/12/28/alisson-defends-struggling-liverpool-player-after-hull-city-draw": {
-        "count": 1,
+        "count": 2,
         "title": "“He was unlucky”: Alisson defends struggling Liverpool player after Hull City draw",
         "link": "https://www.caughtoffside.com/2026/12/28/alisson-defends-struggling-liverpool-player-after-hull-city-draw",
-        "last_score": 53,
-        "last_reason": "Routine post-match player quotes and defence of a teammate after a match, lacking major news value."
+        "last_score": 43,
+        "last_reason": "Routine post-match player defense and comments from a teammate do not meet the threshold for major news."
       },
       "title:he was unlucky alisson defends struggling liverpool player after hull city draw": {
-        "count": 1,
+        "count": 2,
         "title": "“He was unlucky”: Alisson defends struggling Liverpool player after Hull City draw",
         "link": "https://www.caughtoffside.com/2026/12/28/alisson-defends-struggling-liverpool-player-after-hull-city-draw",
-        "last_score": 53,
-        "last_reason": "Routine post-match player quotes and defence of a teammate after a match, lacking major news value."
+        "last_score": 43,
+        "last_reason": "Routine post-match player defense and comments from a teammate do not meet the threshold for major news."
       }
     },
     "blacklist": {
@@ -34327,6 +34327,18 @@
         "link": "https://www.footballfancast.com/everton-transfers-inter-milan-talks-john-stones-january",
         "rejections": 2,
         "reason": "Vague transfer speculation about Everton talks without confirmed negotiations or official status."
+      },
+      "url:https://www.caughtoffside.com/2026/12/28/alisson-defends-struggling-liverpool-player-after-hull-city-draw": {
+        "title": "“He was unlucky”: Alisson defends struggling Liverpool player after Hull City draw",
+        "link": "https://www.caughtoffside.com/2026/12/28/alisson-defends-struggling-liverpool-player-after-hull-city-draw",
+        "rejections": 2,
+        "reason": "Routine post-match player defense and comments from a teammate do not meet the threshold for major news."
+      },
+      "title:he was unlucky alisson defends struggling liverpool player after hull city draw": {
+        "title": "“He was unlucky”: Alisson defends struggling Liverpool player after Hull City draw",
+        "link": "https://www.caughtoffside.com/2026/12/28/alisson-defends-struggling-liverpool-player-after-hull-city-draw",
+        "rejections": 2,
+        "reason": "Routine post-match player defense and comments from a teammate do not meet the threshold for major news."
       }
     }
   },
