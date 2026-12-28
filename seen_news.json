@@ -20631,18 +20631,18 @@
         "last_reason": "The summary is too vague and lacks concrete details regarding an important official development, competition news, or verified transfer action."
       },
       "url:https://thehardtackle.com/round-up/2026/12/29/tottenham-vs-brighton-preview-prediction-probable-lineups-tactics-team-news-key-stats": {
-        "count": 1,
+        "count": 2,
         "title": "Tottenham vs Brighton Preview: Prediction, Probable Lineups, Tactics, Team News & Key Stats",
         "link": "https://thehardtackle.com/round-up/2026/12/29/tottenham-vs-brighton-preview-prediction-probable-lineups-tactics-team-news-key-stats",
         "last_score": 20,
-        "last_reason": "Routine match preview including predictions and probable lineups, which is excluded from publication."
+        "last_reason": "Routine match preview containing predictions, lineups, and tactics."
       },
       "title:tottenham vs brighton preview prediction probable lineups tactics team news & key stats": {
-        "count": 1,
+        "count": 2,
         "title": "Tottenham vs Brighton Preview: Prediction, Probable Lineups, Tactics, Team News & Key Stats",
         "link": "https://thehardtackle.com/round-up/2026/12/29/tottenham-vs-brighton-preview-prediction-probable-lineups-tactics-team-news-key-stats",
         "last_score": 20,
-        "last_reason": "Routine match preview including predictions and probable lineups, which is excluded from publication."
+        "last_reason": "Routine match preview containing predictions, lineups, and tactics."
       }
     },
     "blacklist": {
@@ -37817,6 +37817,18 @@
         "link": "https://www.footballfancast.com/sunderland-enter-january-transfer-race-amad-diallo-man-utd",
         "rejections": 2,
         "reason": "Routine transfer speculation regarding potential interest and willingness to sell without a confirmed bid or agreement."
+      },
+      "url:https://thehardtackle.com/round-up/2026/12/29/tottenham-vs-brighton-preview-prediction-probable-lineups-tactics-team-news-key-stats": {
+        "title": "Tottenham vs Brighton Preview: Prediction, Probable Lineups, Tactics, Team News & Key Stats",
+        "link": "https://thehardtackle.com/round-up/2026/12/29/tottenham-vs-brighton-preview-prediction-probable-lineups-tactics-team-news-key-stats",
+        "rejections": 2,
+        "reason": "Routine match preview containing predictions, lineups, and tactics."
+      },
+      "title:tottenham vs brighton preview prediction probable lineups tactics team news & key stats": {
+        "title": "Tottenham vs Brighton Preview: Prediction, Probable Lineups, Tactics, Team News & Key Stats",
+        "link": "https://thehardtackle.com/round-up/2026/12/29/tottenham-vs-brighton-preview-prediction-probable-lineups-tactics-team-news-key-stats",
+        "rejections": 2,
+        "reason": "Routine match preview containing predictions, lineups, and tactics."
       }
     }
   },
@@ -39961,5 +39973,12 @@
     "source": "Football Italia",
     "published": "2026-12-28T18:47:44+00:00",
     "sent_at": "2026-12-28T18:51:27.273663+00:00"
+  },
+  "https://bulinews.com/official-karlsruher-coach-christian-eichner-takes-over-basel": {
+    "title": "Official: Ex-Karlsruhe coach Christian Eichner takes over FC Basel",
+    "normalized_title": "official ex-karlsruhe coach christian eichner takes over fc basel",
+    "source": "Bulinews",
+    "published": "2026-12-28T19:01:00+00:00",
+    "sent_at": "2026-12-28T19:06:10.188773+00:00"
   }
 }
