@@ -18741,18 +18741,60 @@
         "last_reason": "This is a generic opinion piece analyzing a player's form and tactical fit, not an official transfer or major breaking news."
       },
       "url:https://www.fourfourtwo.com/quiz/quiz-can-you-identify-these-clubs-from-just-their-sponsors": {
-        "count": 1,
+        "count": 2,
         "title": "Quiz! Can you identify these clubs from just their sponsors?",
         "link": "https://www.fourfourtwo.com/quiz/quiz-can-you-identify-these-clubs-from-just-their-sponsors",
         "last_score": 10,
-        "last_reason": "This is a trivia quiz article, which falls under prohibited content."
+        "last_reason": "Quiz content explicitly excluded from publication."
       },
       "title:quiz can you identify these clubs from just their sponsors": {
-        "count": 1,
+        "count": 2,
         "title": "Quiz! Can you identify these clubs from just their sponsors?",
         "link": "https://www.fourfourtwo.com/quiz/quiz-can-you-identify-these-clubs-from-just-their-sponsors",
         "last_score": 10,
-        "last_reason": "This is a trivia quiz article, which falls under prohibited content."
+        "last_reason": "Quiz content explicitly excluded from publication."
+      },
+      "url:https://thehardtackle.com/transfer-news/2026/12/28/arsenal-make-fresh-approach-for-kenan-yildiz-move-real-madrid-psg-also-in-contact": {
+        "count": 1,
+        "title": "Arsenal make fresh approach for Kenan Yildiz move; Real Madrid, PSG also in contact",
+        "link": "https://thehardtackle.com/transfer-news/2026/12/28/arsenal-make-fresh-approach-for-kenan-yildiz-move-real-madrid-psg-also-in-contact",
+        "last_score": 68,
+        "last_reason": "Routine transfer speculation about future interest without a confirmed bid or decisive negotiation."
+      },
+      "title:arsenal make fresh approach for kenan yildiz move real madrid psg also in contact": {
+        "count": 1,
+        "title": "Arsenal make fresh approach for Kenan Yildiz move; Real Madrid, PSG also in contact",
+        "link": "https://thehardtackle.com/transfer-news/2026/12/28/arsenal-make-fresh-approach-for-kenan-yildiz-move-real-madrid-psg-also-in-contact",
+        "last_score": 68,
+        "last_reason": "Routine transfer speculation about future interest without a confirmed bid or decisive negotiation."
+      },
+      "url:https://www.footballfancast.com/chelsea-josh-acheampong-was-even-better-than-pedro-vs-coventry": {
+        "count": 1,
+        "title": "9/10 Chelsea star won every single duel and was even better than Pedro vs Coventry",
+        "link": "https://www.footballfancast.com/chelsea-josh-acheampong-was-even-better-than-pedro-vs-coventry",
+        "last_score": 58,
+        "last_reason": "Opinionated player performance review following a match, lacking major standalone news value."
+      },
+      "title:9/10 chelsea star won every single duel and was even better than pedro vs coventry": {
+        "count": 1,
+        "title": "9/10 Chelsea star won every single duel and was even better than Pedro vs Coventry",
+        "link": "https://www.footballfancast.com/chelsea-josh-acheampong-was-even-better-than-pedro-vs-coventry",
+        "last_score": 58,
+        "last_reason": "Opinionated player performance review following a match, lacking major standalone news value."
+      },
+      "url:https://www.footballfancast.com/west-ham-now-in-talks-to-sign-aaron-ramsdale-their-new-best-player": {
+        "count": 1,
+        "title": "West Ham now in talks to sign \"incredible\" ex-Arsenal star who'd be their new best player",
+        "link": "https://www.footballfancast.com/west-ham-now-in-talks-to-sign-aaron-ramsdale-their-new-best-player",
+        "last_score": 63,
+        "last_reason": "Vague transfer talks regarding an unnamed former Arsenal star without concrete details of a signed contract or formal bid."
+      },
+      "title:west ham now in talks to sign incredible ex-arsenal star whod be their new best player": {
+        "count": 1,
+        "title": "West Ham now in talks to sign \"incredible\" ex-Arsenal star who'd be their new best player",
+        "link": "https://www.footballfancast.com/west-ham-now-in-talks-to-sign-aaron-ramsdale-their-new-best-player",
+        "last_score": 63,
+        "last_reason": "Vague transfer talks regarding an unnamed former Arsenal star without concrete details of a signed contract or formal bid."
       }
     },
     "blacklist": {
@@ -34379,6 +34421,18 @@
         "link": "https://www.football365.com/news/liverpool-abandoned-transfer-model-slow-unconfident-isak-wrong",
         "rejections": 2,
         "reason": "This is a generic opinion piece analyzing a player's form and tactical fit, not an official transfer or major breaking news."
+      },
+      "url:https://www.fourfourtwo.com/quiz/quiz-can-you-identify-these-clubs-from-just-their-sponsors": {
+        "title": "Quiz! Can you identify these clubs from just their sponsors?",
+        "link": "https://www.fourfourtwo.com/quiz/quiz-can-you-identify-these-clubs-from-just-their-sponsors",
+        "rejections": 2,
+        "reason": "Quiz content explicitly excluded from publication."
+      },
+      "title:quiz can you identify these clubs from just their sponsors": {
+        "title": "Quiz! Can you identify these clubs from just their sponsors?",
+        "link": "https://www.fourfourtwo.com/quiz/quiz-can-you-identify-these-clubs-from-just-their-sponsors",
+        "rejections": 2,
+        "reason": "Quiz content explicitly excluded from publication."
       }
     }
   },
