@@ -19497,32 +19497,32 @@
         "last_reason": "Generic opinion piece and mid-season review, lacking hard news value."
       },
       "url:https://as.com/futbol/real-madrid/la-rutina-de-bellingham-en-madrid-que-le-convierte-en-un-espanol-mas-me-tomo-un-cafe-y-voy-al-centro-a-comer-f202612-n": {
-        "count": 1,
+        "count": 2,
         "title": "La rutina de Bellingham en Madrid que le convierte en un ‘español’ más: “Me tomo un café y voy al centro a comer”",
         "link": "https://as.com/futbol/real-madrid/la-rutina-de-bellingham-en-madrid-que-le-convierte-en-un-espanol-mas-me-tomo-un-cafe-y-voy-al-centro-a-comer-f202612-n",
         "last_score": 20,
-        "last_reason": "Routine lifestyle profile about Jude Bellingham's daily routine, containing no meaningful news value."
+        "last_reason": "Routine lifestyle feature article about a player's daily routine, containing no significant sporting news."
       },
       "title:la rutina de bellingham en madrid que le convierte en un español más me tomo un café y voy al centro a comer": {
-        "count": 1,
+        "count": 2,
         "title": "La rutina de Bellingham en Madrid que le convierte en un ‘español’ más: “Me tomo un café y voy al centro a comer”",
         "link": "https://as.com/futbol/real-madrid/la-rutina-de-bellingham-en-madrid-que-le-convierte-en-un-espanol-mas-me-tomo-un-cafe-y-voy-al-centro-a-comer-f202612-n",
         "last_score": 20,
-        "last_reason": "Routine lifestyle profile about Jude Bellingham's daily routine, containing no meaningful news value."
+        "last_reason": "Routine lifestyle feature article about a player's daily routine, containing no significant sporting news."
       },
       "url:https://frenchfootballweekly.com/2026/12/28/manchester-city-enzo-maresca-opens-the-door-to-departures-this-winter": {
-        "count": 1,
+        "count": 2,
         "title": "Manchester City: Enzo Maresca opens the door to departures this winter",
         "link": "https://frenchfootballweekly.com/2026/12/28/manchester-city-enzo-maresca-opens-the-door-to-departures-this-winter",
-        "last_score": 58,
-        "last_reason": "Vague comments about opening the door to potential winter departures without concrete bids or named players."
+        "last_score": 53,
+        "last_reason": "Vague comments about winter departures without specific player names, bids, or concrete transfer agreements."
       },
       "title:manchester city enzo maresca opens the door to departures this winter": {
-        "count": 1,
+        "count": 2,
         "title": "Manchester City: Enzo Maresca opens the door to departures this winter",
         "link": "https://frenchfootballweekly.com/2026/12/28/manchester-city-enzo-maresca-opens-the-door-to-departures-this-winter",
-        "last_score": 58,
-        "last_reason": "Vague comments about opening the door to potential winter departures without concrete bids or named players."
+        "last_score": 53,
+        "last_reason": "Vague comments about winter departures without specific player names, bids, or concrete transfer agreements."
       }
     },
     "blacklist": {
@@ -35761,6 +35761,30 @@
         "link": "https://www.bbc.co.uk/sport/football/articles/c64gg9rz24pxo",
         "rejections": 2,
         "reason": "Generic opinion piece and mid-season review, lacking hard news value."
+      },
+      "url:https://as.com/futbol/real-madrid/la-rutina-de-bellingham-en-madrid-que-le-convierte-en-un-espanol-mas-me-tomo-un-cafe-y-voy-al-centro-a-comer-f202612-n": {
+        "title": "La rutina de Bellingham en Madrid que le convierte en un ‘español’ más: “Me tomo un café y voy al centro a comer”",
+        "link": "https://as.com/futbol/real-madrid/la-rutina-de-bellingham-en-madrid-que-le-convierte-en-un-espanol-mas-me-tomo-un-cafe-y-voy-al-centro-a-comer-f202612-n",
+        "rejections": 2,
+        "reason": "Routine lifestyle feature article about a player's daily routine, containing no significant sporting news."
+      },
+      "title:la rutina de bellingham en madrid que le convierte en un español más me tomo un café y voy al centro a comer": {
+        "title": "La rutina de Bellingham en Madrid que le convierte en un ‘español’ más: “Me tomo un café y voy al centro a comer”",
+        "link": "https://as.com/futbol/real-madrid/la-rutina-de-bellingham-en-madrid-que-le-convierte-en-un-espanol-mas-me-tomo-un-cafe-y-voy-al-centro-a-comer-f202612-n",
+        "rejections": 2,
+        "reason": "Routine lifestyle feature article about a player's daily routine, containing no significant sporting news."
+      },
+      "url:https://frenchfootballweekly.com/2026/12/28/manchester-city-enzo-maresca-opens-the-door-to-departures-this-winter": {
+        "title": "Manchester City: Enzo Maresca opens the door to departures this winter",
+        "link": "https://frenchfootballweekly.com/2026/12/28/manchester-city-enzo-maresca-opens-the-door-to-departures-this-winter",
+        "rejections": 2,
+        "reason": "Vague comments about winter departures without specific player names, bids, or concrete transfer agreements."
+      },
+      "title:manchester city enzo maresca opens the door to departures this winter": {
+        "title": "Manchester City: Enzo Maresca opens the door to departures this winter",
+        "link": "https://frenchfootballweekly.com/2026/12/28/manchester-city-enzo-maresca-opens-the-door-to-departures-this-winter",
+        "rejections": 2,
+        "reason": "Vague comments about winter departures without specific player names, bids, or concrete transfer agreements."
       }
     }
   },
