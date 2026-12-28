@@ -19287,32 +19287,32 @@
         "last_reason": "Routine transfer speculation regarding a player's preference without a confirmed bid or agreement."
       },
       "url:https://www.fourfourtwo.com/products-kit/the-origin-of-this-shirt-starts-in-mid-19th-century-south-america-moves-to-italy-then-to-nottingham-before-heading-to-south-london-then-jumps-across-the-river-to-north-london-arsenal-home-2005-06-the-shirts-a-bit-special-10": {
-        "count": 1,
+        "count": 2,
         "title": "\"The origin of this shirt starts in mid-19th century South America, moves to Italy, then to Nottingham, before heading to South London, then jumps across the river to north London\" Arsenal Home 2005-06 – The Shirt's A Bit Special #10",
         "link": "https://www.fourfourtwo.com/products-kit/the-origin-of-this-shirt-starts-in-mid-19th-century-south-america-moves-to-italy-then-to-nottingham-before-heading-to-south-london-then-jumps-across-the-river-to-north-london-arsenal-home-2005-06-the-shirts-a-bit-special-10",
-        "last_score": 48,
-        "last_reason": "Feature article discussing the history and backstory of an old football kit, not a significant current news event."
+        "last_score": 28,
+        "last_reason": "Historical feature article about a retro football kit, irrelevant to current football news."
       },
       "title:the origin of this shirt starts in mid-19th century south america moves to italy then to nottingham before heading to south london then jumps across the river to north london arsenal home 2005-06 – the shirts a bit special #10": {
-        "count": 1,
+        "count": 2,
         "title": "\"The origin of this shirt starts in mid-19th century South America, moves to Italy, then to Nottingham, before heading to South London, then jumps across the river to north London\" Arsenal Home 2005-06 – The Shirt's A Bit Special #10",
         "link": "https://www.fourfourtwo.com/products-kit/the-origin-of-this-shirt-starts-in-mid-19th-century-south-america-moves-to-italy-then-to-nottingham-before-heading-to-south-london-then-jumps-across-the-river-to-north-london-arsenal-home-2005-06-the-shirts-a-bit-special-10",
-        "last_score": 48,
-        "last_reason": "Feature article discussing the history and backstory of an old football kit, not a significant current news event."
+        "last_score": 28,
+        "last_reason": "Historical feature article about a retro football kit, irrelevant to current football news."
       },
       "url:https://www.football365.com/news/premier-league-worst-xi-matchday-17-boxing-day-leeds-everton-fulham-coventry-crystal-palace": {
-        "count": 1,
+        "count": 2,
         "title": "Leeds, Everton duos join Fulham four in Premier League’s worst XI…",
         "link": "https://www.football365.com/news/premier-league-worst-xi-matchday-17-boxing-day-leeds-everton-fulham-coventry-crystal-palace",
-        "last_score": 20,
-        "last_reason": "Opinion-based list/ranking of worst performing players in a specific matchday, which does not meet the news threshold."
+        "last_score": 30,
+        "last_reason": "Generic player performance list and team of the week feature, lacking significant news value."
       },
       "title:leeds everton duos join fulham four in premier leagues worst xi…": {
-        "count": 1,
+        "count": 2,
         "title": "Leeds, Everton duos join Fulham four in Premier League’s worst XI…",
         "link": "https://www.football365.com/news/premier-league-worst-xi-matchday-17-boxing-day-leeds-everton-fulham-coventry-crystal-palace",
-        "last_score": 20,
-        "last_reason": "Opinion-based list/ranking of worst performing players in a specific matchday, which does not meet the news threshold."
+        "last_score": 30,
+        "last_reason": "Generic player performance list and team of the week feature, lacking significant news value."
       }
     },
     "blacklist": {
@@ -35359,22 +35359,32 @@
         "link": "https://www.football365.com/news/man-utd-sign-loved-ex-pl-striker-double-deal-domino-pochettino-budget",
         "rejections": 2,
         "reason": "Speculative transfer report based on hypothetical scenarios and conditional 'domino' effects."
+      },
+      "url:https://www.fourfourtwo.com/products-kit/the-origin-of-this-shirt-starts-in-mid-19th-century-south-america-moves-to-italy-then-to-nottingham-before-heading-to-south-london-then-jumps-across-the-river-to-north-london-arsenal-home-2005-06-the-shirts-a-bit-special-10": {
+        "title": "\"The origin of this shirt starts in mid-19th century South America, moves to Italy, then to Nottingham, before heading to South London, then jumps across the river to north London\" Arsenal Home 2005-06 – The Shirt's A Bit Special #10",
+        "link": "https://www.fourfourtwo.com/products-kit/the-origin-of-this-shirt-starts-in-mid-19th-century-south-america-moves-to-italy-then-to-nottingham-before-heading-to-south-london-then-jumps-across-the-river-to-north-london-arsenal-home-2005-06-the-shirts-a-bit-special-10",
+        "rejections": 2,
+        "reason": "Historical feature article about a retro football kit, irrelevant to current football news."
+      },
+      "title:the origin of this shirt starts in mid-19th century south america moves to italy then to nottingham before heading to south london then jumps across the river to north london arsenal home 2005-06 – the shirts a bit special #10": {
+        "title": "\"The origin of this shirt starts in mid-19th century South America, moves to Italy, then to Nottingham, before heading to South London, then jumps across the river to north London\" Arsenal Home 2005-06 – The Shirt's A Bit Special #10",
+        "link": "https://www.fourfourtwo.com/products-kit/the-origin-of-this-shirt-starts-in-mid-19th-century-south-america-moves-to-italy-then-to-nottingham-before-heading-to-south-london-then-jumps-across-the-river-to-north-london-arsenal-home-2005-06-the-shirts-a-bit-special-10",
+        "rejections": 2,
+        "reason": "Historical feature article about a retro football kit, irrelevant to current football news."
+      },
+      "url:https://www.football365.com/news/premier-league-worst-xi-matchday-17-boxing-day-leeds-everton-fulham-coventry-crystal-palace": {
+        "title": "Leeds, Everton duos join Fulham four in Premier League’s worst XI…",
+        "link": "https://www.football365.com/news/premier-league-worst-xi-matchday-17-boxing-day-leeds-everton-fulham-coventry-crystal-palace",
+        "rejections": 2,
+        "reason": "Generic player performance list and team of the week feature, lacking significant news value."
+      },
+      "title:leeds everton duos join fulham four in premier leagues worst xi…": {
+        "title": "Leeds, Everton duos join Fulham four in Premier League’s worst XI…",
+        "link": "https://www.football365.com/news/premier-league-worst-xi-matchday-17-boxing-day-leeds-everton-fulham-coventry-crystal-palace",
+        "rejections": 2,
+        "reason": "Generic player performance list and team of the week feature, lacking significant news value."
       }
     }
-  },
-  "https://www.football365.com/news/man-utd-put-six-stars-signed-193m-up-for-sale-january-top-sources": {
-    "title": "Man Utd put SIX stars signed for £193m up for sale in January – top sources",
-    "normalized_title": "man utd put six stars signed for £193m up for sale in january – top sources",
-    "source": "Football365",
-    "published": "2026-12-21T11:02:35+00:00",
-    "sent_at": "2026-12-21T11:06:10.137298+00:00"
-  },
-  "https://www.caughtoffside.com/2026/12/21/liverpool-lamine-camara-transfer-contact-fabrizio-romano-january": {
-    "title": "‘Contacts have already taken place’: Fabrizio Romano drops exciting Liverpool transfer update",
-    "normalized_title": "contacts have already taken place fabrizio romano drops exciting liverpool transfer update",
-    "source": "CaughtOffside",
-    "published": "2026-12-21T11:03:49+00:00",
-    "sent_at": "2026-12-21T11:06:24.666966+00:00"
   },
   "https://football-italia.net/juventus-learn-asking-price-for-woltemade": {
     "title": "Juventus learn asking price for in-form Woltemade but considering options",
@@ -37454,5 +37464,19 @@
     "source": "CaughtOffside",
     "published": "2026-12-28T10:48:17+00:00",
     "sent_at": "2026-12-28T10:51:09.621480+00:00"
+  },
+  "https://www.footballfancast.com/silva-is-a-big-fan-fulham-make-contact-eddie-howe-manager-arbeloa": {
+    "title": "Silva is a big fan: Fulham make contact to appoint trophy-winning Arbeloa replacement",
+    "normalized_title": "silva is a big fan fulham make contact to appoint trophy-winning arbeloa replacement",
+    "source": "FootballFanCast",
+    "published": "2026-12-28T11:10:12+00:00",
+    "sent_at": "2026-12-28T11:11:09.507489+00:00"
+  },
+  "https://www.footballfancast.com/pochettino-man-utd-planning-january-transfer-move-conor-gallagher": {
+    "title": "Pochettino is a big fan: Man Utd eyeing January move for £35m star Spurs are willing to sell",
+    "normalized_title": "pochettino is a big fan man utd eyeing january move for £35m star spurs are willing to sell",
+    "source": "FootballFanCast",
+    "published": "2026-12-28T11:10:12+00:00",
+    "sent_at": "2026-12-28T11:11:17.488226+00:00"
   }
 }
