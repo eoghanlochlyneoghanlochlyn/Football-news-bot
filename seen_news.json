@@ -18531,18 +18531,32 @@
         "last_reason": "The report only covers routine transfer interest and internal exploration without a confirmed bid, agreement, or decisive negotiation."
       },
       "url:https://www.caughtoffside.com/2026/12/28/arteta-explains-why-myles-lewis-skelly-arsenal-squad-again": {
-        "count": 1,
+        "count": 2,
         "title": "Arteta explains why Myles Lewis-Skelly has been left out of the Arsenal squad again",
         "link": "https://www.caughtoffside.com/2026/12/28/arteta-explains-why-myles-lewis-skelly-arsenal-squad-again",
         "last_score": 53,
-        "last_reason": "Routine press-conference quotes explaining a player's tactical squad omission do not meet the major news threshold."
+        "last_reason": "Routine manager explanation regarding squad selection for a matchday squad omission."
       },
       "title:arteta explains why myles lewis-skelly has been left out of the arsenal squad again": {
-        "count": 1,
+        "count": 2,
         "title": "Arteta explains why Myles Lewis-Skelly has been left out of the Arsenal squad again",
         "link": "https://www.caughtoffside.com/2026/12/28/arteta-explains-why-myles-lewis-skelly-arsenal-squad-again",
         "last_score": 53,
-        "last_reason": "Routine press-conference quotes explaining a player's tactical squad omission do not meet the major news threshold."
+        "last_reason": "Routine manager explanation regarding squad selection for a matchday squad omission."
+      },
+      "url:https://www.caughtoffside.com/2026/12/28/ian-wright-urges-arsenal-to-make-january-addition": {
+        "count": 1,
+        "title": "“Something needs to be done” – Ian Wright urges Arsenal to make January addition",
+        "link": "https://www.caughtoffside.com/2026/12/28/ian-wright-urges-arsenal-to-make-january-addition",
+        "last_score": 38,
+        "last_reason": "Generic pundit opinion and transfer advice from a former player, lacking any concrete club action or bid."
+      },
+      "title:something needs to be done – ian wright urges arsenal to make january addition": {
+        "count": 1,
+        "title": "“Something needs to be done” – Ian Wright urges Arsenal to make January addition",
+        "link": "https://www.caughtoffside.com/2026/12/28/ian-wright-urges-arsenal-to-make-january-addition",
+        "last_score": 38,
+        "last_reason": "Generic pundit opinion and transfer advice from a former player, lacking any concrete club action or bid."
       }
     },
     "blacklist": {
@@ -33989,6 +34003,18 @@
         "link": "https://www.caughtoffside.com/2026/12/28/romano-defender-man-united-recruitment-chief-wants-sign",
         "rejections": 2,
         "reason": "The report only covers routine transfer interest and internal exploration without a confirmed bid, agreement, or decisive negotiation."
+      },
+      "url:https://www.caughtoffside.com/2026/12/28/arteta-explains-why-myles-lewis-skelly-arsenal-squad-again": {
+        "title": "Arteta explains why Myles Lewis-Skelly has been left out of the Arsenal squad again",
+        "link": "https://www.caughtoffside.com/2026/12/28/arteta-explains-why-myles-lewis-skelly-arsenal-squad-again",
+        "rejections": 2,
+        "reason": "Routine manager explanation regarding squad selection for a matchday squad omission."
+      },
+      "title:arteta explains why myles lewis-skelly has been left out of the arsenal squad again": {
+        "title": "Arteta explains why Myles Lewis-Skelly has been left out of the Arsenal squad again",
+        "link": "https://www.caughtoffside.com/2026/12/28/arteta-explains-why-myles-lewis-skelly-arsenal-squad-again",
+        "rejections": 2,
+        "reason": "Routine manager explanation regarding squad selection for a matchday squad omission."
       }
     }
   },
@@ -36077,5 +36103,12 @@
     "source": "The Hard Tackle",
     "published": "2026-12-28T05:52:39+00:00",
     "sent_at": "2026-12-28T06:21:17.836289+00:00"
+  },
+  "https://as.com/futbol/primera/operacion-abierta-con-thiago-f202612-n": {
+    "title": "Operación abierta con Thiago",
+    "normalized_title": "operación abierta con thiago",
+    "source": "AS - Real Madrid",
+    "published": "2026-12-28T06:51:27+00:00",
+    "sent_at": "2026-12-28T06:56:09.361835+00:00"
   }
 }
