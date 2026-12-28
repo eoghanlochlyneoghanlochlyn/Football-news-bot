@@ -19805,18 +19805,60 @@
         "last_reason": "Routine expert opinions and commentary from Fabio Capello on potential transfer speculations without any confirmed deals."
       },
       "url:https://frenchfootballweekly.com/2026/12/28/milizac-psg-probable-line-ups": {
-        "count": 1,
+        "count": 2,
         "title": "Milizac – PSG: probable line-ups",
         "link": "https://frenchfootballweekly.com/2026/12/28/milizac-psg-probable-line-ups",
-        "last_score": 28,
-        "last_reason": "Routine match preview focusing on probable lineups, which does not meet the publication threshold."
+        "last_score": 23,
+        "last_reason": "Routine match preview with probable line-ups, explicitly excluded from publication."
       },
       "title:milizac – psg probable line-ups": {
-        "count": 1,
+        "count": 2,
         "title": "Milizac – PSG: probable line-ups",
         "link": "https://frenchfootballweekly.com/2026/12/28/milizac-psg-probable-line-ups",
+        "last_score": 23,
+        "last_reason": "Routine match preview with probable line-ups, explicitly excluded from publication."
+      },
+      "url:https://www.football365.com/news/liverpool-told-cancel-agreed-balde-transfer-sign-pl-star-shock-alternative": {
+        "count": 1,
+        "title": "Liverpool told to cancel agreed Balde transfer and sign PL star as shock alternative for one reason",
+        "link": "https://www.football365.com/news/liverpool-told-cancel-agreed-balde-transfer-sign-pl-star-shock-alternative",
         "last_score": 28,
-        "last_reason": "Routine match preview focusing on probable lineups, which does not meet the publication threshold."
+        "last_reason": "Opinion and external advice given to a club regarding a potential transfer, lacking concrete negotiation news."
+      },
+      "title:liverpool told to cancel agreed balde transfer and sign pl star as shock alternative for one reason": {
+        "count": 1,
+        "title": "Liverpool told to cancel agreed Balde transfer and sign PL star as shock alternative for one reason",
+        "link": "https://www.football365.com/news/liverpool-told-cancel-agreed-balde-transfer-sign-pl-star-shock-alternative",
+        "last_score": 28,
+        "last_reason": "Opinion and external advice given to a club regarding a potential transfer, lacking concrete negotiation news."
+      },
+      "url:https://www.caughtoffside.com/2026/12/28/cody-gakpo-tottenham-transfer-paul-okeefe-january-update": {
+        "count": 1,
+        "title": "Paul O’Keefe shares Cody Gakpo to Tottenham transfer update",
+        "link": "https://www.caughtoffside.com/2026/12/28/cody-gakpo-tottenham-transfer-paul-okeefe-january-update",
+        "last_score": 35,
+        "last_reason": "Routine transfer rumor debunked by an insider, concluding that a January move is unrealistic."
+      },
+      "title:paul okeefe shares cody gakpo to tottenham transfer update": {
+        "count": 1,
+        "title": "Paul O’Keefe shares Cody Gakpo to Tottenham transfer update",
+        "link": "https://www.caughtoffside.com/2026/12/28/cody-gakpo-tottenham-transfer-paul-okeefe-january-update",
+        "last_score": 35,
+        "last_reason": "Routine transfer rumor debunked by an insider, concluding that a January move is unrealistic."
+      },
+      "url:https://www.football365.com/news/spurs-keep-bidding-liverpool-cody-gakpo-until-deal-finally-agreed": {
+        "count": 1,
+        "title": "Tottenham to keep bidding and bidding for Liverpool star until deal finally agreed",
+        "link": "https://www.football365.com/news/spurs-keep-bidding-liverpool-cody-gakpo-until-deal-finally-agreed",
+        "last_score": 33,
+        "last_reason": "Vague speculation about future bids without a concrete, confirmed offer or negotiation development."
+      },
+      "title:tottenham to keep bidding and bidding for liverpool star until deal finally agreed": {
+        "count": 1,
+        "title": "Tottenham to keep bidding and bidding for Liverpool star until deal finally agreed",
+        "link": "https://www.football365.com/news/spurs-keep-bidding-liverpool-cody-gakpo-until-deal-finally-agreed",
+        "last_score": 33,
+        "last_reason": "Vague speculation about future bids without a concrete, confirmed offer or negotiation development."
       }
     },
     "blacklist": {
@@ -36295,6 +36337,18 @@
         "link": "https://football-italia.net/capello-verdict-zirkzee-como-endrick-milan",
         "rejections": 2,
         "reason": "Routine expert opinions and commentary from Fabio Capello on potential transfer speculations without any confirmed deals."
+      },
+      "url:https://frenchfootballweekly.com/2026/12/28/milizac-psg-probable-line-ups": {
+        "title": "Milizac – PSG: probable line-ups",
+        "link": "https://frenchfootballweekly.com/2026/12/28/milizac-psg-probable-line-ups",
+        "rejections": 2,
+        "reason": "Routine match preview with probable line-ups, explicitly excluded from publication."
+      },
+      "title:milizac – psg probable line-ups": {
+        "title": "Milizac – PSG: probable line-ups",
+        "link": "https://frenchfootballweekly.com/2026/12/28/milizac-psg-probable-line-ups",
+        "rejections": 2,
+        "reason": "Routine match preview with probable line-ups, explicitly excluded from publication."
       }
     }
   },
@@ -38411,5 +38465,12 @@
     "source": "Football Italia",
     "published": "2026-12-28T14:19:00+00:00",
     "sent_at": "2026-12-28T14:21:34.674259+00:00"
+  },
+  "https://bulinews.com/out-loan-bayern-attacker-opts-represent-kosovo-over-germany": {
+    "title": "Out-on-loan Bayern attacker opts to represent Kosovo over Germany",
+    "normalized_title": "out-on-loan bayern attacker opts to represent kosovo over germany",
+    "source": "Bulinews",
+    "published": "2026-12-28T14:24:00+00:00",
+    "sent_at": "2026-12-28T14:26:46.173339+00:00"
   }
 }
