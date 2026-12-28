@@ -19483,18 +19483,18 @@
         "last_reason": "Vague speculative report about plans to accelerate a move for a striker with no concrete bid or agreement."
       },
       "url:https://www.bbc.co.uk/sport/football/articles/c64gg9rz24pxo": {
-        "count": 1,
+        "count": 2,
         "title": "McNulty's Premier League half-term report: How have teams fared so far?",
         "link": "https://www.bbc.co.uk/sport/football/articles/c64gg9rz24pxo",
-        "last_score": 30,
-        "last_reason": "Generic opinion and half-term analysis article, lacking any concrete news event."
+        "last_score": 20,
+        "last_reason": "Generic opinion piece and mid-season review, lacking hard news value."
       },
       "title:mcnultys premier league half-term report how have teams fared so far": {
-        "count": 1,
+        "count": 2,
         "title": "McNulty's Premier League half-term report: How have teams fared so far?",
         "link": "https://www.bbc.co.uk/sport/football/articles/c64gg9rz24pxo",
-        "last_score": 30,
-        "last_reason": "Generic opinion and half-term analysis article, lacking any concrete news event."
+        "last_score": 20,
+        "last_reason": "Generic opinion piece and mid-season review, lacking hard news value."
       }
     },
     "blacklist": {
@@ -35721,6 +35721,18 @@
         "link": "https://www.football365.com/news/tottenham-accelerate-sign-chosen-top-striker-target-january-verdict-reached-joining",
         "rejections": 2,
         "reason": "Vague speculative report about plans to accelerate a move for a striker with no concrete bid or agreement."
+      },
+      "url:https://www.bbc.co.uk/sport/football/articles/c64gg9rz24pxo": {
+        "title": "McNulty's Premier League half-term report: How have teams fared so far?",
+        "link": "https://www.bbc.co.uk/sport/football/articles/c64gg9rz24pxo",
+        "rejections": 2,
+        "reason": "Generic opinion piece and mid-season review, lacking hard news value."
+      },
+      "title:mcnultys premier league half-term report how have teams fared so far": {
+        "title": "McNulty's Premier League half-term report: How have teams fared so far?",
+        "link": "https://www.bbc.co.uk/sport/football/articles/c64gg9rz24pxo",
+        "rejections": 2,
+        "reason": "Generic opinion piece and mid-season review, lacking hard news value."
       }
     }
   },
