@@ -19609,18 +19609,18 @@
         "last_reason": "Speculative report regarding potential PSG interest and personal opinions from a former coach rather than a confirmed transfer development."
       },
       "url:https://as.com/futbol/primera/aconsejaria-a-endrick-que-espere-hasta-el-verano-para-decidir-su-futuro-f202612-n": {
-        "count": 1,
+        "count": 2,
         "title": "“Aconsejaría a Endrick que espere hasta el verano para decidir su futuro”",
         "link": "https://as.com/futbol/primera/aconsejaria-a-endrick-que-espere-hasta-el-verano-para-decidir-su-futuro-f202612-n",
-        "last_score": 30,
-        "last_reason": "Generic interview and commentary from Palmeiras' youth director about Endrick, containing no actionable news."
+        "last_score": 35,
+        "last_reason": "Routine interview and advice regarding a player's future, lacking decisive transfer news."
       },
       "title:aconsejaría a endrick que espere hasta el verano para decidir su futuro": {
-        "count": 1,
+        "count": 2,
         "title": "“Aconsejaría a Endrick que espere hasta el verano para decidir su futuro”",
         "link": "https://as.com/futbol/primera/aconsejaria-a-endrick-que-espere-hasta-el-verano-para-decidir-su-futuro-f202612-n",
-        "last_score": 30,
-        "last_reason": "Generic interview and commentary from Palmeiras' youth director about Endrick, containing no actionable news."
+        "last_score": 35,
+        "last_reason": "Routine interview and advice regarding a player's future, lacking decisive transfer news."
       },
       "url:https://as.com/futbol/globe-soccer-awards-en-directo-gala-y-premiados-en-vivo-f202612-d": {
         "count": 1,
@@ -19637,18 +19637,32 @@
         "last_reason": "Live coverage and updates of an awards gala, which does not constitute standalone football news of high importance."
       },
       "url:https://www.football365.com/news/man-utd-considering-signing-711-goal-striker-robert-lewandowski-said-yes-january-move": {
-        "count": 1,
+        "count": 2,
         "title": "Man Utd considering signing 711-goal striker who’s said YES to January move",
         "link": "https://www.football365.com/news/man-utd-considering-signing-711-goal-striker-robert-lewandowski-said-yes-january-move",
-        "last_score": 43,
-        "last_reason": "Vague and sensationalized transfer rumour lacking specific club actions or confirmed bids."
+        "last_score": 48,
+        "last_reason": "Vague transfer speculation about a striker considering a move, lacking official confirmation or concrete bids."
       },
       "title:man utd considering signing 711-goal striker whos said yes to january move": {
-        "count": 1,
+        "count": 2,
         "title": "Man Utd considering signing 711-goal striker who’s said YES to January move",
         "link": "https://www.football365.com/news/man-utd-considering-signing-711-goal-striker-robert-lewandowski-said-yes-january-move",
-        "last_score": 43,
-        "last_reason": "Vague and sensationalized transfer rumour lacking specific club actions or confirmed bids."
+        "last_score": 48,
+        "last_reason": "Vague transfer speculation about a striker considering a move, lacking official confirmation or concrete bids."
+      },
+      "url:https://www.fourfourtwo.com/person/player/i-want-to-help-fulham-produce-more-england-internationals-tom-cairney-on-mentoring-josh-king-eyeing-a-testimonial-and-one-last-wembley-dream": {
+        "count": 1,
+        "title": "'I want to help Fulham produce more England internationals' Tom Cairney on mentoring Josh King, eyeing a testimonial and one last Wembley dream",
+        "link": "https://www.fourfourtwo.com/person/player/i-want-to-help-fulham-produce-more-england-internationals-tom-cairney-on-mentoring-josh-king-eyeing-a-testimonial-and-one-last-wembley-dream",
+        "last_score": 30,
+        "last_reason": "Routine player interview discussing career reflections and future hopes, not constituting a major news event."
+      },
+      "title:i want to help fulham produce more england internationals tom cairney on mentoring josh king eyeing a testimonial and one last wembley dream": {
+        "count": 1,
+        "title": "'I want to help Fulham produce more England internationals' Tom Cairney on mentoring Josh King, eyeing a testimonial and one last Wembley dream",
+        "link": "https://www.fourfourtwo.com/person/player/i-want-to-help-fulham-produce-more-england-internationals-tom-cairney-on-mentoring-josh-king-eyeing-a-testimonial-and-one-last-wembley-dream",
+        "last_score": 30,
+        "last_reason": "Routine player interview discussing career reflections and future hopes, not constituting a major news event."
       }
     },
     "blacklist": {
@@ -35983,6 +35997,30 @@
         "link": "https://football-italia.net/capello-juventus-turn-down-psg-offer-yildiz",
         "rejections": 2,
         "reason": "Speculative report regarding potential PSG interest and personal opinions from a former coach rather than a confirmed transfer development."
+      },
+      "url:https://as.com/futbol/primera/aconsejaria-a-endrick-que-espere-hasta-el-verano-para-decidir-su-futuro-f202612-n": {
+        "title": "“Aconsejaría a Endrick que espere hasta el verano para decidir su futuro”",
+        "link": "https://as.com/futbol/primera/aconsejaria-a-endrick-que-espere-hasta-el-verano-para-decidir-su-futuro-f202612-n",
+        "rejections": 2,
+        "reason": "Routine interview and advice regarding a player's future, lacking decisive transfer news."
+      },
+      "title:aconsejaría a endrick que espere hasta el verano para decidir su futuro": {
+        "title": "“Aconsejaría a Endrick que espere hasta el verano para decidir su futuro”",
+        "link": "https://as.com/futbol/primera/aconsejaria-a-endrick-que-espere-hasta-el-verano-para-decidir-su-futuro-f202612-n",
+        "rejections": 2,
+        "reason": "Routine interview and advice regarding a player's future, lacking decisive transfer news."
+      },
+      "url:https://www.football365.com/news/man-utd-considering-signing-711-goal-striker-robert-lewandowski-said-yes-january-move": {
+        "title": "Man Utd considering signing 711-goal striker who’s said YES to January move",
+        "link": "https://www.football365.com/news/man-utd-considering-signing-711-goal-striker-robert-lewandowski-said-yes-january-move",
+        "rejections": 2,
+        "reason": "Vague transfer speculation about a striker considering a move, lacking official confirmation or concrete bids."
+      },
+      "title:man utd considering signing 711-goal striker whos said yes to january move": {
+        "title": "Man Utd considering signing 711-goal striker who’s said YES to January move",
+        "link": "https://www.football365.com/news/man-utd-considering-signing-711-goal-striker-robert-lewandowski-said-yes-january-move",
+        "rejections": 2,
+        "reason": "Vague transfer speculation about a striker considering a move, lacking official confirmation or concrete bids."
       }
     }
   },
