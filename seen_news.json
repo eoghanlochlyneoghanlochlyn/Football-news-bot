@@ -19105,18 +19105,32 @@
         "last_reason": "General speculation regarding Inter Milan's interest combined with routine managerial comments about player rotation."
       },
       "url:https://www.football365.com/news/arsenal-now-actively-working-signing-tottenham-striker-target-wants-join": {
-        "count": 1,
+        "count": 2,
         "title": "Arsenal now ‘actively working’ on signing Tottenham striker target and he wants to join in January",
         "link": "https://www.football365.com/news/arsenal-now-actively-working-signing-tottenham-striker-target-wants-join",
-        "last_score": 58,
-        "last_reason": "Vague summary lacking detailed evidence or official confirmation regarding Arsenal actively working on a signing."
+        "last_score": 70,
+        "last_reason": "Summary is too brief and lacks concrete details of a signed deal or formal bid."
       },
       "title:arsenal now actively working on signing tottenham striker target and he wants to join in january": {
-        "count": 1,
+        "count": 2,
         "title": "Arsenal now ‘actively working’ on signing Tottenham striker target and he wants to join in January",
         "link": "https://www.football365.com/news/arsenal-now-actively-working-signing-tottenham-striker-target-wants-join",
-        "last_score": 58,
-        "last_reason": "Vague summary lacking detailed evidence or official confirmation regarding Arsenal actively working on a signing."
+        "last_score": 70,
+        "last_reason": "Summary is too brief and lacks concrete details of a signed deal or formal bid."
+      },
+      "url:https://www.fourfourtwo.com/person/coaches-managers/frank-lampard-has-no-delusions-about-coventry-citys-reality-but-turning-positives-into-points-is-paramount": {
+        "count": 1,
+        "title": "Frank Lampard has no delusions about Coventry City’s reality, but turning positives into points is paramount",
+        "link": "https://www.fourfourtwo.com/person/coaches-managers/frank-lampard-has-no-delusions-about-coventry-citys-reality-but-turning-positives-into-points-is-paramount",
+        "last_score": 30,
+        "last_reason": "Generic managerial review and retrospective article after a match, lacking hard news value."
+      },
+      "title:frank lampard has no delusions about coventry citys reality but turning positives into points is paramount": {
+        "count": 1,
+        "title": "Frank Lampard has no delusions about Coventry City’s reality, but turning positives into points is paramount",
+        "link": "https://www.fourfourtwo.com/person/coaches-managers/frank-lampard-has-no-delusions-about-coventry-citys-reality-but-turning-positives-into-points-is-paramount",
+        "last_score": 30,
+        "last_reason": "Generic managerial review and retrospective article after a match, lacking hard news value."
       }
     },
     "blacklist": {
@@ -35031,6 +35045,18 @@
         "link": "https://frenchfootballweekly.com/2026/12/28/arsenal-to-recall-ethan-nwaneri",
         "rejections": 2,
         "reason": "The summary is too vague and lacks sufficient detail regarding the reported recall of Ethan Nwaneri."
+      },
+      "url:https://www.football365.com/news/arsenal-now-actively-working-signing-tottenham-striker-target-wants-join": {
+        "title": "Arsenal now ‘actively working’ on signing Tottenham striker target and he wants to join in January",
+        "link": "https://www.football365.com/news/arsenal-now-actively-working-signing-tottenham-striker-target-wants-join",
+        "rejections": 2,
+        "reason": "Summary is too brief and lacks concrete details of a signed deal or formal bid."
+      },
+      "title:arsenal now actively working on signing tottenham striker target and he wants to join in january": {
+        "title": "Arsenal now ‘actively working’ on signing Tottenham striker target and he wants to join in January",
+        "link": "https://www.football365.com/news/arsenal-now-actively-working-signing-tottenham-striker-target-wants-join",
+        "rejections": 2,
+        "reason": "Summary is too brief and lacks concrete details of a signed deal or formal bid."
       }
     }
   },
