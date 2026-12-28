@@ -20505,18 +20505,32 @@
         "last_reason": "Vague transfer report about Crystal Palace making contact over a forward without concrete details or official confirmation."
       },
       "url:https://football-italia.net/ranieri-new-coach-italy-right-track-roma-tense": {
-        "count": 1,
+        "count": 2,
         "title": "Ranieri on possibility of new coaching role, Italy on right track and Roma tension",
         "link": "https://football-italia.net/ranieri-new-coach-italy-right-track-roma-tense",
         "last_score": 65,
-        "last_reason": "Routine interview comments from Claudio Ranieri addressing past roles and general future speculation without any new managerial appointment or official decision."
+        "last_reason": "Claudio Ranieri discusses his future and recent resignation, but it is primarily a routine interview with speculative coaching links."
       },
       "title:ranieri on possibility of new coaching role italy on right track and roma tension": {
-        "count": 1,
+        "count": 2,
         "title": "Ranieri on possibility of new coaching role, Italy on right track and Roma tension",
         "link": "https://football-italia.net/ranieri-new-coach-italy-right-track-roma-tense",
         "last_score": 65,
-        "last_reason": "Routine interview comments from Claudio Ranieri addressing past roles and general future speculation without any new managerial appointment or official decision."
+        "last_reason": "Claudio Ranieri discusses his future and recent resignation, but it is primarily a routine interview with speculative coaching links."
+      },
+      "url:https://frenchfootballweekly.com/2026/12/28/liga-real-madrid-wins-in-la-coruna-thanks-to-kylian-mbappe-who-scores-a-double-for-his-birthday": {
+        "count": 1,
+        "title": "Liga: Real Madrid wins in La Coruna thanks to Kylian Mbappé, who scores a double for his birthday",
+        "link": "https://frenchfootballweekly.com/2026/12/28/liga-real-madrid-wins-in-la-coruna-thanks-to-kylian-mbappe-who-scores-a-double-for-his-birthday",
+        "last_score": 68,
+        "last_reason": "Routine match result report detailing Real Madrid's win and Kylian Mbappe's goals."
+      },
+      "title:liga real madrid wins in la coruna thanks to kylian mbappé who scores a double for his birthday": {
+        "count": 1,
+        "title": "Liga: Real Madrid wins in La Coruna thanks to Kylian Mbappé, who scores a double for his birthday",
+        "link": "https://frenchfootballweekly.com/2026/12/28/liga-real-madrid-wins-in-la-coruna-thanks-to-kylian-mbappe-who-scores-a-double-for-his-birthday",
+        "last_score": 68,
+        "last_reason": "Routine match result report detailing Real Madrid's win and Kylian Mbappe's goals."
       }
     },
     "blacklist": {
@@ -37583,6 +37597,18 @@
         "link": "https://www.footballfancast.com/crystal-palace-contact-baris-yilmaz-galatasaray-january",
         "rejections": 2,
         "reason": "Vague transfer report about Crystal Palace making contact over a forward without concrete details or official confirmation."
+      },
+      "url:https://football-italia.net/ranieri-new-coach-italy-right-track-roma-tense": {
+        "title": "Ranieri on possibility of new coaching role, Italy on right track and Roma tension",
+        "link": "https://football-italia.net/ranieri-new-coach-italy-right-track-roma-tense",
+        "rejections": 2,
+        "reason": "Claudio Ranieri discusses his future and recent resignation, but it is primarily a routine interview with speculative coaching links."
+      },
+      "title:ranieri on possibility of new coaching role italy on right track and roma tension": {
+        "title": "Ranieri on possibility of new coaching role, Italy on right track and Roma tension",
+        "link": "https://football-italia.net/ranieri-new-coach-italy-right-track-roma-tense",
+        "rejections": 2,
+        "reason": "Claudio Ranieri discusses his future and recent resignation, but it is primarily a routine interview with speculative coaching links."
       }
     }
   },
