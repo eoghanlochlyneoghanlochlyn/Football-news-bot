@@ -20197,18 +20197,32 @@
         "last_reason": "Rumoured interest and insider commentary regarding a potential move for Conor Gallagher do not represent a concrete bid or official transfer development."
       },
       "url:https://www.football365.com/news/romano-barcelona-verdict-selling-balde-liverpool-man-utd-january": {
-        "count": 1,
+        "count": 2,
         "title": "Fabrizio Romano reveals Barcelona verdict on selling Balde to Liverpool or Man Utd in January",
         "link": "https://www.football365.com/news/romano-barcelona-verdict-selling-balde-liverpool-man-utd-january",
         "last_score": 68,
-        "last_reason": "Teaser summary lacking complete verifiable details on Barcelona's actual decision regarding Balde."
+        "last_reason": "The summary is too vague and lacks substantial details regarding Barcelona's actual verdict or concrete offers."
       },
       "title:fabrizio romano reveals barcelona verdict on selling balde to liverpool or man utd in january": {
-        "count": 1,
+        "count": 2,
         "title": "Fabrizio Romano reveals Barcelona verdict on selling Balde to Liverpool or Man Utd in January",
         "link": "https://www.football365.com/news/romano-barcelona-verdict-selling-balde-liverpool-man-utd-january",
         "last_score": 68,
-        "last_reason": "Teaser summary lacking complete verifiable details on Barcelona's actual decision regarding Balde."
+        "last_reason": "The summary is too vague and lacks substantial details regarding Barcelona's actual verdict or concrete offers."
+      },
+      "url:https://football-italia.net/football-italia-show-donnarumma-yildiz-italy": {
+        "count": 1,
+        "title": "Football Italia Show: Donnarumma and Yildiz’s dilemmas, Italy’s spark still missing",
+        "link": "https://football-italia.net/football-italia-show-donnarumma-yildiz-italy",
+        "last_score": 40,
+        "last_reason": "Generic podcast and discussion show preview covering various rumors rather than breaking news."
+      },
+      "title:football italia show donnarumma and yildizs dilemmas italys spark still missing": {
+        "count": 1,
+        "title": "Football Italia Show: Donnarumma and Yildiz’s dilemmas, Italy’s spark still missing",
+        "link": "https://football-italia.net/football-italia-show-donnarumma-yildiz-italy",
+        "last_score": 40,
+        "last_reason": "Generic podcast and discussion show preview covering various rumors rather than breaking news."
       }
     },
     "blacklist": {
@@ -36999,6 +37013,18 @@
         "link": "https://www.bbc.co.uk/sport/football/articles/c6700jl72718o",
         "rejections": 2,
         "reason": "Routine predictions and pundit match content, which are explicitly excluded."
+      },
+      "url:https://www.football365.com/news/romano-barcelona-verdict-selling-balde-liverpool-man-utd-january": {
+        "title": "Fabrizio Romano reveals Barcelona verdict on selling Balde to Liverpool or Man Utd in January",
+        "link": "https://www.football365.com/news/romano-barcelona-verdict-selling-balde-liverpool-man-utd-january",
+        "rejections": 2,
+        "reason": "The summary is too vague and lacks substantial details regarding Barcelona's actual verdict or concrete offers."
+      },
+      "title:fabrizio romano reveals barcelona verdict on selling balde to liverpool or man utd in january": {
+        "title": "Fabrizio Romano reveals Barcelona verdict on selling Balde to Liverpool or Man Utd in January",
+        "link": "https://www.football365.com/news/romano-barcelona-verdict-selling-balde-liverpool-man-utd-january",
+        "rejections": 2,
+        "reason": "The summary is too vague and lacks substantial details regarding Barcelona's actual verdict or concrete offers."
       }
     }
   },
