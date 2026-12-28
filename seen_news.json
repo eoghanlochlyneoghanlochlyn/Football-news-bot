@@ -21058,18 +21058,18 @@
         "last_reason": "The report discusses routine transfer speculation and valuation regarding a young player without indicating a confirmed bid, agreement, or decisive negotiation."
       },
       "url:https://frenchfootballweekly.com/2026/12/28/bayern-munich-a-departure-is-taking-shape-for-a-nugget": {
-        "count": 1,
+        "count": 2,
         "title": "Bayern Munich: a departure is taking shape for a nugget",
         "link": "https://frenchfootballweekly.com/2026/12/28/bayern-munich-a-departure-is-taking-shape-for-a-nugget",
-        "last_score": 63,
-        "last_reason": "The summary lacks concrete details about an official transfer, signed contract, or decisive negotiation, presenting only vague speculation about a young player's potential departure."
+        "last_score": 58,
+        "last_reason": "The summary lacks concrete details about an official transfer or decisive negotiation, describing only vague preparation for a departure."
       },
       "title:bayern munich a departure is taking shape for a nugget": {
-        "count": 1,
+        "count": 2,
         "title": "Bayern Munich: a departure is taking shape for a nugget",
         "link": "https://frenchfootballweekly.com/2026/12/28/bayern-munich-a-departure-is-taking-shape-for-a-nugget",
-        "last_score": 63,
-        "last_reason": "The summary lacks concrete details about an official transfer, signed contract, or decisive negotiation, presenting only vague speculation about a young player's potential departure."
+        "last_score": 58,
+        "last_reason": "The summary lacks concrete details about an official transfer or decisive negotiation, describing only vague preparation for a departure."
       }
     },
     "blacklist": {
@@ -38592,6 +38592,18 @@
         "link": "https://www.football365.com/news/arsenal-myles-lewis-skelly-manchester-united-january-transfer-latest",
         "rejections": 2,
         "reason": "The report discusses routine transfer speculation and valuation regarding a young player without indicating a confirmed bid, agreement, or decisive negotiation."
+      },
+      "url:https://frenchfootballweekly.com/2026/12/28/bayern-munich-a-departure-is-taking-shape-for-a-nugget": {
+        "title": "Bayern Munich: a departure is taking shape for a nugget",
+        "link": "https://frenchfootballweekly.com/2026/12/28/bayern-munich-a-departure-is-taking-shape-for-a-nugget",
+        "rejections": 2,
+        "reason": "The summary lacks concrete details about an official transfer or decisive negotiation, describing only vague preparation for a departure."
+      },
+      "title:bayern munich a departure is taking shape for a nugget": {
+        "title": "Bayern Munich: a departure is taking shape for a nugget",
+        "link": "https://frenchfootballweekly.com/2026/12/28/bayern-munich-a-departure-is-taking-shape-for-a-nugget",
+        "rejections": 2,
+        "reason": "The summary lacks concrete details about an official transfer or decisive negotiation, describing only vague preparation for a departure."
       }
     }
   },
