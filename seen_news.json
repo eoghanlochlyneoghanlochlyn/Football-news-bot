@@ -20169,18 +20169,18 @@
         "last_reason": "Vague commentary and speculation regarding Michael Olise's future without a concrete transfer development or official club action."
       },
       "url:https://www.bbc.co.uk/sport/football/articles/c6700jl72718o": {
-        "count": 1,
+        "count": 2,
         "title": "Sutton's predictions v superstar DJ Paul Oakenfold",
         "link": "https://www.bbc.co.uk/sport/football/articles/c6700jl72718o",
-        "last_score": 10,
-        "last_reason": "Routine predictions and pundit match forecasting do not meet the news threshold."
+        "last_score": 0,
+        "last_reason": "Routine predictions and pundit match content, which are explicitly excluded."
       },
       "title:suttons predictions v superstar dj paul oakenfold": {
-        "count": 1,
+        "count": 2,
         "title": "Sutton's predictions v superstar DJ Paul Oakenfold",
         "link": "https://www.bbc.co.uk/sport/football/articles/c6700jl72718o",
-        "last_score": 10,
-        "last_reason": "Routine predictions and pundit match forecasting do not meet the news threshold."
+        "last_score": 0,
+        "last_reason": "Routine predictions and pundit match content, which are explicitly excluded."
       },
       "url:https://www.caughtoffside.com/2026/12/28/pochettino-wants-to-take-him-to-united-insider-drops-surprising-man-united-transfer-news": {
         "count": 1,
@@ -20195,6 +20195,20 @@
         "link": "https://www.caughtoffside.com/2026/12/28/pochettino-wants-to-take-him-to-united-insider-drops-surprising-man-united-transfer-news",
         "last_score": 70,
         "last_reason": "Rumoured interest and insider commentary regarding a potential move for Conor Gallagher do not represent a concrete bid or official transfer development."
+      },
+      "url:https://www.football365.com/news/romano-barcelona-verdict-selling-balde-liverpool-man-utd-january": {
+        "count": 1,
+        "title": "Fabrizio Romano reveals Barcelona verdict on selling Balde to Liverpool or Man Utd in January",
+        "link": "https://www.football365.com/news/romano-barcelona-verdict-selling-balde-liverpool-man-utd-january",
+        "last_score": 68,
+        "last_reason": "Teaser summary lacking complete verifiable details on Barcelona's actual decision regarding Balde."
+      },
+      "title:fabrizio romano reveals barcelona verdict on selling balde to liverpool or man utd in january": {
+        "count": 1,
+        "title": "Fabrizio Romano reveals Barcelona verdict on selling Balde to Liverpool or Man Utd in January",
+        "link": "https://www.football365.com/news/romano-barcelona-verdict-selling-balde-liverpool-man-utd-january",
+        "last_score": 68,
+        "last_reason": "Teaser summary lacking complete verifiable details on Barcelona's actual decision regarding Balde."
       }
     },
     "blacklist": {
@@ -36973,6 +36987,18 @@
         "link": "https://www.football365.com/news/everton-eddie-howe-appointment-david-moyes-sack-decision-looms",
         "rejections": 2,
         "reason": "Speculation linking Eddie Howe to Everton depends on an unconfirmed sack decision regarding David Moyes."
+      },
+      "url:https://www.bbc.co.uk/sport/football/articles/c6700jl72718o": {
+        "title": "Sutton's predictions v superstar DJ Paul Oakenfold",
+        "link": "https://www.bbc.co.uk/sport/football/articles/c6700jl72718o",
+        "rejections": 2,
+        "reason": "Routine predictions and pundit match content, which are explicitly excluded."
+      },
+      "title:suttons predictions v superstar dj paul oakenfold": {
+        "title": "Sutton's predictions v superstar DJ Paul Oakenfold",
+        "link": "https://www.bbc.co.uk/sport/football/articles/c6700jl72718o",
+        "rejections": 2,
+        "reason": "Routine predictions and pundit match content, which are explicitly excluded."
       }
     }
   },
@@ -39103,5 +39129,12 @@
     "source": "CaughtOffside",
     "published": "2026-12-28T16:27:07+00:00",
     "sent_at": "2026-12-28T16:31:35.725452+00:00"
+  },
+  "https://www.caughtoffside.com/2026/12/28/pochettino-wants-to-take-him-to-united-insider-drops-surprising-man-united-transfer-news": {
+    "title": "“Pochettino wants to take him to United”: Insider drops surprising Man United transfer news",
+    "normalized_title": "pochettino wants to take him to united insider drops surprising man united transfer news",
+    "source": "CaughtOffside",
+    "published": "2026-12-28T16:35:00+00:00",
+    "sent_at": "2026-12-28T16:41:22.579190+00:00"
   }
 }
