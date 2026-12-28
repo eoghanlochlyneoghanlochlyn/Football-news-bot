@@ -20141,18 +20141,18 @@
         "last_reason": "Routine transfer speculation and clickbait regarding Manchester United working on a deal for an unspecified player."
       },
       "url:https://www.football365.com/news/everton-eddie-howe-appointment-david-moyes-sack-decision-looms": {
-        "count": 1,
+        "count": 2,
         "title": "Everton ‘serious’ about appointing Eddie Howe as David Moyes sack decision looms",
         "link": "https://www.football365.com/news/everton-eddie-howe-appointment-david-moyes-sack-decision-looms",
-        "last_score": 67,
-        "last_reason": "Speculative managerial link regarding Everton identifying Eddie Howe as a target pending a potential future sack decision for David Moyes."
+        "last_score": 60,
+        "last_reason": "Speculation linking Eddie Howe to Everton depends on an unconfirmed sack decision regarding David Moyes."
       },
       "title:everton serious about appointing eddie howe as david moyes sack decision looms": {
-        "count": 1,
+        "count": 2,
         "title": "Everton ‘serious’ about appointing Eddie Howe as David Moyes sack decision looms",
         "link": "https://www.football365.com/news/everton-eddie-howe-appointment-david-moyes-sack-decision-looms",
-        "last_score": 67,
-        "last_reason": "Speculative managerial link regarding Everton identifying Eddie Howe as a target pending a potential future sack decision for David Moyes."
+        "last_score": 60,
+        "last_reason": "Speculation linking Eddie Howe to Everton depends on an unconfirmed sack decision regarding David Moyes."
       },
       "url:https://frenchfootballweekly.com/2026/12/28/either-next-summer-or-summer-2028-michael-olises-fearsome-prediction-about-the-future": {
         "count": 2,
@@ -20167,6 +20167,34 @@
         "link": "https://frenchfootballweekly.com/2026/12/28/either-next-summer-or-summer-2028-michael-olises-fearsome-prediction-about-the-future",
         "last_score": 30,
         "last_reason": "Vague commentary and speculation regarding Michael Olise's future without a concrete transfer development or official club action."
+      },
+      "url:https://www.bbc.co.uk/sport/football/articles/c6700jl72718o": {
+        "count": 1,
+        "title": "Sutton's predictions v superstar DJ Paul Oakenfold",
+        "link": "https://www.bbc.co.uk/sport/football/articles/c6700jl72718o",
+        "last_score": 10,
+        "last_reason": "Routine predictions and pundit match forecasting do not meet the news threshold."
+      },
+      "title:suttons predictions v superstar dj paul oakenfold": {
+        "count": 1,
+        "title": "Sutton's predictions v superstar DJ Paul Oakenfold",
+        "link": "https://www.bbc.co.uk/sport/football/articles/c6700jl72718o",
+        "last_score": 10,
+        "last_reason": "Routine predictions and pundit match forecasting do not meet the news threshold."
+      },
+      "url:https://www.caughtoffside.com/2026/12/28/pochettino-wants-to-take-him-to-united-insider-drops-surprising-man-united-transfer-news": {
+        "count": 1,
+        "title": "“Pochettino wants to take him to United”: Insider drops surprising Man United transfer news",
+        "link": "https://www.caughtoffside.com/2026/12/28/pochettino-wants-to-take-him-to-united-insider-drops-surprising-man-united-transfer-news",
+        "last_score": 70,
+        "last_reason": "Rumoured interest and insider commentary regarding a potential move for Conor Gallagher do not represent a concrete bid or official transfer development."
+      },
+      "title:pochettino wants to take him to united insider drops surprising man united transfer news": {
+        "count": 1,
+        "title": "“Pochettino wants to take him to United”: Insider drops surprising Man United transfer news",
+        "link": "https://www.caughtoffside.com/2026/12/28/pochettino-wants-to-take-him-to-united-insider-drops-surprising-man-united-transfer-news",
+        "last_score": 70,
+        "last_reason": "Rumoured interest and insider commentary regarding a potential move for Conor Gallagher do not represent a concrete bid or official transfer development."
       }
     },
     "blacklist": {
@@ -36933,6 +36961,18 @@
         "link": "https://frenchfootballweekly.com/2026/12/28/either-next-summer-or-summer-2028-michael-olises-fearsome-prediction-about-the-future",
         "rejections": 2,
         "reason": "Vague commentary and speculation regarding Michael Olise's future without a concrete transfer development or official club action."
+      },
+      "url:https://www.football365.com/news/everton-eddie-howe-appointment-david-moyes-sack-decision-looms": {
+        "title": "Everton ‘serious’ about appointing Eddie Howe as David Moyes sack decision looms",
+        "link": "https://www.football365.com/news/everton-eddie-howe-appointment-david-moyes-sack-decision-looms",
+        "rejections": 2,
+        "reason": "Speculation linking Eddie Howe to Everton depends on an unconfirmed sack decision regarding David Moyes."
+      },
+      "title:everton serious about appointing eddie howe as david moyes sack decision looms": {
+        "title": "Everton ‘serious’ about appointing Eddie Howe as David Moyes sack decision looms",
+        "link": "https://www.football365.com/news/everton-eddie-howe-appointment-david-moyes-sack-decision-looms",
+        "rejections": 2,
+        "reason": "Speculation linking Eddie Howe to Everton depends on an unconfirmed sack decision regarding David Moyes."
       }
     }
   },
