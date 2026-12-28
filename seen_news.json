@@ -20673,32 +20673,74 @@
         "last_reason": "Speculative report regarding Everton's interest and international team decisions for Paderborn striker Stefano Marino."
       },
       "url:https://as.com/futbol/primera/en-vilo-por-rodrygo-y-militao-f202612-n": {
-        "count": 1,
+        "count": 2,
         "title": "En vilo por Rodrygo y Militao",
         "link": "https://as.com/futbol/primera/en-vilo-por-rodrygo-y-militao-f202612-n",
-        "last_score": 50,
-        "last_reason": "Routine contract status update stating that Real Madrid is in no rush to renew Rodrygo and Militao until they fully recover from injuries."
+        "last_score": 65,
+        "last_reason": "General contractual situation and evaluation of players returning from injury without an immediate renewal negotiation or club decision."
       },
       "title:en vilo por rodrygo y militao": {
-        "count": 1,
+        "count": 2,
         "title": "En vilo por Rodrygo y Militao",
         "link": "https://as.com/futbol/primera/en-vilo-por-rodrygo-y-militao-f202612-n",
-        "last_score": 50,
-        "last_reason": "Routine contract status update stating that Real Madrid is in no rush to renew Rodrygo and Militao until they fully recover from injuries."
+        "last_score": 65,
+        "last_reason": "General contractual situation and evaluation of players returning from injury without an immediate renewal negotiation or club decision."
       },
       "url:https://bulinews.com/dortmund-linked-january-move-for-liverpool-frimpong": {
-        "count": 1,
+        "count": 2,
         "title": "Dortmund linked with January move for Liverpool's Frimpong",
         "link": "https://bulinews.com/dortmund-linked-january-move-for-liverpool-frimpong",
-        "last_score": 43,
-        "last_reason": "Routine transfer speculation based on Bild reporting potential January interest from Borussia Dortmund in Liverpool's Frimpong."
+        "last_score": 48,
+        "last_reason": "Speculative link and routine transfer rumour regarding Jeremie Frimpong and Borussia Dortmund."
       },
       "title:dortmund linked with january move for liverpools frimpong": {
-        "count": 1,
+        "count": 2,
         "title": "Dortmund linked with January move for Liverpool's Frimpong",
         "link": "https://bulinews.com/dortmund-linked-january-move-for-liverpool-frimpong",
-        "last_score": 43,
-        "last_reason": "Routine transfer speculation based on Bild reporting potential January interest from Borussia Dortmund in Liverpool's Frimpong."
+        "last_score": 48,
+        "last_reason": "Speculative link and routine transfer rumour regarding Jeremie Frimpong and Borussia Dortmund."
+      },
+      "url:https://www.cbssports.com/soccer/news/womens-ballon-dor-power-rankings-shaw-guijarro-lead-the-way-at-years-end": {
+        "count": 1,
+        "title": "Women's Ballon d'Or power rankings: Shaw, Guijarro lead the way at year's end",
+        "link": "https://www.cbssports.com/soccer/news/womens-ballon-dor-power-rankings-shaw-guijarro-lead-the-way-at-years-end",
+        "last_score": 30,
+        "last_reason": "Routine power rankings and end-of-year review with no material news event."
+      },
+      "title:womens ballon dor power rankings shaw guijarro lead the way at years end": {
+        "count": 1,
+        "title": "Women's Ballon d'Or power rankings: Shaw, Guijarro lead the way at year's end",
+        "link": "https://www.cbssports.com/soccer/news/womens-ballon-dor-power-rankings-shaw-guijarro-lead-the-way-at-years-end",
+        "last_score": 30,
+        "last_reason": "Routine power rankings and end-of-year review with no material news event."
+      },
+      "url:https://www.bbc.co.uk/sport/football/articles/c6jrr8v1y9e5o": {
+        "count": 1,
+        "title": "Everton owners at heart of crisis - but Moyes must also take blame",
+        "link": "https://www.bbc.co.uk/sport/football/articles/c6jrr8v1y9e5o",
+        "last_score": 45,
+        "last_reason": "General opinion piece and analysis on Everton's ownership and management rather than a concrete club decision or news event."
+      },
+      "title:everton owners at heart of crisis - but moyes must also take blame": {
+        "count": 1,
+        "title": "Everton owners at heart of crisis - but Moyes must also take blame",
+        "link": "https://www.bbc.co.uk/sport/football/articles/c6jrr8v1y9e5o",
+        "last_score": 45,
+        "last_reason": "General opinion piece and analysis on Everton's ownership and management rather than a concrete club decision or news event."
+      },
+      "url:https://www.caughtoffside.com/2026/12/28/euro-outfits-latest-decision-could-open-the-door-for-tottenham-to-sign-13-goal-striker": {
+        "count": 1,
+        "title": "Euro outfit’s latest decision could open the door for Tottenham to sign 13-goal striker",
+        "link": "https://www.caughtoffside.com/2026/12/28/euro-outfits-latest-decision-could-open-the-door-for-tottenham-to-sign-13-goal-striker",
+        "last_score": 55,
+        "last_reason": "Speculative transfer interest and scouting reports without an official bid or decisive negotiation."
+      },
+      "title:euro outfits latest decision could open the door for tottenham to sign 13-goal striker": {
+        "count": 1,
+        "title": "Euro outfit’s latest decision could open the door for Tottenham to sign 13-goal striker",
+        "link": "https://www.caughtoffside.com/2026/12/28/euro-outfits-latest-decision-could-open-the-door-for-tottenham-to-sign-13-goal-striker",
+        "last_score": 55,
+        "last_reason": "Speculative transfer interest and scouting reports without an official bid or decisive negotiation."
       }
     },
     "blacklist": {
@@ -37909,6 +37951,30 @@
         "link": "https://football-italia.net/marino-ready-for-italy-germany-call-everton",
         "rejections": 2,
         "reason": "Speculative report regarding Everton's interest and international team decisions for Paderborn striker Stefano Marino."
+      },
+      "url:https://as.com/futbol/primera/en-vilo-por-rodrygo-y-militao-f202612-n": {
+        "title": "En vilo por Rodrygo y Militao",
+        "link": "https://as.com/futbol/primera/en-vilo-por-rodrygo-y-militao-f202612-n",
+        "rejections": 2,
+        "reason": "General contractual situation and evaluation of players returning from injury without an immediate renewal negotiation or club decision."
+      },
+      "title:en vilo por rodrygo y militao": {
+        "title": "En vilo por Rodrygo y Militao",
+        "link": "https://as.com/futbol/primera/en-vilo-por-rodrygo-y-militao-f202612-n",
+        "rejections": 2,
+        "reason": "General contractual situation and evaluation of players returning from injury without an immediate renewal negotiation or club decision."
+      },
+      "url:https://bulinews.com/dortmund-linked-january-move-for-liverpool-frimpong": {
+        "title": "Dortmund linked with January move for Liverpool's Frimpong",
+        "link": "https://bulinews.com/dortmund-linked-january-move-for-liverpool-frimpong",
+        "rejections": 2,
+        "reason": "Speculative link and routine transfer rumour regarding Jeremie Frimpong and Borussia Dortmund."
+      },
+      "title:dortmund linked with january move for liverpools frimpong": {
+        "title": "Dortmund linked with January move for Liverpool's Frimpong",
+        "link": "https://bulinews.com/dortmund-linked-january-move-for-liverpool-frimpong",
+        "rejections": 2,
+        "reason": "Speculative link and routine transfer rumour regarding Jeremie Frimpong and Borussia Dortmund."
       }
     }
   },
