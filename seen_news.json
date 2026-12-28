@@ -19313,6 +19313,20 @@
         "link": "https://www.football365.com/news/premier-league-worst-xi-matchday-17-boxing-day-leeds-everton-fulham-coventry-crystal-palace",
         "last_score": 30,
         "last_reason": "Generic player performance list and team of the week feature, lacking significant news value."
+      },
+      "url:https://bulinews.com/kofane-targets-premier-league-move-amid-interest-everton-and-other-english-clubs": {
+        "count": 1,
+        "title": "Leverkusen star targets Premier League move amid interest from Everton and other English clubs",
+        "link": "https://bulinews.com/kofane-targets-premier-league-move-amid-interest-everton-and-other-english-clubs",
+        "last_score": 40,
+        "last_reason": "Vague summer transfer interest in a player without concrete negotiations or official club stances."
+      },
+      "title:leverkusen star targets premier league move amid interest from everton and other english clubs": {
+        "count": 1,
+        "title": "Leverkusen star targets Premier League move amid interest from Everton and other English clubs",
+        "link": "https://bulinews.com/kofane-targets-premier-league-move-amid-interest-everton-and-other-english-clubs",
+        "last_score": 40,
+        "last_reason": "Vague summer transfer interest in a player without concrete negotiations or official club stances."
       }
     },
     "blacklist": {
@@ -37478,5 +37492,12 @@
     "source": "FootballFanCast",
     "published": "2026-12-28T11:10:12+00:00",
     "sent_at": "2026-12-28T11:11:17.488226+00:00"
+  },
+  "https://www.football365.com/news/liverpool-green-light-sign-yankuba-minteh-january-brighton-u-turn-sale": {
+    "title": "Liverpool given green light to sign Yankuba Minteh in January as real reason for Brighton U-turn revealed",
+    "normalized_title": "liverpool given green light to sign yankuba minteh in january as real reason for brighton u-turn revealed",
+    "source": "Football365",
+    "published": "2026-12-28T11:14:54+00:00",
+    "sent_at": "2026-12-28T11:16:16.927011+00:00"
   }
 }
