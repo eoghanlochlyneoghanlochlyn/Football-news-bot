@@ -20477,32 +20477,32 @@
         "last_reason": "The summary provides vague information about basic parameters for a 17-year-old player without concrete agreement details."
       },
       "url:https://www.football365.com/news/ian-wright-accuses-dowman-not-going-basics-arsenal-trio-slammed": {
-        "count": 1,
+        "count": 2,
         "title": "Ian Wright accuses Max Dowman of not doing ‘the basics’ as Arsenal trio slammed",
         "link": "https://www.football365.com/news/ian-wright-accuses-dowman-not-going-basics-arsenal-trio-slammed",
         "last_score": 48,
-        "last_reason": "Generic pundit commentary and criticism of player performances following a match, lacking news value."
+        "last_reason": "Pundit commentary and criticism of player performances, which constitutes generic opinion and reaction rather than hard news."
       },
       "title:ian wright accuses max dowman of not doing the basics as arsenal trio slammed": {
-        "count": 1,
+        "count": 2,
         "title": "Ian Wright accuses Max Dowman of not doing ‘the basics’ as Arsenal trio slammed",
         "link": "https://www.football365.com/news/ian-wright-accuses-dowman-not-going-basics-arsenal-trio-slammed",
         "last_score": 48,
-        "last_reason": "Generic pundit commentary and criticism of player performances following a match, lacking news value."
+        "last_reason": "Pundit commentary and criticism of player performances, which constitutes generic opinion and reaction rather than hard news."
       },
       "url:https://www.footballfancast.com/crystal-palace-contact-baris-yilmaz-galatasaray-january": {
-        "count": 1,
+        "count": 2,
         "title": "Crystal Palace make contact over \"valuable\" forward as agent travels to England for talks",
         "link": "https://www.footballfancast.com/crystal-palace-contact-baris-yilmaz-galatasaray-january",
         "last_score": 50,
-        "last_reason": "Vague transfer speculation regarding Crystal Palace making contact for an unnamed forward without specific details."
+        "last_reason": "Vague transfer report about Crystal Palace making contact over a forward without concrete details or official confirmation."
       },
       "title:crystal palace make contact over valuable forward as agent travels to england for talks": {
-        "count": 1,
+        "count": 2,
         "title": "Crystal Palace make contact over \"valuable\" forward as agent travels to England for talks",
         "link": "https://www.footballfancast.com/crystal-palace-contact-baris-yilmaz-galatasaray-january",
         "last_score": 50,
-        "last_reason": "Vague transfer speculation regarding Crystal Palace making contact for an unnamed forward without specific details."
+        "last_reason": "Vague transfer report about Crystal Palace making contact over a forward without concrete details or official confirmation."
       }
     },
     "blacklist": {
@@ -37545,6 +37545,30 @@
         "link": "https://bulinews.com/leverkusen-reportedly-agree-basic-parameters-deal-for-gladbach-star-moyha",
         "rejections": 2,
         "reason": "The summary provides vague information about basic parameters for a 17-year-old player without concrete agreement details."
+      },
+      "url:https://www.football365.com/news/ian-wright-accuses-dowman-not-going-basics-arsenal-trio-slammed": {
+        "title": "Ian Wright accuses Max Dowman of not doing ‘the basics’ as Arsenal trio slammed",
+        "link": "https://www.football365.com/news/ian-wright-accuses-dowman-not-going-basics-arsenal-trio-slammed",
+        "rejections": 2,
+        "reason": "Pundit commentary and criticism of player performances, which constitutes generic opinion and reaction rather than hard news."
+      },
+      "title:ian wright accuses max dowman of not doing the basics as arsenal trio slammed": {
+        "title": "Ian Wright accuses Max Dowman of not doing ‘the basics’ as Arsenal trio slammed",
+        "link": "https://www.football365.com/news/ian-wright-accuses-dowman-not-going-basics-arsenal-trio-slammed",
+        "rejections": 2,
+        "reason": "Pundit commentary and criticism of player performances, which constitutes generic opinion and reaction rather than hard news."
+      },
+      "url:https://www.footballfancast.com/crystal-palace-contact-baris-yilmaz-galatasaray-january": {
+        "title": "Crystal Palace make contact over \"valuable\" forward as agent travels to England for talks",
+        "link": "https://www.footballfancast.com/crystal-palace-contact-baris-yilmaz-galatasaray-january",
+        "rejections": 2,
+        "reason": "Vague transfer report about Crystal Palace making contact over a forward without concrete details or official confirmation."
+      },
+      "title:crystal palace make contact over valuable forward as agent travels to england for talks": {
+        "title": "Crystal Palace make contact over \"valuable\" forward as agent travels to England for talks",
+        "link": "https://www.footballfancast.com/crystal-palace-contact-baris-yilmaz-galatasaray-january",
+        "rejections": 2,
+        "reason": "Vague transfer report about Crystal Palace making contact over a forward without concrete details or official confirmation."
       }
     }
   },
