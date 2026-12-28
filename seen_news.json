@@ -20281,18 +20281,18 @@
         "last_reason": "Retrospective interview and historical feature about Michael Laudrup's career in the 1980s, lacking current news value."
       },
       "url:https://www.footballfancast.com/tottenham-very-keen-on-signing-arthur-dias-agent-transfer-talks": {
-        "count": 1,
+        "count": 2,
         "title": "Tottenham very keen on signing \"very special\" £19m defender with agent talks planned",
         "link": "https://www.footballfancast.com/tottenham-very-keen-on-signing-arthur-dias-agent-transfer-talks",
-        "last_score": 40,
-        "last_reason": "Vague transfer interest and routine speculation regarding Tottenham and a young defender without concrete bids or advanced negotiations."
+        "last_score": 45,
+        "last_reason": "Vague transfer interest and routine speculation without advanced negotiations or official bids."
       },
       "title:tottenham very keen on signing very special £19m defender with agent talks planned": {
-        "count": 1,
+        "count": 2,
         "title": "Tottenham very keen on signing \"very special\" £19m defender with agent talks planned",
         "link": "https://www.footballfancast.com/tottenham-very-keen-on-signing-arthur-dias-agent-transfer-talks",
-        "last_score": 40,
-        "last_reason": "Vague transfer interest and routine speculation regarding Tottenham and a young defender without concrete bids or advanced negotiations."
+        "last_score": 45,
+        "last_reason": "Vague transfer interest and routine speculation without advanced negotiations or official bids."
       }
     },
     "blacklist": {
@@ -37167,6 +37167,18 @@
         "link": "https://www.fourfourtwo.com/person/player/juventus-signed-me-and-immediately-said-i-had-to-go-to-lazio-or-catania-michael-laudrup-on-his-culture-shock-move-to-italy-learning-the-language-from-sylvester-stallone-and-why-he-was-forced-to-spend-two-years-at-lazio",
         "rejections": 2,
         "reason": "Retrospective interview and historical feature about Michael Laudrup's career in the 1980s, lacking current news value."
+      },
+      "url:https://www.footballfancast.com/tottenham-very-keen-on-signing-arthur-dias-agent-transfer-talks": {
+        "title": "Tottenham very keen on signing \"very special\" £19m defender with agent talks planned",
+        "link": "https://www.footballfancast.com/tottenham-very-keen-on-signing-arthur-dias-agent-transfer-talks",
+        "rejections": 2,
+        "reason": "Vague transfer interest and routine speculation without advanced negotiations or official bids."
+      },
+      "title:tottenham very keen on signing very special £19m defender with agent talks planned": {
+        "title": "Tottenham very keen on signing \"very special\" £19m defender with agent talks planned",
+        "link": "https://www.footballfancast.com/tottenham-very-keen-on-signing-arthur-dias-agent-transfer-talks",
+        "rejections": 2,
+        "reason": "Vague transfer interest and routine speculation without advanced negotiations or official bids."
       }
     }
   },
@@ -39290,5 +39302,12 @@
     "source": "CaughtOffside",
     "published": "2026-12-28T16:35:00+00:00",
     "sent_at": "2026-12-28T16:41:22.579190+00:00"
+  },
+  "https://football-italia.net/napoli-manna-invite-besiktas-rrahmani-politano": {
+    "title": "Napoli director Manna inviting Besiktas bids for Rrahmani and Politano",
+    "normalized_title": "napoli director manna inviting besiktas bids for rrahmani and politano",
+    "source": "Football Italia",
+    "published": "2026-12-28T17:07:40+00:00",
+    "sent_at": "2026-12-28T17:16:14.379585+00:00"
   }
 }
