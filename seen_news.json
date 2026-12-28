@@ -19133,18 +19133,18 @@
         "last_reason": "Generic manager commentary, historical context, and post-match recap following Coventry City's defeat against Chelsea."
       },
       "url:https://www.fourfourtwo.com/person/coaches-managers/henry-winter-everton-fans-are-losing-patience-but-sacking-david-moyes-now-would-be-a-mistake": {
-        "count": 1,
+        "count": 2,
         "title": "HENRY WINTER: Everton fans are losing patience but sacking David Moyes now would be a mistake",
         "link": "https://www.fourfourtwo.com/person/coaches-managers/henry-winter-everton-fans-are-losing-patience-but-sacking-david-moyes-now-would-be-a-mistake",
         "last_score": 45,
-        "last_reason": "Generic opinion piece and columnist commentary regarding Everton's ownership situation and David Moyes' future."
+        "last_reason": "Opinion piece discussing fan sentiment and whether Everton should keep or sack David Moyes, lacking an official club announcement or decisive news event."
       },
       "title:henry winter everton fans are losing patience but sacking david moyes now would be a mistake": {
-        "count": 1,
+        "count": 2,
         "title": "HENRY WINTER: Everton fans are losing patience but sacking David Moyes now would be a mistake",
         "link": "https://www.fourfourtwo.com/person/coaches-managers/henry-winter-everton-fans-are-losing-patience-but-sacking-david-moyes-now-would-be-a-mistake",
         "last_score": 45,
-        "last_reason": "Generic opinion piece and columnist commentary regarding Everton's ownership situation and David Moyes' future."
+        "last_reason": "Opinion piece discussing fan sentiment and whether Everton should keep or sack David Moyes, lacking an official club announcement or decisive news event."
       }
     },
     "blacklist": {
@@ -35095,6 +35095,18 @@
         "link": "https://www.caughtoffside.com/2026/12/28/man-city-face-uncertainty-over-gianluigi-donnarumma-future",
         "rejections": 2,
         "reason": "Speculative interest from Inter Milan in Gianluigi Donnarumma combined with routine managerial quotes about rotation."
+      },
+      "url:https://www.fourfourtwo.com/person/coaches-managers/henry-winter-everton-fans-are-losing-patience-but-sacking-david-moyes-now-would-be-a-mistake": {
+        "title": "HENRY WINTER: Everton fans are losing patience but sacking David Moyes now would be a mistake",
+        "link": "https://www.fourfourtwo.com/person/coaches-managers/henry-winter-everton-fans-are-losing-patience-but-sacking-david-moyes-now-would-be-a-mistake",
+        "rejections": 2,
+        "reason": "Opinion piece discussing fan sentiment and whether Everton should keep or sack David Moyes, lacking an official club announcement or decisive news event."
+      },
+      "title:henry winter everton fans are losing patience but sacking david moyes now would be a mistake": {
+        "title": "HENRY WINTER: Everton fans are losing patience but sacking David Moyes now would be a mistake",
+        "link": "https://www.fourfourtwo.com/person/coaches-managers/henry-winter-everton-fans-are-losing-patience-but-sacking-david-moyes-now-would-be-a-mistake",
+        "rejections": 2,
+        "reason": "Opinion piece discussing fan sentiment and whether Everton should keep or sack David Moyes, lacking an official club announcement or decisive news event."
       }
     }
   },
