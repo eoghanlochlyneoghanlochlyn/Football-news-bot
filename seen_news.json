@@ -20988,18 +20988,18 @@
         "last_reason": "The story is based on social media activity (Instagram follow) regarding an imminent loan or transfer rather than an official club announcement."
       },
       "url:https://bulinews.com/stuttgart-midfielder-joins-new-agency-amid-links-milan-and-manchester-united": {
-        "count": 1,
+        "count": 2,
         "title": "Stuttgart midfielder joins new agency amid links with AC Milan and Manchester United",
         "link": "https://bulinews.com/stuttgart-midfielder-joins-new-agency-amid-links-milan-and-manchester-united",
-        "last_score": 53,
-        "last_reason": "Routine agency change amid vague transfer speculation, lacking a confirmed transfer, bid, or decisive negotiation."
+        "last_score": 38,
+        "last_reason": "Routine transfer speculation based on a player changing agencies, lacking a confirmed bid or decisive negotiation."
       },
       "title:stuttgart midfielder joins new agency amid links with ac milan and manchester united": {
-        "count": 1,
+        "count": 2,
         "title": "Stuttgart midfielder joins new agency amid links with AC Milan and Manchester United",
         "link": "https://bulinews.com/stuttgart-midfielder-joins-new-agency-amid-links-milan-and-manchester-united",
-        "last_score": 53,
-        "last_reason": "Routine agency change amid vague transfer speculation, lacking a confirmed transfer, bid, or decisive negotiation."
+        "last_score": 38,
+        "last_reason": "Routine transfer speculation based on a player changing agencies, lacking a confirmed bid or decisive negotiation."
       }
     },
     "blacklist": {
@@ -38450,6 +38450,18 @@
         "link": "https://frenchfootballweekly.com/2026/12/28/psg-who-is-younes-idder-the-young-titi-who-is-gaining-ground-in-luis-enriques-plans",
         "rejections": 2,
         "reason": "Generic feature article discussing a young player gaining ground in training plans without a major official squad decision or concrete news event."
+      },
+      "url:https://bulinews.com/stuttgart-midfielder-joins-new-agency-amid-links-milan-and-manchester-united": {
+        "title": "Stuttgart midfielder joins new agency amid links with AC Milan and Manchester United",
+        "link": "https://bulinews.com/stuttgart-midfielder-joins-new-agency-amid-links-milan-and-manchester-united",
+        "rejections": 2,
+        "reason": "Routine transfer speculation based on a player changing agencies, lacking a confirmed bid or decisive negotiation."
+      },
+      "title:stuttgart midfielder joins new agency amid links with ac milan and manchester united": {
+        "title": "Stuttgart midfielder joins new agency amid links with AC Milan and Manchester United",
+        "link": "https://bulinews.com/stuttgart-midfielder-joins-new-agency-amid-links-milan-and-manchester-united",
+        "rejections": 2,
+        "reason": "Routine transfer speculation based on a player changing agencies, lacking a confirmed bid or decisive negotiation."
       }
     }
   },
