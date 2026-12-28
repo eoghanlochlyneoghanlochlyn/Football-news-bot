@@ -19931,32 +19931,46 @@
         "last_reason": "Generic tactical advice and opinion piece regarding Manchester United players."
       },
       "url:https://www.caughtoffside.com/2026/12/28/spurs-eye-major-statement-signing-after-scouting-22-year-old-liverpool-target-extensively": {
-        "count": 1,
+        "count": 2,
         "title": "Spurs eye major statement signing after scouting 22-year-old Liverpool target extensively",
         "link": "https://www.caughtoffside.com/2026/12/28/spurs-eye-major-statement-signing-after-scouting-22-year-old-liverpool-target-extensively",
         "last_score": 68,
-        "last_reason": "Routine transfer speculation regarding Tottenham scouting and targeting Samu Aghehowa ahead of January without a concrete bid or agreement."
+        "last_reason": "Routine transfer speculation linking Tottenham to Samu Aghehowa without a confirmed bid or advanced agreement."
       },
       "title:spurs eye major statement signing after scouting 22-year-old liverpool target extensively": {
-        "count": 1,
+        "count": 2,
         "title": "Spurs eye major statement signing after scouting 22-year-old Liverpool target extensively",
         "link": "https://www.caughtoffside.com/2026/12/28/spurs-eye-major-statement-signing-after-scouting-22-year-old-liverpool-target-extensively",
         "last_score": 68,
-        "last_reason": "Routine transfer speculation regarding Tottenham scouting and targeting Samu Aghehowa ahead of January without a concrete bid or agreement."
+        "last_reason": "Routine transfer speculation linking Tottenham to Samu Aghehowa without a confirmed bid or advanced agreement."
       },
       "url:https://thehardtackle.com/round-up/2026/12/28/everton-vs-manchester-city-preview-prediction-probable-lineups-tactics-team-news-key-stats": {
-        "count": 1,
+        "count": 2,
         "title": "Everton vs Manchester City Preview: Prediction, Probable Lineups, Tactics, Team News & Key Stats",
         "link": "https://thehardtackle.com/round-up/2026/12/28/everton-vs-manchester-city-preview-prediction-probable-lineups-tactics-team-news-key-stats",
-        "last_score": 28,
-        "last_reason": "A routine match preview containing predictions and probable lineups, which is explicitly excluded from publication."
+        "last_score": 18,
+        "last_reason": "Routine match preview, predictions, and probable lineups."
       },
       "title:everton vs manchester city preview prediction probable lineups tactics team news & key stats": {
-        "count": 1,
+        "count": 2,
         "title": "Everton vs Manchester City Preview: Prediction, Probable Lineups, Tactics, Team News & Key Stats",
         "link": "https://thehardtackle.com/round-up/2026/12/28/everton-vs-manchester-city-preview-prediction-probable-lineups-tactics-team-news-key-stats",
-        "last_score": 28,
-        "last_reason": "A routine match preview containing predictions and probable lineups, which is explicitly excluded from publication."
+        "last_score": 18,
+        "last_reason": "Routine match preview, predictions, and probable lineups."
+      },
+      "url:https://thehardtackle.com/round-up/2026/12/28/hull-city-vs-leeds-united-preview-prediction-probable-lineups-tactics-team-news-key-stats": {
+        "count": 1,
+        "title": "Hull City vs Leeds United Preview: Prediction, Probable Lineups, Tactics, Team News & Key Stats",
+        "link": "https://thehardtackle.com/round-up/2026/12/28/hull-city-vs-leeds-united-preview-prediction-probable-lineups-tactics-team-news-key-stats",
+        "last_score": 10,
+        "last_reason": "Routine match preview, predictions, and probable lineups."
+      },
+      "title:hull city vs leeds united preview prediction probable lineups tactics team news & key stats": {
+        "count": 1,
+        "title": "Hull City vs Leeds United Preview: Prediction, Probable Lineups, Tactics, Team News & Key Stats",
+        "link": "https://thehardtackle.com/round-up/2026/12/28/hull-city-vs-leeds-united-preview-prediction-probable-lineups-tactics-team-news-key-stats",
+        "last_score": 10,
+        "last_reason": "Routine match preview, predictions, and probable lineups."
       }
     },
     "blacklist": {
@@ -36531,6 +36545,30 @@
         "link": "https://www.football365.com/news/pochettino-told-play-man-utd-duo-out-position-avoid-relegation",
         "rejections": 2,
         "reason": "Generic tactical advice and opinion piece regarding Manchester United players."
+      },
+      "url:https://www.caughtoffside.com/2026/12/28/spurs-eye-major-statement-signing-after-scouting-22-year-old-liverpool-target-extensively": {
+        "title": "Spurs eye major statement signing after scouting 22-year-old Liverpool target extensively",
+        "link": "https://www.caughtoffside.com/2026/12/28/spurs-eye-major-statement-signing-after-scouting-22-year-old-liverpool-target-extensively",
+        "rejections": 2,
+        "reason": "Routine transfer speculation linking Tottenham to Samu Aghehowa without a confirmed bid or advanced agreement."
+      },
+      "title:spurs eye major statement signing after scouting 22-year-old liverpool target extensively": {
+        "title": "Spurs eye major statement signing after scouting 22-year-old Liverpool target extensively",
+        "link": "https://www.caughtoffside.com/2026/12/28/spurs-eye-major-statement-signing-after-scouting-22-year-old-liverpool-target-extensively",
+        "rejections": 2,
+        "reason": "Routine transfer speculation linking Tottenham to Samu Aghehowa without a confirmed bid or advanced agreement."
+      },
+      "url:https://thehardtackle.com/round-up/2026/12/28/everton-vs-manchester-city-preview-prediction-probable-lineups-tactics-team-news-key-stats": {
+        "title": "Everton vs Manchester City Preview: Prediction, Probable Lineups, Tactics, Team News & Key Stats",
+        "link": "https://thehardtackle.com/round-up/2026/12/28/everton-vs-manchester-city-preview-prediction-probable-lineups-tactics-team-news-key-stats",
+        "rejections": 2,
+        "reason": "Routine match preview, predictions, and probable lineups."
+      },
+      "title:everton vs manchester city preview prediction probable lineups tactics team news & key stats": {
+        "title": "Everton vs Manchester City Preview: Prediction, Probable Lineups, Tactics, Team News & Key Stats",
+        "link": "https://thehardtackle.com/round-up/2026/12/28/everton-vs-manchester-city-preview-prediction-probable-lineups-tactics-team-news-key-stats",
+        "rejections": 2,
+        "reason": "Routine match preview, predictions, and probable lineups."
       }
     }
   },
@@ -38654,5 +38692,12 @@
     "source": "CaughtOffside",
     "published": "2026-12-28T15:00:00+00:00",
     "sent_at": "2026-12-28T15:01:49.952484+00:00"
+  },
+  "https://football-italia.net/report-luis-henrique-targeted-paris-fc-roma": {
+    "title": "Report Luis Henrique targeted by Paris FC and Roma after Inter struggle",
+    "normalized_title": "report luis henrique targeted by paris fc and roma after inter struggle",
+    "source": "Football Italia",
+    "published": "2026-12-28T15:13:43+00:00",
+    "sent_at": "2026-12-28T15:16:41.878791+00:00"
   }
 }
