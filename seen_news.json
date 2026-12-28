@@ -18755,46 +18755,60 @@
         "last_reason": "Quiz content explicitly excluded from publication."
       },
       "url:https://thehardtackle.com/transfer-news/2026/12/28/arsenal-make-fresh-approach-for-kenan-yildiz-move-real-madrid-psg-also-in-contact": {
-        "count": 1,
+        "count": 2,
         "title": "Arsenal make fresh approach for Kenan Yildiz move; Real Madrid, PSG also in contact",
         "link": "https://thehardtackle.com/transfer-news/2026/12/28/arsenal-make-fresh-approach-for-kenan-yildiz-move-real-madrid-psg-also-in-contact",
-        "last_score": 68,
+        "last_score": 58,
         "last_reason": "Routine transfer speculation about future interest without a confirmed bid or decisive negotiation."
       },
       "title:arsenal make fresh approach for kenan yildiz move real madrid psg also in contact": {
-        "count": 1,
+        "count": 2,
         "title": "Arsenal make fresh approach for Kenan Yildiz move; Real Madrid, PSG also in contact",
         "link": "https://thehardtackle.com/transfer-news/2026/12/28/arsenal-make-fresh-approach-for-kenan-yildiz-move-real-madrid-psg-also-in-contact",
-        "last_score": 68,
+        "last_score": 58,
         "last_reason": "Routine transfer speculation about future interest without a confirmed bid or decisive negotiation."
       },
       "url:https://www.footballfancast.com/chelsea-josh-acheampong-was-even-better-than-pedro-vs-coventry": {
-        "count": 1,
+        "count": 2,
         "title": "9/10 Chelsea star won every single duel and was even better than Pedro vs Coventry",
         "link": "https://www.footballfancast.com/chelsea-josh-acheampong-was-even-better-than-pedro-vs-coventry",
-        "last_score": 58,
-        "last_reason": "Opinionated player performance review following a match, lacking major standalone news value."
+        "last_score": 43,
+        "last_reason": "Match performance reaction and player ratings review, which does not meet the high-value news threshold."
       },
       "title:9/10 chelsea star won every single duel and was even better than pedro vs coventry": {
-        "count": 1,
+        "count": 2,
         "title": "9/10 Chelsea star won every single duel and was even better than Pedro vs Coventry",
         "link": "https://www.footballfancast.com/chelsea-josh-acheampong-was-even-better-than-pedro-vs-coventry",
-        "last_score": 58,
-        "last_reason": "Opinionated player performance review following a match, lacking major standalone news value."
+        "last_score": 43,
+        "last_reason": "Match performance reaction and player ratings review, which does not meet the high-value news threshold."
       },
       "url:https://www.footballfancast.com/west-ham-now-in-talks-to-sign-aaron-ramsdale-their-new-best-player": {
-        "count": 1,
+        "count": 2,
         "title": "West Ham now in talks to sign \"incredible\" ex-Arsenal star who'd be their new best player",
         "link": "https://www.footballfancast.com/west-ham-now-in-talks-to-sign-aaron-ramsdale-their-new-best-player",
-        "last_score": 63,
-        "last_reason": "Vague transfer talks regarding an unnamed former Arsenal star without concrete details of a signed contract or formal bid."
+        "last_score": 53,
+        "last_reason": "Vague transfer rumour regarding talks without a concrete agreement or official bid."
       },
       "title:west ham now in talks to sign incredible ex-arsenal star whod be their new best player": {
-        "count": 1,
+        "count": 2,
         "title": "West Ham now in talks to sign \"incredible\" ex-Arsenal star who'd be their new best player",
         "link": "https://www.footballfancast.com/west-ham-now-in-talks-to-sign-aaron-ramsdale-their-new-best-player",
-        "last_score": 63,
-        "last_reason": "Vague transfer talks regarding an unnamed former Arsenal star without concrete details of a signed contract or formal bid."
+        "last_score": 53,
+        "last_reason": "Vague transfer rumour regarding talks without a concrete agreement or official bid."
+      },
+      "url:https://www.football365.com/news/liverpool-strike-agreement-second-january-signing-huge-blow-man-utd": {
+        "count": 1,
+        "title": "Liverpool strike agreement for potential second January signing in huge blow for Man Utd",
+        "link": "https://www.football365.com/news/liverpool-strike-agreement-second-january-signing-huge-blow-man-utd",
+        "last_score": 68,
+        "last_reason": "Report of a reported agreement to beat another club to a signing, but lacks official confirmation."
+      },
+      "title:liverpool strike agreement for potential second january signing in huge blow for man utd": {
+        "count": 1,
+        "title": "Liverpool strike agreement for potential second January signing in huge blow for Man Utd",
+        "link": "https://www.football365.com/news/liverpool-strike-agreement-second-january-signing-huge-blow-man-utd",
+        "last_score": 68,
+        "last_reason": "Report of a reported agreement to beat another club to a signing, but lacks official confirmation."
       }
     },
     "blacklist": {
@@ -34433,6 +34447,42 @@
         "link": "https://www.fourfourtwo.com/quiz/quiz-can-you-identify-these-clubs-from-just-their-sponsors",
         "rejections": 2,
         "reason": "Quiz content explicitly excluded from publication."
+      },
+      "url:https://thehardtackle.com/transfer-news/2026/12/28/arsenal-make-fresh-approach-for-kenan-yildiz-move-real-madrid-psg-also-in-contact": {
+        "title": "Arsenal make fresh approach for Kenan Yildiz move; Real Madrid, PSG also in contact",
+        "link": "https://thehardtackle.com/transfer-news/2026/12/28/arsenal-make-fresh-approach-for-kenan-yildiz-move-real-madrid-psg-also-in-contact",
+        "rejections": 2,
+        "reason": "Routine transfer speculation about future interest without a confirmed bid or decisive negotiation."
+      },
+      "title:arsenal make fresh approach for kenan yildiz move real madrid psg also in contact": {
+        "title": "Arsenal make fresh approach for Kenan Yildiz move; Real Madrid, PSG also in contact",
+        "link": "https://thehardtackle.com/transfer-news/2026/12/28/arsenal-make-fresh-approach-for-kenan-yildiz-move-real-madrid-psg-also-in-contact",
+        "rejections": 2,
+        "reason": "Routine transfer speculation about future interest without a confirmed bid or decisive negotiation."
+      },
+      "url:https://www.footballfancast.com/chelsea-josh-acheampong-was-even-better-than-pedro-vs-coventry": {
+        "title": "9/10 Chelsea star won every single duel and was even better than Pedro vs Coventry",
+        "link": "https://www.footballfancast.com/chelsea-josh-acheampong-was-even-better-than-pedro-vs-coventry",
+        "rejections": 2,
+        "reason": "Match performance reaction and player ratings review, which does not meet the high-value news threshold."
+      },
+      "title:9/10 chelsea star won every single duel and was even better than pedro vs coventry": {
+        "title": "9/10 Chelsea star won every single duel and was even better than Pedro vs Coventry",
+        "link": "https://www.footballfancast.com/chelsea-josh-acheampong-was-even-better-than-pedro-vs-coventry",
+        "rejections": 2,
+        "reason": "Match performance reaction and player ratings review, which does not meet the high-value news threshold."
+      },
+      "url:https://www.footballfancast.com/west-ham-now-in-talks-to-sign-aaron-ramsdale-their-new-best-player": {
+        "title": "West Ham now in talks to sign \"incredible\" ex-Arsenal star who'd be their new best player",
+        "link": "https://www.footballfancast.com/west-ham-now-in-talks-to-sign-aaron-ramsdale-their-new-best-player",
+        "rejections": 2,
+        "reason": "Vague transfer rumour regarding talks without a concrete agreement or official bid."
+      },
+      "title:west ham now in talks to sign incredible ex-arsenal star whod be their new best player": {
+        "title": "West Ham now in talks to sign \"incredible\" ex-Arsenal star who'd be their new best player",
+        "link": "https://www.footballfancast.com/west-ham-now-in-talks-to-sign-aaron-ramsdale-their-new-best-player",
+        "rejections": 2,
+        "reason": "Vague transfer rumour regarding talks without a concrete agreement or official bid."
       }
     }
   },
