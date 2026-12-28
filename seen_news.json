@@ -19231,32 +19231,32 @@
         "last_reason": "Vague speculation about Manchester United pushing to sign an unnamed player with general comments from Pochettino."
       },
       "url:https://as.com/futbol/primera/courtois-me-quedan-tres-o-cuatro-anos-jugando-f202612-n": {
-        "count": 1,
+        "count": 2,
         "title": "Courtois: “Me quedan tres o cuatro años jugando”",
         "link": "https://as.com/futbol/primera/courtois-me-quedan-tres-o-cuatro-anos-jugando-f202612-n",
         "last_score": 50,
-        "last_reason": "Routine player comments about his expected remaining years in football, lacking immediate major news value."
+        "last_reason": "Player's general comments in an interview about his future career timeline, lacking concrete news value."
       },
       "title:courtois me quedan tres o cuatro años jugando": {
-        "count": 1,
+        "count": 2,
         "title": "Courtois: “Me quedan tres o cuatro años jugando”",
         "link": "https://as.com/futbol/primera/courtois-me-quedan-tres-o-cuatro-anos-jugando-f202612-n",
         "last_score": 50,
-        "last_reason": "Routine player comments about his expected remaining years in football, lacking immediate major news value."
+        "last_reason": "Player's general comments in an interview about his future career timeline, lacking concrete news value."
       },
       "url:https://www.football365.com/news/man-utd-sign-loved-ex-pl-striker-double-deal-domino-pochettino-budget": {
-        "count": 1,
+        "count": 2,
         "title": "Man Utd signing ‘loved’ ex-PL striker ON if January ‘domino falls’ as Pochettino chooses top priority",
         "link": "https://www.football365.com/news/man-utd-sign-loved-ex-pl-striker-double-deal-domino-pochettino-budget",
-        "last_score": 48,
-        "last_reason": "Speculative transfer rumours regarding potential moves and hypothetical domino effects."
+        "last_score": 53,
+        "last_reason": "Speculative transfer report based on hypothetical scenarios and conditional 'domino' effects."
       },
       "title:man utd signing loved ex-pl striker on if january domino falls as pochettino chooses top priority": {
-        "count": 1,
+        "count": 2,
         "title": "Man Utd signing ‘loved’ ex-PL striker ON if January ‘domino falls’ as Pochettino chooses top priority",
         "link": "https://www.football365.com/news/man-utd-sign-loved-ex-pl-striker-double-deal-domino-pochettino-budget",
-        "last_score": 48,
-        "last_reason": "Speculative transfer rumours regarding potential moves and hypothetical domino effects."
+        "last_score": 53,
+        "last_reason": "Speculative transfer report based on hypothetical scenarios and conditional 'domino' effects."
       }
     },
     "blacklist": {
@@ -35279,22 +35279,32 @@
         "link": "https://www.football365.com/news/man-utd-pushing-sign-tottenham-flop-conor-gallagher-pochettino-wants-him",
         "rejections": 2,
         "reason": "Vague speculation about Manchester United pushing to sign an unnamed player with general comments from Pochettino."
+      },
+      "url:https://as.com/futbol/primera/courtois-me-quedan-tres-o-cuatro-anos-jugando-f202612-n": {
+        "title": "Courtois: “Me quedan tres o cuatro años jugando”",
+        "link": "https://as.com/futbol/primera/courtois-me-quedan-tres-o-cuatro-anos-jugando-f202612-n",
+        "rejections": 2,
+        "reason": "Player's general comments in an interview about his future career timeline, lacking concrete news value."
+      },
+      "title:courtois me quedan tres o cuatro años jugando": {
+        "title": "Courtois: “Me quedan tres o cuatro años jugando”",
+        "link": "https://as.com/futbol/primera/courtois-me-quedan-tres-o-cuatro-anos-jugando-f202612-n",
+        "rejections": 2,
+        "reason": "Player's general comments in an interview about his future career timeline, lacking concrete news value."
+      },
+      "url:https://www.football365.com/news/man-utd-sign-loved-ex-pl-striker-double-deal-domino-pochettino-budget": {
+        "title": "Man Utd signing ‘loved’ ex-PL striker ON if January ‘domino falls’ as Pochettino chooses top priority",
+        "link": "https://www.football365.com/news/man-utd-sign-loved-ex-pl-striker-double-deal-domino-pochettino-budget",
+        "rejections": 2,
+        "reason": "Speculative transfer report based on hypothetical scenarios and conditional 'domino' effects."
+      },
+      "title:man utd signing loved ex-pl striker on if january domino falls as pochettino chooses top priority": {
+        "title": "Man Utd signing ‘loved’ ex-PL striker ON if January ‘domino falls’ as Pochettino chooses top priority",
+        "link": "https://www.football365.com/news/man-utd-sign-loved-ex-pl-striker-double-deal-domino-pochettino-budget",
+        "rejections": 2,
+        "reason": "Speculative transfer report based on hypothetical scenarios and conditional 'domino' effects."
       }
     }
-  },
-  "https://football-italia.net/newspaper-milan-top-3-targets-replace-gila": {
-    "title": "Newspaper names Milan’s three top targets to replace Gila",
-    "normalized_title": "newspaper names milans three top targets to replace gila",
-    "source": "Football Italia",
-    "published": "2026-12-21T10:33:38+00:00",
-    "sent_at": "2026-12-21T10:41:18.832883+00:00"
-  },
-  "https://www.football365.com/news/liverpool-alejandro-balde-man-utd-transfer-decision-offer-confirmed": {
-    "title": "Alejandro Balde reaches Liverpool, Man Utd transfer decision after offer is confirmed",
-    "normalized_title": "alejandro balde reaches liverpool man utd transfer decision after offer is confirmed",
-    "source": "Football365",
-    "published": "2026-12-21T10:36:57+00:00",
-    "sent_at": "2026-12-21T10:41:25.510919+00:00"
   },
   "https://as.com/futbol/primera/apelacion-retira-la-multa-al-barca-por-julian-alvarez-f202612-n": {
     "title": "Apelación retira la multa al Barça por Julián Álvarez",
