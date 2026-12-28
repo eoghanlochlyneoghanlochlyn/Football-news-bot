@@ -18363,18 +18363,32 @@
         "last_reason": "The summary describes a routine match result and performance against Coventry rather than a major news event meeting the publication threshold."
       },
       "url:https://frenchfootballweekly.com/2026/12/27/almost-surreal-laimer-hallucinates-the-situation-at-bayern-munich": {
-        "count": 1,
+        "count": 2,
         "title": "“Almost surreal”: Laimer hallucinates the situation at Bayern Munich",
         "link": "https://frenchfootballweekly.com/2026/12/27/almost-surreal-laimer-hallucinates-the-situation-at-bayern-munich",
-        "last_score": 43,
-        "last_reason": "The summary only contains routine player quotes and reflections on a current injury without providing significant new medical or availability updates."
+        "last_score": 63,
+        "last_reason": "Mentions injury status but lacks specific new details on recovery timeline or team impact to meet the publication threshold."
       },
       "title:almost surreal laimer hallucinates the situation at bayern munich": {
-        "count": 1,
+        "count": 2,
         "title": "“Almost surreal”: Laimer hallucinates the situation at Bayern Munich",
         "link": "https://frenchfootballweekly.com/2026/12/27/almost-surreal-laimer-hallucinates-the-situation-at-bayern-munich",
-        "last_score": 43,
-        "last_reason": "The summary only contains routine player quotes and reflections on a current injury without providing significant new medical or availability updates."
+        "last_score": 63,
+        "last_reason": "Mentions injury status but lacks specific new details on recovery timeline or team impact to meet the publication threshold."
+      },
+      "url:https://as.com/us/videos/vinicius-jr-aprovecha-al-maximo-las-vacaciones-y-le-es-visto-jugando-futbol-en-la-playa-f202612-v": {
+        "count": 1,
+        "title": "Vinicius Jr. aprovecha al máximo las vacaciones y le es visto jugando futbol en la playa",
+        "link": "https://as.com/us/videos/vinicius-jr-aprovecha-al-maximo-las-vacaciones-y-le-es-visto-jugando-futbol-en-la-playa-f202612-v",
+        "last_score": 20,
+        "last_reason": "Routine training or vacation update about a player, lacking material news value."
+      },
+      "title:vinicius jr aprovecha al máximo las vacaciones y le es visto jugando futbol en la playa": {
+        "count": 1,
+        "title": "Vinicius Jr. aprovecha al máximo las vacaciones y le es visto jugando futbol en la playa",
+        "link": "https://as.com/us/videos/vinicius-jr-aprovecha-al-maximo-las-vacaciones-y-le-es-visto-jugando-futbol-en-la-playa-f202612-v",
+        "last_score": 20,
+        "last_reason": "Routine training or vacation update about a player, lacking material news value."
       }
     },
     "blacklist": {
@@ -33641,6 +33655,18 @@
         "link": "https://frenchfootballweekly.com/2026/12/27/joao-pedro-wakes-up-chelsea",
         "rejections": 2,
         "reason": "The summary describes a routine match result and performance against Coventry rather than a major news event meeting the publication threshold."
+      },
+      "url:https://frenchfootballweekly.com/2026/12/27/almost-surreal-laimer-hallucinates-the-situation-at-bayern-munich": {
+        "title": "“Almost surreal”: Laimer hallucinates the situation at Bayern Munich",
+        "link": "https://frenchfootballweekly.com/2026/12/27/almost-surreal-laimer-hallucinates-the-situation-at-bayern-munich",
+        "rejections": 2,
+        "reason": "Mentions injury status but lacks specific new details on recovery timeline or team impact to meet the publication threshold."
+      },
+      "title:almost surreal laimer hallucinates the situation at bayern munich": {
+        "title": "“Almost surreal”: Laimer hallucinates the situation at Bayern Munich",
+        "link": "https://frenchfootballweekly.com/2026/12/27/almost-surreal-laimer-hallucinates-the-situation-at-bayern-munich",
+        "rejections": 2,
+        "reason": "Mentions injury status but lacks specific new details on recovery timeline or team impact to meet the publication threshold."
       }
     }
   },
