@@ -20503,6 +20503,20 @@
         "link": "https://www.footballfancast.com/crystal-palace-contact-baris-yilmaz-galatasaray-january",
         "last_score": 50,
         "last_reason": "Vague transfer report about Crystal Palace making contact over a forward without concrete details or official confirmation."
+      },
+      "url:https://football-italia.net/ranieri-new-coach-italy-right-track-roma-tense": {
+        "count": 1,
+        "title": "Ranieri on possibility of new coaching role, Italy on right track and Roma tension",
+        "link": "https://football-italia.net/ranieri-new-coach-italy-right-track-roma-tense",
+        "last_score": 65,
+        "last_reason": "Routine interview comments from Claudio Ranieri addressing past roles and general future speculation without any new managerial appointment or official decision."
+      },
+      "title:ranieri on possibility of new coaching role italy on right track and roma tension": {
+        "count": 1,
+        "title": "Ranieri on possibility of new coaching role, Italy on right track and Roma tension",
+        "link": "https://football-italia.net/ranieri-new-coach-italy-right-track-roma-tense",
+        "last_score": 65,
+        "last_reason": "Routine interview comments from Claudio Ranieri addressing past roles and general future speculation without any new managerial appointment or official decision."
       }
     },
     "blacklist": {
@@ -39706,5 +39720,12 @@
     "source": "CaughtOffside",
     "published": "2026-12-28T18:00:00+00:00",
     "sent_at": "2026-12-28T18:01:49.162994+00:00"
+  },
+  "https://www.footballfancast.com/sunderland-enter-january-transfer-race-amad-diallo-man-utd": {
+    "title": "Sunderland enter January race to sign 25-cap star who Man Utd are prepared to sell",
+    "normalized_title": "sunderland enter january race to sign 25-cap star who man utd are prepared to sell",
+    "source": "FootballFanCast",
+    "published": "2026-12-28T18:11:19+00:00",
+    "sent_at": "2026-12-28T18:16:16.709077+00:00"
   }
 }
