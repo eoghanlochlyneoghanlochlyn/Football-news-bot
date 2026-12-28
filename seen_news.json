@@ -20757,18 +20757,32 @@
         "last_reason": "The summary is a clickbait headline teaser lacking specific details on any finalized decision or concrete bid."
       },
       "url:https://bulinews.com/makes-sense-matthaus-backs-bayern-move-for-rashford": {
-        "count": 1,
+        "count": 2,
         "title": "\"It makes sense\" – Matthäus backs Bayern move for Rashford",
         "link": "https://bulinews.com/makes-sense-matthaus-backs-bayern-move-for-rashford",
-        "last_score": 48,
-        "last_reason": "Routine pundit opinion and speculation on a potential transfer link, lacking any official club action or confirmed bid."
+        "last_score": 43,
+        "last_reason": "Routine pundit opinion and speculation linking a player to a club without confirmed talks or bids."
       },
       "title:it makes sense – matthäus backs bayern move for rashford": {
-        "count": 1,
+        "count": 2,
         "title": "\"It makes sense\" – Matthäus backs Bayern move for Rashford",
         "link": "https://bulinews.com/makes-sense-matthaus-backs-bayern-move-for-rashford",
+        "last_score": 43,
+        "last_reason": "Routine pundit opinion and speculation linking a player to a club without confirmed talks or bids."
+      },
+      "url:https://as.com/futbol/videos/el-feo-gesto-de-los-jugadores-franceses-tras-ganar-al-barcelona-en-los-cuartos-de-laliga-futures-f202612-v": {
+        "count": 1,
+        "title": "El feo gesto de los jugadores franceses tras ganar al Barcelona en los cuartos de LaLiga Futures",
+        "link": "https://as.com/futbol/videos/el-feo-gesto-de-los-jugadores-franceses-tras-ganar-al-barcelona-en-los-cuartos-de-laliga-futures-f202612-v",
         "last_score": 48,
-        "last_reason": "Routine pundit opinion and speculation on a potential transfer link, lacking any official club action or confirmed bid."
+        "last_reason": "Youth tournament incident report lacking material impact on senior team competitions or major governance."
+      },
+      "title:el feo gesto de los jugadores franceses tras ganar al barcelona en los cuartos de laliga futures": {
+        "count": 1,
+        "title": "El feo gesto de los jugadores franceses tras ganar al Barcelona en los cuartos de LaLiga Futures",
+        "link": "https://as.com/futbol/videos/el-feo-gesto-de-los-jugadores-franceses-tras-ganar-al-barcelona-en-los-cuartos-de-laliga-futures-f202612-v",
+        "last_score": 48,
+        "last_reason": "Youth tournament incident report lacking material impact on senior team competitions or major governance."
       }
     },
     "blacklist": {
@@ -38051,6 +38065,18 @@
         "link": "https://www.football365.com/news/man-utd-move-spurs-star-blocked-de-zerbi-three-other-january-transfers-ruled-out",
         "rejections": 2,
         "reason": "The summary is a clickbait headline teaser lacking specific details on any finalized decision or concrete bid."
+      },
+      "url:https://bulinews.com/makes-sense-matthaus-backs-bayern-move-for-rashford": {
+        "title": "\"It makes sense\" – Matthäus backs Bayern move for Rashford",
+        "link": "https://bulinews.com/makes-sense-matthaus-backs-bayern-move-for-rashford",
+        "rejections": 2,
+        "reason": "Routine pundit opinion and speculation linking a player to a club without confirmed talks or bids."
+      },
+      "title:it makes sense – matthäus backs bayern move for rashford": {
+        "title": "\"It makes sense\" – Matthäus backs Bayern move for Rashford",
+        "link": "https://bulinews.com/makes-sense-matthaus-backs-bayern-move-for-rashford",
+        "rejections": 2,
+        "reason": "Routine pundit opinion and speculation linking a player to a club without confirmed talks or bids."
       }
     }
   },
