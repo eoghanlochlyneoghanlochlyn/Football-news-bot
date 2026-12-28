@@ -19469,18 +19469,32 @@
         "last_reason": "Generic headline and summary discussing speculative sack race status without specific actionable news or official confirmation."
       },
       "url:https://www.football365.com/news/tottenham-accelerate-sign-chosen-top-striker-target-january-verdict-reached-joining": {
-        "count": 1,
+        "count": 2,
         "title": "Tottenham ‘accelerate’ to sign chosen top striker target in January with verdict reached on joining",
         "link": "https://www.football365.com/news/tottenham-accelerate-sign-chosen-top-striker-target-january-verdict-reached-joining",
         "last_score": 50,
-        "last_reason": "Vague transfer speculation regarding Tottenham accelerating a move for Samu Omorodion without a confirmed bid or advanced formal agreement."
+        "last_reason": "Vague speculative report about plans to accelerate a move for a striker with no concrete bid or agreement."
       },
       "title:tottenham accelerate to sign chosen top striker target in january with verdict reached on joining": {
-        "count": 1,
+        "count": 2,
         "title": "Tottenham ‘accelerate’ to sign chosen top striker target in January with verdict reached on joining",
         "link": "https://www.football365.com/news/tottenham-accelerate-sign-chosen-top-striker-target-january-verdict-reached-joining",
         "last_score": 50,
-        "last_reason": "Vague transfer speculation regarding Tottenham accelerating a move for Samu Omorodion without a confirmed bid or advanced formal agreement."
+        "last_reason": "Vague speculative report about plans to accelerate a move for a striker with no concrete bid or agreement."
+      },
+      "url:https://www.bbc.co.uk/sport/football/articles/c64gg9rz24pxo": {
+        "count": 1,
+        "title": "McNulty's Premier League half-term report: How have teams fared so far?",
+        "link": "https://www.bbc.co.uk/sport/football/articles/c64gg9rz24pxo",
+        "last_score": 30,
+        "last_reason": "Generic opinion and half-term analysis article, lacking any concrete news event."
+      },
+      "title:mcnultys premier league half-term report how have teams fared so far": {
+        "count": 1,
+        "title": "McNulty's Premier League half-term report: How have teams fared so far?",
+        "link": "https://www.bbc.co.uk/sport/football/articles/c64gg9rz24pxo",
+        "last_score": 30,
+        "last_reason": "Generic opinion and half-term analysis article, lacking any concrete news event."
       }
     },
     "blacklist": {
@@ -35695,22 +35709,20 @@
         "link": "https://www.football365.com/news/premier-league-winners-losers-arbeloa-moyes-sacks-arsenal",
         "rejections": 2,
         "reason": "Generic headline and summary discussing speculative sack race status without specific actionable news or official confirmation."
+      },
+      "url:https://www.football365.com/news/tottenham-accelerate-sign-chosen-top-striker-target-january-verdict-reached-joining": {
+        "title": "Tottenham ‘accelerate’ to sign chosen top striker target in January with verdict reached on joining",
+        "link": "https://www.football365.com/news/tottenham-accelerate-sign-chosen-top-striker-target-january-verdict-reached-joining",
+        "rejections": 2,
+        "reason": "Vague speculative report about plans to accelerate a move for a striker with no concrete bid or agreement."
+      },
+      "title:tottenham accelerate to sign chosen top striker target in january with verdict reached on joining": {
+        "title": "Tottenham ‘accelerate’ to sign chosen top striker target in January with verdict reached on joining",
+        "link": "https://www.football365.com/news/tottenham-accelerate-sign-chosen-top-striker-target-january-verdict-reached-joining",
+        "rejections": 2,
+        "reason": "Vague speculative report about plans to accelerate a move for a striker with no concrete bid or agreement."
       }
     }
-  },
-  "https://football-italia.net/roma-1-week-off-3-losses-fans-boos": {
-    "title": "Roma given a week off after three straight defeats and fans’ boos",
-    "normalized_title": "roma given a week off after three straight defeats and fans boos",
-    "source": "Football Italia",
-    "published": "2026-12-21T12:06:07+00:00",
-    "sent_at": "2026-12-21T12:11:05.614935+00:00"
-  },
-  "https://www.footballfancast.com/ipswich-keen-on-appointing-vitor-pereira-manager-gary-o-neil": {
-    "title": "Ipswich keen on appointing 4-3-3 O'Neil replacement who's won eight trophies",
-    "normalized_title": "ipswich keen on appointing 4-3-3 oneil replacement whos won eight trophies",
-    "source": "FootballFanCast",
-    "published": "2026-12-21T12:10:12+00:00",
-    "sent_at": "2026-12-21T12:11:15.471712+00:00"
   },
   "https://www.football365.com/news/liverpool-submit-offer-real-madrid-endrick-mourinho-reacts": {
     "title": "Liverpool ‘submit offer’ for Real Madrid star as Jose Mourinho reacts to potential exit",
