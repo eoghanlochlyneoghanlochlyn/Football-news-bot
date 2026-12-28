@@ -19959,18 +19959,32 @@
         "last_reason": "Routine match preview, predictions, and probable lineups."
       },
       "url:https://thehardtackle.com/round-up/2026/12/28/hull-city-vs-leeds-united-preview-prediction-probable-lineups-tactics-team-news-key-stats": {
-        "count": 1,
+        "count": 2,
         "title": "Hull City vs Leeds United Preview: Prediction, Probable Lineups, Tactics, Team News & Key Stats",
         "link": "https://thehardtackle.com/round-up/2026/12/28/hull-city-vs-leeds-united-preview-prediction-probable-lineups-tactics-team-news-key-stats",
         "last_score": 10,
-        "last_reason": "Routine match preview, predictions, and probable lineups."
+        "last_reason": "Routine match preview containing predicted lineups and tactics, explicitly excluded."
       },
       "title:hull city vs leeds united preview prediction probable lineups tactics team news & key stats": {
-        "count": 1,
+        "count": 2,
         "title": "Hull City vs Leeds United Preview: Prediction, Probable Lineups, Tactics, Team News & Key Stats",
         "link": "https://thehardtackle.com/round-up/2026/12/28/hull-city-vs-leeds-united-preview-prediction-probable-lineups-tactics-team-news-key-stats",
         "last_score": 10,
-        "last_reason": "Routine match preview, predictions, and probable lineups."
+        "last_reason": "Routine match preview containing predicted lineups and tactics, explicitly excluded."
+      },
+      "url:https://www.fourfourtwo.com/tactic/why-arsenal-need-to-be-more-like-hull-city-to-save-their-premier-league-title-defence": {
+        "count": 1,
+        "title": "Why Arsenal need to be more like Hull City to save their Premier League title defence",
+        "link": "https://www.fourfourtwo.com/tactic/why-arsenal-need-to-be-more-like-hull-city-to-save-their-premier-league-title-defence",
+        "last_score": 18,
+        "last_reason": "Opinion piece/tactical analysis regarding Arsenal's performance and strategy."
+      },
+      "title:why arsenal need to be more like hull city to save their premier league title defence": {
+        "count": 1,
+        "title": "Why Arsenal need to be more like Hull City to save their Premier League title defence",
+        "link": "https://www.fourfourtwo.com/tactic/why-arsenal-need-to-be-more-like-hull-city-to-save-their-premier-league-title-defence",
+        "last_score": 18,
+        "last_reason": "Opinion piece/tactical analysis regarding Arsenal's performance and strategy."
       }
     },
     "blacklist": {
@@ -36569,6 +36583,18 @@
         "link": "https://thehardtackle.com/round-up/2026/12/28/everton-vs-manchester-city-preview-prediction-probable-lineups-tactics-team-news-key-stats",
         "rejections": 2,
         "reason": "Routine match preview, predictions, and probable lineups."
+      },
+      "url:https://thehardtackle.com/round-up/2026/12/28/hull-city-vs-leeds-united-preview-prediction-probable-lineups-tactics-team-news-key-stats": {
+        "title": "Hull City vs Leeds United Preview: Prediction, Probable Lineups, Tactics, Team News & Key Stats",
+        "link": "https://thehardtackle.com/round-up/2026/12/28/hull-city-vs-leeds-united-preview-prediction-probable-lineups-tactics-team-news-key-stats",
+        "rejections": 2,
+        "reason": "Routine match preview containing predicted lineups and tactics, explicitly excluded."
+      },
+      "title:hull city vs leeds united preview prediction probable lineups tactics team news & key stats": {
+        "title": "Hull City vs Leeds United Preview: Prediction, Probable Lineups, Tactics, Team News & Key Stats",
+        "link": "https://thehardtackle.com/round-up/2026/12/28/hull-city-vs-leeds-united-preview-prediction-probable-lineups-tactics-team-news-key-stats",
+        "rejections": 2,
+        "reason": "Routine match preview containing predicted lineups and tactics, explicitly excluded."
       }
     }
   },
@@ -38699,5 +38725,12 @@
     "source": "Football Italia",
     "published": "2026-12-28T15:13:43+00:00",
     "sent_at": "2026-12-28T15:16:41.878791+00:00"
+  },
+  "https://frenchfootballweekly.com/2026/12/28/a-new-coach-for-algeria": {
+    "title": "A new coach for Algeria!",
+    "normalized_title": "a new coach for algeria",
+    "source": "French Football Weekly",
+    "published": "2026-12-28T15:20:21+00:00",
+    "sent_at": "2026-12-28T15:21:24.882532+00:00"
   }
 }
