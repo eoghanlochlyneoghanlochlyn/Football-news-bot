@@ -20743,18 +20743,32 @@
         "last_reason": "Speculative transfer report regarding Tottenham's interest in Eintracht Frankfurt's striker."
       },
       "url:https://www.football365.com/news/man-utd-move-spurs-star-blocked-de-zerbi-three-other-january-transfers-ruled-out": {
-        "count": 1,
+        "count": 2,
         "title": "De Zerbi reveals decision on selling £35m Spurs star to Man Utd as three other January transfers ruled out",
         "link": "https://www.football365.com/news/man-utd-move-spurs-star-blocked-de-zerbi-three-other-january-transfers-ruled-out",
         "last_score": 58,
-        "last_reason": "Routine manager comments on potential transfer speculation and rumors."
+        "last_reason": "The summary is a clickbait headline teaser lacking specific details on any finalized decision or concrete bid."
       },
       "title:de zerbi reveals decision on selling £35m spurs star to man utd as three other january transfers ruled out": {
-        "count": 1,
+        "count": 2,
         "title": "De Zerbi reveals decision on selling £35m Spurs star to Man Utd as three other January transfers ruled out",
         "link": "https://www.football365.com/news/man-utd-move-spurs-star-blocked-de-zerbi-three-other-january-transfers-ruled-out",
         "last_score": 58,
-        "last_reason": "Routine manager comments on potential transfer speculation and rumors."
+        "last_reason": "The summary is a clickbait headline teaser lacking specific details on any finalized decision or concrete bid."
+      },
+      "url:https://bulinews.com/makes-sense-matthaus-backs-bayern-move-for-rashford": {
+        "count": 1,
+        "title": "\"It makes sense\" – Matthäus backs Bayern move for Rashford",
+        "link": "https://bulinews.com/makes-sense-matthaus-backs-bayern-move-for-rashford",
+        "last_score": 48,
+        "last_reason": "Routine pundit opinion and speculation on a potential transfer link, lacking any official club action or confirmed bid."
+      },
+      "title:it makes sense – matthäus backs bayern move for rashford": {
+        "count": 1,
+        "title": "\"It makes sense\" – Matthäus backs Bayern move for Rashford",
+        "link": "https://bulinews.com/makes-sense-matthaus-backs-bayern-move-for-rashford",
+        "last_score": 48,
+        "last_reason": "Routine pundit opinion and speculation on a potential transfer link, lacking any official club action or confirmed bid."
       }
     },
     "blacklist": {
@@ -38025,6 +38039,18 @@
         "link": "https://www.caughtoffside.com/2026/12/28/euro-outfits-latest-decision-could-open-the-door-for-tottenham-to-sign-13-goal-striker",
         "rejections": 2,
         "reason": "Speculative transfer report regarding Tottenham's interest in Eintracht Frankfurt's striker."
+      },
+      "url:https://www.football365.com/news/man-utd-move-spurs-star-blocked-de-zerbi-three-other-january-transfers-ruled-out": {
+        "title": "De Zerbi reveals decision on selling £35m Spurs star to Man Utd as three other January transfers ruled out",
+        "link": "https://www.football365.com/news/man-utd-move-spurs-star-blocked-de-zerbi-three-other-january-transfers-ruled-out",
+        "rejections": 2,
+        "reason": "The summary is a clickbait headline teaser lacking specific details on any finalized decision or concrete bid."
+      },
+      "title:de zerbi reveals decision on selling £35m spurs star to man utd as three other january transfers ruled out": {
+        "title": "De Zerbi reveals decision on selling £35m Spurs star to Man Utd as three other January transfers ruled out",
+        "link": "https://www.football365.com/news/man-utd-move-spurs-star-blocked-de-zerbi-three-other-january-transfers-ruled-out",
+        "rejections": 2,
+        "reason": "The summary is a clickbait headline teaser lacking specific details on any finalized decision or concrete bid."
       }
     }
   },
@@ -40162,5 +40188,12 @@
     "source": "Football Italia",
     "published": "2026-12-28T19:06:14+00:00",
     "sent_at": "2026-12-28T19:11:15.361310+00:00"
+  },
+  "https://football-italia.net/rabiot-not-ready-for-milan-comeback-jan-2": {
+    "title": "Rabiot not ready for Milan comeback on January 2",
+    "normalized_title": "rabiot not ready for milan comeback on january 2",
+    "source": "Football Italia",
+    "published": "2026-12-28T19:41:09+00:00",
+    "sent_at": "2026-12-28T19:46:12.670952+00:00"
   }
 }
