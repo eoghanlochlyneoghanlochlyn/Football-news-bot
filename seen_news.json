@@ -19679,18 +19679,18 @@
         "last_reason": "Vague transfer speculation regarding a frustrated player wanting to join Liverpool over Manchester United."
       },
       "url:https://thehardtackle.com/transfer-news/2026/12/28/arsenal-set-to-be-priced-out-of-move-for-vinicius-junior": {
-        "count": 1,
+        "count": 2,
         "title": "Arsenal set to be priced out of move for Vinicius Junior",
         "link": "https://thehardtackle.com/transfer-news/2026/12/28/arsenal-set-to-be-priced-out-of-move-for-vinicius-junior",
-        "last_score": 58,
-        "last_reason": "Routine speculative transfer report about Arsenal being priced out of a move for Vinicius Junior."
+        "last_score": 48,
+        "last_reason": "Routine transfer speculation about wage demands and affordability without a concrete bid or negotiation."
       },
       "title:arsenal set to be priced out of move for vinicius junior": {
-        "count": 1,
+        "count": 2,
         "title": "Arsenal set to be priced out of move for Vinicius Junior",
         "link": "https://thehardtackle.com/transfer-news/2026/12/28/arsenal-set-to-be-priced-out-of-move-for-vinicius-junior",
-        "last_score": 58,
-        "last_reason": "Routine speculative transfer report about Arsenal being priced out of a move for Vinicius Junior."
+        "last_score": 48,
+        "last_reason": "Routine transfer speculation about wage demands and affordability without a concrete bid or negotiation."
       },
       "url:https://thehardtackle.com/transfer-news/2026/12/28/as-monaco-marseille-keen-on-signing-jayden-danns": {
         "count": 1,
@@ -19721,32 +19721,32 @@
         "last_reason": "Vague transfer speculation regarding Arsenal working on a deal for Roberto Fernandez."
       },
       "url:https://thehardtackle.com/transfer-news/2026/12/28/brajan-gruda-keen-on-joining-liverpool-wants-to-play-alongside-florian-wirtz": {
-        "count": 1,
+        "count": 2,
         "title": "Brajan Gruda keen on joining Liverpool, wants to play alongside Florian Wirtz",
         "link": "https://thehardtackle.com/transfer-news/2026/12/28/brajan-gruda-keen-on-joining-liverpool-wants-to-play-alongside-florian-wirtz",
-        "last_score": 48,
-        "last_reason": "Speculative report regarding a player's personal desire to join a club with no concrete negotiation or agreement mentioned."
+        "last_score": 43,
+        "last_reason": "Speculative transfer interest and player openness without official club negotiations or bids."
       },
       "title:brajan gruda keen on joining liverpool wants to play alongside florian wirtz": {
-        "count": 1,
+        "count": 2,
         "title": "Brajan Gruda keen on joining Liverpool, wants to play alongside Florian Wirtz",
         "link": "https://thehardtackle.com/transfer-news/2026/12/28/brajan-gruda-keen-on-joining-liverpool-wants-to-play-alongside-florian-wirtz",
-        "last_score": 48,
-        "last_reason": "Speculative report regarding a player's personal desire to join a club with no concrete negotiation or agreement mentioned."
+        "last_score": 43,
+        "last_reason": "Speculative transfer interest and player openness without official club negotiations or bids."
       },
       "url:https://www.101greatgoals.com/news/tip-of-the-day-lions-to-beat-giants-in-key-nfc-clash": {
-        "count": 1,
+        "count": 2,
         "title": "Tip of the Day: Lions to beat Giants in key NFC clash",
         "link": "https://www.101greatgoals.com/news/tip-of-the-day-lions-to-beat-giants-in-key-nfc-clash",
         "last_score": 10,
-        "last_reason": "NFL match preview/tip which is irrelevant to football and falls under prohibited match previews."
+        "last_reason": "Non-football content regarding American football betting tips."
       },
       "title:tip of the day lions to beat giants in key nfc clash": {
-        "count": 1,
+        "count": 2,
         "title": "Tip of the Day: Lions to beat Giants in key NFC clash",
         "link": "https://www.101greatgoals.com/news/tip-of-the-day-lions-to-beat-giants-in-key-nfc-clash",
         "last_score": 10,
-        "last_reason": "NFL match preview/tip which is irrelevant to football and falls under prohibited match previews."
+        "last_reason": "Non-football content regarding American football betting tips."
       }
     },
     "blacklist": {
@@ -36141,15 +36141,44 @@
         "link": "https://www.football365.com/news/alejandro-balde-liverpool-over-man-utd-barcelona-decision-hansi-flick",
         "rejections": 2,
         "reason": "Vague transfer speculation regarding a frustrated player wanting to join Liverpool over Manchester United."
+      },
+      "url:https://thehardtackle.com/transfer-news/2026/12/28/arsenal-set-to-be-priced-out-of-move-for-vinicius-junior": {
+        "title": "Arsenal set to be priced out of move for Vinicius Junior",
+        "link": "https://thehardtackle.com/transfer-news/2026/12/28/arsenal-set-to-be-priced-out-of-move-for-vinicius-junior",
+        "rejections": 2,
+        "reason": "Routine transfer speculation about wage demands and affordability without a concrete bid or negotiation."
+      },
+      "title:arsenal set to be priced out of move for vinicius junior": {
+        "title": "Arsenal set to be priced out of move for Vinicius Junior",
+        "link": "https://thehardtackle.com/transfer-news/2026/12/28/arsenal-set-to-be-priced-out-of-move-for-vinicius-junior",
+        "rejections": 2,
+        "reason": "Routine transfer speculation about wage demands and affordability without a concrete bid or negotiation."
+      },
+      "url:https://thehardtackle.com/transfer-news/2026/12/28/brajan-gruda-keen-on-joining-liverpool-wants-to-play-alongside-florian-wirtz": {
+        "title": "Brajan Gruda keen on joining Liverpool, wants to play alongside Florian Wirtz",
+        "link": "https://thehardtackle.com/transfer-news/2026/12/28/brajan-gruda-keen-on-joining-liverpool-wants-to-play-alongside-florian-wirtz",
+        "rejections": 2,
+        "reason": "Speculative transfer interest and player openness without official club negotiations or bids."
+      },
+      "title:brajan gruda keen on joining liverpool wants to play alongside florian wirtz": {
+        "title": "Brajan Gruda keen on joining Liverpool, wants to play alongside Florian Wirtz",
+        "link": "https://thehardtackle.com/transfer-news/2026/12/28/brajan-gruda-keen-on-joining-liverpool-wants-to-play-alongside-florian-wirtz",
+        "rejections": 2,
+        "reason": "Speculative transfer interest and player openness without official club negotiations or bids."
+      },
+      "url:https://www.101greatgoals.com/news/tip-of-the-day-lions-to-beat-giants-in-key-nfc-clash": {
+        "title": "Tip of the Day: Lions to beat Giants in key NFC clash",
+        "link": "https://www.101greatgoals.com/news/tip-of-the-day-lions-to-beat-giants-in-key-nfc-clash",
+        "rejections": 2,
+        "reason": "Non-football content regarding American football betting tips."
+      },
+      "title:tip of the day lions to beat giants in key nfc clash": {
+        "title": "Tip of the Day: Lions to beat Giants in key NFC clash",
+        "link": "https://www.101greatgoals.com/news/tip-of-the-day-lions-to-beat-giants-in-key-nfc-clash",
+        "rejections": 2,
+        "reason": "Non-football content regarding American football betting tips."
       }
     }
-  },
-  "https://football-italia.net/supercoppa-italiana-inter-lazio-san-siro-rules": {
-    "title": "Supercoppa Italiana: Why Inter vs Lazio is at San Siro, extra time and penalty rules",
-    "normalized_title": "supercoppa italiana why inter vs lazio is at san siro extra time and penalty rules",
-    "source": "Football Italia",
-    "published": "2026-12-21T13:16:08+00:00",
-    "sent_at": "2026-12-21T13:21:31.219316+00:00"
   },
   "https://www.bbc.co.uk/sport/football/articles/cwp99rp8emgzo": {
     "title": "England assistant Barry on Ipswich job shortlist",
