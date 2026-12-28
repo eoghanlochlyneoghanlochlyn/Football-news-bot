@@ -20351,18 +20351,18 @@
         "last_reason": "Reports ongoing discussions and comments from a director regarding a potential transfer valuation, but no formal agreement or signed transfer has occurred."
       },
       "url:https://bulinews.com/german-source-confirms-dortmund-interest-lazio-midfielder": {
-        "count": 1,
+        "count": 2,
         "title": "German source confirms Dortmund's interest in Lazio midfielder",
         "link": "https://bulinews.com/german-source-confirms-dortmund-interest-lazio-midfielder",
-        "last_score": 40,
-        "last_reason": "Vague mention of interest in a midfielder without details of a concrete offer, negotiation, or official development."
+        "last_score": 45,
+        "last_reason": "Routine transfer interest without a confirmed bid, agreement, or advanced negotiation."
       },
       "title:german source confirms dortmunds interest in lazio midfielder": {
-        "count": 1,
+        "count": 2,
         "title": "German source confirms Dortmund's interest in Lazio midfielder",
         "link": "https://bulinews.com/german-source-confirms-dortmund-interest-lazio-midfielder",
-        "last_score": 40,
-        "last_reason": "Vague mention of interest in a midfielder without details of a concrete offer, negotiation, or official development."
+        "last_score": 45,
+        "last_reason": "Routine transfer interest without a confirmed bid, agreement, or advanced negotiation."
       }
     },
     "blacklist": {
@@ -37285,15 +37285,20 @@
         "link": "https://frenchfootballweekly.com/2026/12/28/lecce-wants-to-entrust-its-bench-to-leonardo-bonucci",
         "rejections": 2,
         "reason": "Speculative report that a club wants to hire a retired player as head coach, with no official appointment confirmed in the text."
+      },
+      "url:https://bulinews.com/german-source-confirms-dortmund-interest-lazio-midfielder": {
+        "title": "German source confirms Dortmund's interest in Lazio midfielder",
+        "link": "https://bulinews.com/german-source-confirms-dortmund-interest-lazio-midfielder",
+        "rejections": 2,
+        "reason": "Routine transfer interest without a confirmed bid, agreement, or advanced negotiation."
+      },
+      "title:german source confirms dortmunds interest in lazio midfielder": {
+        "title": "German source confirms Dortmund's interest in Lazio midfielder",
+        "link": "https://bulinews.com/german-source-confirms-dortmund-interest-lazio-midfielder",
+        "rejections": 2,
+        "reason": "Routine transfer interest without a confirmed bid, agreement, or advanced negotiation."
       }
     }
-  },
-  "https://www.football365.com/news/man-utd-huge-january-boost-38m-target-future-doubt-tunnel-bust-up-manager": {
-    "title": "Man Utd handed huge January boost as £50m target’s ‘future in doubt’ after tunnel bust-up with manager",
-    "normalized_title": "man utd handed huge january boost as £50m targets future in doubt after tunnel bust-up with manager",
-    "source": "Football365",
-    "published": "2026-12-21T17:25:20+00:00",
-    "sent_at": "2026-12-21T17:26:45.879713+00:00"
   },
   "https://www.caughtoffside.com/2026/12/21/man-united-consider-cashing-in-on-versatile-24-year-old-as-amorim-plans-reunion": {
     "title": "Man United consider cashing in on versatile 24-year-old as Amorim plans reunion",
@@ -39415,5 +39420,12 @@
     "source": "Football Italia",
     "published": "2026-12-28T17:07:40+00:00",
     "sent_at": "2026-12-28T17:16:14.379585+00:00"
+  },
+  "https://www.bbc.co.uk/sport/football/articles/cqzrrl5lxvlgo": {
+    "title": "Man Utd transfer stance could open door to Amad exit",
+    "normalized_title": "man utd transfer stance could open door to amad exit",
+    "source": "BBC Sport",
+    "published": "2026-12-28T17:25:57+00:00",
+    "sent_at": "2026-12-28T17:31:29.747187+00:00"
   }
 }
