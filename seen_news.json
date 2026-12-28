@@ -19889,18 +19889,18 @@
         "last_reason": "The item discusses a viral TikTok video featuring an English analyst praising Spanish football, which is generic promotional content and opinion."
       },
       "url:https://www.caughtoffside.com/2026/12/28/liverpool-handed-advantage-over-man-utd-in-pursuit-of-23-year-old-spanish-international": {
-        "count": 1,
+        "count": 2,
         "title": "Liverpool handed advantage over Man Utd in pursuit of 23-year-old Spanish international",
         "link": "https://www.caughtoffside.com/2026/12/28/liverpool-handed-advantage-over-man-utd-in-pursuit-of-23-year-old-spanish-international",
         "last_score": 68,
-        "last_reason": "Reports of Liverpool and Manchester United pursuing Alejandro Balde rely heavily on speculative interest and contingent on future assurances, falling short of decisive negotiations."
+        "last_reason": "The report relies on speculative interest and player preferences regarding a potential move, lacking any confirmed bids or advanced negotiations."
       },
       "title:liverpool handed advantage over man utd in pursuit of 23-year-old spanish international": {
-        "count": 1,
+        "count": 2,
         "title": "Liverpool handed advantage over Man Utd in pursuit of 23-year-old Spanish international",
         "link": "https://www.caughtoffside.com/2026/12/28/liverpool-handed-advantage-over-man-utd-in-pursuit-of-23-year-old-spanish-international",
         "last_score": 68,
-        "last_reason": "Reports of Liverpool and Manchester United pursuing Alejandro Balde rely heavily on speculative interest and contingent on future assurances, falling short of decisive negotiations."
+        "last_reason": "The report relies on speculative interest and player preferences regarding a potential move, lacking any confirmed bids or advanced negotiations."
       },
       "url:https://as.com/futbol/videos/diomande-el-jugador-mas-revalorizado-del-mundo-f202612-v": {
         "count": 2,
@@ -36607,15 +36607,20 @@
         "link": "https://www.fourfourtwo.com/tactic/why-arsenal-need-to-be-more-like-hull-city-to-save-their-premier-league-title-defence",
         "rejections": 2,
         "reason": "Opinion piece and tactical commentary on Arsenal's style of play, which falls under generic analysis and opinion."
+      },
+      "url:https://www.caughtoffside.com/2026/12/28/liverpool-handed-advantage-over-man-utd-in-pursuit-of-23-year-old-spanish-international": {
+        "title": "Liverpool handed advantage over Man Utd in pursuit of 23-year-old Spanish international",
+        "link": "https://www.caughtoffside.com/2026/12/28/liverpool-handed-advantage-over-man-utd-in-pursuit-of-23-year-old-spanish-international",
+        "rejections": 2,
+        "reason": "The report relies on speculative interest and player preferences regarding a potential move, lacking any confirmed bids or advanced negotiations."
+      },
+      "title:liverpool handed advantage over man utd in pursuit of 23-year-old spanish international": {
+        "title": "Liverpool handed advantage over Man Utd in pursuit of 23-year-old Spanish international",
+        "link": "https://www.caughtoffside.com/2026/12/28/liverpool-handed-advantage-over-man-utd-in-pursuit-of-23-year-old-spanish-international",
+        "rejections": 2,
+        "reason": "The report relies on speculative interest and player preferences regarding a potential move, lacking any confirmed bids or advanced negotiations."
       }
     }
-  },
-  "https://football-italia.net/lazio-assure-will-avoid-transfer-restrictions": {
-    "title": "Lazio assure they will avoid transfer restrictions in January 2027 window",
-    "normalized_title": "lazio assure they will avoid transfer restrictions in january 2027 window",
-    "source": "Football Italia",
-    "published": "2026-12-21T15:26:50+00:00",
-    "sent_at": "2026-12-21T15:31:16.916383+00:00"
   },
   "https://bulinews.com/official-nguefack-pens-gladbach-extension-until-2030": {
     "title": "Official: Mathieu Nguefack pens Gladbach extension until 2030",
