@@ -20519,18 +20519,32 @@
         "last_reason": "Claudio Ranieri discusses his future and recent resignation, but it is primarily a routine interview with speculative coaching links."
       },
       "url:https://frenchfootballweekly.com/2026/12/28/liga-real-madrid-wins-in-la-coruna-thanks-to-kylian-mbappe-who-scores-a-double-for-his-birthday": {
-        "count": 1,
+        "count": 2,
         "title": "Liga: Real Madrid wins in La Coruna thanks to Kylian Mbappé, who scores a double for his birthday",
         "link": "https://frenchfootballweekly.com/2026/12/28/liga-real-madrid-wins-in-la-coruna-thanks-to-kylian-mbappe-who-scores-a-double-for-his-birthday",
-        "last_score": 68,
-        "last_reason": "Routine match result report detailing Real Madrid's win and Kylian Mbappe's goals."
+        "last_score": 53,
+        "last_reason": "Routine match result report covering a standard league win and goals scored."
       },
       "title:liga real madrid wins in la coruna thanks to kylian mbappé who scores a double for his birthday": {
-        "count": 1,
+        "count": 2,
         "title": "Liga: Real Madrid wins in La Coruna thanks to Kylian Mbappé, who scores a double for his birthday",
         "link": "https://frenchfootballweekly.com/2026/12/28/liga-real-madrid-wins-in-la-coruna-thanks-to-kylian-mbappe-who-scores-a-double-for-his-birthday",
-        "last_score": 68,
-        "last_reason": "Routine match result report detailing Real Madrid's win and Kylian Mbappe's goals."
+        "last_score": 53,
+        "last_reason": "Routine match result report covering a standard league win and goals scored."
+      },
+      "url:https://bulinews.com/schalke-set-profit-ilyes-hamache-move-villarreal": {
+        "count": 1,
+        "title": "Schalke set to profit from Ilyes Hamache's move to Villarreal CF",
+        "link": "https://bulinews.com/schalke-set-profit-ilyes-hamache-move-villarreal",
+        "last_score": 60,
+        "last_reason": "Minor financial sell-on clause detail regarding a player transfer rather than a major completed deal."
+      },
+      "title:schalke set to profit from ilyes hamaches move to villarreal cf": {
+        "count": 1,
+        "title": "Schalke set to profit from Ilyes Hamache's move to Villarreal CF",
+        "link": "https://bulinews.com/schalke-set-profit-ilyes-hamache-move-villarreal",
+        "last_score": 60,
+        "last_reason": "Minor financial sell-on clause detail regarding a player transfer rather than a major completed deal."
       }
     },
     "blacklist": {
@@ -37609,15 +37623,20 @@
         "link": "https://football-italia.net/ranieri-new-coach-italy-right-track-roma-tense",
         "rejections": 2,
         "reason": "Claudio Ranieri discusses his future and recent resignation, but it is primarily a routine interview with speculative coaching links."
+      },
+      "url:https://frenchfootballweekly.com/2026/12/28/liga-real-madrid-wins-in-la-coruna-thanks-to-kylian-mbappe-who-scores-a-double-for-his-birthday": {
+        "title": "Liga: Real Madrid wins in La Coruna thanks to Kylian Mbappé, who scores a double for his birthday",
+        "link": "https://frenchfootballweekly.com/2026/12/28/liga-real-madrid-wins-in-la-coruna-thanks-to-kylian-mbappe-who-scores-a-double-for-his-birthday",
+        "rejections": 2,
+        "reason": "Routine match result report covering a standard league win and goals scored."
+      },
+      "title:liga real madrid wins in la coruna thanks to kylian mbappé who scores a double for his birthday": {
+        "title": "Liga: Real Madrid wins in La Coruna thanks to Kylian Mbappé, who scores a double for his birthday",
+        "link": "https://frenchfootballweekly.com/2026/12/28/liga-real-madrid-wins-in-la-coruna-thanks-to-kylian-mbappe-who-scores-a-double-for-his-birthday",
+        "rejections": 2,
+        "reason": "Routine match result report covering a standard league win and goals scored."
       }
     }
-  },
-  "https://bulinews.com/dortmund-show-desire-for-psv-dest-salzburg-look-hijack-regula-interest": {
-    "title": "Dortmund show desire for PSV's Dest as Salzburg look to hijack Regula interest",
-    "normalized_title": "dortmund show desire for psvs dest as salzburg look to hijack regula interest",
-    "source": "Bulinews",
-    "published": "2026-12-21T18:15:00+00:00",
-    "sent_at": "2026-12-21T18:21:14.020567+00:00"
   },
   "https://frenchfootballweekly.com/2026/12/21/serie-a-milan-and-como-part-in-a-draw": {
     "title": "Serie A: Milan and Como part in a draw",
@@ -39753,5 +39772,19 @@
     "source": "FootballFanCast",
     "published": "2026-12-28T18:11:19+00:00",
     "sent_at": "2026-12-28T18:16:16.709077+00:00"
+  },
+  "https://bulinews.com/official-greuther-furth-dismiss-heiko-vogel-replacement-already-lined": {
+    "title": "Official: Greuther Fürth dismiss Heiko Vogel with replacement already lined up",
+    "normalized_title": "official greuther fürth dismiss heiko vogel with replacement already lined up",
+    "source": "Bulinews",
+    "published": "2026-12-28T18:23:00+00:00",
+    "sent_at": "2026-12-28T18:26:18.974993+00:00"
+  },
+  "https://as.com/futbol/jorge-mendes-asegura-en-dubai-que-balde-no-se-ira-del-barcelona-f202612-n": {
+    "title": "Jorge Mendes asegura en Dubái que Balde no se irá del Barcelona",
+    "normalized_title": "jorge mendes asegura en dubái que balde no se irá del barcelona",
+    "source": "AS - Barcelona",
+    "published": "2026-12-28T18:25:11+00:00",
+    "sent_at": "2026-12-28T18:26:35.626647+00:00"
   }
 }
