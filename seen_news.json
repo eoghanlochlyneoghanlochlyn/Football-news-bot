@@ -18923,18 +18923,18 @@
         "last_reason": "Routine transfer speculation regarding a player's potential move and club stance without a confirmed bid or agreement."
       },
       "url:https://as.com/futbol/el-dia-que-cambio-la-carrera-de-raphinha-f202612-n": {
-        "count": 1,
+        "count": 2,
         "title": "El día que cambió la carrera de Raphinha",
         "link": "https://as.com/futbol/el-dia-que-cambio-la-carrera-de-raphinha-f202612-n",
-        "last_score": 30,
-        "last_reason": "Retrospective tactical and career feature article without hard news value."
+        "last_score": 40,
+        "last_reason": "Retrospective editorial feature discussing past tactical choices and career anecdotes, lacking immediate hard news."
       },
       "title:el día que cambió la carrera de raphinha": {
-        "count": 1,
+        "count": 2,
         "title": "El día que cambió la carrera de Raphinha",
         "link": "https://as.com/futbol/el-dia-que-cambio-la-carrera-de-raphinha-f202612-n",
-        "last_score": 30,
-        "last_reason": "Retrospective tactical and career feature article without hard news value."
+        "last_score": 40,
+        "last_reason": "Retrospective editorial feature discussing past tactical choices and career anecdotes, lacking immediate hard news."
       },
       "url:https://www.caughtoffside.com/2026/12/28/chelsea-could-offer-favourable-transfer-terms-garnacho-exit": {
         "count": 1,
@@ -18949,6 +18949,34 @@
         "link": "https://www.caughtoffside.com/2026/12/28/chelsea-could-offer-favourable-transfer-terms-garnacho-exit",
         "last_score": 68,
         "last_reason": "Speculative transfer reports and enquiries regarding a loan exit, lacking a confirmed agreement or official bid."
+      },
+      "url:https://www.football365.com/news/man-utd-accept-top-offer-rashford-romano-reveals-decision-reached-joining-bayern": {
+        "count": 1,
+        "title": "Man Utd to accept ‘top offer’ for Rashford as Romano reveals decision reached on joining Bayern",
+        "link": "https://www.football365.com/news/man-utd-accept-top-offer-rashford-romano-reveals-decision-reached-joining-bayern",
+        "last_score": 63,
+        "last_reason": "Routine transfer speculation regarding potential offers and future decisions without a completed or official agreement."
+      },
+      "title:man utd to accept top offer for rashford as romano reveals decision reached on joining bayern": {
+        "count": 1,
+        "title": "Man Utd to accept ‘top offer’ for Rashford as Romano reveals decision reached on joining Bayern",
+        "link": "https://www.football365.com/news/man-utd-accept-top-offer-rashford-romano-reveals-decision-reached-joining-bayern",
+        "last_score": 63,
+        "last_reason": "Routine transfer speculation regarding potential offers and future decisions without a completed or official agreement."
+      },
+      "url:https://www.transfermarkt.co.uk/hull-2nd-leeds-8th-which-british-clubs-gained-the-most-market-value-in-2026-/view/news/492708": {
+        "count": 1,
+        "title": "Hull 2nd Leeds 8th: British clubs to gain most market value in 2026",
+        "link": "https://www.transfermarkt.co.uk/hull-2nd-leeds-8th-which-british-clubs-gained-the-most-market-value-in-2026-/view/news/492708",
+        "last_score": 35,
+        "last_reason": "General market value analysis and financial projections for promoted clubs rather than a specific breaking news event."
+      },
+      "title:hull 2nd leeds 8th british clubs to gain most market value in 2026": {
+        "count": 1,
+        "title": "Hull 2nd Leeds 8th: British clubs to gain most market value in 2026",
+        "link": "https://www.transfermarkt.co.uk/hull-2nd-leeds-8th-which-british-clubs-gained-the-most-market-value-in-2026-/view/news/492708",
+        "last_score": 35,
+        "last_reason": "General market value analysis and financial projections for promoted clubs rather than a specific breaking news event."
       }
     },
     "blacklist": {
@@ -34731,6 +34759,18 @@
         "link": "https://www.caughtoffside.com/2026/12/28/just-in-man-united-chelsea-dealt-blow-21-year-old-striker",
         "rejections": 2,
         "reason": "Routine transfer speculation regarding a player's potential move and club stance without a confirmed bid or agreement."
+      },
+      "url:https://as.com/futbol/el-dia-que-cambio-la-carrera-de-raphinha-f202612-n": {
+        "title": "El día que cambió la carrera de Raphinha",
+        "link": "https://as.com/futbol/el-dia-que-cambio-la-carrera-de-raphinha-f202612-n",
+        "rejections": 2,
+        "reason": "Retrospective editorial feature discussing past tactical choices and career anecdotes, lacking immediate hard news."
+      },
+      "title:el día que cambió la carrera de raphinha": {
+        "title": "El día que cambió la carrera de Raphinha",
+        "link": "https://as.com/futbol/el-dia-que-cambio-la-carrera-de-raphinha-f202612-n",
+        "rejections": 2,
+        "reason": "Retrospective editorial feature discussing past tactical choices and career anecdotes, lacking immediate hard news."
       }
     }
   },
@@ -36791,5 +36831,19 @@
     "source": "Football365",
     "published": "2026-12-28T08:40:56+00:00",
     "sent_at": "2026-12-28T08:46:26.231880+00:00"
+  },
+  "https://www.caughtoffside.com/2026/12/28/chelsea-could-offer-favourable-transfer-terms-garnacho-exit": {
+    "title": "Chelsea could offer favourable transfer terms to facilitate Alejandro Garnacho exit",
+    "normalized_title": "chelsea could offer favourable transfer terms to facilitate alejandro garnacho exit",
+    "source": "CaughtOffside",
+    "published": "2026-12-28T08:53:24+00:00",
+    "sent_at": "2026-12-28T09:01:31.352962+00:00"
+  },
+  "https://football-italia.net/de-bruyne-misses-napoli-training-psv-agreement": {
+    "title": "De Bruyne misses Napoli training as PSV agreement nears",
+    "normalized_title": "de bruyne misses napoli training as psv agreement nears",
+    "source": "Football Italia",
+    "published": "2026-12-28T09:01:08+00:00",
+    "sent_at": "2026-12-28T09:01:39.580586+00:00"
   }
 }
