@@ -18797,18 +18797,74 @@
         "last_reason": "Vague transfer rumour regarding talks without a concrete agreement or official bid."
       },
       "url:https://www.football365.com/news/liverpool-strike-agreement-second-january-signing-huge-blow-man-utd": {
-        "count": 1,
+        "count": 2,
         "title": "Liverpool strike agreement for potential second January signing in huge blow for Man Utd",
         "link": "https://www.football365.com/news/liverpool-strike-agreement-second-january-signing-huge-blow-man-utd",
-        "last_score": 68,
-        "last_reason": "Report of a reported agreement to beat another club to a signing, but lacks official confirmation."
+        "last_score": 53,
+        "last_reason": "Vague report about a reported agreement without official confirmation."
       },
       "title:liverpool strike agreement for potential second january signing in huge blow for man utd": {
-        "count": 1,
+        "count": 2,
         "title": "Liverpool strike agreement for potential second January signing in huge blow for Man Utd",
         "link": "https://www.football365.com/news/liverpool-strike-agreement-second-january-signing-huge-blow-man-utd",
+        "last_score": 53,
+        "last_reason": "Vague report about a reported agreement without official confirmation."
+      },
+      "url:https://thehardtackle.com/transfer-news/2026/12/28/tottenham-rekindle-cody-gakpo-interest-ready-to-launch-winter-bid": {
+        "count": 1,
+        "title": "Tottenham rekindle Cody Gakpo interest, ready to launch winter bid",
+        "link": "https://thehardtackle.com/transfer-news/2026/12/28/tottenham-rekindle-cody-gakpo-interest-ready-to-launch-winter-bid",
+        "last_score": 35,
+        "last_reason": "Routine transfer speculation regarding Tottenham's interest in Cody Gakpo."
+      },
+      "title:tottenham rekindle cody gakpo interest ready to launch winter bid": {
+        "count": 1,
+        "title": "Tottenham rekindle Cody Gakpo interest, ready to launch winter bid",
+        "link": "https://thehardtackle.com/transfer-news/2026/12/28/tottenham-rekindle-cody-gakpo-interest-ready-to-launch-winter-bid",
+        "last_score": 35,
+        "last_reason": "Routine transfer speculation regarding Tottenham's interest in Cody Gakpo."
+      },
+      "url:https://football-italia.net/todays-papers-yildiz-juventus-inter-donnarumma": {
+        "count": 1,
+        "title": "Today’s Papers – Yildiz drifts further away from Juventus, Inter have Donnarumma hope",
+        "link": "https://football-italia.net/todays-papers-yildiz-juventus-inter-donnarumma",
+        "last_score": 38,
+        "last_reason": "Roundup of various unconfirmed transfer rumours and press clippings."
+      },
+      "title:todays papers – yildiz drifts further away from juventus inter have donnarumma hope": {
+        "count": 1,
+        "title": "Today’s Papers – Yildiz drifts further away from Juventus, Inter have Donnarumma hope",
+        "link": "https://football-italia.net/todays-papers-yildiz-juventus-inter-donnarumma",
+        "last_score": 38,
+        "last_reason": "Roundup of various unconfirmed transfer rumours and press clippings."
+      },
+      "url:https://www.footballfancast.com/crystal-palace-transfers-lloyd-kelly-newcastle-update": {
+        "count": 1,
+        "title": "Crystal Palace now offered cut-price January deal for ex-Newcastle player",
+        "link": "https://www.footballfancast.com/crystal-palace-transfers-lloyd-kelly-newcastle-update",
+        "last_score": 25,
+        "last_reason": "Vague and speculative transfer offer report without concrete details."
+      },
+      "title:crystal palace now offered cut-price january deal for ex-newcastle player": {
+        "count": 1,
+        "title": "Crystal Palace now offered cut-price January deal for ex-Newcastle player",
+        "link": "https://www.footballfancast.com/crystal-palace-transfers-lloyd-kelly-newcastle-update",
+        "last_score": 25,
+        "last_reason": "Vague and speculative transfer offer report without concrete details."
+      },
+      "url:https://frenchfootballweekly.com/2026/12/28/manchester-united-the-christmas-miracle": {
+        "count": 1,
+        "title": "Manchester United, the Christmas miracle",
+        "link": "https://frenchfootballweekly.com/2026/12/28/manchester-united-the-christmas-miracle",
         "last_score": 68,
-        "last_reason": "Report of a reported agreement to beat another club to a signing, but lacks official confirmation."
+        "last_reason": "Standard match report of a routine league win without extraordinary significance."
+      },
+      "title:manchester united the christmas miracle": {
+        "count": 1,
+        "title": "Manchester United, the Christmas miracle",
+        "link": "https://frenchfootballweekly.com/2026/12/28/manchester-united-the-christmas-miracle",
+        "last_score": 68,
+        "last_reason": "Standard match report of a routine league win without extraordinary significance."
       }
     },
     "blacklist": {
@@ -34483,6 +34539,18 @@
         "link": "https://www.footballfancast.com/west-ham-now-in-talks-to-sign-aaron-ramsdale-their-new-best-player",
         "rejections": 2,
         "reason": "Vague transfer rumour regarding talks without a concrete agreement or official bid."
+      },
+      "url:https://www.football365.com/news/liverpool-strike-agreement-second-january-signing-huge-blow-man-utd": {
+        "title": "Liverpool strike agreement for potential second January signing in huge blow for Man Utd",
+        "link": "https://www.football365.com/news/liverpool-strike-agreement-second-january-signing-huge-blow-man-utd",
+        "rejections": 2,
+        "reason": "Vague report about a reported agreement without official confirmation."
+      },
+      "title:liverpool strike agreement for potential second january signing in huge blow for man utd": {
+        "title": "Liverpool strike agreement for potential second January signing in huge blow for Man Utd",
+        "link": "https://www.football365.com/news/liverpool-strike-agreement-second-january-signing-huge-blow-man-utd",
+        "rejections": 2,
+        "reason": "Vague report about a reported agreement without official confirmation."
       }
     }
   },
