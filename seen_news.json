@@ -21366,18 +21366,60 @@
         "last_reason": "Routine scout opinion and performance critique regarding a player's form, not an official club decision or injury news."
       },
       "url:https://www.fourfourtwo.com/person/stop-talking-what-modern-football-commentary-can-learn-from-barry-davies-silent-euro-96-masterclass": {
-        "count": 1,
+        "count": 2,
         "title": "Stop talking: What modern football commentary can learn from Barry Davies’ silent Euro 96 masterclass",
         "link": "https://www.fourfourtwo.com/person/stop-talking-what-modern-football-commentary-can-learn-from-barry-davies-silent-euro-96-masterclass",
-        "last_score": 20,
-        "last_reason": "Generic opinion piece and media commentary about football broadcasting styles."
+        "last_score": 15,
+        "last_reason": "Opinion piece discussing modern football commentary styles, lacking any breaking news or club events."
       },
       "title:stop talking what modern football commentary can learn from barry davies silent euro 96 masterclass": {
-        "count": 1,
+        "count": 2,
         "title": "Stop talking: What modern football commentary can learn from Barry Davies’ silent Euro 96 masterclass",
         "link": "https://www.fourfourtwo.com/person/stop-talking-what-modern-football-commentary-can-learn-from-barry-davies-silent-euro-96-masterclass",
+        "last_score": 15,
+        "last_reason": "Opinion piece discussing modern football commentary styles, lacking any breaking news or club events."
+      },
+      "url:https://as.com/futbol/videos/el-guantazo-de-un-fan-a-lamine-por-el-que-claman-en-redes-hasta-cuando-va-a-durar-esto-f202612-v": {
+        "count": 1,
+        "title": "El ‘guantazo’ de un fan a Lamine por el que claman en redes: “¿Hasta cuando va a durar esto?”",
+        "link": "https://as.com/futbol/videos/el-guantazo-de-un-fan-a-lamine-por-el-que-claman-en-redes-hasta-cuando-va-a-durar-esto-f202612-v",
         "last_score": 20,
-        "last_reason": "Generic opinion piece and media commentary about football broadcasting styles."
+        "last_reason": "Social media reaction to an accidental incident with a fan, not qualifying as a major club or player news event."
+      },
+      "title:el guantazo de un fan a lamine por el que claman en redes ¿hasta cuando va a durar esto": {
+        "count": 1,
+        "title": "El ‘guantazo’ de un fan a Lamine por el que claman en redes: “¿Hasta cuando va a durar esto?”",
+        "link": "https://as.com/futbol/videos/el-guantazo-de-un-fan-a-lamine-por-el-que-claman-en-redes-hasta-cuando-va-a-durar-esto-f202612-v",
+        "last_score": 20,
+        "last_reason": "Social media reaction to an accidental incident with a fan, not qualifying as a major club or player news event."
+      },
+      "url:https://www.footballfancast.com/spurs-enter-talks-to-sign-a-more-clinical-talisman-than-samu-aghehowa": {
+        "count": 1,
+        "title": "Spurs enter talks to sign a more clinical talisman than Samu Aghehowa",
+        "link": "https://www.footballfancast.com/spurs-enter-talks-to-sign-a-more-clinical-talisman-than-samu-aghehowa",
+        "last_score": 20,
+        "last_reason": "Vague transfer speculation about Tottenham entering talks for an unnamed talisman without concrete bids or confirmed negotiations."
+      },
+      "title:spurs enter talks to sign a more clinical talisman than samu aghehowa": {
+        "count": 1,
+        "title": "Spurs enter talks to sign a more clinical talisman than Samu Aghehowa",
+        "link": "https://www.footballfancast.com/spurs-enter-talks-to-sign-a-more-clinical-talisman-than-samu-aghehowa",
+        "last_score": 20,
+        "last_reason": "Vague transfer speculation about Tottenham entering talks for an unnamed talisman without concrete bids or confirmed negotiations."
+      },
+      "url:https://www.footballfancast.com/gruda-wants-to-sign-for-liverpool-would-explode-alongside-wirtz": {
+        "count": 1,
+        "title": "£84m star who wants to sign for Liverpool would explode alongside Wirtz",
+        "link": "https://www.footballfancast.com/gruda-wants-to-sign-for-liverpool-would-explode-alongside-wirtz",
+        "last_score": 33,
+        "last_reason": "Speculative opinion article about a target wanting to sign for Liverpool, lacking concrete transfer developments or official confirmation."
+      },
+      "title:£84m star who wants to sign for liverpool would explode alongside wirtz": {
+        "count": 1,
+        "title": "£84m star who wants to sign for Liverpool would explode alongside Wirtz",
+        "link": "https://www.footballfancast.com/gruda-wants-to-sign-for-liverpool-would-explode-alongside-wirtz",
+        "last_score": 33,
+        "last_reason": "Speculative opinion article about a target wanting to sign for Liverpool, lacking concrete transfer developments or official confirmation."
       }
     },
     "blacklist": {
@@ -39164,15 +39206,20 @@
         "link": "https://www.caughtoffside.com/2026/12/29/former-scout-delivers-worrying-verdict-on-man-united-star",
         "rejections": 2,
         "reason": "Routine scout opinion and performance critique regarding a player's form, not an official club decision or injury news."
+      },
+      "url:https://www.fourfourtwo.com/person/stop-talking-what-modern-football-commentary-can-learn-from-barry-davies-silent-euro-96-masterclass": {
+        "title": "Stop talking: What modern football commentary can learn from Barry Davies’ silent Euro 96 masterclass",
+        "link": "https://www.fourfourtwo.com/person/stop-talking-what-modern-football-commentary-can-learn-from-barry-davies-silent-euro-96-masterclass",
+        "rejections": 2,
+        "reason": "Opinion piece discussing modern football commentary styles, lacking any breaking news or club events."
+      },
+      "title:stop talking what modern football commentary can learn from barry davies silent euro 96 masterclass": {
+        "title": "Stop talking: What modern football commentary can learn from Barry Davies’ silent Euro 96 masterclass",
+        "link": "https://www.fourfourtwo.com/person/stop-talking-what-modern-football-commentary-can-learn-from-barry-davies-silent-euro-96-masterclass",
+        "rejections": 2,
+        "reason": "Opinion piece discussing modern football commentary styles, lacking any breaking news or club events."
       }
     }
-  },
-  "https://www.caughtoffside.com/2026/12/22/man-united-target-raum-has-new-options-away-from-leipzig": {
-    "title": "Problem for Poch: Man United target Raum has new options away from Leipzig",
-    "normalized_title": "problem for poch man united target raum has new options away from leipzig",
-    "source": "CaughtOffside",
-    "published": "2026-12-22T06:29:12+00:00",
-    "sent_at": "2026-12-22T06:31:38.510249+00:00"
   },
   "https://www.caughtoffside.com/2026/12/22/report-italian-club-explore-january-loan-option-chelsea-winger": {
     "title": "Report: Italian club explore January loan with option to buy Chelsea winger Gittens",
@@ -41245,5 +41292,12 @@
     "source": "AS - Real Madrid",
     "published": "2026-12-29T06:30:22+00:00",
     "sent_at": "2026-12-29T06:31:21.914001+00:00"
+  },
+  "https://www.caughtoffside.com/2026/12/29/report-man-city-face-losing-23-year-old-attacking-sensation": {
+    "title": "Report: Man City face losing 23-year-old attacking sensation amid growing tensions",
+    "normalized_title": "report man city face losing 23-year-old attacking sensation amid growing tensions",
+    "source": "CaughtOffside",
+    "published": "2026-12-29T07:09:46+00:00",
+    "sent_at": "2026-12-29T07:11:25.343312+00:00"
   }
 }
