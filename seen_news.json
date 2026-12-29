@@ -21646,18 +21646,60 @@
         "last_reason": "The item describes a verbal provocation between players during a match, lacking material news value."
       },
       "url:https://www.bbc.co.uk/sport/football/articles/cq9vvm2yjp9yo": {
-        "count": 1,
+        "count": 2,
         "title": "The potential striker signings that could save a club's season",
         "link": "https://www.bbc.co.uk/sport/football/articles/cq9vvm2yjp9yo",
-        "last_score": 20,
-        "last_reason": "This is a generic opinion piece/list about potential striker signings rather than a confirmed transfer or official news."
+        "last_score": 30,
+        "last_reason": "Generic opinion piece and list of available strikers without a specific news event."
       },
       "title:the potential striker signings that could save a clubs season": {
-        "count": 1,
+        "count": 2,
         "title": "The potential striker signings that could save a club's season",
         "link": "https://www.bbc.co.uk/sport/football/articles/cq9vvm2yjp9yo",
-        "last_score": 20,
-        "last_reason": "This is a generic opinion piece/list about potential striker signings rather than a confirmed transfer or official news."
+        "last_score": 30,
+        "last_reason": "Generic opinion piece and list of available strikers without a specific news event."
+      },
+      "url:https://www.footballfancast.com/nottingham-forest-transfers-january-ederson-atalanta-man-utd": {
+        "count": 1,
+        "title": "Nottingham Forest submit bid for Brazilian who was on the verge of joining Man Utd",
+        "link": "https://www.footballfancast.com/nottingham-forest-transfers-january-ederson-atalanta-man-utd",
+        "last_score": 63,
+        "last_reason": "The summary only mentions a reported bid without an official agreement or decisive negotiation."
+      },
+      "title:nottingham forest submit bid for brazilian who was on the verge of joining man utd": {
+        "count": 1,
+        "title": "Nottingham Forest submit bid for Brazilian who was on the verge of joining Man Utd",
+        "link": "https://www.footballfancast.com/nottingham-forest-transfers-january-ederson-atalanta-man-utd",
+        "last_score": 63,
+        "last_reason": "The summary only mentions a reported bid without an official agreement or decisive negotiation."
+      },
+      "url:https://www.caughtoffside.com/2026/12/29/fresh-elon-musk-claim-emerges-amid-man-united-ownership": {
+        "count": 1,
+        "title": "Fresh Elon Musk claim emerges amid Man United ownership uncertainty",
+        "link": "https://www.caughtoffside.com/2026/12/29/fresh-elon-musk-claim-emerges-amid-man-united-ownership",
+        "last_score": 53,
+        "last_reason": "Speculative ownership claim and recycling of vague interest without concrete takeover developments."
+      },
+      "title:fresh elon musk claim emerges amid man united ownership uncertainty": {
+        "count": 1,
+        "title": "Fresh Elon Musk claim emerges amid Man United ownership uncertainty",
+        "link": "https://www.caughtoffside.com/2026/12/29/fresh-elon-musk-claim-emerges-amid-man-united-ownership",
+        "last_score": 53,
+        "last_reason": "Speculative ownership claim and recycling of vague interest without concrete takeover developments."
+      },
+      "url:https://bulinews.com/dirk-schuster-part-ways-georgian-club-christian-titz-close-join-europa-league-side": {
+        "count": 1,
+        "title": "Dirk Schuster parts ways with Georgian club as Christian Titz close to join Europa League side",
+        "link": "https://bulinews.com/dirk-schuster-part-ways-georgian-club-christian-titz-close-join-europa-league-side",
+        "last_score": 50,
+        "last_reason": "Routine coaching change without significant global news value or official confirmation details."
+      },
+      "title:dirk schuster parts ways with georgian club as christian titz close to join europa league side": {
+        "count": 1,
+        "title": "Dirk Schuster parts ways with Georgian club as Christian Titz close to join Europa League side",
+        "link": "https://bulinews.com/dirk-schuster-part-ways-georgian-club-christian-titz-close-join-europa-league-side",
+        "last_score": 50,
+        "last_reason": "Routine coaching change without significant global news value or official confirmation details."
       }
     },
     "blacklist": {
@@ -39684,6 +39726,18 @@
         "link": "https://frenchfootballweekly.com/2026/12/29/i-have-the-same-number-of-ballon-dors-as-you-the-provocation-of-a-former-barcelona-player-to-mbappe",
         "rejections": 2,
         "reason": "The item describes a verbal provocation between players during a match, lacking material news value."
+      },
+      "url:https://www.bbc.co.uk/sport/football/articles/cq9vvm2yjp9yo": {
+        "title": "The potential striker signings that could save a club's season",
+        "link": "https://www.bbc.co.uk/sport/football/articles/cq9vvm2yjp9yo",
+        "rejections": 2,
+        "reason": "Generic opinion piece and list of available strikers without a specific news event."
+      },
+      "title:the potential striker signings that could save a clubs season": {
+        "title": "The potential striker signings that could save a club's season",
+        "link": "https://www.bbc.co.uk/sport/football/articles/cq9vvm2yjp9yo",
+        "rejections": 2,
+        "reason": "Generic opinion piece and list of available strikers without a specific news event."
       }
     }
   },
