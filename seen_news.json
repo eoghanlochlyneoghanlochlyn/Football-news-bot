@@ -22640,18 +22640,32 @@
         "last_reason": "Retrospective interview anecdote about past transfer rumors and pet dogs, lacking timely news value."
       },
       "url:https://www.101greatgoals.com/match-previews/premier-league-matches/aston-villa-v-liverpool-preview-expected-line-ups-stats-stream-where-to-watch": {
-        "count": 1,
+        "count": 2,
         "title": "Aston Villa v Liverpool: Preview, expected line-ups and where to watch",
         "link": "https://www.101greatgoals.com/match-previews/premier-league-matches/aston-villa-v-liverpool-preview-expected-line-ups-stats-stream-where-to-watch",
-        "last_score": 18,
-        "last_reason": "Match preview, expected lineups, and where-to-watch guide, which are explicitly excluded by editorial rules."
+        "last_score": 8,
+        "last_reason": "Match preview, expected lineups, and where-to-watch guide, which are explicitly excluded from publication."
       },
       "title:aston villa v liverpool preview expected line-ups and where to watch": {
-        "count": 1,
+        "count": 2,
         "title": "Aston Villa v Liverpool: Preview, expected line-ups and where to watch",
         "link": "https://www.101greatgoals.com/match-previews/premier-league-matches/aston-villa-v-liverpool-preview-expected-line-ups-stats-stream-where-to-watch",
-        "last_score": 18,
-        "last_reason": "Match preview, expected lineups, and where-to-watch guide, which are explicitly excluded by editorial rules."
+        "last_score": 8,
+        "last_reason": "Match preview, expected lineups, and where-to-watch guide, which are explicitly excluded from publication."
+      },
+      "url:https://www.football365.com/news/arsenal-want-man-utd-diallo-contact": {
+        "count": 1,
+        "title": "Arsenal enter race to sign Man Utd squad player in shock revelation as three teams make contact",
+        "link": "https://www.football365.com/news/arsenal-want-man-utd-diallo-contact",
+        "last_score": 58,
+        "last_reason": "Vague transfer interest report without decisive negotiations or official confirmation."
+      },
+      "title:arsenal enter race to sign man utd squad player in shock revelation as three teams make contact": {
+        "count": 1,
+        "title": "Arsenal enter race to sign Man Utd squad player in shock revelation as three teams make contact",
+        "link": "https://www.football365.com/news/arsenal-want-man-utd-diallo-contact",
+        "last_score": 58,
+        "last_reason": "Vague transfer interest report without decisive negotiations or official confirmation."
       }
     },
     "blacklist": {
@@ -41506,6 +41520,18 @@
         "link": "https://www.fourfourtwo.com/person/player/saudi-stadiums-need-to-be-fuller-and-i-have-no-idea-where-viral-bulldog-story-came-from-fabinho-reveals-what-the-saudi-pro-league-is-still-missing-and-sets-the-record-straight-on-his-bulldogs",
         "rejections": 2,
         "reason": "Retrospective interview anecdote about past transfer rumors and pet dogs, lacking timely news value."
+      },
+      "url:https://www.101greatgoals.com/match-previews/premier-league-matches/aston-villa-v-liverpool-preview-expected-line-ups-stats-stream-where-to-watch": {
+        "title": "Aston Villa v Liverpool: Preview, expected line-ups and where to watch",
+        "link": "https://www.101greatgoals.com/match-previews/premier-league-matches/aston-villa-v-liverpool-preview-expected-line-ups-stats-stream-where-to-watch",
+        "rejections": 2,
+        "reason": "Match preview, expected lineups, and where-to-watch guide, which are explicitly excluded from publication."
+      },
+      "title:aston villa v liverpool preview expected line-ups and where to watch": {
+        "title": "Aston Villa v Liverpool: Preview, expected line-ups and where to watch",
+        "link": "https://www.101greatgoals.com/match-previews/premier-league-matches/aston-villa-v-liverpool-preview-expected-line-ups-stats-stream-where-to-watch",
+        "rejections": 2,
+        "reason": "Match preview, expected lineups, and where-to-watch guide, which are explicitly excluded from publication."
       }
     }
   },
