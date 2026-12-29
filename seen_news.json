@@ -23060,18 +23060,46 @@
         "last_reason": "Routine match preview and general commentary without significant news value."
       },
       "url:https://bulinews.com/werder-bremen-enter-race-serie-giants-for-swedish-brazilian-teenager": {
-        "count": 1,
+        "count": 2,
         "title": "Werder Bremen enter race with Serie A giants for Swedish-Brazilian teenager",
         "link": "https://bulinews.com/werder-bremen-enter-race-serie-giants-for-swedish-brazilian-teenager",
         "last_score": 45,
-        "last_reason": "Vague transfer interest regarding a teenage player without concrete bids or advanced negotiations."
+        "last_reason": "Routine transfer speculation regarding a young player without official agreement or significant news value."
       },
       "title:werder bremen enter race with serie a giants for swedish-brazilian teenager": {
-        "count": 1,
+        "count": 2,
         "title": "Werder Bremen enter race with Serie A giants for Swedish-Brazilian teenager",
         "link": "https://bulinews.com/werder-bremen-enter-race-serie-giants-for-swedish-brazilian-teenager",
         "last_score": 45,
-        "last_reason": "Vague transfer interest regarding a teenage player without concrete bids or advanced negotiations."
+        "last_reason": "Routine transfer speculation regarding a young player without official agreement or significant news value."
+      },
+      "url:https://thehardtackle.com/transfer-news/2026/12/29/phil-foden-considering-manchester-city-exit-as-arsenal-chelsea-show-interest": {
+        "count": 1,
+        "title": "Phil Foden considering Manchester City exit as Arsenal, Chelsea show interest",
+        "link": "https://thehardtackle.com/transfer-news/2026/12/29/phil-foden-considering-manchester-city-exit-as-arsenal-chelsea-show-interest",
+        "last_score": 48,
+        "last_reason": "Routine transfer speculation involving vague interest without official confirmation."
+      },
+      "title:phil foden considering manchester city exit as arsenal chelsea show interest": {
+        "count": 1,
+        "title": "Phil Foden considering Manchester City exit as Arsenal, Chelsea show interest",
+        "link": "https://thehardtackle.com/transfer-news/2026/12/29/phil-foden-considering-manchester-city-exit-as-arsenal-chelsea-show-interest",
+        "last_score": 48,
+        "last_reason": "Routine transfer speculation involving vague interest without official confirmation."
+      },
+      "url:https://thehardtackle.com/news/2026/12/29/fulham-consider-kieran-mckenna-as-alvaro-arbeloa-replacement": {
+        "count": 1,
+        "title": "Fulham consider Kieran McKenna as Alvaro Arbeloa replacement",
+        "link": "https://thehardtackle.com/news/2026/12/29/fulham-consider-kieran-mckenna-as-alvaro-arbeloa-replacement",
+        "last_score": 50,
+        "last_reason": "Speculative report regarding potential managerial changes without official club action."
+      },
+      "title:fulham consider kieran mckenna as alvaro arbeloa replacement": {
+        "count": 1,
+        "title": "Fulham consider Kieran McKenna as Alvaro Arbeloa replacement",
+        "link": "https://thehardtackle.com/news/2026/12/29/fulham-consider-kieran-mckenna-as-alvaro-arbeloa-replacement",
+        "last_score": 50,
+        "last_reason": "Speculative report regarding potential managerial changes without official club action."
       }
     },
     "blacklist": {
@@ -42274,6 +42302,18 @@
         "link": "https://www.101greatgoals.com/football/premier-league/manchester-united-boss-pochettino-avoiding-premier-league-table-can-look-again",
         "rejections": 2,
         "reason": "Routine match preview and general commentary without significant news value."
+      },
+      "url:https://bulinews.com/werder-bremen-enter-race-serie-giants-for-swedish-brazilian-teenager": {
+        "title": "Werder Bremen enter race with Serie A giants for Swedish-Brazilian teenager",
+        "link": "https://bulinews.com/werder-bremen-enter-race-serie-giants-for-swedish-brazilian-teenager",
+        "rejections": 2,
+        "reason": "Routine transfer speculation regarding a young player without official agreement or significant news value."
+      },
+      "title:werder bremen enter race with serie a giants for swedish-brazilian teenager": {
+        "title": "Werder Bremen enter race with Serie A giants for Swedish-Brazilian teenager",
+        "link": "https://bulinews.com/werder-bremen-enter-race-serie-giants-for-swedish-brazilian-teenager",
+        "rejections": 2,
+        "reason": "Routine transfer speculation regarding a young player without official agreement or significant news value."
       }
     }
   },
