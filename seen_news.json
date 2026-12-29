@@ -24208,32 +24208,46 @@
         "last_reason": "Routine league match result and standings update without exceptional milestone value."
       },
       "url:https://www.bbc.co.uk/sport/football/videos/c3qjjrdlwgl4o": {
-        "count": 1,
+        "count": 2,
         "title": "Daniel Farke post-match interview - Hull City 0-5 Leeds United",
         "link": "https://www.bbc.co.uk/sport/football/videos/c3qjjrdlwgl4o",
-        "last_score": 30,
-        "last_reason": "Routine post-match manager interview, which does not meet the high-value news threshold."
+        "last_score": 15,
+        "last_reason": "Routine post-match manager interview following a league match."
       },
       "title:daniel farke post-match interview - hull city 0-5 leeds united": {
-        "count": 1,
+        "count": 2,
         "title": "Daniel Farke post-match interview - Hull City 0-5 Leeds United",
         "link": "https://www.bbc.co.uk/sport/football/videos/c3qjjrdlwgl4o",
-        "last_score": 30,
-        "last_reason": "Routine post-match manager interview, which does not meet the high-value news threshold."
+        "last_score": 15,
+        "last_reason": "Routine post-match manager interview following a league match."
       },
       "url:https://www.football365.com/news/man-utd-accept-50m-offer-romano-reveals-amad-diallo-clear-answer-joining-ac-milan": {
-        "count": 1,
+        "count": 2,
         "title": "Man Utd to accept £50m offer as Romano reveals Amad Diallo ‘clear’ answer on joining AC Milan",
         "link": "https://www.football365.com/news/man-utd-accept-50m-offer-romano-reveals-amad-diallo-clear-answer-joining-ac-milan",
         "last_score": 53,
-        "last_reason": "Relies on transfer speculation and reported interest without a confirmed official transfer or bid."
+        "last_reason": "Speculative transfer report regarding a potential offer and player interest without official confirmation."
       },
       "title:man utd to accept £50m offer as romano reveals amad diallo clear answer on joining ac milan": {
-        "count": 1,
+        "count": 2,
         "title": "Man Utd to accept £50m offer as Romano reveals Amad Diallo ‘clear’ answer on joining AC Milan",
         "link": "https://www.football365.com/news/man-utd-accept-50m-offer-romano-reveals-amad-diallo-clear-answer-joining-ac-milan",
         "last_score": 53,
-        "last_reason": "Relies on transfer speculation and reported interest without a confirmed official transfer or bid."
+        "last_reason": "Speculative transfer report regarding a potential offer and player interest without official confirmation."
+      },
+      "url:https://www.bbc.co.uk/sport/football/videos/ck9ddy5dzwjdo": {
+        "count": 1,
+        "title": "Sergej Jakirovic post-match interview - Hull City 0-5 Leeds United",
+        "link": "https://www.bbc.co.uk/sport/football/videos/ck9ddy5dzwjdo",
+        "last_score": 15,
+        "last_reason": "Routine post-match manager reaction after a heavy defeat."
+      },
+      "title:sergej jakirovic post-match interview - hull city 0-5 leeds united": {
+        "count": 1,
+        "title": "Sergej Jakirovic post-match interview - Hull City 0-5 Leeds United",
+        "link": "https://www.bbc.co.uk/sport/football/videos/ck9ddy5dzwjdo",
+        "last_score": 15,
+        "last_reason": "Routine post-match manager reaction after a heavy defeat."
       }
     },
     "blacklist": {
@@ -44420,6 +44434,30 @@
         "link": "https://as.com/futbol/primera/trent-fue-la-llave-de-thiago-f202612-n",
         "rejections": 2,
         "reason": "The text discusses tactical opinions, speculation regarding squad roles, and a potential transfer based on subjective coaching views rather than a confirmed official signing or decisive negotiation."
+      },
+      "url:https://www.bbc.co.uk/sport/football/videos/c3qjjrdlwgl4o": {
+        "title": "Daniel Farke post-match interview - Hull City 0-5 Leeds United",
+        "link": "https://www.bbc.co.uk/sport/football/videos/c3qjjrdlwgl4o",
+        "rejections": 2,
+        "reason": "Routine post-match manager interview following a league match."
+      },
+      "title:daniel farke post-match interview - hull city 0-5 leeds united": {
+        "title": "Daniel Farke post-match interview - Hull City 0-5 Leeds United",
+        "link": "https://www.bbc.co.uk/sport/football/videos/c3qjjrdlwgl4o",
+        "rejections": 2,
+        "reason": "Routine post-match manager interview following a league match."
+      },
+      "url:https://www.football365.com/news/man-utd-accept-50m-offer-romano-reveals-amad-diallo-clear-answer-joining-ac-milan": {
+        "title": "Man Utd to accept £50m offer as Romano reveals Amad Diallo ‘clear’ answer on joining AC Milan",
+        "link": "https://www.football365.com/news/man-utd-accept-50m-offer-romano-reveals-amad-diallo-clear-answer-joining-ac-milan",
+        "rejections": 2,
+        "reason": "Speculative transfer report regarding a potential offer and player interest without official confirmation."
+      },
+      "title:man utd to accept £50m offer as romano reveals amad diallo clear answer on joining ac milan": {
+        "title": "Man Utd to accept £50m offer as Romano reveals Amad Diallo ‘clear’ answer on joining AC Milan",
+        "link": "https://www.football365.com/news/man-utd-accept-50m-offer-romano-reveals-amad-diallo-clear-answer-joining-ac-milan",
+        "rejections": 2,
+        "reason": "Speculative transfer report regarding a potential offer and player interest without official confirmation."
       }
     }
   },
