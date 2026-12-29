@@ -22738,18 +22738,32 @@
         "last_reason": "Match prediction and preview article, explicitly excluded by editorial rules."
       },
       "url:https://bulinews.com/leipzig-boss-open-extending-baku-contract-after-his-champions-league-goals-against-manchester-clubs": {
-        "count": 1,
+        "count": 2,
         "title": "RB Leipzig boss open to extending Baku's contract after his Champions League goals against Manchester clubs",
         "link": "https://bulinews.com/leipzig-boss-open-extending-baku-contract-after-his-champions-league-goals-against-manchester-clubs",
-        "last_score": 60,
-        "last_reason": "Vague plans for future contract talks without a firm agreement or official milestone."
+        "last_score": 65,
+        "last_reason": "Vague exploratory plans for a potential contract extension rather than a finalized agreement."
       },
       "title:rb leipzig boss open to extending bakus contract after his champions league goals against manchester clubs": {
-        "count": 1,
+        "count": 2,
         "title": "RB Leipzig boss open to extending Baku's contract after his Champions League goals against Manchester clubs",
         "link": "https://bulinews.com/leipzig-boss-open-extending-baku-contract-after-his-champions-league-goals-against-manchester-clubs",
-        "last_score": 60,
-        "last_reason": "Vague plans for future contract talks without a firm agreement or official milestone."
+        "last_score": 65,
+        "last_reason": "Vague exploratory plans for a potential contract extension rather than a finalized agreement."
+      },
+      "url:https://www.101greatgoals.com/football/premier-league/breaking-chelsea-defender-fofana-apologises-for-youtube-remarks": {
+        "count": 1,
+        "title": "Chelsea defender Fofana apologises for YouTube remarks and claims to ‘love the club’",
+        "link": "https://www.101greatgoals.com/football/premier-league/breaking-chelsea-defender-fofana-apologises-for-youtube-remarks",
+        "last_score": 63,
+        "last_reason": "Routine player apology for social media/interview remarks, lacking major disciplinary or sporting consequence."
+      },
+      "title:chelsea defender fofana apologises for youtube remarks and claims to love the club": {
+        "count": 1,
+        "title": "Chelsea defender Fofana apologises for YouTube remarks and claims to ‘love the club’",
+        "link": "https://www.101greatgoals.com/football/premier-league/breaking-chelsea-defender-fofana-apologises-for-youtube-remarks",
+        "last_score": 63,
+        "last_reason": "Routine player apology for social media/interview remarks, lacking major disciplinary or sporting consequence."
       }
     },
     "blacklist": {
@@ -41688,6 +41702,18 @@
         "link": "https://www.football365.com/match-preview/tottenham-vs-brighton-prediction-roberto-de-zerbi-to-lose-against-his-former-side",
         "rejections": 2,
         "reason": "Match prediction and preview article, explicitly excluded by editorial rules."
+      },
+      "url:https://bulinews.com/leipzig-boss-open-extending-baku-contract-after-his-champions-league-goals-against-manchester-clubs": {
+        "title": "RB Leipzig boss open to extending Baku's contract after his Champions League goals against Manchester clubs",
+        "link": "https://bulinews.com/leipzig-boss-open-extending-baku-contract-after-his-champions-league-goals-against-manchester-clubs",
+        "rejections": 2,
+        "reason": "Vague exploratory plans for a potential contract extension rather than a finalized agreement."
+      },
+      "title:rb leipzig boss open to extending bakus contract after his champions league goals against manchester clubs": {
+        "title": "RB Leipzig boss open to extending Baku's contract after his Champions League goals against Manchester clubs",
+        "link": "https://bulinews.com/leipzig-boss-open-extending-baku-contract-after-his-champions-league-goals-against-manchester-clubs",
+        "rejections": 2,
+        "reason": "Vague exploratory plans for a potential contract extension rather than a finalized agreement."
       }
     }
   },
