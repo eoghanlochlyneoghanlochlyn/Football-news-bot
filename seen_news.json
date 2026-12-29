@@ -23394,6 +23394,34 @@
         "link": "https://www.footballfancast.com/everton-accelerating-transfer-move-to-sign-roberto-fernandez",
         "last_score": 45,
         "last_reason": "Speculative transfer report about Everton accelerating a move for a striker."
+      },
+      "url:https://www.fourfourtwo.com/competition/watch-everton-vs-manchester-city-premier-league-2026-27-free": {
+        "count": 1,
+        "title": "Watch Everton vs Manchester City for FREE: Live streams",
+        "link": "https://www.fourfourtwo.com/competition/watch-everton-vs-manchester-city-premier-league-2026-27-free",
+        "last_score": 8,
+        "last_reason": "Where-to-watch and live streaming guide for an upcoming match, which is excluded by editorial guidelines."
+      },
+      "title:watch everton vs manchester city for free live streams": {
+        "count": 1,
+        "title": "Watch Everton vs Manchester City for FREE: Live streams",
+        "link": "https://www.fourfourtwo.com/competition/watch-everton-vs-manchester-city-premier-league-2026-27-free",
+        "last_score": 8,
+        "last_reason": "Where-to-watch and live streaming guide for an upcoming match, which is excluded by editorial guidelines."
+      },
+      "url:https://www.footballfancast.com/newcastle-transfers-colombia-camilo-duran-celtic-update": {
+        "count": 1,
+        "title": "Newcastle now want to sign 21-goal Colombia star in potential \"big move\"",
+        "link": "https://www.footballfancast.com/newcastle-transfers-colombia-camilo-duran-celtic-update",
+        "last_score": 40,
+        "last_reason": "Vague transfer speculation about Newcastle chasing an unnamed or unspecified player without confirmed bids."
+      },
+      "title:newcastle now want to sign 21-goal colombia star in potential big move": {
+        "count": 1,
+        "title": "Newcastle now want to sign 21-goal Colombia star in potential \"big move\"",
+        "link": "https://www.footballfancast.com/newcastle-transfers-colombia-camilo-duran-celtic-update",
+        "last_score": 40,
+        "last_reason": "Vague transfer speculation about Newcastle chasing an unnamed or unspecified player without confirmed bids."
       }
     },
     "blacklist": {
@@ -42887,13 +42915,6 @@
       }
     }
   },
-  "https://football-italia.net/why-inter-and-lazio-supercup-minutes-silence": {
-    "title": "Why Inter and Lazio will observe a minute’s silence before Supercoppa Italiana clash",
-    "normalized_title": "why inter and lazio will observe a minutes silence before supercoppa italiana clash",
-    "source": "Football Italia",
-    "published": "2026-12-22T16:49:37+00:00",
-    "sent_at": "2026-12-22T17:16:23.794984+00:00"
-  },
   "https://football-italia.net/report-andre-ready-for-napoli-rao-recalled": {
     "title": "Report André ready for Napoli, while Rao recalled from Pisa loan",
     "normalized_title": "report andré ready for napoli while rao recalled from pisa loan",
@@ -45000,5 +45021,12 @@
     "source": "AS - Real Madrid",
     "published": "2026-12-29T17:05:25+00:00",
     "sent_at": "2026-12-29T17:16:21.188761+00:00"
+  },
+  "https://football-italia.net/report-psg-to-make-formal-kenan-yildiz-offer": {
+    "title": "Report PSG to make formal Kenan Yildiz offer on January 1",
+    "normalized_title": "report psg to make formal kenan yildiz offer on january 1",
+    "source": "Football Italia",
+    "published": "2026-12-29T17:20:41+00:00",
+    "sent_at": "2026-12-29T17:21:57.710692+00:00"
   }
 }
