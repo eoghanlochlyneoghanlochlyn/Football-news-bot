@@ -23032,18 +23032,18 @@
         "last_reason": "Speculative and conditional transfer rumor regarding Manchester United."
       },
       "url:https://as.com/futbol/flick-mas-paciencia-que-un-santo-f202612-n": {
-        "count": 1,
+        "count": 2,
         "title": "Flick, más paciencia que un santo",
         "link": "https://as.com/futbol/flick-mas-paciencia-que-un-santo-f202612-n",
-        "last_score": 40,
-        "last_reason": "Routine open training session and fan interaction event for Barcelona, lacking major news significance."
+        "last_score": 30,
+        "last_reason": "Routine training session coverage and fan interaction, lacking significant news value."
       },
       "title:flick más paciencia que un santo": {
-        "count": 1,
+        "count": 2,
         "title": "Flick, más paciencia que un santo",
         "link": "https://as.com/futbol/flick-mas-paciencia-que-un-santo-f202612-n",
-        "last_score": 40,
-        "last_reason": "Routine open training session and fan interaction event for Barcelona, lacking major news significance."
+        "last_score": 30,
+        "last_reason": "Routine training session coverage and fan interaction, lacking significant news value."
       },
       "url:https://www.101greatgoals.com/football/premier-league/manchester-united-boss-pochettino-avoiding-premier-league-table-can-look-again": {
         "count": 2,
@@ -23074,32 +23074,46 @@
         "last_reason": "Routine transfer speculation regarding a young player without official agreement or significant news value."
       },
       "url:https://thehardtackle.com/transfer-news/2026/12/29/phil-foden-considering-manchester-city-exit-as-arsenal-chelsea-show-interest": {
-        "count": 1,
+        "count": 2,
         "title": "Phil Foden considering Manchester City exit as Arsenal, Chelsea show interest",
         "link": "https://thehardtackle.com/transfer-news/2026/12/29/phil-foden-considering-manchester-city-exit-as-arsenal-chelsea-show-interest",
-        "last_score": 48,
-        "last_reason": "Routine transfer speculation involving vague interest without official confirmation."
+        "last_score": 53,
+        "last_reason": "Routine transfer speculation regarding player interest without a confirmed bid, official negotiation, or club statement."
       },
       "title:phil foden considering manchester city exit as arsenal chelsea show interest": {
-        "count": 1,
+        "count": 2,
         "title": "Phil Foden considering Manchester City exit as Arsenal, Chelsea show interest",
         "link": "https://thehardtackle.com/transfer-news/2026/12/29/phil-foden-considering-manchester-city-exit-as-arsenal-chelsea-show-interest",
-        "last_score": 48,
-        "last_reason": "Routine transfer speculation involving vague interest without official confirmation."
+        "last_score": 53,
+        "last_reason": "Routine transfer speculation regarding player interest without a confirmed bid, official negotiation, or club statement."
       },
       "url:https://thehardtackle.com/news/2026/12/29/fulham-consider-kieran-mckenna-as-alvaro-arbeloa-replacement": {
-        "count": 1,
+        "count": 2,
         "title": "Fulham consider Kieran McKenna as Alvaro Arbeloa replacement",
         "link": "https://thehardtackle.com/news/2026/12/29/fulham-consider-kieran-mckenna-as-alvaro-arbeloa-replacement",
-        "last_score": 50,
-        "last_reason": "Speculative report regarding potential managerial changes without official club action."
+        "last_score": 40,
+        "last_reason": "Speculative managerial interest and pressure reports without an actual appointment, dismissal, or club confirmation."
       },
       "title:fulham consider kieran mckenna as alvaro arbeloa replacement": {
-        "count": 1,
+        "count": 2,
         "title": "Fulham consider Kieran McKenna as Alvaro Arbeloa replacement",
         "link": "https://thehardtackle.com/news/2026/12/29/fulham-consider-kieran-mckenna-as-alvaro-arbeloa-replacement",
-        "last_score": 50,
-        "last_reason": "Speculative report regarding potential managerial changes without official club action."
+        "last_score": 40,
+        "last_reason": "Speculative managerial interest and pressure reports without an actual appointment, dismissal, or club confirmation."
+      },
+      "url:https://www.football365.com/news/arsenal-transfer-news-kenan-yildiz-enter-talks-juventus-star-nusa-alternative": {
+        "count": 1,
+        "title": "Arsenal enter talks for ‘dream’ alternative to Nusa as €100m deal ignites",
+        "link": "https://www.football365.com/news/arsenal-transfer-news-kenan-yildiz-enter-talks-juventus-star-nusa-alternative",
+        "last_score": 58,
+        "last_reason": "Vague transfer report about discussions with a player's camp lacking concrete official bid or agreement details."
+      },
+      "title:arsenal enter talks for dream alternative to nusa as €100m deal ignites": {
+        "count": 1,
+        "title": "Arsenal enter talks for ‘dream’ alternative to Nusa as €100m deal ignites",
+        "link": "https://www.football365.com/news/arsenal-transfer-news-kenan-yildiz-enter-talks-juventus-star-nusa-alternative",
+        "last_score": 58,
+        "last_reason": "Vague transfer report about discussions with a player's camp lacking concrete official bid or agreement details."
       }
     },
     "blacklist": {
@@ -42314,6 +42328,42 @@
         "link": "https://bulinews.com/werder-bremen-enter-race-serie-giants-for-swedish-brazilian-teenager",
         "rejections": 2,
         "reason": "Routine transfer speculation regarding a young player without official agreement or significant news value."
+      },
+      "url:https://thehardtackle.com/transfer-news/2026/12/29/phil-foden-considering-manchester-city-exit-as-arsenal-chelsea-show-interest": {
+        "title": "Phil Foden considering Manchester City exit as Arsenal, Chelsea show interest",
+        "link": "https://thehardtackle.com/transfer-news/2026/12/29/phil-foden-considering-manchester-city-exit-as-arsenal-chelsea-show-interest",
+        "rejections": 2,
+        "reason": "Routine transfer speculation regarding player interest without a confirmed bid, official negotiation, or club statement."
+      },
+      "title:phil foden considering manchester city exit as arsenal chelsea show interest": {
+        "title": "Phil Foden considering Manchester City exit as Arsenal, Chelsea show interest",
+        "link": "https://thehardtackle.com/transfer-news/2026/12/29/phil-foden-considering-manchester-city-exit-as-arsenal-chelsea-show-interest",
+        "rejections": 2,
+        "reason": "Routine transfer speculation regarding player interest without a confirmed bid, official negotiation, or club statement."
+      },
+      "url:https://thehardtackle.com/news/2026/12/29/fulham-consider-kieran-mckenna-as-alvaro-arbeloa-replacement": {
+        "title": "Fulham consider Kieran McKenna as Alvaro Arbeloa replacement",
+        "link": "https://thehardtackle.com/news/2026/12/29/fulham-consider-kieran-mckenna-as-alvaro-arbeloa-replacement",
+        "rejections": 2,
+        "reason": "Speculative managerial interest and pressure reports without an actual appointment, dismissal, or club confirmation."
+      },
+      "title:fulham consider kieran mckenna as alvaro arbeloa replacement": {
+        "title": "Fulham consider Kieran McKenna as Alvaro Arbeloa replacement",
+        "link": "https://thehardtackle.com/news/2026/12/29/fulham-consider-kieran-mckenna-as-alvaro-arbeloa-replacement",
+        "rejections": 2,
+        "reason": "Speculative managerial interest and pressure reports without an actual appointment, dismissal, or club confirmation."
+      },
+      "url:https://as.com/futbol/flick-mas-paciencia-que-un-santo-f202612-n": {
+        "title": "Flick, más paciencia que un santo",
+        "link": "https://as.com/futbol/flick-mas-paciencia-que-un-santo-f202612-n",
+        "rejections": 2,
+        "reason": "Routine training session coverage and fan interaction, lacking significant news value."
+      },
+      "title:flick más paciencia que un santo": {
+        "title": "Flick, más paciencia que un santo",
+        "link": "https://as.com/futbol/flick-mas-paciencia-que-un-santo-f202612-n",
+        "rejections": 2,
+        "reason": "Routine training session coverage and fan interaction, lacking significant news value."
       }
     }
   },
