@@ -23368,18 +23368,18 @@
         "last_reason": "Vague transfer speculation regarding Tottenham pursuing a young midfielder."
       },
       "url:https://as.com/futbol/mundial/el-real-madrid-no-condiciona-a-nada-su-presencia-en-el-mundial-2030-f202612-n": {
-        "count": 1,
+        "count": 2,
         "title": "El Real Madrid no condiciona a nada su presencia en el Mundial 2030",
         "link": "https://as.com/futbol/mundial/el-real-madrid-no-condiciona-a-nada-su-presencia-en-el-mundial-2030-f202612-n",
-        "last_score": 58,
-        "last_reason": "Speculative report regarding club stance on future tournament venues without an official sanction or binding development."
+        "last_score": 63,
+        "last_reason": "Routine speculation and clarification regarding Real Madrid's participation in the 2030 World Cup without an official governance decision."
       },
       "title:el real madrid no condiciona a nada su presencia en el mundial 2030": {
-        "count": 1,
+        "count": 2,
         "title": "El Real Madrid no condiciona a nada su presencia en el Mundial 2030",
         "link": "https://as.com/futbol/mundial/el-real-madrid-no-condiciona-a-nada-su-presencia-en-el-mundial-2030-f202612-n",
-        "last_score": 58,
-        "last_reason": "Speculative report regarding club stance on future tournament venues without an official sanction or binding development."
+        "last_score": 63,
+        "last_reason": "Routine speculation and clarification regarding Real Madrid's participation in the 2030 World Cup without an official governance decision."
       },
       "url:https://www.footballfancast.com/everton-accelerating-transfer-move-to-sign-roberto-fernandez": {
         "count": 2,
@@ -23396,32 +23396,46 @@
         "last_reason": "Speculative transfer report about Everton accelerating a move for a striker."
       },
       "url:https://www.fourfourtwo.com/competition/watch-everton-vs-manchester-city-premier-league-2026-27-free": {
-        "count": 1,
+        "count": 2,
         "title": "Watch Everton vs Manchester City for FREE: Live streams",
         "link": "https://www.fourfourtwo.com/competition/watch-everton-vs-manchester-city-premier-league-2026-27-free",
-        "last_score": 8,
-        "last_reason": "Where-to-watch and live streaming guide for an upcoming match, which is excluded by editorial guidelines."
+        "last_score": 18,
+        "last_reason": "A routine where-to-watch guide and broadcast promotion for a Premier League match."
       },
       "title:watch everton vs manchester city for free live streams": {
-        "count": 1,
+        "count": 2,
         "title": "Watch Everton vs Manchester City for FREE: Live streams",
         "link": "https://www.fourfourtwo.com/competition/watch-everton-vs-manchester-city-premier-league-2026-27-free",
-        "last_score": 8,
-        "last_reason": "Where-to-watch and live streaming guide for an upcoming match, which is excluded by editorial guidelines."
+        "last_score": 18,
+        "last_reason": "A routine where-to-watch guide and broadcast promotion for a Premier League match."
       },
       "url:https://www.footballfancast.com/newcastle-transfers-colombia-camilo-duran-celtic-update": {
-        "count": 1,
+        "count": 2,
         "title": "Newcastle now want to sign 21-goal Colombia star in potential \"big move\"",
         "link": "https://www.footballfancast.com/newcastle-transfers-colombia-camilo-duran-celtic-update",
-        "last_score": 40,
-        "last_reason": "Vague transfer speculation about Newcastle chasing an unnamed or unspecified player without confirmed bids."
+        "last_score": 30,
+        "last_reason": "Vague transfer interest and speculation without concrete bids or decisive negotiations."
       },
       "title:newcastle now want to sign 21-goal colombia star in potential big move": {
-        "count": 1,
+        "count": 2,
         "title": "Newcastle now want to sign 21-goal Colombia star in potential \"big move\"",
         "link": "https://www.footballfancast.com/newcastle-transfers-colombia-camilo-duran-celtic-update",
-        "last_score": 40,
-        "last_reason": "Vague transfer speculation about Newcastle chasing an unnamed or unspecified player without confirmed bids."
+        "last_score": 30,
+        "last_reason": "Vague transfer interest and speculation without concrete bids or decisive negotiations."
+      },
+      "url:https://www.football365.com/news/ranking-top-10-premier-league-signings-of-the-season": {
+        "count": 1,
+        "title": "Premier League signings of the season: Aston Villa and Liverpool with two players each",
+        "link": "https://www.football365.com/news/ranking-top-10-premier-league-signings-of-the-season",
+        "last_score": 23,
+        "last_reason": "Generic opinion piece and listicle ranking signings of the season without a hard news event."
+      },
+      "title:premier league signings of the season aston villa and liverpool with two players each": {
+        "count": 1,
+        "title": "Premier League signings of the season: Aston Villa and Liverpool with two players each",
+        "link": "https://www.football365.com/news/ranking-top-10-premier-league-signings-of-the-season",
+        "last_score": 23,
+        "last_reason": "Generic opinion piece and listicle ranking signings of the season without a hard news event."
       }
     },
     "blacklist": {
@@ -42912,6 +42926,42 @@
         "link": "https://www.footballfancast.com/everton-accelerating-transfer-move-to-sign-roberto-fernandez",
         "rejections": 2,
         "reason": "Speculative transfer report about Everton accelerating a move for a striker."
+      },
+      "url:https://as.com/futbol/mundial/el-real-madrid-no-condiciona-a-nada-su-presencia-en-el-mundial-2030-f202612-n": {
+        "title": "El Real Madrid no condiciona a nada su presencia en el Mundial 2030",
+        "link": "https://as.com/futbol/mundial/el-real-madrid-no-condiciona-a-nada-su-presencia-en-el-mundial-2030-f202612-n",
+        "rejections": 2,
+        "reason": "Routine speculation and clarification regarding Real Madrid's participation in the 2030 World Cup without an official governance decision."
+      },
+      "title:el real madrid no condiciona a nada su presencia en el mundial 2030": {
+        "title": "El Real Madrid no condiciona a nada su presencia en el Mundial 2030",
+        "link": "https://as.com/futbol/mundial/el-real-madrid-no-condiciona-a-nada-su-presencia-en-el-mundial-2030-f202612-n",
+        "rejections": 2,
+        "reason": "Routine speculation and clarification regarding Real Madrid's participation in the 2030 World Cup without an official governance decision."
+      },
+      "url:https://www.fourfourtwo.com/competition/watch-everton-vs-manchester-city-premier-league-2026-27-free": {
+        "title": "Watch Everton vs Manchester City for FREE: Live streams",
+        "link": "https://www.fourfourtwo.com/competition/watch-everton-vs-manchester-city-premier-league-2026-27-free",
+        "rejections": 2,
+        "reason": "A routine where-to-watch guide and broadcast promotion for a Premier League match."
+      },
+      "title:watch everton vs manchester city for free live streams": {
+        "title": "Watch Everton vs Manchester City for FREE: Live streams",
+        "link": "https://www.fourfourtwo.com/competition/watch-everton-vs-manchester-city-premier-league-2026-27-free",
+        "rejections": 2,
+        "reason": "A routine where-to-watch guide and broadcast promotion for a Premier League match."
+      },
+      "url:https://www.footballfancast.com/newcastle-transfers-colombia-camilo-duran-celtic-update": {
+        "title": "Newcastle now want to sign 21-goal Colombia star in potential \"big move\"",
+        "link": "https://www.footballfancast.com/newcastle-transfers-colombia-camilo-duran-celtic-update",
+        "rejections": 2,
+        "reason": "Vague transfer interest and speculation without concrete bids or decisive negotiations."
+      },
+      "title:newcastle now want to sign 21-goal colombia star in potential big move": {
+        "title": "Newcastle now want to sign 21-goal Colombia star in potential \"big move\"",
+        "link": "https://www.footballfancast.com/newcastle-transfers-colombia-camilo-duran-celtic-update",
+        "rejections": 2,
+        "reason": "Vague transfer interest and speculation without concrete bids or decisive negotiations."
       }
     }
   },
