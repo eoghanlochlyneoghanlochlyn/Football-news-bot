@@ -23492,6 +23492,20 @@
         "link": "https://as.com/futbol/internacional/konate-mi-salida-del-liverpool-no-es-lo-que-piensan-f202612-n",
         "last_score": 58,
         "last_reason": "Routine player interview discussing past transfer context and personal ambitions rather than a hard news event."
+      },
+      "url:https://bulinews.com/dortmund-target-hadj-moussa-heavily-linked-ikta": {
+        "count": 1,
+        "title": "Dortmund target Hadj Moussa heavily linked with Beşiktaş",
+        "link": "https://bulinews.com/dortmund-target-hadj-moussa-heavily-linked-ikta",
+        "last_score": 58,
+        "last_reason": "Vague transfer link and speculation regarding a potential move to Besiktas without concrete official details."
+      },
+      "title:dortmund target hadj moussa heavily linked with beşiktaş": {
+        "count": 1,
+        "title": "Dortmund target Hadj Moussa heavily linked with Beşiktaş",
+        "link": "https://bulinews.com/dortmund-target-hadj-moussa-heavily-linked-ikta",
+        "last_score": 58,
+        "last_reason": "Vague transfer link and speculation regarding a potential move to Besiktas without concrete official details."
       }
     },
     "blacklist": {
@@ -45187,5 +45201,12 @@
     "source": "Football Italia",
     "published": "2026-12-29T17:34:13+00:00",
     "sent_at": "2026-12-29T17:36:42.192312+00:00"
+  },
+  "https://football-italia.net/kelly-manchester-united-sunderland-palace": {
+    "title": "Kelly wanted by Manchester United, Sunderland and Crystal Palace",
+    "normalized_title": "kelly wanted by manchester united sunderland and crystal palace",
+    "source": "Football Italia",
+    "published": "2026-12-29T17:56:44+00:00",
+    "sent_at": "2026-12-29T18:01:26.294689+00:00"
   }
 }
