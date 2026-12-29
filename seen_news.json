@@ -23970,32 +23970,46 @@
         "last_reason": "Vague and incomplete summary regarding Leonardo Bonucci continuing with Roberto Mancini, lacking concrete official appointment details."
       },
       "url:https://bulinews.com/thanked-them-and-left-werder-bremen-legend-diego-revisits-his-real-madrid-snub": {
-        "count": 1,
+        "count": 2,
         "title": "“We thanked them and left\": Werder Bremen legend Diego revisits his Real Madrid snub",
         "link": "https://bulinews.com/thanked-them-and-left-werder-bremen-legend-diego-revisits-his-real-madrid-snub",
         "last_score": 28,
-        "last_reason": "Retrospective interview about a past transfer decision from 2009 lacks current news value."
+        "last_reason": "Retrospective interview about a past transfer decision from 2009, lacking current news value."
       },
       "title:we thanked them and left werder bremen legend diego revisits his real madrid snub": {
-        "count": 1,
+        "count": 2,
         "title": "“We thanked them and left\": Werder Bremen legend Diego revisits his Real Madrid snub",
         "link": "https://bulinews.com/thanked-them-and-left-werder-bremen-legend-diego-revisits-his-real-madrid-snub",
         "last_score": 28,
-        "last_reason": "Retrospective interview about a past transfer decision from 2009 lacks current news value."
+        "last_reason": "Retrospective interview about a past transfer decision from 2009, lacking current news value."
       },
       "url:https://www.101greatgoals.com/match-reports/tottenham-1-1-brighton-report-result-goals": {
-        "count": 1,
+        "count": 2,
         "title": "Tottenham 1-1 Brighton: Marmoush ends goal drought as Spurs squander chances",
         "link": "https://www.101greatgoals.com/match-reports/tottenham-1-1-brighton-report-result-goals",
-        "last_score": 40,
-        "last_reason": "Standard match report covering a routine Premier League game without major distinctiveness."
+        "last_score": 30,
+        "last_reason": "Standard match report and recap without extraordinary news significance."
       },
       "title:tottenham 1-1 brighton marmoush ends goal drought as spurs squander chances": {
-        "count": 1,
+        "count": 2,
         "title": "Tottenham 1-1 Brighton: Marmoush ends goal drought as Spurs squander chances",
         "link": "https://www.101greatgoals.com/match-reports/tottenham-1-1-brighton-report-result-goals",
-        "last_score": 40,
-        "last_reason": "Standard match report covering a routine Premier League game without major distinctiveness."
+        "last_score": 30,
+        "last_reason": "Standard match report and recap without extraordinary news significance."
+      },
+      "url:https://www.football365.com/news/opinion-marmoush-de-zerbi-tottenham-brighton-draw": {
+        "count": 1,
+        "title": "Marmoush proves De Zerbi wrong, then right, as Tottenham draw with Brighton",
+        "link": "https://www.football365.com/news/opinion-marmoush-de-zerbi-tottenham-brighton-draw",
+        "last_score": 35,
+        "last_reason": "Match review focusing on player performance and quotes, lacking major news value."
+      },
+      "title:marmoush proves de zerbi wrong then right as tottenham draw with brighton": {
+        "count": 1,
+        "title": "Marmoush proves De Zerbi wrong, then right, as Tottenham draw with Brighton",
+        "link": "https://www.football365.com/news/opinion-marmoush-de-zerbi-tottenham-brighton-draw",
+        "last_score": 35,
+        "last_reason": "Match review focusing on player performance and quotes, lacking major news value."
       }
     },
     "blacklist": {
@@ -43978,15 +43992,32 @@
         "link": "https://frenchfootballweekly.com/2026/12/29/italy-leonardo-bonucci-will-continue-with-roberto-mancini",
         "rejections": 2,
         "reason": "Vague and incomplete summary regarding Leonardo Bonucci continuing with Roberto Mancini, lacking concrete official appointment details."
+      },
+      "url:https://bulinews.com/thanked-them-and-left-werder-bremen-legend-diego-revisits-his-real-madrid-snub": {
+        "title": "“We thanked them and left\": Werder Bremen legend Diego revisits his Real Madrid snub",
+        "link": "https://bulinews.com/thanked-them-and-left-werder-bremen-legend-diego-revisits-his-real-madrid-snub",
+        "rejections": 2,
+        "reason": "Retrospective interview about a past transfer decision from 2009, lacking current news value."
+      },
+      "title:we thanked them and left werder bremen legend diego revisits his real madrid snub": {
+        "title": "“We thanked them and left\": Werder Bremen legend Diego revisits his Real Madrid snub",
+        "link": "https://bulinews.com/thanked-them-and-left-werder-bremen-legend-diego-revisits-his-real-madrid-snub",
+        "rejections": 2,
+        "reason": "Retrospective interview about a past transfer decision from 2009, lacking current news value."
+      },
+      "url:https://www.101greatgoals.com/match-reports/tottenham-1-1-brighton-report-result-goals": {
+        "title": "Tottenham 1-1 Brighton: Marmoush ends goal drought as Spurs squander chances",
+        "link": "https://www.101greatgoals.com/match-reports/tottenham-1-1-brighton-report-result-goals",
+        "rejections": 2,
+        "reason": "Standard match report and recap without extraordinary news significance."
+      },
+      "title:tottenham 1-1 brighton marmoush ends goal drought as spurs squander chances": {
+        "title": "Tottenham 1-1 Brighton: Marmoush ends goal drought as Spurs squander chances",
+        "link": "https://www.101greatgoals.com/match-reports/tottenham-1-1-brighton-report-result-goals",
+        "rejections": 2,
+        "reason": "Standard match report and recap without extraordinary news significance."
       }
     }
-  },
-  "https://bulinews.com/fortuna-dusseldorf-plan-continue-langeneke-after-positive-end-2026": {
-    "title": "Fortuna Düsseldorf plan to continue with Langeneke after positive end to 2026",
-    "normalized_title": "fortuna düsseldorf plan to continue with langeneke after positive end to 2026",
-    "source": "Bulinews",
-    "published": "2026-12-22T21:25:00+00:00",
-    "sent_at": "2026-12-22T21:31:45.920933+00:00"
   },
   "https://football-italia.net/supercoppa-inter-1-2-lazio-isaksen-double": {
     "title": "Supercoppa | Inter 1-2 Lazio: Isaksen double gives super Gattuso the trophy",
