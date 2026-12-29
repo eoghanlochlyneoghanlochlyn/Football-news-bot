@@ -23102,18 +23102,32 @@
         "last_reason": "Speculative managerial interest and pressure reports without an actual appointment, dismissal, or club confirmation."
       },
       "url:https://www.football365.com/news/arsenal-transfer-news-kenan-yildiz-enter-talks-juventus-star-nusa-alternative": {
-        "count": 1,
+        "count": 2,
         "title": "Arsenal enter talks for ‘dream’ alternative to Nusa as €100m deal ignites",
         "link": "https://www.football365.com/news/arsenal-transfer-news-kenan-yildiz-enter-talks-juventus-star-nusa-alternative",
-        "last_score": 58,
-        "last_reason": "Vague transfer report about discussions with a player's camp lacking concrete official bid or agreement details."
+        "last_score": 53,
+        "last_reason": "Vague report about early discussions with an unnamed player's camp without concrete bid or agreement details."
       },
       "title:arsenal enter talks for dream alternative to nusa as €100m deal ignites": {
-        "count": 1,
+        "count": 2,
         "title": "Arsenal enter talks for ‘dream’ alternative to Nusa as €100m deal ignites",
         "link": "https://www.football365.com/news/arsenal-transfer-news-kenan-yildiz-enter-talks-juventus-star-nusa-alternative",
-        "last_score": 58,
-        "last_reason": "Vague transfer report about discussions with a player's camp lacking concrete official bid or agreement details."
+        "last_score": 53,
+        "last_reason": "Vague report about early discussions with an unnamed player's camp without concrete bid or agreement details."
+      },
+      "url:https://football-italia.net/mina-agent-cagliari-over-lack-of-respect": {
+        "count": 1,
+        "title": "Mina agent lashes out at Cagliari over lack of respect",
+        "link": "https://football-italia.net/mina-agent-cagliari-over-lack-of-respect",
+        "last_score": 65,
+        "last_reason": "Focuses on agent complaints and squad roster decisions rather than a decisive major transfer or club sanction."
+      },
+      "title:mina agent lashes out at cagliari over lack of respect": {
+        "count": 1,
+        "title": "Mina agent lashes out at Cagliari over lack of respect",
+        "link": "https://football-italia.net/mina-agent-cagliari-over-lack-of-respect",
+        "last_score": 65,
+        "last_reason": "Focuses on agent complaints and squad roster decisions rather than a decisive major transfer or club sanction."
       }
     },
     "blacklist": {
@@ -42364,6 +42378,18 @@
         "link": "https://as.com/futbol/flick-mas-paciencia-que-un-santo-f202612-n",
         "rejections": 2,
         "reason": "Routine training session coverage and fan interaction, lacking significant news value."
+      },
+      "url:https://www.football365.com/news/arsenal-transfer-news-kenan-yildiz-enter-talks-juventus-star-nusa-alternative": {
+        "title": "Arsenal enter talks for ‘dream’ alternative to Nusa as €100m deal ignites",
+        "link": "https://www.football365.com/news/arsenal-transfer-news-kenan-yildiz-enter-talks-juventus-star-nusa-alternative",
+        "rejections": 2,
+        "reason": "Vague report about early discussions with an unnamed player's camp without concrete bid or agreement details."
+      },
+      "title:arsenal enter talks for dream alternative to nusa as €100m deal ignites": {
+        "title": "Arsenal enter talks for ‘dream’ alternative to Nusa as €100m deal ignites",
+        "link": "https://www.football365.com/news/arsenal-transfer-news-kenan-yildiz-enter-talks-juventus-star-nusa-alternative",
+        "rejections": 2,
+        "reason": "Vague report about early discussions with an unnamed player's camp without concrete bid or agreement details."
       }
     }
   },
