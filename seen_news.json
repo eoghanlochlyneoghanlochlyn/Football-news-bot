@@ -22388,18 +22388,60 @@
         "last_reason": "Vague injury update on a youth player accompanied by routine transfer speculation."
       },
       "url:https://bulinews.com/everton-target-paderborn-striker-italy-make-international-approach": {
-        "count": 1,
+        "count": 2,
         "title": "Everton target Paderborn striker as Italy make international approach",
         "link": "https://bulinews.com/everton-target-paderborn-striker-italy-make-international-approach",
         "last_score": 40,
-        "last_reason": "Routine transfer speculation involving clubs keeping tabs on a player, lacking a confirmed deal or formal bid."
+        "last_reason": "Routine transfer speculation regarding Premier League clubs monitoring a striker and vague international interest."
       },
       "title:everton target paderborn striker as italy make international approach": {
-        "count": 1,
+        "count": 2,
         "title": "Everton target Paderborn striker as Italy make international approach",
         "link": "https://bulinews.com/everton-target-paderborn-striker-italy-make-international-approach",
         "last_score": 40,
-        "last_reason": "Routine transfer speculation involving clubs keeping tabs on a player, lacking a confirmed deal or formal bid."
+        "last_reason": "Routine transfer speculation regarding Premier League clubs monitoring a striker and vague international interest."
+      },
+      "url:https://as.com/futbol/videos/el-historico-golazo-del-madrid-para-pasar-a-la-final-de-tijera-y-en-el-ultimo-minuto-f202612-v": {
+        "count": 1,
+        "title": "El histórico golazo del Madrid para pasar a la final: de tijera y en el último minuto",
+        "link": "https://as.com/futbol/videos/el-historico-golazo-del-madrid-para-pasar-a-la-final-de-tijera-y-en-el-ultimo-minuto-f202612-v",
+        "last_score": 60,
+        "last_reason": "Youth tournament match result and goal description lacking major senior news significance."
+      },
+      "title:el histórico golazo del madrid para pasar a la final de tijera y en el último minuto": {
+        "count": 1,
+        "title": "El histórico golazo del Madrid para pasar a la final: de tijera y en el último minuto",
+        "link": "https://as.com/futbol/videos/el-historico-golazo-del-madrid-para-pasar-a-la-final-de-tijera-y-en-el-ultimo-minuto-f202612-v",
+        "last_score": 60,
+        "last_reason": "Youth tournament match result and goal description lacking major senior news significance."
+      },
+      "url:https://www.bbc.co.uk/sport/football/articles/c3lyyd8g4v44o": {
+        "count": 1,
+        "title": "Pogba urges legends to stop 'killing' Man Utd in media",
+        "link": "https://www.bbc.co.uk/sport/football/articles/c3lyyd8g4v44o",
+        "last_score": 58,
+        "last_reason": "Generic commentary and quotes from a former player about media criticism rather than a concrete club decision."
+      },
+      "title:pogba urges legends to stop killing man utd in media": {
+        "count": 1,
+        "title": "Pogba urges legends to stop 'killing' Man Utd in media",
+        "link": "https://www.bbc.co.uk/sport/football/articles/c3lyyd8g4v44o",
+        "last_score": 58,
+        "last_reason": "Generic commentary and quotes from a former player about media criticism rather than a concrete club decision."
+      },
+      "url:https://as.com/futbol/primera/pavlin-se-viste-de-zidane-para-dar-la-final-al-madrid-f202612-n": {
+        "count": 1,
+        "title": "Pavlin se viste de Zidane para dar la final al Madrid",
+        "link": "https://as.com/futbol/primera/pavlin-se-viste-de-zidane-para-dar-la-final-al-madrid-f202612-n",
+        "last_score": 60,
+        "last_reason": "Youth tournament match report (LaLiga Futures) detailing a game against Juventus, which is below the threshold for major senior news."
+      },
+      "title:pavlin se viste de zidane para dar la final al madrid": {
+        "count": 1,
+        "title": "Pavlin se viste de Zidane para dar la final al Madrid",
+        "link": "https://as.com/futbol/primera/pavlin-se-viste-de-zidane-para-dar-la-final-al-madrid-f202612-n",
+        "last_score": 60,
+        "last_reason": "Youth tournament match report (LaLiga Futures) detailing a game against Juventus, which is below the threshold for major senior news."
       }
     },
     "blacklist": {
@@ -41050,6 +41092,18 @@
         "link": "https://bulinews.com/bayern-prodigy-linked-chelsea-and-arsenal-hit-fresh-injury-blow",
         "rejections": 2,
         "reason": "Vague injury update on a youth player accompanied by routine transfer speculation."
+      },
+      "url:https://bulinews.com/everton-target-paderborn-striker-italy-make-international-approach": {
+        "title": "Everton target Paderborn striker as Italy make international approach",
+        "link": "https://bulinews.com/everton-target-paderborn-striker-italy-make-international-approach",
+        "rejections": 2,
+        "reason": "Routine transfer speculation regarding Premier League clubs monitoring a striker and vague international interest."
+      },
+      "title:everton target paderborn striker as italy make international approach": {
+        "title": "Everton target Paderborn striker as Italy make international approach",
+        "link": "https://bulinews.com/everton-target-paderborn-striker-italy-make-international-approach",
+        "rejections": 2,
+        "reason": "Routine transfer speculation regarding Premier League clubs monitoring a striker and vague international interest."
       }
     }
   },
