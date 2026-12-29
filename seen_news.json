@@ -23214,32 +23214,32 @@
         "last_reason": "Pundit/external advice suggesting a player signing, lacking concrete transfer negotiations."
       },
       "url:https://football-italia.net/milan-hunt-for-new-defender-ganiou-sylla-palma": {
-        "count": 1,
+        "count": 2,
         "title": "Milan hunt for new defender, Ganiou, Sylla and Palma all have problems",
         "link": "https://football-italia.net/milan-hunt-for-new-defender-ganiou-sylla-palma",
         "last_score": 68,
-        "last_reason": "Routine transfer speculation regarding Milan's search for a defender and price tags without a confirmed bid or completed deal."
+        "last_reason": "Routine transfer speculation regarding Milan's search for a defender without a confirmed bid or agreement."
       },
       "title:milan hunt for new defender ganiou sylla and palma all have problems": {
-        "count": 1,
+        "count": 2,
         "title": "Milan hunt for new defender, Ganiou, Sylla and Palma all have problems",
         "link": "https://football-italia.net/milan-hunt-for-new-defender-ganiou-sylla-palma",
         "last_score": 68,
-        "last_reason": "Routine transfer speculation regarding Milan's search for a defender and price tags without a confirmed bid or completed deal."
+        "last_reason": "Routine transfer speculation regarding Milan's search for a defender without a confirmed bid or agreement."
       },
       "url:https://www.fourfourtwo.com/competition/watch-tottenham-hotspur-vs-brighton-premier-league-2026-27": {
-        "count": 1,
+        "count": 2,
         "title": "How to watch Tottenham Hotspur vs Brighton: Live streams",
         "link": "https://www.fourfourtwo.com/competition/watch-tottenham-hotspur-vs-brighton-premier-league-2026-27",
         "last_score": 10,
-        "last_reason": "Where-to-watch guide and match preview, explicitly excluded from publication."
+        "last_reason": "Match preview and where-to-watch guide, which is explicitly excluded from publication."
       },
       "title:how to watch tottenham hotspur vs brighton live streams": {
-        "count": 1,
+        "count": 2,
         "title": "How to watch Tottenham Hotspur vs Brighton: Live streams",
         "link": "https://www.fourfourtwo.com/competition/watch-tottenham-hotspur-vs-brighton-premier-league-2026-27",
         "last_score": 10,
-        "last_reason": "Where-to-watch guide and match preview, explicitly excluded from publication."
+        "last_reason": "Match preview and where-to-watch guide, which is explicitly excluded from publication."
       }
     },
     "blacklist": {
@@ -42586,6 +42586,30 @@
         "link": "https://www.football365.com/news/liverpool-told-sign-sunderland-star-shock-lamine-camara-alternative",
         "rejections": 2,
         "reason": "Pundit/external advice suggesting a player signing, lacking concrete transfer negotiations."
+      },
+      "url:https://football-italia.net/milan-hunt-for-new-defender-ganiou-sylla-palma": {
+        "title": "Milan hunt for new defender, Ganiou, Sylla and Palma all have problems",
+        "link": "https://football-italia.net/milan-hunt-for-new-defender-ganiou-sylla-palma",
+        "rejections": 2,
+        "reason": "Routine transfer speculation regarding Milan's search for a defender without a confirmed bid or agreement."
+      },
+      "title:milan hunt for new defender ganiou sylla and palma all have problems": {
+        "title": "Milan hunt for new defender, Ganiou, Sylla and Palma all have problems",
+        "link": "https://football-italia.net/milan-hunt-for-new-defender-ganiou-sylla-palma",
+        "rejections": 2,
+        "reason": "Routine transfer speculation regarding Milan's search for a defender without a confirmed bid or agreement."
+      },
+      "url:https://www.fourfourtwo.com/competition/watch-tottenham-hotspur-vs-brighton-premier-league-2026-27": {
+        "title": "How to watch Tottenham Hotspur vs Brighton: Live streams",
+        "link": "https://www.fourfourtwo.com/competition/watch-tottenham-hotspur-vs-brighton-premier-league-2026-27",
+        "rejections": 2,
+        "reason": "Match preview and where-to-watch guide, which is explicitly excluded from publication."
+      },
+      "title:how to watch tottenham hotspur vs brighton live streams": {
+        "title": "How to watch Tottenham Hotspur vs Brighton: Live streams",
+        "link": "https://www.fourfourtwo.com/competition/watch-tottenham-hotspur-vs-brighton-premier-league-2026-27",
+        "rejections": 2,
+        "reason": "Match preview and where-to-watch guide, which is explicitly excluded from publication."
       }
     }
   },
@@ -44667,5 +44691,12 @@
     "source": "Football Italia",
     "published": "2026-12-29T16:30:05+00:00",
     "sent_at": "2026-12-29T16:31:34.000548+00:00"
+  },
+  "https://www.bbc.co.uk/sport/football/articles/c8lyyzkwv29do": {
+    "title": "Aluko likely to lead Ipswich in next two games",
+    "normalized_title": "aluko likely to lead ipswich in next two games",
+    "source": "BBC Sport",
+    "published": "2026-12-29T16:42:39+00:00",
+    "sent_at": "2026-12-29T16:46:28.038533+00:00"
   }
 }
