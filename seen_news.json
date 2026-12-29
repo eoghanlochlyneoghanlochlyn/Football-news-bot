@@ -22766,18 +22766,46 @@
         "last_reason": "Routine player apology for social media/interview remarks, lacking major disciplinary or sporting consequence."
       },
       "url:https://www.football365.com/news/liverpool-real-madrid-carreras-solve-issue-balde-blow-barcelona": {
-        "count": 1,
+        "count": 2,
         "title": "Liverpool turn to Real Madrid star to solve left-back issue after Alejandro Balde blow",
         "link": "https://www.football365.com/news/liverpool-real-madrid-carreras-solve-issue-balde-blow-barcelona",
-        "last_score": 63,
-        "last_reason": "Vague transfer speculation and unconfirmed links regarding Liverpool and Real Madrid players."
+        "last_score": 53,
+        "last_reason": "Speculative transfer links and reports of interest without confirmed bids or agreements."
       },
       "title:liverpool turn to real madrid star to solve left-back issue after alejandro balde blow": {
-        "count": 1,
+        "count": 2,
         "title": "Liverpool turn to Real Madrid star to solve left-back issue after Alejandro Balde blow",
         "link": "https://www.football365.com/news/liverpool-real-madrid-carreras-solve-issue-balde-blow-barcelona",
-        "last_score": 63,
-        "last_reason": "Vague transfer speculation and unconfirmed links regarding Liverpool and Real Madrid players."
+        "last_score": 53,
+        "last_reason": "Speculative transfer links and reports of interest without confirmed bids or agreements."
+      },
+      "url:https://as.com/futbol/el-no-balon-de-oro-de-raul-cumple-25-anos-cuanto-costaria-fichar-hoy-al-eterno-7-f202612-n": {
+        "count": 1,
+        "title": "El ‘no Balón de Oro’ de Raúl cumple 25 años ¿Cuánto costaría fichar hoy al eterno ‘7’?",
+        "link": "https://as.com/futbol/el-no-balon-de-oro-de-raul-cumple-25-anos-cuanto-costaria-fichar-hoy-al-eterno-7-f202612-n",
+        "last_score": 40,
+        "last_reason": "Anniversary retrospective piece about a past Ballon d'Or result, lacking current news value."
+      },
+      "title:el no balón de oro de raúl cumple 25 años ¿cuánto costaría fichar hoy al eterno 7": {
+        "count": 1,
+        "title": "El ‘no Balón de Oro’ de Raúl cumple 25 años ¿Cuánto costaría fichar hoy al eterno ‘7’?",
+        "link": "https://as.com/futbol/el-no-balon-de-oro-de-raul-cumple-25-anos-cuanto-costaria-fichar-hoy-al-eterno-7-f202612-n",
+        "last_score": 40,
+        "last_reason": "Anniversary retrospective piece about a past Ballon d'Or result, lacking current news value."
+      },
+      "url:https://www.footballfancast.com/de-zerbis-own-harry-kane-spurs-make-samu-their-top-january-target": {
+        "count": 1,
+        "title": "De Zerbi’s own Harry Kane: Spurs make £84m talisman their top January target",
+        "link": "https://www.footballfancast.com/de-zerbis-own-harry-kane-spurs-make-samu-their-top-january-target",
+        "last_score": 50,
+        "last_reason": "Routine transfer speculation regarding Tottenham's target striker for January."
+      },
+      "title:de zerbis own harry kane spurs make £84m talisman their top january target": {
+        "count": 1,
+        "title": "De Zerbi’s own Harry Kane: Spurs make £84m talisman their top January target",
+        "link": "https://www.footballfancast.com/de-zerbis-own-harry-kane-spurs-make-samu-their-top-january-target",
+        "last_score": 50,
+        "last_reason": "Routine transfer speculation regarding Tottenham's target striker for January."
       }
     },
     "blacklist": {
@@ -41728,22 +41756,20 @@
         "link": "https://bulinews.com/leipzig-boss-open-extending-baku-contract-after-his-champions-league-goals-against-manchester-clubs",
         "rejections": 2,
         "reason": "Vague exploratory plans for a potential contract extension rather than a finalized agreement."
+      },
+      "url:https://www.football365.com/news/liverpool-real-madrid-carreras-solve-issue-balde-blow-barcelona": {
+        "title": "Liverpool turn to Real Madrid star to solve left-back issue after Alejandro Balde blow",
+        "link": "https://www.football365.com/news/liverpool-real-madrid-carreras-solve-issue-balde-blow-barcelona",
+        "rejections": 2,
+        "reason": "Speculative transfer links and reports of interest without confirmed bids or agreements."
+      },
+      "title:liverpool turn to real madrid star to solve left-back issue after alejandro balde blow": {
+        "title": "Liverpool turn to Real Madrid star to solve left-back issue after Alejandro Balde blow",
+        "link": "https://www.football365.com/news/liverpool-real-madrid-carreras-solve-issue-balde-blow-barcelona",
+        "rejections": 2,
+        "reason": "Speculative transfer links and reports of interest without confirmed bids or agreements."
       }
     }
-  },
-  "https://thehardtackle.com/transfer-news/2026/12/22/federico-chiesa-working-on-liverpool-exit-amid-serie-a-links": {
-    "title": "Federico Chiesa working on Liverpool exit amid Serie A links",
-    "normalized_title": "federico chiesa working on liverpool exit amid serie a links",
-    "source": "The Hard Tackle",
-    "published": "2026-12-22T13:18:24+00:00",
-    "sent_at": "2026-12-22T14:06:04.936473+00:00"
-  },
-  "https://www.football365.com/news/man-utd-receive-instant-enquiry-sunderland-amad-diallo-transfer-listed": {
-    "title": "Man Utd: Prem rival make instant move for Amad Diallo after exit decision made",
-    "normalized_title": "man utd prem rival make instant move for amad diallo after exit decision made",
-    "source": "Football365",
-    "published": "2026-12-22T13:55:58+00:00",
-    "sent_at": "2026-12-22T14:06:19.115161+00:00"
   },
   "https://football-italia.net/lecce-steer-away-from-cannavaro-look-elsewhere": {
     "title": "Lecce steer away from Cannavaro and look elsewhere after Di Francesco resignation",
@@ -43844,5 +43870,12 @@
     "source": "101 Great Goals",
     "published": "2026-12-29T13:40:14+00:00",
     "sent_at": "2026-12-29T13:41:27.970202+00:00"
+  },
+  "https://football-italia.net/lucca-agreement-between-napoli-and-genoa": {
+    "title": "Report: Lucca agreement reached between Napoli and Genoa",
+    "normalized_title": "report lucca agreement reached between napoli and genoa",
+    "source": "Football Italia",
+    "published": "2026-12-29T14:05:59+00:00",
+    "sent_at": "2026-12-29T14:11:37.475662+00:00"
   }
 }
