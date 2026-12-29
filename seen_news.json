@@ -22570,18 +22570,18 @@
         "last_reason": "Agent rules out a January move, which is a transfer development but lacks an active completed transfer or official bid."
       },
       "url:https://as.com/futbol/primera/la-tienda-de-los-milagros-f202612-n": {
-        "count": 1,
+        "count": 2,
         "title": "La tienda de los milagros",
         "link": "https://as.com/futbol/primera/la-tienda-de-los-milagros-f202612-n",
         "last_score": 60,
-        "last_reason": "Details about the opening of Barcelona's new megastore relate to club infrastructure and finances, but lack the direct sporting or major institutional urgency required for publication."
+        "last_reason": "Routine club administrative and commercial update regarding stadium retail space opening schedule."
       },
       "title:la tienda de los milagros": {
-        "count": 1,
+        "count": 2,
         "title": "La tienda de los milagros",
         "link": "https://as.com/futbol/primera/la-tienda-de-los-milagros-f202612-n",
         "last_score": 60,
-        "last_reason": "Details about the opening of Barcelona's new megastore relate to club infrastructure and finances, but lack the direct sporting or major institutional urgency required for publication."
+        "last_reason": "Routine club administrative and commercial update regarding stadium retail space opening schedule."
       }
     },
     "blacklist": {
@@ -41364,6 +41364,18 @@
         "link": "https://www.footballfancast.com/tottenham-transfers-dejan-kulusevski-richarlison-update",
         "rejections": 2,
         "reason": "Vague report about an unnamed star requesting to leave Tottenham without specific official confirmation."
+      },
+      "url:https://as.com/futbol/primera/la-tienda-de-los-milagros-f202612-n": {
+        "title": "La tienda de los milagros",
+        "link": "https://as.com/futbol/primera/la-tienda-de-los-milagros-f202612-n",
+        "rejections": 2,
+        "reason": "Routine club administrative and commercial update regarding stadium retail space opening schedule."
+      },
+      "title:la tienda de los milagros": {
+        "title": "La tienda de los milagros",
+        "link": "https://as.com/futbol/primera/la-tienda-de-los-milagros-f202612-n",
+        "rejections": 2,
+        "reason": "Routine club administrative and commercial update regarding stadium retail space opening schedule."
       }
     }
   },
@@ -43459,5 +43471,12 @@
     "source": "Football Italia",
     "published": "2026-12-29T12:19:20+00:00",
     "sent_at": "2026-12-29T12:31:35.021010+00:00"
+  },
+  "https://www.footballfancast.com/west-ham-officially-make-transfer-offer-josh-cullen-scott-parker": {
+    "title": "West Ham officially make offer for 47-cap international, Parker personally keen",
+    "normalized_title": "west ham officially make offer for 47-cap international parker personally keen",
+    "source": "FootballFanCast",
+    "published": "2026-12-29T12:40:19+00:00",
+    "sent_at": "2026-12-29T12:41:16.919751+00:00"
   }
 }
