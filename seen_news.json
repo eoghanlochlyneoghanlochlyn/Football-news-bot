@@ -23828,6 +23828,20 @@
         "link": "https://football-italia.net/le-normand-inter-idea-coppola-swap-paris-fc",
         "last_score": 68,
         "last_reason": "Routine transfer speculation regarding growing reports of interest and potential bids without a confirmed agreement."
+      },
+      "url:https://bulinews.com/arsenal-liverpool-and-man-united-reportedly-inquire-for-dortmund-jobe-bellingham": {
+        "count": 1,
+        "title": "Arsenal, Liverpool and Man United reportedly inquire for Dortmund's Jobe Bellingham",
+        "link": "https://bulinews.com/arsenal-liverpool-and-man-united-reportedly-inquire-for-dortmund-jobe-bellingham",
+        "last_score": 53,
+        "last_reason": "Vague enquiries from multiple clubs for Jobe Bellingham represent routine transfer speculation without concrete bids."
+      },
+      "title:arsenal liverpool and man united reportedly inquire for dortmunds jobe bellingham": {
+        "count": 1,
+        "title": "Arsenal, Liverpool and Man United reportedly inquire for Dortmund's Jobe Bellingham",
+        "link": "https://bulinews.com/arsenal-liverpool-and-man-united-reportedly-inquire-for-dortmund-jobe-bellingham",
+        "last_score": 53,
+        "last_reason": "Vague enquiries from multiple clubs for Jobe Bellingham represent routine transfer speculation without concrete bids."
       }
     },
     "blacklist": {
@@ -45806,5 +45820,19 @@
     "source": "Football Italia",
     "published": "2026-12-29T19:25:32+00:00",
     "sent_at": "2026-12-29T19:26:08.487839+00:00"
+  },
+  "https://football-italia.net/le-normand-inter-idea-coppola-swap-paris-fc": {
+    "title": "Le Normand intriguing Inter idea or Coppola swap with Paris FC",
+    "normalized_title": "le normand intriguing inter idea or coppola swap with paris fc",
+    "source": "Football Italia",
+    "published": "2026-12-29T19:46:06+00:00",
+    "sent_at": "2026-12-29T19:56:19.635099+00:00"
+  },
+  "https://www.football365.com/news/gianluigi-donnarumma-reaches-verdict-leaving-man-city-romano-reveals-next-move": {
+    "title": "Gianluigi Donnarumma reaches verdict on leaving Man City as Romano reveals potential next move",
+    "normalized_title": "gianluigi donnarumma reaches verdict on leaving man city as romano reveals potential next move",
+    "source": "Football365",
+    "published": "2026-12-29T19:54:03+00:00",
+    "sent_at": "2026-12-29T19:56:31.841644+00:00"
   }
 }
