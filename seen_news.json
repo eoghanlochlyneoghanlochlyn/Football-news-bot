@@ -23620,18 +23620,32 @@
         "last_reason": "This is a routine match preview containing predictions, probable lineups, and tactical analysis, which falls under editorial exclusions."
       },
       "url:https://www.footballfancast.com/berta-pleads-left-field-signing-to-arsenal-board-fabian-rieder": {
-        "count": 1,
+        "count": 2,
         "title": "Berta pleads left-field signing to Arsenal board as he eyes immediate move",
         "link": "https://www.footballfancast.com/berta-pleads-left-field-signing-to-arsenal-board-fabian-rieder",
         "last_score": 58,
-        "last_reason": "The summary lacks specific details, naming no player or concrete terms, and represents speculative internal board discussions rather than a finalized move."
+        "last_reason": "The report mentions vague plans for a surprise January signing without naming the player or providing concrete details of an official agreement."
       },
       "title:berta pleads left-field signing to arsenal board as he eyes immediate move": {
-        "count": 1,
+        "count": 2,
         "title": "Berta pleads left-field signing to Arsenal board as he eyes immediate move",
         "link": "https://www.footballfancast.com/berta-pleads-left-field-signing-to-arsenal-board-fabian-rieder",
         "last_score": 58,
-        "last_reason": "The summary lacks specific details, naming no player or concrete terms, and represents speculative internal board discussions rather than a finalized move."
+        "last_reason": "The report mentions vague plans for a surprise January signing without naming the player or providing concrete details of an official agreement."
+      },
+      "url:https://www.football365.com/news/man-city-ffp-expert-very-likely-punishment-claim-sanction-this-season-two-conditions": {
+        "count": 1,
+        "title": "Man City FFP: Expert makes ‘very likely’ punishment claim with sanction this season on two conditions",
+        "link": "https://www.football365.com/news/man-city-ffp-expert-very-likely-punishment-claim-sanction-this-season-two-conditions",
+        "last_score": 68,
+        "last_reason": "The article offers a finance expert's speculation and opinion regarding potential FFP punishments rather than a definitive legal or governance decision."
+      },
+      "title:man city ffp expert makes very likely punishment claim with sanction this season on two conditions": {
+        "count": 1,
+        "title": "Man City FFP: Expert makes ‘very likely’ punishment claim with sanction this season on two conditions",
+        "link": "https://www.football365.com/news/man-city-ffp-expert-very-likely-punishment-claim-sanction-this-season-two-conditions",
+        "last_score": 68,
+        "last_reason": "The article offers a finance expert's speculation and opinion regarding potential FFP punishments rather than a definitive legal or governance decision."
       }
     },
     "blacklist": {
@@ -43326,6 +43340,18 @@
         "link": "https://thehardtackle.com/round-up/2026/12/30/manchester-united-vs-sunderland-preview-prediction-probable-lineups-tactics-team-news-key-stats",
         "rejections": 2,
         "reason": "This is a routine match preview containing predictions, probable lineups, and tactical analysis, which falls under editorial exclusions."
+      },
+      "url:https://www.footballfancast.com/berta-pleads-left-field-signing-to-arsenal-board-fabian-rieder": {
+        "title": "Berta pleads left-field signing to Arsenal board as he eyes immediate move",
+        "link": "https://www.footballfancast.com/berta-pleads-left-field-signing-to-arsenal-board-fabian-rieder",
+        "rejections": 2,
+        "reason": "The report mentions vague plans for a surprise January signing without naming the player or providing concrete details of an official agreement."
+      },
+      "title:berta pleads left-field signing to arsenal board as he eyes immediate move": {
+        "title": "Berta pleads left-field signing to Arsenal board as he eyes immediate move",
+        "link": "https://www.footballfancast.com/berta-pleads-left-field-signing-to-arsenal-board-fabian-rieder",
+        "rejections": 2,
+        "reason": "The report mentions vague plans for a surprise January signing without naming the player or providing concrete details of an official agreement."
       }
     }
   },
