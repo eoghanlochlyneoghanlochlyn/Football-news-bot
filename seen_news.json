@@ -22960,6 +22960,20 @@
         "link": "https://football-italia.net/tare-milan-are-on-the-right-track-isaksen-list",
         "last_score": 38,
         "last_reason": "Routine interview and retrospective comments from a former director rather than a hard news development."
+      },
+      "url:https://bulinews.com/moerstedt-set-join-2-bundesliga-runaway-leaders-dry-loan-hoffenheim": {
+        "count": 1,
+        "title": "Moerstedt set to join 2. Bundesliga runaway leaders on dry loan from Hoffenheim",
+        "link": "https://bulinews.com/moerstedt-set-join-2-bundesliga-runaway-leaders-dry-loan-hoffenheim",
+        "last_score": 50,
+        "last_reason": "The summary is too vague and brief to establish a confirmed transfer or concrete major development."
+      },
+      "title:moerstedt set to join 2 bundesliga runaway leaders on dry loan from hoffenheim": {
+        "count": 1,
+        "title": "Moerstedt set to join 2. Bundesliga runaway leaders on dry loan from Hoffenheim",
+        "link": "https://bulinews.com/moerstedt-set-join-2-bundesliga-runaway-leaders-dry-loan-hoffenheim",
+        "last_score": 50,
+        "last_reason": "The summary is too vague and brief to establish a confirmed transfer or concrete major development."
       }
     },
     "blacklist": {
@@ -42093,13 +42107,6 @@
       }
     }
   },
-  "https://www.football365.com/news/liverpool-agreement-marquee-january-signing-reds-double-sale-59m-arrival": {
-    "title": "Liverpool strike agreement for marquee January signing as Reds sanction double sale for £59m arrival",
-    "normalized_title": "liverpool strike agreement for marquee january signing as reds sanction double sale for £59m arrival",
-    "source": "Football365",
-    "published": "2026-12-22T14:53:45+00:00",
-    "sent_at": "2026-12-22T14:56:38.558872+00:00"
-  },
   "https://football-italia.net/report-juventus-reach-decision-on-vicario": {
     "title": "Report: Juventus reach decision on Vicario transfer – Costs revealed",
     "normalized_title": "report juventus reach decision on vicario transfer – costs revealed",
@@ -44199,5 +44206,12 @@
     "source": "Bulinews",
     "published": "2026-12-29T14:50:00+00:00",
     "sent_at": "2026-12-29T14:51:31.374293+00:00"
+  },
+  "https://football-italia.net/andre-medical-tests-with-napoli-scheduled": {
+    "title": "André medical tests with Napoli scheduled for Dec 30",
+    "normalized_title": "andré medical tests with napoli scheduled for dec 30",
+    "source": "Football Italia",
+    "published": "2026-12-29T14:59:33+00:00",
+    "sent_at": "2026-12-29T15:01:53.925841+00:00"
   }
 }
