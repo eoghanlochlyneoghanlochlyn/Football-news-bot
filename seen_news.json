@@ -23844,18 +23844,18 @@
         "last_reason": "Vague and routine transfer speculation regarding inquiries for Borussia Dortmund's Jobe Bellingham."
       },
       "url:https://football-italia.net/hibernian-striker-elding-on-bologna-wish-list": {
-        "count": 1,
+        "count": 2,
         "title": "Hibernian striker Elding on Bologna wish list after Atalanta report",
         "link": "https://football-italia.net/hibernian-striker-elding-on-bologna-wish-list",
         "last_score": 60,
-        "last_reason": "Routine transfer speculation linking Hibernian striker Owen Elding with interest from Serie A clubs like Bologna and Atalanta."
+        "last_reason": "Vague transfer interest and reports linking Elding to Bologna without any official bids or completed deals."
       },
       "title:hibernian striker elding on bologna wish list after atalanta report": {
-        "count": 1,
+        "count": 2,
         "title": "Hibernian striker Elding on Bologna wish list after Atalanta report",
         "link": "https://football-italia.net/hibernian-striker-elding-on-bologna-wish-list",
         "last_score": 60,
-        "last_reason": "Routine transfer speculation linking Hibernian striker Owen Elding with interest from Serie A clubs like Bologna and Atalanta."
+        "last_reason": "Vague transfer interest and reports linking Elding to Bologna without any official bids or completed deals."
       }
     },
     "blacklist": {
@@ -43730,15 +43730,20 @@
         "link": "https://bulinews.com/arsenal-liverpool-and-man-united-reportedly-inquire-for-dortmund-jobe-bellingham",
         "rejections": 2,
         "reason": "Vague and routine transfer speculation regarding inquiries for Borussia Dortmund's Jobe Bellingham."
+      },
+      "url:https://football-italia.net/hibernian-striker-elding-on-bologna-wish-list": {
+        "title": "Hibernian striker Elding on Bologna wish list after Atalanta report",
+        "link": "https://football-italia.net/hibernian-striker-elding-on-bologna-wish-list",
+        "rejections": 2,
+        "reason": "Vague transfer interest and reports linking Elding to Bologna without any official bids or completed deals."
+      },
+      "title:hibernian striker elding on bologna wish list after atalanta report": {
+        "title": "Hibernian striker Elding on Bologna wish list after Atalanta report",
+        "link": "https://football-italia.net/hibernian-striker-elding-on-bologna-wish-list",
+        "rejections": 2,
+        "reason": "Vague transfer interest and reports linking Elding to Bologna without any official bids or completed deals."
       }
     }
-  },
-  "https://www.cbssports.com/soccer/news/six-medical-professionals-convicted-over-diego-maradona-death-trial-verdict": {
-    "title": "Six medical professionals convicted over Diego Maradona's death",
-    "normalized_title": "six medical professionals convicted over diego maradonas death",
-    "source": "CBS Sports",
-    "published": "2026-12-22T19:23:48+00:00",
-    "sent_at": "2026-12-22T20:01:29.971243+00:00"
   },
   "https://www.bbc.co.uk/sport/football/articles/cm0qqzp8yjvdo": {
     "title": "Ipswich close to appointing England assistant Barry",
