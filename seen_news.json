@@ -21282,18 +21282,18 @@
         "last_reason": "General off-field cultural observation without significant football news value."
       },
       "url:https://www.football365.com/news/kylian-mbappe-ridiculous-statistics-paris-saint-germain-france-champions-league": {
-        "count": 1,
+        "count": 2,
         "title": "Kylian Mbappe: The ridiculous scoring records set by the Real Madrid cheat code",
         "link": "https://www.football365.com/news/kylian-mbappe-ridiculous-statistics-paris-saint-germain-france-champions-league",
         "last_score": 43,
-        "last_reason": "The article is a generic opinion and records roundup piece rather than a report on a specific newsworthy event."
+        "last_reason": "The summary offers a generic opinion piece and review of past achievements rather than a breaking news event or significant milestone update."
       },
       "title:kylian mbappe the ridiculous scoring records set by the real madrid cheat code": {
-        "count": 1,
+        "count": 2,
         "title": "Kylian Mbappe: The ridiculous scoring records set by the Real Madrid cheat code",
         "link": "https://www.football365.com/news/kylian-mbappe-ridiculous-statistics-paris-saint-germain-france-champions-league",
         "last_score": 43,
-        "last_reason": "The article is a generic opinion and records roundup piece rather than a report on a specific newsworthy event."
+        "last_reason": "The summary offers a generic opinion piece and review of past achievements rather than a breaking news event or significant milestone update."
       }
     },
     "blacklist": {
@@ -39008,64 +39008,20 @@
         "link": "https://frenchfootballweekly.com/2026/12/29/germany-stadiums-fill-up-for-christmas-even-without-football",
         "rejections": 2,
         "reason": "General off-field cultural observation without significant football news value."
+      },
+      "url:https://www.football365.com/news/kylian-mbappe-ridiculous-statistics-paris-saint-germain-france-champions-league": {
+        "title": "Kylian Mbappe: The ridiculous scoring records set by the Real Madrid cheat code",
+        "link": "https://www.football365.com/news/kylian-mbappe-ridiculous-statistics-paris-saint-germain-france-champions-league",
+        "rejections": 2,
+        "reason": "The summary offers a generic opinion piece and review of past achievements rather than a breaking news event or significant milestone update."
+      },
+      "title:kylian mbappe the ridiculous scoring records set by the real madrid cheat code": {
+        "title": "Kylian Mbappe: The ridiculous scoring records set by the Real Madrid cheat code",
+        "link": "https://www.football365.com/news/kylian-mbappe-ridiculous-statistics-paris-saint-germain-france-champions-league",
+        "rejections": 2,
+        "reason": "The summary offers a generic opinion piece and review of past achievements rather than a breaking news event or significant milestone update."
       }
     }
-  },
-  "https://bulinews.com/union-berlin-make-changes-coaching-and-support-staff-hopes-avoiding-the-drop": {
-    "title": "Union Berlin make changes to coaching and support staff in hopes of avoiding the drop",
-    "normalized_title": "union berlin make changes to coaching and support staff in hopes of avoiding the drop",
-    "source": "Bulinews",
-    "published": "2026-12-21T22:18:00+00:00",
-    "sent_at": "2026-12-21T22:21:04.309861+00:00"
-  },
-  "https://frenchfootballweekly.com/2026/12/21/intercontinental-cup-mamelodi-sundowns-kneels-before-the-invincible-psg": {
-    "title": "Intercontinental Cup: Mamelodi Sundowns kneels before the invincible PSG",
-    "normalized_title": "intercontinental cup mamelodi sundowns kneels before the invincible psg",
-    "source": "French Football Weekly",
-    "published": "2026-12-21T22:20:21+00:00",
-    "sent_at": "2026-12-21T22:21:11.906552+00:00"
-  },
-  "https://bulinews.com/premier-league-international-cup-holders-borussia-dortmund-eliminated-group-stage": {
-    "title": "Premier League International Cup: Holders Borussia Dortmund II eliminated from group stage",
-    "normalized_title": "premier league international cup holders borussia dortmund ii eliminated from group stage",
-    "source": "Bulinews",
-    "published": "2026-12-21T22:44:00+00:00",
-    "sent_at": "2026-12-21T22:46:10.744798+00:00"
-  },
-  "https://www.bbc.co.uk/sport/football/videos/cxj05vve9lr1o": {
-    "title": "Alysson double helps ten-man Villa beat Chelsea to extend unbeaten run",
-    "normalized_title": "alysson double helps ten-man villa beat chelsea to extend unbeaten run",
-    "source": "BBC Sport",
-    "published": "2026-12-21T22:52:40+00:00",
-    "sent_at": "2026-12-21T22:56:20.804567+00:00"
-  },
-  "https://www.bbc.co.uk/sport/football/videos/cmy00njgy3n5o": {
-    "title": "'We could have done better' - Alonso on Chelsea defeat to Villa",
-    "normalized_title": "we could have done better - alonso on chelsea defeat to villa",
-    "source": "BBC Sport",
-    "published": "2026-12-21T23:11:28+00:00",
-    "sent_at": "2026-12-21T23:21:15.515317+00:00"
-  },
-  "https://frenchfootballweekly.com/2026/12/21/bundesliga-leipzig-brings-down-dortmund-who-lets-1st-place-slip-away": {
-    "title": "Bundesliga: Leipzig brings down Dortmund, who lets 1st place slip away",
-    "normalized_title": "bundesliga leipzig brings down dortmund who lets 1st place slip away",
-    "source": "French Football Weekly",
-    "published": "2026-12-22T00:20:21+00:00",
-    "sent_at": "2026-12-22T00:21:15.469337+00:00"
-  },
-  "https://thehardtackle.com/transfer-news/2026/12/22/juventus-in-talks-with-newcastle-united-over-fresh-nick-woltemade-deal-player-stance-revealed": {
-    "title": "Juventus in talks with Newcastle United over fresh Nick Woltemade deal, player stance revealed",
-    "normalized_title": "juventus in talks with newcastle united over fresh nick woltemade deal player stance revealed",
-    "source": "The Hard Tackle",
-    "published": "2026-12-22T05:52:48+00:00",
-    "sent_at": "2026-12-22T06:21:15.832654+00:00"
-  },
-  "https://frenchfootballweekly.com/2026/12/22/om-fights-back-and-challenges-uefa": {
-    "title": "OM fights back and challenges UEFA",
-    "normalized_title": "om fights back and challenges uefa",
-    "source": "French Football Weekly",
-    "published": "2026-12-22T06:20:20+00:00",
-    "sent_at": "2026-12-22T06:21:32.653236+00:00"
   },
   "https://www.caughtoffside.com/2026/12/22/man-united-target-raum-has-new-options-away-from-leipzig": {
     "title": "Problem for Poch: Man United target Raum has new options away from Leipzig",
@@ -41138,5 +41094,12 @@
     "source": "AS - Real Madrid",
     "published": "2026-12-28T21:19:51+00:00",
     "sent_at": "2026-12-28T21:26:03.813995+00:00"
+  },
+  "https://as.com/futbol/rudiger-quiere-mas-anos-pero-escucha-ofertas-de-fuera-f202612-n": {
+    "title": "Rüdiger quiere más años, pero escucha ofertas de fuera",
+    "normalized_title": "rüdiger quiere más años pero escucha ofertas de fuera",
+    "source": "AS - Real Madrid",
+    "published": "2026-12-29T06:30:22+00:00",
+    "sent_at": "2026-12-29T06:31:21.914001+00:00"
   }
 }
