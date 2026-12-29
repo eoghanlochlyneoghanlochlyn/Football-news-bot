@@ -21184,18 +21184,46 @@
         "last_reason": "The item is a trivia quiz and does not contain any football news."
       },
       "url:https://www.football365.com/news/champions-league-prize-money-table-202627": {
-        "count": 1,
+        "count": 2,
         "title": "Champions League prize money table calculated as Arsenal leapfrogged by Dortmund",
         "link": "https://www.football365.com/news/champions-league-prize-money-table-202627",
-        "last_score": 63,
-        "last_reason": "The summary provides speculative or premature prize money calculations for a future season without a concrete news event or official announcement."
+        "last_score": 53,
+        "last_reason": "Routine financial/prize money calculation and speculation without major official governance or disciplinary news."
       },
       "title:champions league prize money table calculated as arsenal leapfrogged by dortmund": {
-        "count": 1,
+        "count": 2,
         "title": "Champions League prize money table calculated as Arsenal leapfrogged by Dortmund",
         "link": "https://www.football365.com/news/champions-league-prize-money-table-202627",
-        "last_score": 63,
-        "last_reason": "The summary provides speculative or premature prize money calculations for a future season without a concrete news event or official announcement."
+        "last_score": 53,
+        "last_reason": "Routine financial/prize money calculation and speculation without major official governance or disciplinary news."
+      },
+      "url:https://www.footballfancast.com/pochettino-now-wants-move-to-sign-man-utds-next-casemiro": {
+        "count": 1,
+        "title": "Pochettino now wants move to sign Man Utd’s next Casemiro",
+        "link": "https://www.footballfancast.com/pochettino-now-wants-move-to-sign-man-utds-next-casemiro",
+        "last_score": 30,
+        "last_reason": "Routine transfer speculation and vague interest involving Manchester United players."
+      },
+      "title:pochettino now wants move to sign man utds next casemiro": {
+        "count": 1,
+        "title": "Pochettino now wants move to sign Man Utd’s next Casemiro",
+        "link": "https://www.footballfancast.com/pochettino-now-wants-move-to-sign-man-utds-next-casemiro",
+        "last_score": 30,
+        "last_reason": "Routine transfer speculation and vague interest involving Manchester United players."
+      },
+      "url:https://www.footballfancast.com/arsenal-working-on-deal-to-sign-a-bigger-talent-than-antonio-nusa": {
+        "count": 1,
+        "title": "Arsenal working on deal to sign a bigger talent than Antonio Nusa",
+        "link": "https://www.footballfancast.com/arsenal-working-on-deal-to-sign-a-bigger-talent-than-antonio-nusa",
+        "last_score": 33,
+        "last_reason": "Vague transfer speculation and unnamed targets without a concrete bid or official negotiation."
+      },
+      "title:arsenal working on deal to sign a bigger talent than antonio nusa": {
+        "count": 1,
+        "title": "Arsenal working on deal to sign a bigger talent than Antonio Nusa",
+        "link": "https://www.footballfancast.com/arsenal-working-on-deal-to-sign-a-bigger-talent-than-antonio-nusa",
+        "last_score": 33,
+        "last_reason": "Vague transfer speculation and unnamed targets without a concrete bid or official negotiation."
       }
     },
     "blacklist": {
@@ -38826,6 +38854,18 @@
         "link": "https://www.fourfourtwo.com/quiz/quickfire-quiz-277",
         "rejections": 2,
         "reason": "The item is a trivia quiz and does not contain any football news."
+      },
+      "url:https://www.football365.com/news/champions-league-prize-money-table-202627": {
+        "title": "Champions League prize money table calculated as Arsenal leapfrogged by Dortmund",
+        "link": "https://www.football365.com/news/champions-league-prize-money-table-202627",
+        "rejections": 2,
+        "reason": "Routine financial/prize money calculation and speculation without major official governance or disciplinary news."
+      },
+      "title:champions league prize money table calculated as arsenal leapfrogged by dortmund": {
+        "title": "Champions League prize money table calculated as Arsenal leapfrogged by Dortmund",
+        "link": "https://www.football365.com/news/champions-league-prize-money-table-202627",
+        "rejections": 2,
+        "reason": "Routine financial/prize money calculation and speculation without major official governance or disciplinary news."
       }
     }
   },
