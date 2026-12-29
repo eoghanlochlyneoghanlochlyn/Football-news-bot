@@ -21506,14 +21506,14 @@
         "last_reason": "Generic pundit opinion and commentary on a potential transfer, which does not constitute hard news."
       },
       "url:https://www.football365.com/news/man-utd-transfer-juventus-swap-deal-kelly-dorgu": {
-        "count": 1,
+        "count": 2,
         "title": "Italian giants offer Man Utd swap deal for player who started in Nottingham Forest win",
         "link": "https://www.football365.com/news/man-utd-transfer-juventus-swap-deal-kelly-dorgu",
         "last_score": 53,
         "last_reason": "The summary describes a routine transfer rumor and speculative swap deal without official confirmation."
       },
       "title:italian giants offer man utd swap deal for player who started in nottingham forest win": {
-        "count": 1,
+        "count": 2,
         "title": "Italian giants offer Man Utd swap deal for player who started in Nottingham Forest win",
         "link": "https://www.football365.com/news/man-utd-transfer-juventus-swap-deal-kelly-dorgu",
         "last_score": 53,
@@ -39424,6 +39424,18 @@
         "link": "https://www.football365.com/news/man-utd-ferdinand-stupid-january-transfer-window-mistake-rashford",
         "rejections": 2,
         "reason": "Generic pundit opinion and commentary on a potential transfer, which does not constitute hard news."
+      },
+      "url:https://www.football365.com/news/man-utd-transfer-juventus-swap-deal-kelly-dorgu": {
+        "title": "Italian giants offer Man Utd swap deal for player who started in Nottingham Forest win",
+        "link": "https://www.football365.com/news/man-utd-transfer-juventus-swap-deal-kelly-dorgu",
+        "rejections": 2,
+        "reason": "The summary describes a routine transfer rumor and speculative swap deal without official confirmation."
+      },
+      "title:italian giants offer man utd swap deal for player who started in nottingham forest win": {
+        "title": "Italian giants offer Man Utd swap deal for player who started in Nottingham Forest win",
+        "link": "https://www.football365.com/news/man-utd-transfer-juventus-swap-deal-kelly-dorgu",
+        "rejections": 2,
+        "reason": "The summary describes a routine transfer rumor and speculative swap deal without official confirmation."
       }
     }
   },
