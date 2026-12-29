@@ -22808,18 +22808,46 @@
         "last_reason": "Speculative transfer report regarding Tottenham's target for January."
       },
       "url:https://as.com/futbol/fotorrelato/el-entrenamiento-del-barcelona-con-publico-en-imagenes-f202612-f": {
-        "count": 1,
+        "count": 2,
         "title": "El entrenamiento del Barcelona con público, en imágenes",
         "link": "https://as.com/futbol/fotorrelato/el-entrenamiento-del-barcelona-con-publico-en-imagenes-f202612-f",
-        "last_score": 28,
-        "last_reason": "Routine open training session update for Barcelona."
+        "last_score": 23,
+        "last_reason": "Routine public training session update for Barcelona, which lacks significant news value."
       },
       "title:el entrenamiento del barcelona con público en imágenes": {
-        "count": 1,
+        "count": 2,
         "title": "El entrenamiento del Barcelona con público, en imágenes",
         "link": "https://as.com/futbol/fotorrelato/el-entrenamiento-del-barcelona-con-publico-en-imagenes-f202612-f",
-        "last_score": 28,
-        "last_reason": "Routine open training session update for Barcelona."
+        "last_score": 23,
+        "last_reason": "Routine public training session update for Barcelona, which lacks significant news value."
+      },
+      "url:https://www.bbc.co.uk/sport/football/articles/c90kkgz05eg3o": {
+        "count": 1,
+        "title": "'Mistake to stay quiet' - Fofana apologises to Chelsea fans",
+        "link": "https://www.bbc.co.uk/sport/football/articles/c90kkgz05eg3o",
+        "last_score": 53,
+        "last_reason": "Player apology regarding a past interview, considered routine PR/press-conference fallout rather than major news."
+      },
+      "title:mistake to stay quiet - fofana apologises to chelsea fans": {
+        "count": 1,
+        "title": "'Mistake to stay quiet' - Fofana apologises to Chelsea fans",
+        "link": "https://www.bbc.co.uk/sport/football/articles/c90kkgz05eg3o",
+        "last_score": 53,
+        "last_reason": "Player apology regarding a past interview, considered routine PR/press-conference fallout rather than major news."
+      },
+      "url:https://frenchfootballweekly.com/2026/12/29/real-madrid-are-furious-with-fiorentina-for-franco-mastantuono": {
+        "count": 1,
+        "title": "Real Madrid are furious with Fiorentina for Franco Mastantuono!",
+        "link": "https://frenchfootballweekly.com/2026/12/29/real-madrid-are-furious-with-fiorentina-for-franco-mastantuono",
+        "last_score": 38,
+        "last_reason": "Vague speculation and reports of friction regarding Franco Mastantuono without a confirmed transfer or official club decision."
+      },
+      "title:real madrid are furious with fiorentina for franco mastantuono": {
+        "count": 1,
+        "title": "Real Madrid are furious with Fiorentina for Franco Mastantuono!",
+        "link": "https://frenchfootballweekly.com/2026/12/29/real-madrid-are-furious-with-fiorentina-for-franco-mastantuono",
+        "last_score": 38,
+        "last_reason": "Vague speculation and reports of friction regarding Franco Mastantuono without a confirmed transfer or official club decision."
       }
     },
     "blacklist": {
@@ -41818,6 +41846,18 @@
         "link": "https://www.footballfancast.com/de-zerbis-own-harry-kane-spurs-make-samu-their-top-january-target",
         "rejections": 2,
         "reason": "Speculative transfer report regarding Tottenham's target for January."
+      },
+      "url:https://as.com/futbol/fotorrelato/el-entrenamiento-del-barcelona-con-publico-en-imagenes-f202612-f": {
+        "title": "El entrenamiento del Barcelona con público, en imágenes",
+        "link": "https://as.com/futbol/fotorrelato/el-entrenamiento-del-barcelona-con-publico-en-imagenes-f202612-f",
+        "rejections": 2,
+        "reason": "Routine public training session update for Barcelona, which lacks significant news value."
+      },
+      "title:el entrenamiento del barcelona con público en imágenes": {
+        "title": "El entrenamiento del Barcelona con público, en imágenes",
+        "link": "https://as.com/futbol/fotorrelato/el-entrenamiento-del-barcelona-con-publico-en-imagenes-f202612-f",
+        "rejections": 2,
+        "reason": "Routine public training session update for Barcelona, which lacks significant news value."
       }
     }
   },
@@ -43927,5 +43967,12 @@
     "source": "Football Italia",
     "published": "2026-12-29T14:05:59+00:00",
     "sent_at": "2026-12-29T14:11:37.475662+00:00"
+  },
+  "https://football-italia.net/palestra-out-for-a-few-weeks-injury-chelsea": {
+    "title": "Italy star Palestra out ‘for a few weeks’ with new injury, confirm Chelsea",
+    "normalized_title": "italy star palestra out for a few weeks with new injury confirm chelsea",
+    "source": "Football Italia",
+    "published": "2026-12-29T14:19:40+00:00",
+    "sent_at": "2026-12-29T14:21:36.607371+00:00"
   }
 }
