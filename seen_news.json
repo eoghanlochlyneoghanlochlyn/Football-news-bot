@@ -21464,46 +21464,46 @@
         "last_reason": "Vague mention of working on a contract extension without concrete details of a signed agreement."
       },
       "url:https://www.caughtoffside.com/2026/12/29/report-man-city-face-losing-23-year-old-attacking-sensation": {
-        "count": 1,
+        "count": 2,
         "title": "Report: Man City face losing 23-year-old attacking sensation amid growing tensions",
         "link": "https://www.caughtoffside.com/2026/12/29/report-man-city-face-losing-23-year-old-attacking-sensation",
         "last_score": 53,
-        "last_reason": "Speculative report regarding a player weighing up a possible exit due to playing time and manager relations."
+        "last_reason": "Routine transfer speculation regarding a player considering his future due to playing time, lacking a firm bid or decisive negotiation."
       },
       "title:report man city face losing 23-year-old attacking sensation amid growing tensions": {
-        "count": 1,
+        "count": 2,
         "title": "Report: Man City face losing 23-year-old attacking sensation amid growing tensions",
         "link": "https://www.caughtoffside.com/2026/12/29/report-man-city-face-losing-23-year-old-attacking-sensation",
         "last_score": 53,
-        "last_reason": "Speculative report regarding a player weighing up a possible exit due to playing time and manager relations."
+        "last_reason": "Routine transfer speculation regarding a player considering his future due to playing time, lacking a firm bid or decisive negotiation."
       },
       "url:https://www.caughtoffside.com/2026/12/29/arsenal-discouraging-update-champions-league-winning-attacker": {
-        "count": 1,
+        "count": 2,
         "title": "Arsenal handed discouraging update in pursuit of Champions League-winning attacker",
         "link": "https://www.caughtoffside.com/2026/12/29/arsenal-discouraging-update-champions-league-winning-attacker",
         "last_score": 58,
-        "last_reason": "Speculative report about Arsenal's pursuit of a player whom the manager is reluctant to sell in January."
+        "last_reason": "Speculative transfer report about Arsenal's pursuit and a manager's reluctance to sell, without a concrete bid or official negotiation."
       },
       "title:arsenal handed discouraging update in pursuit of champions league-winning attacker": {
-        "count": 1,
+        "count": 2,
         "title": "Arsenal handed discouraging update in pursuit of Champions League-winning attacker",
         "link": "https://www.caughtoffside.com/2026/12/29/arsenal-discouraging-update-champions-league-winning-attacker",
         "last_score": 58,
-        "last_reason": "Speculative report about Arsenal's pursuit of a player whom the manager is reluctant to sell in January."
+        "last_reason": "Speculative transfer report about Arsenal's pursuit and a manager's reluctance to sell, without a concrete bid or official negotiation."
       },
       "url:https://www.football365.com/news/man-utd-ferdinand-stupid-january-transfer-window-mistake-rashford": {
-        "count": 1,
+        "count": 2,
         "title": "Ferdinand urges Man Utd not to make ‘stupid’ January transfer mistake: ‘Do me a favour’",
         "link": "https://www.football365.com/news/man-utd-ferdinand-stupid-january-transfer-window-mistake-rashford",
-        "last_score": 28,
-        "last_reason": "Generic pundit opinion and commentary on a player's potential transfer."
+        "last_score": 38,
+        "last_reason": "Generic pundit opinion and commentary on a potential transfer, which does not constitute hard news."
       },
       "title:ferdinand urges man utd not to make stupid january transfer mistake do me a favour": {
-        "count": 1,
+        "count": 2,
         "title": "Ferdinand urges Man Utd not to make ‘stupid’ January transfer mistake: ‘Do me a favour’",
         "link": "https://www.football365.com/news/man-utd-ferdinand-stupid-january-transfer-window-mistake-rashford",
-        "last_score": 28,
-        "last_reason": "Generic pundit opinion and commentary on a player's potential transfer."
+        "last_score": 38,
+        "last_reason": "Generic pundit opinion and commentary on a potential transfer, which does not constitute hard news."
       }
     },
     "blacklist": {
@@ -39374,6 +39374,42 @@
         "link": "https://frenchfootballweekly.com/2026/12/29/inter-milan-wants-to-strengthen-marcus-thuram",
         "rejections": 2,
         "reason": "Vague mention of working on a contract extension without concrete details of a signed agreement."
+      },
+      "url:https://www.caughtoffside.com/2026/12/29/report-man-city-face-losing-23-year-old-attacking-sensation": {
+        "title": "Report: Man City face losing 23-year-old attacking sensation amid growing tensions",
+        "link": "https://www.caughtoffside.com/2026/12/29/report-man-city-face-losing-23-year-old-attacking-sensation",
+        "rejections": 2,
+        "reason": "Routine transfer speculation regarding a player considering his future due to playing time, lacking a firm bid or decisive negotiation."
+      },
+      "title:report man city face losing 23-year-old attacking sensation amid growing tensions": {
+        "title": "Report: Man City face losing 23-year-old attacking sensation amid growing tensions",
+        "link": "https://www.caughtoffside.com/2026/12/29/report-man-city-face-losing-23-year-old-attacking-sensation",
+        "rejections": 2,
+        "reason": "Routine transfer speculation regarding a player considering his future due to playing time, lacking a firm bid or decisive negotiation."
+      },
+      "url:https://www.caughtoffside.com/2026/12/29/arsenal-discouraging-update-champions-league-winning-attacker": {
+        "title": "Arsenal handed discouraging update in pursuit of Champions League-winning attacker",
+        "link": "https://www.caughtoffside.com/2026/12/29/arsenal-discouraging-update-champions-league-winning-attacker",
+        "rejections": 2,
+        "reason": "Speculative transfer report about Arsenal's pursuit and a manager's reluctance to sell, without a concrete bid or official negotiation."
+      },
+      "title:arsenal handed discouraging update in pursuit of champions league-winning attacker": {
+        "title": "Arsenal handed discouraging update in pursuit of Champions League-winning attacker",
+        "link": "https://www.caughtoffside.com/2026/12/29/arsenal-discouraging-update-champions-league-winning-attacker",
+        "rejections": 2,
+        "reason": "Speculative transfer report about Arsenal's pursuit and a manager's reluctance to sell, without a concrete bid or official negotiation."
+      },
+      "url:https://www.football365.com/news/man-utd-ferdinand-stupid-january-transfer-window-mistake-rashford": {
+        "title": "Ferdinand urges Man Utd not to make ‘stupid’ January transfer mistake: ‘Do me a favour’",
+        "link": "https://www.football365.com/news/man-utd-ferdinand-stupid-january-transfer-window-mistake-rashford",
+        "rejections": 2,
+        "reason": "Generic pundit opinion and commentary on a potential transfer, which does not constitute hard news."
+      },
+      "title:ferdinand urges man utd not to make stupid january transfer mistake do me a favour": {
+        "title": "Ferdinand urges Man Utd not to make ‘stupid’ January transfer mistake: ‘Do me a favour’",
+        "link": "https://www.football365.com/news/man-utd-ferdinand-stupid-january-transfer-window-mistake-rashford",
+        "rejections": 2,
+        "reason": "Generic pundit opinion and commentary on a potential transfer, which does not constitute hard news."
       }
     }
   },
