@@ -21380,46 +21380,60 @@
         "last_reason": "Opinion piece discussing modern football commentary styles, lacking any breaking news or club events."
       },
       "url:https://as.com/futbol/videos/el-guantazo-de-un-fan-a-lamine-por-el-que-claman-en-redes-hasta-cuando-va-a-durar-esto-f202612-v": {
-        "count": 1,
+        "count": 2,
         "title": "El ‘guantazo’ de un fan a Lamine por el que claman en redes: “¿Hasta cuando va a durar esto?”",
         "link": "https://as.com/futbol/videos/el-guantazo-de-un-fan-a-lamine-por-el-que-claman-en-redes-hasta-cuando-va-a-durar-esto-f202612-v",
-        "last_score": 20,
-        "last_reason": "Social media reaction to an accidental incident with a fan, not qualifying as a major club or player news event."
+        "last_score": 30,
+        "last_reason": "The story is about an accidental fan contact during a selfie, which constitutes an unusual incident but lacks substantive news value or sporting significance."
       },
       "title:el guantazo de un fan a lamine por el que claman en redes ¿hasta cuando va a durar esto": {
-        "count": 1,
+        "count": 2,
         "title": "El ‘guantazo’ de un fan a Lamine por el que claman en redes: “¿Hasta cuando va a durar esto?”",
         "link": "https://as.com/futbol/videos/el-guantazo-de-un-fan-a-lamine-por-el-que-claman-en-redes-hasta-cuando-va-a-durar-esto-f202612-v",
-        "last_score": 20,
-        "last_reason": "Social media reaction to an accidental incident with a fan, not qualifying as a major club or player news event."
+        "last_score": 30,
+        "last_reason": "The story is about an accidental fan contact during a selfie, which constitutes an unusual incident but lacks substantive news value or sporting significance."
       },
       "url:https://www.footballfancast.com/spurs-enter-talks-to-sign-a-more-clinical-talisman-than-samu-aghehowa": {
-        "count": 1,
+        "count": 2,
         "title": "Spurs enter talks to sign a more clinical talisman than Samu Aghehowa",
         "link": "https://www.footballfancast.com/spurs-enter-talks-to-sign-a-more-clinical-talisman-than-samu-aghehowa",
-        "last_score": 20,
-        "last_reason": "Vague transfer speculation about Tottenham entering talks for an unnamed talisman without concrete bids or confirmed negotiations."
+        "last_score": 40,
+        "last_reason": "The summary mentions routine transfer speculation regarding Tottenham entering talks for a new talisman without providing concrete details of a signed contract or confirmed bid."
       },
       "title:spurs enter talks to sign a more clinical talisman than samu aghehowa": {
-        "count": 1,
+        "count": 2,
         "title": "Spurs enter talks to sign a more clinical talisman than Samu Aghehowa",
         "link": "https://www.footballfancast.com/spurs-enter-talks-to-sign-a-more-clinical-talisman-than-samu-aghehowa",
-        "last_score": 20,
-        "last_reason": "Vague transfer speculation about Tottenham entering talks for an unnamed talisman without concrete bids or confirmed negotiations."
+        "last_score": 40,
+        "last_reason": "The summary mentions routine transfer speculation regarding Tottenham entering talks for a new talisman without providing concrete details of a signed contract or confirmed bid."
       },
       "url:https://www.footballfancast.com/gruda-wants-to-sign-for-liverpool-would-explode-alongside-wirtz": {
-        "count": 1,
+        "count": 2,
         "title": "£84m star who wants to sign for Liverpool would explode alongside Wirtz",
         "link": "https://www.footballfancast.com/gruda-wants-to-sign-for-liverpool-would-explode-alongside-wirtz",
-        "last_score": 33,
-        "last_reason": "Speculative opinion article about a target wanting to sign for Liverpool, lacking concrete transfer developments or official confirmation."
+        "last_score": 48,
+        "last_reason": "The item discusses speculative transfer interest involving a Liverpool target without concrete evidence of a formal bid or decisive negotiation."
       },
       "title:£84m star who wants to sign for liverpool would explode alongside wirtz": {
-        "count": 1,
+        "count": 2,
         "title": "£84m star who wants to sign for Liverpool would explode alongside Wirtz",
         "link": "https://www.footballfancast.com/gruda-wants-to-sign-for-liverpool-would-explode-alongside-wirtz",
-        "last_score": 33,
-        "last_reason": "Speculative opinion article about a target wanting to sign for Liverpool, lacking concrete transfer developments or official confirmation."
+        "last_score": 48,
+        "last_reason": "The item discusses speculative transfer interest involving a Liverpool target without concrete evidence of a formal bid or decisive negotiation."
+      },
+      "url:https://www.footballfancast.com/everton-in-talks-to-sign-kofane-explode-alongside-dewsbury-hall": {
+        "count": 1,
+        "title": "Everton are in talks to sign £50m+ star who'd explode alongside Dewsbury-Hall",
+        "link": "https://www.footballfancast.com/everton-in-talks-to-sign-kofane-explode-alongside-dewsbury-hall",
+        "last_score": 40,
+        "last_reason": "The text mentions generic transfer interest and talks without detailing an official or near-official transfer agreement."
+      },
+      "title:everton are in talks to sign £50m+ star whod explode alongside dewsbury-hall": {
+        "count": 1,
+        "title": "Everton are in talks to sign £50m+ star who'd explode alongside Dewsbury-Hall",
+        "link": "https://www.footballfancast.com/everton-in-talks-to-sign-kofane-explode-alongside-dewsbury-hall",
+        "last_score": 40,
+        "last_reason": "The text mentions generic transfer interest and talks without detailing an official or near-official transfer agreement."
       }
     },
     "blacklist": {
@@ -39218,6 +39232,42 @@
         "link": "https://www.fourfourtwo.com/person/stop-talking-what-modern-football-commentary-can-learn-from-barry-davies-silent-euro-96-masterclass",
         "rejections": 2,
         "reason": "Opinion piece discussing modern football commentary styles, lacking any breaking news or club events."
+      },
+      "url:https://as.com/futbol/videos/el-guantazo-de-un-fan-a-lamine-por-el-que-claman-en-redes-hasta-cuando-va-a-durar-esto-f202612-v": {
+        "title": "El ‘guantazo’ de un fan a Lamine por el que claman en redes: “¿Hasta cuando va a durar esto?”",
+        "link": "https://as.com/futbol/videos/el-guantazo-de-un-fan-a-lamine-por-el-que-claman-en-redes-hasta-cuando-va-a-durar-esto-f202612-v",
+        "rejections": 2,
+        "reason": "The story is about an accidental fan contact during a selfie, which constitutes an unusual incident but lacks substantive news value or sporting significance."
+      },
+      "title:el guantazo de un fan a lamine por el que claman en redes ¿hasta cuando va a durar esto": {
+        "title": "El ‘guantazo’ de un fan a Lamine por el que claman en redes: “¿Hasta cuando va a durar esto?”",
+        "link": "https://as.com/futbol/videos/el-guantazo-de-un-fan-a-lamine-por-el-que-claman-en-redes-hasta-cuando-va-a-durar-esto-f202612-v",
+        "rejections": 2,
+        "reason": "The story is about an accidental fan contact during a selfie, which constitutes an unusual incident but lacks substantive news value or sporting significance."
+      },
+      "url:https://www.footballfancast.com/spurs-enter-talks-to-sign-a-more-clinical-talisman-than-samu-aghehowa": {
+        "title": "Spurs enter talks to sign a more clinical talisman than Samu Aghehowa",
+        "link": "https://www.footballfancast.com/spurs-enter-talks-to-sign-a-more-clinical-talisman-than-samu-aghehowa",
+        "rejections": 2,
+        "reason": "The summary mentions routine transfer speculation regarding Tottenham entering talks for a new talisman without providing concrete details of a signed contract or confirmed bid."
+      },
+      "title:spurs enter talks to sign a more clinical talisman than samu aghehowa": {
+        "title": "Spurs enter talks to sign a more clinical talisman than Samu Aghehowa",
+        "link": "https://www.footballfancast.com/spurs-enter-talks-to-sign-a-more-clinical-talisman-than-samu-aghehowa",
+        "rejections": 2,
+        "reason": "The summary mentions routine transfer speculation regarding Tottenham entering talks for a new talisman without providing concrete details of a signed contract or confirmed bid."
+      },
+      "url:https://www.footballfancast.com/gruda-wants-to-sign-for-liverpool-would-explode-alongside-wirtz": {
+        "title": "£84m star who wants to sign for Liverpool would explode alongside Wirtz",
+        "link": "https://www.footballfancast.com/gruda-wants-to-sign-for-liverpool-would-explode-alongside-wirtz",
+        "rejections": 2,
+        "reason": "The item discusses speculative transfer interest involving a Liverpool target without concrete evidence of a formal bid or decisive negotiation."
+      },
+      "title:£84m star who wants to sign for liverpool would explode alongside wirtz": {
+        "title": "£84m star who wants to sign for Liverpool would explode alongside Wirtz",
+        "link": "https://www.footballfancast.com/gruda-wants-to-sign-for-liverpool-would-explode-alongside-wirtz",
+        "rejections": 2,
+        "reason": "The item discusses speculative transfer interest involving a Liverpool target without concrete evidence of a formal bid or decisive negotiation."
       }
     }
   },
