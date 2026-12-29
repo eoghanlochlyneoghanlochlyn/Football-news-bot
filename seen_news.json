@@ -24278,18 +24278,32 @@
         "last_reason": "Routine match report covering a standard goalless Premier League draw."
       },
       "url:https://www.bbc.co.uk/sport/football/videos/cqy778x833v4o": {
-        "count": 1,
+        "count": 2,
         "title": "Enzo Maresca post match interview - Everton 0-0 Manchester City",
         "link": "https://www.bbc.co.uk/sport/football/videos/cqy778x833v4o",
-        "last_score": 38,
-        "last_reason": "Routine post-match interview without significant newsworthy announcements."
+        "last_score": 23,
+        "last_reason": "Routine post-match interview and match reactions do not meet the publication threshold."
       },
       "title:enzo maresca post match interview - everton 0-0 manchester city": {
-        "count": 1,
+        "count": 2,
         "title": "Enzo Maresca post match interview - Everton 0-0 Manchester City",
         "link": "https://www.bbc.co.uk/sport/football/videos/cqy778x833v4o",
-        "last_score": 38,
-        "last_reason": "Routine post-match interview without significant newsworthy announcements."
+        "last_score": 23,
+        "last_reason": "Routine post-match interview and match reactions do not meet the publication threshold."
+      },
+      "url:https://www.football365.com/news/everton-0-0-man-city-premier-league-haaland-tarkowski-rulli-donnarumma": {
+        "count": 1,
+        "title": "Man City escape as Everton go from floor to ceiling in three days",
+        "link": "https://www.football365.com/news/everton-0-0-man-city-premier-league-haaland-tarkowski-rulli-donnarumma",
+        "last_score": 28,
+        "last_reason": "Generic match analysis and opinion piece about a recent game, lacking major news value."
+      },
+      "title:man city escape as everton go from floor to ceiling in three days": {
+        "count": 1,
+        "title": "Man City escape as Everton go from floor to ceiling in three days",
+        "link": "https://www.football365.com/news/everton-0-0-man-city-premier-league-haaland-tarkowski-rulli-donnarumma",
+        "last_score": 28,
+        "last_reason": "Generic match analysis and opinion piece about a recent game, lacking major news value."
       }
     },
     "blacklist": {
@@ -44536,6 +44550,18 @@
         "link": "https://www.bbc.co.uk/sport/football/videos/cmx28rrryqqeo",
         "rejections": 2,
         "reason": "Routine match report covering a standard goalless Premier League draw."
+      },
+      "url:https://www.bbc.co.uk/sport/football/videos/cqy778x833v4o": {
+        "title": "Enzo Maresca post match interview - Everton 0-0 Manchester City",
+        "link": "https://www.bbc.co.uk/sport/football/videos/cqy778x833v4o",
+        "rejections": 2,
+        "reason": "Routine post-match interview and match reactions do not meet the publication threshold."
+      },
+      "title:enzo maresca post match interview - everton 0-0 manchester city": {
+        "title": "Enzo Maresca post match interview - Everton 0-0 Manchester City",
+        "link": "https://www.bbc.co.uk/sport/football/videos/cqy778x833v4o",
+        "rejections": 2,
+        "reason": "Routine post-match interview and match reactions do not meet the publication threshold."
       }
     }
   },
