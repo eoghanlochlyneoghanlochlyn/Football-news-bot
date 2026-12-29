@@ -23956,18 +23956,18 @@
         "last_reason": "The item discusses speculative tips about Tottenham waiting until the summer for a potential transfer, lacking a confirmed deal or bid."
       },
       "url:https://frenchfootballweekly.com/2026/12/29/italy-leonardo-bonucci-will-continue-with-roberto-mancini": {
-        "count": 1,
+        "count": 2,
         "title": "Italy: Leonardo Bonucci will continue with Roberto Mancini",
         "link": "https://frenchfootballweekly.com/2026/12/29/italy-leonardo-bonucci-will-continue-with-roberto-mancini",
         "last_score": 60,
-        "last_reason": "The summary is vague and lacks definitive details regarding Leonardo Bonucci's coaching role or appointment."
+        "last_reason": "Vague and incomplete summary regarding Leonardo Bonucci continuing with Roberto Mancini, lacking concrete official appointment details."
       },
       "title:italy leonardo bonucci will continue with roberto mancini": {
-        "count": 1,
+        "count": 2,
         "title": "Italy: Leonardo Bonucci will continue with Roberto Mancini",
         "link": "https://frenchfootballweekly.com/2026/12/29/italy-leonardo-bonucci-will-continue-with-roberto-mancini",
         "last_score": 60,
-        "last_reason": "The summary is vague and lacks definitive details regarding Leonardo Bonucci's coaching role or appointment."
+        "last_reason": "Vague and incomplete summary regarding Leonardo Bonucci continuing with Roberto Mancini, lacking concrete official appointment details."
       }
     },
     "blacklist": {
@@ -43938,6 +43938,18 @@
         "link": "https://www.football365.com/news/tottenham-tipped-bold-decision-seal-100m-striker-signing-top-priority-target",
         "rejections": 2,
         "reason": "The item discusses speculative tips about Tottenham waiting until the summer for a potential transfer, lacking a confirmed deal or bid."
+      },
+      "url:https://frenchfootballweekly.com/2026/12/29/italy-leonardo-bonucci-will-continue-with-roberto-mancini": {
+        "title": "Italy: Leonardo Bonucci will continue with Roberto Mancini",
+        "link": "https://frenchfootballweekly.com/2026/12/29/italy-leonardo-bonucci-will-continue-with-roberto-mancini",
+        "rejections": 2,
+        "reason": "Vague and incomplete summary regarding Leonardo Bonucci continuing with Roberto Mancini, lacking concrete official appointment details."
+      },
+      "title:italy leonardo bonucci will continue with roberto mancini": {
+        "title": "Italy: Leonardo Bonucci will continue with Roberto Mancini",
+        "link": "https://frenchfootballweekly.com/2026/12/29/italy-leonardo-bonucci-will-continue-with-roberto-mancini",
+        "rejections": 2,
+        "reason": "Vague and incomplete summary regarding Leonardo Bonucci continuing with Roberto Mancini, lacking concrete official appointment details."
       }
     }
   },
