@@ -21128,18 +21128,18 @@
         "last_reason": "The summary consists of routine press conference quotes and opinions rather than a significant news event."
       },
       "url:https://frenchfootballweekly.com/2026/12/28/premier-league-leeds-ubiquitous-csc-against-aston-villa": {
-        "count": 1,
+        "count": 2,
         "title": "Premier League: Leeds’ ubiquitous CSC against Aston Villa",
         "link": "https://frenchfootballweekly.com/2026/12/28/premier-league-leeds-ubiquitous-csc-against-aston-villa",
         "last_score": 30,
-        "last_reason": "The summary lacks substantial news value and appears to be a routine match report or commentary rather than a significant development."
+        "last_reason": "The summary lacks substantial news value and appears to be a routine match report or commentary rather than a major development."
       },
       "title:premier league leeds ubiquitous csc against aston villa": {
-        "count": 1,
+        "count": 2,
         "title": "Premier League: Leeds’ ubiquitous CSC against Aston Villa",
         "link": "https://frenchfootballweekly.com/2026/12/28/premier-league-leeds-ubiquitous-csc-against-aston-villa",
         "last_score": 30,
-        "last_reason": "The summary lacks substantial news value and appears to be a routine match report or commentary rather than a significant development."
+        "last_reason": "The summary lacks substantial news value and appears to be a routine match report or commentary rather than a major development."
       }
     },
     "blacklist": {
@@ -38722,6 +38722,18 @@
         "link": "https://frenchfootballweekly.com/2026/12/28/real-madrid-mourinhos-new-explanation-on-vinicius",
         "rejections": 2,
         "reason": "The summary consists of routine press conference quotes and opinions rather than a significant news event."
+      },
+      "url:https://frenchfootballweekly.com/2026/12/28/premier-league-leeds-ubiquitous-csc-against-aston-villa": {
+        "title": "Premier League: Leeds’ ubiquitous CSC against Aston Villa",
+        "link": "https://frenchfootballweekly.com/2026/12/28/premier-league-leeds-ubiquitous-csc-against-aston-villa",
+        "rejections": 2,
+        "reason": "The summary lacks substantial news value and appears to be a routine match report or commentary rather than a major development."
+      },
+      "title:premier league leeds ubiquitous csc against aston villa": {
+        "title": "Premier League: Leeds’ ubiquitous CSC against Aston Villa",
+        "link": "https://frenchfootballweekly.com/2026/12/28/premier-league-leeds-ubiquitous-csc-against-aston-villa",
+        "rejections": 2,
+        "reason": "The summary lacks substantial news value and appears to be a routine match report or commentary rather than a major development."
       }
     }
   },
