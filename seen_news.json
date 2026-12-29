@@ -23858,18 +23858,18 @@
         "last_reason": "Vague transfer interest and reports linking Elding to Bologna without any official bids or completed deals."
       },
       "url:https://www.footballfancast.com/fulham-planning-move-for-kieran-mckenna-manager-alvaro-arbeloa": {
-        "count": 1,
+        "count": 2,
         "title": "Fulham planning move for 4-2-3-1 Arbeloa replacement, Sir Alex is a huge fan",
         "link": "https://www.footballfancast.com/fulham-planning-move-for-kieran-mckenna-manager-alvaro-arbeloa",
         "last_score": 50,
-        "last_reason": "The report mentions speculative managerial interest and general dissatisfaction after a defeat, lacking concrete managerial changes or official announcements."
+        "last_reason": "The item speculates on potential managerial changes and planning without any official dismissal, appointment, or concrete negotiation reported."
       },
       "title:fulham planning move for 4-2-3-1 arbeloa replacement sir alex is a huge fan": {
-        "count": 1,
+        "count": 2,
         "title": "Fulham planning move for 4-2-3-1 Arbeloa replacement, Sir Alex is a huge fan",
         "link": "https://www.footballfancast.com/fulham-planning-move-for-kieran-mckenna-manager-alvaro-arbeloa",
         "last_score": 50,
-        "last_reason": "The report mentions speculative managerial interest and general dissatisfaction after a defeat, lacking concrete managerial changes or official announcements."
+        "last_reason": "The item speculates on potential managerial changes and planning without any official dismissal, appointment, or concrete negotiation reported."
       }
     },
     "blacklist": {
@@ -43756,6 +43756,18 @@
         "link": "https://football-italia.net/hibernian-striker-elding-on-bologna-wish-list",
         "rejections": 2,
         "reason": "Vague transfer interest and reports linking Elding to Bologna without any official bids or completed deals."
+      },
+      "url:https://www.footballfancast.com/fulham-planning-move-for-kieran-mckenna-manager-alvaro-arbeloa": {
+        "title": "Fulham planning move for 4-2-3-1 Arbeloa replacement, Sir Alex is a huge fan",
+        "link": "https://www.footballfancast.com/fulham-planning-move-for-kieran-mckenna-manager-alvaro-arbeloa",
+        "rejections": 2,
+        "reason": "The item speculates on potential managerial changes and planning without any official dismissal, appointment, or concrete negotiation reported."
+      },
+      "title:fulham planning move for 4-2-3-1 arbeloa replacement sir alex is a huge fan": {
+        "title": "Fulham planning move for 4-2-3-1 Arbeloa replacement, Sir Alex is a huge fan",
+        "link": "https://www.footballfancast.com/fulham-planning-move-for-kieran-mckenna-manager-alvaro-arbeloa",
+        "rejections": 2,
+        "reason": "The item speculates on potential managerial changes and planning without any official dismissal, appointment, or concrete negotiation reported."
       }
     }
   },
