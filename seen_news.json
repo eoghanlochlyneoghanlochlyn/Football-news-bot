@@ -23156,6 +23156,34 @@
         "link": "https://www.footballfancast.com/man-utd-offered-january-deal-to-sign-joshua-zirkzee-upgrade",
         "last_score": 38,
         "last_reason": "The summary only discusses routine transfer speculation and vague reports about Manchester United looking for a striker in January without concrete bids or negotiations."
+      },
+      "url:https://www.footballfancast.com/aston-villa-advancing-in-deal-to-sign-english-sensation": {
+        "count": 1,
+        "title": "BBC: Aston Villa advancing in deal to sign English sensation",
+        "link": "https://www.footballfancast.com/aston-villa-advancing-in-deal-to-sign-english-sensation",
+        "last_score": 40,
+        "last_reason": "Vague transfer speculation lacking specific names and concrete agreement details."
+      },
+      "title:bbc aston villa advancing in deal to sign english sensation": {
+        "count": 1,
+        "title": "BBC: Aston Villa advancing in deal to sign English sensation",
+        "link": "https://www.footballfancast.com/aston-villa-advancing-in-deal-to-sign-english-sensation",
+        "last_score": 40,
+        "last_reason": "Vague transfer speculation lacking specific names and concrete agreement details."
+      },
+      "url:https://frenchfootballweekly.com/2026/12/29/premier-league-aston-villa-strikes-hard-against-leeds-from-the-opening-of-boxing-day": {
+        "count": 1,
+        "title": "Premier League: Aston Villa strikes hard against Leeds from the opening of Boxing Day!",
+        "link": "https://frenchfootballweekly.com/2026/12/29/premier-league-aston-villa-strikes-hard-against-leeds-from-the-opening-of-boxing-day",
+        "last_score": 30,
+        "last_reason": "Routine match report of a fixture outcome without significant standalone news value."
+      },
+      "title:premier league aston villa strikes hard against leeds from the opening of boxing day": {
+        "count": 1,
+        "title": "Premier League: Aston Villa strikes hard against Leeds from the opening of Boxing Day!",
+        "link": "https://frenchfootballweekly.com/2026/12/29/premier-league-aston-villa-strikes-hard-against-leeds-from-the-opening-of-boxing-day",
+        "last_score": 30,
+        "last_reason": "Routine match report of a fixture outcome without significant standalone news value."
       }
     },
     "blacklist": {
@@ -44523,5 +44551,12 @@
     "source": "Football Italia",
     "published": "2026-12-29T16:10:28+00:00",
     "sent_at": "2026-12-29T16:11:45.542259+00:00"
+  },
+  "https://bulinews.com/slovenian-international-leaves-2-bundesliga-initial-loan-deal-red-star-belgrade": {
+    "title": "Slovenian international leaves 2. Bundesliga on initial loan deal to Red Star Belgrade",
+    "normalized_title": "slovenian international leaves 2 bundesliga on initial loan deal to red star belgrade",
+    "source": "Bulinews",
+    "published": "2026-12-29T16:19:00+00:00",
+    "sent_at": "2026-12-29T16:21:26.727261+00:00"
   }
 }
