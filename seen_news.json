@@ -23438,32 +23438,32 @@
         "last_reason": "Generic opinion piece and ranking list of signings without a significant standalone news event."
       },
       "url:https://www.football365.com/match-preview/everton-vs-man-city-prediction-visitors-to-keep-a-clean-sheet-after-team-news-update": {
-        "count": 1,
+        "count": 2,
         "title": "Everton vs Man City prediction: Visitors to keep a clean sheet after team news update",
         "link": "https://www.football365.com/match-preview/everton-vs-man-city-prediction-visitors-to-keep-a-clean-sheet-after-team-news-update",
-        "last_score": 28,
-        "last_reason": "Match preview, team news update, and prediction, which are excluded from publication."
+        "last_score": 48,
+        "last_reason": "Match prediction and preview article, explicitly excluded by editorial rules."
       },
       "title:everton vs man city prediction visitors to keep a clean sheet after team news update": {
-        "count": 1,
+        "count": 2,
         "title": "Everton vs Man City prediction: Visitors to keep a clean sheet after team news update",
         "link": "https://www.football365.com/match-preview/everton-vs-man-city-prediction-visitors-to-keep-a-clean-sheet-after-team-news-update",
-        "last_score": 28,
-        "last_reason": "Match preview, team news update, and prediction, which are excluded from publication."
+        "last_score": 48,
+        "last_reason": "Match prediction and preview article, explicitly excluded by editorial rules."
       },
       "url:https://www.footballfancast.com/crystal-palace-transfer-talks-baris-yilmaz-galatasaray": {
-        "count": 1,
+        "count": 2,
         "title": "Crystal Palace hold transfer talks with Champions League star's reps in meeting",
         "link": "https://www.footballfancast.com/crystal-palace-transfer-talks-baris-yilmaz-galatasaray",
-        "last_score": 40,
-        "last_reason": "Vague transfer talks and early discussions without a confirmed bid or signed agreement."
+        "last_score": 35,
+        "last_reason": "Vague transfer talks and speculation without a confirmed bid or completed deal."
       },
       "title:crystal palace hold transfer talks with champions league stars reps in meeting": {
-        "count": 1,
+        "count": 2,
         "title": "Crystal Palace hold transfer talks with Champions League star's reps in meeting",
         "link": "https://www.footballfancast.com/crystal-palace-transfer-talks-baris-yilmaz-galatasaray",
-        "last_score": 40,
-        "last_reason": "Vague transfer talks and early discussions without a confirmed bid or signed agreement."
+        "last_score": 35,
+        "last_reason": "Vague transfer talks and speculation without a confirmed bid or completed deal."
       }
     },
     "blacklist": {
@@ -43002,6 +43002,30 @@
         "link": "https://www.football365.com/news/ranking-top-10-premier-league-signings-of-the-season",
         "rejections": 2,
         "reason": "Generic opinion piece and ranking list of signings without a significant standalone news event."
+      },
+      "url:https://www.football365.com/match-preview/everton-vs-man-city-prediction-visitors-to-keep-a-clean-sheet-after-team-news-update": {
+        "title": "Everton vs Man City prediction: Visitors to keep a clean sheet after team news update",
+        "link": "https://www.football365.com/match-preview/everton-vs-man-city-prediction-visitors-to-keep-a-clean-sheet-after-team-news-update",
+        "rejections": 2,
+        "reason": "Match prediction and preview article, explicitly excluded by editorial rules."
+      },
+      "title:everton vs man city prediction visitors to keep a clean sheet after team news update": {
+        "title": "Everton vs Man City prediction: Visitors to keep a clean sheet after team news update",
+        "link": "https://www.football365.com/match-preview/everton-vs-man-city-prediction-visitors-to-keep-a-clean-sheet-after-team-news-update",
+        "rejections": 2,
+        "reason": "Match prediction and preview article, explicitly excluded by editorial rules."
+      },
+      "url:https://www.footballfancast.com/crystal-palace-transfer-talks-baris-yilmaz-galatasaray": {
+        "title": "Crystal Palace hold transfer talks with Champions League star's reps in meeting",
+        "link": "https://www.footballfancast.com/crystal-palace-transfer-talks-baris-yilmaz-galatasaray",
+        "rejections": 2,
+        "reason": "Vague transfer talks and speculation without a confirmed bid or completed deal."
+      },
+      "title:crystal palace hold transfer talks with champions league stars reps in meeting": {
+        "title": "Crystal Palace hold transfer talks with Champions League star's reps in meeting",
+        "link": "https://www.footballfancast.com/crystal-palace-transfer-talks-baris-yilmaz-galatasaray",
+        "rejections": 2,
+        "reason": "Vague transfer talks and speculation without a confirmed bid or completed deal."
       }
     }
   },
