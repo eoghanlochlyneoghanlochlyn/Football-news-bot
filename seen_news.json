@@ -22010,18 +22010,18 @@
         "last_reason": "Routine transfer speculation regarding potential loan interest from other clubs, falling short of confirmed negotiations or bids."
       },
       "url:https://www.transfermarkt.co.uk/premier-league-transfer-latest-donnarumma-open-to-serie-a-return-man-utd-want-watkins/view/news/488436": {
-        "count": 1,
+        "count": 2,
         "title": "Premier League transfer LATEST: Gianluigi Donnarumma open to Serie A return, Man United want Ollie Watkins",
         "link": "https://www.transfermarkt.co.uk/premier-league-transfer-latest-donnarumma-open-to-serie-a-return-man-utd-want-watkins/view/news/488436",
-        "last_score": 38,
-        "last_reason": "Routine transfer roundup and speculation containing vague interest without any confirmed bids or completed agreements."
+        "last_score": 48,
+        "last_reason": "The summary contains generic and speculative transfer roundups without concrete official developments."
       },
       "title:premier league transfer latest gianluigi donnarumma open to serie a return man united want ollie watkins": {
-        "count": 1,
+        "count": 2,
         "title": "Premier League transfer LATEST: Gianluigi Donnarumma open to Serie A return, Man United want Ollie Watkins",
         "link": "https://www.transfermarkt.co.uk/premier-league-transfer-latest-donnarumma-open-to-serie-a-return-man-utd-want-watkins/view/news/488436",
-        "last_score": 38,
-        "last_reason": "Routine transfer roundup and speculation containing vague interest without any confirmed bids or completed agreements."
+        "last_score": 48,
+        "last_reason": "The summary contains generic and speculative transfer roundups without concrete official developments."
       }
     },
     "blacklist": {
@@ -40348,6 +40348,18 @@
         "link": "https://football-italia.net/two-serie-a-clubs-interested-in-mastantuono",
         "rejections": 2,
         "reason": "Routine transfer speculation regarding potential loan interest from other clubs, falling short of confirmed negotiations or bids."
+      },
+      "url:https://www.transfermarkt.co.uk/premier-league-transfer-latest-donnarumma-open-to-serie-a-return-man-utd-want-watkins/view/news/488436": {
+        "title": "Premier League transfer LATEST: Gianluigi Donnarumma open to Serie A return, Man United want Ollie Watkins",
+        "link": "https://www.transfermarkt.co.uk/premier-league-transfer-latest-donnarumma-open-to-serie-a-return-man-utd-want-watkins/view/news/488436",
+        "rejections": 2,
+        "reason": "The summary contains generic and speculative transfer roundups without concrete official developments."
+      },
+      "title:premier league transfer latest gianluigi donnarumma open to serie a return man united want ollie watkins": {
+        "title": "Premier League transfer LATEST: Gianluigi Donnarumma open to Serie A return, Man United want Ollie Watkins",
+        "link": "https://www.transfermarkt.co.uk/premier-league-transfer-latest-donnarumma-open-to-serie-a-return-man-utd-want-watkins/view/news/488436",
+        "rejections": 2,
+        "reason": "The summary contains generic and speculative transfer roundups without concrete official developments."
       }
     }
   },
