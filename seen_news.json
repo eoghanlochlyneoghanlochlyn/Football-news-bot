@@ -22514,18 +22514,46 @@
         "last_reason": "Routine transfer speculation regarding general interest without a confirmed bid or decisive negotiation."
       },
       "url:https://frenchfootballweekly.com/2026/12/29/i-wanted-him-to-leave-the-cash-outing-at-the-end-of-the-deschamps-era": {
-        "count": 1,
+        "count": 2,
         "title": "“I wanted him to leave”, the cash outing at the end of the Deschamps era",
         "link": "https://frenchfootballweekly.com/2026/12/29/i-wanted-him-to-leave-the-cash-outing-at-the-end-of-the-deschamps-era",
-        "last_score": 40,
-        "last_reason": "Opinion-based commentary and reaction regarding a managerial departure rather than a breaking club announcement or official statement."
+        "last_score": 30,
+        "last_reason": "Expresses opinion and satisfaction regarding the departure of Didier Deschamps without significant new factual developments."
       },
       "title:i wanted him to leave the cash outing at the end of the deschamps era": {
-        "count": 1,
+        "count": 2,
         "title": "“I wanted him to leave”, the cash outing at the end of the Deschamps era",
         "link": "https://frenchfootballweekly.com/2026/12/29/i-wanted-him-to-leave-the-cash-outing-at-the-end-of-the-deschamps-era",
-        "last_score": 40,
-        "last_reason": "Opinion-based commentary and reaction regarding a managerial departure rather than a breaking club announcement or official statement."
+        "last_score": 30,
+        "last_reason": "Expresses opinion and satisfaction regarding the departure of Didier Deschamps without significant new factual developments."
+      },
+      "url:https://www.footballfancast.com/arsenal-hold-transfer-talks-with-kenan-yildiz-family": {
+        "count": 1,
+        "title": "Arsenal hold transfer talks with £100m ex-Bayern Munich gem's family",
+        "link": "https://www.footballfancast.com/arsenal-hold-transfer-talks-with-kenan-yildiz-family",
+        "last_score": 48,
+        "last_reason": "Vague transfer talk report regarding an unnamed winger without official confirmation."
+      },
+      "title:arsenal hold transfer talks with £100m ex-bayern munich gems family": {
+        "count": 1,
+        "title": "Arsenal hold transfer talks with £100m ex-Bayern Munich gem's family",
+        "link": "https://www.footballfancast.com/arsenal-hold-transfer-talks-with-kenan-yildiz-family",
+        "last_score": 48,
+        "last_reason": "Vague transfer talk report regarding an unnamed winger without official confirmation."
+      },
+      "url:https://www.footballfancast.com/tottenham-transfers-dejan-kulusevski-richarlison-update": {
+        "count": 1,
+        "title": "Star requests to leave Tottenham after Richarlison as Spurs set out deal conditions",
+        "link": "https://www.footballfancast.com/tottenham-transfers-dejan-kulusevski-richarlison-update",
+        "last_score": 35,
+        "last_reason": "Speculative report about an unnamed player requesting to leave Tottenham."
+      },
+      "title:star requests to leave tottenham after richarlison as spurs set out deal conditions": {
+        "count": 1,
+        "title": "Star requests to leave Tottenham after Richarlison as Spurs set out deal conditions",
+        "link": "https://www.footballfancast.com/tottenham-transfers-dejan-kulusevski-richarlison-update",
+        "last_score": 35,
+        "last_reason": "Speculative report about an unnamed player requesting to leave Tottenham."
       }
     },
     "blacklist": {
@@ -41260,6 +41288,18 @@
         "link": "https://www.footballfancast.com/man-utd-and-newcastle-racing-to-sign-juan-miranda-transfer",
         "rejections": 2,
         "reason": "Routine transfer speculation regarding general interest without a confirmed bid or decisive negotiation."
+      },
+      "url:https://frenchfootballweekly.com/2026/12/29/i-wanted-him-to-leave-the-cash-outing-at-the-end-of-the-deschamps-era": {
+        "title": "“I wanted him to leave”, the cash outing at the end of the Deschamps era",
+        "link": "https://frenchfootballweekly.com/2026/12/29/i-wanted-him-to-leave-the-cash-outing-at-the-end-of-the-deschamps-era",
+        "rejections": 2,
+        "reason": "Expresses opinion and satisfaction regarding the departure of Didier Deschamps without significant new factual developments."
+      },
+      "title:i wanted him to leave the cash outing at the end of the deschamps era": {
+        "title": "“I wanted him to leave”, the cash outing at the end of the Deschamps era",
+        "link": "https://frenchfootballweekly.com/2026/12/29/i-wanted-him-to-leave-the-cash-outing-at-the-end-of-the-deschamps-era",
+        "rejections": 2,
+        "reason": "Expresses opinion and satisfaction regarding the departure of Didier Deschamps without significant new factual developments."
       }
     }
   },
@@ -43341,5 +43381,12 @@
     "source": "Football Italia",
     "published": "2026-12-29T11:52:57+00:00",
     "sent_at": "2026-12-29T12:06:15.587114+00:00"
+  },
+  "https://www.football365.com/news/liverpool-transfer-balde-agent-mendes-rules-out-romano": {
+    "title": "Liverpool transfer in tatters as agent rules out January move after Romano update",
+    "normalized_title": "liverpool transfer in tatters as agent rules out january move after romano update",
+    "source": "Football365",
+    "published": "2026-12-29T12:24:48+00:00",
+    "sent_at": "2026-12-29T12:26:07.735848+00:00"
   }
 }
