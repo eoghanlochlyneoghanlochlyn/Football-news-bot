@@ -22386,6 +22386,20 @@
         "link": "https://bulinews.com/bayern-prodigy-linked-chelsea-and-arsenal-hit-fresh-injury-blow",
         "last_score": 63,
         "last_reason": "Vague injury update on a youth player accompanied by routine transfer speculation."
+      },
+      "url:https://bulinews.com/everton-target-paderborn-striker-italy-make-international-approach": {
+        "count": 1,
+        "title": "Everton target Paderborn striker as Italy make international approach",
+        "link": "https://bulinews.com/everton-target-paderborn-striker-italy-make-international-approach",
+        "last_score": 40,
+        "last_reason": "Routine transfer speculation involving clubs keeping tabs on a player, lacking a confirmed deal or formal bid."
+      },
+      "title:everton target paderborn striker as italy make international approach": {
+        "count": 1,
+        "title": "Everton target Paderborn striker as Italy make international approach",
+        "link": "https://bulinews.com/everton-target-paderborn-striker-italy-make-international-approach",
+        "last_score": 40,
+        "last_reason": "Routine transfer speculation involving clubs keeping tabs on a player, lacking a confirmed deal or formal bid."
       }
     },
     "blacklist": {
@@ -43110,5 +43124,12 @@
     "source": "Football Italia",
     "published": "2026-12-29T11:11:41+00:00",
     "sent_at": "2026-12-29T11:21:19.367356+00:00"
+  },
+  "https://as.com/futbol/videos/el-historico-golazo-del-madrid-para-pasar-a-la-final-de-tijera-y-en-el-ultimo-minuto-f202612-v": {
+    "title": "El histórico golazo del Madrid para pasar a la final: de tijera y en el último minuto",
+    "normalized_title": "el histórico golazo del madrid para pasar a la final de tijera y en el último minuto",
+    "source": "AS - Real Madrid",
+    "published": "2026-12-29T11:38:54+00:00",
+    "sent_at": "2026-12-29T11:41:29.883574+00:00"
   }
 }
