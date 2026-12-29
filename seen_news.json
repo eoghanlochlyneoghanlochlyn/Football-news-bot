@@ -22584,18 +22584,32 @@
         "last_reason": "Routine club administrative and commercial update regarding stadium retail space opening schedule."
       },
       "url:https://www.101greatgoals.com/match-previews/premier-league-matches/ipswich-v-chelsea-preview-expected-line-ups-stats-stream-where-to-watch": {
-        "count": 1,
+        "count": 2,
         "title": "Ipswich v Chelsea: Preview, expected line-ups and where to watch",
         "link": "https://www.101greatgoals.com/match-previews/premier-league-matches/ipswich-v-chelsea-preview-expected-line-ups-stats-stream-where-to-watch",
-        "last_score": 28,
-        "last_reason": "Routine match preview, expected line-ups and watch guide which do not meet the publication threshold."
+        "last_score": 18,
+        "last_reason": "Routine match preview and where-to-watch guide."
       },
       "title:ipswich v chelsea preview expected line-ups and where to watch": {
-        "count": 1,
+        "count": 2,
         "title": "Ipswich v Chelsea: Preview, expected line-ups and where to watch",
         "link": "https://www.101greatgoals.com/match-previews/premier-league-matches/ipswich-v-chelsea-preview-expected-line-ups-stats-stream-where-to-watch",
-        "last_score": 28,
-        "last_reason": "Routine match preview, expected line-ups and watch guide which do not meet the publication threshold."
+        "last_score": 18,
+        "last_reason": "Routine match preview and where-to-watch guide."
+      },
+      "url:https://as.com/futbol/joan-garcia-primera-toma-de-contacto-fallida-con-la-mascara-f202612-n": {
+        "count": 1,
+        "title": "Joan García, primera toma de contacto fallida con la máscara",
+        "link": "https://as.com/futbol/joan-garcia-primera-toma-de-contacto-fallida-con-la-mascara-f202612-n",
+        "last_score": 40,
+        "last_reason": "Routine training update regarding a player testing a protective face mask, lacking a definitive availability ruling."
+      },
+      "title:joan garcía primera toma de contacto fallida con la máscara": {
+        "count": 1,
+        "title": "Joan García, primera toma de contacto fallida con la máscara",
+        "link": "https://as.com/futbol/joan-garcia-primera-toma-de-contacto-fallida-con-la-mascara-f202612-n",
+        "last_score": 40,
+        "last_reason": "Routine training update regarding a player testing a protective face mask, lacking a definitive availability ruling."
       }
     },
     "blacklist": {
@@ -41390,15 +41404,20 @@
         "link": "https://as.com/futbol/primera/la-tienda-de-los-milagros-f202612-n",
         "rejections": 2,
         "reason": "Routine club administrative and commercial update regarding stadium retail space opening schedule."
+      },
+      "url:https://www.101greatgoals.com/match-previews/premier-league-matches/ipswich-v-chelsea-preview-expected-line-ups-stats-stream-where-to-watch": {
+        "title": "Ipswich v Chelsea: Preview, expected line-ups and where to watch",
+        "link": "https://www.101greatgoals.com/match-previews/premier-league-matches/ipswich-v-chelsea-preview-expected-line-ups-stats-stream-where-to-watch",
+        "rejections": 2,
+        "reason": "Routine match preview and where-to-watch guide."
+      },
+      "title:ipswich v chelsea preview expected line-ups and where to watch": {
+        "title": "Ipswich v Chelsea: Preview, expected line-ups and where to watch",
+        "link": "https://www.101greatgoals.com/match-previews/premier-league-matches/ipswich-v-chelsea-preview-expected-line-ups-stats-stream-where-to-watch",
+        "rejections": 2,
+        "reason": "Routine match preview and where-to-watch guide."
       }
     }
-  },
-  "https://www.football365.com/news/man-city-ffp-efl-almost-certain-accept-multi-year-punishment-sanction-agreement": {
-    "title": "Man City FFP: EFL ‘almost certain’ to accept multi-year punishment amid claim on ‘sanction agreement’",
-    "normalized_title": "man city ffp efl almost certain to accept multi-year punishment amid claim on sanction agreement",
-    "source": "Football365",
-    "published": "2026-12-22T12:54:46+00:00",
-    "sent_at": "2026-12-22T12:56:08.917562+00:00"
   },
   "https://thehardtackle.com/transfer-news/2026/12/22/federico-chiesa-working-on-liverpool-exit-amid-serie-a-links": {
     "title": "Federico Chiesa working on Liverpool exit amid Serie A links",
