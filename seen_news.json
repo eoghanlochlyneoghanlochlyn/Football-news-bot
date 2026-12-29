@@ -21114,18 +21114,18 @@
         "last_reason": "A notable speed statistic for a player, but falls short of a major historic record or high-priority news threshold."
       },
       "url:https://frenchfootballweekly.com/2026/12/28/real-madrid-mourinhos-new-explanation-on-vinicius": {
-        "count": 1,
+        "count": 2,
         "title": "Real Madrid: Mourinho’s new explanation on Vinicius",
         "link": "https://frenchfootballweekly.com/2026/12/28/real-madrid-mourinhos-new-explanation-on-vinicius",
-        "last_score": 43,
-        "last_reason": "The summary only contains routine post-match quotes and does not represent a major news event."
+        "last_score": 38,
+        "last_reason": "The summary consists of routine press conference quotes and opinions rather than a significant news event."
       },
       "title:real madrid mourinhos new explanation on vinicius": {
-        "count": 1,
+        "count": 2,
         "title": "Real Madrid: Mourinho’s new explanation on Vinicius",
         "link": "https://frenchfootballweekly.com/2026/12/28/real-madrid-mourinhos-new-explanation-on-vinicius",
-        "last_score": 43,
-        "last_reason": "The summary only contains routine post-match quotes and does not represent a major news event."
+        "last_score": 38,
+        "last_reason": "The summary consists of routine press conference quotes and opinions rather than a significant news event."
       }
     },
     "blacklist": {
@@ -38696,6 +38696,18 @@
         "link": "https://as.com/futbol/primera/la-liga-de-los-esprinters-valera-casi-rompe-el-record-de-vinicius-f202612-n",
         "rejections": 2,
         "reason": "A notable speed statistic for a player, but falls short of a major historic record or high-priority news threshold."
+      },
+      "url:https://frenchfootballweekly.com/2026/12/28/real-madrid-mourinhos-new-explanation-on-vinicius": {
+        "title": "Real Madrid: Mourinho’s new explanation on Vinicius",
+        "link": "https://frenchfootballweekly.com/2026/12/28/real-madrid-mourinhos-new-explanation-on-vinicius",
+        "rejections": 2,
+        "reason": "The summary consists of routine press conference quotes and opinions rather than a significant news event."
+      },
+      "title:real madrid mourinhos new explanation on vinicius": {
+        "title": "Real Madrid: Mourinho’s new explanation on Vinicius",
+        "link": "https://frenchfootballweekly.com/2026/12/28/real-madrid-mourinhos-new-explanation-on-vinicius",
+        "rejections": 2,
+        "reason": "The summary consists of routine press conference quotes and opinions rather than a significant news event."
       }
     }
   },
