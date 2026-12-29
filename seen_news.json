@@ -23648,18 +23648,18 @@
         "last_reason": "The article is a speculative expert commentary regarding potential FFP punishments rather than a definitive legal or disciplinary decision."
       },
       "url:https://football-italia.net/italy-star-tonali-out-tottenham-hotspur-udogie": {
-        "count": 1,
+        "count": 2,
         "title": "Why Italy star Tonali is out of Tottenham Hotspur squad, unhappy Udogie dropped again",
         "link": "https://football-italia.net/italy-star-tonali-out-tottenham-hotspur-udogie",
-        "last_score": 60,
-        "last_reason": "The story covers a routine matchday squad omission due to temporary flu symptoms and squad rotation, lacking long-term or major news value."
+        "last_score": 55,
+        "last_reason": "The text discusses a matchday squad omission due to flu and squad rotation, which falls under routine team news rather than a major long-term injury or significant disciplinary event."
       },
       "title:why italy star tonali is out of tottenham hotspur squad unhappy udogie dropped again": {
-        "count": 1,
+        "count": 2,
         "title": "Why Italy star Tonali is out of Tottenham Hotspur squad, unhappy Udogie dropped again",
         "link": "https://football-italia.net/italy-star-tonali-out-tottenham-hotspur-udogie",
-        "last_score": 60,
-        "last_reason": "The story covers a routine matchday squad omission due to temporary flu symptoms and squad rotation, lacking long-term or major news value."
+        "last_score": 55,
+        "last_reason": "The text discusses a matchday squad omission due to flu and squad rotation, which falls under routine team news rather than a major long-term injury or significant disciplinary event."
       }
     },
     "blacklist": {
@@ -43378,6 +43378,18 @@
         "link": "https://www.football365.com/news/man-city-ffp-expert-very-likely-punishment-claim-sanction-this-season-two-conditions",
         "rejections": 2,
         "reason": "The article is a speculative expert commentary regarding potential FFP punishments rather than a definitive legal or disciplinary decision."
+      },
+      "url:https://football-italia.net/italy-star-tonali-out-tottenham-hotspur-udogie": {
+        "title": "Why Italy star Tonali is out of Tottenham Hotspur squad, unhappy Udogie dropped again",
+        "link": "https://football-italia.net/italy-star-tonali-out-tottenham-hotspur-udogie",
+        "rejections": 2,
+        "reason": "The text discusses a matchday squad omission due to flu and squad rotation, which falls under routine team news rather than a major long-term injury or significant disciplinary event."
+      },
+      "title:why italy star tonali is out of tottenham hotspur squad unhappy udogie dropped again": {
+        "title": "Why Italy star Tonali is out of Tottenham Hotspur squad, unhappy Udogie dropped again",
+        "link": "https://football-italia.net/italy-star-tonali-out-tottenham-hotspur-udogie",
+        "rejections": 2,
+        "reason": "The text discusses a matchday squad omission due to flu and squad rotation, which falls under routine team news rather than a major long-term injury or significant disciplinary event."
       }
     }
   },
