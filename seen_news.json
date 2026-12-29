@@ -22136,18 +22136,46 @@
         "last_reason": "Live coverage and schedule guide for a youth tournament, which falls under prohibited routine match coverage."
       },
       "url:https://thehardtackle.com/transfer-news/2026/12/29/inter-milan-establish-contact-for-gianluigi-donnarumma-move-manchester-city-stance-revealed": {
-        "count": 1,
+        "count": 2,
         "title": "Inter Milan establish contact for Gianluigi Donnarumma move, Manchester City stance revealed",
         "link": "https://thehardtackle.com/transfer-news/2026/12/29/inter-milan-establish-contact-for-gianluigi-donnarumma-move-manchester-city-stance-revealed",
-        "last_score": 58,
-        "last_reason": "Recycled transfer speculation about Inter and Donnarumma without an official bid."
+        "last_score": 48,
+        "last_reason": "Recycled transfer speculation regarding Inter Milan's contact for Gianluigi Donnarumma without a confirmed agreement."
       },
       "title:inter milan establish contact for gianluigi donnarumma move manchester city stance revealed": {
-        "count": 1,
+        "count": 2,
         "title": "Inter Milan establish contact for Gianluigi Donnarumma move, Manchester City stance revealed",
         "link": "https://thehardtackle.com/transfer-news/2026/12/29/inter-milan-establish-contact-for-gianluigi-donnarumma-move-manchester-city-stance-revealed",
-        "last_score": 58,
-        "last_reason": "Recycled transfer speculation about Inter and Donnarumma without an official bid."
+        "last_score": 48,
+        "last_reason": "Recycled transfer speculation regarding Inter Milan's contact for Gianluigi Donnarumma without a confirmed agreement."
+      },
+      "url:https://thehardtackle.com/transfer-news/2026/12/29/real-madrid-hesitant-to-sell-alvaro-carreras-player-stance-revealed": {
+        "count": 1,
+        "title": "Real Madrid hesitant to sell Alvaro Carreras, player stance revealed",
+        "link": "https://thehardtackle.com/transfer-news/2026/12/29/real-madrid-hesitant-to-sell-alvaro-carreras-player-stance-revealed",
+        "last_score": 53,
+        "last_reason": "Vague transfer speculation regarding Real Madrid's stance on Alvaro Carreras without concrete bids or agreements."
+      },
+      "title:real madrid hesitant to sell alvaro carreras player stance revealed": {
+        "count": 1,
+        "title": "Real Madrid hesitant to sell Alvaro Carreras, player stance revealed",
+        "link": "https://thehardtackle.com/transfer-news/2026/12/29/real-madrid-hesitant-to-sell-alvaro-carreras-player-stance-revealed",
+        "last_score": 53,
+        "last_reason": "Vague transfer speculation regarding Real Madrid's stance on Alvaro Carreras without concrete bids or agreements."
+      },
+      "url:https://as.com/futbol/fotorrelato/los-futbolistas-mas-devaluados-del-ano-2026-f202612-f": {
+        "count": 1,
+        "title": "Los futbolistas más devaluados del año 2026",
+        "link": "https://as.com/futbol/fotorrelato/los-futbolistas-mas-devaluados-del-ano-2026-f202612-f",
+        "last_score": 35,
+        "last_reason": "General market value list from Transfermarkt without a specific major news event or club decision."
+      },
+      "title:los futbolistas más devaluados del año 2026": {
+        "count": 1,
+        "title": "Los futbolistas más devaluados del año 2026",
+        "link": "https://as.com/futbol/fotorrelato/los-futbolistas-mas-devaluados-del-ano-2026-f202612-f",
+        "last_score": 35,
+        "last_reason": "General market value list from Transfermarkt without a specific major news event or club decision."
       }
     },
     "blacklist": {
@@ -40582,6 +40610,18 @@
         "link": "https://as.com/futbol/laliga-fc-futures-en-directo-semifinales-y-final-en-vivo-y-online-f202612-d",
         "rejections": 2,
         "reason": "Live coverage and schedule guide for a youth tournament, which falls under prohibited routine match coverage."
+      },
+      "url:https://thehardtackle.com/transfer-news/2026/12/29/inter-milan-establish-contact-for-gianluigi-donnarumma-move-manchester-city-stance-revealed": {
+        "title": "Inter Milan establish contact for Gianluigi Donnarumma move, Manchester City stance revealed",
+        "link": "https://thehardtackle.com/transfer-news/2026/12/29/inter-milan-establish-contact-for-gianluigi-donnarumma-move-manchester-city-stance-revealed",
+        "rejections": 2,
+        "reason": "Recycled transfer speculation regarding Inter Milan's contact for Gianluigi Donnarumma without a confirmed agreement."
+      },
+      "title:inter milan establish contact for gianluigi donnarumma move manchester city stance revealed": {
+        "title": "Inter Milan establish contact for Gianluigi Donnarumma move, Manchester City stance revealed",
+        "link": "https://thehardtackle.com/transfer-news/2026/12/29/inter-milan-establish-contact-for-gianluigi-donnarumma-move-manchester-city-stance-revealed",
+        "rejections": 2,
+        "reason": "Recycled transfer speculation regarding Inter Milan's contact for Gianluigi Donnarumma without a confirmed agreement."
       }
     }
   },
