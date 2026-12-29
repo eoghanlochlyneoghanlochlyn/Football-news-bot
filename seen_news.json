@@ -23662,18 +23662,18 @@
         "last_reason": "The text discusses a matchday squad omission due to flu and squad rotation, which falls under routine team news rather than a major long-term injury or significant disciplinary event."
       },
       "url:https://as.com/futbol/cubarsi-aumenta-el-botin-f202612-n": {
-        "count": 1,
+        "count": 2,
         "title": "Cubarsí aumenta el botín",
         "link": "https://as.com/futbol/cubarsi-aumenta-el-botin-f202612-n",
-        "last_score": 45,
-        "last_reason": "Routine player award win, lacks major strategic news value."
+        "last_score": 65,
+        "last_reason": "Receiving a regional player of the year award is a minor individual milestone and does not meet the high threshold for major breaking news."
       },
       "title:cubarsí aumenta el botín": {
-        "count": 1,
+        "count": 2,
         "title": "Cubarsí aumenta el botín",
         "link": "https://as.com/futbol/cubarsi-aumenta-el-botin-f202612-n",
-        "last_score": 45,
-        "last_reason": "Routine player award win, lacks major strategic news value."
+        "last_score": 65,
+        "last_reason": "Receiving a regional player of the year award is a minor individual milestone and does not meet the high threshold for major breaking news."
       },
       "url:https://as.com/futbol/primera/el-derbi-se-bunkeriza-f202612-n": {
         "count": 1,
@@ -23690,18 +23690,32 @@
         "last_reason": "Standard high-risk match security measures for a derby, lacks significant new governance or disciplinary action."
       },
       "url:https://www.101greatgoals.com/football/premier-league/everton-v-manchester-city-confirmed-team-news-stream-line-ups": {
-        "count": 1,
+        "count": 2,
         "title": "Everton v Manchester City: Confirmed team news and line-ups",
         "link": "https://www.101greatgoals.com/football/premier-league/everton-v-manchester-city-confirmed-team-news-stream-line-ups",
-        "last_score": 18,
-        "last_reason": "Confirmed team news and line-ups are explicitly excluded from publication."
+        "last_score": 28,
+        "last_reason": "Routine confirmed team news and line-ups are explicitly excluded from publication."
       },
       "title:everton v manchester city confirmed team news and line-ups": {
-        "count": 1,
+        "count": 2,
         "title": "Everton v Manchester City: Confirmed team news and line-ups",
         "link": "https://www.101greatgoals.com/football/premier-league/everton-v-manchester-city-confirmed-team-news-stream-line-ups",
-        "last_score": 18,
-        "last_reason": "Confirmed team news and line-ups are explicitly excluded from publication."
+        "last_score": 28,
+        "last_reason": "Routine confirmed team news and line-ups are explicitly excluded from publication."
+      },
+      "url:https://www.footballfancast.com/chelsea-enter-transfer-race-warren-zaire-emery-psg-alex-scott": {
+        "count": 1,
+        "title": "Chelsea enter the race to sign £183,000-a-week PSG star as Alex Scott alternative",
+        "link": "https://www.footballfancast.com/chelsea-enter-transfer-race-warren-zaire-emery-psg-alex-scott",
+        "last_score": 48,
+        "last_reason": "Vague transfer interest and speculation linking Chelsea with a Paris Saint-Germain player do not represent a confirmed bid, signed contract, or decisive negotiation."
+      },
+      "title:chelsea enter the race to sign £183000-a-week psg star as alex scott alternative": {
+        "count": 1,
+        "title": "Chelsea enter the race to sign £183,000-a-week PSG star as Alex Scott alternative",
+        "link": "https://www.footballfancast.com/chelsea-enter-transfer-race-warren-zaire-emery-psg-alex-scott",
+        "last_score": 48,
+        "last_reason": "Vague transfer interest and speculation linking Chelsea with a Paris Saint-Germain player do not represent a confirmed bid, signed contract, or decisive negotiation."
       }
     },
     "blacklist": {
@@ -43432,6 +43446,30 @@
         "link": "https://football-italia.net/italy-star-tonali-out-tottenham-hotspur-udogie",
         "rejections": 2,
         "reason": "The text discusses a matchday squad omission due to flu and squad rotation, which falls under routine team news rather than a major long-term injury or significant disciplinary event."
+      },
+      "url:https://as.com/futbol/cubarsi-aumenta-el-botin-f202612-n": {
+        "title": "Cubarsí aumenta el botín",
+        "link": "https://as.com/futbol/cubarsi-aumenta-el-botin-f202612-n",
+        "rejections": 2,
+        "reason": "Receiving a regional player of the year award is a minor individual milestone and does not meet the high threshold for major breaking news."
+      },
+      "title:cubarsí aumenta el botín": {
+        "title": "Cubarsí aumenta el botín",
+        "link": "https://as.com/futbol/cubarsi-aumenta-el-botin-f202612-n",
+        "rejections": 2,
+        "reason": "Receiving a regional player of the year award is a minor individual milestone and does not meet the high threshold for major breaking news."
+      },
+      "url:https://www.101greatgoals.com/football/premier-league/everton-v-manchester-city-confirmed-team-news-stream-line-ups": {
+        "title": "Everton v Manchester City: Confirmed team news and line-ups",
+        "link": "https://www.101greatgoals.com/football/premier-league/everton-v-manchester-city-confirmed-team-news-stream-line-ups",
+        "rejections": 2,
+        "reason": "Routine confirmed team news and line-ups are explicitly excluded from publication."
+      },
+      "title:everton v manchester city confirmed team news and line-ups": {
+        "title": "Everton v Manchester City: Confirmed team news and line-ups",
+        "link": "https://www.101greatgoals.com/football/premier-league/everton-v-manchester-city-confirmed-team-news-stream-line-ups",
+        "rejections": 2,
+        "reason": "Routine confirmed team news and line-ups are explicitly excluded from publication."
       }
     }
   },
@@ -45534,5 +45572,12 @@
     "source": "Football Italia",
     "published": "2026-12-29T19:03:42+00:00",
     "sent_at": "2026-12-29T19:06:24.652325+00:00"
+  },
+  "https://as.com/futbol/primera/el-derbi-se-bunkeriza-f202612-n": {
+    "title": "El derbi se bunkeriza",
+    "normalized_title": "el derbi se bunkeriza",
+    "source": "AS - Barcelona",
+    "published": "2026-12-29T19:01:40+00:00",
+    "sent_at": "2026-12-29T19:11:27.623070+00:00"
   }
 }
