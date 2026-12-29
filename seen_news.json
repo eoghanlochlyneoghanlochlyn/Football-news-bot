@@ -23144,18 +23144,18 @@
         "last_reason": "Speculative article about reasons an agreement could be cancelled, lacking confirmed developments."
       },
       "url:https://www.footballfancast.com/man-utd-offered-january-deal-to-sign-joshua-zirkzee-upgrade": {
-        "count": 1,
+        "count": 2,
         "title": "Man Utd offered January deal to sign £28m Joshua Zirkzee upgrade",
         "link": "https://www.footballfancast.com/man-utd-offered-january-deal-to-sign-joshua-zirkzee-upgrade",
         "last_score": 38,
-        "last_reason": "Vague transfer speculation about an unnamed upgrade offered to Manchester United."
+        "last_reason": "The summary only discusses routine transfer speculation and vague reports about Manchester United looking for a striker in January without concrete bids or negotiations."
       },
       "title:man utd offered january deal to sign £28m joshua zirkzee upgrade": {
-        "count": 1,
+        "count": 2,
         "title": "Man Utd offered January deal to sign £28m Joshua Zirkzee upgrade",
         "link": "https://www.footballfancast.com/man-utd-offered-january-deal-to-sign-joshua-zirkzee-upgrade",
         "last_score": 38,
-        "last_reason": "Vague transfer speculation about an unnamed upgrade offered to Manchester United."
+        "last_reason": "The summary only discusses routine transfer speculation and vague reports about Manchester United looking for a striker in January without concrete bids or negotiations."
       }
     },
     "blacklist": {
@@ -42430,6 +42430,18 @@
         "link": "https://www.football365.com/news/five-reasons-arsenal-cancel-antonio-nusa-transfer-january-revealed-agreement",
         "rejections": 2,
         "reason": "Speculative article about reasons an agreement could be cancelled, lacking confirmed developments."
+      },
+      "url:https://www.footballfancast.com/man-utd-offered-january-deal-to-sign-joshua-zirkzee-upgrade": {
+        "title": "Man Utd offered January deal to sign £28m Joshua Zirkzee upgrade",
+        "link": "https://www.footballfancast.com/man-utd-offered-january-deal-to-sign-joshua-zirkzee-upgrade",
+        "rejections": 2,
+        "reason": "The summary only discusses routine transfer speculation and vague reports about Manchester United looking for a striker in January without concrete bids or negotiations."
+      },
+      "title:man utd offered january deal to sign £28m joshua zirkzee upgrade": {
+        "title": "Man Utd offered January deal to sign £28m Joshua Zirkzee upgrade",
+        "link": "https://www.footballfancast.com/man-utd-offered-january-deal-to-sign-joshua-zirkzee-upgrade",
+        "rejections": 2,
+        "reason": "The summary only discusses routine transfer speculation and vague reports about Manchester United looking for a striker in January without concrete bids or negotiations."
       }
     }
   },
