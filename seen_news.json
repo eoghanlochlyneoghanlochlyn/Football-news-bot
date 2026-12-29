@@ -21800,18 +21800,18 @@
         "last_reason": "The report suggests Leverkusen's willingness to sell Boniface on favourable terms in January, but contains no concrete bids, agreements, or official club statements."
       },
       "url:https://football-italia.net/todays-papers-psg-want-yildiz-donnarumma-to-inter-milan-call-united": {
-        "count": 1,
+        "count": 2,
         "title": "Today’s Papers: PSG want Yildiz, Donnarumma to Inter, Milan call United",
         "link": "https://football-italia.net/todays-papers-psg-want-yildiz-donnarumma-to-inter-milan-call-united",
         "last_score": 63,
-        "last_reason": "The item compiles a collection of routine transfer rumors and press reviews without confirmed agreements or decisive negotiations."
+        "last_reason": "Routine review of morning sports papers covering multiple speculative transfer rumours and unconfirmed interest."
       },
       "title:todays papers psg want yildiz donnarumma to inter milan call united": {
-        "count": 1,
+        "count": 2,
         "title": "Today’s Papers: PSG want Yildiz, Donnarumma to Inter, Milan call United",
         "link": "https://football-italia.net/todays-papers-psg-want-yildiz-donnarumma-to-inter-milan-call-united",
         "last_score": 63,
-        "last_reason": "The item compiles a collection of routine transfer rumors and press reviews without confirmed agreements or decisive negotiations."
+        "last_reason": "Routine review of morning sports papers covering multiple speculative transfer rumours and unconfirmed interest."
       }
     },
     "blacklist": {
@@ -39970,6 +39970,18 @@
         "link": "https://bulinews.com/leverkusen-ready-let-boniface-leave-cheaply",
         "rejections": 2,
         "reason": "The report suggests Leverkusen's willingness to sell Boniface on favourable terms in January, but contains no concrete bids, agreements, or official club statements."
+      },
+      "url:https://football-italia.net/todays-papers-psg-want-yildiz-donnarumma-to-inter-milan-call-united": {
+        "title": "Today’s Papers: PSG want Yildiz, Donnarumma to Inter, Milan call United",
+        "link": "https://football-italia.net/todays-papers-psg-want-yildiz-donnarumma-to-inter-milan-call-united",
+        "rejections": 2,
+        "reason": "Routine review of morning sports papers covering multiple speculative transfer rumours and unconfirmed interest."
+      },
+      "title:todays papers psg want yildiz donnarumma to inter milan call united": {
+        "title": "Today’s Papers: PSG want Yildiz, Donnarumma to Inter, Milan call United",
+        "link": "https://football-italia.net/todays-papers-psg-want-yildiz-donnarumma-to-inter-milan-call-united",
+        "rejections": 2,
+        "reason": "Routine review of morning sports papers covering multiple speculative transfer rumours and unconfirmed interest."
       }
     }
   },
@@ -42037,5 +42049,12 @@
     "source": "Bulinews",
     "published": "2026-12-29T08:44:00+00:00",
     "sent_at": "2026-12-29T08:46:08.886463+00:00"
+  },
+  "https://www.caughtoffside.com/2026/12/29/man-united-increasingly-likely-to-part-ways-with-defender": {
+    "title": "End of an era? Man United increasingly likely to part ways with 31-year-old defender",
+    "normalized_title": "end of an era man united increasingly likely to part ways with 31-year-old defender",
+    "source": "CaughtOffside",
+    "published": "2026-12-29T09:00:57+00:00",
+    "sent_at": "2026-12-29T09:01:42.794791+00:00"
   }
 }
