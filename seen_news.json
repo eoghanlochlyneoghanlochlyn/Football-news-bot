@@ -21912,18 +21912,32 @@
         "last_reason": "Vague transfer speculation lacking concrete news or confirmed negotiations."
       },
       "url:https://as.com/futbol/internacional/vota-a-los-mejores-del-2026-en-as-el-mejor-once-el-mejor-jugador-el-mejor-entrenador-f202612-n": {
-        "count": 1,
+        "count": 2,
         "title": "Vota a los mejores del 2026 en AS: el mejor once, el mejor jugador, el mejor entrenador...",
         "link": "https://as.com/futbol/internacional/vota-a-los-mejores-del-2026-en-as-el-mejor-once-el-mejor-jugador-el-mejor-entrenador-f202612-n",
-        "last_score": 20,
-        "last_reason": "Promotional content for an end-of-year fan poll by AS."
+        "last_score": 10,
+        "last_reason": "Promotional reader poll and retrospective year-in-review article."
       },
       "title:vota a los mejores del 2026 en as el mejor once el mejor jugador el mejor entrenador": {
-        "count": 1,
+        "count": 2,
         "title": "Vota a los mejores del 2026 en AS: el mejor once, el mejor jugador, el mejor entrenador...",
         "link": "https://as.com/futbol/internacional/vota-a-los-mejores-del-2026-en-as-el-mejor-once-el-mejor-jugador-el-mejor-entrenador-f202612-n",
-        "last_score": 20,
-        "last_reason": "Promotional content for an end-of-year fan poll by AS."
+        "last_score": 10,
+        "last_reason": "Promotional reader poll and retrospective year-in-review article."
+      },
+      "url:https://www.football365.com/news/man-utd-transfer-romano-como-paz-ramon-final-january-plan-revealed": {
+        "count": 1,
+        "title": "Man Utd transfer: Romano delivers incredible £125m double deal boost as final January plan is revealed",
+        "link": "https://www.football365.com/news/man-utd-transfer-romano-como-paz-ramon-final-january-plan-revealed",
+        "last_score": 48,
+        "last_reason": "Vague transfer speculation regarding potential departures from Como without concrete club agreements."
+      },
+      "title:man utd transfer romano delivers incredible £125m double deal boost as final january plan is revealed": {
+        "count": 1,
+        "title": "Man Utd transfer: Romano delivers incredible £125m double deal boost as final January plan is revealed",
+        "link": "https://www.football365.com/news/man-utd-transfer-romano-como-paz-ramon-final-january-plan-revealed",
+        "last_score": 48,
+        "last_reason": "Vague transfer speculation regarding potential departures from Como without concrete club agreements."
       }
     },
     "blacklist": {
@@ -40166,22 +40180,20 @@
         "link": "https://frenchfootballweekly.com/2026/12/29/porto-samu-aghehowa-panics-the-premier-league",
         "rejections": 2,
         "reason": "Vague transfer speculation lacking concrete news or confirmed negotiations."
+      },
+      "url:https://as.com/futbol/internacional/vota-a-los-mejores-del-2026-en-as-el-mejor-once-el-mejor-jugador-el-mejor-entrenador-f202612-n": {
+        "title": "Vota a los mejores del 2026 en AS: el mejor once, el mejor jugador, el mejor entrenador...",
+        "link": "https://as.com/futbol/internacional/vota-a-los-mejores-del-2026-en-as-el-mejor-once-el-mejor-jugador-el-mejor-entrenador-f202612-n",
+        "rejections": 2,
+        "reason": "Promotional reader poll and retrospective year-in-review article."
+      },
+      "title:vota a los mejores del 2026 en as el mejor once el mejor jugador el mejor entrenador": {
+        "title": "Vota a los mejores del 2026 en AS: el mejor once, el mejor jugador, el mejor entrenador...",
+        "link": "https://as.com/futbol/internacional/vota-a-los-mejores-del-2026-en-as-el-mejor-once-el-mejor-jugador-el-mejor-entrenador-f202612-n",
+        "rejections": 2,
+        "reason": "Promotional reader poll and retrospective year-in-review article."
       }
     }
-  },
-  "https://football-italia.net/juventus-and-napoli-defender-swap-deal-january": {
-    "title": "Juventus and Napoli consider defender swap deal in January",
-    "normalized_title": "juventus and napoli consider defender swap deal in january",
-    "source": "Football Italia",
-    "published": "2026-12-22T09:19:47+00:00",
-    "sent_at": "2026-12-22T09:26:07.436294+00:00"
-  },
-  "https://www.football365.com/news/man-utd-romano-reveals-decision-simakan-joining-red-devils-striker-solution": {
-    "title": "Man Utd: Romano reveals decision on Simakan joining Red Devils on loan in January and striker ‘solution’",
-    "normalized_title": "man utd romano reveals decision on simakan joining red devils on loan in january and striker solution",
-    "source": "Football365",
-    "published": "2026-12-22T09:24:20+00:00",
-    "sent_at": "2026-12-22T09:26:23.331362+00:00"
   },
   "https://www.caughtoffside.com/2026/12/22/approach-made-man-united-step-up-chase-of-25-goal-attacker": {
     "title": "Approach made: Man United step up chase of 25-goal attacker to solve goal scoring issues",
@@ -42247,5 +42259,12 @@
     "source": "Football365",
     "published": "2026-12-29T09:20:50+00:00",
     "sent_at": "2026-12-29T09:26:15.832964+00:00"
+  },
+  "https://www.caughtoffside.com/2026/12/29/arsenal-make-exploratory-enquiries-premier-league-sensation": {
+    "title": "Arsenal make ‘exploratory’ enquiries over €100m Premier League sensation",
+    "normalized_title": "arsenal make exploratory enquiries over €100m premier league sensation",
+    "source": "CaughtOffside",
+    "published": "2026-12-29T09:26:58+00:00",
+    "sent_at": "2026-12-29T09:31:31.408652+00:00"
   }
 }
