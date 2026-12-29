@@ -21338,32 +21338,46 @@
         "last_reason": "This is a fantasy football captaincy tips article, which falls under prohibited content such as fantasy football and tactical advice."
       },
       "url:https://www.bbc.co.uk/sport/football/articles/cqvggey73kp7o": {
-        "count": 1,
+        "count": 2,
         "title": "Youth, exits and a left-side issue - Arsenal's transfer dilemmas",
         "link": "https://www.bbc.co.uk/sport/football/articles/cqvggey73kp7o",
-        "last_score": 20,
-        "last_reason": "This is a routine analytical piece and transfer speculation about Arsenal's future windows, lacking any confirmed deals or decisive news."
+        "last_score": 30,
+        "last_reason": "Routine transfer analysis and speculation without confirmed deals or concrete developments."
       },
       "title:youth exits and a left-side issue - arsenals transfer dilemmas": {
-        "count": 1,
+        "count": 2,
         "title": "Youth, exits and a left-side issue - Arsenal's transfer dilemmas",
         "link": "https://www.bbc.co.uk/sport/football/articles/cqvggey73kp7o",
-        "last_score": 20,
-        "last_reason": "This is a routine analytical piece and transfer speculation about Arsenal's future windows, lacking any confirmed deals or decisive news."
+        "last_score": 30,
+        "last_reason": "Routine transfer analysis and speculation without confirmed deals or concrete developments."
       },
       "url:https://www.caughtoffside.com/2026/12/29/former-scout-delivers-worrying-verdict-on-man-united-star": {
-        "count": 1,
+        "count": 2,
         "title": "“He looks nervous”: Former scout delivers worrying verdict on Man United star",
         "link": "https://www.caughtoffside.com/2026/12/29/former-scout-delivers-worrying-verdict-on-man-united-star",
-        "last_score": 43,
-        "last_reason": "This is a routine opinion piece featuring a former scout's critique of a player's form and confidence, containing no official club decisions or concrete news."
+        "last_score": 48,
+        "last_reason": "Routine scout opinion and performance critique regarding a player's form, not an official club decision or injury news."
       },
       "title:he looks nervous former scout delivers worrying verdict on man united star": {
-        "count": 1,
+        "count": 2,
         "title": "“He looks nervous”: Former scout delivers worrying verdict on Man United star",
         "link": "https://www.caughtoffside.com/2026/12/29/former-scout-delivers-worrying-verdict-on-man-united-star",
-        "last_score": 43,
-        "last_reason": "This is a routine opinion piece featuring a former scout's critique of a player's form and confidence, containing no official club decisions or concrete news."
+        "last_score": 48,
+        "last_reason": "Routine scout opinion and performance critique regarding a player's form, not an official club decision or injury news."
+      },
+      "url:https://www.fourfourtwo.com/person/stop-talking-what-modern-football-commentary-can-learn-from-barry-davies-silent-euro-96-masterclass": {
+        "count": 1,
+        "title": "Stop talking: What modern football commentary can learn from Barry Davies’ silent Euro 96 masterclass",
+        "link": "https://www.fourfourtwo.com/person/stop-talking-what-modern-football-commentary-can-learn-from-barry-davies-silent-euro-96-masterclass",
+        "last_score": 20,
+        "last_reason": "Generic opinion piece and media commentary about football broadcasting styles."
+      },
+      "title:stop talking what modern football commentary can learn from barry davies silent euro 96 masterclass": {
+        "count": 1,
+        "title": "Stop talking: What modern football commentary can learn from Barry Davies’ silent Euro 96 masterclass",
+        "link": "https://www.fourfourtwo.com/person/stop-talking-what-modern-football-commentary-can-learn-from-barry-davies-silent-euro-96-masterclass",
+        "last_score": 20,
+        "last_reason": "Generic opinion piece and media commentary about football broadcasting styles."
       }
     },
     "blacklist": {
@@ -39126,6 +39140,30 @@
         "link": "https://thehardtackle.com/opinion/havertz-and-more-tht-fpl-captaincy-pick-tips-gameweek-18",
         "rejections": 2,
         "reason": "This is a fantasy football captaincy tips article, which falls under prohibited content such as fantasy football and tactical advice."
+      },
+      "url:https://www.bbc.co.uk/sport/football/articles/cqvggey73kp7o": {
+        "title": "Youth, exits and a left-side issue - Arsenal's transfer dilemmas",
+        "link": "https://www.bbc.co.uk/sport/football/articles/cqvggey73kp7o",
+        "rejections": 2,
+        "reason": "Routine transfer analysis and speculation without confirmed deals or concrete developments."
+      },
+      "title:youth exits and a left-side issue - arsenals transfer dilemmas": {
+        "title": "Youth, exits and a left-side issue - Arsenal's transfer dilemmas",
+        "link": "https://www.bbc.co.uk/sport/football/articles/cqvggey73kp7o",
+        "rejections": 2,
+        "reason": "Routine transfer analysis and speculation without confirmed deals or concrete developments."
+      },
+      "url:https://www.caughtoffside.com/2026/12/29/former-scout-delivers-worrying-verdict-on-man-united-star": {
+        "title": "“He looks nervous”: Former scout delivers worrying verdict on Man United star",
+        "link": "https://www.caughtoffside.com/2026/12/29/former-scout-delivers-worrying-verdict-on-man-united-star",
+        "rejections": 2,
+        "reason": "Routine scout opinion and performance critique regarding a player's form, not an official club decision or injury news."
+      },
+      "title:he looks nervous former scout delivers worrying verdict on man united star": {
+        "title": "“He looks nervous”: Former scout delivers worrying verdict on Man United star",
+        "link": "https://www.caughtoffside.com/2026/12/29/former-scout-delivers-worrying-verdict-on-man-united-star",
+        "rejections": 2,
+        "reason": "Routine scout opinion and performance critique regarding a player's form, not an official club decision or injury news."
       }
     }
   },
