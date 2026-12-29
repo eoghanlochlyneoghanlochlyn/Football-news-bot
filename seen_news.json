@@ -21422,18 +21422,46 @@
         "last_reason": "The item discusses speculative transfer interest involving a Liverpool target without concrete evidence of a formal bid or decisive negotiation."
       },
       "url:https://www.footballfancast.com/everton-in-talks-to-sign-kofane-explode-alongside-dewsbury-hall": {
-        "count": 1,
+        "count": 2,
         "title": "Everton are in talks to sign £50m+ star who'd explode alongside Dewsbury-Hall",
         "link": "https://www.footballfancast.com/everton-in-talks-to-sign-kofane-explode-alongside-dewsbury-hall",
         "last_score": 40,
-        "last_reason": "The text mentions generic transfer interest and talks without detailing an official or near-official transfer agreement."
+        "last_reason": "Vague transfer interest and speculation without concrete negotiations or official bids."
       },
       "title:everton are in talks to sign £50m+ star whod explode alongside dewsbury-hall": {
-        "count": 1,
+        "count": 2,
         "title": "Everton are in talks to sign £50m+ star who'd explode alongside Dewsbury-Hall",
         "link": "https://www.footballfancast.com/everton-in-talks-to-sign-kofane-explode-alongside-dewsbury-hall",
         "last_score": 40,
-        "last_reason": "The text mentions generic transfer interest and talks without detailing an official or near-official transfer agreement."
+        "last_reason": "Vague transfer interest and speculation without concrete negotiations or official bids."
+      },
+      "url:https://thehardtackle.com/transfer-news/2026/12/29/tottenham-set-to-intensify-efforts-to-sign-samu-aghehowa": {
+        "count": 1,
+        "title": "Tottenham set to intensify efforts to sign Samu Aghehowa",
+        "link": "https://thehardtackle.com/transfer-news/2026/12/29/tottenham-set-to-intensify-efforts-to-sign-samu-aghehowa",
+        "last_score": 55,
+        "last_reason": "Routine transfer speculation regarding Tottenham's interest in Samu Aghehowa without a confirmed bid or agreement."
+      },
+      "title:tottenham set to intensify efforts to sign samu aghehowa": {
+        "count": 1,
+        "title": "Tottenham set to intensify efforts to sign Samu Aghehowa",
+        "link": "https://thehardtackle.com/transfer-news/2026/12/29/tottenham-set-to-intensify-efforts-to-sign-samu-aghehowa",
+        "last_score": 55,
+        "last_reason": "Routine transfer speculation regarding Tottenham's interest in Samu Aghehowa without a confirmed bid or agreement."
+      },
+      "url:https://frenchfootballweekly.com/2026/12/29/inter-milan-wants-to-strengthen-marcus-thuram": {
+        "count": 1,
+        "title": "Inter Milan wants to strengthen Marcus Thuram",
+        "link": "https://frenchfootballweekly.com/2026/12/29/inter-milan-wants-to-strengthen-marcus-thuram",
+        "last_score": 58,
+        "last_reason": "Vague summary regarding Inter Milan working on a contract extension for Marcus Thuram without official agreement details."
+      },
+      "title:inter milan wants to strengthen marcus thuram": {
+        "count": 1,
+        "title": "Inter Milan wants to strengthen Marcus Thuram",
+        "link": "https://frenchfootballweekly.com/2026/12/29/inter-milan-wants-to-strengthen-marcus-thuram",
+        "last_score": 58,
+        "last_reason": "Vague summary regarding Inter Milan working on a contract extension for Marcus Thuram without official agreement details."
       }
     },
     "blacklist": {
@@ -39268,15 +39296,20 @@
         "link": "https://www.footballfancast.com/gruda-wants-to-sign-for-liverpool-would-explode-alongside-wirtz",
         "rejections": 2,
         "reason": "The item discusses speculative transfer interest involving a Liverpool target without concrete evidence of a formal bid or decisive negotiation."
+      },
+      "url:https://www.footballfancast.com/everton-in-talks-to-sign-kofane-explode-alongside-dewsbury-hall": {
+        "title": "Everton are in talks to sign £50m+ star who'd explode alongside Dewsbury-Hall",
+        "link": "https://www.footballfancast.com/everton-in-talks-to-sign-kofane-explode-alongside-dewsbury-hall",
+        "rejections": 2,
+        "reason": "Vague transfer interest and speculation without concrete negotiations or official bids."
+      },
+      "title:everton are in talks to sign £50m+ star whod explode alongside dewsbury-hall": {
+        "title": "Everton are in talks to sign £50m+ star who'd explode alongside Dewsbury-Hall",
+        "link": "https://www.footballfancast.com/everton-in-talks-to-sign-kofane-explode-alongside-dewsbury-hall",
+        "rejections": 2,
+        "reason": "Vague transfer interest and speculation without concrete negotiations or official bids."
       }
     }
-  },
-  "https://www.caughtoffside.com/2026/12/22/report-italian-club-explore-january-loan-option-chelsea-winger": {
-    "title": "Report: Italian club explore January loan with option to buy Chelsea winger Gittens",
-    "normalized_title": "report italian club explore january loan with option to buy chelsea winger gittens",
-    "source": "CaughtOffside",
-    "published": "2026-12-22T07:19:02+00:00",
-    "sent_at": "2026-12-22T07:20:59.817712+00:00"
   },
   "https://www.caughtoffside.com/2026/12/22/no-interest-man-united-attacking-target-move-premier-league": {
     "title": "“No interest” – Man United attacking target rules out move to Premier League",
@@ -41349,5 +41382,12 @@
     "source": "CaughtOffside",
     "published": "2026-12-29T07:09:46+00:00",
     "sent_at": "2026-12-29T07:11:25.343312+00:00"
+  },
+  "https://www.caughtoffside.com/2026/12/29/arsenal-discouraging-update-champions-league-winning-attacker": {
+    "title": "Arsenal handed discouraging update in pursuit of Champions League-winning attacker",
+    "normalized_title": "arsenal handed discouraging update in pursuit of champions league-winning attacker",
+    "source": "CaughtOffside",
+    "published": "2026-12-29T07:17:59+00:00",
+    "sent_at": "2026-12-29T07:21:26.653296+00:00"
   }
 }
