@@ -23998,18 +23998,18 @@
         "last_reason": "Standard match report and recap without extraordinary news significance."
       },
       "url:https://www.football365.com/news/opinion-marmoush-de-zerbi-tottenham-brighton-draw": {
-        "count": 1,
+        "count": 2,
         "title": "Marmoush proves De Zerbi wrong, then right, as Tottenham draw with Brighton",
         "link": "https://www.football365.com/news/opinion-marmoush-de-zerbi-tottenham-brighton-draw",
-        "last_score": 35,
-        "last_reason": "Match review focusing on player performance and quotes, lacking major news value."
+        "last_score": 50,
+        "last_reason": "Routine match report and player performance review from a standard league fixture without major overarching news value."
       },
       "title:marmoush proves de zerbi wrong then right as tottenham draw with brighton": {
-        "count": 1,
+        "count": 2,
         "title": "Marmoush proves De Zerbi wrong, then right, as Tottenham draw with Brighton",
         "link": "https://www.football365.com/news/opinion-marmoush-de-zerbi-tottenham-brighton-draw",
-        "last_score": 35,
-        "last_reason": "Match review focusing on player performance and quotes, lacking major news value."
+        "last_score": 50,
+        "last_reason": "Routine match report and player performance review from a standard league fixture without major overarching news value."
       }
     },
     "blacklist": {
@@ -44016,6 +44016,18 @@
         "link": "https://www.101greatgoals.com/match-reports/tottenham-1-1-brighton-report-result-goals",
         "rejections": 2,
         "reason": "Standard match report and recap without extraordinary news significance."
+      },
+      "url:https://www.football365.com/news/opinion-marmoush-de-zerbi-tottenham-brighton-draw": {
+        "title": "Marmoush proves De Zerbi wrong, then right, as Tottenham draw with Brighton",
+        "link": "https://www.football365.com/news/opinion-marmoush-de-zerbi-tottenham-brighton-draw",
+        "rejections": 2,
+        "reason": "Routine match report and player performance review from a standard league fixture without major overarching news value."
+      },
+      "title:marmoush proves de zerbi wrong then right as tottenham draw with brighton": {
+        "title": "Marmoush proves De Zerbi wrong, then right, as Tottenham draw with Brighton",
+        "link": "https://www.football365.com/news/opinion-marmoush-de-zerbi-tottenham-brighton-draw",
+        "rejections": 2,
+        "reason": "Routine match report and player performance review from a standard league fixture without major overarching news value."
       }
     }
   },
