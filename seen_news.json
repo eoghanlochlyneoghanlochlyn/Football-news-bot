@@ -22402,46 +22402,74 @@
         "last_reason": "Routine transfer speculation regarding Premier League clubs monitoring a striker and vague international interest."
       },
       "url:https://as.com/futbol/videos/el-historico-golazo-del-madrid-para-pasar-a-la-final-de-tijera-y-en-el-ultimo-minuto-f202612-v": {
-        "count": 1,
+        "count": 2,
         "title": "El histórico golazo del Madrid para pasar a la final: de tijera y en el último minuto",
         "link": "https://as.com/futbol/videos/el-historico-golazo-del-madrid-para-pasar-a-la-final-de-tijera-y-en-el-ultimo-minuto-f202612-v",
-        "last_score": 60,
-        "last_reason": "Youth tournament match result and goal description lacking major senior news significance."
+        "last_score": 50,
+        "last_reason": "Youth tournament match goal report lacking senior competitive news value."
       },
       "title:el histórico golazo del madrid para pasar a la final de tijera y en el último minuto": {
-        "count": 1,
+        "count": 2,
         "title": "El histórico golazo del Madrid para pasar a la final: de tijera y en el último minuto",
         "link": "https://as.com/futbol/videos/el-historico-golazo-del-madrid-para-pasar-a-la-final-de-tijera-y-en-el-ultimo-minuto-f202612-v",
-        "last_score": 60,
-        "last_reason": "Youth tournament match result and goal description lacking major senior news significance."
+        "last_score": 50,
+        "last_reason": "Youth tournament match goal report lacking senior competitive news value."
       },
       "url:https://www.bbc.co.uk/sport/football/articles/c3lyyd8g4v44o": {
-        "count": 1,
+        "count": 2,
         "title": "Pogba urges legends to stop 'killing' Man Utd in media",
         "link": "https://www.bbc.co.uk/sport/football/articles/c3lyyd8g4v44o",
-        "last_score": 58,
-        "last_reason": "Generic commentary and quotes from a former player about media criticism rather than a concrete club decision."
+        "last_score": 48,
+        "last_reason": "Generic media commentary and opinion from a former player regarding current squad criticism."
       },
       "title:pogba urges legends to stop killing man utd in media": {
-        "count": 1,
+        "count": 2,
         "title": "Pogba urges legends to stop 'killing' Man Utd in media",
         "link": "https://www.bbc.co.uk/sport/football/articles/c3lyyd8g4v44o",
-        "last_score": 58,
-        "last_reason": "Generic commentary and quotes from a former player about media criticism rather than a concrete club decision."
+        "last_score": 48,
+        "last_reason": "Generic media commentary and opinion from a former player regarding current squad criticism."
       },
       "url:https://as.com/futbol/primera/pavlin-se-viste-de-zidane-para-dar-la-final-al-madrid-f202612-n": {
-        "count": 1,
+        "count": 2,
         "title": "Pavlin se viste de Zidane para dar la final al Madrid",
         "link": "https://as.com/futbol/primera/pavlin-se-viste-de-zidane-para-dar-la-final-al-madrid-f202612-n",
-        "last_score": 60,
-        "last_reason": "Youth tournament match report (LaLiga Futures) detailing a game against Juventus, which is below the threshold for major senior news."
+        "last_score": 45,
+        "last_reason": "Youth tournament match result and schedule details rather than senior professional team news."
       },
       "title:pavlin se viste de zidane para dar la final al madrid": {
-        "count": 1,
+        "count": 2,
         "title": "Pavlin se viste de Zidane para dar la final al Madrid",
         "link": "https://as.com/futbol/primera/pavlin-se-viste-de-zidane-para-dar-la-final-al-madrid-f202612-n",
+        "last_score": 45,
+        "last_reason": "Youth tournament match result and schedule details rather than senior professional team news."
+      },
+      "url:https://as.com/futbol/thiago-pitarch-ya-luce-del-racing-f202612-n": {
+        "count": 1,
+        "title": "Thiago Pitarch ya luce del Racing",
+        "link": "https://as.com/futbol/thiago-pitarch-ya-luce-del-racing-f202612-n",
+        "last_score": 65,
+        "last_reason": "Routine loan training and debut news for a youth player, lacking significant senior impact."
+      },
+      "title:thiago pitarch ya luce del racing": {
+        "count": 1,
+        "title": "Thiago Pitarch ya luce del Racing",
+        "link": "https://as.com/futbol/thiago-pitarch-ya-luce-del-racing-f202612-n",
+        "last_score": 65,
+        "last_reason": "Routine loan training and debut news for a youth player, lacking significant senior impact."
+      },
+      "url:https://as.com/futbol/lamine-y-joan-garcia-a-punto-para-el-derbi-f202612-n": {
+        "count": 1,
+        "title": "Lamine y Joan García, a punto para el derbi",
+        "link": "https://as.com/futbol/lamine-y-joan-garcia-a-punto-para-el-derbi-f202612-n",
         "last_score": 60,
-        "last_reason": "Youth tournament match report (LaLiga Futures) detailing a game against Juventus, which is below the threshold for major senior news."
+        "last_reason": "Routine return to training and standard injury recovery updates ahead of an upcoming match."
+      },
+      "title:lamine y joan garcía a punto para el derbi": {
+        "count": 1,
+        "title": "Lamine y Joan García, a punto para el derbi",
+        "link": "https://as.com/futbol/lamine-y-joan-garcia-a-punto-para-el-derbi-f202612-n",
+        "last_score": 60,
+        "last_reason": "Routine return to training and standard injury recovery updates ahead of an upcoming match."
       }
     },
     "blacklist": {
@@ -41104,6 +41132,42 @@
         "link": "https://bulinews.com/everton-target-paderborn-striker-italy-make-international-approach",
         "rejections": 2,
         "reason": "Routine transfer speculation regarding Premier League clubs monitoring a striker and vague international interest."
+      },
+      "url:https://as.com/futbol/videos/el-historico-golazo-del-madrid-para-pasar-a-la-final-de-tijera-y-en-el-ultimo-minuto-f202612-v": {
+        "title": "El histórico golazo del Madrid para pasar a la final: de tijera y en el último minuto",
+        "link": "https://as.com/futbol/videos/el-historico-golazo-del-madrid-para-pasar-a-la-final-de-tijera-y-en-el-ultimo-minuto-f202612-v",
+        "rejections": 2,
+        "reason": "Youth tournament match goal report lacking senior competitive news value."
+      },
+      "title:el histórico golazo del madrid para pasar a la final de tijera y en el último minuto": {
+        "title": "El histórico golazo del Madrid para pasar a la final: de tijera y en el último minuto",
+        "link": "https://as.com/futbol/videos/el-historico-golazo-del-madrid-para-pasar-a-la-final-de-tijera-y-en-el-ultimo-minuto-f202612-v",
+        "rejections": 2,
+        "reason": "Youth tournament match goal report lacking senior competitive news value."
+      },
+      "url:https://www.bbc.co.uk/sport/football/articles/c3lyyd8g4v44o": {
+        "title": "Pogba urges legends to stop 'killing' Man Utd in media",
+        "link": "https://www.bbc.co.uk/sport/football/articles/c3lyyd8g4v44o",
+        "rejections": 2,
+        "reason": "Generic media commentary and opinion from a former player regarding current squad criticism."
+      },
+      "title:pogba urges legends to stop killing man utd in media": {
+        "title": "Pogba urges legends to stop 'killing' Man Utd in media",
+        "link": "https://www.bbc.co.uk/sport/football/articles/c3lyyd8g4v44o",
+        "rejections": 2,
+        "reason": "Generic media commentary and opinion from a former player regarding current squad criticism."
+      },
+      "url:https://as.com/futbol/primera/pavlin-se-viste-de-zidane-para-dar-la-final-al-madrid-f202612-n": {
+        "title": "Pavlin se viste de Zidane para dar la final al Madrid",
+        "link": "https://as.com/futbol/primera/pavlin-se-viste-de-zidane-para-dar-la-final-al-madrid-f202612-n",
+        "rejections": 2,
+        "reason": "Youth tournament match result and schedule details rather than senior professional team news."
+      },
+      "title:pavlin se viste de zidane para dar la final al madrid": {
+        "title": "Pavlin se viste de Zidane para dar la final al Madrid",
+        "link": "https://as.com/futbol/primera/pavlin-se-viste-de-zidane-para-dar-la-final-al-madrid-f202612-n",
+        "rejections": 2,
+        "reason": "Youth tournament match result and schedule details rather than senior professional team news."
       }
     }
   },
