@@ -23508,46 +23508,46 @@
         "last_reason": "Vague report stating a player is on the cusp of a move without official confirmation."
       },
       "url:https://www.101greatgoals.com/news/transfers/the-only-thing-i-see-is-barcelona-former-premier-league-star-believes-erling-haaland-will-join-blaugrana": {
-        "count": 1,
+        "count": 2,
         "title": "The only thing I see is Barcelona…former Premier League star believes Erling Haaland will join Blaugrana",
         "link": "https://www.101greatgoals.com/news/transfers/the-only-thing-i-see-is-barcelona-former-premier-league-star-believes-erling-haaland-will-join-blaugrana",
-        "last_score": 48,
-        "last_reason": "Speculative opinion piece based on hypotheticals and a former player's belief."
+        "last_score": 28,
+        "last_reason": "Generic opinion and speculation from a former player regarding a hypothetical future transfer."
       },
       "title:the only thing i see is barcelona…former premier league star believes erling haaland will join blaugrana": {
-        "count": 1,
+        "count": 2,
         "title": "The only thing I see is Barcelona…former Premier League star believes Erling Haaland will join Blaugrana",
         "link": "https://www.101greatgoals.com/news/transfers/the-only-thing-i-see-is-barcelona-former-premier-league-star-believes-erling-haaland-will-join-blaugrana",
-        "last_score": 48,
-        "last_reason": "Speculative opinion piece based on hypotheticals and a former player's belief."
+        "last_score": 28,
+        "last_reason": "Generic opinion and speculation from a former player regarding a hypothetical future transfer."
       },
       "url:https://bulinews.com/spurs-loanee-previous-winner-and-december-top-scorer-bundesliga-reveal-nominees-for-rookie-the-month": {
-        "count": 1,
+        "count": 2,
         "title": "Spurs loanee, previous winner and December's top scorer: Bundesliga reveal nominees for “Rookie of the Month”",
         "link": "https://bulinews.com/spurs-loanee-previous-winner-and-december-top-scorer-bundesliga-reveal-nominees-for-rookie-the-month",
-        "last_score": 30,
-        "last_reason": "Routine monthly award nominations, not significant news."
+        "last_score": 10,
+        "last_reason": "Routine monthly award nominations, lacking significant news value."
       },
       "title:spurs loanee previous winner and decembers top scorer bundesliga reveal nominees for rookie of the month": {
-        "count": 1,
+        "count": 2,
         "title": "Spurs loanee, previous winner and December's top scorer: Bundesliga reveal nominees for “Rookie of the Month”",
         "link": "https://bulinews.com/spurs-loanee-previous-winner-and-december-top-scorer-bundesliga-reveal-nominees-for-rookie-the-month",
-        "last_score": 30,
-        "last_reason": "Routine monthly award nominations, not significant news."
+        "last_score": 10,
+        "last_reason": "Routine monthly award nominations, lacking significant news value."
       },
       "url:https://www.football365.com/news/man-utd-react-ex-chelsea-star-offered-pochettino-shock-january-signing": {
-        "count": 1,
+        "count": 2,
         "title": "Man Utd react to ex-Chelsea star being ‘offered’ to Mauricio Pochettino as shock January signing",
         "link": "https://www.football365.com/news/man-utd-react-ex-chelsea-star-offered-pochettino-shock-january-signing",
-        "last_score": 68,
-        "last_reason": "Routine transfer offering report without a confirmed bid or advanced negotiation."
+        "last_score": 48,
+        "last_reason": "Vague transfer rumor about a player being 'offered' to a club without concrete negotiations or a completed deal."
       },
       "title:man utd react to ex-chelsea star being offered to mauricio pochettino as shock january signing": {
-        "count": 1,
+        "count": 2,
         "title": "Man Utd react to ex-Chelsea star being ‘offered’ to Mauricio Pochettino as shock January signing",
         "link": "https://www.football365.com/news/man-utd-react-ex-chelsea-star-offered-pochettino-shock-january-signing",
-        "last_score": 68,
-        "last_reason": "Routine transfer offering report without a confirmed bid or advanced negotiation."
+        "last_score": 48,
+        "last_reason": "Vague transfer rumor about a player being 'offered' to a club without concrete negotiations or a completed deal."
       }
     },
     "blacklist": {
@@ -43146,6 +43146,42 @@
         "link": "https://bulinews.com/dortmund-target-hadj-moussa-heavily-linked-ikta",
         "rejections": 2,
         "reason": "Vague report stating a player is on the cusp of a move without official confirmation."
+      },
+      "url:https://www.101greatgoals.com/news/transfers/the-only-thing-i-see-is-barcelona-former-premier-league-star-believes-erling-haaland-will-join-blaugrana": {
+        "title": "The only thing I see is Barcelona…former Premier League star believes Erling Haaland will join Blaugrana",
+        "link": "https://www.101greatgoals.com/news/transfers/the-only-thing-i-see-is-barcelona-former-premier-league-star-believes-erling-haaland-will-join-blaugrana",
+        "rejections": 2,
+        "reason": "Generic opinion and speculation from a former player regarding a hypothetical future transfer."
+      },
+      "title:the only thing i see is barcelona…former premier league star believes erling haaland will join blaugrana": {
+        "title": "The only thing I see is Barcelona…former Premier League star believes Erling Haaland will join Blaugrana",
+        "link": "https://www.101greatgoals.com/news/transfers/the-only-thing-i-see-is-barcelona-former-premier-league-star-believes-erling-haaland-will-join-blaugrana",
+        "rejections": 2,
+        "reason": "Generic opinion and speculation from a former player regarding a hypothetical future transfer."
+      },
+      "url:https://bulinews.com/spurs-loanee-previous-winner-and-december-top-scorer-bundesliga-reveal-nominees-for-rookie-the-month": {
+        "title": "Spurs loanee, previous winner and December's top scorer: Bundesliga reveal nominees for “Rookie of the Month”",
+        "link": "https://bulinews.com/spurs-loanee-previous-winner-and-december-top-scorer-bundesliga-reveal-nominees-for-rookie-the-month",
+        "rejections": 2,
+        "reason": "Routine monthly award nominations, lacking significant news value."
+      },
+      "title:spurs loanee previous winner and decembers top scorer bundesliga reveal nominees for rookie of the month": {
+        "title": "Spurs loanee, previous winner and December's top scorer: Bundesliga reveal nominees for “Rookie of the Month”",
+        "link": "https://bulinews.com/spurs-loanee-previous-winner-and-december-top-scorer-bundesliga-reveal-nominees-for-rookie-the-month",
+        "rejections": 2,
+        "reason": "Routine monthly award nominations, lacking significant news value."
+      },
+      "url:https://www.football365.com/news/man-utd-react-ex-chelsea-star-offered-pochettino-shock-january-signing": {
+        "title": "Man Utd react to ex-Chelsea star being ‘offered’ to Mauricio Pochettino as shock January signing",
+        "link": "https://www.football365.com/news/man-utd-react-ex-chelsea-star-offered-pochettino-shock-january-signing",
+        "rejections": 2,
+        "reason": "Vague transfer rumor about a player being 'offered' to a club without concrete negotiations or a completed deal."
+      },
+      "title:man utd react to ex-chelsea star being offered to mauricio pochettino as shock january signing": {
+        "title": "Man Utd react to ex-Chelsea star being ‘offered’ to Mauricio Pochettino as shock January signing",
+        "link": "https://www.football365.com/news/man-utd-react-ex-chelsea-star-offered-pochettino-shock-january-signing",
+        "rejections": 2,
+        "reason": "Vague transfer rumor about a player being 'offered' to a club without concrete negotiations or a completed deal."
       }
     }
   },
@@ -45255,5 +45291,12 @@
     "source": "Football Italia",
     "published": "2026-12-29T17:56:44+00:00",
     "sent_at": "2026-12-29T18:01:26.294689+00:00"
+  },
+  "https://football-italia.net/report-de-bruyne-eager-paris-fc-psv-napoli": {
+    "title": "Report De Bruyne eager for Paris FC after PSV talks with Napoli stall",
+    "normalized_title": "report de bruyne eager for paris fc after psv talks with napoli stall",
+    "source": "Football Italia",
+    "published": "2026-12-29T18:10:37+00:00",
+    "sent_at": "2026-12-29T18:11:33.718041+00:00"
   }
 }
