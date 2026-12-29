@@ -22038,18 +22038,18 @@
         "last_reason": "Routine transfer speculation involving enquiries and scouting without a confirmed bid or decisive negotiation."
       },
       "url:https://bulinews.com/bayern-assistant-aaron-danks-opens-stepping-for-kompany-and-his-future": {
-        "count": 1,
+        "count": 2,
         "title": "Bayern assistant Aaron Danks opens up on stepping in for Kompany and his future",
         "link": "https://bulinews.com/bayern-assistant-aaron-danks-opens-stepping-for-kompany-and-his-future",
         "last_score": 53,
-        "last_reason": "Routine press comments and reflections from a club assistant coach."
+        "last_reason": "Routine press reflections and quotes from an assistant manager about a temporary stint in charge."
       },
       "title:bayern assistant aaron danks opens up on stepping in for kompany and his future": {
-        "count": 1,
+        "count": 2,
         "title": "Bayern assistant Aaron Danks opens up on stepping in for Kompany and his future",
         "link": "https://bulinews.com/bayern-assistant-aaron-danks-opens-stepping-for-kompany-and-his-future",
         "last_score": 53,
-        "last_reason": "Routine press comments and reflections from a club assistant coach."
+        "last_reason": "Routine press reflections and quotes from an assistant manager about a temporary stint in charge."
       }
     },
     "blacklist": {
@@ -40388,15 +40388,20 @@
         "link": "https://www.transfermarkt.co.uk/premier-league-transfer-latest-donnarumma-open-to-serie-a-return-man-utd-want-watkins/view/news/488436",
         "rejections": 2,
         "reason": "The summary contains generic and speculative transfer roundups without concrete official developments."
+      },
+      "url:https://bulinews.com/bayern-assistant-aaron-danks-opens-stepping-for-kompany-and-his-future": {
+        "title": "Bayern assistant Aaron Danks opens up on stepping in for Kompany and his future",
+        "link": "https://bulinews.com/bayern-assistant-aaron-danks-opens-stepping-for-kompany-and-his-future",
+        "rejections": 2,
+        "reason": "Routine press reflections and quotes from an assistant manager about a temporary stint in charge."
+      },
+      "title:bayern assistant aaron danks opens up on stepping in for kompany and his future": {
+        "title": "Bayern assistant Aaron Danks opens up on stepping in for Kompany and his future",
+        "link": "https://bulinews.com/bayern-assistant-aaron-danks-opens-stepping-for-kompany-and-his-future",
+        "rejections": 2,
+        "reason": "Routine press reflections and quotes from an assistant manager about a temporary stint in charge."
       }
     }
-  },
-  "https://bulinews.com/leverkusen-defender-officially-joins-wolfsburg-loan": {
-    "title": "Leverkusen defender officially joins Wolfsburg on loan",
-    "normalized_title": "leverkusen defender officially joins wolfsburg on loan",
-    "source": "Bulinews",
-    "published": "2026-12-22T10:33:00+00:00",
-    "sent_at": "2026-12-22T10:35:58.964242+00:00"
   },
   "https://football-italia.net/juventus-zhegrova-january-exit-2-futures-uncer": {
     "title": "Juventus: Zhegrova seeks January exit, two more players face uncertain futures",
