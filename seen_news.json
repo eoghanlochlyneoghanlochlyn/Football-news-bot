@@ -24082,60 +24082,88 @@
         "last_reason": "Routine match result and standings update."
       },
       "url:https://www.bbc.co.uk/sport/football/articles/crq55zy47x8do": {
-        "count": 1,
+        "count": 2,
         "title": "'Class act' Garner, Cherki struggles - player ratings for Everton v Man City",
         "link": "https://www.bbc.co.uk/sport/football/articles/crq55zy47x8do",
-        "last_score": 28,
-        "last_reason": "Routine player ratings article."
+        "last_score": 23,
+        "last_reason": "Routine player ratings article, which is explicitly excluded from publication."
       },
       "title:class act garner cherki struggles - player ratings for everton v man city": {
-        "count": 1,
+        "count": 2,
         "title": "'Class act' Garner, Cherki struggles - player ratings for Everton v Man City",
         "link": "https://www.bbc.co.uk/sport/football/articles/crq55zy47x8do",
-        "last_score": 28,
-        "last_reason": "Routine player ratings article."
+        "last_score": 23,
+        "last_reason": "Routine player ratings article, which is explicitly excluded from publication."
       },
       "url:https://www.101greatgoals.com/match-reports/hull-city-0-5-leeds-united-report-result-goals": {
-        "count": 1,
+        "count": 2,
         "title": "Hull City 0-5 Leeds United: Stach scores twice as rampant Whites climb into top four",
         "link": "https://www.101greatgoals.com/match-reports/hull-city-0-5-leeds-united-report-result-goals",
-        "last_score": 50,
-        "last_reason": "Routine match result report."
+        "last_score": 40,
+        "last_reason": "Routine match report and result summary, while the channel handles match results separately."
       },
       "title:hull city 0-5 leeds united stach scores twice as rampant whites climb into top four": {
-        "count": 1,
+        "count": 2,
         "title": "Hull City 0-5 Leeds United: Stach scores twice as rampant Whites climb into top four",
         "link": "https://www.101greatgoals.com/match-reports/hull-city-0-5-leeds-united-report-result-goals",
-        "last_score": 50,
-        "last_reason": "Routine match result report."
+        "last_score": 40,
+        "last_reason": "Routine match report and result summary, while the channel handles match results separately."
       },
       "url:https://www.bbc.co.uk/sport/football/videos/cqwyy9n94wgyo": {
-        "count": 1,
+        "count": 2,
         "title": "Hurzeler post-match interview - Tottenham Hotspur 1-1 Brighton & Hove Albion",
         "link": "https://www.bbc.co.uk/sport/football/videos/cqwyy9n94wgyo",
-        "last_score": 30,
-        "last_reason": "Routine post-match manager interview."
+        "last_score": 25,
+        "last_reason": "Routine post-match manager interview and press conference quotes, which are excluded."
       },
       "title:hurzeler post-match interview - tottenham hotspur 1-1 brighton & hove albion": {
-        "count": 1,
+        "count": 2,
         "title": "Hurzeler post-match interview - Tottenham Hotspur 1-1 Brighton & Hove Albion",
         "link": "https://www.bbc.co.uk/sport/football/videos/cqwyy9n94wgyo",
-        "last_score": 30,
-        "last_reason": "Routine post-match manager interview."
+        "last_score": 25,
+        "last_reason": "Routine post-match manager interview and press conference quotes, which are excluded."
       },
       "url:https://frenchfootballweekly.com/2026/12/29/real-madrid-the-spanish-press-sends-a-serious-warning-to-kylian-mbappe": {
-        "count": 1,
+        "count": 2,
         "title": "Real Madrid: the Spanish press sends a serious warning to Kylian Mbappé",
         "link": "https://frenchfootballweekly.com/2026/12/29/real-madrid-the-spanish-press-sends-a-serious-warning-to-kylian-mbappe",
-        "last_score": 43,
-        "last_reason": "Generic press commentary and opinion piece."
+        "last_score": 38,
+        "last_reason": "Generic press commentary and warning, lacking concrete news value or official club decisions."
       },
       "title:real madrid the spanish press sends a serious warning to kylian mbappé": {
-        "count": 1,
+        "count": 2,
         "title": "Real Madrid: the Spanish press sends a serious warning to Kylian Mbappé",
         "link": "https://frenchfootballweekly.com/2026/12/29/real-madrid-the-spanish-press-sends-a-serious-warning-to-kylian-mbappe",
-        "last_score": 43,
-        "last_reason": "Generic press commentary and opinion piece."
+        "last_score": 38,
+        "last_reason": "Generic press commentary and warning, lacking concrete news value or official club decisions."
+      },
+      "url:https://www.football365.com/news/arsenal-tipped-sell-viktor-gyokeres-sign-replacement-january": {
+        "count": 1,
+        "title": "Arsenal tipped to sell Viktor Gyokeres and sign replacement in January – ‘it’s not worked’",
+        "link": "https://www.football365.com/news/arsenal-tipped-sell-viktor-gyokeres-sign-replacement-january",
+        "last_score": 53,
+        "last_reason": "Speculative transfer opinion and pundit tipping rather than a confirmed transfer development or official bid."
+      },
+      "title:arsenal tipped to sell viktor gyokeres and sign replacement in january – its not worked": {
+        "count": 1,
+        "title": "Arsenal tipped to sell Viktor Gyokeres and sign replacement in January – ‘it’s not worked’",
+        "link": "https://www.football365.com/news/arsenal-tipped-sell-viktor-gyokeres-sign-replacement-january",
+        "last_score": 53,
+        "last_reason": "Speculative transfer opinion and pundit tipping rather than a confirmed transfer development or official bid."
+      },
+      "url:https://www.101greatgoals.com/football/premier-league/roberto-de-zerbi-tottenham-brighton-referee-equaliser": {
+        "count": 1,
+        "title": "Roberto De Zerbi questions referee’s performance after Tottenham draw with Brighton",
+        "link": "https://www.101greatgoals.com/football/premier-league/roberto-de-zerbi-tottenham-brighton-referee-equaliser",
+        "last_score": 35,
+        "last_reason": "Routine post-match complaints about refereeing performance from a manager interview."
+      },
+      "title:roberto de zerbi questions referees performance after tottenham draw with brighton": {
+        "count": 1,
+        "title": "Roberto De Zerbi questions referee’s performance after Tottenham draw with Brighton",
+        "link": "https://www.101greatgoals.com/football/premier-league/roberto-de-zerbi-tottenham-brighton-referee-equaliser",
+        "last_score": 35,
+        "last_reason": "Routine post-match complaints about refereeing performance from a manager interview."
       }
     },
     "blacklist": {
@@ -44202,6 +44230,54 @@
         "link": "https://www.101greatgoals.com/match-reports/everton-0-0-manchester-city-report-result-goals",
         "rejections": 2,
         "reason": "Routine match result report."
+      },
+      "url:https://www.bbc.co.uk/sport/football/articles/crq55zy47x8do": {
+        "title": "'Class act' Garner, Cherki struggles - player ratings for Everton v Man City",
+        "link": "https://www.bbc.co.uk/sport/football/articles/crq55zy47x8do",
+        "rejections": 2,
+        "reason": "Routine player ratings article, which is explicitly excluded from publication."
+      },
+      "title:class act garner cherki struggles - player ratings for everton v man city": {
+        "title": "'Class act' Garner, Cherki struggles - player ratings for Everton v Man City",
+        "link": "https://www.bbc.co.uk/sport/football/articles/crq55zy47x8do",
+        "rejections": 2,
+        "reason": "Routine player ratings article, which is explicitly excluded from publication."
+      },
+      "url:https://www.101greatgoals.com/match-reports/hull-city-0-5-leeds-united-report-result-goals": {
+        "title": "Hull City 0-5 Leeds United: Stach scores twice as rampant Whites climb into top four",
+        "link": "https://www.101greatgoals.com/match-reports/hull-city-0-5-leeds-united-report-result-goals",
+        "rejections": 2,
+        "reason": "Routine match report and result summary, while the channel handles match results separately."
+      },
+      "title:hull city 0-5 leeds united stach scores twice as rampant whites climb into top four": {
+        "title": "Hull City 0-5 Leeds United: Stach scores twice as rampant Whites climb into top four",
+        "link": "https://www.101greatgoals.com/match-reports/hull-city-0-5-leeds-united-report-result-goals",
+        "rejections": 2,
+        "reason": "Routine match report and result summary, while the channel handles match results separately."
+      },
+      "url:https://www.bbc.co.uk/sport/football/videos/cqwyy9n94wgyo": {
+        "title": "Hurzeler post-match interview - Tottenham Hotspur 1-1 Brighton & Hove Albion",
+        "link": "https://www.bbc.co.uk/sport/football/videos/cqwyy9n94wgyo",
+        "rejections": 2,
+        "reason": "Routine post-match manager interview and press conference quotes, which are excluded."
+      },
+      "title:hurzeler post-match interview - tottenham hotspur 1-1 brighton & hove albion": {
+        "title": "Hurzeler post-match interview - Tottenham Hotspur 1-1 Brighton & Hove Albion",
+        "link": "https://www.bbc.co.uk/sport/football/videos/cqwyy9n94wgyo",
+        "rejections": 2,
+        "reason": "Routine post-match manager interview and press conference quotes, which are excluded."
+      },
+      "url:https://frenchfootballweekly.com/2026/12/29/real-madrid-the-spanish-press-sends-a-serious-warning-to-kylian-mbappe": {
+        "title": "Real Madrid: the Spanish press sends a serious warning to Kylian Mbappé",
+        "link": "https://frenchfootballweekly.com/2026/12/29/real-madrid-the-spanish-press-sends-a-serious-warning-to-kylian-mbappe",
+        "rejections": 2,
+        "reason": "Generic press commentary and warning, lacking concrete news value or official club decisions."
+      },
+      "title:real madrid the spanish press sends a serious warning to kylian mbappé": {
+        "title": "Real Madrid: the Spanish press sends a serious warning to Kylian Mbappé",
+        "link": "https://frenchfootballweekly.com/2026/12/29/real-madrid-the-spanish-press-sends-a-serious-warning-to-kylian-mbappe",
+        "rejections": 2,
+        "reason": "Generic press commentary and warning, lacking concrete news value or official club decisions."
       }
     }
   },
