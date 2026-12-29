@@ -22976,18 +22976,18 @@
         "last_reason": "Too vague and lacking sufficient details regarding the loan move."
       },
       "url:https://www.football365.com/news/man-utd-rooney-zirkzee-mount-martinez-sell-january-bellingham-spearhead": {
-        "count": 1,
+        "count": 2,
         "title": "Rooney names three players Man Utd have to sell now as one signing could ‘spearhead’ revival",
         "link": "https://www.football365.com/news/man-utd-rooney-zirkzee-mount-martinez-sell-january-bellingham-spearhead",
         "last_score": 38,
-        "last_reason": "Pundit opinion and transfer speculation by Wayne Rooney without formal club announcements or confirmed actions."
+        "last_reason": "Generic pundit opinion and transfer speculation regarding Manchester United sales, lacking formal club decisions or official news."
       },
       "title:rooney names three players man utd have to sell now as one signing could spearhead revival": {
-        "count": 1,
+        "count": 2,
         "title": "Rooney names three players Man Utd have to sell now as one signing could ‘spearhead’ revival",
         "link": "https://www.football365.com/news/man-utd-rooney-zirkzee-mount-martinez-sell-january-bellingham-spearhead",
         "last_score": 38,
-        "last_reason": "Pundit opinion and transfer speculation by Wayne Rooney without formal club announcements or confirmed actions."
+        "last_reason": "Generic pundit opinion and transfer speculation regarding Manchester United sales, lacking formal club decisions or official news."
       }
     },
     "blacklist": {
@@ -42130,15 +42130,20 @@
         "link": "https://bulinews.com/moerstedt-set-join-2-bundesliga-runaway-leaders-dry-loan-hoffenheim",
         "rejections": 2,
         "reason": "Too vague and lacking sufficient details regarding the loan move."
+      },
+      "url:https://www.football365.com/news/man-utd-rooney-zirkzee-mount-martinez-sell-january-bellingham-spearhead": {
+        "title": "Rooney names three players Man Utd have to sell now as one signing could ‘spearhead’ revival",
+        "link": "https://www.football365.com/news/man-utd-rooney-zirkzee-mount-martinez-sell-january-bellingham-spearhead",
+        "rejections": 2,
+        "reason": "Generic pundit opinion and transfer speculation regarding Manchester United sales, lacking formal club decisions or official news."
+      },
+      "title:rooney names three players man utd have to sell now as one signing could spearhead revival": {
+        "title": "Rooney names three players Man Utd have to sell now as one signing could ‘spearhead’ revival",
+        "link": "https://www.football365.com/news/man-utd-rooney-zirkzee-mount-martinez-sell-january-bellingham-spearhead",
+        "rejections": 2,
+        "reason": "Generic pundit opinion and transfer speculation regarding Manchester United sales, lacking formal club decisions or official news."
       }
     }
-  },
-  "https://football-italia.net/report-juventus-reach-decision-on-vicario": {
-    "title": "Report: Juventus reach decision on Vicario transfer – Costs revealed",
-    "normalized_title": "report juventus reach decision on vicario transfer – costs revealed",
-    "source": "Football Italia",
-    "published": "2026-12-22T14:43:54+00:00",
-    "sent_at": "2026-12-22T15:11:32.273677+00:00"
   },
   "https://football-italia.net/report-juventus-set-for-another-gk-overhaul": {
     "title": "Report: Juventus set for another goalkeeping overhaul with Vicario and Palmisani",
