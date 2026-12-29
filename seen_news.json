@@ -22248,46 +22248,46 @@
         "last_reason": "Routine training update and speculation regarding whether goalkeeper Joan García will wear a protective mask in an upcoming match."
       },
       "url:https://thehardtackle.com/transfer-news/2026/12/29/aston-villa-rival-chelsea-liverpool-in-trent-alexander-arnold-chase": {
-        "count": 1,
+        "count": 2,
         "title": "Aston Villa rival Chelsea, Liverpool in Trent Alexander-Arnold chase",
         "link": "https://thehardtackle.com/transfer-news/2026/12/29/aston-villa-rival-chelsea-liverpool-in-trent-alexander-arnold-chase",
         "last_score": 48,
-        "last_reason": "Vague transfer speculation regarding Aston Villa's interest in Trent Alexander-Arnold without a confirmed bid or advanced negotiation."
+        "last_reason": "Routine transfer speculation about future interest without a concrete bid or official negotiation."
       },
       "title:aston villa rival chelsea liverpool in trent alexander-arnold chase": {
-        "count": 1,
+        "count": 2,
         "title": "Aston Villa rival Chelsea, Liverpool in Trent Alexander-Arnold chase",
         "link": "https://thehardtackle.com/transfer-news/2026/12/29/aston-villa-rival-chelsea-liverpool-in-trent-alexander-arnold-chase",
         "last_score": 48,
-        "last_reason": "Vague transfer speculation regarding Aston Villa's interest in Trent Alexander-Arnold without a confirmed bid or advanced negotiation."
+        "last_reason": "Routine transfer speculation about future interest without a concrete bid or official negotiation."
       },
       "url:https://www.caughtoffside.com/2026/12/29/arsenal-star-david-raya-identifies-major-issue-title-defence": {
-        "count": 1,
+        "count": 2,
         "title": "Arsenal star David Raya identifies major issue threatening Premier League title defence",
         "link": "https://www.caughtoffside.com/2026/12/29/arsenal-star-david-raya-identifies-major-issue-title-defence",
-        "last_score": 43,
-        "last_reason": "Routine post-match player interview and generic comments regarding team standards and title defense."
+        "last_score": 53,
+        "last_reason": "Generic player post-match interview comments regarding team standards and form rather than a decisive club action."
       },
       "title:arsenal star david raya identifies major issue threatening premier league title defence": {
-        "count": 1,
+        "count": 2,
         "title": "Arsenal star David Raya identifies major issue threatening Premier League title defence",
         "link": "https://www.caughtoffside.com/2026/12/29/arsenal-star-david-raya-identifies-major-issue-title-defence",
-        "last_score": 43,
-        "last_reason": "Routine post-match player interview and generic comments regarding team standards and title defense."
+        "last_score": 53,
+        "last_reason": "Generic player post-match interview comments regarding team standards and form rather than a decisive club action."
       },
       "url:https://www.football365.com/news/liverpool-transfer-news-cody-gakpo-to-tottenham-chances-rated-new-bid": {
-        "count": 1,
+        "count": 2,
         "title": "Cody Gakpo to Tottenham chances rated as Spurs go all out for Liverpool ace",
         "link": "https://www.football365.com/news/liverpool-transfer-news-cody-gakpo-to-tottenham-chances-rated-new-bid",
-        "last_score": 53,
-        "last_reason": "Speculative transfer report regarding Tottenham's interest and potential offers for Cody Gakpo."
+        "last_score": 48,
+        "last_reason": "Vague speculation and journalist commentary about potential future offers."
       },
       "title:cody gakpo to tottenham chances rated as spurs go all out for liverpool ace": {
-        "count": 1,
+        "count": 2,
         "title": "Cody Gakpo to Tottenham chances rated as Spurs go all out for Liverpool ace",
         "link": "https://www.football365.com/news/liverpool-transfer-news-cody-gakpo-to-tottenham-chances-rated-new-bid",
-        "last_score": 53,
-        "last_reason": "Speculative transfer report regarding Tottenham's interest and potential offers for Cody Gakpo."
+        "last_score": 48,
+        "last_reason": "Vague speculation and journalist commentary about potential future offers."
       }
     },
     "blacklist": {
@@ -40818,6 +40818,42 @@
         "link": "https://as.com/futbol/regreso-con-publico-y-mascara-f202612-n",
         "rejections": 2,
         "reason": "Routine training update and speculation regarding whether goalkeeper Joan García will wear a protective mask in an upcoming match."
+      },
+      "url:https://thehardtackle.com/transfer-news/2026/12/29/aston-villa-rival-chelsea-liverpool-in-trent-alexander-arnold-chase": {
+        "title": "Aston Villa rival Chelsea, Liverpool in Trent Alexander-Arnold chase",
+        "link": "https://thehardtackle.com/transfer-news/2026/12/29/aston-villa-rival-chelsea-liverpool-in-trent-alexander-arnold-chase",
+        "rejections": 2,
+        "reason": "Routine transfer speculation about future interest without a concrete bid or official negotiation."
+      },
+      "title:aston villa rival chelsea liverpool in trent alexander-arnold chase": {
+        "title": "Aston Villa rival Chelsea, Liverpool in Trent Alexander-Arnold chase",
+        "link": "https://thehardtackle.com/transfer-news/2026/12/29/aston-villa-rival-chelsea-liverpool-in-trent-alexander-arnold-chase",
+        "rejections": 2,
+        "reason": "Routine transfer speculation about future interest without a concrete bid or official negotiation."
+      },
+      "url:https://www.caughtoffside.com/2026/12/29/arsenal-star-david-raya-identifies-major-issue-title-defence": {
+        "title": "Arsenal star David Raya identifies major issue threatening Premier League title defence",
+        "link": "https://www.caughtoffside.com/2026/12/29/arsenal-star-david-raya-identifies-major-issue-title-defence",
+        "rejections": 2,
+        "reason": "Generic player post-match interview comments regarding team standards and form rather than a decisive club action."
+      },
+      "title:arsenal star david raya identifies major issue threatening premier league title defence": {
+        "title": "Arsenal star David Raya identifies major issue threatening Premier League title defence",
+        "link": "https://www.caughtoffside.com/2026/12/29/arsenal-star-david-raya-identifies-major-issue-title-defence",
+        "rejections": 2,
+        "reason": "Generic player post-match interview comments regarding team standards and form rather than a decisive club action."
+      },
+      "url:https://www.football365.com/news/liverpool-transfer-news-cody-gakpo-to-tottenham-chances-rated-new-bid": {
+        "title": "Cody Gakpo to Tottenham chances rated as Spurs go all out for Liverpool ace",
+        "link": "https://www.football365.com/news/liverpool-transfer-news-cody-gakpo-to-tottenham-chances-rated-new-bid",
+        "rejections": 2,
+        "reason": "Vague speculation and journalist commentary about potential future offers."
+      },
+      "title:cody gakpo to tottenham chances rated as spurs go all out for liverpool ace": {
+        "title": "Cody Gakpo to Tottenham chances rated as Spurs go all out for Liverpool ace",
+        "link": "https://www.football365.com/news/liverpool-transfer-news-cody-gakpo-to-tottenham-chances-rated-new-bid",
+        "rejections": 2,
+        "reason": "Vague speculation and journalist commentary about potential future offers."
       }
     }
   },
