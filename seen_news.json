@@ -24304,6 +24304,20 @@
         "link": "https://www.football365.com/news/everton-0-0-man-city-premier-league-haaland-tarkowski-rulli-donnarumma",
         "last_score": 28,
         "last_reason": "Generic match analysis and opinion piece about a recent game, lacking major news value."
+      },
+      "url:https://www.bbc.co.uk/sport/football/videos/c6grry2y9x7go": {
+        "count": 1,
+        "title": "David Moyes post-match interview - Everton 0-0 Manchester City",
+        "link": "https://www.bbc.co.uk/sport/football/videos/c6grry2y9x7go",
+        "last_score": 38,
+        "last_reason": "Routine post-match interview which does not meet the publication threshold."
+      },
+      "title:david moyes post-match interview - everton 0-0 manchester city": {
+        "count": 1,
+        "title": "David Moyes post-match interview - Everton 0-0 Manchester City",
+        "link": "https://www.bbc.co.uk/sport/football/videos/c6grry2y9x7go",
+        "last_score": 38,
+        "last_reason": "Routine post-match interview which does not meet the publication threshold."
       }
     },
     "blacklist": {
@@ -44565,27 +44579,6 @@
       }
     }
   },
-  "https://football-italia.net/supercoppa-inter-1-2-lazio-isaksen-double": {
-    "title": "Supercoppa | Inter 1-2 Lazio: Isaksen double gives super Gattuso the trophy",
-    "normalized_title": "supercoppa | inter 1-2 lazio isaksen double gives super gattuso the trophy",
-    "source": "Football Italia",
-    "published": "2026-12-22T21:56:06+00:00",
-    "sent_at": "2026-12-22T22:01:40.287887+00:00"
-  },
-  "https://frenchfootballweekly.com/2026/12/22/serie-a-juventus-wins-in-style-against-as-roma": {
-    "title": "Serie A: Juventus wins in style against AS Roma",
-    "normalized_title": "serie a juventus wins in style against as roma",
-    "source": "French Football Weekly",
-    "published": "2026-12-22T22:20:22+00:00",
-    "sent_at": "2026-12-22T22:21:18.838255+00:00"
-  },
-  "https://bulinews.com/union-berlin-defender-helps-lazio-beat-scudetto-rivals-inter-lift-supercoppa-italiana": {
-    "title": "Ex-Union Berlin defender helps Lazio beat Scudetto rivals Inter to lift Supercoppa Italiana",
-    "normalized_title": "ex-union berlin defender helps lazio beat scudetto rivals inter to lift supercoppa italiana",
-    "source": "Bulinews",
-    "published": "2026-12-22T22:37:00+00:00",
-    "sent_at": "2026-12-22T22:41:22.830576+00:00"
-  },
   "https://www.cbssports.com/soccer/news/gennaro-gattuso-comeback-reaches-new-heights-lazio-2-1-supercoppa-italiana-win-over-inter": {
     "title": "Gennaro Gattuso's comeback reaches new heights with Lazio's 2-1 Supercoppa Italiana win over Inter",
     "normalized_title": "gennaro gattusos comeback reaches new heights with lazios 2-1 supercoppa italiana win over inter",
@@ -46671,5 +46664,12 @@
     "source": "CBS Sports",
     "published": "2026-12-29T20:52:22+00:00",
     "sent_at": "2026-12-29T21:06:04.684158+00:00"
+  },
+  "https://www.football365.com/news/everton-0-0-man-city-premier-league-haaland-tarkowski-rulli-donnarumma": {
+    "title": "Man City escape as Everton go from floor to ceiling in three days",
+    "normalized_title": "man city escape as everton go from floor to ceiling in three days",
+    "source": "Football365",
+    "published": "2026-12-29T23:07:39+00:00",
+    "sent_at": "2026-12-29T23:16:12.853758+00:00"
   }
 }
