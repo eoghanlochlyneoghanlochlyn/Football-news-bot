@@ -21898,18 +21898,32 @@
         "last_reason": "Speculative report regarding Yan Couto's potential permanent move to Como, lacking official confirmation."
       },
       "url:https://frenchfootballweekly.com/2026/12/29/porto-samu-aghehowa-panics-the-premier-league": {
-        "count": 1,
+        "count": 2,
         "title": "Porto: Samu Aghehowa panics the Premier League",
         "link": "https://frenchfootballweekly.com/2026/12/29/porto-samu-aghehowa-panics-the-premier-league",
-        "last_score": 20,
-        "last_reason": "Vague and sensationalized headline about Premier League interest without concrete bids or decisive negotiations."
+        "last_score": 30,
+        "last_reason": "Vague transfer speculation lacking concrete news or confirmed negotiations."
       },
       "title:porto samu aghehowa panics the premier league": {
-        "count": 1,
+        "count": 2,
         "title": "Porto: Samu Aghehowa panics the Premier League",
         "link": "https://frenchfootballweekly.com/2026/12/29/porto-samu-aghehowa-panics-the-premier-league",
+        "last_score": 30,
+        "last_reason": "Vague transfer speculation lacking concrete news or confirmed negotiations."
+      },
+      "url:https://as.com/futbol/internacional/vota-a-los-mejores-del-2026-en-as-el-mejor-once-el-mejor-jugador-el-mejor-entrenador-f202612-n": {
+        "count": 1,
+        "title": "Vota a los mejores del 2026 en AS: el mejor once, el mejor jugador, el mejor entrenador...",
+        "link": "https://as.com/futbol/internacional/vota-a-los-mejores-del-2026-en-as-el-mejor-once-el-mejor-jugador-el-mejor-entrenador-f202612-n",
         "last_score": 20,
-        "last_reason": "Vague and sensationalized headline about Premier League interest without concrete bids or decisive negotiations."
+        "last_reason": "Promotional content for an end-of-year fan poll by AS."
+      },
+      "title:vota a los mejores del 2026 en as el mejor once el mejor jugador el mejor entrenador": {
+        "count": 1,
+        "title": "Vota a los mejores del 2026 en AS: el mejor once, el mejor jugador, el mejor entrenador...",
+        "link": "https://as.com/futbol/internacional/vota-a-los-mejores-del-2026-en-as-el-mejor-once-el-mejor-jugador-el-mejor-entrenador-f202612-n",
+        "last_score": 20,
+        "last_reason": "Promotional content for an end-of-year fan poll by AS."
       }
     },
     "blacklist": {
@@ -40140,6 +40154,18 @@
         "link": "https://www.footballfancast.com/tottenham-working-hard-to-strike-agreement-roberto-fernandez",
         "rejections": 2,
         "reason": "Routine transfer speculation regarding Tottenham's interest in a striker without a confirmed bid or agreement."
+      },
+      "url:https://frenchfootballweekly.com/2026/12/29/porto-samu-aghehowa-panics-the-premier-league": {
+        "title": "Porto: Samu Aghehowa panics the Premier League",
+        "link": "https://frenchfootballweekly.com/2026/12/29/porto-samu-aghehowa-panics-the-premier-league",
+        "rejections": 2,
+        "reason": "Vague transfer speculation lacking concrete news or confirmed negotiations."
+      },
+      "title:porto samu aghehowa panics the premier league": {
+        "title": "Porto: Samu Aghehowa panics the Premier League",
+        "link": "https://frenchfootballweekly.com/2026/12/29/porto-samu-aghehowa-panics-the-premier-league",
+        "rejections": 2,
+        "reason": "Vague transfer speculation lacking concrete news or confirmed negotiations."
       }
     }
   },
@@ -42214,5 +42240,12 @@
     "source": "CaughtOffside",
     "published": "2026-12-29T09:06:28+00:00",
     "sent_at": "2026-12-29T09:11:33.794454+00:00"
+  },
+  "https://www.football365.com/news/man-utd-transfer-romano-como-paz-ramon-final-january-plan-revealed": {
+    "title": "Man Utd transfer: Romano delivers incredible £125m double deal boost as final January plan is revealed",
+    "normalized_title": "man utd transfer romano delivers incredible £125m double deal boost as final january plan is revealed",
+    "source": "Football365",
+    "published": "2026-12-29T09:20:50+00:00",
+    "sent_at": "2026-12-29T09:26:15.832964+00:00"
   }
 }
