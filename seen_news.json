@@ -23158,32 +23158,60 @@
         "last_reason": "The summary only discusses routine transfer speculation and vague reports about Manchester United looking for a striker in January without concrete bids or negotiations."
       },
       "url:https://www.footballfancast.com/aston-villa-advancing-in-deal-to-sign-english-sensation": {
-        "count": 1,
+        "count": 2,
         "title": "BBC: Aston Villa advancing in deal to sign English sensation",
         "link": "https://www.footballfancast.com/aston-villa-advancing-in-deal-to-sign-english-sensation",
-        "last_score": 40,
-        "last_reason": "Vague transfer speculation lacking specific names and concrete agreement details."
+        "last_score": 50,
+        "last_reason": "Vague transfer speculation lacking specific names or finalized details."
       },
       "title:bbc aston villa advancing in deal to sign english sensation": {
-        "count": 1,
+        "count": 2,
         "title": "BBC: Aston Villa advancing in deal to sign English sensation",
         "link": "https://www.footballfancast.com/aston-villa-advancing-in-deal-to-sign-english-sensation",
-        "last_score": 40,
-        "last_reason": "Vague transfer speculation lacking specific names and concrete agreement details."
+        "last_score": 50,
+        "last_reason": "Vague transfer speculation lacking specific names or finalized details."
       },
       "url:https://frenchfootballweekly.com/2026/12/29/premier-league-aston-villa-strikes-hard-against-leeds-from-the-opening-of-boxing-day": {
-        "count": 1,
+        "count": 2,
         "title": "Premier League: Aston Villa strikes hard against Leeds from the opening of Boxing Day!",
         "link": "https://frenchfootballweekly.com/2026/12/29/premier-league-aston-villa-strikes-hard-against-leeds-from-the-opening-of-boxing-day",
         "last_score": 30,
-        "last_reason": "Routine match report of a fixture outcome without significant standalone news value."
+        "last_reason": "Routine match result report from Boxing Day lacking significant analytical depth or breaking news status."
       },
       "title:premier league aston villa strikes hard against leeds from the opening of boxing day": {
-        "count": 1,
+        "count": 2,
         "title": "Premier League: Aston Villa strikes hard against Leeds from the opening of Boxing Day!",
         "link": "https://frenchfootballweekly.com/2026/12/29/premier-league-aston-villa-strikes-hard-against-leeds-from-the-opening-of-boxing-day",
         "last_score": 30,
-        "last_reason": "Routine match report of a fixture outcome without significant standalone news value."
+        "last_reason": "Routine match result report from Boxing Day lacking significant analytical depth or breaking news status."
+      },
+      "url:https://www.bbc.co.uk/sport/football/articles/cmreew502yqqo": {
+        "count": 1,
+        "title": "Arsenal must use 'special talent' Dowman - Arteta",
+        "link": "https://www.bbc.co.uk/sport/football/articles/cmreew502yqqo",
+        "last_score": 48,
+        "last_reason": "Routine manager press conference quotes about a young player rather than a definitive squad or transfer decision."
+      },
+      "title:arsenal must use special talent dowman - arteta": {
+        "count": 1,
+        "title": "Arsenal must use 'special talent' Dowman - Arteta",
+        "link": "https://www.bbc.co.uk/sport/football/articles/cmreew502yqqo",
+        "last_score": 48,
+        "last_reason": "Routine manager press conference quotes about a young player rather than a definitive squad or transfer decision."
+      },
+      "url:https://www.football365.com/news/liverpool-told-sign-sunderland-star-shock-lamine-camara-alternative": {
+        "count": 1,
+        "title": "Liverpool told to sign Sunderland star as shock Lamine Camara alternative – ‘he’s a top team player’",
+        "link": "https://www.football365.com/news/liverpool-told-sign-sunderland-star-shock-lamine-camara-alternative",
+        "last_score": 33,
+        "last_reason": "Pundit opinion and speculative advice rather than a concrete transfer development or official bid."
+      },
+      "title:liverpool told to sign sunderland star as shock lamine camara alternative – hes a top team player": {
+        "count": 1,
+        "title": "Liverpool told to sign Sunderland star as shock Lamine Camara alternative – ‘he’s a top team player’",
+        "link": "https://www.football365.com/news/liverpool-told-sign-sunderland-star-shock-lamine-camara-alternative",
+        "last_score": 33,
+        "last_reason": "Pundit opinion and speculative advice rather than a concrete transfer development or official bid."
       }
     },
     "blacklist": {
@@ -42470,22 +42498,32 @@
         "link": "https://www.footballfancast.com/man-utd-offered-january-deal-to-sign-joshua-zirkzee-upgrade",
         "rejections": 2,
         "reason": "The summary only discusses routine transfer speculation and vague reports about Manchester United looking for a striker in January without concrete bids or negotiations."
+      },
+      "url:https://www.footballfancast.com/aston-villa-advancing-in-deal-to-sign-english-sensation": {
+        "title": "BBC: Aston Villa advancing in deal to sign English sensation",
+        "link": "https://www.footballfancast.com/aston-villa-advancing-in-deal-to-sign-english-sensation",
+        "rejections": 2,
+        "reason": "Vague transfer speculation lacking specific names or finalized details."
+      },
+      "title:bbc aston villa advancing in deal to sign english sensation": {
+        "title": "BBC: Aston Villa advancing in deal to sign English sensation",
+        "link": "https://www.footballfancast.com/aston-villa-advancing-in-deal-to-sign-english-sensation",
+        "rejections": 2,
+        "reason": "Vague transfer speculation lacking specific names or finalized details."
+      },
+      "url:https://frenchfootballweekly.com/2026/12/29/premier-league-aston-villa-strikes-hard-against-leeds-from-the-opening-of-boxing-day": {
+        "title": "Premier League: Aston Villa strikes hard against Leeds from the opening of Boxing Day!",
+        "link": "https://frenchfootballweekly.com/2026/12/29/premier-league-aston-villa-strikes-hard-against-leeds-from-the-opening-of-boxing-day",
+        "rejections": 2,
+        "reason": "Routine match result report from Boxing Day lacking significant analytical depth or breaking news status."
+      },
+      "title:premier league aston villa strikes hard against leeds from the opening of boxing day": {
+        "title": "Premier League: Aston Villa strikes hard against Leeds from the opening of Boxing Day!",
+        "link": "https://frenchfootballweekly.com/2026/12/29/premier-league-aston-villa-strikes-hard-against-leeds-from-the-opening-of-boxing-day",
+        "rejections": 2,
+        "reason": "Routine match result report from Boxing Day lacking significant analytical depth or breaking news status."
       }
     }
-  },
-  "https://football-italia.net/dortmund-interest-italy-u17-world-cup-croci": {
-    "title": "Croci: Italy’s U17 World Cup golden ball winner attracting interest from Dortmund",
-    "normalized_title": "croci italys u17 world cup golden ball winner attracting interest from dortmund",
-    "source": "Football Italia",
-    "published": "2026-12-22T16:17:21+00:00",
-    "sent_at": "2026-12-22T16:21:34.126534+00:00"
-  },
-  "https://frenchfootballweekly.com/2026/12/22/celta-vigo-ionut-radu-tied-up-and-kidnapped-during-a-burglary": {
-    "title": "Celta Vigo: Ionut Radu tied up and kidnapped during a burglary",
-    "normalized_title": "celta vigo ionut radu tied up and kidnapped during a burglary",
-    "source": "French Football Weekly",
-    "published": "2026-12-22T16:20:21+00:00",
-    "sent_at": "2026-12-22T16:21:46.436175+00:00"
   },
   "https://football-italia.net/why-inter-and-lazio-supercup-minutes-silence": {
     "title": "Why Inter and Lazio will observe a minute’s silence before Supercoppa Italiana clash",
