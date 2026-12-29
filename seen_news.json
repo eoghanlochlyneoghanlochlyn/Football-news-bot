@@ -22682,18 +22682,32 @@
         "last_reason": "The report covers general transfer interest and valuation rumors rather than a confirmed bid, official offer, or completed agreement."
       },
       "url:https://www.football365.com/news/premier-league-sack-race-next-manager-leave": {
-        "count": 1,
+        "count": 2,
         "title": "Premier League sack race: Arbeloa v Moyes in a straight shoot-out",
         "link": "https://www.football365.com/news/premier-league-sack-race-next-manager-leave",
-        "last_score": 35,
-        "last_reason": "This is a speculative piece about the sack race rather than a confirmed manager dismissal or resignation."
+        "last_score": 45,
+        "last_reason": "This is a speculative opinion piece and generic punditry regarding potential manager dismissals, lacking confirmed club decisions."
       },
       "title:premier league sack race arbeloa v moyes in a straight shoot-out": {
-        "count": 1,
+        "count": 2,
         "title": "Premier League sack race: Arbeloa v Moyes in a straight shoot-out",
         "link": "https://www.football365.com/news/premier-league-sack-race-next-manager-leave",
-        "last_score": 35,
-        "last_reason": "This is a speculative piece about the sack race rather than a confirmed manager dismissal or resignation."
+        "last_score": 45,
+        "last_reason": "This is a speculative opinion piece and generic punditry regarding potential manager dismissals, lacking confirmed club decisions."
+      },
+      "url:https://www.101greatgoals.com/match-previews/premier-league-matches/manchester-united-v-sunderland-preview-expected-line-ups-stream-where-to-watch": {
+        "count": 1,
+        "title": "Manchester United v Sunderland: Preview, expected line-ups and where to watch",
+        "link": "https://www.101greatgoals.com/match-previews/premier-league-matches/manchester-united-v-sunderland-preview-expected-line-ups-stream-where-to-watch",
+        "last_score": 38,
+        "last_reason": "This is a routine match preview containing expected line-ups and viewing information, which is explicitly excluded from publication."
+      },
+      "title:manchester united v sunderland preview expected line-ups and where to watch": {
+        "count": 1,
+        "title": "Manchester United v Sunderland: Preview, expected line-ups and where to watch",
+        "link": "https://www.101greatgoals.com/match-previews/premier-league-matches/manchester-united-v-sunderland-preview-expected-line-ups-stream-where-to-watch",
+        "last_score": 38,
+        "last_reason": "This is a routine match preview containing expected line-ups and viewing information, which is explicitly excluded from publication."
       }
     },
     "blacklist": {
@@ -41584,6 +41598,18 @@
         "link": "https://football-italia.net/milan-learn-asking-price-for-amad-diallo",
         "rejections": 2,
         "reason": "The report covers general transfer interest and valuation rumors rather than a confirmed bid, official offer, or completed agreement."
+      },
+      "url:https://www.football365.com/news/premier-league-sack-race-next-manager-leave": {
+        "title": "Premier League sack race: Arbeloa v Moyes in a straight shoot-out",
+        "link": "https://www.football365.com/news/premier-league-sack-race-next-manager-leave",
+        "rejections": 2,
+        "reason": "This is a speculative opinion piece and generic punditry regarding potential manager dismissals, lacking confirmed club decisions."
+      },
+      "title:premier league sack race arbeloa v moyes in a straight shoot-out": {
+        "title": "Premier League sack race: Arbeloa v Moyes in a straight shoot-out",
+        "link": "https://www.football365.com/news/premier-league-sack-race-next-manager-leave",
+        "rejections": 2,
+        "reason": "This is a speculative opinion piece and generic punditry regarding potential manager dismissals, lacking confirmed club decisions."
       }
     }
   },
