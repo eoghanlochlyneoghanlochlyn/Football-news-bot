@@ -21786,18 +21786,32 @@
         "last_reason": "Generic tactical opinion and commentary piece without a major club decision or official news event."
       },
       "url:https://bulinews.com/leverkusen-ready-let-boniface-leave-cheaply": {
-        "count": 1,
+        "count": 2,
         "title": "Leverkusen ready to let Boniface leave cheaply",
         "link": "https://bulinews.com/leverkusen-ready-let-boniface-leave-cheaply",
-        "last_score": 65,
-        "last_reason": "Vague transfer speculation stating Leverkusen are willing to let Victor Boniface leave cheaply without a confirmed bid or agreement."
+        "last_score": 60,
+        "last_reason": "The report suggests Leverkusen's willingness to sell Boniface on favourable terms in January, but contains no concrete bids, agreements, or official club statements."
       },
       "title:leverkusen ready to let boniface leave cheaply": {
-        "count": 1,
+        "count": 2,
         "title": "Leverkusen ready to let Boniface leave cheaply",
         "link": "https://bulinews.com/leverkusen-ready-let-boniface-leave-cheaply",
-        "last_score": 65,
-        "last_reason": "Vague transfer speculation stating Leverkusen are willing to let Victor Boniface leave cheaply without a confirmed bid or agreement."
+        "last_score": 60,
+        "last_reason": "The report suggests Leverkusen's willingness to sell Boniface on favourable terms in January, but contains no concrete bids, agreements, or official club statements."
+      },
+      "url:https://football-italia.net/todays-papers-psg-want-yildiz-donnarumma-to-inter-milan-call-united": {
+        "count": 1,
+        "title": "Today’s Papers: PSG want Yildiz, Donnarumma to Inter, Milan call United",
+        "link": "https://football-italia.net/todays-papers-psg-want-yildiz-donnarumma-to-inter-milan-call-united",
+        "last_score": 63,
+        "last_reason": "The item compiles a collection of routine transfer rumors and press reviews without confirmed agreements or decisive negotiations."
+      },
+      "title:todays papers psg want yildiz donnarumma to inter milan call united": {
+        "count": 1,
+        "title": "Today’s Papers: PSG want Yildiz, Donnarumma to Inter, Milan call United",
+        "link": "https://football-italia.net/todays-papers-psg-want-yildiz-donnarumma-to-inter-milan-call-united",
+        "last_score": 63,
+        "last_reason": "The item compiles a collection of routine transfer rumors and press reviews without confirmed agreements or decisive negotiations."
       }
     },
     "blacklist": {
@@ -39944,6 +39958,18 @@
         "link": "https://www.football365.com/news/guardiola-fuming-frank-palace-expose-arsenal-tactics",
         "rejections": 2,
         "reason": "Generic tactical opinion and commentary piece without a major club decision or official news event."
+      },
+      "url:https://bulinews.com/leverkusen-ready-let-boniface-leave-cheaply": {
+        "title": "Leverkusen ready to let Boniface leave cheaply",
+        "link": "https://bulinews.com/leverkusen-ready-let-boniface-leave-cheaply",
+        "rejections": 2,
+        "reason": "The report suggests Leverkusen's willingness to sell Boniface on favourable terms in January, but contains no concrete bids, agreements, or official club statements."
+      },
+      "title:leverkusen ready to let boniface leave cheaply": {
+        "title": "Leverkusen ready to let Boniface leave cheaply",
+        "link": "https://bulinews.com/leverkusen-ready-let-boniface-leave-cheaply",
+        "rejections": 2,
+        "reason": "The report suggests Leverkusen's willingness to sell Boniface on favourable terms in January, but contains no concrete bids, agreements, or official club statements."
       }
     }
   },
