@@ -21996,18 +21996,18 @@
         "last_reason": "Vague summary responding to rumors about Marcus Rashford without detailing a concrete final decision or agreement."
       },
       "url:https://football-italia.net/two-serie-a-clubs-interested-in-mastantuono": {
-        "count": 1,
+        "count": 2,
         "title": "Two Serie A clubs interested in pinching Mastantuono from Fiorentina",
         "link": "https://football-italia.net/two-serie-a-clubs-interested-in-mastantuono",
-        "last_score": 65,
-        "last_reason": "Speculative reports about potential loan interest from other Serie A clubs for Franco Mastantuono without a confirmed bid or agreement."
+        "last_score": 68,
+        "last_reason": "Routine transfer speculation regarding potential loan interest from other clubs, falling short of confirmed negotiations or bids."
       },
       "title:two serie a clubs interested in pinching mastantuono from fiorentina": {
-        "count": 1,
+        "count": 2,
         "title": "Two Serie A clubs interested in pinching Mastantuono from Fiorentina",
         "link": "https://football-italia.net/two-serie-a-clubs-interested-in-mastantuono",
-        "last_score": 65,
-        "last_reason": "Speculative reports about potential loan interest from other Serie A clubs for Franco Mastantuono without a confirmed bid or agreement."
+        "last_score": 68,
+        "last_reason": "Routine transfer speculation regarding potential loan interest from other clubs, falling short of confirmed negotiations or bids."
       }
     },
     "blacklist": {
@@ -40322,6 +40322,18 @@
         "link": "https://www.football365.com/news/man-utd-reach-final-decision-marcus-rashford-bayern-munich-january",
         "rejections": 2,
         "reason": "Vague summary responding to rumors about Marcus Rashford without detailing a concrete final decision or agreement."
+      },
+      "url:https://football-italia.net/two-serie-a-clubs-interested-in-mastantuono": {
+        "title": "Two Serie A clubs interested in pinching Mastantuono from Fiorentina",
+        "link": "https://football-italia.net/two-serie-a-clubs-interested-in-mastantuono",
+        "rejections": 2,
+        "reason": "Routine transfer speculation regarding potential loan interest from other clubs, falling short of confirmed negotiations or bids."
+      },
+      "title:two serie a clubs interested in pinching mastantuono from fiorentina": {
+        "title": "Two Serie A clubs interested in pinching Mastantuono from Fiorentina",
+        "link": "https://football-italia.net/two-serie-a-clubs-interested-in-mastantuono",
+        "rejections": 2,
+        "reason": "Routine transfer speculation regarding potential loan interest from other clubs, falling short of confirmed negotiations or bids."
       }
     }
   },
