@@ -22668,18 +22668,18 @@
         "last_reason": "Vague transfer speculation about Arsenal's reported interest in a player without any formal bids or official club actions."
       },
       "url:https://football-italia.net/milan-learn-asking-price-for-amad-diallo": {
-        "count": 1,
+        "count": 2,
         "title": "Milan learn asking price for Amad Diallo but face competition from PSG and Atletico",
         "link": "https://football-italia.net/milan-learn-asking-price-for-amad-diallo",
         "last_score": 63,
-        "last_reason": "Routine transfer speculation regarding an asking price and general interest without confirmed bids or decisive negotiations."
+        "last_reason": "The report covers general transfer interest and valuation rumors rather than a confirmed bid, official offer, or completed agreement."
       },
       "title:milan learn asking price for amad diallo but face competition from psg and atletico": {
-        "count": 1,
+        "count": 2,
         "title": "Milan learn asking price for Amad Diallo but face competition from PSG and Atletico",
         "link": "https://football-italia.net/milan-learn-asking-price-for-amad-diallo",
         "last_score": 63,
-        "last_reason": "Routine transfer speculation regarding an asking price and general interest without confirmed bids or decisive negotiations."
+        "last_reason": "The report covers general transfer interest and valuation rumors rather than a confirmed bid, official offer, or completed agreement."
       }
     },
     "blacklist": {
@@ -41558,6 +41558,18 @@
         "link": "https://www.football365.com/news/arsenal-want-man-utd-diallo-contact",
         "rejections": 2,
         "reason": "Vague transfer speculation about Arsenal's reported interest in a player without any formal bids or official club actions."
+      },
+      "url:https://football-italia.net/milan-learn-asking-price-for-amad-diallo": {
+        "title": "Milan learn asking price for Amad Diallo but face competition from PSG and Atletico",
+        "link": "https://football-italia.net/milan-learn-asking-price-for-amad-diallo",
+        "rejections": 2,
+        "reason": "The report covers general transfer interest and valuation rumors rather than a confirmed bid, official offer, or completed agreement."
+      },
+      "title:milan learn asking price for amad diallo but face competition from psg and atletico": {
+        "title": "Milan learn asking price for Amad Diallo but face competition from PSG and Atletico",
+        "link": "https://football-italia.net/milan-learn-asking-price-for-amad-diallo",
+        "rejections": 2,
+        "reason": "The report covers general transfer interest and valuation rumors rather than a confirmed bid, official offer, or completed agreement."
       }
     }
   },
