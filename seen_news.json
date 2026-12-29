@@ -22472,18 +22472,18 @@
         "last_reason": "Routine return to training and standard injury recovery updates ahead of an upcoming match."
       },
       "url:https://www.101greatgoals.com/football/premier-league/tip-of-the-day-leeds-and-manchester-city-double-can-provide-festive-cheer": {
-        "count": 1,
+        "count": 2,
         "title": "Tip of the Day: Leeds and Manchester City double can provide festive cheer",
         "link": "https://www.101greatgoals.com/football/premier-league/tip-of-the-day-leeds-and-manchester-city-double-can-provide-festive-cheer",
         "last_score": 18,
-        "last_reason": "Routine betting tip and prediction article, which is excluded under editorial guidelines."
+        "last_reason": "Routine betting tip and match prediction article, explicitly excluded by editorial guidelines."
       },
       "title:tip of the day leeds and manchester city double can provide festive cheer": {
-        "count": 1,
+        "count": 2,
         "title": "Tip of the Day: Leeds and Manchester City double can provide festive cheer",
         "link": "https://www.101greatgoals.com/football/premier-league/tip-of-the-day-leeds-and-manchester-city-double-can-provide-festive-cheer",
         "last_score": 18,
-        "last_reason": "Routine betting tip and prediction article, which is excluded under editorial guidelines."
+        "last_reason": "Routine betting tip and match prediction article, explicitly excluded by editorial guidelines."
       }
     },
     "blacklist": {
@@ -41182,6 +41182,18 @@
         "link": "https://as.com/futbol/primera/pavlin-se-viste-de-zidane-para-dar-la-final-al-madrid-f202612-n",
         "rejections": 2,
         "reason": "Youth tournament match result and schedule details rather than senior professional team news."
+      },
+      "url:https://www.101greatgoals.com/football/premier-league/tip-of-the-day-leeds-and-manchester-city-double-can-provide-festive-cheer": {
+        "title": "Tip of the Day: Leeds and Manchester City double can provide festive cheer",
+        "link": "https://www.101greatgoals.com/football/premier-league/tip-of-the-day-leeds-and-manchester-city-double-can-provide-festive-cheer",
+        "rejections": 2,
+        "reason": "Routine betting tip and match prediction article, explicitly excluded by editorial guidelines."
+      },
+      "title:tip of the day leeds and manchester city double can provide festive cheer": {
+        "title": "Tip of the Day: Leeds and Manchester City double can provide festive cheer",
+        "link": "https://www.101greatgoals.com/football/premier-league/tip-of-the-day-leeds-and-manchester-city-double-can-provide-festive-cheer",
+        "rejections": 2,
+        "reason": "Routine betting tip and match prediction article, explicitly excluded by editorial guidelines."
       }
     }
   },
@@ -43256,5 +43268,12 @@
     "source": "AS - Real Madrid",
     "published": "2026-12-29T11:38:54+00:00",
     "sent_at": "2026-12-29T11:41:29.883574+00:00"
+  },
+  "https://as.com/futbol/lamine-y-joan-garcia-a-punto-para-el-derbi-f202612-n": {
+    "title": "Lamine y Joan García, a punto para el derbi",
+    "normalized_title": "lamine y joan garcía a punto para el derbi",
+    "source": "AS - Barcelona",
+    "published": "2026-12-29T11:49:02+00:00",
+    "sent_at": "2026-12-29T12:01:40.677118+00:00"
   }
 }
