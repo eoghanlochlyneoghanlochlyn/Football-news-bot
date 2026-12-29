@@ -24250,32 +24250,46 @@
         "last_reason": "Routine post-match interview after a heavy defeat, lacking major news value."
       },
       "url:https://www.101greatgoals.com/football/premier-league/enzo-maresca-man-city-title-race-draw-geronimo-rulli": {
-        "count": 1,
+        "count": 2,
         "title": "Enzo Maresca admits ‘when we don’t win, we don’t lose’ as Manchester City drop points at Everton",
         "link": "https://www.101greatgoals.com/football/premier-league/enzo-maresca-man-city-title-race-draw-geronimo-rulli",
         "last_score": 43,
-        "last_reason": "Routine manager reactions and quotes after a match draw, containing no major developments."
+        "last_reason": "Routine post-match quote and reaction from a manager after a draw, lacking major news value."
       },
       "title:enzo maresca admits when we dont win we dont lose as manchester city drop points at everton": {
-        "count": 1,
+        "count": 2,
         "title": "Enzo Maresca admits ‘when we don’t win, we don’t lose’ as Manchester City drop points at Everton",
         "link": "https://www.101greatgoals.com/football/premier-league/enzo-maresca-man-city-title-race-draw-geronimo-rulli",
         "last_score": 43,
-        "last_reason": "Routine manager reactions and quotes after a match draw, containing no major developments."
+        "last_reason": "Routine post-match quote and reaction from a manager after a draw, lacking major news value."
       },
       "url:https://www.bbc.co.uk/sport/football/videos/cmx28rrryqqeo": {
-        "count": 1,
+        "count": 2,
         "title": "Everton left to rue missed chances in goalless draw against Man City",
         "link": "https://www.bbc.co.uk/sport/football/videos/cmx28rrryqqeo",
         "last_score": 48,
-        "last_reason": "Routine match report of a goalless draw, which falls under match results rather than exceptional news."
+        "last_reason": "Routine match report covering a standard goalless Premier League draw."
       },
       "title:everton left to rue missed chances in goalless draw against man city": {
-        "count": 1,
+        "count": 2,
         "title": "Everton left to rue missed chances in goalless draw against Man City",
         "link": "https://www.bbc.co.uk/sport/football/videos/cmx28rrryqqeo",
         "last_score": 48,
-        "last_reason": "Routine match report of a goalless draw, which falls under match results rather than exceptional news."
+        "last_reason": "Routine match report covering a standard goalless Premier League draw."
+      },
+      "url:https://www.bbc.co.uk/sport/football/videos/cqy778x833v4o": {
+        "count": 1,
+        "title": "Enzo Maresca post match interview - Everton 0-0 Manchester City",
+        "link": "https://www.bbc.co.uk/sport/football/videos/cqy778x833v4o",
+        "last_score": 38,
+        "last_reason": "Routine post-match interview without significant newsworthy announcements."
+      },
+      "title:enzo maresca post match interview - everton 0-0 manchester city": {
+        "count": 1,
+        "title": "Enzo Maresca post match interview - Everton 0-0 Manchester City",
+        "link": "https://www.bbc.co.uk/sport/football/videos/cqy778x833v4o",
+        "last_score": 38,
+        "last_reason": "Routine post-match interview without significant newsworthy announcements."
       }
     },
     "blacklist": {
@@ -44498,6 +44512,30 @@
         "link": "https://www.bbc.co.uk/sport/football/videos/ck9ddy5dzwjdo",
         "rejections": 2,
         "reason": "Routine post-match interview after a heavy defeat, lacking major news value."
+      },
+      "url:https://www.101greatgoals.com/football/premier-league/enzo-maresca-man-city-title-race-draw-geronimo-rulli": {
+        "title": "Enzo Maresca admits ‘when we don’t win, we don’t lose’ as Manchester City drop points at Everton",
+        "link": "https://www.101greatgoals.com/football/premier-league/enzo-maresca-man-city-title-race-draw-geronimo-rulli",
+        "rejections": 2,
+        "reason": "Routine post-match quote and reaction from a manager after a draw, lacking major news value."
+      },
+      "title:enzo maresca admits when we dont win we dont lose as manchester city drop points at everton": {
+        "title": "Enzo Maresca admits ‘when we don’t win, we don’t lose’ as Manchester City drop points at Everton",
+        "link": "https://www.101greatgoals.com/football/premier-league/enzo-maresca-man-city-title-race-draw-geronimo-rulli",
+        "rejections": 2,
+        "reason": "Routine post-match quote and reaction from a manager after a draw, lacking major news value."
+      },
+      "url:https://www.bbc.co.uk/sport/football/videos/cmx28rrryqqeo": {
+        "title": "Everton left to rue missed chances in goalless draw against Man City",
+        "link": "https://www.bbc.co.uk/sport/football/videos/cmx28rrryqqeo",
+        "rejections": 2,
+        "reason": "Routine match report covering a standard goalless Premier League draw."
+      },
+      "title:everton left to rue missed chances in goalless draw against man city": {
+        "title": "Everton left to rue missed chances in goalless draw against Man City",
+        "link": "https://www.bbc.co.uk/sport/football/videos/cmx28rrryqqeo",
+        "rejections": 2,
+        "reason": "Routine match report covering a standard goalless Premier League draw."
       }
     }
   },
