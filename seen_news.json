@@ -21086,32 +21086,32 @@
         "last_reason": "The story consists of retrospective opinions and reflections on a past managerial tenure rather than a current major news event, official decision, or distinct development."
       },
       "url:https://as.com/futbol/primera/inscripciones-a-contrarreloj-f202612-n": {
-        "count": 1,
+        "count": 2,
         "title": "Inscripciones a contrarreloj",
         "link": "https://as.com/futbol/primera/inscripciones-a-contrarreloj-f202612-n",
-        "last_score": 55,
-        "last_reason": "Routine administrative speculation about player registration delays does not meet the high-importance threshold for transfers or club decisions."
+        "last_score": 50,
+        "last_reason": "Routine administrative speculation and registration delays which do not constitute a major finalized transfer development or official club decision."
       },
       "title:inscripciones a contrarreloj": {
-        "count": 1,
+        "count": 2,
         "title": "Inscripciones a contrarreloj",
         "link": "https://as.com/futbol/primera/inscripciones-a-contrarreloj-f202612-n",
-        "last_score": 55,
-        "last_reason": "Routine administrative speculation about player registration delays does not meet the high-importance threshold for transfers or club decisions."
+        "last_score": 50,
+        "last_reason": "Routine administrative speculation and registration delays which do not constitute a major finalized transfer development or official club decision."
       },
       "url:https://as.com/futbol/primera/la-liga-de-los-esprinters-valera-casi-rompe-el-record-de-vinicius-f202612-n": {
-        "count": 1,
+        "count": 2,
         "title": "La Liga de los esprinters: Valera casi rompe el récord de Vinicius",
         "link": "https://as.com/futbol/primera/la-liga-de-los-esprinters-valera-casi-rompe-el-record-de-vinicius-f202612-n",
         "last_score": 65,
-        "last_reason": "A high-speed record by a player in a lower division or specific match is a minor statistical note rather than a major record or milestone."
+        "last_reason": "A notable speed statistic for a player, but falls short of a major historic record or high-priority news threshold."
       },
       "title:la liga de los esprinters valera casi rompe el récord de vinicius": {
-        "count": 1,
+        "count": 2,
         "title": "La Liga de los esprinters: Valera casi rompe el récord de Vinicius",
         "link": "https://as.com/futbol/primera/la-liga-de-los-esprinters-valera-casi-rompe-el-record-de-vinicius-f202612-n",
         "last_score": 65,
-        "last_reason": "A high-speed record by a player in a lower division or specific match is a minor statistical note rather than a major record or milestone."
+        "last_reason": "A notable speed statistic for a player, but falls short of a major historic record or high-priority news threshold."
       }
     },
     "blacklist": {
@@ -38658,6 +38658,30 @@
         "link": "https://frenchfootballweekly.com/2026/12/28/as-roma-francesco-tottis-confidences-on-luis-enriques-failure",
         "rejections": 2,
         "reason": "The story consists of retrospective opinions and reflections on a past managerial tenure rather than a current major news event, official decision, or distinct development."
+      },
+      "url:https://as.com/futbol/primera/inscripciones-a-contrarreloj-f202612-n": {
+        "title": "Inscripciones a contrarreloj",
+        "link": "https://as.com/futbol/primera/inscripciones-a-contrarreloj-f202612-n",
+        "rejections": 2,
+        "reason": "Routine administrative speculation and registration delays which do not constitute a major finalized transfer development or official club decision."
+      },
+      "title:inscripciones a contrarreloj": {
+        "title": "Inscripciones a contrarreloj",
+        "link": "https://as.com/futbol/primera/inscripciones-a-contrarreloj-f202612-n",
+        "rejections": 2,
+        "reason": "Routine administrative speculation and registration delays which do not constitute a major finalized transfer development or official club decision."
+      },
+      "url:https://as.com/futbol/primera/la-liga-de-los-esprinters-valera-casi-rompe-el-record-de-vinicius-f202612-n": {
+        "title": "La Liga de los esprinters: Valera casi rompe el récord de Vinicius",
+        "link": "https://as.com/futbol/primera/la-liga-de-los-esprinters-valera-casi-rompe-el-record-de-vinicius-f202612-n",
+        "rejections": 2,
+        "reason": "A notable speed statistic for a player, but falls short of a major historic record or high-priority news threshold."
+      },
+      "title:la liga de los esprinters valera casi rompe el récord de vinicius": {
+        "title": "La Liga de los esprinters: Valera casi rompe el récord de Vinicius",
+        "link": "https://as.com/futbol/primera/la-liga-de-los-esprinters-valera-casi-rompe-el-record-de-vinicius-f202612-n",
+        "rejections": 2,
+        "reason": "A notable speed statistic for a player, but falls short of a major historic record or high-priority news threshold."
       }
     }
   },
