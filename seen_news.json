@@ -23116,18 +23116,18 @@
         "last_reason": "Vague report about early discussions with an unnamed player's camp without concrete bid or agreement details."
       },
       "url:https://football-italia.net/mina-agent-cagliari-over-lack-of-respect": {
-        "count": 1,
+        "count": 2,
         "title": "Mina agent lashes out at Cagliari over lack of respect",
         "link": "https://football-italia.net/mina-agent-cagliari-over-lack-of-respect",
-        "last_score": 65,
-        "last_reason": "Focuses on agent complaints and squad roster decisions rather than a decisive major transfer or club sanction."
+        "last_score": 55,
+        "last_reason": "Routine agent complaints and squad exclusion speculation rather than a confirmed transfer or decisive negotiation."
       },
       "title:mina agent lashes out at cagliari over lack of respect": {
-        "count": 1,
+        "count": 2,
         "title": "Mina agent lashes out at Cagliari over lack of respect",
         "link": "https://football-italia.net/mina-agent-cagliari-over-lack-of-respect",
-        "last_score": 65,
-        "last_reason": "Focuses on agent complaints and squad roster decisions rather than a decisive major transfer or club sanction."
+        "last_score": 55,
+        "last_reason": "Routine agent complaints and squad exclusion speculation rather than a confirmed transfer or decisive negotiation."
       },
       "url:https://www.football365.com/news/five-reasons-arsenal-cancel-antonio-nusa-transfer-january-revealed-agreement": {
         "count": 2,
@@ -23186,32 +23186,32 @@
         "last_reason": "Routine match result report from Boxing Day lacking significant analytical depth or breaking news status."
       },
       "url:https://www.bbc.co.uk/sport/football/articles/cmreew502yqqo": {
-        "count": 1,
+        "count": 2,
         "title": "Arsenal must use 'special talent' Dowman - Arteta",
         "link": "https://www.bbc.co.uk/sport/football/articles/cmreew502yqqo",
         "last_score": 48,
-        "last_reason": "Routine manager press conference quotes about a young player rather than a definitive squad or transfer decision."
+        "last_reason": "Routine manager press conference quotes about a young player."
       },
       "title:arsenal must use special talent dowman - arteta": {
-        "count": 1,
+        "count": 2,
         "title": "Arsenal must use 'special talent' Dowman - Arteta",
         "link": "https://www.bbc.co.uk/sport/football/articles/cmreew502yqqo",
         "last_score": 48,
-        "last_reason": "Routine manager press conference quotes about a young player rather than a definitive squad or transfer decision."
+        "last_reason": "Routine manager press conference quotes about a young player."
       },
       "url:https://www.football365.com/news/liverpool-told-sign-sunderland-star-shock-lamine-camara-alternative": {
-        "count": 1,
+        "count": 2,
         "title": "Liverpool told to sign Sunderland star as shock Lamine Camara alternative – ‘he’s a top team player’",
         "link": "https://www.football365.com/news/liverpool-told-sign-sunderland-star-shock-lamine-camara-alternative",
-        "last_score": 33,
-        "last_reason": "Pundit opinion and speculative advice rather than a concrete transfer development or official bid."
+        "last_score": 43,
+        "last_reason": "Pundit/external advice suggesting a player signing, lacking concrete transfer negotiations."
       },
       "title:liverpool told to sign sunderland star as shock lamine camara alternative – hes a top team player": {
-        "count": 1,
+        "count": 2,
         "title": "Liverpool told to sign Sunderland star as shock Lamine Camara alternative – ‘he’s a top team player’",
         "link": "https://www.football365.com/news/liverpool-told-sign-sunderland-star-shock-lamine-camara-alternative",
-        "last_score": 33,
-        "last_reason": "Pundit opinion and speculative advice rather than a concrete transfer development or official bid."
+        "last_score": 43,
+        "last_reason": "Pundit/external advice suggesting a player signing, lacking concrete transfer negotiations."
       }
     },
     "blacklist": {
@@ -42522,6 +42522,42 @@
         "link": "https://frenchfootballweekly.com/2026/12/29/premier-league-aston-villa-strikes-hard-against-leeds-from-the-opening-of-boxing-day",
         "rejections": 2,
         "reason": "Routine match result report from Boxing Day lacking significant analytical depth or breaking news status."
+      },
+      "url:https://football-italia.net/mina-agent-cagliari-over-lack-of-respect": {
+        "title": "Mina agent lashes out at Cagliari over lack of respect",
+        "link": "https://football-italia.net/mina-agent-cagliari-over-lack-of-respect",
+        "rejections": 2,
+        "reason": "Routine agent complaints and squad exclusion speculation rather than a confirmed transfer or decisive negotiation."
+      },
+      "title:mina agent lashes out at cagliari over lack of respect": {
+        "title": "Mina agent lashes out at Cagliari over lack of respect",
+        "link": "https://football-italia.net/mina-agent-cagliari-over-lack-of-respect",
+        "rejections": 2,
+        "reason": "Routine agent complaints and squad exclusion speculation rather than a confirmed transfer or decisive negotiation."
+      },
+      "url:https://www.bbc.co.uk/sport/football/articles/cmreew502yqqo": {
+        "title": "Arsenal must use 'special talent' Dowman - Arteta",
+        "link": "https://www.bbc.co.uk/sport/football/articles/cmreew502yqqo",
+        "rejections": 2,
+        "reason": "Routine manager press conference quotes about a young player."
+      },
+      "title:arsenal must use special talent dowman - arteta": {
+        "title": "Arsenal must use 'special talent' Dowman - Arteta",
+        "link": "https://www.bbc.co.uk/sport/football/articles/cmreew502yqqo",
+        "rejections": 2,
+        "reason": "Routine manager press conference quotes about a young player."
+      },
+      "url:https://www.football365.com/news/liverpool-told-sign-sunderland-star-shock-lamine-camara-alternative": {
+        "title": "Liverpool told to sign Sunderland star as shock Lamine Camara alternative – ‘he’s a top team player’",
+        "link": "https://www.football365.com/news/liverpool-told-sign-sunderland-star-shock-lamine-camara-alternative",
+        "rejections": 2,
+        "reason": "Pundit/external advice suggesting a player signing, lacking concrete transfer negotiations."
+      },
+      "title:liverpool told to sign sunderland star as shock lamine camara alternative – hes a top team player": {
+        "title": "Liverpool told to sign Sunderland star as shock Lamine Camara alternative – ‘he’s a top team player’",
+        "link": "https://www.football365.com/news/liverpool-told-sign-sunderland-star-shock-lamine-camara-alternative",
+        "rejections": 2,
+        "reason": "Pundit/external advice suggesting a player signing, lacking concrete transfer negotiations."
       }
     }
   },
@@ -44596,5 +44632,12 @@
     "source": "Bulinews",
     "published": "2026-12-29T16:19:00+00:00",
     "sent_at": "2026-12-29T16:21:26.727261+00:00"
+  },
+  "https://football-italia.net/oosterwolde-back-in-roma-talks-fenerbahce": {
+    "title": "Oosterwolde back in Roma talks, Fenerbahce confirm imminent exit",
+    "normalized_title": "oosterwolde back in roma talks fenerbahce confirm imminent exit",
+    "source": "Football Italia",
+    "published": "2026-12-29T16:30:05+00:00",
+    "sent_at": "2026-12-29T16:31:34.000548+00:00"
   }
 }
