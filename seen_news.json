@@ -22710,32 +22710,32 @@
         "last_reason": "This is a routine match preview containing expected line-ups and viewing details, which is explicitly excluded."
       },
       "url:https://football-italia.net/moreira-reveals-favourite-role-endrick-stance": {
-        "count": 1,
+        "count": 2,
         "title": "Moreira reveals favourite role, Endrick stance and memories of unsuccessful Chelsea spell",
         "link": "https://football-italia.net/moreira-reveals-favourite-role-endrick-stance",
         "last_score": 38,
-        "last_reason": "The article is a routine in-depth player interview, which falls under generic media content and is not published."
+        "last_reason": "Routine player interview discussing past memories and general opinions, which falls under generic content."
       },
       "title:moreira reveals favourite role endrick stance and memories of unsuccessful chelsea spell": {
-        "count": 1,
+        "count": 2,
         "title": "Moreira reveals favourite role, Endrick stance and memories of unsuccessful Chelsea spell",
         "link": "https://football-italia.net/moreira-reveals-favourite-role-endrick-stance",
         "last_score": 38,
-        "last_reason": "The article is a routine in-depth player interview, which falls under generic media content and is not published."
+        "last_reason": "Routine player interview discussing past memories and general opinions, which falls under generic content."
       },
       "url:https://www.football365.com/match-preview/tottenham-vs-brighton-prediction-roberto-de-zerbi-to-lose-against-his-former-side": {
-        "count": 1,
+        "count": 2,
         "title": "Tottenham vs Brighton prediction: Roberto De Zerbi to lose against his former side",
         "link": "https://www.football365.com/match-preview/tottenham-vs-brighton-prediction-roberto-de-zerbi-to-lose-against-his-former-side",
         "last_score": 10,
-        "last_reason": "This is a match prediction and preview piece, which is excluded by the editorial guidelines."
+        "last_reason": "Match prediction and preview article, explicitly excluded by editorial rules."
       },
       "title:tottenham vs brighton prediction roberto de zerbi to lose against his former side": {
-        "count": 1,
+        "count": 2,
         "title": "Tottenham vs Brighton prediction: Roberto De Zerbi to lose against his former side",
         "link": "https://www.football365.com/match-preview/tottenham-vs-brighton-prediction-roberto-de-zerbi-to-lose-against-his-former-side",
         "last_score": 10,
-        "last_reason": "This is a match prediction and preview piece, which is excluded by the editorial guidelines."
+        "last_reason": "Match prediction and preview article, explicitly excluded by editorial rules."
       }
     },
     "blacklist": {
@@ -41650,6 +41650,30 @@
         "link": "https://www.101greatgoals.com/match-previews/premier-league-matches/manchester-united-v-sunderland-preview-expected-line-ups-stream-where-to-watch",
         "rejections": 2,
         "reason": "This is a routine match preview containing expected line-ups and viewing details, which is explicitly excluded."
+      },
+      "url:https://football-italia.net/moreira-reveals-favourite-role-endrick-stance": {
+        "title": "Moreira reveals favourite role, Endrick stance and memories of unsuccessful Chelsea spell",
+        "link": "https://football-italia.net/moreira-reveals-favourite-role-endrick-stance",
+        "rejections": 2,
+        "reason": "Routine player interview discussing past memories and general opinions, which falls under generic content."
+      },
+      "title:moreira reveals favourite role endrick stance and memories of unsuccessful chelsea spell": {
+        "title": "Moreira reveals favourite role, Endrick stance and memories of unsuccessful Chelsea spell",
+        "link": "https://football-italia.net/moreira-reveals-favourite-role-endrick-stance",
+        "rejections": 2,
+        "reason": "Routine player interview discussing past memories and general opinions, which falls under generic content."
+      },
+      "url:https://www.football365.com/match-preview/tottenham-vs-brighton-prediction-roberto-de-zerbi-to-lose-against-his-former-side": {
+        "title": "Tottenham vs Brighton prediction: Roberto De Zerbi to lose against his former side",
+        "link": "https://www.football365.com/match-preview/tottenham-vs-brighton-prediction-roberto-de-zerbi-to-lose-against-his-former-side",
+        "rejections": 2,
+        "reason": "Match prediction and preview article, explicitly excluded by editorial rules."
+      },
+      "title:tottenham vs brighton prediction roberto de zerbi to lose against his former side": {
+        "title": "Tottenham vs Brighton prediction: Roberto De Zerbi to lose against his former side",
+        "link": "https://www.football365.com/match-preview/tottenham-vs-brighton-prediction-roberto-de-zerbi-to-lose-against-his-former-side",
+        "rejections": 2,
+        "reason": "Match prediction and preview article, explicitly excluded by editorial rules."
       }
     }
   },
