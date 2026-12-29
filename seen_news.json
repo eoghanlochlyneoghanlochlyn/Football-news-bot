@@ -24236,18 +24236,46 @@
         "last_reason": "Speculative transfer report regarding a potential offer and player interest without official confirmation."
       },
       "url:https://www.bbc.co.uk/sport/football/videos/ck9ddy5dzwjdo": {
-        "count": 1,
+        "count": 2,
         "title": "Sergej Jakirovic post-match interview - Hull City 0-5 Leeds United",
         "link": "https://www.bbc.co.uk/sport/football/videos/ck9ddy5dzwjdo",
-        "last_score": 15,
-        "last_reason": "Routine post-match manager reaction after a heavy defeat."
+        "last_score": 30,
+        "last_reason": "Routine post-match interview after a heavy defeat, lacking major news value."
       },
       "title:sergej jakirovic post-match interview - hull city 0-5 leeds united": {
-        "count": 1,
+        "count": 2,
         "title": "Sergej Jakirovic post-match interview - Hull City 0-5 Leeds United",
         "link": "https://www.bbc.co.uk/sport/football/videos/ck9ddy5dzwjdo",
-        "last_score": 15,
-        "last_reason": "Routine post-match manager reaction after a heavy defeat."
+        "last_score": 30,
+        "last_reason": "Routine post-match interview after a heavy defeat, lacking major news value."
+      },
+      "url:https://www.101greatgoals.com/football/premier-league/enzo-maresca-man-city-title-race-draw-geronimo-rulli": {
+        "count": 1,
+        "title": "Enzo Maresca admits ‘when we don’t win, we don’t lose’ as Manchester City drop points at Everton",
+        "link": "https://www.101greatgoals.com/football/premier-league/enzo-maresca-man-city-title-race-draw-geronimo-rulli",
+        "last_score": 43,
+        "last_reason": "Routine manager reactions and quotes after a match draw, containing no major developments."
+      },
+      "title:enzo maresca admits when we dont win we dont lose as manchester city drop points at everton": {
+        "count": 1,
+        "title": "Enzo Maresca admits ‘when we don’t win, we don’t lose’ as Manchester City drop points at Everton",
+        "link": "https://www.101greatgoals.com/football/premier-league/enzo-maresca-man-city-title-race-draw-geronimo-rulli",
+        "last_score": 43,
+        "last_reason": "Routine manager reactions and quotes after a match draw, containing no major developments."
+      },
+      "url:https://www.bbc.co.uk/sport/football/videos/cmx28rrryqqeo": {
+        "count": 1,
+        "title": "Everton left to rue missed chances in goalless draw against Man City",
+        "link": "https://www.bbc.co.uk/sport/football/videos/cmx28rrryqqeo",
+        "last_score": 48,
+        "last_reason": "Routine match report of a goalless draw, which falls under match results rather than exceptional news."
+      },
+      "title:everton left to rue missed chances in goalless draw against man city": {
+        "count": 1,
+        "title": "Everton left to rue missed chances in goalless draw against Man City",
+        "link": "https://www.bbc.co.uk/sport/football/videos/cmx28rrryqqeo",
+        "last_score": 48,
+        "last_reason": "Routine match report of a goalless draw, which falls under match results rather than exceptional news."
       }
     },
     "blacklist": {
@@ -44458,6 +44486,18 @@
         "link": "https://www.football365.com/news/man-utd-accept-50m-offer-romano-reveals-amad-diallo-clear-answer-joining-ac-milan",
         "rejections": 2,
         "reason": "Speculative transfer report regarding a potential offer and player interest without official confirmation."
+      },
+      "url:https://www.bbc.co.uk/sport/football/videos/ck9ddy5dzwjdo": {
+        "title": "Sergej Jakirovic post-match interview - Hull City 0-5 Leeds United",
+        "link": "https://www.bbc.co.uk/sport/football/videos/ck9ddy5dzwjdo",
+        "rejections": 2,
+        "reason": "Routine post-match interview after a heavy defeat, lacking major news value."
+      },
+      "title:sergej jakirovic post-match interview - hull city 0-5 leeds united": {
+        "title": "Sergej Jakirovic post-match interview - Hull City 0-5 Leeds United",
+        "link": "https://www.bbc.co.uk/sport/football/videos/ck9ddy5dzwjdo",
+        "rejections": 2,
+        "reason": "Routine post-match interview after a heavy defeat, lacking major news value."
       }
     }
   },
