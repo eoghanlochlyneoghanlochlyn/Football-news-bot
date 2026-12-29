@@ -22500,18 +22500,32 @@
         "last_reason": "Vague transfer speculation about Arsenal targeting a player based on unconfirmed reports without concrete bids or agreements."
       },
       "url:https://www.footballfancast.com/man-utd-and-newcastle-racing-to-sign-juan-miranda-transfer": {
-        "count": 1,
+        "count": 2,
         "title": "Man Utd and Newcastle racing to sign £21m former Barcelona player in January",
         "link": "https://www.footballfancast.com/man-utd-and-newcastle-racing-to-sign-juan-miranda-transfer",
-        "last_score": 58,
-        "last_reason": "Routine transfer speculation linking multiple clubs with a player without concrete negotiations or official bids."
+        "last_score": 53,
+        "last_reason": "Routine transfer speculation regarding general interest without a confirmed bid or decisive negotiation."
       },
       "title:man utd and newcastle racing to sign £21m former barcelona player in january": {
-        "count": 1,
+        "count": 2,
         "title": "Man Utd and Newcastle racing to sign £21m former Barcelona player in January",
         "link": "https://www.footballfancast.com/man-utd-and-newcastle-racing-to-sign-juan-miranda-transfer",
-        "last_score": 58,
-        "last_reason": "Routine transfer speculation linking multiple clubs with a player without concrete negotiations or official bids."
+        "last_score": 53,
+        "last_reason": "Routine transfer speculation regarding general interest without a confirmed bid or decisive negotiation."
+      },
+      "url:https://frenchfootballweekly.com/2026/12/29/i-wanted-him-to-leave-the-cash-outing-at-the-end-of-the-deschamps-era": {
+        "count": 1,
+        "title": "“I wanted him to leave”, the cash outing at the end of the Deschamps era",
+        "link": "https://frenchfootballweekly.com/2026/12/29/i-wanted-him-to-leave-the-cash-outing-at-the-end-of-the-deschamps-era",
+        "last_score": 40,
+        "last_reason": "Opinion-based commentary and reaction regarding a managerial departure rather than a breaking club announcement or official statement."
+      },
+      "title:i wanted him to leave the cash outing at the end of the deschamps era": {
+        "count": 1,
+        "title": "“I wanted him to leave”, the cash outing at the end of the Deschamps era",
+        "link": "https://frenchfootballweekly.com/2026/12/29/i-wanted-him-to-leave-the-cash-outing-at-the-end-of-the-deschamps-era",
+        "last_score": 40,
+        "last_reason": "Opinion-based commentary and reaction regarding a managerial departure rather than a breaking club announcement or official statement."
       }
     },
     "blacklist": {
@@ -41234,6 +41248,18 @@
         "link": "https://www.football365.com/news/arsenal-transfer-record-breaking-approved-rieder-augsburg-berta-clear-message",
         "rejections": 2,
         "reason": "Vague transfer speculation about Arsenal targeting a player based on unconfirmed reports without concrete bids or agreements."
+      },
+      "url:https://www.footballfancast.com/man-utd-and-newcastle-racing-to-sign-juan-miranda-transfer": {
+        "title": "Man Utd and Newcastle racing to sign £21m former Barcelona player in January",
+        "link": "https://www.footballfancast.com/man-utd-and-newcastle-racing-to-sign-juan-miranda-transfer",
+        "rejections": 2,
+        "reason": "Routine transfer speculation regarding general interest without a confirmed bid or decisive negotiation."
+      },
+      "title:man utd and newcastle racing to sign £21m former barcelona player in january": {
+        "title": "Man Utd and Newcastle racing to sign £21m former Barcelona player in January",
+        "link": "https://www.footballfancast.com/man-utd-and-newcastle-racing-to-sign-juan-miranda-transfer",
+        "rejections": 2,
+        "reason": "Routine transfer speculation regarding general interest without a confirmed bid or decisive negotiation."
       }
     }
   },
