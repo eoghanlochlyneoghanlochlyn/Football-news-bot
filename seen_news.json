@@ -22304,18 +22304,18 @@
         "last_reason": "Routine agent offering and speculative transfer interest."
       },
       "url:https://football-italia.net/report-kone-could-help-roma-land-garnacho-deal": {
-        "count": 1,
+        "count": 2,
         "title": "Report: Kone could help Roma land Garnacho deal with Chelsea",
         "link": "https://football-italia.net/report-kone-could-help-roma-land-garnacho-deal",
-        "last_score": 58,
-        "last_reason": "Speculative transfer reports involving multiple clubs and complex loan termination conditions without a confirmed agreement."
+        "last_score": 68,
+        "last_reason": "Speculative transfer reports regarding potential January moves and complex player swaps involving Roma, Chelsea, and Aston Villa."
       },
       "title:report kone could help roma land garnacho deal with chelsea": {
-        "count": 1,
+        "count": 2,
         "title": "Report: Kone could help Roma land Garnacho deal with Chelsea",
         "link": "https://football-italia.net/report-kone-could-help-roma-land-garnacho-deal",
-        "last_score": 58,
-        "last_reason": "Speculative transfer reports involving multiple clubs and complex loan termination conditions without a confirmed agreement."
+        "last_score": 68,
+        "last_reason": "Speculative transfer reports regarding potential January moves and complex player swaps involving Roma, Chelsea, and Aston Villa."
       },
       "url:https://www.footballfancast.com/fulham-considering-move-for-vitor-pereira-manager-eddie-howe": {
         "count": 2,
@@ -22374,18 +22374,18 @@
         "last_reason": "Routine match lineup preview."
       },
       "url:https://bulinews.com/bayern-prodigy-linked-chelsea-and-arsenal-hit-fresh-injury-blow": {
-        "count": 1,
+        "count": 2,
         "title": "Bayern prodigy linked with Chelsea and Arsenal hit by fresh injury blow",
         "link": "https://bulinews.com/bayern-prodigy-linked-chelsea-and-arsenal-hit-fresh-injury-blow",
         "last_score": 63,
-        "last_reason": "Vague injury report concerning a youth player combined with routine transfer speculation."
+        "last_reason": "Vague injury update on a youth player accompanied by routine transfer speculation."
       },
       "title:bayern prodigy linked with chelsea and arsenal hit by fresh injury blow": {
-        "count": 1,
+        "count": 2,
         "title": "Bayern prodigy linked with Chelsea and Arsenal hit by fresh injury blow",
         "link": "https://bulinews.com/bayern-prodigy-linked-chelsea-and-arsenal-hit-fresh-injury-blow",
         "last_score": 63,
-        "last_reason": "Vague injury report concerning a youth player combined with routine transfer speculation."
+        "last_reason": "Vague injury update on a youth player accompanied by routine transfer speculation."
       }
     },
     "blacklist": {
@@ -41012,22 +41012,32 @@
         "link": "https://frenchfootballweekly.com/2026/12/29/saint-pierre-de-milizac-psg-the-compositions-have-been-made",
         "rejections": 2,
         "reason": "Routine match lineup preview."
+      },
+      "url:https://football-italia.net/report-kone-could-help-roma-land-garnacho-deal": {
+        "title": "Report: Kone could help Roma land Garnacho deal with Chelsea",
+        "link": "https://football-italia.net/report-kone-could-help-roma-land-garnacho-deal",
+        "rejections": 2,
+        "reason": "Speculative transfer reports regarding potential January moves and complex player swaps involving Roma, Chelsea, and Aston Villa."
+      },
+      "title:report kone could help roma land garnacho deal with chelsea": {
+        "title": "Report: Kone could help Roma land Garnacho deal with Chelsea",
+        "link": "https://football-italia.net/report-kone-could-help-roma-land-garnacho-deal",
+        "rejections": 2,
+        "reason": "Speculative transfer reports regarding potential January moves and complex player swaps involving Roma, Chelsea, and Aston Villa."
+      },
+      "url:https://bulinews.com/bayern-prodigy-linked-chelsea-and-arsenal-hit-fresh-injury-blow": {
+        "title": "Bayern prodigy linked with Chelsea and Arsenal hit by fresh injury blow",
+        "link": "https://bulinews.com/bayern-prodigy-linked-chelsea-and-arsenal-hit-fresh-injury-blow",
+        "rejections": 2,
+        "reason": "Vague injury update on a youth player accompanied by routine transfer speculation."
+      },
+      "title:bayern prodigy linked with chelsea and arsenal hit by fresh injury blow": {
+        "title": "Bayern prodigy linked with Chelsea and Arsenal hit by fresh injury blow",
+        "link": "https://bulinews.com/bayern-prodigy-linked-chelsea-and-arsenal-hit-fresh-injury-blow",
+        "rejections": 2,
+        "reason": "Vague injury update on a youth player accompanied by routine transfer speculation."
       }
     }
-  },
-  "https://football-italia.net/ausilio-snubs-man-united-and-ready-tottenham": {
-    "title": "Report Ausilio snubs Man United and is ready for Tottenham",
-    "normalized_title": "report ausilio snubs man united and is ready for tottenham",
-    "source": "Football Italia",
-    "published": "2026-12-22T11:28:41+00:00",
-    "sent_at": "2026-12-22T11:31:33.787264+00:00"
-  },
-  "https://www.football365.com/news/liverpool-fabrizio-romano-dream-394-word-update-lamine-camara-transfer": {
-    "title": "Liverpool: Fabrizio Romano drops dream 394-word update on Lamine Camara transfer",
-    "normalized_title": "liverpool fabrizio romano drops dream 394-word update on lamine camara transfer",
-    "source": "Football365",
-    "published": "2026-12-22T11:28:26+00:00",
-    "sent_at": "2026-12-22T11:35:55.794928+00:00"
   },
   "https://football-italia.net/how-much-supercoppa-italiana-victory-is-worth": {
     "title": "How much victory in the Supercoppa Italiana is worth for Inter and Lazio",
