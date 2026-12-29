@@ -21926,18 +21926,32 @@
         "last_reason": "Promotional reader poll and retrospective year-in-review article."
       },
       "url:https://www.football365.com/news/man-utd-transfer-romano-como-paz-ramon-final-january-plan-revealed": {
-        "count": 1,
+        "count": 2,
         "title": "Man Utd transfer: Romano delivers incredible £125m double deal boost as final January plan is revealed",
         "link": "https://www.football365.com/news/man-utd-transfer-romano-como-paz-ramon-final-january-plan-revealed",
-        "last_score": 48,
-        "last_reason": "Vague transfer speculation regarding potential departures from Como without concrete club agreements."
+        "last_score": 58,
+        "last_reason": "Vague transfer speculation regarding a double deal boost without concrete bids or completed agreements."
       },
       "title:man utd transfer romano delivers incredible £125m double deal boost as final january plan is revealed": {
-        "count": 1,
+        "count": 2,
         "title": "Man Utd transfer: Romano delivers incredible £125m double deal boost as final January plan is revealed",
         "link": "https://www.football365.com/news/man-utd-transfer-romano-como-paz-ramon-final-january-plan-revealed",
-        "last_score": 48,
-        "last_reason": "Vague transfer speculation regarding potential departures from Como without concrete club agreements."
+        "last_score": 58,
+        "last_reason": "Vague transfer speculation regarding a double deal boost without concrete bids or completed agreements."
+      },
+      "url:https://www.caughtoffside.com/2026/12/29/arsenal-make-exploratory-enquiries-premier-league-sensation": {
+        "count": 1,
+        "title": "Arsenal make ‘exploratory’ enquiries over €100m Premier League sensation",
+        "link": "https://www.caughtoffside.com/2026/12/29/arsenal-make-exploratory-enquiries-premier-league-sensation",
+        "last_score": 68,
+        "last_reason": "Exploratory enquiries and general monitoring by multiple clubs, lacking a formal bid or decisive negotiation."
+      },
+      "title:arsenal make exploratory enquiries over €100m premier league sensation": {
+        "count": 1,
+        "title": "Arsenal make ‘exploratory’ enquiries over €100m Premier League sensation",
+        "link": "https://www.caughtoffside.com/2026/12/29/arsenal-make-exploratory-enquiries-premier-league-sensation",
+        "last_score": 68,
+        "last_reason": "Exploratory enquiries and general monitoring by multiple clubs, lacking a formal bid or decisive negotiation."
       }
     },
     "blacklist": {
@@ -40192,6 +40206,18 @@
         "link": "https://as.com/futbol/internacional/vota-a-los-mejores-del-2026-en-as-el-mejor-once-el-mejor-jugador-el-mejor-entrenador-f202612-n",
         "rejections": 2,
         "reason": "Promotional reader poll and retrospective year-in-review article."
+      },
+      "url:https://www.football365.com/news/man-utd-transfer-romano-como-paz-ramon-final-january-plan-revealed": {
+        "title": "Man Utd transfer: Romano delivers incredible £125m double deal boost as final January plan is revealed",
+        "link": "https://www.football365.com/news/man-utd-transfer-romano-como-paz-ramon-final-january-plan-revealed",
+        "rejections": 2,
+        "reason": "Vague transfer speculation regarding a double deal boost without concrete bids or completed agreements."
+      },
+      "title:man utd transfer romano delivers incredible £125m double deal boost as final january plan is revealed": {
+        "title": "Man Utd transfer: Romano delivers incredible £125m double deal boost as final January plan is revealed",
+        "link": "https://www.football365.com/news/man-utd-transfer-romano-como-paz-ramon-final-january-plan-revealed",
+        "rejections": 2,
+        "reason": "Vague transfer speculation regarding a double deal boost without concrete bids or completed agreements."
       }
     }
   },
@@ -42266,5 +42292,12 @@
     "source": "CaughtOffside",
     "published": "2026-12-29T09:26:58+00:00",
     "sent_at": "2026-12-29T09:31:31.408652+00:00"
+  },
+  "https://football-italia.net/mixed-reports-juventus-await-yildiz-offer-psg": {
+    "title": "Mixed reports as Juventus await official Yildiz offer from PSG",
+    "normalized_title": "mixed reports as juventus await official yildiz offer from psg",
+    "source": "Football Italia",
+    "published": "2026-12-29T09:18:19+00:00",
+    "sent_at": "2026-12-29T09:36:27.259627+00:00"
   }
 }
