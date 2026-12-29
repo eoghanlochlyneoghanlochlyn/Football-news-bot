@@ -22598,46 +22598,60 @@
         "last_reason": "Routine match preview and where-to-watch guide."
       },
       "url:https://as.com/futbol/joan-garcia-primera-toma-de-contacto-fallida-con-la-mascara-f202612-n": {
-        "count": 1,
+        "count": 2,
         "title": "Joan García, primera toma de contacto fallida con la máscara",
         "link": "https://as.com/futbol/joan-garcia-primera-toma-de-contacto-fallida-con-la-mascara-f202612-n",
-        "last_score": 40,
-        "last_reason": "Routine training update regarding a player testing a protective face mask, lacking a definitive availability ruling."
+        "last_score": 60,
+        "last_reason": "Routine training adaptation to a protective face mask for Joan García, not a major injury development."
       },
       "title:joan garcía primera toma de contacto fallida con la máscara": {
-        "count": 1,
+        "count": 2,
         "title": "Joan García, primera toma de contacto fallida con la máscara",
         "link": "https://as.com/futbol/joan-garcia-primera-toma-de-contacto-fallida-con-la-mascara-f202612-n",
-        "last_score": 40,
-        "last_reason": "Routine training update regarding a player testing a protective face mask, lacking a definitive availability ruling."
+        "last_score": 60,
+        "last_reason": "Routine training adaptation to a protective face mask for Joan García, not a major injury development."
       },
       "url:https://www.footballfancast.com/west-ham-officially-make-transfer-offer-josh-cullen-scott-parker": {
-        "count": 1,
+        "count": 2,
         "title": "West Ham officially make offer for 47-cap international, Parker personally keen",
         "link": "https://www.footballfancast.com/west-ham-officially-make-transfer-offer-josh-cullen-scott-parker",
-        "last_score": 55,
-        "last_reason": "Championship transfer bidding speculation without confirmation of a completed agreement."
+        "last_score": 65,
+        "last_reason": "Championship transfer bid involving West Ham; lacks sufficient major news significance to pass the strict threshold."
       },
       "title:west ham officially make offer for 47-cap international parker personally keen": {
-        "count": 1,
+        "count": 2,
         "title": "West Ham officially make offer for 47-cap international, Parker personally keen",
         "link": "https://www.footballfancast.com/west-ham-officially-make-transfer-offer-josh-cullen-scott-parker",
-        "last_score": 55,
-        "last_reason": "Championship transfer bidding speculation without confirmation of a completed agreement."
+        "last_score": 65,
+        "last_reason": "Championship transfer bid involving West Ham; lacks sufficient major news significance to pass the strict threshold."
       },
       "url:https://www.fourfourtwo.com/person/player/saudi-stadiums-need-to-be-fuller-and-i-have-no-idea-where-viral-bulldog-story-came-from-fabinho-reveals-what-the-saudi-pro-league-is-still-missing-and-sets-the-record-straight-on-his-bulldogs": {
-        "count": 1,
+        "count": 2,
         "title": "\"Saudi stadiums need to be fuller - and I have no idea where viral bulldog story came from!\" Fabinho reveals what the Saudi Pro League is still missing and sets the record straight on his bulldogs",
         "link": "https://www.fourfourtwo.com/person/player/saudi-stadiums-need-to-be-fuller-and-i-have-no-idea-where-viral-bulldog-story-came-from-fabinho-reveals-what-the-saudi-pro-league-is-still-missing-and-sets-the-record-straight-on-his-bulldogs",
         "last_score": 40,
-        "last_reason": "Retrospective interview anecdote about past transfer rumors and pet dogs, offering no current news value."
+        "last_reason": "Retrospective interview anecdote about past transfer rumors and pet dogs, lacking timely news value."
       },
       "title:saudi stadiums need to be fuller - and i have no idea where viral bulldog story came from fabinho reveals what the saudi pro league is still missing and sets the record straight on his bulldogs": {
-        "count": 1,
+        "count": 2,
         "title": "\"Saudi stadiums need to be fuller - and I have no idea where viral bulldog story came from!\" Fabinho reveals what the Saudi Pro League is still missing and sets the record straight on his bulldogs",
         "link": "https://www.fourfourtwo.com/person/player/saudi-stadiums-need-to-be-fuller-and-i-have-no-idea-where-viral-bulldog-story-came-from-fabinho-reveals-what-the-saudi-pro-league-is-still-missing-and-sets-the-record-straight-on-his-bulldogs",
         "last_score": 40,
-        "last_reason": "Retrospective interview anecdote about past transfer rumors and pet dogs, offering no current news value."
+        "last_reason": "Retrospective interview anecdote about past transfer rumors and pet dogs, lacking timely news value."
+      },
+      "url:https://www.101greatgoals.com/match-previews/premier-league-matches/aston-villa-v-liverpool-preview-expected-line-ups-stats-stream-where-to-watch": {
+        "count": 1,
+        "title": "Aston Villa v Liverpool: Preview, expected line-ups and where to watch",
+        "link": "https://www.101greatgoals.com/match-previews/premier-league-matches/aston-villa-v-liverpool-preview-expected-line-ups-stats-stream-where-to-watch",
+        "last_score": 18,
+        "last_reason": "Match preview, expected lineups, and where-to-watch guide, which are explicitly excluded by editorial rules."
+      },
+      "title:aston villa v liverpool preview expected line-ups and where to watch": {
+        "count": 1,
+        "title": "Aston Villa v Liverpool: Preview, expected line-ups and where to watch",
+        "link": "https://www.101greatgoals.com/match-previews/premier-league-matches/aston-villa-v-liverpool-preview-expected-line-ups-stats-stream-where-to-watch",
+        "last_score": 18,
+        "last_reason": "Match preview, expected lineups, and where-to-watch guide, which are explicitly excluded by editorial rules."
       }
     },
     "blacklist": {
@@ -41456,6 +41470,42 @@
         "link": "https://www.football365.com/news/liverpool-transfer-balde-agent-mendes-rules-out-romano",
         "rejections": 2,
         "reason": "Routine transfer speculation ruled out by an agent, lacking a completed deal or decisive official club action."
+      },
+      "url:https://www.footballfancast.com/west-ham-officially-make-transfer-offer-josh-cullen-scott-parker": {
+        "title": "West Ham officially make offer for 47-cap international, Parker personally keen",
+        "link": "https://www.footballfancast.com/west-ham-officially-make-transfer-offer-josh-cullen-scott-parker",
+        "rejections": 2,
+        "reason": "Championship transfer bid involving West Ham; lacks sufficient major news significance to pass the strict threshold."
+      },
+      "title:west ham officially make offer for 47-cap international parker personally keen": {
+        "title": "West Ham officially make offer for 47-cap international, Parker personally keen",
+        "link": "https://www.footballfancast.com/west-ham-officially-make-transfer-offer-josh-cullen-scott-parker",
+        "rejections": 2,
+        "reason": "Championship transfer bid involving West Ham; lacks sufficient major news significance to pass the strict threshold."
+      },
+      "url:https://as.com/futbol/joan-garcia-primera-toma-de-contacto-fallida-con-la-mascara-f202612-n": {
+        "title": "Joan García, primera toma de contacto fallida con la máscara",
+        "link": "https://as.com/futbol/joan-garcia-primera-toma-de-contacto-fallida-con-la-mascara-f202612-n",
+        "rejections": 2,
+        "reason": "Routine training adaptation to a protective face mask for Joan García, not a major injury development."
+      },
+      "title:joan garcía primera toma de contacto fallida con la máscara": {
+        "title": "Joan García, primera toma de contacto fallida con la máscara",
+        "link": "https://as.com/futbol/joan-garcia-primera-toma-de-contacto-fallida-con-la-mascara-f202612-n",
+        "rejections": 2,
+        "reason": "Routine training adaptation to a protective face mask for Joan García, not a major injury development."
+      },
+      "url:https://www.fourfourtwo.com/person/player/saudi-stadiums-need-to-be-fuller-and-i-have-no-idea-where-viral-bulldog-story-came-from-fabinho-reveals-what-the-saudi-pro-league-is-still-missing-and-sets-the-record-straight-on-his-bulldogs": {
+        "title": "\"Saudi stadiums need to be fuller - and I have no idea where viral bulldog story came from!\" Fabinho reveals what the Saudi Pro League is still missing and sets the record straight on his bulldogs",
+        "link": "https://www.fourfourtwo.com/person/player/saudi-stadiums-need-to-be-fuller-and-i-have-no-idea-where-viral-bulldog-story-came-from-fabinho-reveals-what-the-saudi-pro-league-is-still-missing-and-sets-the-record-straight-on-his-bulldogs",
+        "rejections": 2,
+        "reason": "Retrospective interview anecdote about past transfer rumors and pet dogs, lacking timely news value."
+      },
+      "title:saudi stadiums need to be fuller - and i have no idea where viral bulldog story came from fabinho reveals what the saudi pro league is still missing and sets the record straight on his bulldogs": {
+        "title": "\"Saudi stadiums need to be fuller - and I have no idea where viral bulldog story came from!\" Fabinho reveals what the Saudi Pro League is still missing and sets the record straight on his bulldogs",
+        "link": "https://www.fourfourtwo.com/person/player/saudi-stadiums-need-to-be-fuller-and-i-have-no-idea-where-viral-bulldog-story-came-from-fabinho-reveals-what-the-saudi-pro-league-is-still-missing-and-sets-the-record-straight-on-his-bulldogs",
+        "rejections": 2,
+        "reason": "Retrospective interview anecdote about past transfer rumors and pet dogs, lacking timely news value."
       }
     }
   },
