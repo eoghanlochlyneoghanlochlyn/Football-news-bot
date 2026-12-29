@@ -21954,18 +21954,46 @@
         "last_reason": "Involves only routine preliminary inquiries and general monitoring by multiple top clubs without any formal bids or concrete negotiations."
       },
       "url:https://www.football365.com/news/11-man-utd-transfers-bad-sancho-antony-mainoo-abuse": {
-        "count": 1,
+        "count": 2,
         "title": "The 11 Man Utd transfers ‘as bad as £150m for Sancho and Antony’ revealed as Mainoo ‘abuse’ condemned",
         "link": "https://www.football365.com/news/11-man-utd-transfers-bad-sancho-antony-mainoo-abuse",
         "last_score": 38,
-        "last_reason": "Opinion and retrospective ranking piece regarding past transfers, lacking immediate hard news value."
+        "last_reason": "Opinion and retrospective analysis piece on past transfers rather than breaking news or official developments."
       },
       "title:the 11 man utd transfers as bad as £150m for sancho and antony revealed as mainoo abuse condemned": {
-        "count": 1,
+        "count": 2,
         "title": "The 11 Man Utd transfers ‘as bad as £150m for Sancho and Antony’ revealed as Mainoo ‘abuse’ condemned",
         "link": "https://www.football365.com/news/11-man-utd-transfers-bad-sancho-antony-mainoo-abuse",
         "last_score": 38,
-        "last_reason": "Opinion and retrospective ranking piece regarding past transfers, lacking immediate hard news value."
+        "last_reason": "Opinion and retrospective analysis piece on past transfers rather than breaking news or official developments."
+      },
+      "url:https://bulinews.com/bayern-overlooked-matthaus-predicts-real-madrid-champions-league-triumph": {
+        "count": 1,
+        "title": "Bayern overlooked as Matthäus predicts Real Madrid Champions League triumph",
+        "link": "https://bulinews.com/bayern-overlooked-matthaus-predicts-real-madrid-champions-league-triumph",
+        "last_score": 18,
+        "last_reason": "Generic pundit prediction and opinion piece regarding Champions League favorites."
+      },
+      "title:bayern overlooked as matthäus predicts real madrid champions league triumph": {
+        "count": 1,
+        "title": "Bayern overlooked as Matthäus predicts Real Madrid Champions League triumph",
+        "link": "https://bulinews.com/bayern-overlooked-matthaus-predicts-real-madrid-champions-league-triumph",
+        "last_score": 18,
+        "last_reason": "Generic pundit prediction and opinion piece regarding Champions League favorites."
+      },
+      "url:https://www.football365.com/news/man-utd-reach-final-decision-marcus-rashford-bayern-munich-january": {
+        "count": 1,
+        "title": "Man Utd reach final decision on selling Marcus Rashford to Bayern Munich in January",
+        "link": "https://www.football365.com/news/man-utd-reach-final-decision-marcus-rashford-bayern-munich-january",
+        "last_score": 33,
+        "last_reason": "Vague transfer rumours addressing speculation rather than a confirmed decision or official bid."
+      },
+      "title:man utd reach final decision on selling marcus rashford to bayern munich in january": {
+        "count": 1,
+        "title": "Man Utd reach final decision on selling Marcus Rashford to Bayern Munich in January",
+        "link": "https://www.football365.com/news/man-utd-reach-final-decision-marcus-rashford-bayern-munich-january",
+        "last_score": 33,
+        "last_reason": "Vague transfer rumours addressing speculation rather than a confirmed decision or official bid."
       }
     },
     "blacklist": {
@@ -40244,6 +40272,18 @@
         "link": "https://www.caughtoffside.com/2026/12/29/arsenal-make-exploratory-enquiries-premier-league-sensation",
         "rejections": 2,
         "reason": "Involves only routine preliminary inquiries and general monitoring by multiple top clubs without any formal bids or concrete negotiations."
+      },
+      "url:https://www.football365.com/news/11-man-utd-transfers-bad-sancho-antony-mainoo-abuse": {
+        "title": "The 11 Man Utd transfers ‘as bad as £150m for Sancho and Antony’ revealed as Mainoo ‘abuse’ condemned",
+        "link": "https://www.football365.com/news/11-man-utd-transfers-bad-sancho-antony-mainoo-abuse",
+        "rejections": 2,
+        "reason": "Opinion and retrospective analysis piece on past transfers rather than breaking news or official developments."
+      },
+      "title:the 11 man utd transfers as bad as £150m for sancho and antony revealed as mainoo abuse condemned": {
+        "title": "The 11 Man Utd transfers ‘as bad as £150m for Sancho and Antony’ revealed as Mainoo ‘abuse’ condemned",
+        "link": "https://www.football365.com/news/11-man-utd-transfers-bad-sancho-antony-mainoo-abuse",
+        "rejections": 2,
+        "reason": "Opinion and retrospective analysis piece on past transfers rather than breaking news or official developments."
       }
     }
   },
