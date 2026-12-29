@@ -23802,18 +23802,32 @@
         "last_reason": "Generic interview/social media test content with no meaningful news value."
       },
       "url:https://www.101greatgoals.com/football/premier-league/watch-omar-marmoush-fires-tottenham-ahead-against-brighton": {
-        "count": 1,
+        "count": 2,
         "title": "WATCH: Omar Marmoush fires Tottenham ahead against Brighton inside four minutes",
         "link": "https://www.101greatgoals.com/football/premier-league/watch-omar-marmoush-fires-tottenham-ahead-against-brighton",
-        "last_score": 40,
-        "last_reason": "Routine match coverage containing a video watch guide and goal update, which does not meet the high-value news threshold."
+        "last_score": 30,
+        "last_reason": "Routine match video highlight, which is excluded under editorial guidelines."
       },
       "title:watch omar marmoush fires tottenham ahead against brighton inside four minutes": {
-        "count": 1,
+        "count": 2,
         "title": "WATCH: Omar Marmoush fires Tottenham ahead against Brighton inside four minutes",
         "link": "https://www.101greatgoals.com/football/premier-league/watch-omar-marmoush-fires-tottenham-ahead-against-brighton",
-        "last_score": 40,
-        "last_reason": "Routine match coverage containing a video watch guide and goal update, which does not meet the high-value news threshold."
+        "last_score": 30,
+        "last_reason": "Routine match video highlight, which is excluded under editorial guidelines."
+      },
+      "url:https://football-italia.net/le-normand-inter-idea-coppola-swap-paris-fc": {
+        "count": 1,
+        "title": "Le Normand intriguing Inter idea or Coppola swap with Paris FC",
+        "link": "https://football-italia.net/le-normand-inter-idea-coppola-swap-paris-fc",
+        "last_score": 68,
+        "last_reason": "Routine transfer speculation regarding growing reports of interest and potential bids without a confirmed agreement."
+      },
+      "title:le normand intriguing inter idea or coppola swap with paris fc": {
+        "count": 1,
+        "title": "Le Normand intriguing Inter idea or Coppola swap with Paris FC",
+        "link": "https://football-italia.net/le-normand-inter-idea-coppola-swap-paris-fc",
+        "last_score": 68,
+        "last_reason": "Routine transfer speculation regarding growing reports of interest and potential bids without a confirmed agreement."
       }
     },
     "blacklist": {
@@ -43664,15 +43678,20 @@
         "link": "https://as.com/futbol/videos/courtois-elige-al-mejor-portero-de-la-historia-y-asombra-su-contundencia-no-lo-adivinan-ni-en-10-intentos-f202612-v",
         "rejections": 2,
         "reason": "Generic interview/social media test content with no meaningful news value."
+      },
+      "url:https://www.101greatgoals.com/football/premier-league/watch-omar-marmoush-fires-tottenham-ahead-against-brighton": {
+        "title": "WATCH: Omar Marmoush fires Tottenham ahead against Brighton inside four minutes",
+        "link": "https://www.101greatgoals.com/football/premier-league/watch-omar-marmoush-fires-tottenham-ahead-against-brighton",
+        "rejections": 2,
+        "reason": "Routine match video highlight, which is excluded under editorial guidelines."
+      },
+      "title:watch omar marmoush fires tottenham ahead against brighton inside four minutes": {
+        "title": "WATCH: Omar Marmoush fires Tottenham ahead against Brighton inside four minutes",
+        "link": "https://www.101greatgoals.com/football/premier-league/watch-omar-marmoush-fires-tottenham-ahead-against-brighton",
+        "rejections": 2,
+        "reason": "Routine match video highlight, which is excluded under editorial guidelines."
       }
     }
-  },
-  "https://football-italia.net/marotta-inter-want-italian-core-supercoppa": {
-    "title": "Marotta: ‘Inter want Italian core, wonderful Supercoppa Italiana with Lazio’",
-    "normalized_title": "marotta inter want italian core wonderful supercoppa italiana with lazio",
-    "source": "Football Italia",
-    "published": "2026-12-22T19:40:05+00:00",
-    "sent_at": "2026-12-22T19:46:16.735373+00:00"
   },
   "https://www.cbssports.com/soccer/news/six-medical-professionals-convicted-over-diego-maradona-death-trial-verdict": {
     "title": "Six medical professionals convicted over Diego Maradona's death",
