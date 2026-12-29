@@ -22484,6 +22484,20 @@
         "link": "https://www.101greatgoals.com/football/premier-league/tip-of-the-day-leeds-and-manchester-city-double-can-provide-festive-cheer",
         "last_score": 18,
         "last_reason": "Routine betting tip and match prediction article, explicitly excluded by editorial guidelines."
+      },
+      "url:https://www.football365.com/news/arsenal-transfer-record-breaking-approved-rieder-augsburg-berta-clear-message": {
+        "count": 1,
+        "title": "Record-breaking Arsenal transfer approved as Berta sends clear nine-word message",
+        "link": "https://www.football365.com/news/arsenal-transfer-record-breaking-approved-rieder-augsburg-berta-clear-message",
+        "last_score": 68,
+        "last_reason": "Vague transfer reports about sporting director interest without a confirmed deal or bid."
+      },
+      "title:record-breaking arsenal transfer approved as berta sends clear nine-word message": {
+        "count": 1,
+        "title": "Record-breaking Arsenal transfer approved as Berta sends clear nine-word message",
+        "link": "https://www.football365.com/news/arsenal-transfer-record-breaking-approved-rieder-augsburg-berta-clear-message",
+        "last_score": 68,
+        "last_reason": "Vague transfer reports about sporting director interest without a confirmed deal or bid."
       }
     },
     "blacklist": {
@@ -41197,13 +41211,6 @@
       }
     }
   },
-  "https://bulinews.com/dortmund-dealt-blow-dfb-confirms-anton-suspension": {
-    "title": "Dortmund dealt blow as DFB confirms Anton suspension",
-    "normalized_title": "dortmund dealt blow as dfb confirms anton suspension",
-    "source": "Bulinews",
-    "published": "2026-12-22T11:57:00+00:00",
-    "sent_at": "2026-12-22T12:01:35.734001+00:00"
-  },
   "https://football-italia.net/roma-tottenham-man-utd-chelsea-top-target": {
     "title": "Roma eye Tottenham and Man Utd defenders as Chelsea attacker remains top target",
     "normalized_title": "roma eye tottenham and man utd defenders as chelsea attacker remains top target",
@@ -43275,5 +43282,12 @@
     "source": "AS - Barcelona",
     "published": "2026-12-29T11:49:02+00:00",
     "sent_at": "2026-12-29T12:01:40.677118+00:00"
+  },
+  "https://football-italia.net/video-yildiz-avoids-question-juventus-future": {
+    "title": "Video: Yildiz avoids question on Juventus future amid PSG speculation",
+    "normalized_title": "video yildiz avoids question on juventus future amid psg speculation",
+    "source": "Football Italia",
+    "published": "2026-12-29T11:52:57+00:00",
+    "sent_at": "2026-12-29T12:06:15.587114+00:00"
   }
 }
