@@ -22696,18 +22696,46 @@
         "last_reason": "This is a speculative opinion piece and generic punditry regarding potential manager dismissals, lacking confirmed club decisions."
       },
       "url:https://www.101greatgoals.com/match-previews/premier-league-matches/manchester-united-v-sunderland-preview-expected-line-ups-stream-where-to-watch": {
-        "count": 1,
+        "count": 2,
         "title": "Manchester United v Sunderland: Preview, expected line-ups and where to watch",
         "link": "https://www.101greatgoals.com/match-previews/premier-league-matches/manchester-united-v-sunderland-preview-expected-line-ups-stream-where-to-watch",
-        "last_score": 38,
-        "last_reason": "This is a routine match preview containing expected line-ups and viewing information, which is explicitly excluded from publication."
+        "last_score": 18,
+        "last_reason": "This is a routine match preview containing expected line-ups and viewing details, which is explicitly excluded."
       },
       "title:manchester united v sunderland preview expected line-ups and where to watch": {
-        "count": 1,
+        "count": 2,
         "title": "Manchester United v Sunderland: Preview, expected line-ups and where to watch",
         "link": "https://www.101greatgoals.com/match-previews/premier-league-matches/manchester-united-v-sunderland-preview-expected-line-ups-stream-where-to-watch",
+        "last_score": 18,
+        "last_reason": "This is a routine match preview containing expected line-ups and viewing details, which is explicitly excluded."
+      },
+      "url:https://football-italia.net/moreira-reveals-favourite-role-endrick-stance": {
+        "count": 1,
+        "title": "Moreira reveals favourite role, Endrick stance and memories of unsuccessful Chelsea spell",
+        "link": "https://football-italia.net/moreira-reveals-favourite-role-endrick-stance",
         "last_score": 38,
-        "last_reason": "This is a routine match preview containing expected line-ups and viewing information, which is explicitly excluded from publication."
+        "last_reason": "The article is a routine in-depth player interview, which falls under generic media content and is not published."
+      },
+      "title:moreira reveals favourite role endrick stance and memories of unsuccessful chelsea spell": {
+        "count": 1,
+        "title": "Moreira reveals favourite role, Endrick stance and memories of unsuccessful Chelsea spell",
+        "link": "https://football-italia.net/moreira-reveals-favourite-role-endrick-stance",
+        "last_score": 38,
+        "last_reason": "The article is a routine in-depth player interview, which falls under generic media content and is not published."
+      },
+      "url:https://www.football365.com/match-preview/tottenham-vs-brighton-prediction-roberto-de-zerbi-to-lose-against-his-former-side": {
+        "count": 1,
+        "title": "Tottenham vs Brighton prediction: Roberto De Zerbi to lose against his former side",
+        "link": "https://www.football365.com/match-preview/tottenham-vs-brighton-prediction-roberto-de-zerbi-to-lose-against-his-former-side",
+        "last_score": 10,
+        "last_reason": "This is a match prediction and preview piece, which is excluded by the editorial guidelines."
+      },
+      "title:tottenham vs brighton prediction roberto de zerbi to lose against his former side": {
+        "count": 1,
+        "title": "Tottenham vs Brighton prediction: Roberto De Zerbi to lose against his former side",
+        "link": "https://www.football365.com/match-preview/tottenham-vs-brighton-prediction-roberto-de-zerbi-to-lose-against-his-former-side",
+        "last_score": 10,
+        "last_reason": "This is a match prediction and preview piece, which is excluded by the editorial guidelines."
       }
     },
     "blacklist": {
@@ -41610,6 +41638,18 @@
         "link": "https://www.football365.com/news/premier-league-sack-race-next-manager-leave",
         "rejections": 2,
         "reason": "This is a speculative opinion piece and generic punditry regarding potential manager dismissals, lacking confirmed club decisions."
+      },
+      "url:https://www.101greatgoals.com/match-previews/premier-league-matches/manchester-united-v-sunderland-preview-expected-line-ups-stream-where-to-watch": {
+        "title": "Manchester United v Sunderland: Preview, expected line-ups and where to watch",
+        "link": "https://www.101greatgoals.com/match-previews/premier-league-matches/manchester-united-v-sunderland-preview-expected-line-ups-stream-where-to-watch",
+        "rejections": 2,
+        "reason": "This is a routine match preview containing expected line-ups and viewing details, which is explicitly excluded."
+      },
+      "title:manchester united v sunderland preview expected line-ups and where to watch": {
+        "title": "Manchester United v Sunderland: Preview, expected line-ups and where to watch",
+        "link": "https://www.101greatgoals.com/match-previews/premier-league-matches/manchester-united-v-sunderland-preview-expected-line-ups-stream-where-to-watch",
+        "rejections": 2,
+        "reason": "This is a routine match preview containing expected line-ups and viewing details, which is explicitly excluded."
       }
     }
   },
@@ -43719,5 +43759,12 @@
     "source": "French Football Weekly",
     "published": "2026-12-29T13:20:21+00:00",
     "sent_at": "2026-12-29T13:21:17.822832+00:00"
+  },
+  "https://www.101greatgoals.com/football/premier-league/breaking-chelsea-defender-fofana-apologises-for-youtube-remarks": {
+    "title": "BREAKING: Chelsea defender Fofana apologises for YouTube remarks",
+    "normalized_title": "breaking chelsea defender fofana apologises for youtube remarks",
+    "source": "101 Great Goals",
+    "published": "2026-12-29T13:40:14+00:00",
+    "sent_at": "2026-12-29T13:41:27.970202+00:00"
   }
 }
