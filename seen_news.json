@@ -23886,32 +23886,32 @@
         "last_reason": "The summary refers to a youth, youth-academy or youth-tournament match (mentioning Brunete, Orlando, and youth-style scores/opponents), lacking clear senior professional team news significance."
       },
       "url:https://bulinews.com/krosche-successor-chatzialexiou-ventures-serie-eintracht-frankfurt-target-former-lazio-defender": {
-        "count": 1,
+        "count": 2,
         "title": "Krösche's successor Chatzialexiou ventures to Serie B as Eintracht Frankfurt target former Lazio defender",
         "link": "https://bulinews.com/krosche-successor-chatzialexiou-ventures-serie-eintracht-frankfurt-target-former-lazio-defender",
         "last_score": 50,
-        "last_reason": "Mentions a preliminary target (Fabio Ruggeri by Eintracht Frankfurt) without advanced negotiations or an official transfer agreement."
+        "last_reason": "Mention of a player being considered by a club is speculative and lacks advanced negotiation or official status."
       },
       "title:krösches successor chatzialexiou ventures to serie b as eintracht frankfurt target former lazio defender": {
-        "count": 1,
+        "count": 2,
         "title": "Krösche's successor Chatzialexiou ventures to Serie B as Eintracht Frankfurt target former Lazio defender",
         "link": "https://bulinews.com/krosche-successor-chatzialexiou-ventures-serie-eintracht-frankfurt-target-former-lazio-defender",
         "last_score": 50,
-        "last_reason": "Mentions a preliminary target (Fabio Ruggeri by Eintracht Frankfurt) without advanced negotiations or an official transfer agreement."
+        "last_reason": "Mention of a player being considered by a club is speculative and lacks advanced negotiation or official status."
       },
       "url:https://www.footballfancast.com/imagine-him-antonio-nusa-fernandez-now-wants-to-join-arsenal": {
-        "count": 1,
+        "count": 2,
         "title": "Imagine him & Antonio Nusa: £29m talisman now wants to join Arsenal",
         "link": "https://www.footballfancast.com/imagine-him-antonio-nusa-fernandez-now-wants-to-join-arsenal",
-        "last_score": 38,
-        "last_reason": "Speculative transfer report stating an unnamed talisman wants to join Arsenal, lacking concrete offers or official development."
+        "last_score": 48,
+        "last_reason": "The article is a generic opinion piece and speculative rumour about a player wanting to join Arsenal, lacking concrete transfer news."
       },
       "title:imagine him & antonio nusa £29m talisman now wants to join arsenal": {
-        "count": 1,
+        "count": 2,
         "title": "Imagine him & Antonio Nusa: £29m talisman now wants to join Arsenal",
         "link": "https://www.footballfancast.com/imagine-him-antonio-nusa-fernandez-now-wants-to-join-arsenal",
-        "last_score": 38,
-        "last_reason": "Speculative transfer report stating an unnamed talisman wants to join Arsenal, lacking concrete offers or official development."
+        "last_score": 48,
+        "last_reason": "The article is a generic opinion piece and speculative rumour about a player wanting to join Arsenal, lacking concrete transfer news."
       }
     },
     "blacklist": {
@@ -43822,6 +43822,30 @@
         "link": "https://as.com/futbol/primera/el-betis-logra-la-triple-corona-f202612-n",
         "rejections": 2,
         "reason": "The summary refers to a youth, youth-academy or youth-tournament match (mentioning Brunete, Orlando, and youth-style scores/opponents), lacking clear senior professional team news significance."
+      },
+      "url:https://bulinews.com/krosche-successor-chatzialexiou-ventures-serie-eintracht-frankfurt-target-former-lazio-defender": {
+        "title": "Krösche's successor Chatzialexiou ventures to Serie B as Eintracht Frankfurt target former Lazio defender",
+        "link": "https://bulinews.com/krosche-successor-chatzialexiou-ventures-serie-eintracht-frankfurt-target-former-lazio-defender",
+        "rejections": 2,
+        "reason": "Mention of a player being considered by a club is speculative and lacks advanced negotiation or official status."
+      },
+      "title:krösches successor chatzialexiou ventures to serie b as eintracht frankfurt target former lazio defender": {
+        "title": "Krösche's successor Chatzialexiou ventures to Serie B as Eintracht Frankfurt target former Lazio defender",
+        "link": "https://bulinews.com/krosche-successor-chatzialexiou-ventures-serie-eintracht-frankfurt-target-former-lazio-defender",
+        "rejections": 2,
+        "reason": "Mention of a player being considered by a club is speculative and lacks advanced negotiation or official status."
+      },
+      "url:https://www.footballfancast.com/imagine-him-antonio-nusa-fernandez-now-wants-to-join-arsenal": {
+        "title": "Imagine him & Antonio Nusa: £29m talisman now wants to join Arsenal",
+        "link": "https://www.footballfancast.com/imagine-him-antonio-nusa-fernandez-now-wants-to-join-arsenal",
+        "rejections": 2,
+        "reason": "The article is a generic opinion piece and speculative rumour about a player wanting to join Arsenal, lacking concrete transfer news."
+      },
+      "title:imagine him & antonio nusa £29m talisman now wants to join arsenal": {
+        "title": "Imagine him & Antonio Nusa: £29m talisman now wants to join Arsenal",
+        "link": "https://www.footballfancast.com/imagine-him-antonio-nusa-fernandez-now-wants-to-join-arsenal",
+        "rejections": 2,
+        "reason": "The article is a generic opinion piece and speculative rumour about a player wanting to join Arsenal, lacking concrete transfer news."
       }
     }
   },
