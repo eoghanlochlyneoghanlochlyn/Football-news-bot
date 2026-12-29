@@ -23424,18 +23424,18 @@
         "last_reason": "Vague transfer interest and speculation without concrete bids or decisive negotiations."
       },
       "url:https://www.football365.com/news/ranking-top-10-premier-league-signings-of-the-season": {
-        "count": 1,
+        "count": 2,
         "title": "Premier League signings of the season: Aston Villa and Liverpool with two players each",
         "link": "https://www.football365.com/news/ranking-top-10-premier-league-signings-of-the-season",
-        "last_score": 23,
-        "last_reason": "Generic opinion piece and listicle ranking signings of the season without a hard news event."
+        "last_score": 38,
+        "last_reason": "Generic opinion piece and ranking list of signings without a significant standalone news event."
       },
       "title:premier league signings of the season aston villa and liverpool with two players each": {
-        "count": 1,
+        "count": 2,
         "title": "Premier League signings of the season: Aston Villa and Liverpool with two players each",
         "link": "https://www.football365.com/news/ranking-top-10-premier-league-signings-of-the-season",
-        "last_score": 23,
-        "last_reason": "Generic opinion piece and listicle ranking signings of the season without a hard news event."
+        "last_score": 38,
+        "last_reason": "Generic opinion piece and ranking list of signings without a significant standalone news event."
       }
     },
     "blacklist": {
@@ -42962,6 +42962,18 @@
         "link": "https://www.footballfancast.com/newcastle-transfers-colombia-camilo-duran-celtic-update",
         "rejections": 2,
         "reason": "Vague transfer interest and speculation without concrete bids or decisive negotiations."
+      },
+      "url:https://www.football365.com/news/ranking-top-10-premier-league-signings-of-the-season": {
+        "title": "Premier League signings of the season: Aston Villa and Liverpool with two players each",
+        "link": "https://www.football365.com/news/ranking-top-10-premier-league-signings-of-the-season",
+        "rejections": 2,
+        "reason": "Generic opinion piece and ranking list of signings without a significant standalone news event."
+      },
+      "title:premier league signings of the season aston villa and liverpool with two players each": {
+        "title": "Premier League signings of the season: Aston Villa and Liverpool with two players each",
+        "link": "https://www.football365.com/news/ranking-top-10-premier-league-signings-of-the-season",
+        "rejections": 2,
+        "reason": "Generic opinion piece and ranking list of signings without a significant standalone news event."
       }
     }
   },
