@@ -23494,18 +23494,60 @@
         "last_reason": "Routine player interview discussing past transfer context and personal ambitions rather than a hard news event."
       },
       "url:https://bulinews.com/dortmund-target-hadj-moussa-heavily-linked-ikta": {
-        "count": 1,
+        "count": 2,
         "title": "Dortmund target Hadj Moussa heavily linked with Beşiktaş",
         "link": "https://bulinews.com/dortmund-target-hadj-moussa-heavily-linked-ikta",
         "last_score": 58,
-        "last_reason": "Vague transfer link and speculation regarding a potential move to Besiktas without concrete official details."
+        "last_reason": "Vague report stating a player is on the cusp of a move without official confirmation."
       },
       "title:dortmund target hadj moussa heavily linked with beşiktaş": {
-        "count": 1,
+        "count": 2,
         "title": "Dortmund target Hadj Moussa heavily linked with Beşiktaş",
         "link": "https://bulinews.com/dortmund-target-hadj-moussa-heavily-linked-ikta",
         "last_score": 58,
-        "last_reason": "Vague transfer link and speculation regarding a potential move to Besiktas without concrete official details."
+        "last_reason": "Vague report stating a player is on the cusp of a move without official confirmation."
+      },
+      "url:https://www.101greatgoals.com/news/transfers/the-only-thing-i-see-is-barcelona-former-premier-league-star-believes-erling-haaland-will-join-blaugrana": {
+        "count": 1,
+        "title": "The only thing I see is Barcelona…former Premier League star believes Erling Haaland will join Blaugrana",
+        "link": "https://www.101greatgoals.com/news/transfers/the-only-thing-i-see-is-barcelona-former-premier-league-star-believes-erling-haaland-will-join-blaugrana",
+        "last_score": 48,
+        "last_reason": "Speculative opinion piece based on hypotheticals and a former player's belief."
+      },
+      "title:the only thing i see is barcelona…former premier league star believes erling haaland will join blaugrana": {
+        "count": 1,
+        "title": "The only thing I see is Barcelona…former Premier League star believes Erling Haaland will join Blaugrana",
+        "link": "https://www.101greatgoals.com/news/transfers/the-only-thing-i-see-is-barcelona-former-premier-league-star-believes-erling-haaland-will-join-blaugrana",
+        "last_score": 48,
+        "last_reason": "Speculative opinion piece based on hypotheticals and a former player's belief."
+      },
+      "url:https://bulinews.com/spurs-loanee-previous-winner-and-december-top-scorer-bundesliga-reveal-nominees-for-rookie-the-month": {
+        "count": 1,
+        "title": "Spurs loanee, previous winner and December's top scorer: Bundesliga reveal nominees for “Rookie of the Month”",
+        "link": "https://bulinews.com/spurs-loanee-previous-winner-and-december-top-scorer-bundesliga-reveal-nominees-for-rookie-the-month",
+        "last_score": 30,
+        "last_reason": "Routine monthly award nominations, not significant news."
+      },
+      "title:spurs loanee previous winner and decembers top scorer bundesliga reveal nominees for rookie of the month": {
+        "count": 1,
+        "title": "Spurs loanee, previous winner and December's top scorer: Bundesliga reveal nominees for “Rookie of the Month”",
+        "link": "https://bulinews.com/spurs-loanee-previous-winner-and-december-top-scorer-bundesliga-reveal-nominees-for-rookie-the-month",
+        "last_score": 30,
+        "last_reason": "Routine monthly award nominations, not significant news."
+      },
+      "url:https://www.football365.com/news/man-utd-react-ex-chelsea-star-offered-pochettino-shock-january-signing": {
+        "count": 1,
+        "title": "Man Utd react to ex-Chelsea star being ‘offered’ to Mauricio Pochettino as shock January signing",
+        "link": "https://www.football365.com/news/man-utd-react-ex-chelsea-star-offered-pochettino-shock-january-signing",
+        "last_score": 68,
+        "last_reason": "Routine transfer offering report without a confirmed bid or advanced negotiation."
+      },
+      "title:man utd react to ex-chelsea star being offered to mauricio pochettino as shock january signing": {
+        "count": 1,
+        "title": "Man Utd react to ex-Chelsea star being ‘offered’ to Mauricio Pochettino as shock January signing",
+        "link": "https://www.football365.com/news/man-utd-react-ex-chelsea-star-offered-pochettino-shock-january-signing",
+        "last_score": 68,
+        "last_reason": "Routine transfer offering report without a confirmed bid or advanced negotiation."
       }
     },
     "blacklist": {
@@ -43092,15 +43134,20 @@
         "link": "https://as.com/futbol/internacional/konate-mi-salida-del-liverpool-no-es-lo-que-piensan-f202612-n",
         "rejections": 2,
         "reason": "Routine player interview discussing past transfer context and personal ambitions rather than a hard news event."
+      },
+      "url:https://bulinews.com/dortmund-target-hadj-moussa-heavily-linked-ikta": {
+        "title": "Dortmund target Hadj Moussa heavily linked with Beşiktaş",
+        "link": "https://bulinews.com/dortmund-target-hadj-moussa-heavily-linked-ikta",
+        "rejections": 2,
+        "reason": "Vague report stating a player is on the cusp of a move without official confirmation."
+      },
+      "title:dortmund target hadj moussa heavily linked with beşiktaş": {
+        "title": "Dortmund target Hadj Moussa heavily linked with Beşiktaş",
+        "link": "https://bulinews.com/dortmund-target-hadj-moussa-heavily-linked-ikta",
+        "rejections": 2,
+        "reason": "Vague report stating a player is on the cusp of a move without official confirmation."
       }
     }
-  },
-  "https://as.com/futbol/primera/el-madrid-tambien-cierra-la-puerta-a-militao-f202612-n": {
-    "title": "El Madrid también cierra la puerta a Militao",
-    "normalized_title": "el madrid también cierra la puerta a militao",
-    "source": "AS - Real Madrid",
-    "published": "2026-12-22T17:57:52+00:00",
-    "sent_at": "2026-12-22T18:01:37.192299+00:00"
   },
   "https://football-italia.net/maradona-medical-team-napoli-death-in-2020": {
     "title": "Maradona medical team found criminally liable for Napoli legend’s death in 2020",
