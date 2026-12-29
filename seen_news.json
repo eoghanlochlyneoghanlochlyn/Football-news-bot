@@ -21814,32 +21814,74 @@
         "last_reason": "Routine review of morning sports papers covering multiple speculative transfer rumours and unconfirmed interest."
       },
       "url:https://www.fourfourtwo.com/person/i-can-play-with-my-feet-and-change-the-game-mexico-icon-jorge-campos-on-reinventing-goalkeeping-at-just-57-tall": {
-        "count": 1,
+        "count": 2,
         "title": "Jorge Campos explains how he defied his height to transform goalkeeping",
         "link": "https://www.fourfourtwo.com/person/i-can-play-with-my-feet-and-change-the-game-mexico-icon-jorge-campos-on-reinventing-goalkeeping-at-just-57-tall",
-        "last_score": 30,
-        "last_reason": "This is a historical retrospective interview and personal reflection, not a current major news event."
+        "last_score": 40,
+        "last_reason": "Generic historical interview and retrospective feature about Jorge Campos, lacking immediate news value."
       },
       "title:jorge campos explains how he defied his height to transform goalkeeping": {
-        "count": 1,
+        "count": 2,
         "title": "Jorge Campos explains how he defied his height to transform goalkeeping",
         "link": "https://www.fourfourtwo.com/person/i-can-play-with-my-feet-and-change-the-game-mexico-icon-jorge-campos-on-reinventing-goalkeeping-at-just-57-tall",
-        "last_score": 30,
-        "last_reason": "This is a historical retrospective interview and personal reflection, not a current major news event."
+        "last_score": 40,
+        "last_reason": "Generic historical interview and retrospective feature about Jorge Campos, lacking immediate news value."
       },
       "url:https://www.football365.com/news/premier-league-prize-money-table-2026-27": {
-        "count": 1,
+        "count": 2,
         "title": "Premier League 2026/27 prize money calculated as Manchester United escape bottom three",
         "link": "https://www.football365.com/news/premier-league-prize-money-table-2026-27",
-        "last_score": 48,
-        "last_reason": "Generic retrospective financial calculations and commentary rather than a major breaking governance or official financial announcement."
+        "last_score": 63,
+        "last_reason": "Broad financial and prize money calculation overview without significant actionable news value."
       },
       "title:premier league 2026/27 prize money calculated as manchester united escape bottom three": {
-        "count": 1,
+        "count": 2,
         "title": "Premier League 2026/27 prize money calculated as Manchester United escape bottom three",
         "link": "https://www.football365.com/news/premier-league-prize-money-table-2026-27",
-        "last_score": 48,
-        "last_reason": "Generic retrospective financial calculations and commentary rather than a major breaking governance or official financial announcement."
+        "last_score": 63,
+        "last_reason": "Broad financial and prize money calculation overview without significant actionable news value."
+      },
+      "url:https://www.footballfancast.com/naderi-would-love-if-rangers-have-bid-accepted-for-cerny": {
+        "count": 1,
+        "title": "Naderi would love it if Rangers have a bid accepted for £6m star",
+        "link": "https://www.footballfancast.com/naderi-would-love-if-rangers-have-bid-accepted-for-cerny",
+        "last_score": 45,
+        "last_reason": "Speculative transfer interest piece combined with match recap details."
+      },
+      "title:naderi would love it if rangers have a bid accepted for £6m star": {
+        "count": 1,
+        "title": "Naderi would love it if Rangers have a bid accepted for £6m star",
+        "link": "https://www.footballfancast.com/naderi-would-love-if-rangers-have-bid-accepted-for-cerny",
+        "last_score": 45,
+        "last_reason": "Speculative transfer interest piece combined with match recap details."
+      },
+      "url:https://www.footballfancast.com/leeds-can-sign-new-pablo-hernandez-in-deal-for-gloukh": {
+        "count": 1,
+        "title": "Leeds can sign their new Pablo Hernandez in deal for \"dazzling\" creator",
+        "link": "https://www.footballfancast.com/leeds-can-sign-new-pablo-hernandez-in-deal-for-gloukh",
+        "last_score": 30,
+        "last_reason": "Speculative opinion piece discussing potential creative signings for Leeds United."
+      },
+      "title:leeds can sign their new pablo hernandez in deal for dazzling creator": {
+        "count": 1,
+        "title": "Leeds can sign their new Pablo Hernandez in deal for \"dazzling\" creator",
+        "link": "https://www.footballfancast.com/leeds-can-sign-new-pablo-hernandez-in-deal-for-gloukh",
+        "last_score": 30,
+        "last_reason": "Speculative opinion piece discussing potential creative signings for Leeds United."
+      },
+      "url:https://www.footballfancast.com/tottenham-working-hard-to-strike-agreement-roberto-fernandez": {
+        "count": 1,
+        "title": "Tottenham working hard to strike agreement on personal terms with £29m striker",
+        "link": "https://www.footballfancast.com/tottenham-working-hard-to-strike-agreement-roberto-fernandez",
+        "last_score": 50,
+        "last_reason": "Routine speculative transfer interest and preliminary talks regarding a striker."
+      },
+      "title:tottenham working hard to strike agreement on personal terms with £29m striker": {
+        "count": 1,
+        "title": "Tottenham working hard to strike agreement on personal terms with £29m striker",
+        "link": "https://www.footballfancast.com/tottenham-working-hard-to-strike-agreement-roberto-fernandez",
+        "last_score": 50,
+        "last_reason": "Routine speculative transfer interest and preliminary talks regarding a striker."
       }
     },
     "blacklist": {
@@ -40010,6 +40052,30 @@
         "link": "https://football-italia.net/todays-papers-psg-want-yildiz-donnarumma-to-inter-milan-call-united",
         "rejections": 2,
         "reason": "Routine review of morning sports papers covering multiple speculative transfer rumours and unconfirmed interest."
+      },
+      "url:https://www.fourfourtwo.com/person/i-can-play-with-my-feet-and-change-the-game-mexico-icon-jorge-campos-on-reinventing-goalkeeping-at-just-57-tall": {
+        "title": "Jorge Campos explains how he defied his height to transform goalkeeping",
+        "link": "https://www.fourfourtwo.com/person/i-can-play-with-my-feet-and-change-the-game-mexico-icon-jorge-campos-on-reinventing-goalkeeping-at-just-57-tall",
+        "rejections": 2,
+        "reason": "Generic historical interview and retrospective feature about Jorge Campos, lacking immediate news value."
+      },
+      "title:jorge campos explains how he defied his height to transform goalkeeping": {
+        "title": "Jorge Campos explains how he defied his height to transform goalkeeping",
+        "link": "https://www.fourfourtwo.com/person/i-can-play-with-my-feet-and-change-the-game-mexico-icon-jorge-campos-on-reinventing-goalkeeping-at-just-57-tall",
+        "rejections": 2,
+        "reason": "Generic historical interview and retrospective feature about Jorge Campos, lacking immediate news value."
+      },
+      "url:https://www.football365.com/news/premier-league-prize-money-table-2026-27": {
+        "title": "Premier League 2026/27 prize money calculated as Manchester United escape bottom three",
+        "link": "https://www.football365.com/news/premier-league-prize-money-table-2026-27",
+        "rejections": 2,
+        "reason": "Broad financial and prize money calculation overview without significant actionable news value."
+      },
+      "title:premier league 2026/27 prize money calculated as manchester united escape bottom three": {
+        "title": "Premier League 2026/27 prize money calculated as Manchester United escape bottom three",
+        "link": "https://www.football365.com/news/premier-league-prize-money-table-2026-27",
+        "rejections": 2,
+        "reason": "Broad financial and prize money calculation overview without significant actionable news value."
       }
     }
   },
@@ -42084,5 +42150,12 @@
     "source": "CaughtOffside",
     "published": "2026-12-29T09:00:57+00:00",
     "sent_at": "2026-12-29T09:01:42.794791+00:00"
+  },
+  "https://www.caughtoffside.com/2026/12/29/liverpool-make-contract-decision-on-33-year-old-exit": {
+    "title": "Liverpool make contract decision on 33-year-old amid January exit possibility",
+    "normalized_title": "liverpool make contract decision on 33-year-old amid january exit possibility",
+    "source": "CaughtOffside",
+    "published": "2026-12-29T09:06:28+00:00",
+    "sent_at": "2026-12-29T09:11:33.794454+00:00"
   }
 }
