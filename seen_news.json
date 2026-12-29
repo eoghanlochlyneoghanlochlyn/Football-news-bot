@@ -22850,18 +22850,18 @@
         "last_reason": "Vague speculative report about Real Madrid being unhappy with Fiorentina regarding Franco Mastantuono without concrete transfer news."
       },
       "url:https://www.101greatgoals.com/football/premier-league/we-are-losing-someone-almost-every-day-due-to-illness-moans-liverpool-boss-iraola": {
-        "count": 1,
+        "count": 2,
         "title": "We are losing someone almost every day due to illness, moans Liverpool boss Iraola",
         "link": "https://www.101greatgoals.com/football/premier-league/we-are-losing-someone-almost-every-day-due-to-illness-moans-liverpool-boss-iraola",
-        "last_score": 68,
-        "last_reason": "Generic manager quote about squad illness ahead of a match, lacking specific player injury details or long-term impact."
+        "last_score": 53,
+        "last_reason": "Summary is too vague and lacks specific details regarding player names or long-term impact of the illness."
       },
       "title:we are losing someone almost every day due to illness moans liverpool boss iraola": {
-        "count": 1,
+        "count": 2,
         "title": "We are losing someone almost every day due to illness, moans Liverpool boss Iraola",
         "link": "https://www.101greatgoals.com/football/premier-league/we-are-losing-someone-almost-every-day-due-to-illness-moans-liverpool-boss-iraola",
-        "last_score": 68,
-        "last_reason": "Generic manager quote about squad illness ahead of a match, lacking specific player injury details or long-term impact."
+        "last_score": 53,
+        "last_reason": "Summary is too vague and lacks specific details regarding player names or long-term impact of the illness."
       }
     },
     "blacklist": {
@@ -41896,6 +41896,18 @@
         "link": "https://frenchfootballweekly.com/2026/12/29/real-madrid-are-furious-with-fiorentina-for-franco-mastantuono",
         "rejections": 2,
         "reason": "Vague speculative report about Real Madrid being unhappy with Fiorentina regarding Franco Mastantuono without concrete transfer news."
+      },
+      "url:https://www.101greatgoals.com/football/premier-league/we-are-losing-someone-almost-every-day-due-to-illness-moans-liverpool-boss-iraola": {
+        "title": "We are losing someone almost every day due to illness, moans Liverpool boss Iraola",
+        "link": "https://www.101greatgoals.com/football/premier-league/we-are-losing-someone-almost-every-day-due-to-illness-moans-liverpool-boss-iraola",
+        "rejections": 2,
+        "reason": "Summary is too vague and lacks specific details regarding player names or long-term impact of the illness."
+      },
+      "title:we are losing someone almost every day due to illness moans liverpool boss iraola": {
+        "title": "We are losing someone almost every day due to illness, moans Liverpool boss Iraola",
+        "link": "https://www.101greatgoals.com/football/premier-league/we-are-losing-someone-almost-every-day-due-to-illness-moans-liverpool-boss-iraola",
+        "rejections": 2,
+        "reason": "Summary is too vague and lacks specific details regarding player names or long-term impact of the illness."
       }
     }
   },
