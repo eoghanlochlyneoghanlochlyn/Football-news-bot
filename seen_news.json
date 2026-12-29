@@ -24180,32 +24180,32 @@
         "last_reason": "Speculative tactical commentary and unconfirmed transfer rumours regarding squad roles."
       },
       "url:https://www.bbc.co.uk/sport/football/videos/cr0jx666v1yjo": {
-        "count": 1,
+        "count": 2,
         "title": "Marmoush scores but Tottenham held at home by Brighton",
         "link": "https://www.bbc.co.uk/sport/football/videos/cr0jx666v1yjo",
-        "last_score": 60,
-        "last_reason": "Routine match report for a Premier League draw."
+        "last_score": 45,
+        "last_reason": "Routine Premier League match result and individual goal report without exceptional significance."
       },
       "title:marmoush scores but tottenham held at home by brighton": {
-        "count": 1,
+        "count": 2,
         "title": "Marmoush scores but Tottenham held at home by Brighton",
         "link": "https://www.bbc.co.uk/sport/football/videos/cr0jx666v1yjo",
-        "last_score": 60,
-        "last_reason": "Routine match report for a Premier League draw."
+        "last_score": 45,
+        "last_reason": "Routine Premier League match result and individual goal report without exceptional significance."
       },
       "url:https://www.bbc.co.uk/sport/football/videos/ck879wwwl4gpo": {
-        "count": 1,
+        "count": 2,
         "title": "Five star Leeds thrash Hull to move into top four",
         "link": "https://www.bbc.co.uk/sport/football/videos/ck879wwwl4gpo",
-        "last_score": 65,
-        "last_reason": "Routine match result and league table update."
+        "last_score": 40,
+        "last_reason": "Routine league match result and standings update without exceptional milestone value."
       },
       "title:five star leeds thrash hull to move into top four": {
-        "count": 1,
+        "count": 2,
         "title": "Five star Leeds thrash Hull to move into top four",
         "link": "https://www.bbc.co.uk/sport/football/videos/ck879wwwl4gpo",
-        "last_score": 65,
-        "last_reason": "Routine match result and league table update."
+        "last_score": 40,
+        "last_reason": "Routine league match result and standings update without exceptional milestone value."
       }
     },
     "blacklist": {
@@ -44356,6 +44356,30 @@
         "link": "https://www.101greatgoals.com/football/premier-league/roberto-de-zerbi-tottenham-brighton-referee-equaliser",
         "rejections": 2,
         "reason": "Routine post-match manager complaints about refereeing."
+      },
+      "url:https://www.bbc.co.uk/sport/football/videos/cr0jx666v1yjo": {
+        "title": "Marmoush scores but Tottenham held at home by Brighton",
+        "link": "https://www.bbc.co.uk/sport/football/videos/cr0jx666v1yjo",
+        "rejections": 2,
+        "reason": "Routine Premier League match result and individual goal report without exceptional significance."
+      },
+      "title:marmoush scores but tottenham held at home by brighton": {
+        "title": "Marmoush scores but Tottenham held at home by Brighton",
+        "link": "https://www.bbc.co.uk/sport/football/videos/cr0jx666v1yjo",
+        "rejections": 2,
+        "reason": "Routine Premier League match result and individual goal report without exceptional significance."
+      },
+      "url:https://www.bbc.co.uk/sport/football/videos/ck879wwwl4gpo": {
+        "title": "Five star Leeds thrash Hull to move into top four",
+        "link": "https://www.bbc.co.uk/sport/football/videos/ck879wwwl4gpo",
+        "rejections": 2,
+        "reason": "Routine league match result and standings update without exceptional milestone value."
+      },
+      "title:five star leeds thrash hull to move into top four": {
+        "title": "Five star Leeds thrash Hull to move into top four",
+        "link": "https://www.bbc.co.uk/sport/football/videos/ck879wwwl4gpo",
+        "rejections": 2,
+        "reason": "Routine league match result and standings update without exceptional milestone value."
       }
     }
   },
