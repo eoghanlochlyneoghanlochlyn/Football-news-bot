@@ -23046,18 +23046,32 @@
         "last_reason": "Routine open training session and fan interaction event for Barcelona, lacking major news significance."
       },
       "url:https://www.101greatgoals.com/football/premier-league/manchester-united-boss-pochettino-avoiding-premier-league-table-can-look-again": {
-        "count": 1,
+        "count": 2,
         "title": "Manchester United boss Pochettino was avoiding Premier League table but now he can look again!",
         "link": "https://www.101greatgoals.com/football/premier-league/manchester-united-boss-pochettino-avoiding-premier-league-table-can-look-again",
-        "last_score": 38,
-        "last_reason": "Generic pre-match press conference angle and preview for an upcoming fixture."
+        "last_score": 28,
+        "last_reason": "Routine match preview and general commentary without significant news value."
       },
       "title:manchester united boss pochettino was avoiding premier league table but now he can look again": {
-        "count": 1,
+        "count": 2,
         "title": "Manchester United boss Pochettino was avoiding Premier League table but now he can look again!",
         "link": "https://www.101greatgoals.com/football/premier-league/manchester-united-boss-pochettino-avoiding-premier-league-table-can-look-again",
-        "last_score": 38,
-        "last_reason": "Generic pre-match press conference angle and preview for an upcoming fixture."
+        "last_score": 28,
+        "last_reason": "Routine match preview and general commentary without significant news value."
+      },
+      "url:https://bulinews.com/werder-bremen-enter-race-serie-giants-for-swedish-brazilian-teenager": {
+        "count": 1,
+        "title": "Werder Bremen enter race with Serie A giants for Swedish-Brazilian teenager",
+        "link": "https://bulinews.com/werder-bremen-enter-race-serie-giants-for-swedish-brazilian-teenager",
+        "last_score": 45,
+        "last_reason": "Vague transfer interest regarding a teenage player without concrete bids or advanced negotiations."
+      },
+      "title:werder bremen enter race with serie a giants for swedish-brazilian teenager": {
+        "count": 1,
+        "title": "Werder Bremen enter race with Serie A giants for Swedish-Brazilian teenager",
+        "link": "https://bulinews.com/werder-bremen-enter-race-serie-giants-for-swedish-brazilian-teenager",
+        "last_score": 45,
+        "last_reason": "Vague transfer interest regarding a teenage player without concrete bids or advanced negotiations."
       }
     },
     "blacklist": {
@@ -42248,6 +42262,18 @@
         "link": "https://www.football365.com/news/man-utd-sign-championship-defender-shock-january-transfer-three-reasons",
         "rejections": 2,
         "reason": "Speculative and conditional transfer rumor regarding Manchester United."
+      },
+      "url:https://www.101greatgoals.com/football/premier-league/manchester-united-boss-pochettino-avoiding-premier-league-table-can-look-again": {
+        "title": "Manchester United boss Pochettino was avoiding Premier League table but now he can look again!",
+        "link": "https://www.101greatgoals.com/football/premier-league/manchester-united-boss-pochettino-avoiding-premier-league-table-can-look-again",
+        "rejections": 2,
+        "reason": "Routine match preview and general commentary without significant news value."
+      },
+      "title:manchester united boss pochettino was avoiding premier league table but now he can look again": {
+        "title": "Manchester United boss Pochettino was avoiding Premier League table but now he can look again!",
+        "link": "https://www.101greatgoals.com/football/premier-league/manchester-united-boss-pochettino-avoiding-premier-league-table-can-look-again",
+        "rejections": 2,
+        "reason": "Routine match preview and general commentary without significant news value."
       }
     }
   },
