@@ -22822,32 +22822,46 @@
         "last_reason": "Routine public training session update for Barcelona, which lacks significant news value."
       },
       "url:https://www.bbc.co.uk/sport/football/articles/c90kkgz05eg3o": {
-        "count": 1,
+        "count": 2,
         "title": "'Mistake to stay quiet' - Fofana apologises to Chelsea fans",
         "link": "https://www.bbc.co.uk/sport/football/articles/c90kkgz05eg3o",
         "last_score": 53,
-        "last_reason": "Player apology regarding a past interview, considered routine PR/press-conference fallout rather than major news."
+        "last_reason": "Routine player apology regarding a controversial interview, does not meet major news threshold."
       },
       "title:mistake to stay quiet - fofana apologises to chelsea fans": {
-        "count": 1,
+        "count": 2,
         "title": "'Mistake to stay quiet' - Fofana apologises to Chelsea fans",
         "link": "https://www.bbc.co.uk/sport/football/articles/c90kkgz05eg3o",
         "last_score": 53,
-        "last_reason": "Player apology regarding a past interview, considered routine PR/press-conference fallout rather than major news."
+        "last_reason": "Routine player apology regarding a controversial interview, does not meet major news threshold."
       },
       "url:https://frenchfootballweekly.com/2026/12/29/real-madrid-are-furious-with-fiorentina-for-franco-mastantuono": {
-        "count": 1,
+        "count": 2,
         "title": "Real Madrid are furious with Fiorentina for Franco Mastantuono!",
         "link": "https://frenchfootballweekly.com/2026/12/29/real-madrid-are-furious-with-fiorentina-for-franco-mastantuono",
-        "last_score": 38,
-        "last_reason": "Vague speculation and reports of friction regarding Franco Mastantuono without a confirmed transfer or official club decision."
+        "last_score": 48,
+        "last_reason": "Vague speculative report about Real Madrid being unhappy with Fiorentina regarding Franco Mastantuono without concrete transfer news."
       },
       "title:real madrid are furious with fiorentina for franco mastantuono": {
-        "count": 1,
+        "count": 2,
         "title": "Real Madrid are furious with Fiorentina for Franco Mastantuono!",
         "link": "https://frenchfootballweekly.com/2026/12/29/real-madrid-are-furious-with-fiorentina-for-franco-mastantuono",
-        "last_score": 38,
-        "last_reason": "Vague speculation and reports of friction regarding Franco Mastantuono without a confirmed transfer or official club decision."
+        "last_score": 48,
+        "last_reason": "Vague speculative report about Real Madrid being unhappy with Fiorentina regarding Franco Mastantuono without concrete transfer news."
+      },
+      "url:https://www.101greatgoals.com/football/premier-league/we-are-losing-someone-almost-every-day-due-to-illness-moans-liverpool-boss-iraola": {
+        "count": 1,
+        "title": "We are losing someone almost every day due to illness, moans Liverpool boss Iraola",
+        "link": "https://www.101greatgoals.com/football/premier-league/we-are-losing-someone-almost-every-day-due-to-illness-moans-liverpool-boss-iraola",
+        "last_score": 68,
+        "last_reason": "Generic manager quote about squad illness ahead of a match, lacking specific player injury details or long-term impact."
+      },
+      "title:we are losing someone almost every day due to illness moans liverpool boss iraola": {
+        "count": 1,
+        "title": "We are losing someone almost every day due to illness, moans Liverpool boss Iraola",
+        "link": "https://www.101greatgoals.com/football/premier-league/we-are-losing-someone-almost-every-day-due-to-illness-moans-liverpool-boss-iraola",
+        "last_score": 68,
+        "last_reason": "Generic manager quote about squad illness ahead of a match, lacking specific player injury details or long-term impact."
       }
     },
     "blacklist": {
@@ -41858,6 +41872,30 @@
         "link": "https://as.com/futbol/fotorrelato/el-entrenamiento-del-barcelona-con-publico-en-imagenes-f202612-f",
         "rejections": 2,
         "reason": "Routine public training session update for Barcelona, which lacks significant news value."
+      },
+      "url:https://www.bbc.co.uk/sport/football/articles/c90kkgz05eg3o": {
+        "title": "'Mistake to stay quiet' - Fofana apologises to Chelsea fans",
+        "link": "https://www.bbc.co.uk/sport/football/articles/c90kkgz05eg3o",
+        "rejections": 2,
+        "reason": "Routine player apology regarding a controversial interview, does not meet major news threshold."
+      },
+      "title:mistake to stay quiet - fofana apologises to chelsea fans": {
+        "title": "'Mistake to stay quiet' - Fofana apologises to Chelsea fans",
+        "link": "https://www.bbc.co.uk/sport/football/articles/c90kkgz05eg3o",
+        "rejections": 2,
+        "reason": "Routine player apology regarding a controversial interview, does not meet major news threshold."
+      },
+      "url:https://frenchfootballweekly.com/2026/12/29/real-madrid-are-furious-with-fiorentina-for-franco-mastantuono": {
+        "title": "Real Madrid are furious with Fiorentina for Franco Mastantuono!",
+        "link": "https://frenchfootballweekly.com/2026/12/29/real-madrid-are-furious-with-fiorentina-for-franco-mastantuono",
+        "rejections": 2,
+        "reason": "Vague speculative report about Real Madrid being unhappy with Fiorentina regarding Franco Mastantuono without concrete transfer news."
+      },
+      "title:real madrid are furious with fiorentina for franco mastantuono": {
+        "title": "Real Madrid are furious with Fiorentina for Franco Mastantuono!",
+        "link": "https://frenchfootballweekly.com/2026/12/29/real-madrid-are-furious-with-fiorentina-for-franco-mastantuono",
+        "rejections": 2,
+        "reason": "Vague speculative report about Real Madrid being unhappy with Fiorentina regarding Franco Mastantuono without concrete transfer news."
       }
     }
   },
