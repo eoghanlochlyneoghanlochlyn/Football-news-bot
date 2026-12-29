@@ -22178,46 +22178,60 @@
         "last_reason": "Market value compilation and list from Transfermarkt without a direct club or transfer transaction."
       },
       "url:https://www.101greatgoals.com/football/saudi-pro-league-mourning-passing-amato-wife-julian-quinones": {
-        "count": 1,
+        "count": 2,
         "title": "Saudi Pro League in mourning after passing of Ana Gabriela Amato, wife of Julián Quiñones",
         "link": "https://www.101greatgoals.com/football/saudi-pro-league-mourning-passing-amato-wife-julian-quinones",
-        "last_score": 20,
-        "last_reason": "Personal tragedy involving a player's relative, not directly a football competition or club news development."
+        "last_score": 30,
+        "last_reason": "Personal tragedy regarding a player's family member, does not meet the football news thresholds."
       },
       "title:saudi pro league in mourning after passing of ana gabriela amato wife of julián quiñones": {
-        "count": 1,
+        "count": 2,
         "title": "Saudi Pro League in mourning after passing of Ana Gabriela Amato, wife of Julián Quiñones",
         "link": "https://www.101greatgoals.com/football/saudi-pro-league-mourning-passing-amato-wife-julian-quinones",
-        "last_score": 20,
-        "last_reason": "Personal tragedy involving a player's relative, not directly a football competition or club news development."
+        "last_score": 30,
+        "last_reason": "Personal tragedy regarding a player's family member, does not meet the football news thresholds."
       },
       "url:https://www.football365.com/news/arsenal-transfer-manzambi-aston-villa-january-transfer-decision": {
-        "count": 1,
+        "count": 2,
         "title": "Arsenal make move for £83m Premier League midfielder as January decision is made",
         "link": "https://www.football365.com/news/arsenal-transfer-manzambi-aston-villa-january-transfer-decision",
         "last_score": 53,
-        "last_reason": "Initial contact and vague transfer speculation regarding Arsenal and Johan Manzambi."
+        "last_reason": "Vague transfer speculation regarding preliminary contact for a player without a completed or official bid."
       },
       "title:arsenal make move for £83m premier league midfielder as january decision is made": {
-        "count": 1,
+        "count": 2,
         "title": "Arsenal make move for £83m Premier League midfielder as January decision is made",
         "link": "https://www.football365.com/news/arsenal-transfer-manzambi-aston-villa-january-transfer-decision",
         "last_score": 53,
-        "last_reason": "Initial contact and vague transfer speculation regarding Arsenal and Johan Manzambi."
+        "last_reason": "Vague transfer speculation regarding preliminary contact for a player without a completed or official bid."
       },
       "url:https://www.caughtoffside.com/2026/12/29/romano-fresh-development-man-united-liverpool-linked-midfielder": {
-        "count": 1,
+        "count": 2,
         "title": "Romano discloses fresh development concerning Man United and Liverpool-linked midfielder",
         "link": "https://www.caughtoffside.com/2026/12/29/romano-fresh-development-man-united-liverpool-linked-midfielder",
-        "last_score": 58,
-        "last_reason": "Routine agent change and speculative transfer links for Angelo Stiller without an active bid or impending move."
+        "last_score": 68,
+        "last_reason": "Routine agent change and speculation regarding a player not actively seeking a January departure."
       },
       "title:romano discloses fresh development concerning man united and liverpool-linked midfielder": {
-        "count": 1,
+        "count": 2,
         "title": "Romano discloses fresh development concerning Man United and Liverpool-linked midfielder",
         "link": "https://www.caughtoffside.com/2026/12/29/romano-fresh-development-man-united-liverpool-linked-midfielder",
-        "last_score": 58,
-        "last_reason": "Routine agent change and speculative transfer links for Angelo Stiller without an active bid or impending move."
+        "last_score": 68,
+        "last_reason": "Routine agent change and speculation regarding a player not actively seeking a January departure."
+      },
+      "url:https://www.fourfourtwo.com/products-kit/one-of-the-most-successful-teams-of-70s-french-football-would-also-don-one-of-the-most-emblematic-football-shirts-of-the-decade-nantes-home-1978-the-shirts-a-bit-special-11": {
+        "count": 1,
+        "title": "\"One of the most successful teams of 70s French football would also don one of the most emblematic football shirts of the decade\" Nantes Home 1978 – The Shirt's A Bit Special #11",
+        "link": "https://www.fourfourtwo.com/products-kit/one-of-the-most-successful-teams-of-70s-french-football-would-also-don-one-of-the-most-emblematic-football-shirts-of-the-decade-nantes-home-1978-the-shirts-a-bit-special-11",
+        "last_score": 10,
+        "last_reason": "Historical kit feature article, does not constitute current football news."
+      },
+      "title:one of the most successful teams of 70s french football would also don one of the most emblematic football shirts of the decade nantes home 1978 – the shirts a bit special #11": {
+        "count": 1,
+        "title": "\"One of the most successful teams of 70s French football would also don one of the most emblematic football shirts of the decade\" Nantes Home 1978 – The Shirt's A Bit Special #11",
+        "link": "https://www.fourfourtwo.com/products-kit/one-of-the-most-successful-teams-of-70s-french-football-would-also-don-one-of-the-most-emblematic-football-shirts-of-the-decade-nantes-home-1978-the-shirts-a-bit-special-11",
+        "last_score": 10,
+        "last_reason": "Historical kit feature article, does not constitute current football news."
       }
     },
     "blacklist": {
@@ -40688,6 +40702,42 @@
         "link": "https://as.com/futbol/fotorrelato/los-futbolistas-mas-devaluados-del-ano-2026-f202612-f",
         "rejections": 2,
         "reason": "Market value compilation and list from Transfermarkt without a direct club or transfer transaction."
+      },
+      "url:https://www.101greatgoals.com/football/saudi-pro-league-mourning-passing-amato-wife-julian-quinones": {
+        "title": "Saudi Pro League in mourning after passing of Ana Gabriela Amato, wife of Julián Quiñones",
+        "link": "https://www.101greatgoals.com/football/saudi-pro-league-mourning-passing-amato-wife-julian-quinones",
+        "rejections": 2,
+        "reason": "Personal tragedy regarding a player's family member, does not meet the football news thresholds."
+      },
+      "title:saudi pro league in mourning after passing of ana gabriela amato wife of julián quiñones": {
+        "title": "Saudi Pro League in mourning after passing of Ana Gabriela Amato, wife of Julián Quiñones",
+        "link": "https://www.101greatgoals.com/football/saudi-pro-league-mourning-passing-amato-wife-julian-quinones",
+        "rejections": 2,
+        "reason": "Personal tragedy regarding a player's family member, does not meet the football news thresholds."
+      },
+      "url:https://www.football365.com/news/arsenal-transfer-manzambi-aston-villa-january-transfer-decision": {
+        "title": "Arsenal make move for £83m Premier League midfielder as January decision is made",
+        "link": "https://www.football365.com/news/arsenal-transfer-manzambi-aston-villa-january-transfer-decision",
+        "rejections": 2,
+        "reason": "Vague transfer speculation regarding preliminary contact for a player without a completed or official bid."
+      },
+      "title:arsenal make move for £83m premier league midfielder as january decision is made": {
+        "title": "Arsenal make move for £83m Premier League midfielder as January decision is made",
+        "link": "https://www.football365.com/news/arsenal-transfer-manzambi-aston-villa-january-transfer-decision",
+        "rejections": 2,
+        "reason": "Vague transfer speculation regarding preliminary contact for a player without a completed or official bid."
+      },
+      "url:https://www.caughtoffside.com/2026/12/29/romano-fresh-development-man-united-liverpool-linked-midfielder": {
+        "title": "Romano discloses fresh development concerning Man United and Liverpool-linked midfielder",
+        "link": "https://www.caughtoffside.com/2026/12/29/romano-fresh-development-man-united-liverpool-linked-midfielder",
+        "rejections": 2,
+        "reason": "Routine agent change and speculation regarding a player not actively seeking a January departure."
+      },
+      "title:romano discloses fresh development concerning man united and liverpool-linked midfielder": {
+        "title": "Romano discloses fresh development concerning Man United and Liverpool-linked midfielder",
+        "link": "https://www.caughtoffside.com/2026/12/29/romano-fresh-development-man-united-liverpool-linked-midfielder",
+        "rejections": 2,
+        "reason": "Routine agent change and speculation regarding a player not actively seeking a January departure."
       }
     }
   },
