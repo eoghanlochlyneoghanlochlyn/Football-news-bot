@@ -23284,18 +23284,60 @@
         "last_reason": "Routine watch guide and streaming details for a match."
       },
       "url:https://football-italia.net/official-serie-a-week-17-referees-including": {
-        "count": 1,
+        "count": 2,
         "title": "Official Serie A Week 17 referees including Roma-Frosinone and Bologna-Juventus",
         "link": "https://football-italia.net/official-serie-a-week-17-referees-including",
         "last_score": 48,
-        "last_reason": "Routine referee assignments for upcoming Serie A matches."
+        "last_reason": "Routine referee appointments for upcoming Serie A matches are not considered major news."
       },
       "title:official serie a week 17 referees including roma-frosinone and bologna-juventus": {
-        "count": 1,
+        "count": 2,
         "title": "Official Serie A Week 17 referees including Roma-Frosinone and Bologna-Juventus",
         "link": "https://football-italia.net/official-serie-a-week-17-referees-including",
         "last_score": 48,
-        "last_reason": "Routine referee assignments for upcoming Serie A matches."
+        "last_reason": "Routine referee appointments for upcoming Serie A matches are not considered major news."
+      },
+      "url:https://www.bbc.co.uk/sport/football/articles/c8lyyzkwv29do": {
+        "count": 1,
+        "title": "Aluko likely to lead Ipswich in next two games",
+        "link": "https://www.bbc.co.uk/sport/football/articles/c8lyyzkwv29do",
+        "last_score": 65,
+        "last_reason": "Routine interim manager update for Ipswich Town without a permanent appointment."
+      },
+      "title:aluko likely to lead ipswich in next two games": {
+        "count": 1,
+        "title": "Aluko likely to lead Ipswich in next two games",
+        "link": "https://www.bbc.co.uk/sport/football/articles/c8lyyzkwv29do",
+        "last_score": 65,
+        "last_reason": "Routine interim manager update for Ipswich Town without a permanent appointment."
+      },
+      "url:https://www.football365.com/news/man-utd-dougie-freedman-reaches-verdict-joining-red-devils-new-sporting-director": {
+        "count": 1,
+        "title": "Man Utd: Dougie Freedman reaches verdict on joining Red Devils to become new sporting director",
+        "link": "https://www.football365.com/news/man-utd-dougie-freedman-reaches-verdict-joining-red-devils-new-sporting-director",
+        "last_score": 63,
+        "last_reason": "Speculative report regarding Dougie Freedman's interest in joining Manchester United."
+      },
+      "title:man utd dougie freedman reaches verdict on joining red devils to become new sporting director": {
+        "count": 1,
+        "title": "Man Utd: Dougie Freedman reaches verdict on joining Red Devils to become new sporting director",
+        "link": "https://www.football365.com/news/man-utd-dougie-freedman-reaches-verdict-joining-red-devils-new-sporting-director",
+        "last_score": 63,
+        "last_reason": "Speculative report regarding Dougie Freedman's interest in joining Manchester United."
+      },
+      "url:https://www.fourfourtwo.com/person/player/i-was-at-the-highest-moment-of-my-career-and-then-it-came-crashing-down-lewis-ferguson-remembers-devastating-acl-injury-before-the-euros-with-scotland-and-the-comeback-that-followed": {
+        "count": 1,
+        "title": "“I was at the highest moment of my career and then it came crashing down” Lewis Ferguson remembers devastating ACL injury before the Euros with Scotland and the comeback that followed",
+        "link": "https://www.fourfourtwo.com/person/player/i-was-at-the-highest-moment-of-my-career-and-then-it-came-crashing-down-lewis-ferguson-remembers-devastating-acl-injury-before-the-euros-with-scotland-and-the-comeback-that-followed",
+        "last_score": 50,
+        "last_reason": "A retrospective feature interview looking back at a past injury and recovery rather than breaking medical news."
+      },
+      "title:i was at the highest moment of my career and then it came crashing down lewis ferguson remembers devastating acl injury before the euros with scotland and the comeback that followed": {
+        "count": 1,
+        "title": "“I was at the highest moment of my career and then it came crashing down” Lewis Ferguson remembers devastating ACL injury before the Euros with Scotland and the comeback that followed",
+        "link": "https://www.fourfourtwo.com/person/player/i-was-at-the-highest-moment-of-my-career-and-then-it-came-crashing-down-lewis-ferguson-remembers-devastating-acl-injury-before-the-euros-with-scotland-and-the-comeback-that-followed",
+        "last_score": 50,
+        "last_reason": "A retrospective feature interview looking back at a past injury and recovery rather than breaking medical news."
       }
     },
     "blacklist": {
@@ -42702,6 +42744,18 @@
         "link": "https://www.fourfourtwo.com/competition/watch-hull-city-vs-leeds-united-premier-league-2026-27",
         "rejections": 2,
         "reason": "Routine watch guide and streaming details for a match."
+      },
+      "url:https://football-italia.net/official-serie-a-week-17-referees-including": {
+        "title": "Official Serie A Week 17 referees including Roma-Frosinone and Bologna-Juventus",
+        "link": "https://football-italia.net/official-serie-a-week-17-referees-including",
+        "rejections": 2,
+        "reason": "Routine referee appointments for upcoming Serie A matches are not considered major news."
+      },
+      "title:official serie a week 17 referees including roma-frosinone and bologna-juventus": {
+        "title": "Official Serie A Week 17 referees including Roma-Frosinone and Bologna-Juventus",
+        "link": "https://football-italia.net/official-serie-a-week-17-referees-including",
+        "rejections": 2,
+        "reason": "Routine referee appointments for upcoming Serie A matches are not considered major news."
       }
     }
   },
@@ -44797,5 +44851,12 @@
     "source": "Football365",
     "published": "2026-12-29T16:51:23+00:00",
     "sent_at": "2026-12-29T16:56:37.316129+00:00"
+  },
+  "https://bulinews.com/coaches-the-move-titz-heads-nec-rohr-extends-benin-deal-regensburg-hire-wildersinn": {
+    "title": "Coaches on the move: Titz heads to NEC, Rohr extends Benin deal, Regensburg hire Wildersinn",
+    "normalized_title": "coaches on the move titz heads to nec rohr extends benin deal regensburg hire wildersinn",
+    "source": "Bulinews",
+    "published": "2026-12-29T16:58:00+00:00",
+    "sent_at": "2026-12-29T17:01:55.104731+00:00"
   }
 }
