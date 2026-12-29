@@ -23466,32 +23466,32 @@
         "last_reason": "Vague transfer talks and speculation without a confirmed bid or completed deal."
       },
       "url:https://as.com/futbol/mundial/el-real-madrid-nunca-ha-consignado-el-mundial-a-organizar-la-final-f202612-n": {
-        "count": 1,
+        "count": 2,
         "title": "El Real Madrid nunca ha consignado el Mundial a organizar la final",
         "link": "https://as.com/futbol/mundial/el-real-madrid-nunca-ha-consignado-el-mundial-a-organizar-la-final-f202612-n",
-        "last_score": 58,
-        "last_reason": "Discusses general rumors and stance on the 2030 World Cup final without a definitive decision or new official ruling."
+        "last_score": 53,
+        "last_reason": "Speculative report addressing rumours regarding Real Madrid and the 2030 World Cup final venue, with no definitive decision announced."
       },
       "title:el real madrid nunca ha consignado el mundial a organizar la final": {
-        "count": 1,
+        "count": 2,
         "title": "El Real Madrid nunca ha consignado el Mundial a organizar la final",
         "link": "https://as.com/futbol/mundial/el-real-madrid-nunca-ha-consignado-el-mundial-a-organizar-la-final-f202612-n",
-        "last_score": 58,
-        "last_reason": "Discusses general rumors and stance on the 2030 World Cup final without a definitive decision or new official ruling."
+        "last_score": 53,
+        "last_reason": "Speculative report addressing rumours regarding Real Madrid and the 2030 World Cup final venue, with no definitive decision announced."
       },
       "url:https://as.com/futbol/internacional/konate-mi-salida-del-liverpool-no-es-lo-que-piensan-f202612-n": {
-        "count": 1,
+        "count": 2,
         "title": "Konaté: “¿Mi salida del Liverpool? No es lo que piensan\"",
         "link": "https://as.com/futbol/internacional/konate-mi-salida-del-liverpool-no-es-lo-que-piensan-f202612-n",
-        "last_score": 63,
-        "last_reason": "Routine player interview discussing past transfer context and personal ambitions rather than a hard news development."
+        "last_score": 58,
+        "last_reason": "Routine player interview discussing past transfer context and personal ambitions rather than a hard news event."
       },
       "title:konaté ¿mi salida del liverpool no es lo que piensan": {
-        "count": 1,
+        "count": 2,
         "title": "Konaté: “¿Mi salida del Liverpool? No es lo que piensan\"",
         "link": "https://as.com/futbol/internacional/konate-mi-salida-del-liverpool-no-es-lo-que-piensan-f202612-n",
-        "last_score": 63,
-        "last_reason": "Routine player interview discussing past transfer context and personal ambitions rather than a hard news development."
+        "last_score": 58,
+        "last_reason": "Routine player interview discussing past transfer context and personal ambitions rather than a hard news event."
       }
     },
     "blacklist": {
@@ -43054,15 +43054,32 @@
         "link": "https://www.footballfancast.com/crystal-palace-transfer-talks-baris-yilmaz-galatasaray",
         "rejections": 2,
         "reason": "Vague transfer talks and speculation without a confirmed bid or completed deal."
+      },
+      "url:https://as.com/futbol/mundial/el-real-madrid-nunca-ha-consignado-el-mundial-a-organizar-la-final-f202612-n": {
+        "title": "El Real Madrid nunca ha consignado el Mundial a organizar la final",
+        "link": "https://as.com/futbol/mundial/el-real-madrid-nunca-ha-consignado-el-mundial-a-organizar-la-final-f202612-n",
+        "rejections": 2,
+        "reason": "Speculative report addressing rumours regarding Real Madrid and the 2030 World Cup final venue, with no definitive decision announced."
+      },
+      "title:el real madrid nunca ha consignado el mundial a organizar la final": {
+        "title": "El Real Madrid nunca ha consignado el Mundial a organizar la final",
+        "link": "https://as.com/futbol/mundial/el-real-madrid-nunca-ha-consignado-el-mundial-a-organizar-la-final-f202612-n",
+        "rejections": 2,
+        "reason": "Speculative report addressing rumours regarding Real Madrid and the 2030 World Cup final venue, with no definitive decision announced."
+      },
+      "url:https://as.com/futbol/internacional/konate-mi-salida-del-liverpool-no-es-lo-que-piensan-f202612-n": {
+        "title": "Konaté: “¿Mi salida del Liverpool? No es lo que piensan\"",
+        "link": "https://as.com/futbol/internacional/konate-mi-salida-del-liverpool-no-es-lo-que-piensan-f202612-n",
+        "rejections": 2,
+        "reason": "Routine player interview discussing past transfer context and personal ambitions rather than a hard news event."
+      },
+      "title:konaté ¿mi salida del liverpool no es lo que piensan": {
+        "title": "Konaté: “¿Mi salida del Liverpool? No es lo que piensan\"",
+        "link": "https://as.com/futbol/internacional/konate-mi-salida-del-liverpool-no-es-lo-que-piensan-f202612-n",
+        "rejections": 2,
+        "reason": "Routine player interview discussing past transfer context and personal ambitions rather than a hard news event."
       }
     }
-  },
-  "https://as.com/futbol/oficial-patri-2029-f202612-n": {
-    "title": "Oficial: Patri, 2029",
-    "normalized_title": "oficial patri 2029",
-    "source": "AS - Barcelona",
-    "published": "2026-12-22T17:47:49+00:00",
-    "sent_at": "2026-12-22T17:51:24.369544+00:00"
   },
   "https://as.com/futbol/primera/el-madrid-tambien-cierra-la-puerta-a-militao-f202612-n": {
     "title": "El Madrid también cierra la puerta a Militao",
