@@ -22654,18 +22654,32 @@
         "last_reason": "Match preview, expected lineups, and where-to-watch guide, which are explicitly excluded from publication."
       },
       "url:https://www.football365.com/news/arsenal-want-man-utd-diallo-contact": {
-        "count": 1,
+        "count": 2,
         "title": "Arsenal enter race to sign Man Utd squad player in shock revelation as three teams make contact",
         "link": "https://www.football365.com/news/arsenal-want-man-utd-diallo-contact",
         "last_score": 58,
-        "last_reason": "Vague transfer interest report without decisive negotiations or official confirmation."
+        "last_reason": "Vague transfer speculation about Arsenal's reported interest in a player without any formal bids or official club actions."
       },
       "title:arsenal enter race to sign man utd squad player in shock revelation as three teams make contact": {
-        "count": 1,
+        "count": 2,
         "title": "Arsenal enter race to sign Man Utd squad player in shock revelation as three teams make contact",
         "link": "https://www.football365.com/news/arsenal-want-man-utd-diallo-contact",
         "last_score": 58,
-        "last_reason": "Vague transfer interest report without decisive negotiations or official confirmation."
+        "last_reason": "Vague transfer speculation about Arsenal's reported interest in a player without any formal bids or official club actions."
+      },
+      "url:https://football-italia.net/milan-learn-asking-price-for-amad-diallo": {
+        "count": 1,
+        "title": "Milan learn asking price for Amad Diallo but face competition from PSG and Atletico",
+        "link": "https://football-italia.net/milan-learn-asking-price-for-amad-diallo",
+        "last_score": 63,
+        "last_reason": "Routine transfer speculation regarding an asking price and general interest without confirmed bids or decisive negotiations."
+      },
+      "title:milan learn asking price for amad diallo but face competition from psg and atletico": {
+        "count": 1,
+        "title": "Milan learn asking price for Amad Diallo but face competition from PSG and Atletico",
+        "link": "https://football-italia.net/milan-learn-asking-price-for-amad-diallo",
+        "last_score": 63,
+        "last_reason": "Routine transfer speculation regarding an asking price and general interest without confirmed bids or decisive negotiations."
       }
     },
     "blacklist": {
@@ -41532,6 +41546,18 @@
         "link": "https://www.101greatgoals.com/match-previews/premier-league-matches/aston-villa-v-liverpool-preview-expected-line-ups-stats-stream-where-to-watch",
         "rejections": 2,
         "reason": "Match preview, expected lineups, and where-to-watch guide, which are explicitly excluded from publication."
+      },
+      "url:https://www.football365.com/news/arsenal-want-man-utd-diallo-contact": {
+        "title": "Arsenal enter race to sign Man Utd squad player in shock revelation as three teams make contact",
+        "link": "https://www.football365.com/news/arsenal-want-man-utd-diallo-contact",
+        "rejections": 2,
+        "reason": "Vague transfer speculation about Arsenal's reported interest in a player without any formal bids or official club actions."
+      },
+      "title:arsenal enter race to sign man utd squad player in shock revelation as three teams make contact": {
+        "title": "Arsenal enter race to sign Man Utd squad player in shock revelation as three teams make contact",
+        "link": "https://www.football365.com/news/arsenal-want-man-utd-diallo-contact",
+        "rejections": 2,
+        "reason": "Vague transfer speculation about Arsenal's reported interest in a player without any formal bids or official club actions."
       }
     }
   },
@@ -43634,5 +43660,12 @@
     "source": "Football Italia",
     "published": "2026-12-29T12:58:11+00:00",
     "sent_at": "2026-12-29T13:06:22.370424+00:00"
+  },
+  "https://frenchfootballweekly.com/2026/12/29/bayer-leverkusen-announces-that-eliesse-ben-seghir-will-be-loaned": {
+    "title": "Bayer Leverkusen announces that Eliesse Ben Seghir will be loaned!",
+    "normalized_title": "bayer leverkusen announces that eliesse ben seghir will be loaned",
+    "source": "French Football Weekly",
+    "published": "2026-12-29T13:20:21+00:00",
+    "sent_at": "2026-12-29T13:21:17.822832+00:00"
   }
 }
