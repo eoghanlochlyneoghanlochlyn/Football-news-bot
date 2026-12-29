@@ -21660,46 +21660,46 @@
         "last_reason": "Generic opinion piece and list of available strikers without a specific news event."
       },
       "url:https://www.footballfancast.com/nottingham-forest-transfers-january-ederson-atalanta-man-utd": {
-        "count": 1,
+        "count": 2,
         "title": "Nottingham Forest submit bid for Brazilian who was on the verge of joining Man Utd",
         "link": "https://www.footballfancast.com/nottingham-forest-transfers-january-ederson-atalanta-man-utd",
         "last_score": 63,
-        "last_reason": "The summary only mentions a reported bid without an official agreement or decisive negotiation."
+        "last_reason": "The summary reports a vague, unconfirmed transfer bid for an unnamed player without concrete details of a completed deal."
       },
       "title:nottingham forest submit bid for brazilian who was on the verge of joining man utd": {
-        "count": 1,
+        "count": 2,
         "title": "Nottingham Forest submit bid for Brazilian who was on the verge of joining Man Utd",
         "link": "https://www.footballfancast.com/nottingham-forest-transfers-january-ederson-atalanta-man-utd",
         "last_score": 63,
-        "last_reason": "The summary only mentions a reported bid without an official agreement or decisive negotiation."
+        "last_reason": "The summary reports a vague, unconfirmed transfer bid for an unnamed player without concrete details of a completed deal."
       },
       "url:https://www.caughtoffside.com/2026/12/29/fresh-elon-musk-claim-emerges-amid-man-united-ownership": {
-        "count": 1,
+        "count": 2,
         "title": "Fresh Elon Musk claim emerges amid Man United ownership uncertainty",
         "link": "https://www.caughtoffside.com/2026/12/29/fresh-elon-musk-claim-emerges-amid-man-united-ownership",
-        "last_score": 53,
-        "last_reason": "Speculative ownership claim and recycling of vague interest without concrete takeover developments."
+        "last_score": 58,
+        "last_reason": "The item discusses speculative ownership claims and potential future investment involving Elon Musk rather than a concrete club decision or official action."
       },
       "title:fresh elon musk claim emerges amid man united ownership uncertainty": {
-        "count": 1,
+        "count": 2,
         "title": "Fresh Elon Musk claim emerges amid Man United ownership uncertainty",
         "link": "https://www.caughtoffside.com/2026/12/29/fresh-elon-musk-claim-emerges-amid-man-united-ownership",
-        "last_score": 53,
-        "last_reason": "Speculative ownership claim and recycling of vague interest without concrete takeover developments."
+        "last_score": 58,
+        "last_reason": "The item discusses speculative ownership claims and potential future investment involving Elon Musk rather than a concrete club decision or official action."
       },
       "url:https://bulinews.com/dirk-schuster-part-ways-georgian-club-christian-titz-close-join-europa-league-side": {
-        "count": 1,
+        "count": 2,
         "title": "Dirk Schuster parts ways with Georgian club as Christian Titz close to join Europa League side",
         "link": "https://bulinews.com/dirk-schuster-part-ways-georgian-club-christian-titz-close-join-europa-league-side",
-        "last_score": 50,
-        "last_reason": "Routine coaching change without significant global news value or official confirmation details."
+        "last_score": 60,
+        "last_reason": "The report mentions managerial changes involving lower-profile coaches abroad without sufficient major news value or official confirmation details."
       },
       "title:dirk schuster parts ways with georgian club as christian titz close to join europa league side": {
-        "count": 1,
+        "count": 2,
         "title": "Dirk Schuster parts ways with Georgian club as Christian Titz close to join Europa League side",
         "link": "https://bulinews.com/dirk-schuster-part-ways-georgian-club-christian-titz-close-join-europa-league-side",
-        "last_score": 50,
-        "last_reason": "Routine coaching change without significant global news value or official confirmation details."
+        "last_score": 60,
+        "last_reason": "The report mentions managerial changes involving lower-profile coaches abroad without sufficient major news value or official confirmation details."
       }
     },
     "blacklist": {
@@ -39738,6 +39738,42 @@
         "link": "https://www.bbc.co.uk/sport/football/articles/cq9vvm2yjp9yo",
         "rejections": 2,
         "reason": "Generic opinion piece and list of available strikers without a specific news event."
+      },
+      "url:https://www.footballfancast.com/nottingham-forest-transfers-january-ederson-atalanta-man-utd": {
+        "title": "Nottingham Forest submit bid for Brazilian who was on the verge of joining Man Utd",
+        "link": "https://www.footballfancast.com/nottingham-forest-transfers-january-ederson-atalanta-man-utd",
+        "rejections": 2,
+        "reason": "The summary reports a vague, unconfirmed transfer bid for an unnamed player without concrete details of a completed deal."
+      },
+      "title:nottingham forest submit bid for brazilian who was on the verge of joining man utd": {
+        "title": "Nottingham Forest submit bid for Brazilian who was on the verge of joining Man Utd",
+        "link": "https://www.footballfancast.com/nottingham-forest-transfers-january-ederson-atalanta-man-utd",
+        "rejections": 2,
+        "reason": "The summary reports a vague, unconfirmed transfer bid for an unnamed player without concrete details of a completed deal."
+      },
+      "url:https://www.caughtoffside.com/2026/12/29/fresh-elon-musk-claim-emerges-amid-man-united-ownership": {
+        "title": "Fresh Elon Musk claim emerges amid Man United ownership uncertainty",
+        "link": "https://www.caughtoffside.com/2026/12/29/fresh-elon-musk-claim-emerges-amid-man-united-ownership",
+        "rejections": 2,
+        "reason": "The item discusses speculative ownership claims and potential future investment involving Elon Musk rather than a concrete club decision or official action."
+      },
+      "title:fresh elon musk claim emerges amid man united ownership uncertainty": {
+        "title": "Fresh Elon Musk claim emerges amid Man United ownership uncertainty",
+        "link": "https://www.caughtoffside.com/2026/12/29/fresh-elon-musk-claim-emerges-amid-man-united-ownership",
+        "rejections": 2,
+        "reason": "The item discusses speculative ownership claims and potential future investment involving Elon Musk rather than a concrete club decision or official action."
+      },
+      "url:https://bulinews.com/dirk-schuster-part-ways-georgian-club-christian-titz-close-join-europa-league-side": {
+        "title": "Dirk Schuster parts ways with Georgian club as Christian Titz close to join Europa League side",
+        "link": "https://bulinews.com/dirk-schuster-part-ways-georgian-club-christian-titz-close-join-europa-league-side",
+        "rejections": 2,
+        "reason": "The report mentions managerial changes involving lower-profile coaches abroad without sufficient major news value or official confirmation details."
+      },
+      "title:dirk schuster parts ways with georgian club as christian titz close to join europa league side": {
+        "title": "Dirk Schuster parts ways with Georgian club as Christian Titz close to join Europa League side",
+        "link": "https://bulinews.com/dirk-schuster-part-ways-georgian-club-christian-titz-close-join-europa-league-side",
+        "rejections": 2,
+        "reason": "The report mentions managerial changes involving lower-profile coaches abroad without sufficient major news value or official confirmation details."
       }
     }
   },
