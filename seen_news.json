@@ -22486,18 +22486,32 @@
         "last_reason": "Routine betting tip and match prediction article, explicitly excluded by editorial guidelines."
       },
       "url:https://www.football365.com/news/arsenal-transfer-record-breaking-approved-rieder-augsburg-berta-clear-message": {
-        "count": 1,
+        "count": 2,
         "title": "Record-breaking Arsenal transfer approved as Berta sends clear nine-word message",
         "link": "https://www.football365.com/news/arsenal-transfer-record-breaking-approved-rieder-augsburg-berta-clear-message",
         "last_score": 68,
-        "last_reason": "Vague transfer reports about sporting director interest without a confirmed deal or bid."
+        "last_reason": "Vague transfer speculation about Arsenal targeting a player based on unconfirmed reports without concrete bids or agreements."
       },
       "title:record-breaking arsenal transfer approved as berta sends clear nine-word message": {
-        "count": 1,
+        "count": 2,
         "title": "Record-breaking Arsenal transfer approved as Berta sends clear nine-word message",
         "link": "https://www.football365.com/news/arsenal-transfer-record-breaking-approved-rieder-augsburg-berta-clear-message",
         "last_score": 68,
-        "last_reason": "Vague transfer reports about sporting director interest without a confirmed deal or bid."
+        "last_reason": "Vague transfer speculation about Arsenal targeting a player based on unconfirmed reports without concrete bids or agreements."
+      },
+      "url:https://www.footballfancast.com/man-utd-and-newcastle-racing-to-sign-juan-miranda-transfer": {
+        "count": 1,
+        "title": "Man Utd and Newcastle racing to sign £21m former Barcelona player in January",
+        "link": "https://www.footballfancast.com/man-utd-and-newcastle-racing-to-sign-juan-miranda-transfer",
+        "last_score": 58,
+        "last_reason": "Routine transfer speculation linking multiple clubs with a player without concrete negotiations or official bids."
+      },
+      "title:man utd and newcastle racing to sign £21m former barcelona player in january": {
+        "count": 1,
+        "title": "Man Utd and Newcastle racing to sign £21m former Barcelona player in January",
+        "link": "https://www.footballfancast.com/man-utd-and-newcastle-racing-to-sign-juan-miranda-transfer",
+        "last_score": 58,
+        "last_reason": "Routine transfer speculation linking multiple clubs with a player without concrete negotiations or official bids."
       }
     },
     "blacklist": {
@@ -41208,6 +41222,18 @@
         "link": "https://www.101greatgoals.com/football/premier-league/tip-of-the-day-leeds-and-manchester-city-double-can-provide-festive-cheer",
         "rejections": 2,
         "reason": "Routine betting tip and match prediction article, explicitly excluded by editorial guidelines."
+      },
+      "url:https://www.football365.com/news/arsenal-transfer-record-breaking-approved-rieder-augsburg-berta-clear-message": {
+        "title": "Record-breaking Arsenal transfer approved as Berta sends clear nine-word message",
+        "link": "https://www.football365.com/news/arsenal-transfer-record-breaking-approved-rieder-augsburg-berta-clear-message",
+        "rejections": 2,
+        "reason": "Vague transfer speculation about Arsenal targeting a player based on unconfirmed reports without concrete bids or agreements."
+      },
+      "title:record-breaking arsenal transfer approved as berta sends clear nine-word message": {
+        "title": "Record-breaking Arsenal transfer approved as Berta sends clear nine-word message",
+        "link": "https://www.football365.com/news/arsenal-transfer-record-breaking-approved-rieder-augsburg-berta-clear-message",
+        "rejections": 2,
+        "reason": "Vague transfer speculation about Arsenal targeting a player based on unconfirmed reports without concrete bids or agreements."
       }
     }
   },
