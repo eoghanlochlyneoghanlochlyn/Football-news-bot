@@ -23634,18 +23634,18 @@
         "last_reason": "The report mentions vague plans for a surprise January signing without naming the player or providing concrete details of an official agreement."
       },
       "url:https://www.football365.com/news/man-city-ffp-expert-very-likely-punishment-claim-sanction-this-season-two-conditions": {
-        "count": 1,
+        "count": 2,
         "title": "Man City FFP: Expert makes ‘very likely’ punishment claim with sanction this season on two conditions",
         "link": "https://www.football365.com/news/man-city-ffp-expert-very-likely-punishment-claim-sanction-this-season-two-conditions",
-        "last_score": 68,
-        "last_reason": "The article offers a finance expert's speculation and opinion regarding potential FFP punishments rather than a definitive legal or governance decision."
+        "last_score": 58,
+        "last_reason": "The article is a speculative expert commentary regarding potential FFP punishments rather than a definitive legal or disciplinary decision."
       },
       "title:man city ffp expert makes very likely punishment claim with sanction this season on two conditions": {
-        "count": 1,
+        "count": 2,
         "title": "Man City FFP: Expert makes ‘very likely’ punishment claim with sanction this season on two conditions",
         "link": "https://www.football365.com/news/man-city-ffp-expert-very-likely-punishment-claim-sanction-this-season-two-conditions",
-        "last_score": 68,
-        "last_reason": "The article offers a finance expert's speculation and opinion regarding potential FFP punishments rather than a definitive legal or governance decision."
+        "last_score": 58,
+        "last_reason": "The article is a speculative expert commentary regarding potential FFP punishments rather than a definitive legal or disciplinary decision."
       }
     },
     "blacklist": {
@@ -43352,6 +43352,18 @@
         "link": "https://www.footballfancast.com/berta-pleads-left-field-signing-to-arsenal-board-fabian-rieder",
         "rejections": 2,
         "reason": "The report mentions vague plans for a surprise January signing without naming the player or providing concrete details of an official agreement."
+      },
+      "url:https://www.football365.com/news/man-city-ffp-expert-very-likely-punishment-claim-sanction-this-season-two-conditions": {
+        "title": "Man City FFP: Expert makes ‘very likely’ punishment claim with sanction this season on two conditions",
+        "link": "https://www.football365.com/news/man-city-ffp-expert-very-likely-punishment-claim-sanction-this-season-two-conditions",
+        "rejections": 2,
+        "reason": "The article is a speculative expert commentary regarding potential FFP punishments rather than a definitive legal or disciplinary decision."
+      },
+      "title:man city ffp expert makes very likely punishment claim with sanction this season on two conditions": {
+        "title": "Man City FFP: Expert makes ‘very likely’ punishment claim with sanction this season on two conditions",
+        "link": "https://www.football365.com/news/man-city-ffp-expert-very-likely-punishment-claim-sanction-this-season-two-conditions",
+        "rejections": 2,
+        "reason": "The article is a speculative expert commentary regarding potential FFP punishments rather than a definitive legal or disciplinary decision."
       }
     }
   },
@@ -45454,5 +45466,12 @@
     "source": "Football Italia",
     "published": "2026-12-29T18:10:37+00:00",
     "sent_at": "2026-12-29T18:11:33.718041+00:00"
+  },
+  "https://football-italia.net/italy-star-tonali-out-tottenham-hotspur-udogie": {
+    "title": "Why Italy star Tonali is out of Tottenham Hotspur squad, unhappy Udogie dropped again",
+    "normalized_title": "why italy star tonali is out of tottenham hotspur squad unhappy udogie dropped again",
+    "source": "Football Italia",
+    "published": "2026-12-29T18:47:08+00:00",
+    "sent_at": "2026-12-29T18:51:43.459924+00:00"
   }
 }
