@@ -23870,6 +23870,20 @@
         "link": "https://www.footballfancast.com/fulham-planning-move-for-kieran-mckenna-manager-alvaro-arbeloa",
         "last_score": 50,
         "last_reason": "The item speculates on potential managerial changes and planning without any official dismissal, appointment, or concrete negotiation reported."
+      },
+      "url:https://as.com/futbol/primera/el-betis-logra-la-triple-corona-f202612-n": {
+        "count": 1,
+        "title": "El Betis logra la triple corona",
+        "link": "https://as.com/futbol/primera/el-betis-logra-la-triple-corona-f202612-n",
+        "last_score": 60,
+        "last_reason": "Match result summary of a youth or minor tournament final between Real Madrid and Betis, lacking broader senior competitive significance."
+      },
+      "title:el betis logra la triple corona": {
+        "count": 1,
+        "title": "El Betis logra la triple corona",
+        "link": "https://as.com/futbol/primera/el-betis-logra-la-triple-corona-f202612-n",
+        "last_score": 60,
+        "last_reason": "Match result summary of a youth or minor tournament final between Real Madrid and Betis, lacking broader senior competitive significance."
       }
     },
     "blacklist": {
@@ -43770,13 +43784,6 @@
         "reason": "The item speculates on potential managerial changes and planning without any official dismissal, appointment, or concrete negotiation reported."
       }
     }
-  },
-  "https://www.bbc.co.uk/sport/football/articles/cm0qqzp8yjvdo": {
-    "title": "Ipswich close to appointing England assistant Barry",
-    "normalized_title": "ipswich close to appointing england assistant barry",
-    "source": "BBC Sport",
-    "published": "2026-12-22T20:19:51+00:00",
-    "sent_at": "2026-12-22T20:26:13.518228+00:00"
   },
   "https://football-italia.net/tottenham-close-in-on-ausilio": {
     "title": "Tottenham to beat Manchester United to former Inter chief Ausilio",
