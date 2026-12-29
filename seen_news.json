@@ -21520,18 +21520,46 @@
         "last_reason": "The summary describes a routine transfer rumor and speculative swap deal without official confirmation."
       },
       "url:https://bulinews.com/bremen-defender-stark-set-free-agent-the-summer": {
-        "count": 1,
+        "count": 2,
         "title": "Bremen defender Stark set to become free agent in the summer",
         "link": "https://bulinews.com/bremen-defender-stark-set-free-agent-the-summer",
-        "last_score": 45,
-        "last_reason": "The report is speculative about a potential future departure, lacking official confirmation, a decisive negotiation, or a firm contract update."
+        "last_score": 50,
+        "last_reason": "This is a speculative report about a potential future departure rather than a confirmed transfer agreement or decisive negotiation."
       },
       "title:bremen defender stark set to become free agent in the summer": {
-        "count": 1,
+        "count": 2,
         "title": "Bremen defender Stark set to become free agent in the summer",
         "link": "https://bulinews.com/bremen-defender-stark-set-free-agent-the-summer",
-        "last_score": 45,
-        "last_reason": "The report is speculative about a potential future departure, lacking official confirmation, a decisive negotiation, or a firm contract update."
+        "last_score": 50,
+        "last_reason": "This is a speculative report about a potential future departure rather than a confirmed transfer agreement or decisive negotiation."
+      },
+      "url:https://www.fourfourtwo.com/quiz/quiz-can-you-name-the-goalscorer-in-every-1-0-champions-league-final": {
+        "count": 1,
+        "title": "Quiz! Can you name the goalscorer in every 1-0 Champions League final?",
+        "link": "https://www.fourfourtwo.com/quiz/quiz-can-you-name-the-goalscorer-in-every-1-0-champions-league-final",
+        "last_score": 15,
+        "last_reason": "This is a trivia quiz article, which falls under prohibited content types like quizzes and polls."
+      },
+      "title:quiz can you name the goalscorer in every 1-0 champions league final": {
+        "count": 1,
+        "title": "Quiz! Can you name the goalscorer in every 1-0 Champions League final?",
+        "link": "https://www.fourfourtwo.com/quiz/quiz-can-you-name-the-goalscorer-in-every-1-0-champions-league-final",
+        "last_score": 15,
+        "last_reason": "This is a trivia quiz article, which falls under prohibited content types like quizzes and polls."
+      },
+      "url:https://www.transfermarkt.co.uk/who-were-the-top-10-most-viewed-player-profiles-in-2026-on-transfermarkt-uk-/view/news/492932": {
+        "count": 1,
+        "title": "Who were the top 10 most viewed player profiles in 2026 on Transfermarkt UK?",
+        "link": "https://www.transfermarkt.co.uk/who-were-the-top-10-most-viewed-player-profiles-in-2026-on-transfermarkt-uk-/view/news/492932",
+        "last_score": 20,
+        "last_reason": "This is a web traffic ranking/list without a meaningful breaking news event."
+      },
+      "title:who were the top 10 most viewed player profiles in 2026 on transfermarkt uk": {
+        "count": 1,
+        "title": "Who were the top 10 most viewed player profiles in 2026 on Transfermarkt UK?",
+        "link": "https://www.transfermarkt.co.uk/who-were-the-top-10-most-viewed-player-profiles-in-2026-on-transfermarkt-uk-/view/news/492932",
+        "last_score": 20,
+        "last_reason": "This is a web traffic ranking/list without a meaningful breaking news event."
       }
     },
     "blacklist": {
@@ -39450,6 +39478,18 @@
         "link": "https://www.football365.com/news/man-utd-transfer-juventus-swap-deal-kelly-dorgu",
         "rejections": 2,
         "reason": "The summary describes a routine transfer rumor and speculative swap deal without official confirmation."
+      },
+      "url:https://bulinews.com/bremen-defender-stark-set-free-agent-the-summer": {
+        "title": "Bremen defender Stark set to become free agent in the summer",
+        "link": "https://bulinews.com/bremen-defender-stark-set-free-agent-the-summer",
+        "rejections": 2,
+        "reason": "This is a speculative report about a potential future departure rather than a confirmed transfer agreement or decisive negotiation."
+      },
+      "title:bremen defender stark set to become free agent in the summer": {
+        "title": "Bremen defender Stark set to become free agent in the summer",
+        "link": "https://bulinews.com/bremen-defender-stark-set-free-agent-the-summer",
+        "rejections": 2,
+        "reason": "This is a speculative report about a potential future departure rather than a confirmed transfer agreement or decisive negotiation."
       }
     }
   },
