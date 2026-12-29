@@ -21758,32 +21758,46 @@
         "last_reason": "Reports of managerial consideration amid poor results, but no official decision, dismissal, or formal approach has been made."
       },
       "url:https://www.football365.com/news/premier-league-preview-villa-liverpool-rashford-everton-arbeloa-league": {
-        "count": 1,
+        "count": 2,
         "title": "Big Midweek: Aston Villa v Liverpool, Marcus Rashford, Everton, Alvaro Arbeloa",
         "link": "https://www.football365.com/news/premier-league-preview-villa-liverpool-rashford-everton-arbeloa-league",
-        "last_score": 28,
-        "last_reason": "Routine match preview and general discussion article."
+        "last_score": 23,
+        "last_reason": "Generic preview and opinion piece discussing multiple teams without a specific news event."
       },
       "title:big midweek aston villa v liverpool marcus rashford everton alvaro arbeloa": {
-        "count": 1,
+        "count": 2,
         "title": "Big Midweek: Aston Villa v Liverpool, Marcus Rashford, Everton, Alvaro Arbeloa",
         "link": "https://www.football365.com/news/premier-league-preview-villa-liverpool-rashford-everton-arbeloa-league",
-        "last_score": 28,
-        "last_reason": "Routine match preview and general discussion article."
+        "last_score": 23,
+        "last_reason": "Generic preview and opinion piece discussing multiple teams without a specific news event."
       },
       "url:https://www.football365.com/news/guardiola-fuming-frank-palace-expose-arsenal-tactics": {
-        "count": 1,
+        "count": 2,
         "title": "Guardiola must be fuming as Frank and Palace expose sleepwalking Arsenal limitations",
         "link": "https://www.football365.com/news/guardiola-fuming-frank-palace-expose-arsenal-tactics",
-        "last_score": 23,
-        "last_reason": "Generic tactical analysis and opinion piece."
+        "last_score": 18,
+        "last_reason": "Generic tactical opinion and commentary piece without a major club decision or official news event."
       },
       "title:guardiola must be fuming as frank and palace expose sleepwalking arsenal limitations": {
-        "count": 1,
+        "count": 2,
         "title": "Guardiola must be fuming as Frank and Palace expose sleepwalking Arsenal limitations",
         "link": "https://www.football365.com/news/guardiola-fuming-frank-palace-expose-arsenal-tactics",
-        "last_score": 23,
-        "last_reason": "Generic tactical analysis and opinion piece."
+        "last_score": 18,
+        "last_reason": "Generic tactical opinion and commentary piece without a major club decision or official news event."
+      },
+      "url:https://bulinews.com/leverkusen-ready-let-boniface-leave-cheaply": {
+        "count": 1,
+        "title": "Leverkusen ready to let Boniface leave cheaply",
+        "link": "https://bulinews.com/leverkusen-ready-let-boniface-leave-cheaply",
+        "last_score": 65,
+        "last_reason": "Vague transfer speculation stating Leverkusen are willing to let Victor Boniface leave cheaply without a confirmed bid or agreement."
+      },
+      "title:leverkusen ready to let boniface leave cheaply": {
+        "count": 1,
+        "title": "Leverkusen ready to let Boniface leave cheaply",
+        "link": "https://bulinews.com/leverkusen-ready-let-boniface-leave-cheaply",
+        "last_score": 65,
+        "last_reason": "Vague transfer speculation stating Leverkusen are willing to let Victor Boniface leave cheaply without a confirmed bid or agreement."
       }
     },
     "blacklist": {
@@ -39906,6 +39920,30 @@
         "link": "https://www.caughtoffside.com/2026/12/29/everton-consider-turning-to-english-manager-replace-moyes",
         "rejections": 2,
         "reason": "Reports of managerial consideration amid poor results, but no official decision, dismissal, or formal approach has been made."
+      },
+      "url:https://www.football365.com/news/premier-league-preview-villa-liverpool-rashford-everton-arbeloa-league": {
+        "title": "Big Midweek: Aston Villa v Liverpool, Marcus Rashford, Everton, Alvaro Arbeloa",
+        "link": "https://www.football365.com/news/premier-league-preview-villa-liverpool-rashford-everton-arbeloa-league",
+        "rejections": 2,
+        "reason": "Generic preview and opinion piece discussing multiple teams without a specific news event."
+      },
+      "title:big midweek aston villa v liverpool marcus rashford everton alvaro arbeloa": {
+        "title": "Big Midweek: Aston Villa v Liverpool, Marcus Rashford, Everton, Alvaro Arbeloa",
+        "link": "https://www.football365.com/news/premier-league-preview-villa-liverpool-rashford-everton-arbeloa-league",
+        "rejections": 2,
+        "reason": "Generic preview and opinion piece discussing multiple teams without a specific news event."
+      },
+      "url:https://www.football365.com/news/guardiola-fuming-frank-palace-expose-arsenal-tactics": {
+        "title": "Guardiola must be fuming as Frank and Palace expose sleepwalking Arsenal limitations",
+        "link": "https://www.football365.com/news/guardiola-fuming-frank-palace-expose-arsenal-tactics",
+        "rejections": 2,
+        "reason": "Generic tactical opinion and commentary piece without a major club decision or official news event."
+      },
+      "title:guardiola must be fuming as frank and palace expose sleepwalking arsenal limitations": {
+        "title": "Guardiola must be fuming as Frank and Palace expose sleepwalking Arsenal limitations",
+        "link": "https://www.football365.com/news/guardiola-fuming-frank-palace-expose-arsenal-tactics",
+        "rejections": 2,
+        "reason": "Generic tactical opinion and commentary piece without a major club decision or official news event."
       }
     }
   },
