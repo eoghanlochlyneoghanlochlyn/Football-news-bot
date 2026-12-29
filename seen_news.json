@@ -23942,18 +23942,18 @@
         "last_reason": "Generic speculation and opinion piece about potential Liverpool transfer targets without concrete negotiations or offers."
       },
       "url:https://www.football365.com/news/tottenham-tipped-bold-decision-seal-100m-striker-signing-top-priority-target": {
-        "count": 1,
+        "count": 2,
         "title": "Tottenham tipped to make bold decision to seal £100m striker signing as top priority target",
         "link": "https://www.football365.com/news/tottenham-tipped-bold-decision-seal-100m-striker-signing-top-priority-target",
-        "last_score": 30,
-        "last_reason": "The article only contains speculative tipping about a potential summer transfer rather than a concrete development, bid, or signed contract."
+        "last_score": 45,
+        "last_reason": "The item discusses speculative tips about Tottenham waiting until the summer for a potential transfer, lacking a confirmed deal or bid."
       },
       "title:tottenham tipped to make bold decision to seal £100m striker signing as top priority target": {
-        "count": 1,
+        "count": 2,
         "title": "Tottenham tipped to make bold decision to seal £100m striker signing as top priority target",
         "link": "https://www.football365.com/news/tottenham-tipped-bold-decision-seal-100m-striker-signing-top-priority-target",
-        "last_score": 30,
-        "last_reason": "The article only contains speculative tipping about a potential summer transfer rather than a concrete development, bid, or signed contract."
+        "last_score": 45,
+        "last_reason": "The item discusses speculative tips about Tottenham waiting until the summer for a potential transfer, lacking a confirmed deal or bid."
       }
     },
     "blacklist": {
@@ -43912,6 +43912,18 @@
         "link": "https://www.footballfancast.com/liverpool-can-sign-better-star-than-wirtz-in-deal-for-manzambi",
         "rejections": 2,
         "reason": "Generic speculation and opinion piece about potential Liverpool transfer targets without concrete negotiations or offers."
+      },
+      "url:https://www.football365.com/news/tottenham-tipped-bold-decision-seal-100m-striker-signing-top-priority-target": {
+        "title": "Tottenham tipped to make bold decision to seal £100m striker signing as top priority target",
+        "link": "https://www.football365.com/news/tottenham-tipped-bold-decision-seal-100m-striker-signing-top-priority-target",
+        "rejections": 2,
+        "reason": "The item discusses speculative tips about Tottenham waiting until the summer for a potential transfer, lacking a confirmed deal or bid."
+      },
+      "title:tottenham tipped to make bold decision to seal £100m striker signing as top priority target": {
+        "title": "Tottenham tipped to make bold decision to seal £100m striker signing as top priority target",
+        "link": "https://www.football365.com/news/tottenham-tipped-bold-decision-seal-100m-striker-signing-top-priority-target",
+        "rejections": 2,
+        "reason": "The item discusses speculative tips about Tottenham waiting until the summer for a potential transfer, lacking a confirmed deal or bid."
       }
     }
   },
