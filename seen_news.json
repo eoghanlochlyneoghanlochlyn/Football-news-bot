@@ -23856,6 +23856,20 @@
         "link": "https://football-italia.net/hibernian-striker-elding-on-bologna-wish-list",
         "last_score": 60,
         "last_reason": "Vague transfer interest and reports linking Elding to Bologna without any official bids or completed deals."
+      },
+      "url:https://www.footballfancast.com/fulham-planning-move-for-kieran-mckenna-manager-alvaro-arbeloa": {
+        "count": 1,
+        "title": "Fulham planning move for 4-2-3-1 Arbeloa replacement, Sir Alex is a huge fan",
+        "link": "https://www.footballfancast.com/fulham-planning-move-for-kieran-mckenna-manager-alvaro-arbeloa",
+        "last_score": 50,
+        "last_reason": "The report mentions speculative managerial interest and general dissatisfaction after a defeat, lacking concrete managerial changes or official announcements."
+      },
+      "title:fulham planning move for 4-2-3-1 arbeloa replacement sir alex is a huge fan": {
+        "count": 1,
+        "title": "Fulham planning move for 4-2-3-1 Arbeloa replacement, Sir Alex is a huge fan",
+        "link": "https://www.footballfancast.com/fulham-planning-move-for-kieran-mckenna-manager-alvaro-arbeloa",
+        "last_score": 50,
+        "last_reason": "The report mentions speculative managerial interest and general dissatisfaction after a defeat, lacking concrete managerial changes or official announcements."
       }
     },
     "blacklist": {
@@ -45865,5 +45879,12 @@
     "source": "Football365",
     "published": "2026-12-29T19:54:03+00:00",
     "sent_at": "2026-12-29T19:56:31.841644+00:00"
+  },
+  "https://as.com/futbol/primera/el-betis-logra-la-triple-corona-f202612-n": {
+    "title": "El Betis logra la triple corona",
+    "normalized_title": "el betis logra la triple corona",
+    "source": "AS - Real Madrid",
+    "published": "2026-12-29T20:03:22+00:00",
+    "sent_at": "2026-12-29T20:11:31.130778+00:00"
   }
 }
