@@ -22234,18 +22234,60 @@
         "last_reason": "Routine historical kit feature article with no current news value."
       },
       "url:https://as.com/futbol/regreso-con-publico-y-mascara-f202612-n": {
-        "count": 1,
+        "count": 2,
         "title": "Regreso con público y ¿máscara?",
         "link": "https://as.com/futbol/regreso-con-publico-y-mascara-f202612-n",
-        "last_score": 65,
-        "last_reason": "Routine training update regarding Joan García potentially wearing a protective mask for an upcoming match after a previously reported nose fracture."
+        "last_score": 50,
+        "last_reason": "Routine training update and speculation regarding whether goalkeeper Joan García will wear a protective mask in an upcoming match."
       },
       "title:regreso con público y ¿máscara": {
-        "count": 1,
+        "count": 2,
         "title": "Regreso con público y ¿máscara?",
         "link": "https://as.com/futbol/regreso-con-publico-y-mascara-f202612-n",
-        "last_score": 65,
-        "last_reason": "Routine training update regarding Joan García potentially wearing a protective mask for an upcoming match after a previously reported nose fracture."
+        "last_score": 50,
+        "last_reason": "Routine training update and speculation regarding whether goalkeeper Joan García will wear a protective mask in an upcoming match."
+      },
+      "url:https://thehardtackle.com/transfer-news/2026/12/29/aston-villa-rival-chelsea-liverpool-in-trent-alexander-arnold-chase": {
+        "count": 1,
+        "title": "Aston Villa rival Chelsea, Liverpool in Trent Alexander-Arnold chase",
+        "link": "https://thehardtackle.com/transfer-news/2026/12/29/aston-villa-rival-chelsea-liverpool-in-trent-alexander-arnold-chase",
+        "last_score": 48,
+        "last_reason": "Vague transfer speculation regarding Aston Villa's interest in Trent Alexander-Arnold without a confirmed bid or advanced negotiation."
+      },
+      "title:aston villa rival chelsea liverpool in trent alexander-arnold chase": {
+        "count": 1,
+        "title": "Aston Villa rival Chelsea, Liverpool in Trent Alexander-Arnold chase",
+        "link": "https://thehardtackle.com/transfer-news/2026/12/29/aston-villa-rival-chelsea-liverpool-in-trent-alexander-arnold-chase",
+        "last_score": 48,
+        "last_reason": "Vague transfer speculation regarding Aston Villa's interest in Trent Alexander-Arnold without a confirmed bid or advanced negotiation."
+      },
+      "url:https://www.caughtoffside.com/2026/12/29/arsenal-star-david-raya-identifies-major-issue-title-defence": {
+        "count": 1,
+        "title": "Arsenal star David Raya identifies major issue threatening Premier League title defence",
+        "link": "https://www.caughtoffside.com/2026/12/29/arsenal-star-david-raya-identifies-major-issue-title-defence",
+        "last_score": 43,
+        "last_reason": "Routine post-match player interview and generic comments regarding team standards and title defense."
+      },
+      "title:arsenal star david raya identifies major issue threatening premier league title defence": {
+        "count": 1,
+        "title": "Arsenal star David Raya identifies major issue threatening Premier League title defence",
+        "link": "https://www.caughtoffside.com/2026/12/29/arsenal-star-david-raya-identifies-major-issue-title-defence",
+        "last_score": 43,
+        "last_reason": "Routine post-match player interview and generic comments regarding team standards and title defense."
+      },
+      "url:https://www.football365.com/news/liverpool-transfer-news-cody-gakpo-to-tottenham-chances-rated-new-bid": {
+        "count": 1,
+        "title": "Cody Gakpo to Tottenham chances rated as Spurs go all out for Liverpool ace",
+        "link": "https://www.football365.com/news/liverpool-transfer-news-cody-gakpo-to-tottenham-chances-rated-new-bid",
+        "last_score": 53,
+        "last_reason": "Speculative transfer report regarding Tottenham's interest and potential offers for Cody Gakpo."
+      },
+      "title:cody gakpo to tottenham chances rated as spurs go all out for liverpool ace": {
+        "count": 1,
+        "title": "Cody Gakpo to Tottenham chances rated as Spurs go all out for Liverpool ace",
+        "link": "https://www.football365.com/news/liverpool-transfer-news-cody-gakpo-to-tottenham-chances-rated-new-bid",
+        "last_score": 53,
+        "last_reason": "Speculative transfer report regarding Tottenham's interest and potential offers for Cody Gakpo."
       }
     },
     "blacklist": {
@@ -40764,15 +40806,20 @@
         "link": "https://www.fourfourtwo.com/products-kit/one-of-the-most-successful-teams-of-70s-french-football-would-also-don-one-of-the-most-emblematic-football-shirts-of-the-decade-nantes-home-1978-the-shirts-a-bit-special-11",
         "rejections": 2,
         "reason": "Routine historical kit feature article with no current news value."
+      },
+      "url:https://as.com/futbol/regreso-con-publico-y-mascara-f202612-n": {
+        "title": "Regreso con público y ¿máscara?",
+        "link": "https://as.com/futbol/regreso-con-publico-y-mascara-f202612-n",
+        "rejections": 2,
+        "reason": "Routine training update and speculation regarding whether goalkeeper Joan García will wear a protective mask in an upcoming match."
+      },
+      "title:regreso con público y ¿máscara": {
+        "title": "Regreso con público y ¿máscara?",
+        "link": "https://as.com/futbol/regreso-con-publico-y-mascara-f202612-n",
+        "rejections": 2,
+        "reason": "Routine training update and speculation regarding whether goalkeeper Joan García will wear a protective mask in an upcoming match."
       }
     }
-  },
-  "https://football-italia.net/juventus-zhegrova-january-exit-2-futures-uncer": {
-    "title": "Juventus: Zhegrova seeks January exit, two more players face uncertain futures",
-    "normalized_title": "juventus zhegrova seeks january exit two more players face uncertain futures",
-    "source": "Football Italia",
-    "published": "2026-12-22T11:03:43+00:00",
-    "sent_at": "2026-12-22T11:11:12.982741+00:00"
   },
   "https://football-italia.net/ausilio-snubs-man-united-and-ready-tottenham": {
     "title": "Report Ausilio snubs Man United and is ready for Tottenham",
@@ -42831,5 +42878,19 @@
     "source": "AS - Real Madrid",
     "published": "2026-12-29T10:52:23+00:00",
     "sent_at": "2026-12-29T10:56:16.569133+00:00"
+  },
+  "https://football-italia.net/report-kone-could-help-roma-land-garnacho-deal": {
+    "title": "Report: Kone could help Roma land Garnacho deal with Chelsea",
+    "normalized_title": "report kone could help roma land garnacho deal with chelsea",
+    "source": "Football Italia",
+    "published": "2026-12-29T10:53:48+00:00",
+    "sent_at": "2026-12-29T11:11:28.214745+00:00"
+  },
+  "https://www.footballfancast.com/fulham-considering-move-for-vitor-pereira-manager-eddie-howe": {
+    "title": "Fulham considering move for 3-4-2-1 Howe alternative who's won eight trophies",
+    "normalized_title": "fulham considering move for 3-4-2-1 howe alternative whos won eight trophies",
+    "source": "FootballFanCast",
+    "published": "2026-12-29T11:10:18+00:00",
+    "sent_at": "2026-12-29T11:11:43.161999+00:00"
   }
 }
