@@ -24292,32 +24292,60 @@
         "last_reason": "Routine post-match interview and match reactions do not meet the publication threshold."
       },
       "url:https://www.football365.com/news/everton-0-0-man-city-premier-league-haaland-tarkowski-rulli-donnarumma": {
-        "count": 1,
+        "count": 2,
         "title": "Man City escape as Everton go from floor to ceiling in three days",
         "link": "https://www.football365.com/news/everton-0-0-man-city-premier-league-haaland-tarkowski-rulli-donnarumma",
-        "last_score": 28,
-        "last_reason": "Generic match analysis and opinion piece about a recent game, lacking major news value."
+        "last_score": 48,
+        "last_reason": "Routine match report following a draw, lacks major tournament-altering news or disciplinary actions."
       },
       "title:man city escape as everton go from floor to ceiling in three days": {
-        "count": 1,
+        "count": 2,
         "title": "Man City escape as Everton go from floor to ceiling in three days",
         "link": "https://www.football365.com/news/everton-0-0-man-city-premier-league-haaland-tarkowski-rulli-donnarumma",
-        "last_score": 28,
-        "last_reason": "Generic match analysis and opinion piece about a recent game, lacking major news value."
+        "last_score": 48,
+        "last_reason": "Routine match report following a draw, lacks major tournament-altering news or disciplinary actions."
       },
       "url:https://www.bbc.co.uk/sport/football/videos/c6grry2y9x7go": {
-        "count": 1,
+        "count": 2,
         "title": "David Moyes post-match interview - Everton 0-0 Manchester City",
         "link": "https://www.bbc.co.uk/sport/football/videos/c6grry2y9x7go",
-        "last_score": 38,
-        "last_reason": "Routine post-match interview which does not meet the publication threshold."
+        "last_score": 23,
+        "last_reason": "Routine post-match manager interview, explicitly excluded under editorial guidelines."
       },
       "title:david moyes post-match interview - everton 0-0 manchester city": {
-        "count": 1,
+        "count": 2,
         "title": "David Moyes post-match interview - Everton 0-0 Manchester City",
         "link": "https://www.bbc.co.uk/sport/football/videos/c6grry2y9x7go",
-        "last_score": 38,
-        "last_reason": "Routine post-match interview which does not meet the publication threshold."
+        "last_score": 23,
+        "last_reason": "Routine post-match manager interview, explicitly excluded under editorial guidelines."
+      },
+      "url:https://www.cbssports.com/soccer/news/brighton-miss-chance-premier-league-title-race-draw-at-tottenham": {
+        "count": 1,
+        "title": "Brighton miss chance to establish place in Premier League title race with draw at Tottenham",
+        "link": "https://www.cbssports.com/soccer/news/brighton-miss-chance-premier-league-title-race-draw-at-tottenham",
+        "last_score": 35,
+        "last_reason": "Routine match report and generic title race commentary without major news significance."
+      },
+      "title:brighton miss chance to establish place in premier league title race with draw at tottenham": {
+        "count": 1,
+        "title": "Brighton miss chance to establish place in Premier League title race with draw at Tottenham",
+        "link": "https://www.cbssports.com/soccer/news/brighton-miss-chance-premier-league-title-race-draw-at-tottenham",
+        "last_score": 35,
+        "last_reason": "Routine match report and generic title race commentary without major news significance."
+      },
+      "url:https://frenchfootballweekly.com/2026/12/29/mu-mauricio-pochettino-says-more-about-the-winter-transfer-window": {
+        "count": 1,
+        "title": "MU: Mauricio Pochettino says more about the winter transfer window",
+        "link": "https://frenchfootballweekly.com/2026/12/29/mu-mauricio-pochettino-says-more-about-the-winter-transfer-window",
+        "last_score": 45,
+        "last_reason": "Vague transfer comments and routine manager statements about the winter window without confirmed bids or signed contracts."
+      },
+      "title:mu mauricio pochettino says more about the winter transfer window": {
+        "count": 1,
+        "title": "MU: Mauricio Pochettino says more about the winter transfer window",
+        "link": "https://frenchfootballweekly.com/2026/12/29/mu-mauricio-pochettino-says-more-about-the-winter-transfer-window",
+        "last_score": 45,
+        "last_reason": "Vague transfer comments and routine manager statements about the winter window without confirmed bids or signed contracts."
       }
     },
     "blacklist": {
@@ -44576,6 +44604,30 @@
         "link": "https://www.bbc.co.uk/sport/football/videos/cqy778x833v4o",
         "rejections": 2,
         "reason": "Routine post-match interview and match reactions do not meet the publication threshold."
+      },
+      "url:https://www.football365.com/news/everton-0-0-man-city-premier-league-haaland-tarkowski-rulli-donnarumma": {
+        "title": "Man City escape as Everton go from floor to ceiling in three days",
+        "link": "https://www.football365.com/news/everton-0-0-man-city-premier-league-haaland-tarkowski-rulli-donnarumma",
+        "rejections": 2,
+        "reason": "Routine match report following a draw, lacks major tournament-altering news or disciplinary actions."
+      },
+      "title:man city escape as everton go from floor to ceiling in three days": {
+        "title": "Man City escape as Everton go from floor to ceiling in three days",
+        "link": "https://www.football365.com/news/everton-0-0-man-city-premier-league-haaland-tarkowski-rulli-donnarumma",
+        "rejections": 2,
+        "reason": "Routine match report following a draw, lacks major tournament-altering news or disciplinary actions."
+      },
+      "url:https://www.bbc.co.uk/sport/football/videos/c6grry2y9x7go": {
+        "title": "David Moyes post-match interview - Everton 0-0 Manchester City",
+        "link": "https://www.bbc.co.uk/sport/football/videos/c6grry2y9x7go",
+        "rejections": 2,
+        "reason": "Routine post-match manager interview, explicitly excluded under editorial guidelines."
+      },
+      "title:david moyes post-match interview - everton 0-0 manchester city": {
+        "title": "David Moyes post-match interview - Everton 0-0 Manchester City",
+        "link": "https://www.bbc.co.uk/sport/football/videos/c6grry2y9x7go",
+        "rejections": 2,
+        "reason": "Routine post-match manager interview, explicitly excluded under editorial guidelines."
       }
     }
   },
@@ -46671,5 +46723,12 @@
     "source": "Football365",
     "published": "2026-12-29T23:07:39+00:00",
     "sent_at": "2026-12-29T23:16:12.853758+00:00"
+  },
+  "https://www.bbc.co.uk/sport/football/articles/cqrkkn8jzlgpo": {
+    "title": "Leeds in dreamland as Farke 'inspired' by 'massive club'",
+    "normalized_title": "leeds in dreamland as farke inspired by massive club",
+    "source": "BBC Sport",
+    "published": "2026-12-29T23:12:26+00:00",
+    "sent_at": "2026-12-29T23:21:06.328502+00:00"
   }
 }
