@@ -24320,32 +24320,32 @@
         "last_reason": "Routine post-match manager interview, explicitly excluded under editorial guidelines."
       },
       "url:https://www.cbssports.com/soccer/news/brighton-miss-chance-premier-league-title-race-draw-at-tottenham": {
-        "count": 1,
+        "count": 2,
         "title": "Brighton miss chance to establish place in Premier League title race with draw at Tottenham",
         "link": "https://www.cbssports.com/soccer/news/brighton-miss-chance-premier-league-title-race-draw-at-tottenham",
-        "last_score": 35,
-        "last_reason": "Routine match report and generic title race commentary without major news significance."
+        "last_score": 40,
+        "last_reason": "Routine match report and post-match commentary without exceptional news value."
       },
       "title:brighton miss chance to establish place in premier league title race with draw at tottenham": {
-        "count": 1,
+        "count": 2,
         "title": "Brighton miss chance to establish place in Premier League title race with draw at Tottenham",
         "link": "https://www.cbssports.com/soccer/news/brighton-miss-chance-premier-league-title-race-draw-at-tottenham",
-        "last_score": 35,
-        "last_reason": "Routine match report and generic title race commentary without major news significance."
+        "last_score": 40,
+        "last_reason": "Routine match report and post-match commentary without exceptional news value."
       },
       "url:https://frenchfootballweekly.com/2026/12/29/mu-mauricio-pochettino-says-more-about-the-winter-transfer-window": {
-        "count": 1,
+        "count": 2,
         "title": "MU: Mauricio Pochettino says more about the winter transfer window",
         "link": "https://frenchfootballweekly.com/2026/12/29/mu-mauricio-pochettino-says-more-about-the-winter-transfer-window",
-        "last_score": 45,
-        "last_reason": "Vague transfer comments and routine manager statements about the winter window without confirmed bids or signed contracts."
+        "last_score": 50,
+        "last_reason": "Vague transfer comments and speculation without concrete bids, agreements, or official announcements."
       },
       "title:mu mauricio pochettino says more about the winter transfer window": {
-        "count": 1,
+        "count": 2,
         "title": "MU: Mauricio Pochettino says more about the winter transfer window",
         "link": "https://frenchfootballweekly.com/2026/12/29/mu-mauricio-pochettino-says-more-about-the-winter-transfer-window",
-        "last_score": 45,
-        "last_reason": "Vague transfer comments and routine manager statements about the winter window without confirmed bids or signed contracts."
+        "last_score": 50,
+        "last_reason": "Vague transfer comments and speculation without concrete bids, agreements, or official announcements."
       }
     },
     "blacklist": {
@@ -44628,6 +44628,30 @@
         "link": "https://www.bbc.co.uk/sport/football/videos/c6grry2y9x7go",
         "rejections": 2,
         "reason": "Routine post-match manager interview, explicitly excluded under editorial guidelines."
+      },
+      "url:https://www.cbssports.com/soccer/news/brighton-miss-chance-premier-league-title-race-draw-at-tottenham": {
+        "title": "Brighton miss chance to establish place in Premier League title race with draw at Tottenham",
+        "link": "https://www.cbssports.com/soccer/news/brighton-miss-chance-premier-league-title-race-draw-at-tottenham",
+        "rejections": 2,
+        "reason": "Routine match report and post-match commentary without exceptional news value."
+      },
+      "title:brighton miss chance to establish place in premier league title race with draw at tottenham": {
+        "title": "Brighton miss chance to establish place in Premier League title race with draw at Tottenham",
+        "link": "https://www.cbssports.com/soccer/news/brighton-miss-chance-premier-league-title-race-draw-at-tottenham",
+        "rejections": 2,
+        "reason": "Routine match report and post-match commentary without exceptional news value."
+      },
+      "url:https://frenchfootballweekly.com/2026/12/29/mu-mauricio-pochettino-says-more-about-the-winter-transfer-window": {
+        "title": "MU: Mauricio Pochettino says more about the winter transfer window",
+        "link": "https://frenchfootballweekly.com/2026/12/29/mu-mauricio-pochettino-says-more-about-the-winter-transfer-window",
+        "rejections": 2,
+        "reason": "Vague transfer comments and speculation without concrete bids, agreements, or official announcements."
+      },
+      "title:mu mauricio pochettino says more about the winter transfer window": {
+        "title": "MU: Mauricio Pochettino says more about the winter transfer window",
+        "link": "https://frenchfootballweekly.com/2026/12/29/mu-mauricio-pochettino-says-more-about-the-winter-transfer-window",
+        "rejections": 2,
+        "reason": "Vague transfer comments and speculation without concrete bids, agreements, or official announcements."
       }
     }
   },
