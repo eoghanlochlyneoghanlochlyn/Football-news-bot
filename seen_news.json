@@ -22990,32 +22990,46 @@
         "last_reason": "Generic pundit opinion and transfer speculation regarding Manchester United sales, lacking formal club decisions or official news."
       },
       "url:https://football-italia.net/del-pieros-idea-reduce-football-teams-10-men": {
-        "count": 1,
+        "count": 2,
         "title": "Del Piero’s audacious idea of reducing football teams to 10 men",
         "link": "https://football-italia.net/del-pieros-idea-reduce-football-teams-10-men",
-        "last_score": 50,
-        "last_reason": "Alessandro Del Piero's panel suggestion is a generic opinion and idea for the future rather than a binding governance or rule change."
+        "last_score": 40,
+        "last_reason": "An opinion/proposal discussed at a panel about changing team sizes to 10 men, lacking official rule change action."
       },
       "title:del pieros audacious idea of reducing football teams to 10 men": {
-        "count": 1,
+        "count": 2,
         "title": "Del Piero’s audacious idea of reducing football teams to 10 men",
         "link": "https://football-italia.net/del-pieros-idea-reduce-football-teams-10-men",
-        "last_score": 50,
-        "last_reason": "Alessandro Del Piero's panel suggestion is a generic opinion and idea for the future rather than a binding governance or rule change."
+        "last_score": 40,
+        "last_reason": "An opinion/proposal discussed at a panel about changing team sizes to 10 men, lacking official rule change action."
       },
       "url:https://frenchfootballweekly.com/2026/12/29/we-lost-points-because-of-mano-negra-jose-mourinho-still-cries-conspiracy-against-real-madrid": {
-        "count": 1,
+        "count": 2,
         "title": "“We lost points because of mano negra”: José Mourinho still cries conspiracy against Real Madrid",
         "link": "https://frenchfootballweekly.com/2026/12/29/we-lost-points-because-of-mano-negra-jose-mourinho-still-cries-conspiracy-against-real-madrid",
-        "last_score": 48,
-        "last_reason": "Routine post-match press conference comments and generic conspiracy complaints do not meet the news threshold."
+        "last_score": 38,
+        "last_reason": "Routine post-match press conference quotes and complaints from a manager regarding refereeing."
       },
       "title:we lost points because of mano negra josé mourinho still cries conspiracy against real madrid": {
-        "count": 1,
+        "count": 2,
         "title": "“We lost points because of mano negra”: José Mourinho still cries conspiracy against Real Madrid",
         "link": "https://frenchfootballweekly.com/2026/12/29/we-lost-points-because-of-mano-negra-jose-mourinho-still-cries-conspiracy-against-real-madrid",
-        "last_score": 48,
-        "last_reason": "Routine post-match press conference comments and generic conspiracy complaints do not meet the news threshold."
+        "last_score": 38,
+        "last_reason": "Routine post-match press conference quotes and complaints from a manager regarding refereeing."
+      },
+      "url:https://www.football365.com/news/man-utd-sign-championship-defender-shock-january-transfer-three-reasons": {
+        "count": 1,
+        "title": "Man Utd to sign Championship defender in shock January transfer on one condition for THREE reasons",
+        "link": "https://www.football365.com/news/man-utd-sign-championship-defender-shock-january-transfer-three-reasons",
+        "last_score": 28,
+        "last_reason": "Vague speculation and conditional transfer rumour involving Manchester United."
+      },
+      "title:man utd to sign championship defender in shock january transfer on one condition for three reasons": {
+        "count": 1,
+        "title": "Man Utd to sign Championship defender in shock January transfer on one condition for THREE reasons",
+        "link": "https://www.football365.com/news/man-utd-sign-championship-defender-shock-january-transfer-three-reasons",
+        "last_score": 28,
+        "last_reason": "Vague speculation and conditional transfer rumour involving Manchester United."
       }
     },
     "blacklist": {
@@ -42170,22 +42184,32 @@
         "link": "https://www.football365.com/news/man-utd-rooney-zirkzee-mount-martinez-sell-january-bellingham-spearhead",
         "rejections": 2,
         "reason": "Generic pundit opinion and transfer speculation regarding Manchester United sales, lacking formal club decisions or official news."
+      },
+      "url:https://football-italia.net/del-pieros-idea-reduce-football-teams-10-men": {
+        "title": "Del Piero’s audacious idea of reducing football teams to 10 men",
+        "link": "https://football-italia.net/del-pieros-idea-reduce-football-teams-10-men",
+        "rejections": 2,
+        "reason": "An opinion/proposal discussed at a panel about changing team sizes to 10 men, lacking official rule change action."
+      },
+      "title:del pieros audacious idea of reducing football teams to 10 men": {
+        "title": "Del Piero’s audacious idea of reducing football teams to 10 men",
+        "link": "https://football-italia.net/del-pieros-idea-reduce-football-teams-10-men",
+        "rejections": 2,
+        "reason": "An opinion/proposal discussed at a panel about changing team sizes to 10 men, lacking official rule change action."
+      },
+      "url:https://frenchfootballweekly.com/2026/12/29/we-lost-points-because-of-mano-negra-jose-mourinho-still-cries-conspiracy-against-real-madrid": {
+        "title": "“We lost points because of mano negra”: José Mourinho still cries conspiracy against Real Madrid",
+        "link": "https://frenchfootballweekly.com/2026/12/29/we-lost-points-because-of-mano-negra-jose-mourinho-still-cries-conspiracy-against-real-madrid",
+        "rejections": 2,
+        "reason": "Routine post-match press conference quotes and complaints from a manager regarding refereeing."
+      },
+      "title:we lost points because of mano negra josé mourinho still cries conspiracy against real madrid": {
+        "title": "“We lost points because of mano negra”: José Mourinho still cries conspiracy against Real Madrid",
+        "link": "https://frenchfootballweekly.com/2026/12/29/we-lost-points-because-of-mano-negra-jose-mourinho-still-cries-conspiracy-against-real-madrid",
+        "rejections": 2,
+        "reason": "Routine post-match press conference quotes and complaints from a manager regarding refereeing."
       }
     }
-  },
-  "https://football-italia.net/report-juventus-set-for-another-gk-overhaul": {
-    "title": "Report: Juventus set for another goalkeeping overhaul with Vicario and Palmisani",
-    "normalized_title": "report juventus set for another goalkeeping overhaul with vicario and palmisani",
-    "source": "Football Italia",
-    "published": "2026-12-22T15:14:40+00:00",
-    "sent_at": "2026-12-22T15:21:11.190611+00:00"
-  },
-  "https://www.football365.com/news/sky-sports-confirm-decision-man-utd-just-made-hijacking-richarlison-transfer": {
-    "title": "Sky Sports confirm decision Man Utd just made on hijacking Richarlison transfer",
-    "normalized_title": "sky sports confirm decision man utd just made on hijacking richarlison transfer",
-    "source": "Football365",
-    "published": "2026-12-22T15:19:02+00:00",
-    "sent_at": "2026-12-22T15:21:19.280357+00:00"
   },
   "https://football-italia.net/liverpool-close-door-on-leoni-serie-a-return": {
     "title": "Liverpool close door on immediate Serie A return for Italy talent Leoni",
