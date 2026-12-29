@@ -23830,18 +23830,32 @@
         "last_reason": "Routine transfer speculation regarding growing reports of interest and potential bids without a confirmed agreement."
       },
       "url:https://bulinews.com/arsenal-liverpool-and-man-united-reportedly-inquire-for-dortmund-jobe-bellingham": {
-        "count": 1,
+        "count": 2,
         "title": "Arsenal, Liverpool and Man United reportedly inquire for Dortmund's Jobe Bellingham",
         "link": "https://bulinews.com/arsenal-liverpool-and-man-united-reportedly-inquire-for-dortmund-jobe-bellingham",
         "last_score": 53,
-        "last_reason": "Vague enquiries from multiple clubs for Jobe Bellingham represent routine transfer speculation without concrete bids."
+        "last_reason": "Vague and routine transfer speculation regarding inquiries for Borussia Dortmund's Jobe Bellingham."
       },
       "title:arsenal liverpool and man united reportedly inquire for dortmunds jobe bellingham": {
-        "count": 1,
+        "count": 2,
         "title": "Arsenal, Liverpool and Man United reportedly inquire for Dortmund's Jobe Bellingham",
         "link": "https://bulinews.com/arsenal-liverpool-and-man-united-reportedly-inquire-for-dortmund-jobe-bellingham",
         "last_score": 53,
-        "last_reason": "Vague enquiries from multiple clubs for Jobe Bellingham represent routine transfer speculation without concrete bids."
+        "last_reason": "Vague and routine transfer speculation regarding inquiries for Borussia Dortmund's Jobe Bellingham."
+      },
+      "url:https://football-italia.net/hibernian-striker-elding-on-bologna-wish-list": {
+        "count": 1,
+        "title": "Hibernian striker Elding on Bologna wish list after Atalanta report",
+        "link": "https://football-italia.net/hibernian-striker-elding-on-bologna-wish-list",
+        "last_score": 60,
+        "last_reason": "Routine transfer speculation linking Hibernian striker Owen Elding with interest from Serie A clubs like Bologna and Atalanta."
+      },
+      "title:hibernian striker elding on bologna wish list after atalanta report": {
+        "count": 1,
+        "title": "Hibernian striker Elding on Bologna wish list after Atalanta report",
+        "link": "https://football-italia.net/hibernian-striker-elding-on-bologna-wish-list",
+        "last_score": 60,
+        "last_reason": "Routine transfer speculation linking Hibernian striker Owen Elding with interest from Serie A clubs like Bologna and Atalanta."
       }
     },
     "blacklist": {
@@ -43704,6 +43718,18 @@
         "link": "https://www.101greatgoals.com/football/premier-league/watch-omar-marmoush-fires-tottenham-ahead-against-brighton",
         "rejections": 2,
         "reason": "Routine match video highlight, which is excluded under editorial guidelines."
+      },
+      "url:https://bulinews.com/arsenal-liverpool-and-man-united-reportedly-inquire-for-dortmund-jobe-bellingham": {
+        "title": "Arsenal, Liverpool and Man United reportedly inquire for Dortmund's Jobe Bellingham",
+        "link": "https://bulinews.com/arsenal-liverpool-and-man-united-reportedly-inquire-for-dortmund-jobe-bellingham",
+        "rejections": 2,
+        "reason": "Vague and routine transfer speculation regarding inquiries for Borussia Dortmund's Jobe Bellingham."
+      },
+      "title:arsenal liverpool and man united reportedly inquire for dortmunds jobe bellingham": {
+        "title": "Arsenal, Liverpool and Man United reportedly inquire for Dortmund's Jobe Bellingham",
+        "link": "https://bulinews.com/arsenal-liverpool-and-man-united-reportedly-inquire-for-dortmund-jobe-bellingham",
+        "rejections": 2,
+        "reason": "Vague and routine transfer speculation regarding inquiries for Borussia Dortmund's Jobe Bellingham."
       }
     }
   },
