@@ -26147,32 +26147,74 @@
         "last_reason": "Match report and player ratings for a routine fixture, which falls outside our scope."
       },
       "url:https://thehardtackle.com/transfer-news/2026/12/30/jose-mourinho-blocks-alvaro-carreras-exit-amid-chelsea-liverpool-links": {
-        "count": 1,
+        "count": 2,
         "title": "Jose Mourinho blocks Alvaro Carreras exit amid Chelsea, Liverpool links",
         "link": "https://thehardtackle.com/transfer-news/2026/12/30/jose-mourinho-blocks-alvaro-carreras-exit-amid-chelsea-liverpool-links",
-        "last_score": 53,
+        "last_score": 43,
         "last_reason": "Routine transfer speculation linking a player with Premier League clubs without a confirmed bid or agreement."
       },
       "title:jose mourinho blocks alvaro carreras exit amid chelsea liverpool links": {
-        "count": 1,
+        "count": 2,
         "title": "Jose Mourinho blocks Alvaro Carreras exit amid Chelsea, Liverpool links",
         "link": "https://thehardtackle.com/transfer-news/2026/12/30/jose-mourinho-blocks-alvaro-carreras-exit-amid-chelsea-liverpool-links",
-        "last_score": 53,
+        "last_score": 43,
         "last_reason": "Routine transfer speculation linking a player with Premier League clubs without a confirmed bid or agreement."
       },
       "url:https://thehardtackle.com/reactions/marko-arnautovic-tells-declan-rice-to-join-barcelona-or-real-madrid": {
-        "count": 1,
+        "count": 2,
         "title": "Marko Arnautovic tells Declan Rice to join Barcelona or Real Madrid",
         "link": "https://thehardtackle.com/reactions/marko-arnautovic-tells-declan-rice-to-join-barcelona-or-real-madrid",
-        "last_score": 28,
-        "last_reason": "Generic opinion and commentary from a player about another player's career choices, lacking news value."
+        "last_score": 33,
+        "last_reason": "Generic opinion and player commentary regarding another player's potential career move."
       },
       "title:marko arnautovic tells declan rice to join barcelona or real madrid": {
-        "count": 1,
+        "count": 2,
         "title": "Marko Arnautovic tells Declan Rice to join Barcelona or Real Madrid",
         "link": "https://thehardtackle.com/reactions/marko-arnautovic-tells-declan-rice-to-join-barcelona-or-real-madrid",
-        "last_score": 28,
-        "last_reason": "Generic opinion and commentary from a player about another player's career choices, lacking news value."
+        "last_score": 33,
+        "last_reason": "Generic opinion and player commentary regarding another player's potential career move."
+      },
+      "url:https://thehardtackle.com/news/2026/12/30/fulham-line-up-michael-carrick-to-replace-alvaro-arbeloa": {
+        "count": 1,
+        "title": "Fulham line up Michael Carrick to replace Alvaro Arbeloa",
+        "link": "https://thehardtackle.com/news/2026/12/30/fulham-line-up-michael-carrick-to-replace-alvaro-arbeloa",
+        "last_score": 40,
+        "last_reason": "Speculative managerial link without any official club confirmation or decisive negotiation."
+      },
+      "title:fulham line up michael carrick to replace alvaro arbeloa": {
+        "count": 1,
+        "title": "Fulham line up Michael Carrick to replace Alvaro Arbeloa",
+        "link": "https://thehardtackle.com/news/2026/12/30/fulham-line-up-michael-carrick-to-replace-alvaro-arbeloa",
+        "last_score": 40,
+        "last_reason": "Speculative managerial link without any official club confirmation or decisive negotiation."
+      },
+      "url:https://thehardtackle.com/news/2026/12/30/tiago-pinto-closing-in-on-joining-manchester-united-as-new-sporting-director": {
+        "count": 1,
+        "title": "Tiago Pinto closing in on joining Manchester United as new sporting director",
+        "link": "https://thehardtackle.com/news/2026/12/30/tiago-pinto-closing-in-on-joining-manchester-united-as-new-sporting-director",
+        "last_score": 53,
+        "last_reason": "Contradictory and speculative report regarding a potential sporting director appointment."
+      },
+      "title:tiago pinto closing in on joining manchester united as new sporting director": {
+        "count": 1,
+        "title": "Tiago Pinto closing in on joining Manchester United as new sporting director",
+        "link": "https://thehardtackle.com/news/2026/12/30/tiago-pinto-closing-in-on-joining-manchester-united-as-new-sporting-director",
+        "last_score": 53,
+        "last_reason": "Contradictory and speculative report regarding a potential sporting director appointment."
+      },
+      "url:https://frenchfootballweekly.com/2026/12/30/hes-not-good-enough-roberto-de-zerbi-dismisses-omar-marmoush-from-tottenham": {
+        "count": 1,
+        "title": "“He’s not good enough”: Roberto De Zerbi dismisses Omar Marmoush from Tottenham!",
+        "link": "https://frenchfootballweekly.com/2026/12/30/hes-not-good-enough-roberto-de-zerbi-dismisses-omar-marmoush-from-tottenham",
+        "last_score": 30,
+        "last_reason": "Speculative and opinion-based report concerning a player's future at a club."
+      },
+      "title:hes not good enough roberto de zerbi dismisses omar marmoush from tottenham": {
+        "count": 1,
+        "title": "“He’s not good enough”: Roberto De Zerbi dismisses Omar Marmoush from Tottenham!",
+        "link": "https://frenchfootballweekly.com/2026/12/30/hes-not-good-enough-roberto-de-zerbi-dismisses-omar-marmoush-from-tottenham",
+        "last_score": 30,
+        "last_reason": "Speculative and opinion-based report concerning a player's future at a club."
       }
     },
     "blacklist": {
@@ -48003,6 +48045,30 @@
         "link": "https://thehardtackle.com/round-up/2026/12/30/everton-0-0-manchester-city-report-and-player-ratings-from-a-drab-draw",
         "rejections": 2,
         "reason": "Match report and player ratings for a routine fixture, which falls outside our scope."
+      },
+      "url:https://thehardtackle.com/transfer-news/2026/12/30/jose-mourinho-blocks-alvaro-carreras-exit-amid-chelsea-liverpool-links": {
+        "title": "Jose Mourinho blocks Alvaro Carreras exit amid Chelsea, Liverpool links",
+        "link": "https://thehardtackle.com/transfer-news/2026/12/30/jose-mourinho-blocks-alvaro-carreras-exit-amid-chelsea-liverpool-links",
+        "rejections": 2,
+        "reason": "Routine transfer speculation linking a player with Premier League clubs without a confirmed bid or agreement."
+      },
+      "title:jose mourinho blocks alvaro carreras exit amid chelsea liverpool links": {
+        "title": "Jose Mourinho blocks Alvaro Carreras exit amid Chelsea, Liverpool links",
+        "link": "https://thehardtackle.com/transfer-news/2026/12/30/jose-mourinho-blocks-alvaro-carreras-exit-amid-chelsea-liverpool-links",
+        "rejections": 2,
+        "reason": "Routine transfer speculation linking a player with Premier League clubs without a confirmed bid or agreement."
+      },
+      "url:https://thehardtackle.com/reactions/marko-arnautovic-tells-declan-rice-to-join-barcelona-or-real-madrid": {
+        "title": "Marko Arnautovic tells Declan Rice to join Barcelona or Real Madrid",
+        "link": "https://thehardtackle.com/reactions/marko-arnautovic-tells-declan-rice-to-join-barcelona-or-real-madrid",
+        "rejections": 2,
+        "reason": "Generic opinion and player commentary regarding another player's potential career move."
+      },
+      "title:marko arnautovic tells declan rice to join barcelona or real madrid": {
+        "title": "Marko Arnautovic tells Declan Rice to join Barcelona or Real Madrid",
+        "link": "https://thehardtackle.com/reactions/marko-arnautovic-tells-declan-rice-to-join-barcelona-or-real-madrid",
+        "rejections": 2,
+        "reason": "Generic opinion and player commentary regarding another player's potential career move."
       }
     }
   },
