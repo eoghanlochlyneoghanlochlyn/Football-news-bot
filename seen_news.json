@@ -24873,18 +24873,18 @@
         "last_reason": "Generic opinion and commentary on a player without a distinct news event."
       },
       "url:https://www.caughtoffside.com/2026/12/30/romano-explains-man-united-stance-england-international-tomori": {
-        "count": 1,
+        "count": 2,
         "title": "Romano explains Man United stance after being offered England international Tomori",
         "link": "https://www.caughtoffside.com/2026/12/30/romano-explains-man-united-stance-england-international-tomori",
-        "last_score": 66,
-        "last_reason": "Recycled transfer speculation and agent offerings dismissed by the journalist as not actively progressing."
+        "last_score": 53,
+        "last_reason": "The report describes a speculative offer and explicitly notes that Manchester United are not actively pursuing the transfer."
       },
       "title:romano explains man united stance after being offered england international tomori": {
-        "count": 1,
+        "count": 2,
         "title": "Romano explains Man United stance after being offered England international Tomori",
         "link": "https://www.caughtoffside.com/2026/12/30/romano-explains-man-united-stance-england-international-tomori",
-        "last_score": 66,
-        "last_reason": "Recycled transfer speculation and agent offerings dismissed by the journalist as not actively progressing."
+        "last_score": 53,
+        "last_reason": "The report describes a speculative offer and explicitly notes that Manchester United are not actively pursuing the transfer."
       },
       "url:https://www.footballfancast.com/because-of-soucek-no-one-is-talking-about-magassa-west-ham": {
         "count": 2,
@@ -24957,18 +24957,46 @@
         "last_reason": "Generic evergreen opinion piece on environmental resolutions."
       },
       "url:https://frenchfootballweekly.com/2026/12/30/lucas-hernandez-psg-its-the-best-club-of-my-career": {
-        "count": 1,
+        "count": 2,
         "title": "Lucas Hernandez: “PSG? It’s the best club of my career”",
         "link": "https://frenchfootballweekly.com/2026/12/30/lucas-hernandez-psg-its-the-best-club-of-my-career",
-        "last_score": 43,
-        "last_reason": "Routine player interview quotes expressing personal opinion about their club."
+        "last_score": 28,
+        "last_reason": "Consists of a routine player quote expressing personal sentiment rather than any material news."
       },
       "title:lucas hernandez psg its the best club of my career": {
-        "count": 1,
+        "count": 2,
         "title": "Lucas Hernandez: “PSG? It’s the best club of my career”",
         "link": "https://frenchfootballweekly.com/2026/12/30/lucas-hernandez-psg-its-the-best-club-of-my-career",
-        "last_score": 43,
-        "last_reason": "Routine player interview quotes expressing personal opinion about their club."
+        "last_score": 28,
+        "last_reason": "Consists of a routine player quote expressing personal sentiment rather than any material news."
+      },
+      "url:https://www.caughtoffside.com/2026/12/30/liverpool-could-sanction-january-exit-for-out-of-favour-winger": {
+        "count": 1,
+        "title": "Liverpool could sanction January exit for out-of-favour winger struggling for minutes",
+        "link": "https://www.caughtoffside.com/2026/12/30/liverpool-could-sanction-january-exit-for-out-of-favour-winger",
+        "last_score": 58,
+        "last_reason": "Involves preliminary agent discussions and tentative interest without any confirmed bid, advanced negotiation, or official agreement."
+      },
+      "title:liverpool could sanction january exit for out-of-favour winger struggling for minutes": {
+        "count": 1,
+        "title": "Liverpool could sanction January exit for out-of-favour winger struggling for minutes",
+        "link": "https://www.caughtoffside.com/2026/12/30/liverpool-could-sanction-january-exit-for-out-of-favour-winger",
+        "last_score": 58,
+        "last_reason": "Involves preliminary agent discussions and tentative interest without any confirmed bid, advanced negotiation, or official agreement."
+      },
+      "url:https://football-italia.net/todays-papers-donnarumma-inter-chiesa-roma": {
+        "count": 1,
+        "title": "Today’s Papers – Donnarumma closer to Inter, Chiesa wants Roma move",
+        "link": "https://football-italia.net/todays-papers-donnarumma-inter-chiesa-roma",
+        "last_score": 38,
+        "last_reason": "A general newspaper round-up containing various unverified transfer rumours and speculative links rather than confirmed news."
+      },
+      "title:todays papers – donnarumma closer to inter chiesa wants roma move": {
+        "count": 1,
+        "title": "Today’s Papers – Donnarumma closer to Inter, Chiesa wants Roma move",
+        "link": "https://football-italia.net/todays-papers-donnarumma-inter-chiesa-roma",
+        "last_score": 38,
+        "last_reason": "A general newspaper round-up containing various unverified transfer rumours and speculative links rather than confirmed news."
       }
     },
     "blacklist": {
@@ -45767,6 +45795,30 @@
         "link": "https://www.football365.com/news/what-should-footballs-environmental-new-years-resolutions-be-2027",
         "rejections": 2,
         "reason": "Generic evergreen opinion piece on environmental resolutions."
+      },
+      "url:https://www.caughtoffside.com/2026/12/30/romano-explains-man-united-stance-england-international-tomori": {
+        "title": "Romano explains Man United stance after being offered England international Tomori",
+        "link": "https://www.caughtoffside.com/2026/12/30/romano-explains-man-united-stance-england-international-tomori",
+        "rejections": 2,
+        "reason": "The report describes a speculative offer and explicitly notes that Manchester United are not actively pursuing the transfer."
+      },
+      "title:romano explains man united stance after being offered england international tomori": {
+        "title": "Romano explains Man United stance after being offered England international Tomori",
+        "link": "https://www.caughtoffside.com/2026/12/30/romano-explains-man-united-stance-england-international-tomori",
+        "rejections": 2,
+        "reason": "The report describes a speculative offer and explicitly notes that Manchester United are not actively pursuing the transfer."
+      },
+      "url:https://frenchfootballweekly.com/2026/12/30/lucas-hernandez-psg-its-the-best-club-of-my-career": {
+        "title": "Lucas Hernandez: “PSG? It’s the best club of my career”",
+        "link": "https://frenchfootballweekly.com/2026/12/30/lucas-hernandez-psg-its-the-best-club-of-my-career",
+        "rejections": 2,
+        "reason": "Consists of a routine player quote expressing personal sentiment rather than any material news."
+      },
+      "title:lucas hernandez psg its the best club of my career": {
+        "title": "Lucas Hernandez: “PSG? It’s the best club of my career”",
+        "link": "https://frenchfootballweekly.com/2026/12/30/lucas-hernandez-psg-its-the-best-club-of-my-career",
+        "rejections": 2,
+        "reason": "Consists of a routine player quote expressing personal sentiment rather than any material news."
       }
     }
   },
