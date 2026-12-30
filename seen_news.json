@@ -27561,32 +27561,32 @@
         "last_reason": "Routine post-match manager praise and generic quotes."
       },
       "url:https://as.com/us/videos/as-mundial/as-mundial-30-de-diciembre-la-tragedia-alcanza-el-futbol-mercado-de-fichajes-invernal-f202612-v": {
-        "count": 1,
+        "count": 2,
         "title": "AS Mundial |30 de diciembre: La tragedia alcanza el fútbol, Mercado de fichajes invernal...",
         "link": "https://as.com/us/videos/as-mundial/as-mundial-30-de-diciembre-la-tragedia-alcanza-el-futbol-mercado-de-fichajes-invernal-f202612-v",
         "last_score": 15,
-        "last_reason": "General daily round-up show promotion rather than a specific breaking news story."
+        "last_reason": "Generic promotional podcast summary without specific actionable news."
       },
       "title:as mundial |30 de diciembre la tragedia alcanza el fútbol mercado de fichajes invernal": {
-        "count": 1,
+        "count": 2,
         "title": "AS Mundial |30 de diciembre: La tragedia alcanza el fútbol, Mercado de fichajes invernal...",
         "link": "https://as.com/us/videos/as-mundial/as-mundial-30-de-diciembre-la-tragedia-alcanza-el-futbol-mercado-de-fichajes-invernal-f202612-v",
         "last_score": 15,
-        "last_reason": "General daily round-up show promotion rather than a specific breaking news story."
+        "last_reason": "Generic promotional podcast summary without specific actionable news."
       },
       "url:https://www.101greatgoals.com/football/premier-league/ipswich-0-4-chelsea-back-to-back-wins-for-blues-as-bottom-club-routed-again": {
-        "count": 1,
+        "count": 2,
         "title": "Ipswich 0-4 Chelsea: Back-to-back wins for Blues as bottom club routed again",
         "link": "https://www.101greatgoals.com/football/premier-league/ipswich-0-4-chelsea-back-to-back-wins-for-blues-as-bottom-club-routed-again",
-        "last_score": 33,
-        "last_reason": "Routine match result summary for a completed fixture."
+        "last_score": 28,
+        "last_reason": "Routine match result summary without broader news impact."
       },
       "title:ipswich 0-4 chelsea back-to-back wins for blues as bottom club routed again": {
-        "count": 1,
+        "count": 2,
         "title": "Ipswich 0-4 Chelsea: Back-to-back wins for Blues as bottom club routed again",
         "link": "https://www.101greatgoals.com/football/premier-league/ipswich-0-4-chelsea-back-to-back-wins-for-blues-as-bottom-club-routed-again",
-        "last_score": 33,
-        "last_reason": "Routine match result summary for a completed fixture."
+        "last_score": 28,
+        "last_reason": "Routine match result summary without broader news impact."
       }
     },
     "blacklist": {
@@ -50545,6 +50545,30 @@
         "link": "https://www.101greatgoals.com/football/premier-league/mauricio-pochettino-kobbie-mainoo-best-midfielders-world-man-utd",
         "rejections": 2,
         "reason": "Routine post-match manager praise and generic quotes."
+      },
+      "url:https://as.com/us/videos/as-mundial/as-mundial-30-de-diciembre-la-tragedia-alcanza-el-futbol-mercado-de-fichajes-invernal-f202612-v": {
+        "title": "AS Mundial |30 de diciembre: La tragedia alcanza el fútbol, Mercado de fichajes invernal...",
+        "link": "https://as.com/us/videos/as-mundial/as-mundial-30-de-diciembre-la-tragedia-alcanza-el-futbol-mercado-de-fichajes-invernal-f202612-v",
+        "rejections": 2,
+        "reason": "Generic promotional podcast summary without specific actionable news."
+      },
+      "title:as mundial |30 de diciembre la tragedia alcanza el fútbol mercado de fichajes invernal": {
+        "title": "AS Mundial |30 de diciembre: La tragedia alcanza el fútbol, Mercado de fichajes invernal...",
+        "link": "https://as.com/us/videos/as-mundial/as-mundial-30-de-diciembre-la-tragedia-alcanza-el-futbol-mercado-de-fichajes-invernal-f202612-v",
+        "rejections": 2,
+        "reason": "Generic promotional podcast summary without specific actionable news."
+      },
+      "url:https://www.101greatgoals.com/football/premier-league/ipswich-0-4-chelsea-back-to-back-wins-for-blues-as-bottom-club-routed-again": {
+        "title": "Ipswich 0-4 Chelsea: Back-to-back wins for Blues as bottom club routed again",
+        "link": "https://www.101greatgoals.com/football/premier-league/ipswich-0-4-chelsea-back-to-back-wins-for-blues-as-bottom-club-routed-again",
+        "rejections": 2,
+        "reason": "Routine match result summary without broader news impact."
+      },
+      "title:ipswich 0-4 chelsea back-to-back wins for blues as bottom club routed again": {
+        "title": "Ipswich 0-4 Chelsea: Back-to-back wins for Blues as bottom club routed again",
+        "link": "https://www.101greatgoals.com/football/premier-league/ipswich-0-4-chelsea-back-to-back-wins-for-blues-as-bottom-club-routed-again",
+        "rejections": 2,
+        "reason": "Routine match result summary without broader news impact."
       }
     }
   },
@@ -52689,5 +52713,12 @@
     "source": "CaughtOffside",
     "published": "2026-12-30T21:30:00+00:00",
     "sent_at": "2026-12-30T21:36:16.673338+00:00"
+  },
+  "https://www.footballfancast.com/man-utd-open-transfer-talks-to-sign-igor-matanovic-january": {
+    "title": "Man Utd open talks to sign £50m striker who's keen to join in January",
+    "normalized_title": "man utd open talks to sign £50m striker whos keen to join in january",
+    "source": "FootballFanCast",
+    "published": "2026-12-30T22:15:19+00:00",
+    "sent_at": "2026-12-30T22:16:18.615207+00:00"
   }
 }
