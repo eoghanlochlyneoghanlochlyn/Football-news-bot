@@ -27281,32 +27281,46 @@
         "last_reason": "Besiktas are only closing in on a deal and negotiations are ongoing, which falls short of a finalized transfer."
       },
       "url:https://www.101greatgoals.com/football/premier-league/watch-marcus-rashford-scores-manchester-united": {
-        "count": 1,
+        "count": 2,
         "title": "WATCH: Marcus Rashford scores inside two minutes for Manchester United after brilliant Bryan Mbeumo assist",
         "link": "https://www.101greatgoals.com/football/premier-league/watch-marcus-rashford-scores-manchester-united",
-        "last_score": 28,
-        "last_reason": "Routine match highlights description of a goal."
+        "last_score": 48,
+        "last_reason": "Routine live match event and goal description, which is excluded from coverage."
       },
       "title:watch marcus rashford scores inside two minutes for manchester united after brilliant bryan mbeumo assist": {
-        "count": 1,
+        "count": 2,
         "title": "WATCH: Marcus Rashford scores inside two minutes for Manchester United after brilliant Bryan Mbeumo assist",
         "link": "https://www.101greatgoals.com/football/premier-league/watch-marcus-rashford-scores-manchester-united",
-        "last_score": 28,
-        "last_reason": "Routine match highlights description of a goal."
+        "last_score": 48,
+        "last_reason": "Routine live match event and goal description, which is excluded from coverage."
       },
       "url:https://football-italia.net/como-chief-big-clubs-chased-fabregas": {
-        "count": 1,
+        "count": 2,
         "title": "Como chief: ‘Big clubs chased Fabregas but he chose to stay’",
         "link": "https://football-italia.net/como-chief-big-clubs-chased-fabregas",
-        "last_score": 40,
-        "last_reason": "General interview and praise from a club chief regarding a manager's future, lacking an imminent departure or appointment."
+        "last_score": 50,
+        "last_reason": "Routine interview comments praising a manager and discussing past interest, lacking an immediate concrete news event."
       },
       "title:como chief big clubs chased fabregas but he chose to stay": {
-        "count": 1,
+        "count": 2,
         "title": "Como chief: ‘Big clubs chased Fabregas but he chose to stay’",
         "link": "https://football-italia.net/como-chief-big-clubs-chased-fabregas",
-        "last_score": 40,
-        "last_reason": "General interview and praise from a club chief regarding a manager's future, lacking an imminent departure or appointment."
+        "last_score": 50,
+        "last_reason": "Routine interview comments praising a manager and discussing past interest, lacking an immediate concrete news event."
+      },
+      "url:https://www.101greatgoals.com/football/premier-league/chelsea-ban-fantasy-premier-league-players-staff-team-news-leaks": {
+        "count": 1,
+        "title": "Chelsea ban players and staff from playing Fantasy Premier League",
+        "link": "https://www.101greatgoals.com/football/premier-league/chelsea-ban-fantasy-premier-league-players-staff-team-news-leaks",
+        "last_score": 68,
+        "last_reason": "Chelsea banning players from playing Fantasy Premier League is an interesting internal club restriction, but falls below the major news threshold."
+      },
+      "title:chelsea ban players and staff from playing fantasy premier league": {
+        "count": 1,
+        "title": "Chelsea ban players and staff from playing Fantasy Premier League",
+        "link": "https://www.101greatgoals.com/football/premier-league/chelsea-ban-fantasy-premier-league-players-staff-team-news-leaks",
+        "last_score": 68,
+        "last_reason": "Chelsea banning players from playing Fantasy Premier League is an interesting internal club restriction, but falls below the major news threshold."
       }
     },
     "blacklist": {
@@ -50061,6 +50075,30 @@
         "link": "https://www.football365.com/news/arsenal-berta-sign-bundseliga-captain-now-club-record-transfer",
         "rejections": 2,
         "reason": "The report refers to vague interest and a desire to sign a player without naming the specific individual or providing a confirmed bid."
+      },
+      "url:https://www.101greatgoals.com/football/premier-league/watch-marcus-rashford-scores-manchester-united": {
+        "title": "WATCH: Marcus Rashford scores inside two minutes for Manchester United after brilliant Bryan Mbeumo assist",
+        "link": "https://www.101greatgoals.com/football/premier-league/watch-marcus-rashford-scores-manchester-united",
+        "rejections": 2,
+        "reason": "Routine live match event and goal description, which is excluded from coverage."
+      },
+      "title:watch marcus rashford scores inside two minutes for manchester united after brilliant bryan mbeumo assist": {
+        "title": "WATCH: Marcus Rashford scores inside two minutes for Manchester United after brilliant Bryan Mbeumo assist",
+        "link": "https://www.101greatgoals.com/football/premier-league/watch-marcus-rashford-scores-manchester-united",
+        "rejections": 2,
+        "reason": "Routine live match event and goal description, which is excluded from coverage."
+      },
+      "url:https://football-italia.net/como-chief-big-clubs-chased-fabregas": {
+        "title": "Como chief: ‘Big clubs chased Fabregas but he chose to stay’",
+        "link": "https://football-italia.net/como-chief-big-clubs-chased-fabregas",
+        "rejections": 2,
+        "reason": "Routine interview comments praising a manager and discussing past interest, lacking an immediate concrete news event."
+      },
+      "title:como chief big clubs chased fabregas but he chose to stay": {
+        "title": "Como chief: ‘Big clubs chased Fabregas but he chose to stay’",
+        "link": "https://football-italia.net/como-chief-big-clubs-chased-fabregas",
+        "rejections": 2,
+        "reason": "Routine interview comments praising a manager and discussing past interest, lacking an immediate concrete news event."
       }
     }
   },
