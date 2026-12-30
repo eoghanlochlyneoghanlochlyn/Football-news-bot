@@ -27099,18 +27099,18 @@
         "last_reason": "Vague transfer speculation about AC Milan and a target without concrete details or official confirmation."
       },
       "url:https://www.football365.com/news/romano-real-madrid-decision-selling-ex-chelsea-star-man-utd-surprise-talks": {
-        "count": 1,
+        "count": 2,
         "title": "Fabrizio Romano reveals Real Madrid decision on selling ex-Chelsea star to Man Utd after ‘surprise talks’",
         "link": "https://www.football365.com/news/romano-real-madrid-decision-selling-ex-chelsea-star-man-utd-surprise-talks",
-        "last_score": 63,
-        "last_reason": "Vague transfer speculation regarding surprise talks and a potential sale without concrete confirmed details or completed moves."
+        "last_score": 53,
+        "last_reason": "The summary is too vague and lacks specific details or facts about the alleged transfer talks."
       },
       "title:fabrizio romano reveals real madrid decision on selling ex-chelsea star to man utd after surprise talks": {
-        "count": 1,
+        "count": 2,
         "title": "Fabrizio Romano reveals Real Madrid decision on selling ex-Chelsea star to Man Utd after ‘surprise talks’",
         "link": "https://www.football365.com/news/romano-real-madrid-decision-selling-ex-chelsea-star-man-utd-surprise-talks",
-        "last_score": 63,
-        "last_reason": "Vague transfer speculation regarding surprise talks and a potential sale without concrete confirmed details or completed moves."
+        "last_score": 53,
+        "last_reason": "The summary is too vague and lacks specific details or facts about the alleged transfer talks."
       }
     },
     "blacklist": {
@@ -49721,6 +49721,18 @@
         "link": "https://frenchfootballweekly.com/2026/12/30/ac-milan-ruben-amorim-targets-a-portuguese-revelation",
         "rejections": 2,
         "reason": "Vague transfer speculation about AC Milan and a target without concrete details or official confirmation."
+      },
+      "url:https://www.football365.com/news/romano-real-madrid-decision-selling-ex-chelsea-star-man-utd-surprise-talks": {
+        "title": "Fabrizio Romano reveals Real Madrid decision on selling ex-Chelsea star to Man Utd after ‘surprise talks’",
+        "link": "https://www.football365.com/news/romano-real-madrid-decision-selling-ex-chelsea-star-man-utd-surprise-talks",
+        "rejections": 2,
+        "reason": "The summary is too vague and lacks specific details or facts about the alleged transfer talks."
+      },
+      "title:fabrizio romano reveals real madrid decision on selling ex-chelsea star to man utd after surprise talks": {
+        "title": "Fabrizio Romano reveals Real Madrid decision on selling ex-Chelsea star to Man Utd after ‘surprise talks’",
+        "link": "https://www.football365.com/news/romano-real-madrid-decision-selling-ex-chelsea-star-man-utd-surprise-talks",
+        "rejections": 2,
+        "reason": "The summary is too vague and lacks specific details or facts about the alleged transfer talks."
       }
     }
   },
@@ -51872,5 +51884,12 @@
     "source": "Football Italia",
     "published": "2026-12-30T18:05:37+00:00",
     "sent_at": "2026-12-30T18:06:34.482249+00:00"
+  },
+  "https://www.caughtoffside.com/2026/12/30/arsenal-make-fresh-e20m-move-for-highly-rated-south-american-attacking-prospect": {
+    "title": "Arsenal make fresh €20m move for highly-rated South American attacking prospect",
+    "normalized_title": "arsenal make fresh €20m move for highly-rated south american attacking prospect",
+    "source": "CaughtOffside",
+    "published": "2026-12-30T18:29:10+00:00",
+    "sent_at": "2026-12-30T18:31:30.919209+00:00"
   }
 }
