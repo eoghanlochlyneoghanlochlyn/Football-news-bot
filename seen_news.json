@@ -27393,18 +27393,32 @@
         "last_reason": "Routine matchday squad absence due to a minor illness."
       },
       "url:https://www.caughtoffside.com/2026/12/30/liverpool-and-tottenham-join-manchester-united-in-race-for-29-year-old-brazilian-star": {
-        "count": 1,
+        "count": 2,
         "title": "Liverpool and Tottenham join Manchester United in race for 29-year-old Brazilian star",
         "link": "https://www.caughtoffside.com/2026/12/30/liverpool-and-tottenham-join-manchester-united-in-race-for-29-year-old-brazilian-star",
-        "last_score": 53,
-        "last_reason": "Routine transfer speculation regarding general interest with no concrete bids or negotiations."
+        "last_score": 58,
+        "last_reason": "Vague exploratory transfer interest and routine enquiries with no active bid or advanced negotiation."
       },
       "title:liverpool and tottenham join manchester united in race for 29-year-old brazilian star": {
-        "count": 1,
+        "count": 2,
         "title": "Liverpool and Tottenham join Manchester United in race for 29-year-old Brazilian star",
         "link": "https://www.caughtoffside.com/2026/12/30/liverpool-and-tottenham-join-manchester-united-in-race-for-29-year-old-brazilian-star",
-        "last_score": 53,
-        "last_reason": "Routine transfer speculation regarding general interest with no concrete bids or negotiations."
+        "last_score": 58,
+        "last_reason": "Vague exploratory transfer interest and routine enquiries with no active bid or advanced negotiation."
+      },
+      "url:https://www.footballfancast.com/move-over-aghehowa-spurs-prepare-bid-to-sign-solanke-upgrade": {
+        "count": 1,
+        "title": "Move over Aghehowa: Spurs prepare bid to sign £25m Solanke upgrade",
+        "link": "https://www.footballfancast.com/move-over-aghehowa-spurs-prepare-bid-to-sign-solanke-upgrade",
+        "last_score": 30,
+        "last_reason": "Speculative transfer opinion piece regarding a potential future signing."
+      },
+      "title:move over aghehowa spurs prepare bid to sign £25m solanke upgrade": {
+        "count": 1,
+        "title": "Move over Aghehowa: Spurs prepare bid to sign £25m Solanke upgrade",
+        "link": "https://www.footballfancast.com/move-over-aghehowa-spurs-prepare-bid-to-sign-solanke-upgrade",
+        "last_score": 30,
+        "last_reason": "Speculative transfer opinion piece regarding a potential future signing."
       }
     },
     "blacklist": {
@@ -50231,6 +50245,18 @@
         "link": "https://www.caughtoffside.com/2026/12/30/harry-maguire-controversial-penalty-sunderland-premier-league-var-audio",
         "rejections": 2,
         "reason": "Routine post-match refereeing and VAR explanation for a standard penalty decision."
+      },
+      "url:https://www.caughtoffside.com/2026/12/30/liverpool-and-tottenham-join-manchester-united-in-race-for-29-year-old-brazilian-star": {
+        "title": "Liverpool and Tottenham join Manchester United in race for 29-year-old Brazilian star",
+        "link": "https://www.caughtoffside.com/2026/12/30/liverpool-and-tottenham-join-manchester-united-in-race-for-29-year-old-brazilian-star",
+        "rejections": 2,
+        "reason": "Vague exploratory transfer interest and routine enquiries with no active bid or advanced negotiation."
+      },
+      "title:liverpool and tottenham join manchester united in race for 29-year-old brazilian star": {
+        "title": "Liverpool and Tottenham join Manchester United in race for 29-year-old Brazilian star",
+        "link": "https://www.caughtoffside.com/2026/12/30/liverpool-and-tottenham-join-manchester-united-in-race-for-29-year-old-brazilian-star",
+        "rejections": 2,
+        "reason": "Vague exploratory transfer interest and routine enquiries with no active bid or advanced negotiation."
       }
     }
   },
