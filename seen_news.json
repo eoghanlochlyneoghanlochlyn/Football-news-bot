@@ -25461,18 +25461,32 @@
         "last_reason": "Opinion-based pundit commentary and speculative advice rather than a genuine news event."
       },
       "url:https://bulinews.com/woltemade-praises-klopp-and-opens-door-juventus-stay": {
-        "count": 1,
+        "count": 2,
         "title": "Woltemade praises Klopp and opens door to Juventus stay",
         "link": "https://bulinews.com/woltemade-praises-klopp-and-opens-door-juventus-stay",
-        "last_score": 53,
-        "last_reason": "Routine player interview and comments regarding impressions and future possibilities without concrete news."
+        "last_score": 48,
+        "last_reason": "Routine player comments and general remarks on future possibilities without concrete transfer news."
       },
       "title:woltemade praises klopp and opens door to juventus stay": {
-        "count": 1,
+        "count": 2,
         "title": "Woltemade praises Klopp and opens door to Juventus stay",
         "link": "https://bulinews.com/woltemade-praises-klopp-and-opens-door-juventus-stay",
+        "last_score": 48,
+        "last_reason": "Routine player comments and general remarks on future possibilities without concrete transfer news."
+      },
+      "url:https://frenchfootballweekly.com/2026/12/30/real-madrid-bayern-munich-tried-jude-bellingham": {
+        "count": 1,
+        "title": "Real Madrid: Bayern Munich tried Jude Bellingham",
+        "link": "https://frenchfootballweekly.com/2026/12/30/real-madrid-bayern-munich-tried-jude-bellingham",
         "last_score": 53,
-        "last_reason": "Routine player interview and comments regarding impressions and future possibilities without concrete news."
+        "last_reason": "Vague retrospective or speculative mention regarding past interest without substantive current transfer developments."
+      },
+      "title:real madrid bayern munich tried jude bellingham": {
+        "count": 1,
+        "title": "Real Madrid: Bayern Munich tried Jude Bellingham",
+        "link": "https://frenchfootballweekly.com/2026/12/30/real-madrid-bayern-munich-tried-jude-bellingham",
+        "last_score": 53,
+        "last_reason": "Vague retrospective or speculative mention regarding past interest without substantive current transfer developments."
       }
     },
     "blacklist": {
@@ -46691,6 +46705,18 @@
         "link": "https://www.football365.com/news/arsenal-told-hijack-man-utd-sign-viktor-gyokeres-upgrade-january-frightening-double-deal",
         "rejections": 2,
         "reason": "Opinion-based pundit commentary and speculative advice rather than a genuine news event."
+      },
+      "url:https://bulinews.com/woltemade-praises-klopp-and-opens-door-juventus-stay": {
+        "title": "Woltemade praises Klopp and opens door to Juventus stay",
+        "link": "https://bulinews.com/woltemade-praises-klopp-and-opens-door-juventus-stay",
+        "rejections": 2,
+        "reason": "Routine player comments and general remarks on future possibilities without concrete transfer news."
+      },
+      "title:woltemade praises klopp and opens door to juventus stay": {
+        "title": "Woltemade praises Klopp and opens door to Juventus stay",
+        "link": "https://bulinews.com/woltemade-praises-klopp-and-opens-door-juventus-stay",
+        "rejections": 2,
+        "reason": "Routine player comments and general remarks on future possibilities without concrete transfer news."
       }
     }
   },
@@ -48884,5 +48910,12 @@
     "source": "The Hard Tackle",
     "published": "2026-12-30T09:30:25+00:00",
     "sent_at": "2026-12-30T10:06:07.303437+00:00"
+  },
+  "https://thehardtackle.com/transfer-news/2026/12/30/fikayo-tomori-offered-to-manchester-united-stance-for-january-deal-revealed": {
+    "title": "Fikayo Tomori offered to Manchester United, stance for January deal revealed",
+    "normalized_title": "fikayo tomori offered to manchester united stance for january deal revealed",
+    "source": "The Hard Tackle",
+    "published": "2026-12-30T10:15:33+00:00",
+    "sent_at": "2026-12-30T10:21:19.185153+00:00"
   }
 }
