@@ -26357,18 +26357,32 @@
         "last_reason": "Generic speculative article about potential Liverpool midfield upgrades without concrete negotiations."
       },
       "url:https://www.football365.com/news/tottenham-four-signings-inter-milan-ausilio-thuram-esposito": {
-        "count": 1,
+        "count": 2,
         "title": "Tottenham want FOUR January signings from the same club as one deal is ‘close’",
         "link": "https://www.football365.com/news/tottenham-four-signings-inter-milan-ausilio-thuram-esposito",
-        "last_score": 50,
-        "last_reason": "Unsubstantiated transfer rumour regarding potential multiple signings from Inter Milan by incoming sporting director."
+        "last_score": 40,
+        "last_reason": "Speculative report regarding potential future transfer targets by an incoming director."
       },
       "title:tottenham want four january signings from the same club as one deal is close": {
-        "count": 1,
+        "count": 2,
         "title": "Tottenham want FOUR January signings from the same club as one deal is ‘close’",
         "link": "https://www.football365.com/news/tottenham-four-signings-inter-milan-ausilio-thuram-esposito",
-        "last_score": 50,
-        "last_reason": "Unsubstantiated transfer rumour regarding potential multiple signings from Inter Milan by incoming sporting director."
+        "last_score": 40,
+        "last_reason": "Speculative report regarding potential future transfer targets by an incoming director."
+      },
+      "url:https://www.caughtoffside.com/2026/12/30/man-united-interested-in-ollie-watkins-transfer-says-romano": {
+        "count": 1,
+        "title": "“We have to mention…” – Fabrizio Romano teases potential Man United transfer deal",
+        "link": "https://www.caughtoffside.com/2026/12/30/man-united-interested-in-ollie-watkins-transfer-says-romano",
+        "last_score": 68,
+        "last_reason": "Reports of general interest and internal discussions without any concrete bid or completed deal."
+      },
+      "title:we have to mention… – fabrizio romano teases potential man united transfer deal": {
+        "count": 1,
+        "title": "“We have to mention…” – Fabrizio Romano teases potential Man United transfer deal",
+        "link": "https://www.caughtoffside.com/2026/12/30/man-united-interested-in-ollie-watkins-transfer-says-romano",
+        "last_score": 68,
+        "last_reason": "Reports of general interest and internal discussions without any concrete bid or completed deal."
       }
     },
     "blacklist": {
@@ -48355,6 +48369,18 @@
         "link": "https://www.footballfancast.com/liverpool-can-land-an-upgrade-mac-allister-bellingham-january",
         "rejections": 2,
         "reason": "Generic speculative article about potential Liverpool midfield upgrades without concrete negotiations."
+      },
+      "url:https://www.football365.com/news/tottenham-four-signings-inter-milan-ausilio-thuram-esposito": {
+        "title": "Tottenham want FOUR January signings from the same club as one deal is ‘close’",
+        "link": "https://www.football365.com/news/tottenham-four-signings-inter-milan-ausilio-thuram-esposito",
+        "rejections": 2,
+        "reason": "Speculative report regarding potential future transfer targets by an incoming director."
+      },
+      "title:tottenham want four january signings from the same club as one deal is close": {
+        "title": "Tottenham want FOUR January signings from the same club as one deal is ‘close’",
+        "link": "https://www.football365.com/news/tottenham-four-signings-inter-milan-ausilio-thuram-esposito",
+        "rejections": 2,
+        "reason": "Speculative report regarding potential future transfer targets by an incoming director."
       }
     }
   },
