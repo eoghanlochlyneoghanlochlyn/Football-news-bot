@@ -25769,18 +25769,32 @@
         "last_reason": "General feature and performance assessment of a player rather than a major concrete news event."
       },
       "url:https://as.com/futbol/thiago-pitarch-tendra-ficha-del-filial-f202612-n": {
-        "count": 1,
+        "count": 2,
         "title": "Thiago Pitarch tendrá ficha del filial",
         "link": "https://as.com/futbol/thiago-pitarch-tendra-ficha-del-filial-f202612-n",
         "last_score": 40,
-        "last_reason": "Routine squad registration and reserve team licensing details of minor significance."
+        "last_reason": "Minor squad registration detail for a youth/filial player."
       },
       "title:thiago pitarch tendrá ficha del filial": {
-        "count": 1,
+        "count": 2,
         "title": "Thiago Pitarch tendrá ficha del filial",
         "link": "https://as.com/futbol/thiago-pitarch-tendra-ficha-del-filial-f202612-n",
         "last_score": 40,
-        "last_reason": "Routine squad registration and reserve team licensing details of minor significance."
+        "last_reason": "Minor squad registration detail for a youth/filial player."
+      },
+      "url:https://bulinews.com/bayern-duo-among-nominees-for-bundesliga-player-the-month-award-for-december": {
+        "count": 1,
+        "title": "Bayern duo among nominees for Bundesliga Player of the Month award for December",
+        "link": "https://bulinews.com/bayern-duo-among-nominees-for-bundesliga-player-the-month-award-for-december",
+        "last_score": 38,
+        "last_reason": "Routine monthly award nominations."
+      },
+      "title:bayern duo among nominees for bundesliga player of the month award for december": {
+        "count": 1,
+        "title": "Bayern duo among nominees for Bundesliga Player of the Month award for December",
+        "link": "https://bulinews.com/bayern-duo-among-nominees-for-bundesliga-player-the-month-award-for-december",
+        "last_score": 38,
+        "last_reason": "Routine monthly award nominations."
       }
     },
     "blacklist": {
@@ -47287,6 +47301,18 @@
         "link": "https://frenchfootballweekly.com/2026/12/30/lazio-things-are-jostling-at-the-gate-for-sensation-reda-belahyane",
         "rejections": 2,
         "reason": "General feature and performance assessment of a player rather than a major concrete news event."
+      },
+      "url:https://as.com/futbol/thiago-pitarch-tendra-ficha-del-filial-f202612-n": {
+        "title": "Thiago Pitarch tendrá ficha del filial",
+        "link": "https://as.com/futbol/thiago-pitarch-tendra-ficha-del-filial-f202612-n",
+        "rejections": 2,
+        "reason": "Minor squad registration detail for a youth/filial player."
+      },
+      "title:thiago pitarch tendrá ficha del filial": {
+        "title": "Thiago Pitarch tendrá ficha del filial",
+        "link": "https://as.com/futbol/thiago-pitarch-tendra-ficha-del-filial-f202612-n",
+        "rejections": 2,
+        "reason": "Minor squad registration detail for a youth/filial player."
       }
     }
   },
