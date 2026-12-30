@@ -25195,46 +25195,60 @@
         "last_reason": "Routine transfer speculation linking players to clubs without any official bid, agreement, or decisive negotiation."
       },
       "url:https://as.com/futbol/primera/real-madrid-barca-y-kike-salas-f202612-n": {
-        "count": 1,
+        "count": 2,
         "title": "Real Madrid, Barça... y Kike Salas",
         "link": "https://as.com/futbol/primera/real-madrid-barca-y-kike-salas-f202612-n",
         "last_score": 38,
-        "last_reason": "Based on a statistical team of the year selection by Whoscored, which is a routine media feature rather than a major news event."
+        "last_reason": "Generic statistical team inclusion and opinion piece without major news value."
       },
       "title:real madrid barça y kike salas": {
-        "count": 1,
+        "count": 2,
         "title": "Real Madrid, Barça... y Kike Salas",
         "link": "https://as.com/futbol/primera/real-madrid-barca-y-kike-salas-f202612-n",
         "last_score": 38,
-        "last_reason": "Based on a statistical team of the year selection by Whoscored, which is a routine media feature rather than a major news event."
+        "last_reason": "Generic statistical team inclusion and opinion piece without major news value."
       },
       "url:https://as.com/futbol/videos/el-momentazo-arda-guler-mendy-ya-es-hipnotico-el-video-del-madrid-es-para-partirse-de-risa-una-y-otra-vez-f202612-v": {
-        "count": 1,
+        "count": 2,
         "title": "El momentazo Arda Güler-Mendy ya es hipnótico: el vídeo del Madrid es para partirse de risa una y otra vez",
         "link": "https://as.com/futbol/videos/el-momentazo-arda-guler-mendy-ya-es-hipnotico-el-video-del-madrid-es-para-partirse-de-risa-una-y-otra-vez-f202612-v",
         "last_score": 10,
-        "last_reason": "Promotional social media video content featuring players, lacking any substantial football news value."
+        "last_reason": "Promotional and viral video content involving players, not actual news."
       },
       "title:el momentazo arda güler-mendy ya es hipnótico el vídeo del madrid es para partirse de risa una y otra vez": {
-        "count": 1,
+        "count": 2,
         "title": "El momentazo Arda Güler-Mendy ya es hipnótico: el vídeo del Madrid es para partirse de risa una y otra vez",
         "link": "https://as.com/futbol/videos/el-momentazo-arda-guler-mendy-ya-es-hipnotico-el-video-del-madrid-es-para-partirse-de-risa-una-y-otra-vez-f202612-v",
         "last_score": 10,
-        "last_reason": "Promotional social media video content featuring players, lacking any substantial football news value."
+        "last_reason": "Promotional and viral video content involving players, not actual news."
       },
       "url:https://frenchfootballweekly.com/2026/12/30/a-blue-from-deschamps-in-turmoil": {
-        "count": 1,
+        "count": 2,
         "title": "A Blue from Deschamps in turmoil",
         "link": "https://frenchfootballweekly.com/2026/12/30/a-blue-from-deschamps-in-turmoil",
         "last_score": 40,
-        "last_reason": "Vague report about player friction with supporters following a past interview, lacking concrete disciplinary or transfer consequences."
+        "last_reason": "Vague summary about a player facing fan anger following an interview, lacking concrete disciplinary or transfer action."
       },
       "title:a blue from deschamps in turmoil": {
-        "count": 1,
+        "count": 2,
         "title": "A Blue from Deschamps in turmoil",
         "link": "https://frenchfootballweekly.com/2026/12/30/a-blue-from-deschamps-in-turmoil",
         "last_score": 40,
-        "last_reason": "Vague report about player friction with supporters following a past interview, lacking concrete disciplinary or transfer consequences."
+        "last_reason": "Vague summary about a player facing fan anger following an interview, lacking concrete disciplinary or transfer action."
+      },
+      "url:https://as.com/futbol/primera/flick-lo-vuelve-a-hacer-recupera-al-mejor-kounde-f202612-n": {
+        "count": 1,
+        "title": "Flick lo vuelve a hacer: recupera al mejor Koundé",
+        "link": "https://as.com/futbol/primera/flick-lo-vuelve-a-hacer-recupera-al-mejor-kounde-f202612-n",
+        "last_score": 25,
+        "last_reason": "Generic opinion and tactical praise article about a player's performance."
+      },
+      "title:flick lo vuelve a hacer recupera al mejor koundé": {
+        "count": 1,
+        "title": "Flick lo vuelve a hacer: recupera al mejor Koundé",
+        "link": "https://as.com/futbol/primera/flick-lo-vuelve-a-hacer-recupera-al-mejor-kounde-f202612-n",
+        "last_score": 25,
+        "last_reason": "Generic opinion and tactical praise article about a player's performance."
       }
     },
     "blacklist": {
@@ -46237,6 +46251,42 @@
         "link": "https://www.footballfancast.com/liverpool-and-arsenal-racing-warren-zaire-emery-transfer-news",
         "rejections": 2,
         "reason": "Routine transfer speculation linking players to clubs without any official bid, agreement, or decisive negotiation."
+      },
+      "url:https://as.com/futbol/primera/real-madrid-barca-y-kike-salas-f202612-n": {
+        "title": "Real Madrid, Barça... y Kike Salas",
+        "link": "https://as.com/futbol/primera/real-madrid-barca-y-kike-salas-f202612-n",
+        "rejections": 2,
+        "reason": "Generic statistical team inclusion and opinion piece without major news value."
+      },
+      "title:real madrid barça y kike salas": {
+        "title": "Real Madrid, Barça... y Kike Salas",
+        "link": "https://as.com/futbol/primera/real-madrid-barca-y-kike-salas-f202612-n",
+        "rejections": 2,
+        "reason": "Generic statistical team inclusion and opinion piece without major news value."
+      },
+      "url:https://as.com/futbol/videos/el-momentazo-arda-guler-mendy-ya-es-hipnotico-el-video-del-madrid-es-para-partirse-de-risa-una-y-otra-vez-f202612-v": {
+        "title": "El momentazo Arda Güler-Mendy ya es hipnótico: el vídeo del Madrid es para partirse de risa una y otra vez",
+        "link": "https://as.com/futbol/videos/el-momentazo-arda-guler-mendy-ya-es-hipnotico-el-video-del-madrid-es-para-partirse-de-risa-una-y-otra-vez-f202612-v",
+        "rejections": 2,
+        "reason": "Promotional and viral video content involving players, not actual news."
+      },
+      "title:el momentazo arda güler-mendy ya es hipnótico el vídeo del madrid es para partirse de risa una y otra vez": {
+        "title": "El momentazo Arda Güler-Mendy ya es hipnótico: el vídeo del Madrid es para partirse de risa una y otra vez",
+        "link": "https://as.com/futbol/videos/el-momentazo-arda-guler-mendy-ya-es-hipnotico-el-video-del-madrid-es-para-partirse-de-risa-una-y-otra-vez-f202612-v",
+        "rejections": 2,
+        "reason": "Promotional and viral video content involving players, not actual news."
+      },
+      "url:https://frenchfootballweekly.com/2026/12/30/a-blue-from-deschamps-in-turmoil": {
+        "title": "A Blue from Deschamps in turmoil",
+        "link": "https://frenchfootballweekly.com/2026/12/30/a-blue-from-deschamps-in-turmoil",
+        "rejections": 2,
+        "reason": "Vague summary about a player facing fan anger following an interview, lacking concrete disciplinary or transfer action."
+      },
+      "title:a blue from deschamps in turmoil": {
+        "title": "A Blue from Deschamps in turmoil",
+        "link": "https://frenchfootballweekly.com/2026/12/30/a-blue-from-deschamps-in-turmoil",
+        "rejections": 2,
+        "reason": "Vague summary about a player facing fan anger following an interview, lacking concrete disciplinary or transfer action."
       }
     }
   },
