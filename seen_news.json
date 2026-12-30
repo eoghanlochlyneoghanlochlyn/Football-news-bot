@@ -26399,46 +26399,46 @@
         "last_reason": "Vague transfer speculation and advice on how Manchester United could sign Nico Schlotterbeck."
       },
       "url:https://thehardtackle.com/transfer-news/2026/12/30/joe-gomez-offered-to-real-madrid-jose-mourinho-makes-decision-on-move": {
-        "count": 1,
+        "count": 2,
         "title": "Joe Gomez offered to Real Madrid, Jose Mourinho makes decision on move",
         "link": "https://thehardtackle.com/transfer-news/2026/12/30/joe-gomez-offered-to-real-madrid-jose-mourinho-makes-decision-on-move",
-        "last_score": 38,
-        "last_reason": "Routine transfer speculation concerning intermediaries offering a player to a club without confirmed formal bids or advanced negotiations."
+        "last_score": 48,
+        "last_reason": "Routine transfer speculation based on intermediaries offering a player rather than a confirmed bid or official negotiation."
       },
       "title:joe gomez offered to real madrid jose mourinho makes decision on move": {
-        "count": 1,
+        "count": 2,
         "title": "Joe Gomez offered to Real Madrid, Jose Mourinho makes decision on move",
         "link": "https://thehardtackle.com/transfer-news/2026/12/30/joe-gomez-offered-to-real-madrid-jose-mourinho-makes-decision-on-move",
-        "last_score": 38,
-        "last_reason": "Routine transfer speculation concerning intermediaries offering a player to a club without confirmed formal bids or advanced negotiations."
+        "last_score": 48,
+        "last_reason": "Routine transfer speculation based on intermediaries offering a player rather than a confirmed bid or official negotiation."
       },
       "url:https://www.football365.com/news/arsenal-transfer-arteta-demands-barcelona-adeyemi-january-liverpool-schade-brentford": {
-        "count": 1,
+        "count": 2,
         "title": "Arsenal transfer: Arteta ‘demands’ Barcelona forward in January; Gunners join Liverpool in Schade race",
         "link": "https://www.football365.com/news/arsenal-transfer-arteta-demands-barcelona-adeyemi-january-liverpool-schade-brentford",
-        "last_score": 43,
-        "last_reason": "Vague transfer rumour based on general reports of manager interest without concrete bids or negotiations."
+        "last_score": 38,
+        "last_reason": "Vague and speculative transfer reports regarding Arsenal and Mikel Arteta's supposed demands."
       },
       "title:arsenal transfer arteta demands barcelona forward in january gunners join liverpool in schade race": {
-        "count": 1,
+        "count": 2,
         "title": "Arsenal transfer: Arteta ‘demands’ Barcelona forward in January; Gunners join Liverpool in Schade race",
         "link": "https://www.football365.com/news/arsenal-transfer-arteta-demands-barcelona-adeyemi-january-liverpool-schade-brentford",
-        "last_score": 43,
-        "last_reason": "Vague transfer rumour based on general reports of manager interest without concrete bids or negotiations."
+        "last_score": 38,
+        "last_reason": "Vague and speculative transfer reports regarding Arsenal and Mikel Arteta's supposed demands."
       },
       "url:https://football-italia.net/buffon-on-juventus-and-calciopoli": {
-        "count": 1,
+        "count": 2,
         "title": "Buffon on Juventus and Calciopoli: ‘We are not all mercenaries’",
         "link": "https://football-italia.net/buffon-on-juventus-and-calciopoli",
-        "last_score": 48,
-        "last_reason": "General retrospective interview comments and personal anecdotes rather than a breaking club or disciplinary decision."
+        "last_score": 53,
+        "last_reason": "General podcast interview quotes from Gianluigi Buffon about his studies and past career, lacking major news impact."
       },
       "title:buffon on juventus and calciopoli we are not all mercenaries": {
-        "count": 1,
+        "count": 2,
         "title": "Buffon on Juventus and Calciopoli: ‘We are not all mercenaries’",
         "link": "https://football-italia.net/buffon-on-juventus-and-calciopoli",
-        "last_score": 48,
-        "last_reason": "General retrospective interview comments and personal anecdotes rather than a breaking club or disciplinary decision."
+        "last_score": 53,
+        "last_reason": "General podcast interview quotes from Gianluigi Buffon about his studies and past career, lacking major news impact."
       }
     },
     "blacklist": {
@@ -48461,6 +48461,42 @@
         "link": "https://www.football365.com/news/man-utd-told-how-sign-nico-schlotterbeck-january-fabrizio-romano-reveals-crazy-update",
         "rejections": 2,
         "reason": "Vague transfer speculation and advice on how Manchester United could sign Nico Schlotterbeck."
+      },
+      "url:https://thehardtackle.com/transfer-news/2026/12/30/joe-gomez-offered-to-real-madrid-jose-mourinho-makes-decision-on-move": {
+        "title": "Joe Gomez offered to Real Madrid, Jose Mourinho makes decision on move",
+        "link": "https://thehardtackle.com/transfer-news/2026/12/30/joe-gomez-offered-to-real-madrid-jose-mourinho-makes-decision-on-move",
+        "rejections": 2,
+        "reason": "Routine transfer speculation based on intermediaries offering a player rather than a confirmed bid or official negotiation."
+      },
+      "title:joe gomez offered to real madrid jose mourinho makes decision on move": {
+        "title": "Joe Gomez offered to Real Madrid, Jose Mourinho makes decision on move",
+        "link": "https://thehardtackle.com/transfer-news/2026/12/30/joe-gomez-offered-to-real-madrid-jose-mourinho-makes-decision-on-move",
+        "rejections": 2,
+        "reason": "Routine transfer speculation based on intermediaries offering a player rather than a confirmed bid or official negotiation."
+      },
+      "url:https://www.football365.com/news/arsenal-transfer-arteta-demands-barcelona-adeyemi-january-liverpool-schade-brentford": {
+        "title": "Arsenal transfer: Arteta ‘demands’ Barcelona forward in January; Gunners join Liverpool in Schade race",
+        "link": "https://www.football365.com/news/arsenal-transfer-arteta-demands-barcelona-adeyemi-january-liverpool-schade-brentford",
+        "rejections": 2,
+        "reason": "Vague and speculative transfer reports regarding Arsenal and Mikel Arteta's supposed demands."
+      },
+      "title:arsenal transfer arteta demands barcelona forward in january gunners join liverpool in schade race": {
+        "title": "Arsenal transfer: Arteta ‘demands’ Barcelona forward in January; Gunners join Liverpool in Schade race",
+        "link": "https://www.football365.com/news/arsenal-transfer-arteta-demands-barcelona-adeyemi-january-liverpool-schade-brentford",
+        "rejections": 2,
+        "reason": "Vague and speculative transfer reports regarding Arsenal and Mikel Arteta's supposed demands."
+      },
+      "url:https://football-italia.net/buffon-on-juventus-and-calciopoli": {
+        "title": "Buffon on Juventus and Calciopoli: ‘We are not all mercenaries’",
+        "link": "https://football-italia.net/buffon-on-juventus-and-calciopoli",
+        "rejections": 2,
+        "reason": "General podcast interview quotes from Gianluigi Buffon about his studies and past career, lacking major news impact."
+      },
+      "title:buffon on juventus and calciopoli we are not all mercenaries": {
+        "title": "Buffon on Juventus and Calciopoli: ‘We are not all mercenaries’",
+        "link": "https://football-italia.net/buffon-on-juventus-and-calciopoli",
+        "rejections": 2,
+        "reason": "General podcast interview quotes from Gianluigi Buffon about his studies and past career, lacking major news impact."
       }
     }
   },
@@ -50675,5 +50711,12 @@
     "source": "Football Italia",
     "published": "2026-12-30T14:30:00+00:00",
     "sent_at": "2026-12-30T14:32:06.144173+00:00"
+  },
+  "https://www.caughtoffside.com/2026/12/30/arsenal-could-get-bukayo-saka-back-vs-fulham-tonight": {
+    "title": "Big boost for Arsenal as injured star could return vs Fulham tonight",
+    "normalized_title": "big boost for arsenal as injured star could return vs fulham tonight",
+    "source": "CaughtOffside",
+    "published": "2026-12-30T14:47:24+00:00",
+    "sent_at": "2026-12-30T14:56:16.793004+00:00"
   }
 }
