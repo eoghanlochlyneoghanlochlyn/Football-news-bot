@@ -25657,18 +25657,32 @@
         "last_reason": "Generic match preview and player motivation piece ahead of a league derby, lacking hard news value."
       },
       "url:https://bulinews.com/2026-goal-and-assist-charts-kane-and-olise-lead-the-way": {
-        "count": 1,
+        "count": 2,
         "title": "2026 goal and assist charts: Kane and Olise lead the way",
         "link": "https://bulinews.com/2026-goal-and-assist-charts-kane-and-olise-lead-the-way",
-        "last_score": 45,
-        "last_reason": "Routine statistical leaderboard update summarizing calendar year achievements rather than an exceptional milestone."
+        "last_score": 40,
+        "last_reason": "Routine statistical ranking and overview of goal and assist charts without significant news value."
       },
       "title:2026 goal and assist charts kane and olise lead the way": {
-        "count": 1,
+        "count": 2,
         "title": "2026 goal and assist charts: Kane and Olise lead the way",
         "link": "https://bulinews.com/2026-goal-and-assist-charts-kane-and-olise-lead-the-way",
-        "last_score": 45,
-        "last_reason": "Routine statistical leaderboard update summarizing calendar year achievements rather than an exceptional milestone."
+        "last_score": 40,
+        "last_reason": "Routine statistical ranking and overview of goal and assist charts without significant news value."
+      },
+      "url:https://www.fourfourtwo.com/products-kit/in-1993-pony-trotted-onto-the-scene-and-proceeded-to-obliterate-the-rule-book-how-did-they-get-away-with-using-a-tick-southampton-home-1993-95-the-shirts-a-bit-special-12": {
+        "count": 1,
+        "title": "\"In 1993, Pony trotted onto the scene and proceeded to obliterate the rule book – how did they get away with using a tick!?\" Southampton Home 1993-95 – The Shirt's A Bit Special #12",
+        "link": "https://www.fourfourtwo.com/products-kit/in-1993-pony-trotted-onto-the-scene-and-proceeded-to-obliterate-the-rule-book-how-did-they-get-away-with-using-a-tick-southampton-home-1993-95-the-shirts-a-bit-special-12",
+        "last_score": 20,
+        "last_reason": "Retrospective kit design feature article, classified as generic opinion or historical trivia."
+      },
+      "title:in 1993 pony trotted onto the scene and proceeded to obliterate the rule book – how did they get away with using a tick southampton home 1993-95 – the shirts a bit special #12": {
+        "count": 1,
+        "title": "\"In 1993, Pony trotted onto the scene and proceeded to obliterate the rule book – how did they get away with using a tick!?\" Southampton Home 1993-95 – The Shirt's A Bit Special #12",
+        "link": "https://www.fourfourtwo.com/products-kit/in-1993-pony-trotted-onto-the-scene-and-proceeded-to-obliterate-the-rule-book-how-did-they-get-away-with-using-a-tick-southampton-home-1993-95-the-shirts-a-bit-special-12",
+        "last_score": 20,
+        "last_reason": "Retrospective kit design feature article, classified as generic opinion or historical trivia."
       }
     },
     "blacklist": {
@@ -47079,6 +47093,18 @@
         "link": "https://as.com/futbol/con-el-espanyol-entre-ceja-y-ceja-f202612-n",
         "rejections": 2,
         "reason": "Generic match preview and player motivation piece ahead of a league derby, lacking hard news value."
+      },
+      "url:https://bulinews.com/2026-goal-and-assist-charts-kane-and-olise-lead-the-way": {
+        "title": "2026 goal and assist charts: Kane and Olise lead the way",
+        "link": "https://bulinews.com/2026-goal-and-assist-charts-kane-and-olise-lead-the-way",
+        "rejections": 2,
+        "reason": "Routine statistical ranking and overview of goal and assist charts without significant news value."
+      },
+      "title:2026 goal and assist charts kane and olise lead the way": {
+        "title": "2026 goal and assist charts: Kane and Olise lead the way",
+        "link": "https://bulinews.com/2026-goal-and-assist-charts-kane-and-olise-lead-the-way",
+        "rejections": 2,
+        "reason": "Routine statistical ranking and overview of goal and assist charts without significant news value."
       }
     }
   },
