@@ -25881,32 +25881,32 @@
         "last_reason": "Routine match report and player ratings for a Premier League draw."
       },
       "url:https://bulinews.com/gotze-opens-interest-juventus-and-milan": {
-        "count": 1,
+        "count": 2,
         "title": "Götze opens up on interest from Juventus and AC Milan",
         "link": "https://bulinews.com/gotze-opens-interest-juventus-and-milan",
         "last_score": 48,
-        "last_reason": "Retrospective player comments about past historical interest rather than active current news."
+        "last_reason": "Contains past reflections and generic historical interest without a current news event."
       },
       "title:götze opens up on interest from juventus and ac milan": {
-        "count": 1,
+        "count": 2,
         "title": "Götze opens up on interest from Juventus and AC Milan",
         "link": "https://bulinews.com/gotze-opens-interest-juventus-and-milan",
         "last_score": 48,
-        "last_reason": "Retrospective player comments about past historical interest rather than active current news."
+        "last_reason": "Contains past reflections and generic historical interest without a current news event."
       },
       "url:https://football-italia.net/donnarumma-man-city-benching-fuels-inter-links": {
-        "count": 1,
+        "count": 2,
         "title": "Donnarumma’s Man City benching fuels Inter transfer speculation in Italy",
         "link": "https://football-italia.net/donnarumma-man-city-benching-fuels-inter-links",
         "last_score": 68,
-        "last_reason": "Speculative reports based on a player being benched, with no active negotiations or bids for January."
+        "last_reason": "Speculation and informal talks regarding a potential summer move, with no active January deal."
       },
       "title:donnarummas man city benching fuels inter transfer speculation in italy": {
-        "count": 1,
+        "count": 2,
         "title": "Donnarumma’s Man City benching fuels Inter transfer speculation in Italy",
         "link": "https://football-italia.net/donnarumma-man-city-benching-fuels-inter-links",
         "last_score": 68,
-        "last_reason": "Speculative reports based on a player being benched, with no active negotiations or bids for January."
+        "last_reason": "Speculation and informal talks regarding a potential summer move, with no active January deal."
       }
     },
     "blacklist": {
@@ -47509,6 +47509,30 @@
         "link": "https://thehardtackle.com/round-up/2026/12/30/tottenham-1-1-brighton-report-and-player-ratings-as-marmoush-makes-a-statement-in-stalemate",
         "rejections": 2,
         "reason": "Routine match report and player ratings for a Premier League draw."
+      },
+      "url:https://bulinews.com/gotze-opens-interest-juventus-and-milan": {
+        "title": "Götze opens up on interest from Juventus and AC Milan",
+        "link": "https://bulinews.com/gotze-opens-interest-juventus-and-milan",
+        "rejections": 2,
+        "reason": "Contains past reflections and generic historical interest without a current news event."
+      },
+      "title:götze opens up on interest from juventus and ac milan": {
+        "title": "Götze opens up on interest from Juventus and AC Milan",
+        "link": "https://bulinews.com/gotze-opens-interest-juventus-and-milan",
+        "rejections": 2,
+        "reason": "Contains past reflections and generic historical interest without a current news event."
+      },
+      "url:https://football-italia.net/donnarumma-man-city-benching-fuels-inter-links": {
+        "title": "Donnarumma’s Man City benching fuels Inter transfer speculation in Italy",
+        "link": "https://football-italia.net/donnarumma-man-city-benching-fuels-inter-links",
+        "rejections": 2,
+        "reason": "Speculation and informal talks regarding a potential summer move, with no active January deal."
+      },
+      "title:donnarummas man city benching fuels inter transfer speculation in italy": {
+        "title": "Donnarumma’s Man City benching fuels Inter transfer speculation in Italy",
+        "link": "https://football-italia.net/donnarumma-man-city-benching-fuels-inter-links",
+        "rejections": 2,
+        "reason": "Speculation and informal talks regarding a potential summer move, with no active January deal."
       }
     }
   },
