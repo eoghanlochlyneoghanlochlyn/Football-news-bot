@@ -25993,18 +25993,46 @@
         "last_reason": "Vague valuation reports and general interest regarding a player do not meet the threshold for a decisive transfer negotiation or confirmed bid."
       },
       "url:https://www.football365.com/news/worst-predictions-2026-amorim-arsenal-guardiola-leeds-relegation": {
-        "count": 1,
+        "count": 2,
         "title": "Amorim, Arsenal, Guardiola and Leeds relegation star in worst predictions of 2026",
         "link": "https://www.football365.com/news/worst-predictions-2026-amorim-arsenal-guardiola-leeds-relegation",
-        "last_score": 28,
-        "last_reason": "Review of predictions, which is generic opinion content and explicitly excluded."
+        "last_score": 38,
+        "last_reason": "Generic year-in-review predictions content."
       },
       "title:amorim arsenal guardiola and leeds relegation star in worst predictions of 2026": {
-        "count": 1,
+        "count": 2,
         "title": "Amorim, Arsenal, Guardiola and Leeds relegation star in worst predictions of 2026",
         "link": "https://www.football365.com/news/worst-predictions-2026-amorim-arsenal-guardiola-leeds-relegation",
-        "last_score": 28,
-        "last_reason": "Review of predictions, which is generic opinion content and explicitly excluded."
+        "last_score": 38,
+        "last_reason": "Generic year-in-review predictions content."
+      },
+      "url:https://www.football365.com/news/arsenal-receive-immediate-response-gunners-submit-double-offer-sign-next-gabriel": {
+        "count": 1,
+        "title": "Arsenal receive immediate response as Gunners submit double offer to sign ‘next Gabriel’",
+        "link": "https://www.football365.com/news/arsenal-receive-immediate-response-gunners-submit-double-offer-sign-next-gabriel",
+        "last_score": 58,
+        "last_reason": "Vague transfer speculation lacking confirmed details or official bids."
+      },
+      "title:arsenal receive immediate response as gunners submit double offer to sign next gabriel": {
+        "count": 1,
+        "title": "Arsenal receive immediate response as Gunners submit double offer to sign ‘next Gabriel’",
+        "link": "https://www.football365.com/news/arsenal-receive-immediate-response-gunners-submit-double-offer-sign-next-gabriel",
+        "last_score": 58,
+        "last_reason": "Vague transfer speculation lacking confirmed details or official bids."
+      },
+      "url:https://football-italia.net/why-roma-prefer-chiesa-garnacho-cfc-liv": {
+        "count": 1,
+        "title": "Why Roma prefer Chiesa over Garnacho as Chelsea and Liverpool set their terms",
+        "link": "https://football-italia.net/why-roma-prefer-chiesa-garnacho-cfc-liv",
+        "last_score": 68,
+        "last_reason": "Routine transfer speculation and reported preferences without a confirmed agreement or decisive negotiation."
+      },
+      "title:why roma prefer chiesa over garnacho as chelsea and liverpool set their terms": {
+        "count": 1,
+        "title": "Why Roma prefer Chiesa over Garnacho as Chelsea and Liverpool set their terms",
+        "link": "https://football-italia.net/why-roma-prefer-chiesa-garnacho-cfc-liv",
+        "last_score": 68,
+        "last_reason": "Routine transfer speculation and reported preferences without a confirmed agreement or decisive negotiation."
       }
     },
     "blacklist": {
@@ -47703,6 +47731,18 @@
         "link": "https://www.football365.com/news/man-utd-arsenal-asking-price-amad-diallo-transfer-january",
         "rejections": 2,
         "reason": "Vague valuation reports and general interest regarding a player do not meet the threshold for a decisive transfer negotiation or confirmed bid."
+      },
+      "url:https://www.football365.com/news/worst-predictions-2026-amorim-arsenal-guardiola-leeds-relegation": {
+        "title": "Amorim, Arsenal, Guardiola and Leeds relegation star in worst predictions of 2026",
+        "link": "https://www.football365.com/news/worst-predictions-2026-amorim-arsenal-guardiola-leeds-relegation",
+        "rejections": 2,
+        "reason": "Generic year-in-review predictions content."
+      },
+      "title:amorim arsenal guardiola and leeds relegation star in worst predictions of 2026": {
+        "title": "Amorim, Arsenal, Guardiola and Leeds relegation star in worst predictions of 2026",
+        "link": "https://www.football365.com/news/worst-predictions-2026-amorim-arsenal-guardiola-leeds-relegation",
+        "rejections": 2,
+        "reason": "Generic year-in-review predictions content."
       }
     }
   },
