@@ -24551,18 +24551,32 @@
         "last_reason": "The summary contains factual inaccuracies (e.g., Garnacho arriving from Chelsea) and describes vague transfer desire without an official club announcement or decisive negotiation."
       },
       "url:https://www.caughtoffside.com/2026/12/30/man-united-eye-former-liverpool-defender-jarell-quansah": {
-        "count": 1,
+        "count": 2,
         "title": "Manchester United eyeing potentially controversial £60m transfer deal",
         "link": "https://www.caughtoffside.com/2026/12/30/man-united-eye-former-liverpool-defender-jarell-quansah",
-        "last_score": 53,
-        "last_reason": "Routine transfer speculation linking a player to a club with no official bid, agreement, or decisive negotiation."
+        "last_score": 63,
+        "last_reason": "Routine transfer speculation and links regarding a potential future transfer without a confirmed bid or agreement."
       },
       "title:manchester united eyeing potentially controversial £60m transfer deal": {
-        "count": 1,
+        "count": 2,
         "title": "Manchester United eyeing potentially controversial £60m transfer deal",
         "link": "https://www.caughtoffside.com/2026/12/30/man-united-eye-former-liverpool-defender-jarell-quansah",
-        "last_score": 53,
-        "last_reason": "Routine transfer speculation linking a player to a club with no official bid, agreement, or decisive negotiation."
+        "last_score": 63,
+        "last_reason": "Routine transfer speculation and links regarding a potential future transfer without a confirmed bid or agreement."
+      },
+      "url:https://www.caughtoffside.com/2026/12/30/alonso-backs-under-fire-chelsea-player-criticism-from-fans": {
+        "count": 1,
+        "title": "“No doubts” – Alonso backs under-fire Chelsea player getting criticism from fans",
+        "link": "https://www.caughtoffside.com/2026/12/30/alonso-backs-under-fire-chelsea-player-criticism-from-fans",
+        "last_score": 48,
+        "last_reason": "Routine manager press conference quotes defending a player against fan criticism, lacking significant newsworthy development."
+      },
+      "title:no doubts – alonso backs under-fire chelsea player getting criticism from fans": {
+        "count": 1,
+        "title": "“No doubts” – Alonso backs under-fire Chelsea player getting criticism from fans",
+        "link": "https://www.caughtoffside.com/2026/12/30/alonso-backs-under-fire-chelsea-player-criticism-from-fans",
+        "last_score": 48,
+        "last_reason": "Routine manager press conference quotes defending a player against fan criticism, lacking significant newsworthy development."
       }
     },
     "blacklist": {
@@ -45025,6 +45039,18 @@
         "link": "https://thehardtackle.com/transfer-news/2026/12/30/roberto-fernandez-snubs-everton-for-espanyol-stay-manchester-united-also-set-to-miss-out",
         "rejections": 2,
         "reason": "Routine transfer speculation about a player snubbing interest to stay at their club."
+      },
+      "url:https://www.caughtoffside.com/2026/12/30/man-united-eye-former-liverpool-defender-jarell-quansah": {
+        "title": "Manchester United eyeing potentially controversial £60m transfer deal",
+        "link": "https://www.caughtoffside.com/2026/12/30/man-united-eye-former-liverpool-defender-jarell-quansah",
+        "rejections": 2,
+        "reason": "Routine transfer speculation and links regarding a potential future transfer without a confirmed bid or agreement."
+      },
+      "title:manchester united eyeing potentially controversial £60m transfer deal": {
+        "title": "Manchester United eyeing potentially controversial £60m transfer deal",
+        "link": "https://www.caughtoffside.com/2026/12/30/man-united-eye-former-liverpool-defender-jarell-quansah",
+        "rejections": 2,
+        "reason": "Routine transfer speculation and links regarding a potential future transfer without a confirmed bid or agreement."
       }
     }
   },
