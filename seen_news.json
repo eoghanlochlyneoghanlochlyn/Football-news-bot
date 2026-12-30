@@ -26553,18 +26553,18 @@
         "last_reason": "Routine transfer speculation and loan discussions regarding Francesco Camarda."
       },
       "url:https://www.football365.com/news/liverpool-finalising-january-deal-ligue-1-striker-two-expected-leave-anfield": {
-        "count": 1,
+        "count": 2,
         "title": "Liverpool ‘finalising’ January deal for Ligue 1 striker after Ekitike blow as two expected to leave Anfield",
         "link": "https://www.football365.com/news/liverpool-finalising-january-deal-ligue-1-striker-two-expected-leave-anfield",
-        "last_score": 63,
-        "last_reason": "Routine transfer speculation about Liverpool finalising a deal for a Ligue 1 striker."
+        "last_score": 53,
+        "last_reason": "Vague transfer speculation about Liverpool finalising a deal for an unnamed Ligue 1 striker without concrete official confirmation."
       },
       "title:liverpool finalising january deal for ligue 1 striker after ekitike blow as two expected to leave anfield": {
-        "count": 1,
+        "count": 2,
         "title": "Liverpool ‘finalising’ January deal for Ligue 1 striker after Ekitike blow as two expected to leave Anfield",
         "link": "https://www.football365.com/news/liverpool-finalising-january-deal-ligue-1-striker-two-expected-leave-anfield",
-        "last_score": 63,
-        "last_reason": "Routine transfer speculation about Liverpool finalising a deal for a Ligue 1 striker."
+        "last_score": 53,
+        "last_reason": "Vague transfer speculation about Liverpool finalising a deal for an unnamed Ligue 1 striker without concrete official confirmation."
       }
     },
     "blacklist": {
@@ -48707,6 +48707,18 @@
         "link": "https://football-italia.net/camarda-favours-serie-a-as-milan-face-decision",
         "rejections": 2,
         "reason": "Routine transfer speculation and loan discussions regarding Francesco Camarda."
+      },
+      "url:https://www.football365.com/news/liverpool-finalising-january-deal-ligue-1-striker-two-expected-leave-anfield": {
+        "title": "Liverpool ‘finalising’ January deal for Ligue 1 striker after Ekitike blow as two expected to leave Anfield",
+        "link": "https://www.football365.com/news/liverpool-finalising-january-deal-ligue-1-striker-two-expected-leave-anfield",
+        "rejections": 2,
+        "reason": "Vague transfer speculation about Liverpool finalising a deal for an unnamed Ligue 1 striker without concrete official confirmation."
+      },
+      "title:liverpool finalising january deal for ligue 1 striker after ekitike blow as two expected to leave anfield": {
+        "title": "Liverpool ‘finalising’ January deal for Ligue 1 striker after Ekitike blow as two expected to leave Anfield",
+        "link": "https://www.football365.com/news/liverpool-finalising-january-deal-ligue-1-striker-two-expected-leave-anfield",
+        "rejections": 2,
+        "reason": "Vague transfer speculation about Liverpool finalising a deal for an unnamed Ligue 1 striker without concrete official confirmation."
       }
     }
   },
