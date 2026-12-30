@@ -26567,32 +26567,46 @@
         "last_reason": "Vague transfer speculation about Liverpool finalising a deal for an unnamed Ligue 1 striker without concrete official confirmation."
       },
       "url:https://as.com/futbol/primera/haaland-el-culebron-de-2027-f202612-n": {
-        "count": 1,
+        "count": 2,
         "title": "Haaland, el culebrón de 2027",
         "link": "https://as.com/futbol/primera/haaland-el-culebron-de-2027-f202612-n",
-        "last_score": 30,
-        "last_reason": "Routine transfer speculation regarding Barcelona and Erling Haaland without any concrete bids or negotiations."
+        "last_score": 40,
+        "last_reason": "Routine transfer speculation linking a player to Barcelona without any confirmed bids or negotiations."
       },
       "title:haaland el culebrón de 2027": {
-        "count": 1,
+        "count": 2,
         "title": "Haaland, el culebrón de 2027",
         "link": "https://as.com/futbol/primera/haaland-el-culebron-de-2027-f202612-n",
-        "last_score": 30,
-        "last_reason": "Routine transfer speculation regarding Barcelona and Erling Haaland without any concrete bids or negotiations."
+        "last_score": 40,
+        "last_reason": "Routine transfer speculation linking a player to Barcelona without any confirmed bids or negotiations."
       },
       "url:https://as.com/futbol/videos/ha-entendido-el-real-madrid-mejor-que-muchos-tremenda-reflexion-de-pitarch-sobre-su-falta-de-minutos-f202612-v": {
-        "count": 1,
+        "count": 2,
         "title": "Ha entendido el Real Madrid mejor que muchos: tremenda reflexión de Pitarch sobre su falta de minutos",
         "link": "https://as.com/futbol/videos/ha-entendido-el-real-madrid-mejor-que-muchos-tremenda-reflexion-de-pitarch-sobre-su-falta-de-minutos-f202612-v",
-        "last_score": 28,
-        "last_reason": "Opinion and presentation comments regarding a player's lack of minutes and departure from Real Madrid."
+        "last_score": 38,
+        "last_reason": "Generic opinion and player comments regarding a lack of playing time."
       },
       "title:ha entendido el real madrid mejor que muchos tremenda reflexión de pitarch sobre su falta de minutos": {
-        "count": 1,
+        "count": 2,
         "title": "Ha entendido el Real Madrid mejor que muchos: tremenda reflexión de Pitarch sobre su falta de minutos",
         "link": "https://as.com/futbol/videos/ha-entendido-el-real-madrid-mejor-que-muchos-tremenda-reflexion-de-pitarch-sobre-su-falta-de-minutos-f202612-v",
-        "last_score": 28,
-        "last_reason": "Opinion and presentation comments regarding a player's lack of minutes and departure from Real Madrid."
+        "last_score": 38,
+        "last_reason": "Generic opinion and player comments regarding a lack of playing time."
+      },
+      "url:https://www.football365.com/match-preview/aston-villa-vs-liverpool-prediction-take-a-shot-on-szoboszlai-in-score-draw": {
+        "count": 1,
+        "title": "Aston Villa vs Liverpool prediction: Take a shot on Szoboszlai in score draw",
+        "link": "https://www.football365.com/match-preview/aston-villa-vs-liverpool-prediction-take-a-shot-on-szoboszlai-in-score-draw",
+        "last_score": 18,
+        "last_reason": "Match prediction and preview content, which is excluded from publication."
+      },
+      "title:aston villa vs liverpool prediction take a shot on szoboszlai in score draw": {
+        "count": 1,
+        "title": "Aston Villa vs Liverpool prediction: Take a shot on Szoboszlai in score draw",
+        "link": "https://www.football365.com/match-preview/aston-villa-vs-liverpool-prediction-take-a-shot-on-szoboszlai-in-score-draw",
+        "last_score": 18,
+        "last_reason": "Match prediction and preview content, which is excluded from publication."
       }
     },
     "blacklist": {
@@ -48747,6 +48761,30 @@
         "link": "https://www.football365.com/news/liverpool-finalising-january-deal-ligue-1-striker-two-expected-leave-anfield",
         "rejections": 2,
         "reason": "Vague transfer speculation about Liverpool finalising a deal for an unnamed Ligue 1 striker without concrete official confirmation."
+      },
+      "url:https://as.com/futbol/primera/haaland-el-culebron-de-2027-f202612-n": {
+        "title": "Haaland, el culebrón de 2027",
+        "link": "https://as.com/futbol/primera/haaland-el-culebron-de-2027-f202612-n",
+        "rejections": 2,
+        "reason": "Routine transfer speculation linking a player to Barcelona without any confirmed bids or negotiations."
+      },
+      "title:haaland el culebrón de 2027": {
+        "title": "Haaland, el culebrón de 2027",
+        "link": "https://as.com/futbol/primera/haaland-el-culebron-de-2027-f202612-n",
+        "rejections": 2,
+        "reason": "Routine transfer speculation linking a player to Barcelona without any confirmed bids or negotiations."
+      },
+      "url:https://as.com/futbol/videos/ha-entendido-el-real-madrid-mejor-que-muchos-tremenda-reflexion-de-pitarch-sobre-su-falta-de-minutos-f202612-v": {
+        "title": "Ha entendido el Real Madrid mejor que muchos: tremenda reflexión de Pitarch sobre su falta de minutos",
+        "link": "https://as.com/futbol/videos/ha-entendido-el-real-madrid-mejor-que-muchos-tremenda-reflexion-de-pitarch-sobre-su-falta-de-minutos-f202612-v",
+        "rejections": 2,
+        "reason": "Generic opinion and player comments regarding a lack of playing time."
+      },
+      "title:ha entendido el real madrid mejor que muchos tremenda reflexión de pitarch sobre su falta de minutos": {
+        "title": "Ha entendido el Real Madrid mejor que muchos: tremenda reflexión de Pitarch sobre su falta de minutos",
+        "link": "https://as.com/futbol/videos/ha-entendido-el-real-madrid-mejor-que-muchos-tremenda-reflexion-de-pitarch-sobre-su-falta-de-minutos-f202612-v",
+        "rejections": 2,
+        "reason": "Generic opinion and player comments regarding a lack of playing time."
       }
     }
   },
