@@ -27743,18 +27743,32 @@
         "last_reason": "Routine match result and summary, not meeting the threshold for exceptional importance."
       },
       "url:https://www.bbc.co.uk/sport/football/videos/cqdj1770xlyeo": {
-        "count": 1,
+        "count": 2,
         "title": "Nottingham Forest fight back to snatch draw against Newcastle",
         "link": "https://www.bbc.co.uk/sport/football/videos/cqdj1770xlyeo",
-        "last_score": 45,
-        "last_reason": "Routine match result and summary, lacking major news value."
+        "last_score": 65,
+        "last_reason": "Routine match result and summary without exceptional news value."
       },
       "title:nottingham forest fight back to snatch draw against newcastle": {
-        "count": 1,
+        "count": 2,
         "title": "Nottingham Forest fight back to snatch draw against Newcastle",
         "link": "https://www.bbc.co.uk/sport/football/videos/cqdj1770xlyeo",
-        "last_score": 45,
-        "last_reason": "Routine match result and summary, lacking major news value."
+        "last_score": 65,
+        "last_reason": "Routine match result and summary without exceptional news value."
+      },
+      "url:https://www.football365.com/news/liverpool-two-players-to-thank-gerrard-celebrates-unbeaten-villa-run-capitulation": {
+        "count": 1,
+        "title": "Liverpool have two players to thank as Gerrard celebrates unbeaten Villa run ending in capitulation",
+        "link": "https://www.football365.com/news/liverpool-two-players-to-thank-gerrard-celebrates-unbeaten-villa-run-capitulation",
+        "last_score": 48,
+        "last_reason": "Generic opinion and commentary piece rather than a significant news event."
+      },
+      "title:liverpool have two players to thank as gerrard celebrates unbeaten villa run ending in capitulation": {
+        "count": 1,
+        "title": "Liverpool have two players to thank as Gerrard celebrates unbeaten Villa run ending in capitulation",
+        "link": "https://www.football365.com/news/liverpool-two-players-to-thank-gerrard-celebrates-unbeaten-villa-run-capitulation",
+        "last_score": 48,
+        "last_reason": "Generic opinion and commentary piece rather than a significant news event."
       }
     },
     "blacklist": {
@@ -50869,6 +50883,18 @@
         "link": "https://www.bbc.co.uk/sport/football/videos/cm0rkxx0l85no",
         "rejections": 2,
         "reason": "Routine match result and summary, not meeting the threshold for exceptional importance."
+      },
+      "url:https://www.bbc.co.uk/sport/football/videos/cqdj1770xlyeo": {
+        "title": "Nottingham Forest fight back to snatch draw against Newcastle",
+        "link": "https://www.bbc.co.uk/sport/football/videos/cqdj1770xlyeo",
+        "rejections": 2,
+        "reason": "Routine match result and summary without exceptional news value."
+      },
+      "title:nottingham forest fight back to snatch draw against newcastle": {
+        "title": "Nottingham Forest fight back to snatch draw against Newcastle",
+        "link": "https://www.bbc.co.uk/sport/football/videos/cqdj1770xlyeo",
+        "rejections": 2,
+        "reason": "Routine match result and summary without exceptional news value."
       }
     }
   },
