@@ -27365,18 +27365,46 @@
         "last_reason": "Routine match summary and league table overview without detailed news substance."
       },
       "url:https://www.caughtoffside.com/2026/12/30/harry-maguire-controversial-penalty-sunderland-premier-league-var-audio": {
-        "count": 1,
+        "count": 2,
         "title": "Premier League explain controversial Man United penalty decision after Gary Neville branded it ‘very soft’",
         "link": "https://www.caughtoffside.com/2026/12/30/harry-maguire-controversial-penalty-sunderland-premier-league-var-audio",
         "last_score": 68,
-        "last_reason": "Routine refereeing explanation for a single match penalty decision without broader governance implications."
+        "last_reason": "Routine post-match refereeing and VAR explanation for a standard penalty decision."
       },
       "title:premier league explain controversial man united penalty decision after gary neville branded it very soft": {
-        "count": 1,
+        "count": 2,
         "title": "Premier League explain controversial Man United penalty decision after Gary Neville branded it ‘very soft’",
         "link": "https://www.caughtoffside.com/2026/12/30/harry-maguire-controversial-penalty-sunderland-premier-league-var-audio",
         "last_score": 68,
-        "last_reason": "Routine refereeing explanation for a single match penalty decision without broader governance implications."
+        "last_reason": "Routine post-match refereeing and VAR explanation for a standard penalty decision."
+      },
+      "url:https://www.caughtoffside.com/2026/12/30/victor-munoz-liverpool-absence-aston-villa-james-pearce": {
+        "count": 1,
+        "title": "James Pearce reveals reason behind Victor Munoz’s surprise absence from Liverpool squad against Aston Villa",
+        "link": "https://www.caughtoffside.com/2026/12/30/victor-munoz-liverpool-absence-aston-villa-james-pearce",
+        "last_score": 63,
+        "last_reason": "Routine matchday squad absence due to a minor illness."
+      },
+      "title:james pearce reveals reason behind victor munozs surprise absence from liverpool squad against aston villa": {
+        "count": 1,
+        "title": "James Pearce reveals reason behind Victor Munoz’s surprise absence from Liverpool squad against Aston Villa",
+        "link": "https://www.caughtoffside.com/2026/12/30/victor-munoz-liverpool-absence-aston-villa-james-pearce",
+        "last_score": 63,
+        "last_reason": "Routine matchday squad absence due to a minor illness."
+      },
+      "url:https://www.caughtoffside.com/2026/12/30/liverpool-and-tottenham-join-manchester-united-in-race-for-29-year-old-brazilian-star": {
+        "count": 1,
+        "title": "Liverpool and Tottenham join Manchester United in race for 29-year-old Brazilian star",
+        "link": "https://www.caughtoffside.com/2026/12/30/liverpool-and-tottenham-join-manchester-united-in-race-for-29-year-old-brazilian-star",
+        "last_score": 53,
+        "last_reason": "Routine transfer speculation regarding general interest with no concrete bids or negotiations."
+      },
+      "title:liverpool and tottenham join manchester united in race for 29-year-old brazilian star": {
+        "count": 1,
+        "title": "Liverpool and Tottenham join Manchester United in race for 29-year-old Brazilian star",
+        "link": "https://www.caughtoffside.com/2026/12/30/liverpool-and-tottenham-join-manchester-united-in-race-for-29-year-old-brazilian-star",
+        "last_score": 53,
+        "last_reason": "Routine transfer speculation regarding general interest with no concrete bids or negotiations."
       }
     },
     "blacklist": {
@@ -50191,6 +50219,18 @@
         "link": "https://frenchfootballweekly.com/2026/12/30/premier-league-brighton-takes-2nd-place-tottenham-and-sunderland-ensure",
         "rejections": 2,
         "reason": "Routine match summary and league table overview without detailed news substance."
+      },
+      "url:https://www.caughtoffside.com/2026/12/30/harry-maguire-controversial-penalty-sunderland-premier-league-var-audio": {
+        "title": "Premier League explain controversial Man United penalty decision after Gary Neville branded it ‘very soft’",
+        "link": "https://www.caughtoffside.com/2026/12/30/harry-maguire-controversial-penalty-sunderland-premier-league-var-audio",
+        "rejections": 2,
+        "reason": "Routine post-match refereeing and VAR explanation for a standard penalty decision."
+      },
+      "title:premier league explain controversial man united penalty decision after gary neville branded it very soft": {
+        "title": "Premier League explain controversial Man United penalty decision after Gary Neville branded it ‘very soft’",
+        "link": "https://www.caughtoffside.com/2026/12/30/harry-maguire-controversial-penalty-sunderland-premier-league-var-audio",
+        "rejections": 2,
+        "reason": "Routine post-match refereeing and VAR explanation for a standard penalty decision."
       }
     }
   },
