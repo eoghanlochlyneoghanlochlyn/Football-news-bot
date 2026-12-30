@@ -24677,46 +24677,46 @@
         "last_reason": "Speculative transfer interest story without firm bids or completed negotiations."
       },
       "url:https://www.caughtoffside.com/2026/12/30/man-united-urged-to-try-rashford-for-osimhen-swap-transfer": {
-        "count": 1,
+        "count": 2,
         "title": "Wayne Rooney names Man United star who doesn’t want to be there and advises “creative” swap deal",
         "link": "https://www.caughtoffside.com/2026/12/30/man-united-urged-to-try-rashford-for-osimhen-swap-transfer",
         "last_score": 53,
-        "last_reason": "Contains pundit opinion and speculative swap deal ideas from Wayne Rooney rather than club-confirmed news."
+        "last_reason": "The article is based on Wayne Rooney's personal opinion and speculation about a potential swap deal involving Marcus Rashford."
       },
       "title:wayne rooney names man united star who doesnt want to be there and advises creative swap deal": {
-        "count": 1,
+        "count": 2,
         "title": "Wayne Rooney names Man United star who doesn’t want to be there and advises “creative” swap deal",
         "link": "https://www.caughtoffside.com/2026/12/30/man-united-urged-to-try-rashford-for-osimhen-swap-transfer",
         "last_score": 53,
-        "last_reason": "Contains pundit opinion and speculative swap deal ideas from Wayne Rooney rather than club-confirmed news."
+        "last_reason": "The article is based on Wayne Rooney's personal opinion and speculation about a potential swap deal involving Marcus Rashford."
       },
       "url:https://www.footballfancast.com/spurs-star-marmoush-was-even-better-than-van-hecke-vs-brighton": {
-        "count": 1,
+        "count": 2,
         "title": "9/10 Spurs star was even better than Van Hecke vs Brighton",
         "link": "https://www.footballfancast.com/spurs-star-marmoush-was-even-better-than-van-hecke-vs-brighton",
-        "last_score": 30,
-        "last_reason": "Match review and player performance ratings, which are excluded under editorial rules."
+        "last_score": 20,
+        "last_reason": "This is a routine post-match player performance assessment lacking significant news value."
       },
       "title:9/10 spurs star was even better than van hecke vs brighton": {
-        "count": 1,
+        "count": 2,
         "title": "9/10 Spurs star was even better than Van Hecke vs Brighton",
         "link": "https://www.footballfancast.com/spurs-star-marmoush-was-even-better-than-van-hecke-vs-brighton",
-        "last_score": 30,
-        "last_reason": "Match review and player performance ratings, which are excluded under editorial rules."
+        "last_score": 20,
+        "last_reason": "This is a routine post-match player performance assessment lacking significant news value."
       },
       "url:https://www.footballfancast.com/angulo-upgrade-sunderland-preparing-offer-to-sign-catamo": {
-        "count": 1,
+        "count": 2,
         "title": "Angulo upgrade: Sunderland are preparing an offer to sign £21m star",
         "link": "https://www.footballfancast.com/angulo-upgrade-sunderland-preparing-offer-to-sign-catamo",
-        "last_score": 45,
-        "last_reason": "Vague reporting of prospective transfer interest without a confirmed bid or agreement."
+        "last_score": 40,
+        "last_reason": "The report only mentions general interest and preparation of an offer, constituting routine transfer speculation."
       },
       "title:angulo upgrade sunderland are preparing an offer to sign £21m star": {
-        "count": 1,
+        "count": 2,
         "title": "Angulo upgrade: Sunderland are preparing an offer to sign £21m star",
         "link": "https://www.footballfancast.com/angulo-upgrade-sunderland-preparing-offer-to-sign-catamo",
-        "last_score": 45,
-        "last_reason": "Vague reporting of prospective transfer interest without a confirmed bid or agreement."
+        "last_score": 40,
+        "last_reason": "The report only mentions general interest and preparation of an offer, constituting routine transfer speculation."
       }
     },
     "blacklist": {
@@ -45299,15 +45299,44 @@
         "link": "https://www.footballfancast.com/fsg-can-unlock-isak-with-liverpool-move-for-minteh-premier-league",
         "rejections": 2,
         "reason": "Speculative transfer interest story without firm bids or completed negotiations."
+      },
+      "url:https://www.caughtoffside.com/2026/12/30/man-united-urged-to-try-rashford-for-osimhen-swap-transfer": {
+        "title": "Wayne Rooney names Man United star who doesn’t want to be there and advises “creative” swap deal",
+        "link": "https://www.caughtoffside.com/2026/12/30/man-united-urged-to-try-rashford-for-osimhen-swap-transfer",
+        "rejections": 2,
+        "reason": "The article is based on Wayne Rooney's personal opinion and speculation about a potential swap deal involving Marcus Rashford."
+      },
+      "title:wayne rooney names man united star who doesnt want to be there and advises creative swap deal": {
+        "title": "Wayne Rooney names Man United star who doesn’t want to be there and advises “creative” swap deal",
+        "link": "https://www.caughtoffside.com/2026/12/30/man-united-urged-to-try-rashford-for-osimhen-swap-transfer",
+        "rejections": 2,
+        "reason": "The article is based on Wayne Rooney's personal opinion and speculation about a potential swap deal involving Marcus Rashford."
+      },
+      "url:https://www.footballfancast.com/spurs-star-marmoush-was-even-better-than-van-hecke-vs-brighton": {
+        "title": "9/10 Spurs star was even better than Van Hecke vs Brighton",
+        "link": "https://www.footballfancast.com/spurs-star-marmoush-was-even-better-than-van-hecke-vs-brighton",
+        "rejections": 2,
+        "reason": "This is a routine post-match player performance assessment lacking significant news value."
+      },
+      "title:9/10 spurs star was even better than van hecke vs brighton": {
+        "title": "9/10 Spurs star was even better than Van Hecke vs Brighton",
+        "link": "https://www.footballfancast.com/spurs-star-marmoush-was-even-better-than-van-hecke-vs-brighton",
+        "rejections": 2,
+        "reason": "This is a routine post-match player performance assessment lacking significant news value."
+      },
+      "url:https://www.footballfancast.com/angulo-upgrade-sunderland-preparing-offer-to-sign-catamo": {
+        "title": "Angulo upgrade: Sunderland are preparing an offer to sign £21m star",
+        "link": "https://www.footballfancast.com/angulo-upgrade-sunderland-preparing-offer-to-sign-catamo",
+        "rejections": 2,
+        "reason": "The report only mentions general interest and preparation of an offer, constituting routine transfer speculation."
+      },
+      "title:angulo upgrade sunderland are preparing an offer to sign £21m star": {
+        "title": "Angulo upgrade: Sunderland are preparing an offer to sign £21m star",
+        "link": "https://www.footballfancast.com/angulo-upgrade-sunderland-preparing-offer-to-sign-catamo",
+        "rejections": 2,
+        "reason": "The report only mentions general interest and preparation of an offer, constituting routine transfer speculation."
       }
     }
-  },
-  "https://www.caughtoffside.com/2026/12/23/pochettino-sends-urgent-message-to-man-united-owners": {
-    "title": "“We don’t have too much time”: Pochettino sends urgent message to Man United",
-    "normalized_title": "we dont have too much time pochettino sends urgent message to man united",
-    "source": "CaughtOffside",
-    "published": "2026-12-23T07:13:24+00:00",
-    "sent_at": "2026-12-23T07:16:31.851031+00:00"
   },
   "https://www.caughtoffside.com/2026/12/23/arteta-faces-big-decision-arsenal-plan-strategy-alex-scott": {
     "title": "Arteta faces big decision as Arsenal plan strategy behind the scenes to sign Alex Scott",
