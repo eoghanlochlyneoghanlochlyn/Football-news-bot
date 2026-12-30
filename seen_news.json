@@ -27421,18 +27421,18 @@
         "last_reason": "The article discusses speculative transfer interest and comparison without any official bid, confirmed transfer, or decisive negotiation."
       },
       "url:https://www.101greatgoals.com/football/premier-league/watch-pau-torres-john-mcginn-stun-liverpool-aston-villa": {
-        "count": 1,
+        "count": 2,
         "title": "WATCH: Pau Torres and John McGinn stun Liverpool as Aston Villa race into two-goal lead",
         "link": "https://www.101greatgoals.com/football/premier-league/watch-pau-torres-john-mcginn-stun-liverpool-aston-villa",
-        "last_score": 53,
-        "last_reason": "The supplied item is merely a match highlight or in-game update without significant overarching news value."
+        "last_score": 43,
+        "last_reason": "Routine match coverage and video highlight of a game in progress rather than a definitive news development."
       },
       "title:watch pau torres and john mcginn stun liverpool as aston villa race into two-goal lead": {
-        "count": 1,
+        "count": 2,
         "title": "WATCH: Pau Torres and John McGinn stun Liverpool as Aston Villa race into two-goal lead",
         "link": "https://www.101greatgoals.com/football/premier-league/watch-pau-torres-john-mcginn-stun-liverpool-aston-villa",
-        "last_score": 53,
-        "last_reason": "The supplied item is merely a match highlight or in-game update without significant overarching news value."
+        "last_score": 43,
+        "last_reason": "Routine match coverage and video highlight of a game in progress rather than a definitive news development."
       }
     },
     "blacklist": {
@@ -50283,6 +50283,18 @@
         "link": "https://www.footballfancast.com/move-over-aghehowa-spurs-prepare-bid-to-sign-solanke-upgrade",
         "rejections": 2,
         "reason": "The article discusses speculative transfer interest and comparison without any official bid, confirmed transfer, or decisive negotiation."
+      },
+      "url:https://www.101greatgoals.com/football/premier-league/watch-pau-torres-john-mcginn-stun-liverpool-aston-villa": {
+        "title": "WATCH: Pau Torres and John McGinn stun Liverpool as Aston Villa race into two-goal lead",
+        "link": "https://www.101greatgoals.com/football/premier-league/watch-pau-torres-john-mcginn-stun-liverpool-aston-villa",
+        "rejections": 2,
+        "reason": "Routine match coverage and video highlight of a game in progress rather than a definitive news development."
+      },
+      "title:watch pau torres and john mcginn stun liverpool as aston villa race into two-goal lead": {
+        "title": "WATCH: Pau Torres and John McGinn stun Liverpool as Aston Villa race into two-goal lead",
+        "link": "https://www.101greatgoals.com/football/premier-league/watch-pau-torres-john-mcginn-stun-liverpool-aston-villa",
+        "rejections": 2,
+        "reason": "Routine match coverage and video highlight of a game in progress rather than a definitive news development."
       }
     }
   },
@@ -52434,5 +52446,12 @@
     "source": "CaughtOffside",
     "published": "2026-12-30T20:24:48+00:00",
     "sent_at": "2026-12-30T20:26:13.523411+00:00"
+  },
+  "https://www.caughtoffside.com/2026/12/30/chelsea-face-arsenal-competition-for-exciting-16-goal-attacking-prospect": {
+    "title": "Chelsea face Arsenal competition for exciting 16-goal attacking prospect",
+    "normalized_title": "chelsea face arsenal competition for exciting 16-goal attacking prospect",
+    "source": "CaughtOffside",
+    "published": "2026-12-30T21:00:00+00:00",
+    "sent_at": "2026-12-30T21:01:36.632795+00:00"
   }
 }
