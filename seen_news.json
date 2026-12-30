@@ -25951,18 +25951,46 @@
         "last_reason": "Vague report about social media activity and debate surrounding a player, lacking material news."
       },
       "url:https://bulinews.com/leipzig-veteran-attracts-interest-saudi-arabia-and-england": {
-        "count": 1,
+        "count": 2,
         "title": "RB Leipzig veteran attracts interest from Saudi Arabia and England",
         "link": "https://bulinews.com/leipzig-veteran-attracts-interest-saudi-arabia-and-england",
-        "last_score": 45,
-        "last_reason": "Routine transfer interest in a player whose contract is expiring, without a confirmed bid or advanced negotiation."
+        "last_score": 35,
+        "last_reason": "Vague transfer speculation regarding interest from Saudi Arabia and England in a player whose contract is expiring."
       },
       "title:rb leipzig veteran attracts interest from saudi arabia and england": {
-        "count": 1,
+        "count": 2,
         "title": "RB Leipzig veteran attracts interest from Saudi Arabia and England",
         "link": "https://bulinews.com/leipzig-veteran-attracts-interest-saudi-arabia-and-england",
-        "last_score": 45,
-        "last_reason": "Routine transfer interest in a player whose contract is expiring, without a confirmed bid or advanced negotiation."
+        "last_score": 35,
+        "last_reason": "Vague transfer speculation regarding interest from Saudi Arabia and England in a player whose contract is expiring."
+      },
+      "url:https://as.com/futbol/primera/courtois-esta-a-anos-luz-de-todos-f202612-n": {
+        "count": 1,
+        "title": "“Courtois está a años luz de todos”",
+        "link": "https://as.com/futbol/primera/courtois-esta-a-anos-luz-de-todos-f202612-n",
+        "last_score": 40,
+        "last_reason": "Routine retrospective interview with a former goalkeeping coach, containing no immediate club decision or major news."
+      },
+      "title:courtois está a años luz de todos": {
+        "count": 1,
+        "title": "“Courtois está a años luz de todos”",
+        "link": "https://as.com/futbol/primera/courtois-esta-a-anos-luz-de-todos-f202612-n",
+        "last_score": 40,
+        "last_reason": "Routine retrospective interview with a former goalkeeping coach, containing no immediate club decision or major news."
+      },
+      "url:https://www.football365.com/news/man-utd-arsenal-asking-price-amad-diallo-transfer-january": {
+        "count": 1,
+        "title": "Man Utd tell Arsenal how much to pay to sign wantaway winger in January",
+        "link": "https://www.football365.com/news/man-utd-arsenal-asking-price-amad-diallo-transfer-january",
+        "last_score": 53,
+        "last_reason": "Routine transfer valuation rumor regarding Amad Diallo and interest from rival clubs without a confirmed bid or negotiation."
+      },
+      "title:man utd tell arsenal how much to pay to sign wantaway winger in january": {
+        "count": 1,
+        "title": "Man Utd tell Arsenal how much to pay to sign wantaway winger in January",
+        "link": "https://www.football365.com/news/man-utd-arsenal-asking-price-amad-diallo-transfer-january",
+        "last_score": 53,
+        "last_reason": "Routine transfer valuation rumor regarding Amad Diallo and interest from rival clubs without a confirmed bid or negotiation."
       }
     },
     "blacklist": {
@@ -47625,6 +47653,18 @@
         "link": "https://frenchfootballweekly.com/2026/12/30/real-madrid-vinicius-jrs-little-dig-in-story",
         "rejections": 2,
         "reason": "Vague report about social media activity and debate surrounding a player, lacking material news."
+      },
+      "url:https://bulinews.com/leipzig-veteran-attracts-interest-saudi-arabia-and-england": {
+        "title": "RB Leipzig veteran attracts interest from Saudi Arabia and England",
+        "link": "https://bulinews.com/leipzig-veteran-attracts-interest-saudi-arabia-and-england",
+        "rejections": 2,
+        "reason": "Vague transfer speculation regarding interest from Saudi Arabia and England in a player whose contract is expiring."
+      },
+      "title:rb leipzig veteran attracts interest from saudi arabia and england": {
+        "title": "RB Leipzig veteran attracts interest from Saudi Arabia and England",
+        "link": "https://bulinews.com/leipzig-veteran-attracts-interest-saudi-arabia-and-england",
+        "rejections": 2,
+        "reason": "Vague transfer speculation regarding interest from Saudi Arabia and England in a player whose contract is expiring."
       }
     }
   },
@@ -49790,5 +49830,12 @@
     "source": "BBC Sport",
     "published": "2026-12-30T11:47:56+00:00",
     "sent_at": "2026-12-30T11:51:18.712860+00:00"
+  },
+  "https://as.com/futbol/joan-garcia-se-empantana-f202612-n": {
+    "title": "Joan García se empantana",
+    "normalized_title": "joan garcía se empantana",
+    "source": "AS - Barcelona",
+    "published": "2026-12-30T12:25:20+00:00",
+    "sent_at": "2026-12-30T12:31:44.790325+00:00"
   }
 }
