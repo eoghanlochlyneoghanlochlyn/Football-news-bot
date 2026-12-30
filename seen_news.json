@@ -27407,18 +27407,18 @@
         "last_reason": "Vague exploratory transfer interest and routine enquiries with no active bid or advanced negotiation."
       },
       "url:https://www.footballfancast.com/move-over-aghehowa-spurs-prepare-bid-to-sign-solanke-upgrade": {
-        "count": 1,
+        "count": 2,
         "title": "Move over Aghehowa: Spurs prepare bid to sign £25m Solanke upgrade",
         "link": "https://www.footballfancast.com/move-over-aghehowa-spurs-prepare-bid-to-sign-solanke-upgrade",
-        "last_score": 30,
-        "last_reason": "Speculative transfer opinion piece regarding a potential future signing."
+        "last_score": 35,
+        "last_reason": "The article discusses speculative transfer interest and comparison without any official bid, confirmed transfer, or decisive negotiation."
       },
       "title:move over aghehowa spurs prepare bid to sign £25m solanke upgrade": {
-        "count": 1,
+        "count": 2,
         "title": "Move over Aghehowa: Spurs prepare bid to sign £25m Solanke upgrade",
         "link": "https://www.footballfancast.com/move-over-aghehowa-spurs-prepare-bid-to-sign-solanke-upgrade",
-        "last_score": 30,
-        "last_reason": "Speculative transfer opinion piece regarding a potential future signing."
+        "last_score": 35,
+        "last_reason": "The article discusses speculative transfer interest and comparison without any official bid, confirmed transfer, or decisive negotiation."
       }
     },
     "blacklist": {
@@ -50257,6 +50257,18 @@
         "link": "https://www.caughtoffside.com/2026/12/30/liverpool-and-tottenham-join-manchester-united-in-race-for-29-year-old-brazilian-star",
         "rejections": 2,
         "reason": "Vague exploratory transfer interest and routine enquiries with no active bid or advanced negotiation."
+      },
+      "url:https://www.footballfancast.com/move-over-aghehowa-spurs-prepare-bid-to-sign-solanke-upgrade": {
+        "title": "Move over Aghehowa: Spurs prepare bid to sign £25m Solanke upgrade",
+        "link": "https://www.footballfancast.com/move-over-aghehowa-spurs-prepare-bid-to-sign-solanke-upgrade",
+        "rejections": 2,
+        "reason": "The article discusses speculative transfer interest and comparison without any official bid, confirmed transfer, or decisive negotiation."
+      },
+      "title:move over aghehowa spurs prepare bid to sign £25m solanke upgrade": {
+        "title": "Move over Aghehowa: Spurs prepare bid to sign £25m Solanke upgrade",
+        "link": "https://www.footballfancast.com/move-over-aghehowa-spurs-prepare-bid-to-sign-solanke-upgrade",
+        "rejections": 2,
+        "reason": "The article discusses speculative transfer interest and comparison without any official bid, confirmed transfer, or decisive negotiation."
       }
     }
   },
