@@ -24439,18 +24439,18 @@
         "last_reason": "Routine transfer speculation regarding vague interest from Bayern Munich without a concrete bid or official negotiation."
       },
       "url:https://frenchfootballweekly.com/2026/12/29/juventus-turin-wants-to-relaunch-a-manchester-united-player": {
-        "count": 1,
+        "count": 2,
         "title": "Juventus Turin wants to relaunch a Manchester United player",
         "link": "https://frenchfootballweekly.com/2026/12/29/juventus-turin-wants-to-relaunch-a-manchester-united-player",
-        "last_score": 43,
-        "last_reason": "The summary only mentions vague transfer interest without naming the player or providing concrete details, making it routine speculation."
+        "last_score": 53,
+        "last_reason": "The summary contains vague transfer speculation without any concrete negotiations, bids, or signed contracts."
       },
       "title:juventus turin wants to relaunch a manchester united player": {
-        "count": 1,
+        "count": 2,
         "title": "Juventus Turin wants to relaunch a Manchester United player",
         "link": "https://frenchfootballweekly.com/2026/12/29/juventus-turin-wants-to-relaunch-a-manchester-united-player",
-        "last_score": 43,
-        "last_reason": "The summary only mentions vague transfer interest without naming the player or providing concrete details, making it routine speculation."
+        "last_score": 53,
+        "last_reason": "The summary contains vague transfer speculation without any concrete negotiations, bids, or signed contracts."
       }
     },
     "blacklist": {
@@ -44829,6 +44829,18 @@
         "link": "https://frenchfootballweekly.com/2026/12/29/manchester-united-a-great-european-player-positions-himself-on-marcus-rashford",
         "rejections": 2,
         "reason": "Routine transfer speculation regarding vague interest from Bayern Munich without a concrete bid or official negotiation."
+      },
+      "url:https://frenchfootballweekly.com/2026/12/29/juventus-turin-wants-to-relaunch-a-manchester-united-player": {
+        "title": "Juventus Turin wants to relaunch a Manchester United player",
+        "link": "https://frenchfootballweekly.com/2026/12/29/juventus-turin-wants-to-relaunch-a-manchester-united-player",
+        "rejections": 2,
+        "reason": "The summary contains vague transfer speculation without any concrete negotiations, bids, or signed contracts."
+      },
+      "title:juventus turin wants to relaunch a manchester united player": {
+        "title": "Juventus Turin wants to relaunch a Manchester United player",
+        "link": "https://frenchfootballweekly.com/2026/12/29/juventus-turin-wants-to-relaunch-a-manchester-united-player",
+        "rejections": 2,
+        "reason": "The summary contains vague transfer speculation without any concrete negotiations, bids, or signed contracts."
       }
     }
   },
