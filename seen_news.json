@@ -25027,18 +25027,18 @@
         "last_reason": "Routine pundit speculation and opinion regarding a potential swap deal."
       },
       "url:https://www.caughtoffside.com/2026/12/30/alexis-mac-allister-transfer-message-to-liverpool": {
-        "count": 1,
+        "count": 2,
         "title": "“If Liverpool decide…” – midfielder sends clear transfer message to Reds",
         "link": "https://www.caughtoffside.com/2026/12/30/alexis-mac-allister-transfer-message-to-liverpool",
-        "last_score": 63,
-        "last_reason": "Comments from a player about a potential future contract extension or new challenge do not constitute a major transfer development or official agreement."
+        "last_score": 53,
+        "last_reason": "Routine player quotes regarding a potential future contract renewal without any active negotiations or concrete offers."
       },
       "title:if liverpool decide… – midfielder sends clear transfer message to reds": {
-        "count": 1,
+        "count": 2,
         "title": "“If Liverpool decide…” – midfielder sends clear transfer message to Reds",
         "link": "https://www.caughtoffside.com/2026/12/30/alexis-mac-allister-transfer-message-to-liverpool",
-        "last_score": 63,
-        "last_reason": "Comments from a player about a potential future contract extension or new challenge do not constitute a major transfer development or official agreement."
+        "last_score": 53,
+        "last_reason": "Routine player quotes regarding a potential future contract renewal without any active negotiations or concrete offers."
       }
     },
     "blacklist": {
@@ -45909,6 +45909,18 @@
         "link": "https://www.football365.com/news/man-utd-rooney-stunning-rashford-swap-osimhen-decision",
         "rejections": 2,
         "reason": "Routine pundit speculation and opinion regarding a potential swap deal."
+      },
+      "url:https://www.caughtoffside.com/2026/12/30/alexis-mac-allister-transfer-message-to-liverpool": {
+        "title": "“If Liverpool decide…” – midfielder sends clear transfer message to Reds",
+        "link": "https://www.caughtoffside.com/2026/12/30/alexis-mac-allister-transfer-message-to-liverpool",
+        "rejections": 2,
+        "reason": "Routine player quotes regarding a potential future contract renewal without any active negotiations or concrete offers."
+      },
+      "title:if liverpool decide… – midfielder sends clear transfer message to reds": {
+        "title": "“If Liverpool decide…” – midfielder sends clear transfer message to Reds",
+        "link": "https://www.caughtoffside.com/2026/12/30/alexis-mac-allister-transfer-message-to-liverpool",
+        "rejections": 2,
+        "reason": "Routine player quotes regarding a potential future contract renewal without any active negotiations or concrete offers."
       }
     }
   },
