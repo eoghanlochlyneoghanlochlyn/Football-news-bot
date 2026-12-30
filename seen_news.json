@@ -27211,18 +27211,18 @@
         "last_reason": "Vague transfer speculation about a potential January move without a confirmed bid or agreement."
       },
       "url:https://frenchfootballweekly.com/2026/12/30/barca-wins-its-case-in-the-julian-alvarez-case": {
-        "count": 1,
+        "count": 2,
         "title": "Barça wins its case in the Julián Álvarez case!",
         "link": "https://frenchfootballweekly.com/2026/12/30/barca-wins-its-case-in-the-julian-alvarez-case",
         "last_score": 48,
-        "last_reason": "Summary is too vague and lacks concrete details on the legal or sporting ruling regarding Barcelona and Julián Álvarez."
+        "last_reason": "The summary is too vague and lacks sufficient concrete details about the case to meet the publication threshold."
       },
       "title:barça wins its case in the julián álvarez case": {
-        "count": 1,
+        "count": 2,
         "title": "Barça wins its case in the Julián Álvarez case!",
         "link": "https://frenchfootballweekly.com/2026/12/30/barca-wins-its-case-in-the-julian-alvarez-case",
         "last_score": 48,
-        "last_reason": "Summary is too vague and lacks concrete details on the legal or sporting ruling regarding Barcelona and Julián Álvarez."
+        "last_reason": "The summary is too vague and lacks sufficient concrete details about the case to meet the publication threshold."
       }
     },
     "blacklist": {
@@ -49929,6 +49929,18 @@
         "link": "https://bulinews.com/arsenal-eye-rieder-move",
         "rejections": 2,
         "reason": "Vague transfer speculation about a potential January move without a confirmed bid or agreement."
+      },
+      "url:https://frenchfootballweekly.com/2026/12/30/barca-wins-its-case-in-the-julian-alvarez-case": {
+        "title": "Barça wins its case in the Julián Álvarez case!",
+        "link": "https://frenchfootballweekly.com/2026/12/30/barca-wins-its-case-in-the-julian-alvarez-case",
+        "rejections": 2,
+        "reason": "The summary is too vague and lacks sufficient concrete details about the case to meet the publication threshold."
+      },
+      "title:barça wins its case in the julián álvarez case": {
+        "title": "Barça wins its case in the Julián Álvarez case!",
+        "link": "https://frenchfootballweekly.com/2026/12/30/barca-wins-its-case-in-the-julian-alvarez-case",
+        "rejections": 2,
+        "reason": "The summary is too vague and lacks sufficient concrete details about the case to meet the publication threshold."
       }
     }
   },
