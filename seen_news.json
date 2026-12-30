@@ -24663,18 +24663,60 @@
         "last_reason": "Generic listicle of storylines for the new year, lacking a specific news event."
       },
       "url:https://www.footballfancast.com/fsg-can-unlock-isak-with-liverpool-move-for-minteh-premier-league": {
-        "count": 1,
+        "count": 2,
         "title": "FSG can unlock Isak with fresh Liverpool move for £70m Premier League star",
         "link": "https://www.footballfancast.com/fsg-can-unlock-isak-with-liverpool-move-for-minteh-premier-league",
-        "last_score": 53,
-        "last_reason": "Speculative transfer interest report regarding Liverpool."
+        "last_score": 48,
+        "last_reason": "Speculative transfer interest story without firm bids or completed negotiations."
       },
       "title:fsg can unlock isak with fresh liverpool move for £70m premier league star": {
-        "count": 1,
+        "count": 2,
         "title": "FSG can unlock Isak with fresh Liverpool move for £70m Premier League star",
         "link": "https://www.footballfancast.com/fsg-can-unlock-isak-with-liverpool-move-for-minteh-premier-league",
+        "last_score": 48,
+        "last_reason": "Speculative transfer interest story without firm bids or completed negotiations."
+      },
+      "url:https://www.caughtoffside.com/2026/12/30/man-united-urged-to-try-rashford-for-osimhen-swap-transfer": {
+        "count": 1,
+        "title": "Wayne Rooney names Man United star who doesn’t want to be there and advises “creative” swap deal",
+        "link": "https://www.caughtoffside.com/2026/12/30/man-united-urged-to-try-rashford-for-osimhen-swap-transfer",
         "last_score": 53,
-        "last_reason": "Speculative transfer interest report regarding Liverpool."
+        "last_reason": "Contains pundit opinion and speculative swap deal ideas from Wayne Rooney rather than club-confirmed news."
+      },
+      "title:wayne rooney names man united star who doesnt want to be there and advises creative swap deal": {
+        "count": 1,
+        "title": "Wayne Rooney names Man United star who doesn’t want to be there and advises “creative” swap deal",
+        "link": "https://www.caughtoffside.com/2026/12/30/man-united-urged-to-try-rashford-for-osimhen-swap-transfer",
+        "last_score": 53,
+        "last_reason": "Contains pundit opinion and speculative swap deal ideas from Wayne Rooney rather than club-confirmed news."
+      },
+      "url:https://www.footballfancast.com/spurs-star-marmoush-was-even-better-than-van-hecke-vs-brighton": {
+        "count": 1,
+        "title": "9/10 Spurs star was even better than Van Hecke vs Brighton",
+        "link": "https://www.footballfancast.com/spurs-star-marmoush-was-even-better-than-van-hecke-vs-brighton",
+        "last_score": 30,
+        "last_reason": "Match review and player performance ratings, which are excluded under editorial rules."
+      },
+      "title:9/10 spurs star was even better than van hecke vs brighton": {
+        "count": 1,
+        "title": "9/10 Spurs star was even better than Van Hecke vs Brighton",
+        "link": "https://www.footballfancast.com/spurs-star-marmoush-was-even-better-than-van-hecke-vs-brighton",
+        "last_score": 30,
+        "last_reason": "Match review and player performance ratings, which are excluded under editorial rules."
+      },
+      "url:https://www.footballfancast.com/angulo-upgrade-sunderland-preparing-offer-to-sign-catamo": {
+        "count": 1,
+        "title": "Angulo upgrade: Sunderland are preparing an offer to sign £21m star",
+        "link": "https://www.footballfancast.com/angulo-upgrade-sunderland-preparing-offer-to-sign-catamo",
+        "last_score": 45,
+        "last_reason": "Vague reporting of prospective transfer interest without a confirmed bid or agreement."
+      },
+      "title:angulo upgrade sunderland are preparing an offer to sign £21m star": {
+        "count": 1,
+        "title": "Angulo upgrade: Sunderland are preparing an offer to sign £21m star",
+        "link": "https://www.footballfancast.com/angulo-upgrade-sunderland-preparing-offer-to-sign-catamo",
+        "last_score": 45,
+        "last_reason": "Vague reporting of prospective transfer interest without a confirmed bid or agreement."
       }
     },
     "blacklist": {
@@ -45245,6 +45287,18 @@
         "link": "https://www.fourfourtwo.com/competition/ranked-the-10-most-exciting-storylines-in-world-football-for-2027",
         "rejections": 2,
         "reason": "Generic listicle of storylines for the new year, lacking a specific news event."
+      },
+      "url:https://www.footballfancast.com/fsg-can-unlock-isak-with-liverpool-move-for-minteh-premier-league": {
+        "title": "FSG can unlock Isak with fresh Liverpool move for £70m Premier League star",
+        "link": "https://www.footballfancast.com/fsg-can-unlock-isak-with-liverpool-move-for-minteh-premier-league",
+        "rejections": 2,
+        "reason": "Speculative transfer interest story without firm bids or completed negotiations."
+      },
+      "title:fsg can unlock isak with fresh liverpool move for £70m premier league star": {
+        "title": "FSG can unlock Isak with fresh Liverpool move for £70m Premier League star",
+        "link": "https://www.footballfancast.com/fsg-can-unlock-isak-with-liverpool-move-for-minteh-premier-league",
+        "rejections": 2,
+        "reason": "Speculative transfer interest story without firm bids or completed negotiations."
       }
     }
   },
