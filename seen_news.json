@@ -27041,6 +27041,20 @@
         "link": "https://as.com/futbol/primera/mourinho-vuelve-sin-treguas-f202612-n",
         "last_score": 60,
         "last_reason": "Routine training update after holidays, mentioning a player as a doubt for an upcoming match, which does not meet the threshold for a major injury news development."
+      },
+      "url:https://www.football365.com/news/rio-ferdinand-man-utd-aggressive-geezer-mateta-watkins-toney": {
+        "count": 1,
+        "title": "Rio Ferdinand urges Man Utd to sign ‘aggressive geezer’ over Mateta, Watkins or Toney in January",
+        "link": "https://www.football365.com/news/rio-ferdinand-man-utd-aggressive-geezer-mateta-watkins-toney",
+        "last_score": 28,
+        "last_reason": "Routine pundit opinion and transfer speculation from Rio Ferdinand regarding Manchester United."
+      },
+      "title:rio ferdinand urges man utd to sign aggressive geezer over mateta watkins or toney in january": {
+        "count": 1,
+        "title": "Rio Ferdinand urges Man Utd to sign ‘aggressive geezer’ over Mateta, Watkins or Toney in January",
+        "link": "https://www.football365.com/news/rio-ferdinand-man-utd-aggressive-geezer-mateta-watkins-toney",
+        "last_score": 28,
+        "last_reason": "Routine pundit opinion and transfer speculation from Rio Ferdinand regarding Manchester United."
       }
     },
     "blacklist": {
@@ -51768,5 +51782,12 @@
     "source": "Football Italia",
     "published": "2026-12-30T17:40:19+00:00",
     "sent_at": "2026-12-30T17:42:23.703258+00:00"
+  },
+  "https://football-italia.net/official-hermoso-signs-new-roma-deal": {
+    "title": "Official: Hermoso signs new Roma deal until 2028",
+    "normalized_title": "official hermoso signs new roma deal until 2028",
+    "source": "Football Italia",
+    "published": "2026-12-30T18:05:37+00:00",
+    "sent_at": "2026-12-30T18:06:34.482249+00:00"
   }
 }
