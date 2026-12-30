@@ -26217,32 +26217,32 @@
         "last_reason": "The summary is vague and resembles low-quality transfer speculation/opinion."
       },
       "url:https://www.football365.com/news/man-utd-transfer-already-approved-nottingham-forest-in-talks-for-40m-red-devils-target": {
-        "count": 1,
+        "count": 2,
         "title": "Man Utd transfer already approved? Nottingham Forest in talks for £40m Red Devils target",
         "link": "https://www.football365.com/news/man-utd-transfer-already-approved-nottingham-forest-in-talks-for-40m-red-devils-target",
-        "last_score": 50,
-        "last_reason": "The text relies on vague claims about transfer targets without concrete official agreement details."
+        "last_score": 48,
+        "last_reason": "The summary relies on vague, speculative transfer rumours about talks and a target saying yes without providing a confirmed agreement or official status."
       },
       "title:man utd transfer already approved nottingham forest in talks for £40m red devils target": {
-        "count": 1,
+        "count": 2,
         "title": "Man Utd transfer already approved? Nottingham Forest in talks for £40m Red Devils target",
         "link": "https://www.football365.com/news/man-utd-transfer-already-approved-nottingham-forest-in-talks-for-40m-red-devils-target",
-        "last_score": 50,
-        "last_reason": "The text relies on vague claims about transfer targets without concrete official agreement details."
+        "last_score": 48,
+        "last_reason": "The summary relies on vague, speculative transfer rumours about talks and a target saying yes without providing a confirmed agreement or official status."
       },
       "url:https://www.football365.com/news/chris-sutton-not-convinced-liverpool-alexander-isak-aston-villa": {
-        "count": 1,
+        "count": 2,
         "title": "Chris Sutton ‘not convinced’ by Liverpool or Isak as Aston Villa tipped to smash them",
         "link": "https://www.football365.com/news/chris-sutton-not-convinced-liverpool-alexander-isak-aston-villa",
         "last_score": 33,
-        "last_reason": "The item consists of generic pundit opinions and match predictions."
+        "last_reason": "This is a pundit's opinion and prediction for an upcoming match, which falls under generic opinion and match previews."
       },
       "title:chris sutton not convinced by liverpool or isak as aston villa tipped to smash them": {
-        "count": 1,
+        "count": 2,
         "title": "Chris Sutton ‘not convinced’ by Liverpool or Isak as Aston Villa tipped to smash them",
         "link": "https://www.football365.com/news/chris-sutton-not-convinced-liverpool-alexander-isak-aston-villa",
         "last_score": 33,
-        "last_reason": "The item consists of generic pundit opinions and match predictions."
+        "last_reason": "This is a pundit's opinion and prediction for an upcoming match, which falls under generic opinion and match previews."
       }
     },
     "blacklist": {
@@ -48133,6 +48133,30 @@
         "link": "https://frenchfootballweekly.com/2026/12/30/hes-not-good-enough-roberto-de-zerbi-dismisses-omar-marmoush-from-tottenham",
         "rejections": 2,
         "reason": "The summary is vague and resembles low-quality transfer speculation/opinion."
+      },
+      "url:https://www.football365.com/news/man-utd-transfer-already-approved-nottingham-forest-in-talks-for-40m-red-devils-target": {
+        "title": "Man Utd transfer already approved? Nottingham Forest in talks for £40m Red Devils target",
+        "link": "https://www.football365.com/news/man-utd-transfer-already-approved-nottingham-forest-in-talks-for-40m-red-devils-target",
+        "rejections": 2,
+        "reason": "The summary relies on vague, speculative transfer rumours about talks and a target saying yes without providing a confirmed agreement or official status."
+      },
+      "title:man utd transfer already approved nottingham forest in talks for £40m red devils target": {
+        "title": "Man Utd transfer already approved? Nottingham Forest in talks for £40m Red Devils target",
+        "link": "https://www.football365.com/news/man-utd-transfer-already-approved-nottingham-forest-in-talks-for-40m-red-devils-target",
+        "rejections": 2,
+        "reason": "The summary relies on vague, speculative transfer rumours about talks and a target saying yes without providing a confirmed agreement or official status."
+      },
+      "url:https://www.football365.com/news/chris-sutton-not-convinced-liverpool-alexander-isak-aston-villa": {
+        "title": "Chris Sutton ‘not convinced’ by Liverpool or Isak as Aston Villa tipped to smash them",
+        "link": "https://www.football365.com/news/chris-sutton-not-convinced-liverpool-alexander-isak-aston-villa",
+        "rejections": 2,
+        "reason": "This is a pundit's opinion and prediction for an upcoming match, which falls under generic opinion and match previews."
+      },
+      "title:chris sutton not convinced by liverpool or isak as aston villa tipped to smash them": {
+        "title": "Chris Sutton ‘not convinced’ by Liverpool or Isak as Aston Villa tipped to smash them",
+        "link": "https://www.football365.com/news/chris-sutton-not-convinced-liverpool-alexander-isak-aston-villa",
+        "rejections": 2,
+        "reason": "This is a pundit's opinion and prediction for an upcoming match, which falls under generic opinion and match previews."
       }
     }
   },
