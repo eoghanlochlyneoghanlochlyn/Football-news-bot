@@ -27855,32 +27855,74 @@
         "last_reason": "The article is a retrospective opinion and review piece about Real Madrid's season and past events rather than a major breaking news development."
       },
       "url:https://www.football365.com/news/opinion-joao-pedro-estevao-victims-xabi-alonso-puzzling-chelsea-decisions": {
-        "count": 1,
+        "count": 2,
         "title": "Joao Pedro and Estevao victims of Xabi Alonso’s puzzling Chelsea decisions",
         "link": "https://www.football365.com/news/opinion-joao-pedro-estevao-victims-xabi-alonso-puzzling-chelsea-decisions",
-        "last_score": 53,
-        "last_reason": "The article is a tactical opinion piece and critique of a manager's choices during a match, rather than a significant club decision or breaking news event."
+        "last_score": 43,
+        "last_reason": "Generic opinion piece and tactical criticism of Chelsea manager's decisions without significant breaking news."
       },
       "title:joao pedro and estevao victims of xabi alonsos puzzling chelsea decisions": {
-        "count": 1,
+        "count": 2,
         "title": "Joao Pedro and Estevao victims of Xabi Alonso’s puzzling Chelsea decisions",
         "link": "https://www.football365.com/news/opinion-joao-pedro-estevao-victims-xabi-alonso-puzzling-chelsea-decisions",
-        "last_score": 53,
-        "last_reason": "The article is a tactical opinion piece and critique of a manager's choices during a match, rather than a significant club decision or breaking news event."
+        "last_score": 43,
+        "last_reason": "Generic opinion piece and tactical criticism of Chelsea manager's decisions without significant breaking news."
       },
       "url:https://www.bbc.co.uk/sport/football/videos/cmx2258p4dvwo": {
-        "count": 1,
+        "count": 2,
         "title": "'I'm so happy' - Pochettino praises Man Utd after Sunderland win",
         "link": "https://www.bbc.co.uk/sport/football/videos/cmx2258p4dvwo",
-        "last_score": 48,
-        "last_reason": "The article consists of routine post-match manager quotes praising a standard league win, which does not meet the threshold for important news."
+        "last_score": 33,
+        "last_reason": "Routine post-match manager comments expressing happiness after a win."
       },
       "title:im so happy - pochettino praises man utd after sunderland win": {
-        "count": 1,
+        "count": 2,
         "title": "'I'm so happy' - Pochettino praises Man Utd after Sunderland win",
         "link": "https://www.bbc.co.uk/sport/football/videos/cmx2258p4dvwo",
-        "last_score": 48,
-        "last_reason": "The article consists of routine post-match manager quotes praising a standard league win, which does not meet the threshold for important news."
+        "last_score": 33,
+        "last_reason": "Routine post-match manager comments expressing happiness after a win."
+      },
+      "url:https://www.bbc.co.uk/sport/football/videos/cxlyldde3g24o": {
+        "count": 1,
+        "title": "Liverpool score five as they fight back to beat 10-man Villa",
+        "link": "https://www.bbc.co.uk/sport/football/videos/cxlyldde3g24o",
+        "last_score": 68,
+        "last_reason": "Reports on a standard Premier League match result and comeback win, which is covered under regular match reporting rather than breaking news."
+      },
+      "title:liverpool score five as they fight back to beat 10-man villa": {
+        "count": 1,
+        "title": "Liverpool score five as they fight back to beat 10-man Villa",
+        "link": "https://www.bbc.co.uk/sport/football/videos/cxlyldde3g24o",
+        "last_score": 68,
+        "last_reason": "Reports on a standard Premier League match result and comeback win, which is covered under regular match reporting rather than breaking news."
+      },
+      "url:https://www.bbc.co.uk/sport/football/videos/cwkggnz0k0kjo": {
+        "count": 1,
+        "title": "Regis Le Bris post-match interview - Manchester United 2-0 Sunderland",
+        "link": "https://www.bbc.co.uk/sport/football/videos/cwkggnz0k0kjo",
+        "last_score": 28,
+        "last_reason": "Routine post-match manager interview following a defeat."
+      },
+      "title:regis le bris post-match interview - manchester united 2-0 sunderland": {
+        "count": 1,
+        "title": "Regis Le Bris post-match interview - Manchester United 2-0 Sunderland",
+        "link": "https://www.bbc.co.uk/sport/football/videos/cwkggnz0k0kjo",
+        "last_score": 28,
+        "last_reason": "Routine post-match manager interview following a defeat."
+      },
+      "url:https://www.101greatgoals.com/football/premier-league/unai-emery-var-referee-red-card-aston-villa-liverpool": {
+        "count": 1,
+        "title": "Unai Emery questions VAR consistency after Aston Villa red card against Liverpool",
+        "link": "https://www.101greatgoals.com/football/premier-league/unai-emery-var-referee-red-card-aston-villa-liverpool",
+        "last_score": 38,
+        "last_reason": "Routine post-match manager complaints about VAR consistency."
+      },
+      "title:unai emery questions var consistency after aston villa red card against liverpool": {
+        "count": 1,
+        "title": "Unai Emery questions VAR consistency after Aston Villa red card against Liverpool",
+        "link": "https://www.101greatgoals.com/football/premier-league/unai-emery-var-referee-red-card-aston-villa-liverpool",
+        "last_score": 38,
+        "last_reason": "Routine post-match manager complaints about VAR consistency."
       }
     },
     "blacklist": {
@@ -51079,6 +51121,30 @@
         "link": "https://www.bbc.co.uk/sport/football/videos/cjwyyld39d6po",
         "rejections": 2,
         "reason": "Routine post-match manager reaction and match summary."
+      },
+      "url:https://www.football365.com/news/opinion-joao-pedro-estevao-victims-xabi-alonso-puzzling-chelsea-decisions": {
+        "title": "Joao Pedro and Estevao victims of Xabi Alonso’s puzzling Chelsea decisions",
+        "link": "https://www.football365.com/news/opinion-joao-pedro-estevao-victims-xabi-alonso-puzzling-chelsea-decisions",
+        "rejections": 2,
+        "reason": "Generic opinion piece and tactical criticism of Chelsea manager's decisions without significant breaking news."
+      },
+      "title:joao pedro and estevao victims of xabi alonsos puzzling chelsea decisions": {
+        "title": "Joao Pedro and Estevao victims of Xabi Alonso’s puzzling Chelsea decisions",
+        "link": "https://www.football365.com/news/opinion-joao-pedro-estevao-victims-xabi-alonso-puzzling-chelsea-decisions",
+        "rejections": 2,
+        "reason": "Generic opinion piece and tactical criticism of Chelsea manager's decisions without significant breaking news."
+      },
+      "url:https://www.bbc.co.uk/sport/football/videos/cmx2258p4dvwo": {
+        "title": "'I'm so happy' - Pochettino praises Man Utd after Sunderland win",
+        "link": "https://www.bbc.co.uk/sport/football/videos/cmx2258p4dvwo",
+        "rejections": 2,
+        "reason": "Routine post-match manager comments expressing happiness after a win."
+      },
+      "title:im so happy - pochettino praises man utd after sunderland win": {
+        "title": "'I'm so happy' - Pochettino praises Man Utd after Sunderland win",
+        "link": "https://www.bbc.co.uk/sport/football/videos/cmx2258p4dvwo",
+        "rejections": 2,
+        "reason": "Routine post-match manager comments expressing happiness after a win."
       }
     }
   },
