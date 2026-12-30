@@ -26133,18 +26133,46 @@
         "last_reason": "An archival retrospective interview about a past managerial stint rather than breaking news."
       },
       "url:https://thehardtackle.com/round-up/2026/12/30/everton-0-0-manchester-city-report-and-player-ratings-from-a-drab-draw": {
-        "count": 1,
+        "count": 2,
         "title": "Everton 0-0 Manchester City: Report and Player Ratings from a drab draw",
         "link": "https://thehardtackle.com/round-up/2026/12/30/everton-0-0-manchester-city-report-and-player-ratings-from-a-drab-draw",
-        "last_score": 28,
-        "last_reason": "Routine match report and player ratings, which are explicitly excluded by editorial rules."
+        "last_score": 38,
+        "last_reason": "Match report and player ratings for a routine fixture, which falls outside our scope."
       },
       "title:everton 0-0 manchester city report and player ratings from a drab draw": {
-        "count": 1,
+        "count": 2,
         "title": "Everton 0-0 Manchester City: Report and Player Ratings from a drab draw",
         "link": "https://thehardtackle.com/round-up/2026/12/30/everton-0-0-manchester-city-report-and-player-ratings-from-a-drab-draw",
+        "last_score": 38,
+        "last_reason": "Match report and player ratings for a routine fixture, which falls outside our scope."
+      },
+      "url:https://thehardtackle.com/transfer-news/2026/12/30/jose-mourinho-blocks-alvaro-carreras-exit-amid-chelsea-liverpool-links": {
+        "count": 1,
+        "title": "Jose Mourinho blocks Alvaro Carreras exit amid Chelsea, Liverpool links",
+        "link": "https://thehardtackle.com/transfer-news/2026/12/30/jose-mourinho-blocks-alvaro-carreras-exit-amid-chelsea-liverpool-links",
+        "last_score": 53,
+        "last_reason": "Routine transfer speculation linking a player with Premier League clubs without a confirmed bid or agreement."
+      },
+      "title:jose mourinho blocks alvaro carreras exit amid chelsea liverpool links": {
+        "count": 1,
+        "title": "Jose Mourinho blocks Alvaro Carreras exit amid Chelsea, Liverpool links",
+        "link": "https://thehardtackle.com/transfer-news/2026/12/30/jose-mourinho-blocks-alvaro-carreras-exit-amid-chelsea-liverpool-links",
+        "last_score": 53,
+        "last_reason": "Routine transfer speculation linking a player with Premier League clubs without a confirmed bid or agreement."
+      },
+      "url:https://thehardtackle.com/reactions/marko-arnautovic-tells-declan-rice-to-join-barcelona-or-real-madrid": {
+        "count": 1,
+        "title": "Marko Arnautovic tells Declan Rice to join Barcelona or Real Madrid",
+        "link": "https://thehardtackle.com/reactions/marko-arnautovic-tells-declan-rice-to-join-barcelona-or-real-madrid",
         "last_score": 28,
-        "last_reason": "Routine match report and player ratings, which are explicitly excluded by editorial rules."
+        "last_reason": "Generic opinion and commentary from a player about another player's career choices, lacking news value."
+      },
+      "title:marko arnautovic tells declan rice to join barcelona or real madrid": {
+        "count": 1,
+        "title": "Marko Arnautovic tells Declan Rice to join Barcelona or Real Madrid",
+        "link": "https://thehardtackle.com/reactions/marko-arnautovic-tells-declan-rice-to-join-barcelona-or-real-madrid",
+        "last_score": 28,
+        "last_reason": "Generic opinion and commentary from a player about another player's career choices, lacking news value."
       }
     },
     "blacklist": {
@@ -47963,6 +47991,18 @@
         "link": "https://www.fourfourtwo.com/person/coaches-managers/the-army-came-with-our-bus-for-away-matches-and-fans-were-banned-from-the-grounds-after-a-while-i-said-i-cant-do-this-anymore-alex-mcleish-recalls-his-bizarre-2016-stint-at-egyptian-club-zamalek",
         "rejections": 2,
         "reason": "An archival retrospective interview about a past managerial stint rather than breaking news."
+      },
+      "url:https://thehardtackle.com/round-up/2026/12/30/everton-0-0-manchester-city-report-and-player-ratings-from-a-drab-draw": {
+        "title": "Everton 0-0 Manchester City: Report and Player Ratings from a drab draw",
+        "link": "https://thehardtackle.com/round-up/2026/12/30/everton-0-0-manchester-city-report-and-player-ratings-from-a-drab-draw",
+        "rejections": 2,
+        "reason": "Match report and player ratings for a routine fixture, which falls outside our scope."
+      },
+      "title:everton 0-0 manchester city report and player ratings from a drab draw": {
+        "title": "Everton 0-0 Manchester City: Report and Player Ratings from a drab draw",
+        "link": "https://thehardtackle.com/round-up/2026/12/30/everton-0-0-manchester-city-report-and-player-ratings-from-a-drab-draw",
+        "rejections": 2,
+        "reason": "Match report and player ratings for a routine fixture, which falls outside our scope."
       }
     }
   },
