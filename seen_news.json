@@ -24593,18 +24593,46 @@
         "last_reason": "Speculative financial analysis and opinion regarding potential transfer targets."
       },
       "url:https://www.caughtoffside.com/2026/12/30/report-man-united-handed-potential-opportunity-defender": {
-        "count": 1,
+        "count": 2,
         "title": "Report: Man United handed potential opportunity to sign Premier League defender",
         "link": "https://www.caughtoffside.com/2026/12/30/report-man-united-handed-potential-opportunity-defender",
-        "last_score": 63,
-        "last_reason": "Speculative report based on a former scout's opinion about a potential transfer."
+        "last_score": 68,
+        "last_reason": "Speculative report regarding potential interest and future transfer availability based on opinion."
       },
       "title:report man united handed potential opportunity to sign premier league defender": {
-        "count": 1,
+        "count": 2,
         "title": "Report: Man United handed potential opportunity to sign Premier League defender",
         "link": "https://www.caughtoffside.com/2026/12/30/report-man-united-handed-potential-opportunity-defender",
+        "last_score": 68,
+        "last_reason": "Speculative report regarding potential interest and future transfer availability based on opinion."
+      },
+      "url:https://thehardtackle.com/transfer-news/2026/12/30/bayern-munich-set-to-open-contract-talks-with-kim-min-jae-amid-manchester-united-links": {
+        "count": 1,
+        "title": "Bayern Munich set to open contract talks with Kim Min-jae amid Manchester United links",
+        "link": "https://thehardtackle.com/transfer-news/2026/12/30/bayern-munich-set-to-open-contract-talks-with-kim-min-jae-amid-manchester-united-links",
         "last_score": 63,
-        "last_reason": "Speculative report based on a former scout's opinion about a potential transfer."
+        "last_reason": "Routine contract talks speculation rather than a confirmed deal or formal bid."
+      },
+      "title:bayern munich set to open contract talks with kim min-jae amid manchester united links": {
+        "count": 1,
+        "title": "Bayern Munich set to open contract talks with Kim Min-jae amid Manchester United links",
+        "link": "https://thehardtackle.com/transfer-news/2026/12/30/bayern-munich-set-to-open-contract-talks-with-kim-min-jae-amid-manchester-united-links",
+        "last_score": 63,
+        "last_reason": "Routine contract talks speculation rather than a confirmed deal or formal bid."
+      },
+      "url:https://thehardtackle.com/transfer-news/2026/12/30/psg-stepping-up-talks-with-warren-zaire-emery-amid-arsenal-chelsea-links": {
+        "count": 1,
+        "title": "PSG stepping up talks with Warren Zaire-Emery amid Arsenal, Chelsea links",
+        "link": "https://thehardtackle.com/transfer-news/2026/12/30/psg-stepping-up-talks-with-warren-zaire-emery-amid-arsenal-chelsea-links",
+        "last_score": 63,
+        "last_reason": "Early-stage contract talks and general interest report without a confirmed agreement."
+      },
+      "title:psg stepping up talks with warren zaire-emery amid arsenal chelsea links": {
+        "count": 1,
+        "title": "PSG stepping up talks with Warren Zaire-Emery amid Arsenal, Chelsea links",
+        "link": "https://thehardtackle.com/transfer-news/2026/12/30/psg-stepping-up-talks-with-warren-zaire-emery-amid-arsenal-chelsea-links",
+        "last_score": 63,
+        "last_reason": "Early-stage contract talks and general interest report without a confirmed agreement."
       }
     },
     "blacklist": {
@@ -45103,6 +45131,18 @@
         "link": "https://www.caughtoffside.com/2026/12/30/pochettino-warned-over-man-united-interest-english-attacker",
         "rejections": 2,
         "reason": "Speculative financial analysis and opinion regarding potential transfer targets."
+      },
+      "url:https://www.caughtoffside.com/2026/12/30/report-man-united-handed-potential-opportunity-defender": {
+        "title": "Report: Man United handed potential opportunity to sign Premier League defender",
+        "link": "https://www.caughtoffside.com/2026/12/30/report-man-united-handed-potential-opportunity-defender",
+        "rejections": 2,
+        "reason": "Speculative report regarding potential interest and future transfer availability based on opinion."
+      },
+      "title:report man united handed potential opportunity to sign premier league defender": {
+        "title": "Report: Man United handed potential opportunity to sign Premier League defender",
+        "link": "https://www.caughtoffside.com/2026/12/30/report-man-united-handed-potential-opportunity-defender",
+        "rejections": 2,
+        "reason": "Speculative report regarding potential interest and future transfer availability based on opinion."
       }
     }
   },
