@@ -25727,46 +25727,46 @@
         "last_reason": "Generic pre-match press conference comments and title claims."
       },
       "url:https://bulinews.com/bayern-push-tie-olise-down-new-long-term-contract-real-madrid-and-psg-circle": {
-        "count": 1,
+        "count": 2,
         "title": "Bayern push to tie Olise down to new long-term contract as Real Madrid and PSG circle",
         "link": "https://bulinews.com/bayern-push-tie-olise-down-new-long-term-contract-real-madrid-and-psg-circle",
         "last_score": 68,
-        "last_reason": "Early contract extension talks and reported intentions without a finalized agreement."
+        "last_reason": "Preliminary contract extension reports involving interest from other clubs, lacking a completed agreement."
       },
       "title:bayern push to tie olise down to new long-term contract as real madrid and psg circle": {
-        "count": 1,
+        "count": 2,
         "title": "Bayern push to tie Olise down to new long-term contract as Real Madrid and PSG circle",
         "link": "https://bulinews.com/bayern-push-tie-olise-down-new-long-term-contract-real-madrid-and-psg-circle",
         "last_score": 68,
-        "last_reason": "Early contract extension talks and reported intentions without a finalized agreement."
+        "last_reason": "Preliminary contract extension reports involving interest from other clubs, lacking a completed agreement."
       },
       "url:https://www.football365.com/news/arsenal-romano-nusa-serious-update-yildiz-psg": {
-        "count": 1,
+        "count": 2,
         "title": "Romano drops ‘serious’ Nusa to Arsenal update as agreement is reached amid Yildiz bid claim",
         "link": "https://www.football365.com/news/arsenal-romano-nusa-serious-update-yildiz-psg",
         "last_score": 58,
-        "last_reason": "Routine transfer interest and speculation regarding multiple players."
+        "last_reason": "Vague transfer update and speculation regarding ongoing interest without official confirmation."
       },
       "title:romano drops serious nusa to arsenal update as agreement is reached amid yildiz bid claim": {
-        "count": 1,
+        "count": 2,
         "title": "Romano drops ‘serious’ Nusa to Arsenal update as agreement is reached amid Yildiz bid claim",
         "link": "https://www.football365.com/news/arsenal-romano-nusa-serious-update-yildiz-psg",
         "last_score": 58,
-        "last_reason": "Routine transfer interest and speculation regarding multiple players."
+        "last_reason": "Vague transfer update and speculation regarding ongoing interest without official confirmation."
       },
       "url:https://frenchfootballweekly.com/2026/12/30/lazio-things-are-jostling-at-the-gate-for-sensation-reda-belahyane": {
-        "count": 1,
+        "count": 2,
         "title": "Lazio: things are jostling at the gate for sensation Reda Belahyane",
         "link": "https://frenchfootballweekly.com/2026/12/30/lazio-things-are-jostling-at-the-gate-for-sensation-reda-belahyane",
-        "last_score": 30,
-        "last_reason": "Generic feature article about a player's season performance."
+        "last_score": 40,
+        "last_reason": "General feature and performance assessment of a player rather than a major concrete news event."
       },
       "title:lazio things are jostling at the gate for sensation reda belahyane": {
-        "count": 1,
+        "count": 2,
         "title": "Lazio: things are jostling at the gate for sensation Reda Belahyane",
         "link": "https://frenchfootballweekly.com/2026/12/30/lazio-things-are-jostling-at-the-gate-for-sensation-reda-belahyane",
-        "last_score": 30,
-        "last_reason": "Generic feature article about a player's season performance."
+        "last_score": 40,
+        "last_reason": "General feature and performance assessment of a player rather than a major concrete news event."
       }
     },
     "blacklist": {
@@ -47237,15 +47237,44 @@
         "link": "https://www.football365.com/news/unai-emery-bold-liverpool-premier-league-title-claim-aston-villa-clash",
         "rejections": 2,
         "reason": "Generic pre-match press conference comments and title claims."
+      },
+      "url:https://bulinews.com/bayern-push-tie-olise-down-new-long-term-contract-real-madrid-and-psg-circle": {
+        "title": "Bayern push to tie Olise down to new long-term contract as Real Madrid and PSG circle",
+        "link": "https://bulinews.com/bayern-push-tie-olise-down-new-long-term-contract-real-madrid-and-psg-circle",
+        "rejections": 2,
+        "reason": "Preliminary contract extension reports involving interest from other clubs, lacking a completed agreement."
+      },
+      "title:bayern push to tie olise down to new long-term contract as real madrid and psg circle": {
+        "title": "Bayern push to tie Olise down to new long-term contract as Real Madrid and PSG circle",
+        "link": "https://bulinews.com/bayern-push-tie-olise-down-new-long-term-contract-real-madrid-and-psg-circle",
+        "rejections": 2,
+        "reason": "Preliminary contract extension reports involving interest from other clubs, lacking a completed agreement."
+      },
+      "url:https://www.football365.com/news/arsenal-romano-nusa-serious-update-yildiz-psg": {
+        "title": "Romano drops ‘serious’ Nusa to Arsenal update as agreement is reached amid Yildiz bid claim",
+        "link": "https://www.football365.com/news/arsenal-romano-nusa-serious-update-yildiz-psg",
+        "rejections": 2,
+        "reason": "Vague transfer update and speculation regarding ongoing interest without official confirmation."
+      },
+      "title:romano drops serious nusa to arsenal update as agreement is reached amid yildiz bid claim": {
+        "title": "Romano drops ‘serious’ Nusa to Arsenal update as agreement is reached amid Yildiz bid claim",
+        "link": "https://www.football365.com/news/arsenal-romano-nusa-serious-update-yildiz-psg",
+        "rejections": 2,
+        "reason": "Vague transfer update and speculation regarding ongoing interest without official confirmation."
+      },
+      "url:https://frenchfootballweekly.com/2026/12/30/lazio-things-are-jostling-at-the-gate-for-sensation-reda-belahyane": {
+        "title": "Lazio: things are jostling at the gate for sensation Reda Belahyane",
+        "link": "https://frenchfootballweekly.com/2026/12/30/lazio-things-are-jostling-at-the-gate-for-sensation-reda-belahyane",
+        "rejections": 2,
+        "reason": "General feature and performance assessment of a player rather than a major concrete news event."
+      },
+      "title:lazio things are jostling at the gate for sensation reda belahyane": {
+        "title": "Lazio: things are jostling at the gate for sensation Reda Belahyane",
+        "link": "https://frenchfootballweekly.com/2026/12/30/lazio-things-are-jostling-at-the-gate-for-sensation-reda-belahyane",
+        "rejections": 2,
+        "reason": "General feature and performance assessment of a player rather than a major concrete news event."
       }
     }
-  },
-  "https://frenchfootballweekly.com/2026/12/23/bayern-joshua-kimmichs-stalker-escapes-from-psychiatric-hospital-and-shows-up-at-his-home": {
-    "title": "Bayern: Joshua Kimmich’s stalker escapes from psychiatric hospital and shows up at his home",
-    "normalized_title": "bayern joshua kimmichs stalker escapes from psychiatric hospital and shows up at his home",
-    "source": "French Football Weekly",
-    "published": "2026-12-23T11:20:21+00:00",
-    "sent_at": "2026-12-23T11:21:20.428223+00:00"
   },
   "https://www.caughtoffside.com/2026/12/23/25-year-old-man-united-ace-rules-out-move-premier-league-rivals": {
     "title": "25-year-old Man United ace rules out move to Premier League rivals ahead of January",
