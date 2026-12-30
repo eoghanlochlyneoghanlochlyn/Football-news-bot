@@ -26987,32 +26987,46 @@
         "last_reason": "Early-stage exploratory talks and routine transfer links without concrete official confirmation."
       },
       "url:https://thehardtackle.com/transfer-news/2026/12/30/sunderland-eyeing-evann-guessand-as-amad-diallo-alternative": {
-        "count": 1,
+        "count": 2,
         "title": "Sunderland eyeing Evann Guessand as Amad Diallo alternative",
         "link": "https://thehardtackle.com/transfer-news/2026/12/30/sunderland-eyeing-evann-guessand-as-amad-diallo-alternative",
-        "last_score": 50,
-        "last_reason": "Fallback option speculation and routine transfer interest without any concrete negotiations or bids."
+        "last_score": 45,
+        "last_reason": "Speculative fallback interest by Sunderland in Evann Guessand if another deal fails."
       },
       "title:sunderland eyeing evann guessand as amad diallo alternative": {
-        "count": 1,
+        "count": 2,
         "title": "Sunderland eyeing Evann Guessand as Amad Diallo alternative",
         "link": "https://thehardtackle.com/transfer-news/2026/12/30/sunderland-eyeing-evann-guessand-as-amad-diallo-alternative",
-        "last_score": 50,
-        "last_reason": "Fallback option speculation and routine transfer interest without any concrete negotiations or bids."
+        "last_score": 45,
+        "last_reason": "Speculative fallback interest by Sunderland in Evann Guessand if another deal fails."
       },
       "url:https://www.caughtoffside.com/2026/12/30/de-zerbi-could-land-22-year-old-midfielder-through-tottenhams-new-sporting-director": {
-        "count": 1,
+        "count": 2,
         "title": "De Zerbi could land 22-year-old midfielder through Tottenham’s new sporting director",
         "link": "https://www.caughtoffside.com/2026/12/30/de-zerbi-could-land-22-year-old-midfielder-through-tottenhams-new-sporting-director",
-        "last_score": 55,
-        "last_reason": "Speculative report about potential future targets tied to a prospective director appointment."
+        "last_score": 65,
+        "last_reason": "Speculative report about potential future transfer targets linked to an incoming sporting director."
       },
       "title:de zerbi could land 22-year-old midfielder through tottenhams new sporting director": {
-        "count": 1,
+        "count": 2,
         "title": "De Zerbi could land 22-year-old midfielder through Tottenham’s new sporting director",
         "link": "https://www.caughtoffside.com/2026/12/30/de-zerbi-could-land-22-year-old-midfielder-through-tottenhams-new-sporting-director",
-        "last_score": 55,
-        "last_reason": "Speculative report about potential future targets tied to a prospective director appointment."
+        "last_score": 65,
+        "last_reason": "Speculative report about potential future transfer targets linked to an incoming sporting director."
+      },
+      "url:https://www.cbssports.com/soccer/news/cinderellas-stunners-and-more-womens-soccers-top-10-moments-of-2026": {
+        "count": 1,
+        "title": "Cinderellas, stunners and more: Women's soccer's top 10 moments of 2026",
+        "link": "https://www.cbssports.com/soccer/news/cinderellas-stunners-and-more-womens-soccers-top-10-moments-of-2026",
+        "last_score": 30,
+        "last_reason": "Generic retrospective list of top moments in women's soccer without a significant breaking news event."
+      },
+      "title:cinderellas stunners and more womens soccers top 10 moments of 2026": {
+        "count": 1,
+        "title": "Cinderellas, stunners and more: Women's soccer's top 10 moments of 2026",
+        "link": "https://www.cbssports.com/soccer/news/cinderellas-stunners-and-more-womens-soccers-top-10-moments-of-2026",
+        "last_score": 30,
+        "last_reason": "Generic retrospective list of top moments in women's soccer without a significant breaking news event."
       }
     },
     "blacklist": {
@@ -49479,22 +49493,32 @@
         "link": "https://as.com/futbol/videos/la-masterclass-del-racing-sobre-por-que-no-puede-fichar-a-endrick-f202612-v",
         "rejections": 2,
         "reason": "Routine sporting director comments about not being able to sign a player, lacking significant transfer news."
+      },
+      "url:https://thehardtackle.com/transfer-news/2026/12/30/sunderland-eyeing-evann-guessand-as-amad-diallo-alternative": {
+        "title": "Sunderland eyeing Evann Guessand as Amad Diallo alternative",
+        "link": "https://thehardtackle.com/transfer-news/2026/12/30/sunderland-eyeing-evann-guessand-as-amad-diallo-alternative",
+        "rejections": 2,
+        "reason": "Speculative fallback interest by Sunderland in Evann Guessand if another deal fails."
+      },
+      "title:sunderland eyeing evann guessand as amad diallo alternative": {
+        "title": "Sunderland eyeing Evann Guessand as Amad Diallo alternative",
+        "link": "https://thehardtackle.com/transfer-news/2026/12/30/sunderland-eyeing-evann-guessand-as-amad-diallo-alternative",
+        "rejections": 2,
+        "reason": "Speculative fallback interest by Sunderland in Evann Guessand if another deal fails."
+      },
+      "url:https://www.caughtoffside.com/2026/12/30/de-zerbi-could-land-22-year-old-midfielder-through-tottenhams-new-sporting-director": {
+        "title": "De Zerbi could land 22-year-old midfielder through Tottenham’s new sporting director",
+        "link": "https://www.caughtoffside.com/2026/12/30/de-zerbi-could-land-22-year-old-midfielder-through-tottenhams-new-sporting-director",
+        "rejections": 2,
+        "reason": "Speculative report about potential future transfer targets linked to an incoming sporting director."
+      },
+      "title:de zerbi could land 22-year-old midfielder through tottenhams new sporting director": {
+        "title": "De Zerbi could land 22-year-old midfielder through Tottenham’s new sporting director",
+        "link": "https://www.caughtoffside.com/2026/12/30/de-zerbi-could-land-22-year-old-midfielder-through-tottenhams-new-sporting-director",
+        "rejections": 2,
+        "reason": "Speculative report about potential future transfer targets linked to an incoming sporting director."
       }
     }
-  },
-  "https://www.caughtoffside.com/2026/12/23/manchester-united-identify-60m-rated-tottenham-target-as-bruno-fernandes-successor": {
-    "title": "Manchester United identify £60m-rated Tottenham target as Bruno Fernandes successor",
-    "normalized_title": "manchester united identify £60m-rated tottenham target as bruno fernandes successor",
-    "source": "CaughtOffside",
-    "published": "2026-12-23T17:30:00+00:00",
-    "sent_at": "2026-12-23T17:41:19.302779+00:00"
-  },
-  "https://football-italia.net/galliani-message-for-mancini-italy-euro-2028": {
-    "title": "Galliani message for Mancini: ‘Italy must go for victory in EURO 2028’",
-    "normalized_title": "galliani message for mancini italy must go for victory in euro 2028",
-    "source": "Football Italia",
-    "published": "2026-12-23T17:39:19+00:00",
-    "sent_at": "2026-12-23T17:41:38.913602+00:00"
   },
   "https://bulinews.com/schalke-porath-joins-vfl-osnabruck-noode-set-for-monterey-bay-loan": {
     "title": "Schalke's Porath joins VfL Osnabrück, Noode set for Monterey Bay loan",
@@ -51658,5 +51682,12 @@
     "source": "CBS Sports",
     "published": "2026-12-30T16:52:50+00:00",
     "sent_at": "2026-12-30T17:31:31.592605+00:00"
+  },
+  "https://football-italia.net/vanoli-hints-at-mastantuono-exit-amid-napoli": {
+    "title": "Vanoli hints at Mastantuono exit amid Napoli links: ‘Nobody comes before Fiorentina’",
+    "normalized_title": "vanoli hints at mastantuono exit amid napoli links nobody comes before fiorentina",
+    "source": "Football Italia",
+    "published": "2026-12-30T17:40:19+00:00",
+    "sent_at": "2026-12-30T17:42:23.703258+00:00"
   }
 }
