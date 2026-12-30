@@ -25909,18 +25909,18 @@
         "last_reason": "Speculation and informal talks regarding a potential summer move, with no active January deal."
       },
       "url:https://www.bbc.co.uk/sport/football/articles/cr1eenwx0y47o": {
-        "count": 1,
+        "count": 2,
         "title": "Freedman leaves role amid Premier League return links",
         "link": "https://www.bbc.co.uk/sport/football/articles/cr1eenwx0y47o",
-        "last_score": 65,
-        "last_reason": "Dougie Freedman has left his role at Diriyah, but links to a Premier League return remain speculative."
+        "last_score": 70,
+        "last_reason": "The departure is reported alongside vague links to the Premier League without concrete confirmed next steps."
       },
       "title:freedman leaves role amid premier league return links": {
-        "count": 1,
+        "count": 2,
         "title": "Freedman leaves role amid Premier League return links",
         "link": "https://www.bbc.co.uk/sport/football/articles/cr1eenwx0y47o",
-        "last_score": 65,
-        "last_reason": "Dougie Freedman has left his role at Diriyah, but links to a Premier League return remain speculative."
+        "last_score": 70,
+        "last_reason": "The departure is reported alongside vague links to the Premier League without concrete confirmed next steps."
       }
     },
     "blacklist": {
@@ -47547,6 +47547,18 @@
         "link": "https://football-italia.net/donnarumma-man-city-benching-fuels-inter-links",
         "rejections": 2,
         "reason": "Speculation and informal talks regarding a potential summer move, with no active January deal."
+      },
+      "url:https://www.bbc.co.uk/sport/football/articles/cr1eenwx0y47o": {
+        "title": "Freedman leaves role amid Premier League return links",
+        "link": "https://www.bbc.co.uk/sport/football/articles/cr1eenwx0y47o",
+        "rejections": 2,
+        "reason": "The departure is reported alongside vague links to the Premier League without concrete confirmed next steps."
+      },
+      "title:freedman leaves role amid premier league return links": {
+        "title": "Freedman leaves role amid Premier League return links",
+        "link": "https://www.bbc.co.uk/sport/football/articles/cr1eenwx0y47o",
+        "rejections": 2,
+        "reason": "The departure is reported alongside vague links to the Premier League without concrete confirmed next steps."
       }
     }
   },
