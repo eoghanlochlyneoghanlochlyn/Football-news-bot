@@ -26273,32 +26273,32 @@
         "last_reason": "Reports of ongoing negotiations and interest without a completed deal or definitive agreement."
       },
       "url:https://www.caughtoffside.com/2026/12/30/antonio-nusa-arsenal-transfer-update-from-fabrizio-romano": {
-        "count": 1,
+        "count": 2,
         "title": "Fabrizio Romano insists “Arsenal are serious” about season-defining January transfer",
         "link": "https://www.caughtoffside.com/2026/12/30/antonio-nusa-arsenal-transfer-update-from-fabrizio-romano",
         "last_score": 68,
-        "last_reason": "Routine transfer speculation and journalist commentary regarding interest in Antonio Nusa, with Leipzig currently unwilling to sell."
+        "last_reason": "The report mainly discusses ongoing transfer interest and speculation involving Arsenal and Antonio Nusa without a completed agreement."
       },
       "title:fabrizio romano insists arsenal are serious about season-defining january transfer": {
-        "count": 1,
+        "count": 2,
         "title": "Fabrizio Romano insists “Arsenal are serious” about season-defining January transfer",
         "link": "https://www.caughtoffside.com/2026/12/30/antonio-nusa-arsenal-transfer-update-from-fabrizio-romano",
         "last_score": 68,
-        "last_reason": "Routine transfer speculation and journalist commentary regarding interest in Antonio Nusa, with Leipzig currently unwilling to sell."
+        "last_reason": "The report mainly discusses ongoing transfer interest and speculation involving Arsenal and Antonio Nusa without a completed agreement."
       },
       "url:https://as.com/futbol/el-getafe-no-estara-solo-en-el-bernabeu-f202612-n": {
-        "count": 1,
+        "count": 2,
         "title": "El Getafe no estará solo en el Bernabéu",
         "link": "https://as.com/futbol/el-getafe-no-estara-solo-en-el-bernabeu-f202612-n",
         "last_score": 40,
-        "last_reason": "Routine ticket sales announcement for an upcoming match, which falls under general match-related news rather than a major development."
+        "last_reason": "Routine ticketing and away fan allocation news for an upcoming match does not meet the high-value threshold."
       },
       "title:el getafe no estará solo en el bernabéu": {
-        "count": 1,
+        "count": 2,
         "title": "El Getafe no estará solo en el Bernabéu",
         "link": "https://as.com/futbol/el-getafe-no-estara-solo-en-el-bernabeu-f202612-n",
         "last_score": 40,
-        "last_reason": "Routine ticket sales announcement for an upcoming match, which falls under general match-related news rather than a major development."
+        "last_reason": "Routine ticketing and away fan allocation news for an upcoming match does not meet the high-value threshold."
       }
     },
     "blacklist": {
@@ -48225,6 +48225,30 @@
         "link": "https://www.football365.com/news/everton-set-beat-man-utd-newcastle-seal-january-double-deal-toffees-close-agreement",
         "rejections": 2,
         "reason": "Speculative report about Everton being close to an agreement for a double deal without official confirmation."
+      },
+      "url:https://www.caughtoffside.com/2026/12/30/antonio-nusa-arsenal-transfer-update-from-fabrizio-romano": {
+        "title": "Fabrizio Romano insists “Arsenal are serious” about season-defining January transfer",
+        "link": "https://www.caughtoffside.com/2026/12/30/antonio-nusa-arsenal-transfer-update-from-fabrizio-romano",
+        "rejections": 2,
+        "reason": "The report mainly discusses ongoing transfer interest and speculation involving Arsenal and Antonio Nusa without a completed agreement."
+      },
+      "title:fabrizio romano insists arsenal are serious about season-defining january transfer": {
+        "title": "Fabrizio Romano insists “Arsenal are serious” about season-defining January transfer",
+        "link": "https://www.caughtoffside.com/2026/12/30/antonio-nusa-arsenal-transfer-update-from-fabrizio-romano",
+        "rejections": 2,
+        "reason": "The report mainly discusses ongoing transfer interest and speculation involving Arsenal and Antonio Nusa without a completed agreement."
+      },
+      "url:https://as.com/futbol/el-getafe-no-estara-solo-en-el-bernabeu-f202612-n": {
+        "title": "El Getafe no estará solo en el Bernabéu",
+        "link": "https://as.com/futbol/el-getafe-no-estara-solo-en-el-bernabeu-f202612-n",
+        "rejections": 2,
+        "reason": "Routine ticketing and away fan allocation news for an upcoming match does not meet the high-value threshold."
+      },
+      "title:el getafe no estará solo en el bernabéu": {
+        "title": "El Getafe no estará solo en el Bernabéu",
+        "link": "https://as.com/futbol/el-getafe-no-estara-solo-en-el-bernabeu-f202612-n",
+        "rejections": 2,
+        "reason": "Routine ticketing and away fan allocation news for an upcoming match does not meet the high-value threshold."
       }
     }
   },
@@ -50432,5 +50456,12 @@
     "source": "CaughtOffside",
     "published": "2026-12-30T13:46:17+00:00",
     "sent_at": "2026-12-30T13:51:28.843543+00:00"
+  },
+  "https://football-italia.net/valencia-ready-to-pay-part-of-dovbyk-loan": {
+    "title": "Valencia ready to pay part of Dovbyk loan fee to convince Roma",
+    "normalized_title": "valencia ready to pay part of dovbyk loan fee to convince roma",
+    "source": "Football Italia",
+    "published": "2026-12-30T14:00:00+00:00",
+    "sent_at": "2026-12-30T14:01:48.493031+00:00"
   }
 }
