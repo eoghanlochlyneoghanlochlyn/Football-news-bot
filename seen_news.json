@@ -24633,6 +24633,34 @@
         "link": "https://thehardtackle.com/transfer-news/2026/12/30/psg-stepping-up-talks-with-warren-zaire-emery-amid-arsenal-chelsea-links",
         "last_score": 58,
         "last_reason": "Routine contract talks and general transfer interest speculation."
+      },
+      "url:https://as.com/opinion/bellingham-es-el-mvp-del-proyecto-f202612-n": {
+        "count": 1,
+        "title": "Bellingham es el MVP del proyecto",
+        "link": "https://as.com/opinion/bellingham-es-el-mvp-del-proyecto-f202612-n",
+        "last_score": 50,
+        "last_reason": "Generic opinion piece praising Jude Bellingham's contract extension rather than reporting new facts."
+      },
+      "title:bellingham es el mvp del proyecto": {
+        "count": 1,
+        "title": "Bellingham es el MVP del proyecto",
+        "link": "https://as.com/opinion/bellingham-es-el-mvp-del-proyecto-f202612-n",
+        "last_score": 50,
+        "last_reason": "Generic opinion piece praising Jude Bellingham's contract extension rather than reporting new facts."
+      },
+      "url:https://www.fourfourtwo.com/competition/ranked-the-10-most-exciting-storylines-in-world-football-for-2027": {
+        "count": 1,
+        "title": "RANKED! The 10 most exciting storylines in world football for 2027",
+        "link": "https://www.fourfourtwo.com/competition/ranked-the-10-most-exciting-storylines-in-world-football-for-2027",
+        "last_score": 30,
+        "last_reason": "Generic listicle and ranking of storylines for the new year, lacking specific hard news."
+      },
+      "title:ranked the 10 most exciting storylines in world football for 2027": {
+        "count": 1,
+        "title": "RANKED! The 10 most exciting storylines in world football for 2027",
+        "link": "https://www.fourfourtwo.com/competition/ranked-the-10-most-exciting-storylines-in-world-football-for-2027",
+        "last_score": 30,
+        "last_reason": "Generic listicle and ranking of storylines for the new year, lacking specific hard news."
       }
     },
     "blacklist": {
@@ -47295,5 +47323,12 @@
     "source": "AS - Real Madrid",
     "published": "2026-12-30T06:58:34+00:00",
     "sent_at": "2026-12-30T07:02:06.829975+00:00"
+  },
+  "https://www.caughtoffside.com/2026/12/30/financial-expert-explains-man-city-fate-on-financial-charges": {
+    "title": "Financial expert explains when Man City could learn their fate on financial charges",
+    "normalized_title": "financial expert explains when man city could learn their fate on financial charges",
+    "source": "CaughtOffside",
+    "published": "2026-12-30T07:05:08+00:00",
+    "sent_at": "2026-12-30T07:06:41.188982+00:00"
   }
 }
