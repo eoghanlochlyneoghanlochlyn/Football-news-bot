@@ -26735,18 +26735,46 @@
         "last_reason": "Routine transfer speculation and reported interest involving a young prospect without any confirmed agreement or bid."
       },
       "url:https://www.fourfourtwo.com/competition/watch-newcastle-united-vs-nottingham-forest-premier-league-2026-27": {
-        "count": 1,
+        "count": 2,
         "title": "Watch Newcastle United vs Nottingham Forest: Live streams",
         "link": "https://www.fourfourtwo.com/competition/watch-newcastle-united-vs-nottingham-forest-premier-league-2026-27",
-        "last_score": 10,
-        "last_reason": "This is a routine match viewing guide and promotional content for streaming, which does not meet news value criteria."
+        "last_score": 0,
+        "last_reason": "Routine match watch guide and streaming information, which falls under excluded content rules."
       },
       "title:watch newcastle united vs nottingham forest live streams": {
-        "count": 1,
+        "count": 2,
         "title": "Watch Newcastle United vs Nottingham Forest: Live streams",
         "link": "https://www.fourfourtwo.com/competition/watch-newcastle-united-vs-nottingham-forest-premier-league-2026-27",
-        "last_score": 10,
-        "last_reason": "This is a routine match viewing guide and promotional content for streaming, which does not meet news value criteria."
+        "last_score": 0,
+        "last_reason": "Routine match watch guide and streaming information, which falls under excluded content rules."
+      },
+      "url:https://www.fourfourtwo.com/competition/watch-coventry-city-vs-brentford-premier-league-2026-27": {
+        "count": 1,
+        "title": "How to watch Coventry City vs Brentford: Live streams",
+        "link": "https://www.fourfourtwo.com/competition/watch-coventry-city-vs-brentford-premier-league-2026-27",
+        "last_score": 0,
+        "last_reason": "Routine match watch guide and streaming information, which falls under excluded content rules."
+      },
+      "title:how to watch coventry city vs brentford live streams": {
+        "count": 1,
+        "title": "How to watch Coventry City vs Brentford: Live streams",
+        "link": "https://www.fourfourtwo.com/competition/watch-coventry-city-vs-brentford-premier-league-2026-27",
+        "last_score": 0,
+        "last_reason": "Routine match watch guide and streaming information, which falls under excluded content rules."
+      },
+      "url:https://www.fourfourtwo.com/person/player/before-matches-hed-say-confidence-play-with-freedom-and-dont-worry-about-anything-that-stuck-with-me-felipe-anderson-on-the-ex-manchester-city-and-west-ham-united-boss-he-considers-the-best-manager-he-ever-had": {
+        "count": 1,
+        "title": "“Before matches he'd say, ‘Confidence! Play with freedom and don’t worry about anything’ That stuck with me” Felipe Anderson on the ex-Manchester City and West Ham United boss he considers the best manager he ever had",
+        "link": "https://www.fourfourtwo.com/person/player/before-matches-hed-say-confidence-play-with-freedom-and-dont-worry-about-anything-that-stuck-with-me-felipe-anderson-on-the-ex-manchester-city-and-west-ham-united-boss-he-considers-the-best-manager-he-ever-had",
+        "last_score": 8,
+        "last_reason": "Routine player interview and retrospective comments, which fall under excluded content rules."
+      },
+      "title:before matches hed say confidence play with freedom and dont worry about anything that stuck with me felipe anderson on the ex-manchester city and west ham united boss he considers the best manager he ever had": {
+        "count": 1,
+        "title": "“Before matches he'd say, ‘Confidence! Play with freedom and don’t worry about anything’ That stuck with me” Felipe Anderson on the ex-Manchester City and West Ham United boss he considers the best manager he ever had",
+        "link": "https://www.fourfourtwo.com/person/player/before-matches-hed-say-confidence-play-with-freedom-and-dont-worry-about-anything-that-stuck-with-me-felipe-anderson-on-the-ex-manchester-city-and-west-ham-united-boss-he-considers-the-best-manager-he-ever-had",
+        "last_score": 8,
+        "last_reason": "Routine player interview and retrospective comments, which fall under excluded content rules."
       }
     },
     "blacklist": {
@@ -49045,15 +49073,20 @@
         "link": "https://www.caughtoffside.com/2026/12/30/chelsea-step-up-pursuit-of-16-year-old-wonderkid-as-barcelona-and-bayern-enter-race",
         "rejections": 2,
         "reason": "Routine transfer speculation and reported interest involving a young prospect without any confirmed agreement or bid."
+      },
+      "url:https://www.fourfourtwo.com/competition/watch-newcastle-united-vs-nottingham-forest-premier-league-2026-27": {
+        "title": "Watch Newcastle United vs Nottingham Forest: Live streams",
+        "link": "https://www.fourfourtwo.com/competition/watch-newcastle-united-vs-nottingham-forest-premier-league-2026-27",
+        "rejections": 2,
+        "reason": "Routine match watch guide and streaming information, which falls under excluded content rules."
+      },
+      "title:watch newcastle united vs nottingham forest live streams": {
+        "title": "Watch Newcastle United vs Nottingham Forest: Live streams",
+        "link": "https://www.fourfourtwo.com/competition/watch-newcastle-united-vs-nottingham-forest-premier-league-2026-27",
+        "rejections": 2,
+        "reason": "Routine match watch guide and streaming information, which falls under excluded content rules."
       }
     }
-  },
-  "https://football-italia.net/report-bremer-targeted-by-manchester-united": {
-    "title": "Report Bremer targeted by Manchester United as Juventus set €50m asking price",
-    "normalized_title": "report bremer targeted by manchester united as juventus set €50m asking price",
-    "source": "Football Italia",
-    "published": "2026-12-23T16:51:14+00:00",
-    "sent_at": "2026-12-23T16:56:30.704890+00:00"
   },
   "https://football-italia.net/premier-league-clubs-want-thuram-inter-deal": {
     "title": "Premier League clubs want Thuram, but Inter discussing new contract",
