@@ -27043,18 +27043,18 @@
         "last_reason": "Routine training update after holidays, mentioning a player as a doubt for an upcoming match, which does not meet the threshold for a major injury news development."
       },
       "url:https://www.football365.com/news/rio-ferdinand-man-utd-aggressive-geezer-mateta-watkins-toney": {
-        "count": 1,
+        "count": 2,
         "title": "Rio Ferdinand urges Man Utd to sign ‘aggressive geezer’ over Mateta, Watkins or Toney in January",
         "link": "https://www.football365.com/news/rio-ferdinand-man-utd-aggressive-geezer-mateta-watkins-toney",
-        "last_score": 28,
-        "last_reason": "Routine pundit opinion and transfer speculation from Rio Ferdinand regarding Manchester United."
+        "last_score": 33,
+        "last_reason": "Generic pundit opinion and transfer recommendation without any official club action or confirmed negotiation."
       },
       "title:rio ferdinand urges man utd to sign aggressive geezer over mateta watkins or toney in january": {
-        "count": 1,
+        "count": 2,
         "title": "Rio Ferdinand urges Man Utd to sign ‘aggressive geezer’ over Mateta, Watkins or Toney in January",
         "link": "https://www.football365.com/news/rio-ferdinand-man-utd-aggressive-geezer-mateta-watkins-toney",
-        "last_score": 28,
-        "last_reason": "Routine pundit opinion and transfer speculation from Rio Ferdinand regarding Manchester United."
+        "last_score": 33,
+        "last_reason": "Generic pundit opinion and transfer recommendation without any official club action or confirmed negotiation."
       }
     },
     "blacklist": {
@@ -49617,6 +49617,18 @@
         "link": "https://as.com/futbol/primera/mourinho-vuelve-sin-treguas-f202612-n",
         "rejections": 2,
         "reason": "Routine training update after holidays, mentioning a player as a doubt for an upcoming match, which does not meet the threshold for a major injury news development."
+      },
+      "url:https://www.football365.com/news/rio-ferdinand-man-utd-aggressive-geezer-mateta-watkins-toney": {
+        "title": "Rio Ferdinand urges Man Utd to sign ‘aggressive geezer’ over Mateta, Watkins or Toney in January",
+        "link": "https://www.football365.com/news/rio-ferdinand-man-utd-aggressive-geezer-mateta-watkins-toney",
+        "rejections": 2,
+        "reason": "Generic pundit opinion and transfer recommendation without any official club action or confirmed negotiation."
+      },
+      "title:rio ferdinand urges man utd to sign aggressive geezer over mateta watkins or toney in january": {
+        "title": "Rio Ferdinand urges Man Utd to sign ‘aggressive geezer’ over Mateta, Watkins or Toney in January",
+        "link": "https://www.football365.com/news/rio-ferdinand-man-utd-aggressive-geezer-mateta-watkins-toney",
+        "rejections": 2,
+        "reason": "Generic pundit opinion and transfer recommendation without any official club action or confirmed negotiation."
       }
     }
   },
