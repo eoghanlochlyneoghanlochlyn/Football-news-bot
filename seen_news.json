@@ -27757,18 +27757,32 @@
         "last_reason": "Routine match result and summary without exceptional news value."
       },
       "url:https://www.football365.com/news/liverpool-two-players-to-thank-gerrard-celebrates-unbeaten-villa-run-capitulation": {
-        "count": 1,
+        "count": 2,
         "title": "Liverpool have two players to thank as Gerrard celebrates unbeaten Villa run ending in capitulation",
         "link": "https://www.football365.com/news/liverpool-two-players-to-thank-gerrard-celebrates-unbeaten-villa-run-capitulation",
-        "last_score": 48,
-        "last_reason": "Generic opinion and commentary piece rather than a significant news event."
+        "last_score": 28,
+        "last_reason": "Routine match report and commentary focusing on game momentum rather than major structural news."
       },
       "title:liverpool have two players to thank as gerrard celebrates unbeaten villa run ending in capitulation": {
-        "count": 1,
+        "count": 2,
         "title": "Liverpool have two players to thank as Gerrard celebrates unbeaten Villa run ending in capitulation",
         "link": "https://www.football365.com/news/liverpool-two-players-to-thank-gerrard-celebrates-unbeaten-villa-run-capitulation",
-        "last_score": 48,
-        "last_reason": "Generic opinion and commentary piece rather than a significant news event."
+        "last_score": 28,
+        "last_reason": "Routine match report and commentary focusing on game momentum rather than major structural news."
+      },
+      "url:https://www.101greatgoals.com/football/premier-league/we-needed-a-win-like-this-arteta-hails-arsenal-reaction-after-long-awaited-away-victory": {
+        "count": 1,
+        "title": "‘We needed a win like this’ – Arteta hails Arsenal reaction after long-awaited away victory",
+        "link": "https://www.101greatgoals.com/football/premier-league/we-needed-a-win-like-this-arteta-hails-arsenal-reaction-after-long-awaited-away-victory",
+        "last_score": 38,
+        "last_reason": "Routine post-match reaction and quotes from the manager about an away win."
+      },
+      "title:we needed a win like this – arteta hails arsenal reaction after long-awaited away victory": {
+        "count": 1,
+        "title": "‘We needed a win like this’ – Arteta hails Arsenal reaction after long-awaited away victory",
+        "link": "https://www.101greatgoals.com/football/premier-league/we-needed-a-win-like-this-arteta-hails-arsenal-reaction-after-long-awaited-away-victory",
+        "last_score": 38,
+        "last_reason": "Routine post-match reaction and quotes from the manager about an away win."
       }
     },
     "blacklist": {
@@ -50895,6 +50909,18 @@
         "link": "https://www.bbc.co.uk/sport/football/videos/cqdj1770xlyeo",
         "rejections": 2,
         "reason": "Routine match result and summary without exceptional news value."
+      },
+      "url:https://www.football365.com/news/liverpool-two-players-to-thank-gerrard-celebrates-unbeaten-villa-run-capitulation": {
+        "title": "Liverpool have two players to thank as Gerrard celebrates unbeaten Villa run ending in capitulation",
+        "link": "https://www.football365.com/news/liverpool-two-players-to-thank-gerrard-celebrates-unbeaten-villa-run-capitulation",
+        "rejections": 2,
+        "reason": "Routine match report and commentary focusing on game momentum rather than major structural news."
+      },
+      "title:liverpool have two players to thank as gerrard celebrates unbeaten villa run ending in capitulation": {
+        "title": "Liverpool have two players to thank as Gerrard celebrates unbeaten Villa run ending in capitulation",
+        "link": "https://www.football365.com/news/liverpool-two-players-to-thank-gerrard-celebrates-unbeaten-villa-run-capitulation",
+        "rejections": 2,
+        "reason": "Routine match report and commentary focusing on game momentum rather than major structural news."
       }
     }
   },
@@ -53067,5 +53093,12 @@
     "source": "BBC Sport",
     "published": "2026-12-30T22:28:49+00:00",
     "sent_at": "2026-12-30T22:31:39.011505+00:00"
+  },
+  "https://as.com/opinion/el-madrid-sale-de-su-avispero-f202612-n": {
+    "title": "El Madrid sale de su avispero",
+    "normalized_title": "el madrid sale de su avispero",
+    "source": "AS - Real Madrid",
+    "published": "2026-12-30T22:54:37+00:00",
+    "sent_at": "2026-12-30T22:56:17.272577+00:00"
   }
 }
