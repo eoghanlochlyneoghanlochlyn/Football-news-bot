@@ -27519,18 +27519,46 @@
         "last_reason": "Generic opinion and commentary piece about Marcus Rashford and transfer strategy without concrete news."
       },
       "url:https://www.caughtoffside.com/2026/12/30/manchester-united-join-barcelona-and-tottenham-in-race-for-e78m-rated-la-liga-ace": {
-        "count": 1,
+        "count": 2,
         "title": "Manchester United join Barcelona and Tottenham in race for €78m-rated La Liga ace",
         "link": "https://www.caughtoffside.com/2026/12/30/manchester-united-join-barcelona-and-tottenham-in-race-for-e78m-rated-la-liga-ace",
-        "last_score": 53,
-        "last_reason": "Early-stage transfer interest and monitoring without official approaches or concrete negotiations."
+        "last_score": 58,
+        "last_reason": "Routine speculative interest and scouting reports without concrete bids or negotiations."
       },
       "title:manchester united join barcelona and tottenham in race for €78m-rated la liga ace": {
-        "count": 1,
+        "count": 2,
         "title": "Manchester United join Barcelona and Tottenham in race for €78m-rated La Liga ace",
         "link": "https://www.caughtoffside.com/2026/12/30/manchester-united-join-barcelona-and-tottenham-in-race-for-e78m-rated-la-liga-ace",
-        "last_score": 53,
-        "last_reason": "Early-stage transfer interest and monitoring without official approaches or concrete negotiations."
+        "last_score": 58,
+        "last_reason": "Routine speculative interest and scouting reports without concrete bids or negotiations."
+      },
+      "url:https://as.com/futbol/videos/el-espanyol-calienta-el-derbi-con-este-potente-video-el-club-de-la-barcelona-autentica-f202612-v": {
+        "count": 1,
+        "title": "El Espanyol calienta el derbi con este potente vídeo: “El club de la Barcelona auténtica...”",
+        "link": "https://as.com/futbol/videos/el-espanyol-calienta-el-derbi-con-este-potente-video-el-club-de-la-barcelona-autentica-f202612-v",
+        "last_score": 28,
+        "last_reason": "Promotional derby video and social media content lacking substantive news value."
+      },
+      "title:el espanyol calienta el derbi con este potente vídeo el club de la barcelona auténtica": {
+        "count": 1,
+        "title": "El Espanyol calienta el derbi con este potente vídeo: “El club de la Barcelona auténtica...”",
+        "link": "https://as.com/futbol/videos/el-espanyol-calienta-el-derbi-con-este-potente-video-el-club-de-la-barcelona-autentica-f202612-v",
+        "last_score": 28,
+        "last_reason": "Promotional derby video and social media content lacking substantive news value."
+      },
+      "url:https://www.101greatgoals.com/football/premier-league/mauricio-pochettino-kobbie-mainoo-best-midfielders-world-man-utd": {
+        "count": 1,
+        "title": "Mauricio Pochettino hails Kobbie Mainoo as ‘one of the best midfielders’ in the world after Manchester United win",
+        "link": "https://www.101greatgoals.com/football/premier-league/mauricio-pochettino-kobbie-mainoo-best-midfielders-world-man-utd",
+        "last_score": 38,
+        "last_reason": "Post-match manager praise and generic compliments, constituting routine press conference quotes."
+      },
+      "title:mauricio pochettino hails kobbie mainoo as one of the best midfielders in the world after manchester united win": {
+        "count": 1,
+        "title": "Mauricio Pochettino hails Kobbie Mainoo as ‘one of the best midfielders’ in the world after Manchester United win",
+        "link": "https://www.101greatgoals.com/football/premier-league/mauricio-pochettino-kobbie-mainoo-best-midfielders-world-man-utd",
+        "last_score": 38,
+        "last_reason": "Post-match manager praise and generic compliments, constituting routine press conference quotes."
       }
     },
     "blacklist": {
@@ -50453,6 +50481,18 @@
         "link": "https://www.football365.com/news/opinion-rashford-warrants-change-man-utd-tack-january-sticking-plasters-redundant",
         "rejections": 2,
         "reason": "Generic opinion and commentary piece about Marcus Rashford and transfer strategy without concrete news."
+      },
+      "url:https://www.caughtoffside.com/2026/12/30/manchester-united-join-barcelona-and-tottenham-in-race-for-e78m-rated-la-liga-ace": {
+        "title": "Manchester United join Barcelona and Tottenham in race for €78m-rated La Liga ace",
+        "link": "https://www.caughtoffside.com/2026/12/30/manchester-united-join-barcelona-and-tottenham-in-race-for-e78m-rated-la-liga-ace",
+        "rejections": 2,
+        "reason": "Routine speculative interest and scouting reports without concrete bids or negotiations."
+      },
+      "title:manchester united join barcelona and tottenham in race for €78m-rated la liga ace": {
+        "title": "Manchester United join Barcelona and Tottenham in race for €78m-rated La Liga ace",
+        "link": "https://www.caughtoffside.com/2026/12/30/manchester-united-join-barcelona-and-tottenham-in-race-for-e78m-rated-la-liga-ace",
+        "rejections": 2,
+        "reason": "Routine speculative interest and scouting reports without concrete bids or negotiations."
       }
     }
   },
