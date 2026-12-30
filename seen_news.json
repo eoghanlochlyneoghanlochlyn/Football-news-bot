@@ -25083,18 +25083,46 @@
         "last_reason": "Player interview expressing personal desire to stay, lacking official club transfer confirmation."
       },
       "url:https://www.caughtoffside.com/2026/12/30/mikel-arteta-strict-arsenal-tactics-harming-attack": {
-        "count": 1,
+        "count": 2,
         "title": "Report gives insight into how Arteta obsession may be harming Arsenal attackers",
         "link": "https://www.caughtoffside.com/2026/12/30/mikel-arteta-strict-arsenal-tactics-harming-attack",
-        "last_score": 38,
-        "last_reason": "Generic tactical analysis and opinion piece on a manager's methods."
+        "last_score": 53,
+        "last_reason": "Tactical analysis and opinion pieces regarding Mikel Arteta's coaching methods are excluded under generic opinion guidelines."
       },
       "title:report gives insight into how arteta obsession may be harming arsenal attackers": {
-        "count": 1,
+        "count": 2,
         "title": "Report gives insight into how Arteta obsession may be harming Arsenal attackers",
         "link": "https://www.caughtoffside.com/2026/12/30/mikel-arteta-strict-arsenal-tactics-harming-attack",
+        "last_score": 53,
+        "last_reason": "Tactical analysis and opinion pieces regarding Mikel Arteta's coaching methods are excluded under generic opinion guidelines."
+      },
+      "url:https://www.fourfourtwo.com/person/youd-be-getting-dressed-and-someones-cut-your-gear-up-you-never-went-into-work-with-your-best-gear-neil-sullivan-on-the-chaos-of-wimbledons-crazy-gang": {
+        "count": 1,
+        "title": "Neil Sullivan reveals what life was really like in Wimbledon's Crazy Gang",
+        "link": "https://www.fourfourtwo.com/person/youd-be-getting-dressed-and-someones-cut-your-gear-up-you-never-went-into-work-with-your-best-gear-neil-sullivan-on-the-chaos-of-wimbledons-crazy-gang",
+        "last_score": 40,
+        "last_reason": "Retrospective interview anecdotes about past dressing room antics are routine nostalgic content rather than breaking news."
+      },
+      "title:neil sullivan reveals what life was really like in wimbledons crazy gang": {
+        "count": 1,
+        "title": "Neil Sullivan reveals what life was really like in Wimbledon's Crazy Gang",
+        "link": "https://www.fourfourtwo.com/person/youd-be-getting-dressed-and-someones-cut-your-gear-up-you-never-went-into-work-with-your-best-gear-neil-sullivan-on-the-chaos-of-wimbledons-crazy-gang",
+        "last_score": 40,
+        "last_reason": "Retrospective interview anecdotes about past dressing room antics are routine nostalgic content rather than breaking news."
+      },
+      "url:https://www.football365.com/news/mailbox-arsenal-arteta-man-utd-mainoo-pogba-premier-league": {
+        "count": 1,
+        "title": "Why selling Arsenal favourite spells trouble for Arteta while Premier League slowly dies…",
+        "link": "https://www.football365.com/news/mailbox-arsenal-arteta-man-utd-mainoo-pogba-premier-league",
         "last_score": 38,
-        "last_reason": "Generic tactical analysis and opinion piece on a manager's methods."
+        "last_reason": "Mailbox fan letters and general opinion columns do not meet the news value threshold."
+      },
+      "title:why selling arsenal favourite spells trouble for arteta while premier league slowly dies…": {
+        "count": 1,
+        "title": "Why selling Arsenal favourite spells trouble for Arteta while Premier League slowly dies…",
+        "link": "https://www.football365.com/news/mailbox-arsenal-arteta-man-utd-mainoo-pogba-premier-league",
+        "last_score": 38,
+        "last_reason": "Mailbox fan letters and general opinion columns do not meet the news value threshold."
       }
     },
     "blacklist": {
@@ -45977,15 +46005,20 @@
         "link": "https://www.caughtoffside.com/2026/12/30/alexis-mac-allister-transfer-message-to-liverpool",
         "rejections": 2,
         "reason": "Routine player quotes regarding a potential future contract renewal without any active negotiations or concrete offers."
+      },
+      "url:https://www.caughtoffside.com/2026/12/30/mikel-arteta-strict-arsenal-tactics-harming-attack": {
+        "title": "Report gives insight into how Arteta obsession may be harming Arsenal attackers",
+        "link": "https://www.caughtoffside.com/2026/12/30/mikel-arteta-strict-arsenal-tactics-harming-attack",
+        "rejections": 2,
+        "reason": "Tactical analysis and opinion pieces regarding Mikel Arteta's coaching methods are excluded under generic opinion guidelines."
+      },
+      "title:report gives insight into how arteta obsession may be harming arsenal attackers": {
+        "title": "Report gives insight into how Arteta obsession may be harming Arsenal attackers",
+        "link": "https://www.caughtoffside.com/2026/12/30/mikel-arteta-strict-arsenal-tactics-harming-attack",
+        "rejections": 2,
+        "reason": "Tactical analysis and opinion pieces regarding Mikel Arteta's coaching methods are excluded under generic opinion guidelines."
       }
     }
-  },
-  "https://football-italia.net/todays-papers-super-lazio-gattuso-masterpiece": {
-    "title": "Today’s Papers: Super Lazio, Inter disappoint, Gattuso masterpiece",
-    "normalized_title": "todays papers super lazio inter disappoint gattuso masterpiece",
-    "source": "Football Italia",
-    "published": "2026-12-23T08:52:39+00:00",
-    "sent_at": "2026-12-23T09:06:06.821923+00:00"
   },
   "https://football-italia.net/how-lazio-celebrated-supercoppa-victory": {
     "title": "How Lazio celebrated Supercoppa Italiana triumph: Zaccagni takes the trophy to bed",
@@ -48121,5 +48154,19 @@
     "source": "Football365",
     "published": "2026-12-30T08:52:41+00:00",
     "sent_at": "2026-12-30T08:56:09.337630+00:00"
+  },
+  "https://www.football365.com/news/man-utd-ask-kelly-tomori-four-man-centre-back-shortlist-revealed": {
+    "title": "Man Utd ‘ask’ about two English centre-backs as fresh four-man shortlist is revealed",
+    "normalized_title": "man utd ask about two english centre-backs as fresh four-man shortlist is revealed",
+    "source": "Football365",
+    "published": "2026-12-30T08:57:22+00:00",
+    "sent_at": "2026-12-30T09:06:13.401575+00:00"
+  },
+  "https://football-italia.net/woltemade-hits-back-critics-juventus-stay": {
+    "title": "Woltemade hits back at critics, confirms he wants to stay at Juventus",
+    "normalized_title": "woltemade hits back at critics confirms he wants to stay at juventus",
+    "source": "Football Italia",
+    "published": "2026-12-30T08:58:12+00:00",
+    "sent_at": "2026-12-30T09:06:30.829542+00:00"
   }
 }
