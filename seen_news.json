@@ -26329,32 +26329,46 @@
         "last_reason": "Covers active negotiations between Valencia and Roma regarding Artem Dovbyk, but the move is not yet finalized."
       },
       "url:https://www.footballfancast.com/man-utd-eyeing-move-to-sign-a-more-clinical-talisman-than-mateta": {
-        "count": 1,
+        "count": 2,
         "title": "Man Utd eyeing £50m move to sign a more clinical talisman than Mateta",
         "link": "https://www.footballfancast.com/man-utd-eyeing-move-to-sign-a-more-clinical-talisman-than-mateta",
-        "last_score": 38,
-        "last_reason": "Speculative transfer report regarding Manchester United looking for a striker, lacking concrete bids or completed negotiations."
+        "last_score": 48,
+        "last_reason": "Speculative opinion piece discussing Manchester United's January forward needs without concrete transfer bids."
       },
       "title:man utd eyeing £50m move to sign a more clinical talisman than mateta": {
-        "count": 1,
+        "count": 2,
         "title": "Man Utd eyeing £50m move to sign a more clinical talisman than Mateta",
         "link": "https://www.footballfancast.com/man-utd-eyeing-move-to-sign-a-more-clinical-talisman-than-mateta",
-        "last_score": 38,
-        "last_reason": "Speculative transfer report regarding Manchester United looking for a striker, lacking concrete bids or completed negotiations."
+        "last_score": 48,
+        "last_reason": "Speculative opinion piece discussing Manchester United's January forward needs without concrete transfer bids."
       },
       "url:https://www.footballfancast.com/liverpool-can-land-an-upgrade-mac-allister-bellingham-january": {
-        "count": 1,
+        "count": 2,
         "title": "Liverpool can land an upgrade on Alexis Mac Allister in January",
         "link": "https://www.footballfancast.com/liverpool-can-land-an-upgrade-mac-allister-bellingham-january",
-        "last_score": 28,
-        "last_reason": "Speculative opinion piece about Liverpool looking for a midfielder upgrade, containing no concrete news."
+        "last_score": 48,
+        "last_reason": "Generic speculative article about potential Liverpool midfield upgrades without concrete negotiations."
       },
       "title:liverpool can land an upgrade on alexis mac allister in january": {
-        "count": 1,
+        "count": 2,
         "title": "Liverpool can land an upgrade on Alexis Mac Allister in January",
         "link": "https://www.footballfancast.com/liverpool-can-land-an-upgrade-mac-allister-bellingham-january",
-        "last_score": 28,
-        "last_reason": "Speculative opinion piece about Liverpool looking for a midfielder upgrade, containing no concrete news."
+        "last_score": 48,
+        "last_reason": "Generic speculative article about potential Liverpool midfield upgrades without concrete negotiations."
+      },
+      "url:https://www.football365.com/news/tottenham-four-signings-inter-milan-ausilio-thuram-esposito": {
+        "count": 1,
+        "title": "Tottenham want FOUR January signings from the same club as one deal is ‘close’",
+        "link": "https://www.football365.com/news/tottenham-four-signings-inter-milan-ausilio-thuram-esposito",
+        "last_score": 50,
+        "last_reason": "Unsubstantiated transfer rumour regarding potential multiple signings from Inter Milan by incoming sporting director."
+      },
+      "title:tottenham want four january signings from the same club as one deal is close": {
+        "count": 1,
+        "title": "Tottenham want FOUR January signings from the same club as one deal is ‘close’",
+        "link": "https://www.football365.com/news/tottenham-four-signings-inter-milan-ausilio-thuram-esposito",
+        "last_score": 50,
+        "last_reason": "Unsubstantiated transfer rumour regarding potential multiple signings from Inter Milan by incoming sporting director."
       }
     },
     "blacklist": {
@@ -48317,6 +48331,30 @@
         "link": "https://bulinews.com/predicted-bundesliga-lineups-matchday-15-starting-xis",
         "rejections": 2,
         "reason": "Routine matchday predicted lineups, explicitly excluded by guidelines."
+      },
+      "url:https://www.footballfancast.com/man-utd-eyeing-move-to-sign-a-more-clinical-talisman-than-mateta": {
+        "title": "Man Utd eyeing £50m move to sign a more clinical talisman than Mateta",
+        "link": "https://www.footballfancast.com/man-utd-eyeing-move-to-sign-a-more-clinical-talisman-than-mateta",
+        "rejections": 2,
+        "reason": "Speculative opinion piece discussing Manchester United's January forward needs without concrete transfer bids."
+      },
+      "title:man utd eyeing £50m move to sign a more clinical talisman than mateta": {
+        "title": "Man Utd eyeing £50m move to sign a more clinical talisman than Mateta",
+        "link": "https://www.footballfancast.com/man-utd-eyeing-move-to-sign-a-more-clinical-talisman-than-mateta",
+        "rejections": 2,
+        "reason": "Speculative opinion piece discussing Manchester United's January forward needs without concrete transfer bids."
+      },
+      "url:https://www.footballfancast.com/liverpool-can-land-an-upgrade-mac-allister-bellingham-january": {
+        "title": "Liverpool can land an upgrade on Alexis Mac Allister in January",
+        "link": "https://www.footballfancast.com/liverpool-can-land-an-upgrade-mac-allister-bellingham-january",
+        "rejections": 2,
+        "reason": "Generic speculative article about potential Liverpool midfield upgrades without concrete negotiations."
+      },
+      "title:liverpool can land an upgrade on alexis mac allister in january": {
+        "title": "Liverpool can land an upgrade on Alexis Mac Allister in January",
+        "link": "https://www.footballfancast.com/liverpool-can-land-an-upgrade-mac-allister-bellingham-january",
+        "rejections": 2,
+        "reason": "Generic speculative article about potential Liverpool midfield upgrades without concrete negotiations."
       }
     }
   },
