@@ -27785,60 +27785,60 @@
         "last_reason": "Routine post-match reaction and quote from a manager after a league win."
       },
       "url:https://www.bbc.co.uk/sport/football/videos/c6rmm2jzv1j1o": {
-        "count": 1,
+        "count": 2,
         "title": "VAR is being ruined by the 'human' element - Lampard",
         "link": "https://www.bbc.co.uk/sport/football/videos/c6rmm2jzv1j1o",
-        "last_score": 50,
-        "last_reason": "Routine post-match manager opinion/complaint regarding VAR decisions."
+        "last_score": 35,
+        "last_reason": "Routine post-match managerial comments and opinions on VAR do not meet the publication threshold."
       },
       "title:var is being ruined by the human element - lampard": {
-        "count": 1,
+        "count": 2,
         "title": "VAR is being ruined by the 'human' element - Lampard",
         "link": "https://www.bbc.co.uk/sport/football/videos/c6rmm2jzv1j1o",
-        "last_score": 50,
-        "last_reason": "Routine post-match manager opinion/complaint regarding VAR decisions."
+        "last_score": 35,
+        "last_reason": "Routine post-match managerial comments and opinions on VAR do not meet the publication threshold."
       },
       "url:https://www.bbc.co.uk/sport/football/videos/c6d9982n4ve5o": {
-        "count": 1,
+        "count": 2,
         "title": "Keith Andrews post match interview - Coventry City 1-3 Brentford",
         "link": "https://www.bbc.co.uk/sport/football/videos/c6d9982n4ve5o",
-        "last_score": 40,
+        "last_score": 20,
         "last_reason": "Routine post-match manager interview."
       },
       "title:keith andrews post match interview - coventry city 1-3 brentford": {
-        "count": 1,
+        "count": 2,
         "title": "Keith Andrews post match interview - Coventry City 1-3 Brentford",
         "link": "https://www.bbc.co.uk/sport/football/videos/c6d9982n4ve5o",
-        "last_score": 40,
+        "last_score": 20,
         "last_reason": "Routine post-match manager interview."
       },
       "url:https://www.bbc.co.uk/sport/football/videos/cwdrrjx0nry1o": {
-        "count": 1,
+        "count": 2,
         "title": "Alvaro Arbeloa post-match interview - Fulham 1-2 Arsenal",
         "link": "https://www.bbc.co.uk/sport/football/videos/cwdrrjx0nry1o",
-        "last_score": 48,
+        "last_score": 28,
         "last_reason": "Routine post-match manager interview."
       },
       "title:alvaro arbeloa post-match interview - fulham 1-2 arsenal": {
-        "count": 1,
+        "count": 2,
         "title": "Alvaro Arbeloa post-match interview - Fulham 1-2 Arsenal",
         "link": "https://www.bbc.co.uk/sport/football/videos/cwdrrjx0nry1o",
-        "last_score": 48,
+        "last_score": 28,
         "last_reason": "Routine post-match manager interview."
       },
       "url:https://www.bbc.co.uk/sport/football/videos/cjwyyld39d6po": {
-        "count": 1,
+        "count": 2,
         "title": "Mikel Arteta post-match interview - Fulham 1-2 Arsenal",
         "link": "https://www.bbc.co.uk/sport/football/videos/cjwyyld39d6po",
-        "last_score": 63,
-        "last_reason": "Routine post-match reaction and quote from a manager following a league match."
+        "last_score": 33,
+        "last_reason": "Routine post-match manager reaction and match summary."
       },
       "title:mikel arteta post-match interview - fulham 1-2 arsenal": {
-        "count": 1,
+        "count": 2,
         "title": "Mikel Arteta post-match interview - Fulham 1-2 Arsenal",
         "link": "https://www.bbc.co.uk/sport/football/videos/cjwyyld39d6po",
-        "last_score": 63,
-        "last_reason": "Routine post-match reaction and quote from a manager following a league match."
+        "last_score": 33,
+        "last_reason": "Routine post-match manager reaction and match summary."
       }
     },
     "blacklist": {
@@ -50989,6 +50989,54 @@
         "link": "https://www.101greatgoals.com/football/premier-league/we-needed-a-win-like-this-arteta-hails-arsenal-reaction-after-long-awaited-away-victory",
         "rejections": 2,
         "reason": "Routine post-match reaction and quote from a manager after a league win."
+      },
+      "url:https://www.bbc.co.uk/sport/football/videos/c6rmm2jzv1j1o": {
+        "title": "VAR is being ruined by the 'human' element - Lampard",
+        "link": "https://www.bbc.co.uk/sport/football/videos/c6rmm2jzv1j1o",
+        "rejections": 2,
+        "reason": "Routine post-match managerial comments and opinions on VAR do not meet the publication threshold."
+      },
+      "title:var is being ruined by the human element - lampard": {
+        "title": "VAR is being ruined by the 'human' element - Lampard",
+        "link": "https://www.bbc.co.uk/sport/football/videos/c6rmm2jzv1j1o",
+        "rejections": 2,
+        "reason": "Routine post-match managerial comments and opinions on VAR do not meet the publication threshold."
+      },
+      "url:https://www.bbc.co.uk/sport/football/videos/c6d9982n4ve5o": {
+        "title": "Keith Andrews post match interview - Coventry City 1-3 Brentford",
+        "link": "https://www.bbc.co.uk/sport/football/videos/c6d9982n4ve5o",
+        "rejections": 2,
+        "reason": "Routine post-match manager interview."
+      },
+      "title:keith andrews post match interview - coventry city 1-3 brentford": {
+        "title": "Keith Andrews post match interview - Coventry City 1-3 Brentford",
+        "link": "https://www.bbc.co.uk/sport/football/videos/c6d9982n4ve5o",
+        "rejections": 2,
+        "reason": "Routine post-match manager interview."
+      },
+      "url:https://www.bbc.co.uk/sport/football/videos/cwdrrjx0nry1o": {
+        "title": "Alvaro Arbeloa post-match interview - Fulham 1-2 Arsenal",
+        "link": "https://www.bbc.co.uk/sport/football/videos/cwdrrjx0nry1o",
+        "rejections": 2,
+        "reason": "Routine post-match manager interview."
+      },
+      "title:alvaro arbeloa post-match interview - fulham 1-2 arsenal": {
+        "title": "Alvaro Arbeloa post-match interview - Fulham 1-2 Arsenal",
+        "link": "https://www.bbc.co.uk/sport/football/videos/cwdrrjx0nry1o",
+        "rejections": 2,
+        "reason": "Routine post-match manager interview."
+      },
+      "url:https://www.bbc.co.uk/sport/football/videos/cjwyyld39d6po": {
+        "title": "Mikel Arteta post-match interview - Fulham 1-2 Arsenal",
+        "link": "https://www.bbc.co.uk/sport/football/videos/cjwyyld39d6po",
+        "rejections": 2,
+        "reason": "Routine post-match manager reaction and match summary."
+      },
+      "title:mikel arteta post-match interview - fulham 1-2 arsenal": {
+        "title": "Mikel Arteta post-match interview - Fulham 1-2 Arsenal",
+        "link": "https://www.bbc.co.uk/sport/football/videos/cjwyyld39d6po",
+        "rejections": 2,
+        "reason": "Routine post-match manager reaction and match summary."
       }
     }
   },
