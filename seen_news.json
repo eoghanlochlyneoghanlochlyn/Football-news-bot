@@ -27351,18 +27351,18 @@
         "last_reason": "Focuses on a player profile and tactical selection query rather than a major definitive club decision or transfer."
       },
       "url:https://frenchfootballweekly.com/2026/12/30/premier-league-brighton-takes-2nd-place-tottenham-and-sunderland-ensure": {
-        "count": 1,
+        "count": 2,
         "title": "Premier League: Brighton takes 2nd place, Tottenham and Sunderland ensure",
         "link": "https://frenchfootballweekly.com/2026/12/30/premier-league-brighton-takes-2nd-place-tottenham-and-sunderland-ensure",
         "last_score": 40,
-        "last_reason": "Generic round-up of match results and standings without substantial detailed news value."
+        "last_reason": "Routine match summary and league table overview without detailed news substance."
       },
       "title:premier league brighton takes 2nd place tottenham and sunderland ensure": {
-        "count": 1,
+        "count": 2,
         "title": "Premier League: Brighton takes 2nd place, Tottenham and Sunderland ensure",
         "link": "https://frenchfootballweekly.com/2026/12/30/premier-league-brighton-takes-2nd-place-tottenham-and-sunderland-ensure",
         "last_score": 40,
-        "last_reason": "Generic round-up of match results and standings without substantial detailed news value."
+        "last_reason": "Routine match summary and league table overview without detailed news substance."
       }
     },
     "blacklist": {
@@ -50165,6 +50165,18 @@
         "link": "https://www.bbc.co.uk/sport/football/articles/cm755dweyy73o",
         "rejections": 2,
         "reason": "Focuses on a player profile and tactical selection query rather than a major definitive club decision or transfer."
+      },
+      "url:https://frenchfootballweekly.com/2026/12/30/premier-league-brighton-takes-2nd-place-tottenham-and-sunderland-ensure": {
+        "title": "Premier League: Brighton takes 2nd place, Tottenham and Sunderland ensure",
+        "link": "https://frenchfootballweekly.com/2026/12/30/premier-league-brighton-takes-2nd-place-tottenham-and-sunderland-ensure",
+        "rejections": 2,
+        "reason": "Routine match summary and league table overview without detailed news substance."
+      },
+      "title:premier league brighton takes 2nd place tottenham and sunderland ensure": {
+        "title": "Premier League: Brighton takes 2nd place, Tottenham and Sunderland ensure",
+        "link": "https://frenchfootballweekly.com/2026/12/30/premier-league-brighton-takes-2nd-place-tottenham-and-sunderland-ensure",
+        "rejections": 2,
+        "reason": "Routine match summary and league table overview without detailed news substance."
       }
     }
   },
@@ -52309,5 +52321,12 @@
     "source": "CaughtOffside",
     "published": "2026-12-30T19:48:04+00:00",
     "sent_at": "2026-12-30T19:51:19.348226+00:00"
+  },
+  "https://www.caughtoffside.com/2026/12/30/harry-maguire-controversial-penalty-sunderland-premier-league-var-audio": {
+    "title": "Premier League explain controversial Man United penalty decision after Gary Neville branded it ‘very soft’",
+    "normalized_title": "premier league explain controversial man united penalty decision after gary neville branded it very soft",
+    "source": "CaughtOffside",
+    "published": "2026-12-30T20:24:48+00:00",
+    "sent_at": "2026-12-30T20:26:13.523411+00:00"
   }
 }
