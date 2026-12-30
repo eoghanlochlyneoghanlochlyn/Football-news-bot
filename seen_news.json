@@ -26959,32 +26959,32 @@
         "last_reason": "Reports talks are ongoing for a transfer, falling short of a confirmed bid or final agreement."
       },
       "url:https://thehardtackle.com/transfer-news/2026/12/30/manchester-united-ready-to-submit-offer-to-sign-fikayo-tomori": {
-        "count": 1,
+        "count": 2,
         "title": "Manchester United ready to submit offer to sign Fikayo Tomori",
         "link": "https://thehardtackle.com/transfer-news/2026/12/30/manchester-united-ready-to-submit-offer-to-sign-fikayo-tomori",
-        "last_score": 68,
-        "last_reason": "Speculative report stating Manchester United are ready to submit an offer, lacking a confirmed bid or agreement."
+        "last_score": 63,
+        "last_reason": "Routine transfer speculation regarding a potential offer from Manchester United."
       },
       "title:manchester united ready to submit offer to sign fikayo tomori": {
-        "count": 1,
+        "count": 2,
         "title": "Manchester United ready to submit offer to sign Fikayo Tomori",
         "link": "https://thehardtackle.com/transfer-news/2026/12/30/manchester-united-ready-to-submit-offer-to-sign-fikayo-tomori",
-        "last_score": 68,
-        "last_reason": "Speculative report stating Manchester United are ready to submit an offer, lacking a confirmed bid or agreement."
+        "last_score": 63,
+        "last_reason": "Routine transfer speculation regarding a potential offer from Manchester United."
       },
       "url:https://thehardtackle.com/transfer-news/2026/12/30/tottenham-open-talks-to-sign-gustavo-varela-amid-arsenal-links": {
-        "count": 1,
+        "count": 2,
         "title": "Tottenham open talks to sign Gustavo Varela amid Arsenal links",
         "link": "https://thehardtackle.com/transfer-news/2026/12/30/tottenham-open-talks-to-sign-gustavo-varela-amid-arsenal-links",
-        "last_score": 63,
-        "last_reason": "Early-stage exploratory talks and routine transfer links without concrete official confirmation."
+        "last_score": 58,
+        "last_reason": "Routine transfer talks and speculation without a confirmed agreement."
       },
       "title:tottenham open talks to sign gustavo varela amid arsenal links": {
-        "count": 1,
+        "count": 2,
         "title": "Tottenham open talks to sign Gustavo Varela amid Arsenal links",
         "link": "https://thehardtackle.com/transfer-news/2026/12/30/tottenham-open-talks-to-sign-gustavo-varela-amid-arsenal-links",
-        "last_score": 63,
-        "last_reason": "Early-stage exploratory talks and routine transfer links without concrete official confirmation."
+        "last_score": 58,
+        "last_reason": "Routine transfer talks and speculation without a confirmed agreement."
       },
       "url:https://thehardtackle.com/transfer-news/2026/12/30/sunderland-eyeing-evann-guessand-as-amad-diallo-alternative": {
         "count": 2,
@@ -27027,6 +27027,20 @@
         "link": "https://www.cbssports.com/soccer/news/cinderellas-stunners-and-more-womens-soccers-top-10-moments-of-2026",
         "last_score": 30,
         "last_reason": "Retrospective list of top moments, not a news event."
+      },
+      "url:https://as.com/futbol/primera/mourinho-vuelve-sin-treguas-f202612-n": {
+        "count": 1,
+        "title": "Mourinho vuelve sin treguas",
+        "link": "https://as.com/futbol/primera/mourinho-vuelve-sin-treguas-f202612-n",
+        "last_score": 45,
+        "last_reason": "Routine training report following a holiday break, containing minor injury doubt news."
+      },
+      "title:mourinho vuelve sin treguas": {
+        "count": 1,
+        "title": "Mourinho vuelve sin treguas",
+        "link": "https://as.com/futbol/primera/mourinho-vuelve-sin-treguas-f202612-n",
+        "last_score": 45,
+        "last_reason": "Routine training report following a holiday break, containing minor injury doubt news."
       }
     },
     "blacklist": {
@@ -49553,6 +49567,30 @@
         "link": "https://thehardtackle.com/transfer-news/2026/12/30/roberto-fernandez-closing-in-on-joining-everton",
         "rejections": 2,
         "reason": "Reports talks are ongoing for a transfer, falling short of a confirmed bid or final agreement."
+      },
+      "url:https://thehardtackle.com/transfer-news/2026/12/30/manchester-united-ready-to-submit-offer-to-sign-fikayo-tomori": {
+        "title": "Manchester United ready to submit offer to sign Fikayo Tomori",
+        "link": "https://thehardtackle.com/transfer-news/2026/12/30/manchester-united-ready-to-submit-offer-to-sign-fikayo-tomori",
+        "rejections": 2,
+        "reason": "Routine transfer speculation regarding a potential offer from Manchester United."
+      },
+      "title:manchester united ready to submit offer to sign fikayo tomori": {
+        "title": "Manchester United ready to submit offer to sign Fikayo Tomori",
+        "link": "https://thehardtackle.com/transfer-news/2026/12/30/manchester-united-ready-to-submit-offer-to-sign-fikayo-tomori",
+        "rejections": 2,
+        "reason": "Routine transfer speculation regarding a potential offer from Manchester United."
+      },
+      "url:https://thehardtackle.com/transfer-news/2026/12/30/tottenham-open-talks-to-sign-gustavo-varela-amid-arsenal-links": {
+        "title": "Tottenham open talks to sign Gustavo Varela amid Arsenal links",
+        "link": "https://thehardtackle.com/transfer-news/2026/12/30/tottenham-open-talks-to-sign-gustavo-varela-amid-arsenal-links",
+        "rejections": 2,
+        "reason": "Routine transfer talks and speculation without a confirmed agreement."
+      },
+      "title:tottenham open talks to sign gustavo varela amid arsenal links": {
+        "title": "Tottenham open talks to sign Gustavo Varela amid Arsenal links",
+        "link": "https://thehardtackle.com/transfer-news/2026/12/30/tottenham-open-talks-to-sign-gustavo-varela-amid-arsenal-links",
+        "rejections": 2,
+        "reason": "Routine transfer talks and speculation without a confirmed agreement."
       }
     }
   },
