@@ -24481,18 +24481,32 @@
         "last_reason": "This is a routine football trivia quiz and does not contain any news value."
       },
       "url:https://www.footballfancast.com/instead-of-nusa-arsenal-actively-working-to-sign-manzambi": {
-        "count": 1,
+        "count": 2,
         "title": "Instead of Nusa: Arsenal actively working to sign £84m Tzolis upgrade",
         "link": "https://www.footballfancast.com/instead-of-nusa-arsenal-actively-working-to-sign-manzambi",
         "last_score": 53,
-        "last_reason": "The summary relies on vague transfer speculation regarding Arsenal's interest in a player without official bids, confirmed negotiations, or a completed deal."
+        "last_reason": "The item discusses speculative transfer interest without an official bid, confirmed agreement, or decisive negotiation."
       },
       "title:instead of nusa arsenal actively working to sign £84m tzolis upgrade": {
-        "count": 1,
+        "count": 2,
         "title": "Instead of Nusa: Arsenal actively working to sign £84m Tzolis upgrade",
         "link": "https://www.footballfancast.com/instead-of-nusa-arsenal-actively-working-to-sign-manzambi",
         "last_score": 53,
-        "last_reason": "The summary relies on vague transfer speculation regarding Arsenal's interest in a player without official bids, confirmed negotiations, or a completed deal."
+        "last_reason": "The item discusses speculative transfer interest without an official bid, confirmed agreement, or decisive negotiation."
+      },
+      "url:https://www.footballfancast.com/pochs-own-rvp-one-of-the-best-cfs-in-the-pl-wants-to-join-man-utd": {
+        "count": 1,
+        "title": "Poch’s own RVP: “One of the best CFs in the PL” wants to join Man Utd",
+        "link": "https://www.footballfancast.com/pochs-own-rvp-one-of-the-best-cfs-in-the-pl-wants-to-join-man-utd",
+        "last_score": 48,
+        "last_reason": "The summary relies on vague speculation about a player wanting to join Manchester United without confirmed talks or official bids."
+      },
+      "title:pochs own rvp one of the best cfs in the pl wants to join man utd": {
+        "count": 1,
+        "title": "Poch’s own RVP: “One of the best CFs in the PL” wants to join Man Utd",
+        "link": "https://www.footballfancast.com/pochs-own-rvp-one-of-the-best-cfs-in-the-pl-wants-to-join-man-utd",
+        "last_score": 48,
+        "last_reason": "The summary relies on vague speculation about a player wanting to join Manchester United without confirmed talks or official bids."
       }
     },
     "blacklist": {
@@ -44907,6 +44921,18 @@
         "link": "https://www.fourfourtwo.com/quiz/quickfire-quiz-278",
         "rejections": 2,
         "reason": "This is a routine football trivia quiz and does not contain any news value."
+      },
+      "url:https://www.footballfancast.com/instead-of-nusa-arsenal-actively-working-to-sign-manzambi": {
+        "title": "Instead of Nusa: Arsenal actively working to sign £84m Tzolis upgrade",
+        "link": "https://www.footballfancast.com/instead-of-nusa-arsenal-actively-working-to-sign-manzambi",
+        "rejections": 2,
+        "reason": "The item discusses speculative transfer interest without an official bid, confirmed agreement, or decisive negotiation."
+      },
+      "title:instead of nusa arsenal actively working to sign £84m tzolis upgrade": {
+        "title": "Instead of Nusa: Arsenal actively working to sign £84m Tzolis upgrade",
+        "link": "https://www.footballfancast.com/instead-of-nusa-arsenal-actively-working-to-sign-manzambi",
+        "rejections": 2,
+        "reason": "The item discusses speculative transfer interest without an official bid, confirmed agreement, or decisive negotiation."
       }
     }
   },
