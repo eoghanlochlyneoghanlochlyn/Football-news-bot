@@ -26441,18 +26441,18 @@
         "last_reason": "General podcast interview quotes from Gianluigi Buffon about his studies and past career, lacking major news impact."
       },
       "url:https://www.caughtoffside.com/2026/12/30/arsenal-could-get-bukayo-saka-back-vs-fulham-tonight": {
-        "count": 1,
+        "count": 2,
         "title": "Big boost for Arsenal as injured star could return vs Fulham tonight",
         "link": "https://www.caughtoffside.com/2026/12/30/arsenal-could-get-bukayo-saka-back-vs-fulham-tonight",
-        "last_score": 63,
-        "last_reason": "The report discusses a possible return for an upcoming match that is not yet guaranteed."
+        "last_score": 68,
+        "last_reason": "The report speculates that Bukayo Saka could potentially return from injury for tonight's match, but his availability is not yet guaranteed."
       },
       "title:big boost for arsenal as injured star could return vs fulham tonight": {
-        "count": 1,
+        "count": 2,
         "title": "Big boost for Arsenal as injured star could return vs Fulham tonight",
         "link": "https://www.caughtoffside.com/2026/12/30/arsenal-could-get-bukayo-saka-back-vs-fulham-tonight",
-        "last_score": 63,
-        "last_reason": "The report discusses a possible return for an upcoming match that is not yet guaranteed."
+        "last_score": 68,
+        "last_reason": "The report speculates that Bukayo Saka could potentially return from injury for tonight's match, but his availability is not yet guaranteed."
       }
     },
     "blacklist": {
@@ -48511,6 +48511,18 @@
         "link": "https://football-italia.net/buffon-on-juventus-and-calciopoli",
         "rejections": 2,
         "reason": "General podcast interview quotes from Gianluigi Buffon about his studies and past career, lacking major news impact."
+      },
+      "url:https://www.caughtoffside.com/2026/12/30/arsenal-could-get-bukayo-saka-back-vs-fulham-tonight": {
+        "title": "Big boost for Arsenal as injured star could return vs Fulham tonight",
+        "link": "https://www.caughtoffside.com/2026/12/30/arsenal-could-get-bukayo-saka-back-vs-fulham-tonight",
+        "rejections": 2,
+        "reason": "The report speculates that Bukayo Saka could potentially return from injury for tonight's match, but his availability is not yet guaranteed."
+      },
+      "title:big boost for arsenal as injured star could return vs fulham tonight": {
+        "title": "Big boost for Arsenal as injured star could return vs Fulham tonight",
+        "link": "https://www.caughtoffside.com/2026/12/30/arsenal-could-get-bukayo-saka-back-vs-fulham-tonight",
+        "rejections": 2,
+        "reason": "The report speculates that Bukayo Saka could potentially return from injury for tonight's match, but his availability is not yet guaranteed."
       }
     }
   },
