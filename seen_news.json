@@ -27491,18 +27491,18 @@
         "last_reason": "Routine match result summary without significant distinct news value."
       },
       "url:https://bulinews.com/dortmund-linked-frimpong-makes-january-decision-amid-interest-top-clubs": {
-        "count": 1,
+        "count": 2,
         "title": "Dortmund-linked Frimpong makes January decision amid interest from top clubs",
         "link": "https://bulinews.com/dortmund-linked-frimpong-makes-january-decision-amid-interest-top-clubs",
-        "last_score": 58,
-        "last_reason": "Speculation regarding a player's intention to stay at their current club amidst general transfer interest."
+        "last_score": 48,
+        "last_reason": "Routine transfer speculation lacking official confirmation or decisive progress."
       },
       "title:dortmund-linked frimpong makes january decision amid interest from top clubs": {
-        "count": 1,
+        "count": 2,
         "title": "Dortmund-linked Frimpong makes January decision amid interest from top clubs",
         "link": "https://bulinews.com/dortmund-linked-frimpong-makes-january-decision-amid-interest-top-clubs",
-        "last_score": 58,
-        "last_reason": "Speculation regarding a player's intention to stay at their current club amidst general transfer interest."
+        "last_score": 48,
+        "last_reason": "Routine transfer speculation lacking official confirmation or decisive progress."
       }
     },
     "blacklist": {
@@ -50401,6 +50401,18 @@
         "link": "https://www.101greatgoals.com/match-reports/manchester-united-2-0-sunderland-report-result-goals",
         "rejections": 2,
         "reason": "Routine match result summary without significant distinct news value."
+      },
+      "url:https://bulinews.com/dortmund-linked-frimpong-makes-january-decision-amid-interest-top-clubs": {
+        "title": "Dortmund-linked Frimpong makes January decision amid interest from top clubs",
+        "link": "https://bulinews.com/dortmund-linked-frimpong-makes-january-decision-amid-interest-top-clubs",
+        "rejections": 2,
+        "reason": "Routine transfer speculation lacking official confirmation or decisive progress."
+      },
+      "title:dortmund-linked frimpong makes january decision amid interest from top clubs": {
+        "title": "Dortmund-linked Frimpong makes January decision amid interest from top clubs",
+        "link": "https://bulinews.com/dortmund-linked-frimpong-makes-january-decision-amid-interest-top-clubs",
+        "rejections": 2,
+        "reason": "Routine transfer speculation lacking official confirmation or decisive progress."
       }
     }
   },
