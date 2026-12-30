@@ -28009,18 +28009,32 @@
         "last_reason": "Routine post-match manager interview."
       },
       "url:https://www.caughtoffside.com/2026/12/30/florian-wirtz-incredible-stats-liverpool-aston-villa-masterclass": {
-        "count": 1,
+        "count": 2,
         "title": "41 final-third passes, four chances created: Liverpool star produces attacking masterclass against Aston Villa",
         "link": "https://www.caughtoffside.com/2026/12/30/florian-wirtz-incredible-stats-liverpool-aston-villa-masterclass",
-        "last_score": 53,
-        "last_reason": "Generic match performance analysis and player statistics, which falls under tactical analysis and player ratings."
+        "last_score": 63,
+        "last_reason": "The article is a routine player performance analysis and match review, which is excluded from publication."
       },
       "title:41 final-third passes four chances created liverpool star produces attacking masterclass against aston villa": {
-        "count": 1,
+        "count": 2,
         "title": "41 final-third passes, four chances created: Liverpool star produces attacking masterclass against Aston Villa",
         "link": "https://www.caughtoffside.com/2026/12/30/florian-wirtz-incredible-stats-liverpool-aston-villa-masterclass",
-        "last_score": 53,
-        "last_reason": "Generic match performance analysis and player statistics, which falls under tactical analysis and player ratings."
+        "last_score": 63,
+        "last_reason": "The article is a routine player performance analysis and match review, which is excluded from publication."
+      },
+      "url:https://www.bbc.co.uk/sport/football/videos/c3x225gggg2ro": {
+        "count": 1,
+        "title": "'I don't agree' - VAR frustrates Emery after Mings red card",
+        "link": "https://www.bbc.co.uk/sport/football/videos/c3x225gggg2ro",
+        "last_score": 60,
+        "last_reason": "The report focuses on manager complaints about a match refereeing decision (VAR and red card), which is standard post-match reaction rather than major disciplinary or governance news."
+      },
+      "title:i dont agree - var frustrates emery after mings red card": {
+        "count": 1,
+        "title": "'I don't agree' - VAR frustrates Emery after Mings red card",
+        "link": "https://www.bbc.co.uk/sport/football/videos/c3x225gggg2ro",
+        "last_score": 60,
+        "last_reason": "The report focuses on manager complaints about a match refereeing decision (VAR and red card), which is standard post-match reaction rather than major disciplinary or governance news."
       }
     },
     "blacklist": {
@@ -51363,6 +51377,18 @@
         "link": "https://www.bbc.co.uk/sport/football/videos/cqx220gnrypzo",
         "rejections": 2,
         "reason": "Routine post-match manager interview."
+      },
+      "url:https://www.caughtoffside.com/2026/12/30/florian-wirtz-incredible-stats-liverpool-aston-villa-masterclass": {
+        "title": "41 final-third passes, four chances created: Liverpool star produces attacking masterclass against Aston Villa",
+        "link": "https://www.caughtoffside.com/2026/12/30/florian-wirtz-incredible-stats-liverpool-aston-villa-masterclass",
+        "rejections": 2,
+        "reason": "The article is a routine player performance analysis and match review, which is excluded from publication."
+      },
+      "title:41 final-third passes four chances created liverpool star produces attacking masterclass against aston villa": {
+        "title": "41 final-third passes, four chances created: Liverpool star produces attacking masterclass against Aston Villa",
+        "link": "https://www.caughtoffside.com/2026/12/30/florian-wirtz-incredible-stats-liverpool-aston-villa-masterclass",
+        "rejections": 2,
+        "reason": "The article is a routine player performance analysis and match review, which is excluded from publication."
       }
     }
   },
