@@ -25629,32 +25629,46 @@
         "last_reason": "Routine player interview discussing tactical preferences and general opinions without major news value."
       },
       "url:https://www.transfermarkt.co.uk/premier-league-transfer-latest-man-utd-ready-to-cash-in-amad-diallo-spurs-track-oscar-gloukh/view/news/488436": {
-        "count": 1,
+        "count": 2,
         "title": "Premier League transfer LATEST: Man Utd ready to cash in Amad Diallo, Spurs track Oscar Gloukh",
         "link": "https://www.transfermarkt.co.uk/premier-league-transfer-latest-man-utd-ready-to-cash-in-amad-diallo-spurs-track-oscar-gloukh/view/news/488436",
-        "last_score": 53,
-        "last_reason": "Routine transfer speculation and recycled rumors about Manchester United and Tottenham."
+        "last_score": 43,
+        "last_reason": "Routine transfer speculation and recycled rumors without a confirmed bid or deal."
       },
       "title:premier league transfer latest man utd ready to cash in amad diallo spurs track oscar gloukh": {
-        "count": 1,
+        "count": 2,
         "title": "Premier League transfer LATEST: Man Utd ready to cash in Amad Diallo, Spurs track Oscar Gloukh",
         "link": "https://www.transfermarkt.co.uk/premier-league-transfer-latest-man-utd-ready-to-cash-in-amad-diallo-spurs-track-oscar-gloukh/view/news/488436",
-        "last_score": 53,
-        "last_reason": "Routine transfer speculation and recycled rumors about Manchester United and Tottenham."
+        "last_score": 43,
+        "last_reason": "Routine transfer speculation and recycled rumors without a confirmed bid or deal."
       },
       "url:https://as.com/futbol/con-el-espanyol-entre-ceja-y-ceja-f202612-n": {
-        "count": 1,
+        "count": 2,
         "title": "Con el Espanyol entre ceja y ceja",
         "link": "https://as.com/futbol/con-el-espanyol-entre-ceja-y-ceja-f202612-n",
-        "last_score": 30,
-        "last_reason": "General match preview and routine commentary about a rivalry game ahead of a fixture."
+        "last_score": 40,
+        "last_reason": "Generic match preview and player motivation piece ahead of a league derby, lacking hard news value."
       },
       "title:con el espanyol entre ceja y ceja": {
-        "count": 1,
+        "count": 2,
         "title": "Con el Espanyol entre ceja y ceja",
         "link": "https://as.com/futbol/con-el-espanyol-entre-ceja-y-ceja-f202612-n",
-        "last_score": 30,
-        "last_reason": "General match preview and routine commentary about a rivalry game ahead of a fixture."
+        "last_score": 40,
+        "last_reason": "Generic match preview and player motivation piece ahead of a league derby, lacking hard news value."
+      },
+      "url:https://bulinews.com/2026-goal-and-assist-charts-kane-and-olise-lead-the-way": {
+        "count": 1,
+        "title": "2026 goal and assist charts: Kane and Olise lead the way",
+        "link": "https://bulinews.com/2026-goal-and-assist-charts-kane-and-olise-lead-the-way",
+        "last_score": 45,
+        "last_reason": "Routine statistical leaderboard update summarizing calendar year achievements rather than an exceptional milestone."
+      },
+      "title:2026 goal and assist charts kane and olise lead the way": {
+        "count": 1,
+        "title": "2026 goal and assist charts: Kane and Olise lead the way",
+        "link": "https://bulinews.com/2026-goal-and-assist-charts-kane-and-olise-lead-the-way",
+        "last_score": 45,
+        "last_reason": "Routine statistical leaderboard update summarizing calendar year achievements rather than an exceptional milestone."
       }
     },
     "blacklist": {
@@ -47041,6 +47055,30 @@
         "link": "https://football-italia.net/woltemade-juventus-spalletti-kolo-klopp-liv",
         "rejections": 2,
         "reason": "Routine player interview discussing tactical preferences and general opinions without major news value."
+      },
+      "url:https://www.transfermarkt.co.uk/premier-league-transfer-latest-man-utd-ready-to-cash-in-amad-diallo-spurs-track-oscar-gloukh/view/news/488436": {
+        "title": "Premier League transfer LATEST: Man Utd ready to cash in Amad Diallo, Spurs track Oscar Gloukh",
+        "link": "https://www.transfermarkt.co.uk/premier-league-transfer-latest-man-utd-ready-to-cash-in-amad-diallo-spurs-track-oscar-gloukh/view/news/488436",
+        "rejections": 2,
+        "reason": "Routine transfer speculation and recycled rumors without a confirmed bid or deal."
+      },
+      "title:premier league transfer latest man utd ready to cash in amad diallo spurs track oscar gloukh": {
+        "title": "Premier League transfer LATEST: Man Utd ready to cash in Amad Diallo, Spurs track Oscar Gloukh",
+        "link": "https://www.transfermarkt.co.uk/premier-league-transfer-latest-man-utd-ready-to-cash-in-amad-diallo-spurs-track-oscar-gloukh/view/news/488436",
+        "rejections": 2,
+        "reason": "Routine transfer speculation and recycled rumors without a confirmed bid or deal."
+      },
+      "url:https://as.com/futbol/con-el-espanyol-entre-ceja-y-ceja-f202612-n": {
+        "title": "Con el Espanyol entre ceja y ceja",
+        "link": "https://as.com/futbol/con-el-espanyol-entre-ceja-y-ceja-f202612-n",
+        "rejections": 2,
+        "reason": "Generic match preview and player motivation piece ahead of a league derby, lacking hard news value."
+      },
+      "title:con el espanyol entre ceja y ceja": {
+        "title": "Con el Espanyol entre ceja y ceja",
+        "link": "https://as.com/futbol/con-el-espanyol-entre-ceja-y-ceja-f202612-n",
+        "rejections": 2,
+        "reason": "Generic match preview and player motivation piece ahead of a league derby, lacking hard news value."
       }
     }
   },
