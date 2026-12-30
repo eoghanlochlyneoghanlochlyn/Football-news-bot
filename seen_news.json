@@ -24635,32 +24635,46 @@
         "last_reason": "Routine contract talks and general transfer interest speculation."
       },
       "url:https://as.com/opinion/bellingham-es-el-mvp-del-proyecto-f202612-n": {
-        "count": 1,
+        "count": 2,
         "title": "Bellingham es el MVP del proyecto",
         "link": "https://as.com/opinion/bellingham-es-el-mvp-del-proyecto-f202612-n",
         "last_score": 50,
-        "last_reason": "Generic opinion piece praising Jude Bellingham's contract extension rather than reporting new facts."
+        "last_reason": "Generic opinion piece praising Jude Bellingham's contract extension without new factual reporting."
       },
       "title:bellingham es el mvp del proyecto": {
-        "count": 1,
+        "count": 2,
         "title": "Bellingham es el MVP del proyecto",
         "link": "https://as.com/opinion/bellingham-es-el-mvp-del-proyecto-f202612-n",
         "last_score": 50,
-        "last_reason": "Generic opinion piece praising Jude Bellingham's contract extension rather than reporting new facts."
+        "last_reason": "Generic opinion piece praising Jude Bellingham's contract extension without new factual reporting."
       },
       "url:https://www.fourfourtwo.com/competition/ranked-the-10-most-exciting-storylines-in-world-football-for-2027": {
-        "count": 1,
+        "count": 2,
         "title": "RANKED! The 10 most exciting storylines in world football for 2027",
         "link": "https://www.fourfourtwo.com/competition/ranked-the-10-most-exciting-storylines-in-world-football-for-2027",
-        "last_score": 30,
-        "last_reason": "Generic listicle and ranking of storylines for the new year, lacking specific hard news."
+        "last_score": 40,
+        "last_reason": "Generic listicle of storylines for the new year, lacking a specific news event."
       },
       "title:ranked the 10 most exciting storylines in world football for 2027": {
-        "count": 1,
+        "count": 2,
         "title": "RANKED! The 10 most exciting storylines in world football for 2027",
         "link": "https://www.fourfourtwo.com/competition/ranked-the-10-most-exciting-storylines-in-world-football-for-2027",
-        "last_score": 30,
-        "last_reason": "Generic listicle and ranking of storylines for the new year, lacking specific hard news."
+        "last_score": 40,
+        "last_reason": "Generic listicle of storylines for the new year, lacking a specific news event."
+      },
+      "url:https://www.footballfancast.com/fsg-can-unlock-isak-with-liverpool-move-for-minteh-premier-league": {
+        "count": 1,
+        "title": "FSG can unlock Isak with fresh Liverpool move for £70m Premier League star",
+        "link": "https://www.footballfancast.com/fsg-can-unlock-isak-with-liverpool-move-for-minteh-premier-league",
+        "last_score": 53,
+        "last_reason": "Speculative transfer interest report regarding Liverpool."
+      },
+      "title:fsg can unlock isak with fresh liverpool move for £70m premier league star": {
+        "count": 1,
+        "title": "FSG can unlock Isak with fresh Liverpool move for £70m Premier League star",
+        "link": "https://www.footballfancast.com/fsg-can-unlock-isak-with-liverpool-move-for-minteh-premier-league",
+        "last_score": 53,
+        "last_reason": "Speculative transfer interest report regarding Liverpool."
       }
     },
     "blacklist": {
@@ -45207,6 +45221,30 @@
         "link": "https://thehardtackle.com/transfer-news/2026/12/30/psg-stepping-up-talks-with-warren-zaire-emery-amid-arsenal-chelsea-links",
         "rejections": 2,
         "reason": "Routine contract talks and general transfer interest speculation."
+      },
+      "url:https://as.com/opinion/bellingham-es-el-mvp-del-proyecto-f202612-n": {
+        "title": "Bellingham es el MVP del proyecto",
+        "link": "https://as.com/opinion/bellingham-es-el-mvp-del-proyecto-f202612-n",
+        "rejections": 2,
+        "reason": "Generic opinion piece praising Jude Bellingham's contract extension without new factual reporting."
+      },
+      "title:bellingham es el mvp del proyecto": {
+        "title": "Bellingham es el MVP del proyecto",
+        "link": "https://as.com/opinion/bellingham-es-el-mvp-del-proyecto-f202612-n",
+        "rejections": 2,
+        "reason": "Generic opinion piece praising Jude Bellingham's contract extension without new factual reporting."
+      },
+      "url:https://www.fourfourtwo.com/competition/ranked-the-10-most-exciting-storylines-in-world-football-for-2027": {
+        "title": "RANKED! The 10 most exciting storylines in world football for 2027",
+        "link": "https://www.fourfourtwo.com/competition/ranked-the-10-most-exciting-storylines-in-world-football-for-2027",
+        "rejections": 2,
+        "reason": "Generic listicle of storylines for the new year, lacking a specific news event."
+      },
+      "title:ranked the 10 most exciting storylines in world football for 2027": {
+        "title": "RANKED! The 10 most exciting storylines in world football for 2027",
+        "link": "https://www.fourfourtwo.com/competition/ranked-the-10-most-exciting-storylines-in-world-football-for-2027",
+        "rejections": 2,
+        "reason": "Generic listicle of storylines for the new year, lacking a specific news event."
       }
     }
   },
