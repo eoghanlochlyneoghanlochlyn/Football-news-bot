@@ -24789,32 +24789,32 @@
         "last_reason": "Vague speculative report about Manchester United tracking Igor Matanovic without concrete bids or agreements."
       },
       "url:https://www.caughtoffside.com/2026/12/30/man-united-ready-to-sanction-amad-diallo-transfer-exit": {
-        "count": 1,
+        "count": 2,
         "title": "Three top clubs eyeing Manchester United star who’s available for £50m",
         "link": "https://www.caughtoffside.com/2026/12/30/man-united-ready-to-sanction-amad-diallo-transfer-exit",
-        "last_score": 70,
-        "last_reason": "Routine transfer interest and speculation regarding Amad Diallo's potential valuation and suitors."
+        "last_score": 68,
+        "last_reason": "Speculative transfer report concerning potential interest from multiple clubs in Manchester United's Amad Diallo."
       },
       "title:three top clubs eyeing manchester united star whos available for £50m": {
-        "count": 1,
+        "count": 2,
         "title": "Three top clubs eyeing Manchester United star who’s available for £50m",
         "link": "https://www.caughtoffside.com/2026/12/30/man-united-ready-to-sanction-amad-diallo-transfer-exit",
-        "last_score": 70,
-        "last_reason": "Routine transfer interest and speculation regarding Amad Diallo's potential valuation and suitors."
+        "last_score": 68,
+        "last_reason": "Speculative transfer report concerning potential interest from multiple clubs in Manchester United's Amad Diallo."
       },
       "url:https://thehardtackle.com/transfer-news/2026/12/30/anis-hadj-moussa-open-to-joining-newcastle-united": {
-        "count": 1,
+        "count": 2,
         "title": "Anis Hadj Moussa open to joining Newcastle United",
         "link": "https://thehardtackle.com/transfer-news/2026/12/30/anis-hadj-moussa-open-to-joining-newcastle-united",
-        "last_score": 50,
-        "last_reason": "Routine transfer speculation regarding Anis Hadj Moussa's potential interest in joining Newcastle United."
+        "last_score": 55,
+        "last_reason": "Vague transfer interest and speculation regarding Anis Hadj Moussa without any confirmed negotiations or bids."
       },
       "title:anis hadj moussa open to joining newcastle united": {
-        "count": 1,
+        "count": 2,
         "title": "Anis Hadj Moussa open to joining Newcastle United",
         "link": "https://thehardtackle.com/transfer-news/2026/12/30/anis-hadj-moussa-open-to-joining-newcastle-united",
-        "last_score": 50,
-        "last_reason": "Routine transfer speculation regarding Anis Hadj Moussa's potential interest in joining Newcastle United."
+        "last_score": 55,
+        "last_reason": "Vague transfer interest and speculation regarding Anis Hadj Moussa without any confirmed negotiations or bids."
       }
     },
     "blacklist": {
@@ -45481,6 +45481,30 @@
         "link": "https://www.football365.com/news/man-utd-matanovic-freiburg-transfer-bayern-munich",
         "rejections": 2,
         "reason": "Vague speculative report about Manchester United tracking Igor Matanovic without concrete bids or agreements."
+      },
+      "url:https://thehardtackle.com/transfer-news/2026/12/30/anis-hadj-moussa-open-to-joining-newcastle-united": {
+        "title": "Anis Hadj Moussa open to joining Newcastle United",
+        "link": "https://thehardtackle.com/transfer-news/2026/12/30/anis-hadj-moussa-open-to-joining-newcastle-united",
+        "rejections": 2,
+        "reason": "Vague transfer interest and speculation regarding Anis Hadj Moussa without any confirmed negotiations or bids."
+      },
+      "title:anis hadj moussa open to joining newcastle united": {
+        "title": "Anis Hadj Moussa open to joining Newcastle United",
+        "link": "https://thehardtackle.com/transfer-news/2026/12/30/anis-hadj-moussa-open-to-joining-newcastle-united",
+        "rejections": 2,
+        "reason": "Vague transfer interest and speculation regarding Anis Hadj Moussa without any confirmed negotiations or bids."
+      },
+      "url:https://www.caughtoffside.com/2026/12/30/man-united-ready-to-sanction-amad-diallo-transfer-exit": {
+        "title": "Three top clubs eyeing Manchester United star who’s available for £50m",
+        "link": "https://www.caughtoffside.com/2026/12/30/man-united-ready-to-sanction-amad-diallo-transfer-exit",
+        "rejections": 2,
+        "reason": "Speculative transfer report concerning potential interest from multiple clubs in Manchester United's Amad Diallo."
+      },
+      "title:three top clubs eyeing manchester united star whos available for £50m": {
+        "title": "Three top clubs eyeing Manchester United star who’s available for £50m",
+        "link": "https://www.caughtoffside.com/2026/12/30/man-united-ready-to-sanction-amad-diallo-transfer-exit",
+        "rejections": 2,
+        "reason": "Speculative transfer report concerning potential interest from multiple clubs in Manchester United's Amad Diallo."
       }
     }
   },
