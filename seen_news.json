@@ -24523,18 +24523,18 @@
         "last_reason": "Vague transfer/retention stance based on recycled rumors and unsupported speculation."
       },
       "url:https://thehardtackle.com/transfer-news/2026/12/30/roberto-fernandez-snubs-everton-for-espanyol-stay-manchester-united-also-set-to-miss-out": {
-        "count": 1,
+        "count": 2,
         "title": "Roberto Fernandez snubs Everton for Espanyol stay, Manchester United also set to miss out",
         "link": "https://thehardtackle.com/transfer-news/2026/12/30/roberto-fernandez-snubs-everton-for-espanyol-stay-manchester-united-also-set-to-miss-out",
         "last_score": 58,
-        "last_reason": "Routine transfer speculation regarding a player staying at their current club, falling below the publication threshold."
+        "last_reason": "Routine transfer speculation about a player snubbing interest to stay at their club."
       },
       "title:roberto fernandez snubs everton for espanyol stay manchester united also set to miss out": {
-        "count": 1,
+        "count": 2,
         "title": "Roberto Fernandez snubs Everton for Espanyol stay, Manchester United also set to miss out",
         "link": "https://thehardtackle.com/transfer-news/2026/12/30/roberto-fernandez-snubs-everton-for-espanyol-stay-manchester-united-also-set-to-miss-out",
         "last_score": 58,
-        "last_reason": "Routine transfer speculation regarding a player staying at their current club, falling below the publication threshold."
+        "last_reason": "Routine transfer speculation about a player snubbing interest to stay at their club."
       }
     },
     "blacklist": {
@@ -44985,15 +44985,20 @@
         "link": "https://thehardtackle.com/transfer-news/2026/12/30/chelsea-have-no-interest-in-offloading-wesley-fofana-despite-recent-controversy",
         "rejections": 2,
         "reason": "Vague transfer/retention stance based on recycled rumors and unsupported speculation."
+      },
+      "url:https://thehardtackle.com/transfer-news/2026/12/30/roberto-fernandez-snubs-everton-for-espanyol-stay-manchester-united-also-set-to-miss-out": {
+        "title": "Roberto Fernandez snubs Everton for Espanyol stay, Manchester United also set to miss out",
+        "link": "https://thehardtackle.com/transfer-news/2026/12/30/roberto-fernandez-snubs-everton-for-espanyol-stay-manchester-united-also-set-to-miss-out",
+        "rejections": 2,
+        "reason": "Routine transfer speculation about a player snubbing interest to stay at their club."
+      },
+      "title:roberto fernandez snubs everton for espanyol stay manchester united also set to miss out": {
+        "title": "Roberto Fernandez snubs Everton for Espanyol stay, Manchester United also set to miss out",
+        "link": "https://thehardtackle.com/transfer-news/2026/12/30/roberto-fernandez-snubs-everton-for-espanyol-stay-manchester-united-also-set-to-miss-out",
+        "rejections": 2,
+        "reason": "Routine transfer speculation about a player snubbing interest to stay at their club."
       }
     }
-  },
-  "https://thehardtackle.com/transfer-news/2026/12/23/richarlison-agrees-to-join-trabzonspor-first-part-of-medical-complete": {
-    "title": "Richarlison agrees to join Trabzonspor, first part of medical complete",
-    "normalized_title": "richarlison agrees to join trabzonspor first part of medical complete",
-    "source": "The Hard Tackle",
-    "published": "2026-12-23T05:52:49+00:00",
-    "sent_at": "2026-12-23T06:26:11.470024+00:00"
   },
   "https://www.caughtoffside.com/2026/12/23/pochettino-sends-urgent-message-to-man-united-owners": {
     "title": "“We don’t have too much time”: Pochettino sends urgent message to Man United",
