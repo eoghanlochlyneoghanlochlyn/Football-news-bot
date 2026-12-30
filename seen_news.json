@@ -27771,18 +27771,74 @@
         "last_reason": "Routine match report and commentary focusing on game momentum rather than major structural news."
       },
       "url:https://www.101greatgoals.com/football/premier-league/we-needed-a-win-like-this-arteta-hails-arsenal-reaction-after-long-awaited-away-victory": {
-        "count": 1,
+        "count": 2,
         "title": "‘We needed a win like this’ – Arteta hails Arsenal reaction after long-awaited away victory",
         "link": "https://www.101greatgoals.com/football/premier-league/we-needed-a-win-like-this-arteta-hails-arsenal-reaction-after-long-awaited-away-victory",
-        "last_score": 38,
-        "last_reason": "Routine post-match reaction and quotes from the manager about an away win."
+        "last_score": 63,
+        "last_reason": "Routine post-match reaction and quote from a manager after a league win."
       },
       "title:we needed a win like this – arteta hails arsenal reaction after long-awaited away victory": {
-        "count": 1,
+        "count": 2,
         "title": "‘We needed a win like this’ – Arteta hails Arsenal reaction after long-awaited away victory",
         "link": "https://www.101greatgoals.com/football/premier-league/we-needed-a-win-like-this-arteta-hails-arsenal-reaction-after-long-awaited-away-victory",
-        "last_score": 38,
-        "last_reason": "Routine post-match reaction and quotes from the manager about an away win."
+        "last_score": 63,
+        "last_reason": "Routine post-match reaction and quote from a manager after a league win."
+      },
+      "url:https://www.bbc.co.uk/sport/football/videos/c6rmm2jzv1j1o": {
+        "count": 1,
+        "title": "VAR is being ruined by the 'human' element - Lampard",
+        "link": "https://www.bbc.co.uk/sport/football/videos/c6rmm2jzv1j1o",
+        "last_score": 50,
+        "last_reason": "Routine post-match manager opinion/complaint regarding VAR decisions."
+      },
+      "title:var is being ruined by the human element - lampard": {
+        "count": 1,
+        "title": "VAR is being ruined by the 'human' element - Lampard",
+        "link": "https://www.bbc.co.uk/sport/football/videos/c6rmm2jzv1j1o",
+        "last_score": 50,
+        "last_reason": "Routine post-match manager opinion/complaint regarding VAR decisions."
+      },
+      "url:https://www.bbc.co.uk/sport/football/videos/c6d9982n4ve5o": {
+        "count": 1,
+        "title": "Keith Andrews post match interview - Coventry City 1-3 Brentford",
+        "link": "https://www.bbc.co.uk/sport/football/videos/c6d9982n4ve5o",
+        "last_score": 40,
+        "last_reason": "Routine post-match manager interview."
+      },
+      "title:keith andrews post match interview - coventry city 1-3 brentford": {
+        "count": 1,
+        "title": "Keith Andrews post match interview - Coventry City 1-3 Brentford",
+        "link": "https://www.bbc.co.uk/sport/football/videos/c6d9982n4ve5o",
+        "last_score": 40,
+        "last_reason": "Routine post-match manager interview."
+      },
+      "url:https://www.bbc.co.uk/sport/football/videos/cwdrrjx0nry1o": {
+        "count": 1,
+        "title": "Alvaro Arbeloa post-match interview - Fulham 1-2 Arsenal",
+        "link": "https://www.bbc.co.uk/sport/football/videos/cwdrrjx0nry1o",
+        "last_score": 48,
+        "last_reason": "Routine post-match manager interview."
+      },
+      "title:alvaro arbeloa post-match interview - fulham 1-2 arsenal": {
+        "count": 1,
+        "title": "Alvaro Arbeloa post-match interview - Fulham 1-2 Arsenal",
+        "link": "https://www.bbc.co.uk/sport/football/videos/cwdrrjx0nry1o",
+        "last_score": 48,
+        "last_reason": "Routine post-match manager interview."
+      },
+      "url:https://www.bbc.co.uk/sport/football/videos/cjwyyld39d6po": {
+        "count": 1,
+        "title": "Mikel Arteta post-match interview - Fulham 1-2 Arsenal",
+        "link": "https://www.bbc.co.uk/sport/football/videos/cjwyyld39d6po",
+        "last_score": 63,
+        "last_reason": "Routine post-match reaction and quote from a manager following a league match."
+      },
+      "title:mikel arteta post-match interview - fulham 1-2 arsenal": {
+        "count": 1,
+        "title": "Mikel Arteta post-match interview - Fulham 1-2 Arsenal",
+        "link": "https://www.bbc.co.uk/sport/football/videos/cjwyyld39d6po",
+        "last_score": 63,
+        "last_reason": "Routine post-match reaction and quote from a manager following a league match."
       }
     },
     "blacklist": {
@@ -50921,6 +50977,18 @@
         "link": "https://www.football365.com/news/liverpool-two-players-to-thank-gerrard-celebrates-unbeaten-villa-run-capitulation",
         "rejections": 2,
         "reason": "Routine match report and commentary focusing on game momentum rather than major structural news."
+      },
+      "url:https://www.101greatgoals.com/football/premier-league/we-needed-a-win-like-this-arteta-hails-arsenal-reaction-after-long-awaited-away-victory": {
+        "title": "‘We needed a win like this’ – Arteta hails Arsenal reaction after long-awaited away victory",
+        "link": "https://www.101greatgoals.com/football/premier-league/we-needed-a-win-like-this-arteta-hails-arsenal-reaction-after-long-awaited-away-victory",
+        "rejections": 2,
+        "reason": "Routine post-match reaction and quote from a manager after a league win."
+      },
+      "title:we needed a win like this – arteta hails arsenal reaction after long-awaited away victory": {
+        "title": "‘We needed a win like this’ – Arteta hails Arsenal reaction after long-awaited away victory",
+        "link": "https://www.101greatgoals.com/football/premier-league/we-needed-a-win-like-this-arteta-hails-arsenal-reaction-after-long-awaited-away-victory",
+        "rejections": 2,
+        "reason": "Routine post-match reaction and quote from a manager after a league win."
       }
     }
   },
