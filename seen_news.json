@@ -25713,18 +25713,60 @@
         "last_reason": "Vague contract negotiation comments without a confirmed agreement or official club development."
       },
       "url:https://www.football365.com/news/unai-emery-bold-liverpool-premier-league-title-claim-aston-villa-clash": {
-        "count": 1,
+        "count": 2,
         "title": "Unai Emery makes bold Liverpool Premier League title claim ahead of Aston Villa clash",
         "link": "https://www.football365.com/news/unai-emery-bold-liverpool-premier-league-title-claim-aston-villa-clash",
         "last_score": 28,
-        "last_reason": "Pre-match manager comments and opinions ahead of an upcoming fixture."
+        "last_reason": "Generic pre-match press conference comments and title claims."
       },
       "title:unai emery makes bold liverpool premier league title claim ahead of aston villa clash": {
-        "count": 1,
+        "count": 2,
         "title": "Unai Emery makes bold Liverpool Premier League title claim ahead of Aston Villa clash",
         "link": "https://www.football365.com/news/unai-emery-bold-liverpool-premier-league-title-claim-aston-villa-clash",
         "last_score": 28,
-        "last_reason": "Pre-match manager comments and opinions ahead of an upcoming fixture."
+        "last_reason": "Generic pre-match press conference comments and title claims."
+      },
+      "url:https://bulinews.com/bayern-push-tie-olise-down-new-long-term-contract-real-madrid-and-psg-circle": {
+        "count": 1,
+        "title": "Bayern push to tie Olise down to new long-term contract as Real Madrid and PSG circle",
+        "link": "https://bulinews.com/bayern-push-tie-olise-down-new-long-term-contract-real-madrid-and-psg-circle",
+        "last_score": 68,
+        "last_reason": "Early contract extension talks and reported intentions without a finalized agreement."
+      },
+      "title:bayern push to tie olise down to new long-term contract as real madrid and psg circle": {
+        "count": 1,
+        "title": "Bayern push to tie Olise down to new long-term contract as Real Madrid and PSG circle",
+        "link": "https://bulinews.com/bayern-push-tie-olise-down-new-long-term-contract-real-madrid-and-psg-circle",
+        "last_score": 68,
+        "last_reason": "Early contract extension talks and reported intentions without a finalized agreement."
+      },
+      "url:https://www.football365.com/news/arsenal-romano-nusa-serious-update-yildiz-psg": {
+        "count": 1,
+        "title": "Romano drops ‘serious’ Nusa to Arsenal update as agreement is reached amid Yildiz bid claim",
+        "link": "https://www.football365.com/news/arsenal-romano-nusa-serious-update-yildiz-psg",
+        "last_score": 58,
+        "last_reason": "Routine transfer interest and speculation regarding multiple players."
+      },
+      "title:romano drops serious nusa to arsenal update as agreement is reached amid yildiz bid claim": {
+        "count": 1,
+        "title": "Romano drops ‘serious’ Nusa to Arsenal update as agreement is reached amid Yildiz bid claim",
+        "link": "https://www.football365.com/news/arsenal-romano-nusa-serious-update-yildiz-psg",
+        "last_score": 58,
+        "last_reason": "Routine transfer interest and speculation regarding multiple players."
+      },
+      "url:https://frenchfootballweekly.com/2026/12/30/lazio-things-are-jostling-at-the-gate-for-sensation-reda-belahyane": {
+        "count": 1,
+        "title": "Lazio: things are jostling at the gate for sensation Reda Belahyane",
+        "link": "https://frenchfootballweekly.com/2026/12/30/lazio-things-are-jostling-at-the-gate-for-sensation-reda-belahyane",
+        "last_score": 30,
+        "last_reason": "Generic feature article about a player's season performance."
+      },
+      "title:lazio things are jostling at the gate for sensation reda belahyane": {
+        "count": 1,
+        "title": "Lazio: things are jostling at the gate for sensation Reda Belahyane",
+        "link": "https://frenchfootballweekly.com/2026/12/30/lazio-things-are-jostling-at-the-gate-for-sensation-reda-belahyane",
+        "last_score": 30,
+        "last_reason": "Generic feature article about a player's season performance."
       }
     },
     "blacklist": {
@@ -47183,15 +47225,20 @@
         "link": "https://www.football365.com/news/alexis-mac-allister-liverpool-contract-latest",
         "rejections": 2,
         "reason": "Vague contract negotiation comments without a confirmed agreement or official club development."
+      },
+      "url:https://www.football365.com/news/unai-emery-bold-liverpool-premier-league-title-claim-aston-villa-clash": {
+        "title": "Unai Emery makes bold Liverpool Premier League title claim ahead of Aston Villa clash",
+        "link": "https://www.football365.com/news/unai-emery-bold-liverpool-premier-league-title-claim-aston-villa-clash",
+        "rejections": 2,
+        "reason": "Generic pre-match press conference comments and title claims."
+      },
+      "title:unai emery makes bold liverpool premier league title claim ahead of aston villa clash": {
+        "title": "Unai Emery makes bold Liverpool Premier League title claim ahead of Aston Villa clash",
+        "link": "https://www.football365.com/news/unai-emery-bold-liverpool-premier-league-title-claim-aston-villa-clash",
+        "rejections": 2,
+        "reason": "Generic pre-match press conference comments and title claims."
       }
     }
-  },
-  "https://football-italia.net/lazio-win-supercoppa-gattuso-trend-to-reverse": {
-    "title": "Lazio win Supercoppa Italiana but Gattuso has another trend to reverse in Serie A",
-    "normalized_title": "lazio win supercoppa italiana but gattuso has another trend to reverse in serie a",
-    "source": "Football Italia",
-    "published": "2026-12-23T11:04:25+00:00",
-    "sent_at": "2026-12-23T11:16:10.412860+00:00"
   },
   "https://frenchfootballweekly.com/2026/12/23/bayern-joshua-kimmichs-stalker-escapes-from-psychiatric-hospital-and-shows-up-at-his-home": {
     "title": "Bayern: Joshua Kimmich’s stalker escapes from psychiatric hospital and shows up at his home",
@@ -49383,5 +49430,12 @@
     "source": "Football Italia",
     "published": "2026-12-30T11:09:45+00:00",
     "sent_at": "2026-12-30T11:11:14.323752+00:00"
+  },
+  "https://football-italia.net/video-andre-leaves-brazil-for-napoli-medical": {
+    "title": "Video: André leaves Brazil for Napoli medical",
+    "normalized_title": "video andré leaves brazil for napoli medical",
+    "source": "Football Italia",
+    "published": "2026-12-30T11:17:16+00:00",
+    "sent_at": "2026-12-30T11:21:13.077180+00:00"
   }
 }
