@@ -27477,18 +27477,32 @@
         "last_reason": "Match result summary, which is excluded as the channel handles match results separately."
       },
       "url:https://www.101greatgoals.com/match-reports/manchester-united-2-0-sunderland-report-result-goals": {
-        "count": 1,
+        "count": 2,
         "title": "Manchester United 2-0 Sunderland: Rashford stars as Red Devils record back-to-back wins",
         "link": "https://www.101greatgoals.com/match-reports/manchester-united-2-0-sunderland-report-result-goals",
-        "last_score": 58,
-        "last_reason": "Match report and highlights, which are excluded since the channel handles match results separately."
+        "last_score": 48,
+        "last_reason": "Routine match result summary without significant distinct news value."
       },
       "title:manchester united 2-0 sunderland rashford stars as red devils record back-to-back wins": {
-        "count": 1,
+        "count": 2,
         "title": "Manchester United 2-0 Sunderland: Rashford stars as Red Devils record back-to-back wins",
         "link": "https://www.101greatgoals.com/match-reports/manchester-united-2-0-sunderland-report-result-goals",
+        "last_score": 48,
+        "last_reason": "Routine match result summary without significant distinct news value."
+      },
+      "url:https://bulinews.com/dortmund-linked-frimpong-makes-january-decision-amid-interest-top-clubs": {
+        "count": 1,
+        "title": "Dortmund-linked Frimpong makes January decision amid interest from top clubs",
+        "link": "https://bulinews.com/dortmund-linked-frimpong-makes-january-decision-amid-interest-top-clubs",
         "last_score": 58,
-        "last_reason": "Match report and highlights, which are excluded since the channel handles match results separately."
+        "last_reason": "Speculation regarding a player's intention to stay at their current club amidst general transfer interest."
+      },
+      "title:dortmund-linked frimpong makes january decision amid interest from top clubs": {
+        "count": 1,
+        "title": "Dortmund-linked Frimpong makes January decision amid interest from top clubs",
+        "link": "https://bulinews.com/dortmund-linked-frimpong-makes-january-decision-amid-interest-top-clubs",
+        "last_score": 58,
+        "last_reason": "Speculation regarding a player's intention to stay at their current club amidst general transfer interest."
       }
     },
     "blacklist": {
@@ -50375,15 +50389,20 @@
         "link": "https://www.101greatgoals.com/match-reports/fulham-1-2-arsenal-gunners-fight-back-to-go-six-clear",
         "rejections": 2,
         "reason": "Match result summary, which is excluded as the channel handles match results separately."
+      },
+      "url:https://www.101greatgoals.com/match-reports/manchester-united-2-0-sunderland-report-result-goals": {
+        "title": "Manchester United 2-0 Sunderland: Rashford stars as Red Devils record back-to-back wins",
+        "link": "https://www.101greatgoals.com/match-reports/manchester-united-2-0-sunderland-report-result-goals",
+        "rejections": 2,
+        "reason": "Routine match result summary without significant distinct news value."
+      },
+      "title:manchester united 2-0 sunderland rashford stars as red devils record back-to-back wins": {
+        "title": "Manchester United 2-0 Sunderland: Rashford stars as Red Devils record back-to-back wins",
+        "link": "https://www.101greatgoals.com/match-reports/manchester-united-2-0-sunderland-report-result-goals",
+        "rejections": 2,
+        "reason": "Routine match result summary without significant distinct news value."
       }
     }
-  },
-  "https://www.football365.com/news/man-utd-talks-sign-centre-back-jacobs-everton-sanction-january-exit": {
-    "title": "Man Utd in talks to sign centre-back as Jacobs reveals why Everton could sanction shock January sale",
-    "normalized_title": "man utd in talks to sign centre-back as jacobs reveals why everton could sanction shock january sale",
-    "source": "Football365",
-    "published": "2026-12-23T21:39:51+00:00",
-    "sent_at": "2026-12-23T21:41:06.224034+00:00"
   },
   "https://www.cbssports.com/soccer/news/sophia-wilson-will-not-return-to-portland-thorns-enters-unrestricted-free-agency": {
     "title": "Sophia Wilson will not return to Portland Thorns, enters unrestricted free agency",
