@@ -24537,18 +24537,18 @@
         "last_reason": "Routine transfer speculation about a player snubbing interest to stay at their club."
       },
       "url:https://frenchfootballweekly.com/2026/12/30/aston-villa-unai-emery-confirms-alejandro-garnachos-desire-to-leave": {
-        "count": 1,
+        "count": 2,
         "title": "Aston Villa: Unai Emery confirms Alejandro Garnacho’s desire to leave",
         "link": "https://frenchfootballweekly.com/2026/12/30/aston-villa-unai-emery-confirms-alejandro-garnachos-desire-to-leave",
-        "last_score": 20,
-        "last_reason": "The summary contains factual inaccuracies (e.g., Garnacho arriving from Chelsea) and describes vague transfer desire without an official club announcement or decisive negotiation."
+        "last_score": 35,
+        "last_reason": "Contains factually inaccurate/confused information (Alejandro Garnacho arriving from Chelsea to Aston Villa) and speculative tone."
       },
       "title:aston villa unai emery confirms alejandro garnachos desire to leave": {
-        "count": 1,
+        "count": 2,
         "title": "Aston Villa: Unai Emery confirms Alejandro Garnacho’s desire to leave",
         "link": "https://frenchfootballweekly.com/2026/12/30/aston-villa-unai-emery-confirms-alejandro-garnachos-desire-to-leave",
-        "last_score": 20,
-        "last_reason": "The summary contains factual inaccuracies (e.g., Garnacho arriving from Chelsea) and describes vague transfer desire without an official club announcement or decisive negotiation."
+        "last_score": 35,
+        "last_reason": "Contains factually inaccurate/confused information (Alejandro Garnacho arriving from Chelsea to Aston Villa) and speculative tone."
       },
       "url:https://www.caughtoffside.com/2026/12/30/man-united-eye-former-liverpool-defender-jarell-quansah": {
         "count": 2,
@@ -24607,32 +24607,32 @@
         "last_reason": "Speculative report regarding potential interest and future transfer availability based on opinion."
       },
       "url:https://thehardtackle.com/transfer-news/2026/12/30/bayern-munich-set-to-open-contract-talks-with-kim-min-jae-amid-manchester-united-links": {
-        "count": 1,
+        "count": 2,
         "title": "Bayern Munich set to open contract talks with Kim Min-jae amid Manchester United links",
         "link": "https://thehardtackle.com/transfer-news/2026/12/30/bayern-munich-set-to-open-contract-talks-with-kim-min-jae-amid-manchester-united-links",
-        "last_score": 63,
-        "last_reason": "Routine contract talks speculation rather than a confirmed deal or formal bid."
+        "last_score": 58,
+        "last_reason": "Routine contract talk speculation and recycled transfer links."
       },
       "title:bayern munich set to open contract talks with kim min-jae amid manchester united links": {
-        "count": 1,
+        "count": 2,
         "title": "Bayern Munich set to open contract talks with Kim Min-jae amid Manchester United links",
         "link": "https://thehardtackle.com/transfer-news/2026/12/30/bayern-munich-set-to-open-contract-talks-with-kim-min-jae-amid-manchester-united-links",
-        "last_score": 63,
-        "last_reason": "Routine contract talks speculation rather than a confirmed deal or formal bid."
+        "last_score": 58,
+        "last_reason": "Routine contract talk speculation and recycled transfer links."
       },
       "url:https://thehardtackle.com/transfer-news/2026/12/30/psg-stepping-up-talks-with-warren-zaire-emery-amid-arsenal-chelsea-links": {
-        "count": 1,
+        "count": 2,
         "title": "PSG stepping up talks with Warren Zaire-Emery amid Arsenal, Chelsea links",
         "link": "https://thehardtackle.com/transfer-news/2026/12/30/psg-stepping-up-talks-with-warren-zaire-emery-amid-arsenal-chelsea-links",
-        "last_score": 63,
-        "last_reason": "Early-stage contract talks and general interest report without a confirmed agreement."
+        "last_score": 58,
+        "last_reason": "Routine contract talks and general transfer interest speculation."
       },
       "title:psg stepping up talks with warren zaire-emery amid arsenal chelsea links": {
-        "count": 1,
+        "count": 2,
         "title": "PSG stepping up talks with Warren Zaire-Emery amid Arsenal, Chelsea links",
         "link": "https://thehardtackle.com/transfer-news/2026/12/30/psg-stepping-up-talks-with-warren-zaire-emery-amid-arsenal-chelsea-links",
-        "last_score": 63,
-        "last_reason": "Early-stage contract talks and general interest report without a confirmed agreement."
+        "last_score": 58,
+        "last_reason": "Routine contract talks and general transfer interest speculation."
       }
     },
     "blacklist": {
@@ -45143,6 +45143,42 @@
         "link": "https://www.caughtoffside.com/2026/12/30/report-man-united-handed-potential-opportunity-defender",
         "rejections": 2,
         "reason": "Speculative report regarding potential interest and future transfer availability based on opinion."
+      },
+      "url:https://frenchfootballweekly.com/2026/12/30/aston-villa-unai-emery-confirms-alejandro-garnachos-desire-to-leave": {
+        "title": "Aston Villa: Unai Emery confirms Alejandro Garnacho’s desire to leave",
+        "link": "https://frenchfootballweekly.com/2026/12/30/aston-villa-unai-emery-confirms-alejandro-garnachos-desire-to-leave",
+        "rejections": 2,
+        "reason": "Contains factually inaccurate/confused information (Alejandro Garnacho arriving from Chelsea to Aston Villa) and speculative tone."
+      },
+      "title:aston villa unai emery confirms alejandro garnachos desire to leave": {
+        "title": "Aston Villa: Unai Emery confirms Alejandro Garnacho’s desire to leave",
+        "link": "https://frenchfootballweekly.com/2026/12/30/aston-villa-unai-emery-confirms-alejandro-garnachos-desire-to-leave",
+        "rejections": 2,
+        "reason": "Contains factually inaccurate/confused information (Alejandro Garnacho arriving from Chelsea to Aston Villa) and speculative tone."
+      },
+      "url:https://thehardtackle.com/transfer-news/2026/12/30/bayern-munich-set-to-open-contract-talks-with-kim-min-jae-amid-manchester-united-links": {
+        "title": "Bayern Munich set to open contract talks with Kim Min-jae amid Manchester United links",
+        "link": "https://thehardtackle.com/transfer-news/2026/12/30/bayern-munich-set-to-open-contract-talks-with-kim-min-jae-amid-manchester-united-links",
+        "rejections": 2,
+        "reason": "Routine contract talk speculation and recycled transfer links."
+      },
+      "title:bayern munich set to open contract talks with kim min-jae amid manchester united links": {
+        "title": "Bayern Munich set to open contract talks with Kim Min-jae amid Manchester United links",
+        "link": "https://thehardtackle.com/transfer-news/2026/12/30/bayern-munich-set-to-open-contract-talks-with-kim-min-jae-amid-manchester-united-links",
+        "rejections": 2,
+        "reason": "Routine contract talk speculation and recycled transfer links."
+      },
+      "url:https://thehardtackle.com/transfer-news/2026/12/30/psg-stepping-up-talks-with-warren-zaire-emery-amid-arsenal-chelsea-links": {
+        "title": "PSG stepping up talks with Warren Zaire-Emery amid Arsenal, Chelsea links",
+        "link": "https://thehardtackle.com/transfer-news/2026/12/30/psg-stepping-up-talks-with-warren-zaire-emery-amid-arsenal-chelsea-links",
+        "rejections": 2,
+        "reason": "Routine contract talks and general transfer interest speculation."
+      },
+      "title:psg stepping up talks with warren zaire-emery amid arsenal chelsea links": {
+        "title": "PSG stepping up talks with Warren Zaire-Emery amid Arsenal, Chelsea links",
+        "link": "https://thehardtackle.com/transfer-news/2026/12/30/psg-stepping-up-talks-with-warren-zaire-emery-amid-arsenal-chelsea-links",
+        "rejections": 2,
+        "reason": "Routine contract talks and general transfer interest speculation."
       }
     }
   },
@@ -47245,5 +47281,19 @@
     "source": "French Football Weekly",
     "published": "2026-12-30T06:20:21+00:00",
     "sent_at": "2026-12-30T06:21:26.157884+00:00"
+  },
+  "https://www.caughtoffside.com/2026/12/30/chelsea-make-wesley-fofana-transfer-decision": {
+    "title": "Chelsea decide transfer stance for star who’s fallen out of favour with Xabi Alonso",
+    "normalized_title": "chelsea decide transfer stance for star whos fallen out of favour with xabi alonso",
+    "source": "CaughtOffside",
+    "published": "2026-12-30T06:57:51+00:00",
+    "sent_at": "2026-12-30T07:01:54.455866+00:00"
+  },
+  "https://as.com/futbol/bellingham-seis-anos-mas-f202612-n": {
+    "title": "Bellingham, seis años más",
+    "normalized_title": "bellingham seis años más",
+    "source": "AS - Real Madrid",
+    "published": "2026-12-30T06:58:34+00:00",
+    "sent_at": "2026-12-30T07:02:06.829975+00:00"
   }
 }
