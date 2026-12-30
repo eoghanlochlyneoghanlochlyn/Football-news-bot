@@ -24719,18 +24719,18 @@
         "last_reason": "The report only mentions general interest and preparation of an offer, constituting routine transfer speculation."
       },
       "url:https://thehardtackle.com/transfer-news/2026/12/30/manchester-united-tottenham-in-contact-for-igor-matanovic-move": {
-        "count": 1,
+        "count": 2,
         "title": "Manchester United, Tottenham in contact for Igor Matanovic move",
         "link": "https://thehardtackle.com/transfer-news/2026/12/30/manchester-united-tottenham-in-contact-for-igor-matanovic-move",
-        "last_score": 53,
-        "last_reason": "Vague transfer interest and routine speculation without concrete negotiations or a completed deal."
+        "last_score": 48,
+        "last_reason": "Vague transfer interest and contact between clubs for Igor Matanovic without concrete negotiations or a completed deal."
       },
       "title:manchester united tottenham in contact for igor matanovic move": {
-        "count": 1,
+        "count": 2,
         "title": "Manchester United, Tottenham in contact for Igor Matanovic move",
         "link": "https://thehardtackle.com/transfer-news/2026/12/30/manchester-united-tottenham-in-contact-for-igor-matanovic-move",
-        "last_score": 53,
-        "last_reason": "Vague transfer interest and routine speculation without concrete negotiations or a completed deal."
+        "last_score": 48,
+        "last_reason": "Vague transfer interest and contact between clubs for Igor Matanovic without concrete negotiations or a completed deal."
       }
     },
     "blacklist": {
@@ -45349,15 +45349,20 @@
         "link": "https://www.footballfancast.com/angulo-upgrade-sunderland-preparing-offer-to-sign-catamo",
         "rejections": 2,
         "reason": "The report only mentions general interest and preparation of an offer, constituting routine transfer speculation."
+      },
+      "url:https://thehardtackle.com/transfer-news/2026/12/30/manchester-united-tottenham-in-contact-for-igor-matanovic-move": {
+        "title": "Manchester United, Tottenham in contact for Igor Matanovic move",
+        "link": "https://thehardtackle.com/transfer-news/2026/12/30/manchester-united-tottenham-in-contact-for-igor-matanovic-move",
+        "rejections": 2,
+        "reason": "Vague transfer interest and contact between clubs for Igor Matanovic without concrete negotiations or a completed deal."
+      },
+      "title:manchester united tottenham in contact for igor matanovic move": {
+        "title": "Manchester United, Tottenham in contact for Igor Matanovic move",
+        "link": "https://thehardtackle.com/transfer-news/2026/12/30/manchester-united-tottenham-in-contact-for-igor-matanovic-move",
+        "rejections": 2,
+        "reason": "Vague transfer interest and contact between clubs for Igor Matanovic without concrete negotiations or a completed deal."
       }
     }
-  },
-  "https://www.caughtoffside.com/2026/12/23/arteta-faces-big-decision-arsenal-plan-strategy-alex-scott": {
-    "title": "Arteta faces big decision as Arsenal plan strategy behind the scenes to sign Alex Scott",
-    "normalized_title": "arteta faces big decision as arsenal plan strategy behind the scenes to sign alex scott",
-    "source": "CaughtOffside",
-    "published": "2026-12-23T07:23:44+00:00",
-    "sent_at": "2026-12-23T07:26:26.660699+00:00"
   },
   "https://www.caughtoffside.com/2026/12/23/ex-premier-league-manager-man-united-from-relegation": {
     "title": "Ex-Premier League manager claims he could save Man United from relegation",
