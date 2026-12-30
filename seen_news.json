@@ -24801,6 +24801,20 @@
         "link": "https://www.caughtoffside.com/2026/12/30/man-united-ready-to-sanction-amad-diallo-transfer-exit",
         "last_score": 70,
         "last_reason": "Routine transfer interest and speculation regarding Amad Diallo's potential valuation and suitors."
+      },
+      "url:https://thehardtackle.com/transfer-news/2026/12/30/anis-hadj-moussa-open-to-joining-newcastle-united": {
+        "count": 1,
+        "title": "Anis Hadj Moussa open to joining Newcastle United",
+        "link": "https://thehardtackle.com/transfer-news/2026/12/30/anis-hadj-moussa-open-to-joining-newcastle-united",
+        "last_score": 50,
+        "last_reason": "Routine transfer speculation regarding Anis Hadj Moussa's potential interest in joining Newcastle United."
+      },
+      "title:anis hadj moussa open to joining newcastle united": {
+        "count": 1,
+        "title": "Anis Hadj Moussa open to joining Newcastle United",
+        "link": "https://thehardtackle.com/transfer-news/2026/12/30/anis-hadj-moussa-open-to-joining-newcastle-united",
+        "last_score": 50,
+        "last_reason": "Routine transfer speculation regarding Anis Hadj Moussa's potential interest in joining Newcastle United."
       }
     },
     "blacklist": {
@@ -47576,5 +47590,19 @@
     "source": "CaughtOffside",
     "published": "2026-12-30T07:05:08+00:00",
     "sent_at": "2026-12-30T07:06:41.188982+00:00"
+  },
+  "https://www.caughtoffside.com/2026/12/30/man-united-ready-to-sanction-amad-diallo-transfer-exit": {
+    "title": "Three top clubs eyeing Manchester United star who’s available for £50m",
+    "normalized_title": "three top clubs eyeing manchester united star whos available for £50m",
+    "source": "CaughtOffside",
+    "published": "2026-12-30T07:44:46+00:00",
+    "sent_at": "2026-12-30T07:51:37.681790+00:00"
+  },
+  "https://www.football365.com/news/chelsea-decide-accept-suitable-offer-sell-wesley-fofana-january-alonso-demand": {
+    "title": "Chelsea decide to accept ‘suitable offer’ to sell Wesley Fofana in January after Alonso makes demand",
+    "normalized_title": "chelsea decide to accept suitable offer to sell wesley fofana in january after alonso makes demand",
+    "source": "Football365",
+    "published": "2026-12-30T07:48:02+00:00",
+    "sent_at": "2026-12-30T07:51:55.502725+00:00"
   }
 }
