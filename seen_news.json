@@ -27505,18 +27505,32 @@
         "last_reason": "Routine transfer speculation lacking official confirmation or decisive progress."
       },
       "url:https://www.football365.com/news/opinion-rashford-warrants-change-man-utd-tack-january-sticking-plasters-redundant": {
-        "count": 1,
+        "count": 2,
         "title": "Rashford brilliance warrants change of Man Utd tack in January as sticking plasters redundant",
         "link": "https://www.football365.com/news/opinion-rashford-warrants-change-man-utd-tack-january-sticking-plasters-redundant",
         "last_score": 38,
-        "last_reason": "Generic opinion and commentary piece on team strategy rather than concrete news or official developments."
+        "last_reason": "Generic opinion and commentary piece about Marcus Rashford and transfer strategy without concrete news."
       },
       "title:rashford brilliance warrants change of man utd tack in january as sticking plasters redundant": {
-        "count": 1,
+        "count": 2,
         "title": "Rashford brilliance warrants change of Man Utd tack in January as sticking plasters redundant",
         "link": "https://www.football365.com/news/opinion-rashford-warrants-change-man-utd-tack-january-sticking-plasters-redundant",
         "last_score": 38,
-        "last_reason": "Generic opinion and commentary piece on team strategy rather than concrete news or official developments."
+        "last_reason": "Generic opinion and commentary piece about Marcus Rashford and transfer strategy without concrete news."
+      },
+      "url:https://www.caughtoffside.com/2026/12/30/manchester-united-join-barcelona-and-tottenham-in-race-for-e78m-rated-la-liga-ace": {
+        "count": 1,
+        "title": "Manchester United join Barcelona and Tottenham in race for €78m-rated La Liga ace",
+        "link": "https://www.caughtoffside.com/2026/12/30/manchester-united-join-barcelona-and-tottenham-in-race-for-e78m-rated-la-liga-ace",
+        "last_score": 53,
+        "last_reason": "Early-stage transfer interest and monitoring without official approaches or concrete negotiations."
+      },
+      "title:manchester united join barcelona and tottenham in race for €78m-rated la liga ace": {
+        "count": 1,
+        "title": "Manchester United join Barcelona and Tottenham in race for €78m-rated La Liga ace",
+        "link": "https://www.caughtoffside.com/2026/12/30/manchester-united-join-barcelona-and-tottenham-in-race-for-e78m-rated-la-liga-ace",
+        "last_score": 53,
+        "last_reason": "Early-stage transfer interest and monitoring without official approaches or concrete negotiations."
       }
     },
     "blacklist": {
@@ -50427,6 +50441,18 @@
         "link": "https://bulinews.com/dortmund-linked-frimpong-makes-january-decision-amid-interest-top-clubs",
         "rejections": 2,
         "reason": "Routine transfer speculation lacking official confirmation or decisive progress."
+      },
+      "url:https://www.football365.com/news/opinion-rashford-warrants-change-man-utd-tack-january-sticking-plasters-redundant": {
+        "title": "Rashford brilliance warrants change of Man Utd tack in January as sticking plasters redundant",
+        "link": "https://www.football365.com/news/opinion-rashford-warrants-change-man-utd-tack-january-sticking-plasters-redundant",
+        "rejections": 2,
+        "reason": "Generic opinion and commentary piece about Marcus Rashford and transfer strategy without concrete news."
+      },
+      "title:rashford brilliance warrants change of man utd tack in january as sticking plasters redundant": {
+        "title": "Rashford brilliance warrants change of Man Utd tack in January as sticking plasters redundant",
+        "link": "https://www.football365.com/news/opinion-rashford-warrants-change-man-utd-tack-january-sticking-plasters-redundant",
+        "rejections": 2,
+        "reason": "Generic opinion and commentary piece about Marcus Rashford and transfer strategy without concrete news."
       }
     }
   },
