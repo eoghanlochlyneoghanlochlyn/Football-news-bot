@@ -24999,18 +24999,32 @@
         "last_reason": "A press review roundup containing multiple unconfirmed transfer rumours and speculative reports without official confirmation."
       },
       "url:https://www.caughtoffside.com/2026/12/30/arsenal-player-urged-to-leave-real-madrid-or-barca": {
-        "count": 1,
+        "count": 2,
         "title": "‘He can do everything’ – Arsenal player urged to leave for a move to Real Madrid or Barca",
         "link": "https://www.caughtoffside.com/2026/12/30/arsenal-player-urged-to-leave-real-madrid-or-barca",
         "last_score": 38,
-        "last_reason": "Generic opinion and punditry commentary from a former player suggesting a move to another club, containing no actual transfer news."
+        "last_reason": "The article consists of an opinion and suggestion by a former player rather than a confirmed transfer development or official news."
       },
       "title:he can do everything – arsenal player urged to leave for a move to real madrid or barca": {
-        "count": 1,
+        "count": 2,
         "title": "‘He can do everything’ – Arsenal player urged to leave for a move to Real Madrid or Barca",
         "link": "https://www.caughtoffside.com/2026/12/30/arsenal-player-urged-to-leave-real-madrid-or-barca",
         "last_score": 38,
-        "last_reason": "Generic opinion and punditry commentary from a former player suggesting a move to another club, containing no actual transfer news."
+        "last_reason": "The article consists of an opinion and suggestion by a former player rather than a confirmed transfer development or official news."
+      },
+      "url:https://www.football365.com/news/man-utd-rooney-stunning-rashford-swap-osimhen-decision": {
+        "count": 1,
+        "title": "Man Utd: Rooney suggests stunning Rashford swap deal after decision is made",
+        "link": "https://www.football365.com/news/man-utd-rooney-stunning-rashford-swap-osimhen-decision",
+        "last_score": 33,
+        "last_reason": "The article is based on a former player's opinion and suggestion for a hypothetical swap deal, lacking any official club action or credible transfer negotiation."
+      },
+      "title:man utd rooney suggests stunning rashford swap deal after decision is made": {
+        "count": 1,
+        "title": "Man Utd: Rooney suggests stunning Rashford swap deal after decision is made",
+        "link": "https://www.football365.com/news/man-utd-rooney-stunning-rashford-swap-osimhen-decision",
+        "last_score": 33,
+        "last_reason": "The article is based on a former player's opinion and suggestion for a hypothetical swap deal, lacking any official club action or credible transfer negotiation."
       }
     },
     "blacklist": {
@@ -45857,6 +45871,18 @@
         "link": "https://football-italia.net/todays-papers-donnarumma-inter-chiesa-roma",
         "rejections": 2,
         "reason": "A press review roundup containing multiple unconfirmed transfer rumours and speculative reports without official confirmation."
+      },
+      "url:https://www.caughtoffside.com/2026/12/30/arsenal-player-urged-to-leave-real-madrid-or-barca": {
+        "title": "‘He can do everything’ – Arsenal player urged to leave for a move to Real Madrid or Barca",
+        "link": "https://www.caughtoffside.com/2026/12/30/arsenal-player-urged-to-leave-real-madrid-or-barca",
+        "rejections": 2,
+        "reason": "The article consists of an opinion and suggestion by a former player rather than a confirmed transfer development or official news."
+      },
+      "title:he can do everything – arsenal player urged to leave for a move to real madrid or barca": {
+        "title": "‘He can do everything’ – Arsenal player urged to leave for a move to Real Madrid or Barca",
+        "link": "https://www.caughtoffside.com/2026/12/30/arsenal-player-urged-to-leave-real-madrid-or-barca",
+        "rejections": 2,
+        "reason": "The article consists of an opinion and suggestion by a former player rather than a confirmed transfer development or official news."
       }
     }
   },
