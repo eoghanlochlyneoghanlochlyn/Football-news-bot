@@ -27029,18 +27029,18 @@
         "last_reason": "Retrospective list of top moments, not a news event."
       },
       "url:https://as.com/futbol/primera/mourinho-vuelve-sin-treguas-f202612-n": {
-        "count": 1,
+        "count": 2,
         "title": "Mourinho vuelve sin treguas",
         "link": "https://as.com/futbol/primera/mourinho-vuelve-sin-treguas-f202612-n",
-        "last_score": 45,
-        "last_reason": "Routine training report following a holiday break, containing minor injury doubt news."
+        "last_score": 60,
+        "last_reason": "Routine training update after holidays, mentioning a player as a doubt for an upcoming match, which does not meet the threshold for a major injury news development."
       },
       "title:mourinho vuelve sin treguas": {
-        "count": 1,
+        "count": 2,
         "title": "Mourinho vuelve sin treguas",
         "link": "https://as.com/futbol/primera/mourinho-vuelve-sin-treguas-f202612-n",
-        "last_score": 45,
-        "last_reason": "Routine training report following a holiday break, containing minor injury doubt news."
+        "last_score": 60,
+        "last_reason": "Routine training update after holidays, mentioning a player as a doubt for an upcoming match, which does not meet the threshold for a major injury news development."
       }
     },
     "blacklist": {
@@ -49591,6 +49591,18 @@
         "link": "https://thehardtackle.com/transfer-news/2026/12/30/tottenham-open-talks-to-sign-gustavo-varela-amid-arsenal-links",
         "rejections": 2,
         "reason": "Routine transfer talks and speculation without a confirmed agreement."
+      },
+      "url:https://as.com/futbol/primera/mourinho-vuelve-sin-treguas-f202612-n": {
+        "title": "Mourinho vuelve sin treguas",
+        "link": "https://as.com/futbol/primera/mourinho-vuelve-sin-treguas-f202612-n",
+        "rejections": 2,
+        "reason": "Routine training update after holidays, mentioning a player as a doubt for an upcoming match, which does not meet the threshold for a major injury news development."
+      },
+      "title:mourinho vuelve sin treguas": {
+        "title": "Mourinho vuelve sin treguas",
+        "link": "https://as.com/futbol/primera/mourinho-vuelve-sin-treguas-f202612-n",
+        "rejections": 2,
+        "reason": "Routine training update after holidays, mentioning a player as a doubt for an upcoming match, which does not meet the threshold for a major injury news development."
       }
     }
   },
