@@ -27197,18 +27197,32 @@
         "last_reason": "Match lineup/team news preview, explicitly excluded from publication."
       },
       "url:https://bulinews.com/arsenal-eye-rieder-move": {
-        "count": 1,
+        "count": 2,
         "title": "Arsenal eye January move for Augsburg star",
         "link": "https://bulinews.com/arsenal-eye-rieder-move",
-        "last_score": 48,
-        "last_reason": "Vague routine transfer rumor with no confirmed bid or advanced negotiation."
+        "last_score": 38,
+        "last_reason": "Vague transfer speculation about a potential January move without a confirmed bid or agreement."
       },
       "title:arsenal eye january move for augsburg star": {
-        "count": 1,
+        "count": 2,
         "title": "Arsenal eye January move for Augsburg star",
         "link": "https://bulinews.com/arsenal-eye-rieder-move",
+        "last_score": 38,
+        "last_reason": "Vague transfer speculation about a potential January move without a confirmed bid or agreement."
+      },
+      "url:https://frenchfootballweekly.com/2026/12/30/barca-wins-its-case-in-the-julian-alvarez-case": {
+        "count": 1,
+        "title": "Barça wins its case in the Julián Álvarez case!",
+        "link": "https://frenchfootballweekly.com/2026/12/30/barca-wins-its-case-in-the-julian-alvarez-case",
         "last_score": 48,
-        "last_reason": "Vague routine transfer rumor with no confirmed bid or advanced negotiation."
+        "last_reason": "Summary is too vague and lacks concrete details on the legal or sporting ruling regarding Barcelona and Julián Álvarez."
+      },
+      "title:barça wins its case in the julián álvarez case": {
+        "count": 1,
+        "title": "Barça wins its case in the Julián Álvarez case!",
+        "link": "https://frenchfootballweekly.com/2026/12/30/barca-wins-its-case-in-the-julian-alvarez-case",
+        "last_score": 48,
+        "last_reason": "Summary is too vague and lacks concrete details on the legal or sporting ruling regarding Barcelona and Julián Álvarez."
       }
     },
     "blacklist": {
@@ -49903,6 +49917,18 @@
         "link": "https://www.101greatgoals.com/match-previews/premier-league-matches/ipswich-vs-chelsea-live-team-news-line-ups-where-to-watch-tv-channel-online-stream",
         "rejections": 2,
         "reason": "Match lineup/team news preview, explicitly excluded from publication."
+      },
+      "url:https://bulinews.com/arsenal-eye-rieder-move": {
+        "title": "Arsenal eye January move for Augsburg star",
+        "link": "https://bulinews.com/arsenal-eye-rieder-move",
+        "rejections": 2,
+        "reason": "Vague transfer speculation about a potential January move without a confirmed bid or agreement."
+      },
+      "title:arsenal eye january move for augsburg star": {
+        "title": "Arsenal eye January move for Augsburg star",
+        "link": "https://bulinews.com/arsenal-eye-rieder-move",
+        "rejections": 2,
+        "reason": "Vague transfer speculation about a potential January move without a confirmed bid or agreement."
       }
     }
   },
