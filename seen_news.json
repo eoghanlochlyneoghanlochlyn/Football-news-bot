@@ -25923,32 +25923,46 @@
         "last_reason": "The departure is reported alongside vague links to the Premier League without concrete confirmed next steps."
       },
       "url:https://football-italia.net/football-italia-show-best-worst-serie-a-2026": {
-        "count": 1,
+        "count": 2,
         "title": "Football Italia Show: The best and worst of Serie A in 2026",
         "link": "https://football-italia.net/football-italia-show-best-worst-serie-a-2026",
-        "last_score": 15,
-        "last_reason": "Generic end-of-year review podcast episode discussing best and worst performers."
+        "last_score": 20,
+        "last_reason": "Podcast review and retrospective discussion of the year's best and worst players, lacking hard news value."
       },
       "title:football italia show the best and worst of serie a in 2026": {
-        "count": 1,
+        "count": 2,
         "title": "Football Italia Show: The best and worst of Serie A in 2026",
         "link": "https://football-italia.net/football-italia-show-best-worst-serie-a-2026",
-        "last_score": 15,
-        "last_reason": "Generic end-of-year review podcast episode discussing best and worst performers."
+        "last_score": 20,
+        "last_reason": "Podcast review and retrospective discussion of the year's best and worst players, lacking hard news value."
       },
       "url:https://frenchfootballweekly.com/2026/12/30/real-madrid-vinicius-jrs-little-dig-in-story": {
-        "count": 1,
+        "count": 2,
         "title": "Real Madrid: Vinicius Jr’s little dig in story",
         "link": "https://frenchfootballweekly.com/2026/12/30/real-madrid-vinicius-jrs-little-dig-in-story",
         "last_score": 38,
-        "last_reason": "Vague social media commentary regarding Vinicius Jr without concrete news value."
+        "last_reason": "Vague report about social media activity and debate surrounding a player, lacking material news."
       },
       "title:real madrid vinicius jrs little dig in story": {
-        "count": 1,
+        "count": 2,
         "title": "Real Madrid: Vinicius Jr’s little dig in story",
         "link": "https://frenchfootballweekly.com/2026/12/30/real-madrid-vinicius-jrs-little-dig-in-story",
         "last_score": 38,
-        "last_reason": "Vague social media commentary regarding Vinicius Jr without concrete news value."
+        "last_reason": "Vague report about social media activity and debate surrounding a player, lacking material news."
+      },
+      "url:https://bulinews.com/leipzig-veteran-attracts-interest-saudi-arabia-and-england": {
+        "count": 1,
+        "title": "RB Leipzig veteran attracts interest from Saudi Arabia and England",
+        "link": "https://bulinews.com/leipzig-veteran-attracts-interest-saudi-arabia-and-england",
+        "last_score": 45,
+        "last_reason": "Routine transfer interest in a player whose contract is expiring, without a confirmed bid or advanced negotiation."
+      },
+      "title:rb leipzig veteran attracts interest from saudi arabia and england": {
+        "count": 1,
+        "title": "RB Leipzig veteran attracts interest from Saudi Arabia and England",
+        "link": "https://bulinews.com/leipzig-veteran-attracts-interest-saudi-arabia-and-england",
+        "last_score": 45,
+        "last_reason": "Routine transfer interest in a player whose contract is expiring, without a confirmed bid or advanced negotiation."
       }
     },
     "blacklist": {
@@ -47587,15 +47601,32 @@
         "link": "https://www.bbc.co.uk/sport/football/articles/cr1eenwx0y47o",
         "rejections": 2,
         "reason": "The departure is reported alongside vague links to the Premier League without concrete confirmed next steps."
+      },
+      "url:https://football-italia.net/football-italia-show-best-worst-serie-a-2026": {
+        "title": "Football Italia Show: The best and worst of Serie A in 2026",
+        "link": "https://football-italia.net/football-italia-show-best-worst-serie-a-2026",
+        "rejections": 2,
+        "reason": "Podcast review and retrospective discussion of the year's best and worst players, lacking hard news value."
+      },
+      "title:football italia show the best and worst of serie a in 2026": {
+        "title": "Football Italia Show: The best and worst of Serie A in 2026",
+        "link": "https://football-italia.net/football-italia-show-best-worst-serie-a-2026",
+        "rejections": 2,
+        "reason": "Podcast review and retrospective discussion of the year's best and worst players, lacking hard news value."
+      },
+      "url:https://frenchfootballweekly.com/2026/12/30/real-madrid-vinicius-jrs-little-dig-in-story": {
+        "title": "Real Madrid: Vinicius Jr’s little dig in story",
+        "link": "https://frenchfootballweekly.com/2026/12/30/real-madrid-vinicius-jrs-little-dig-in-story",
+        "rejections": 2,
+        "reason": "Vague report about social media activity and debate surrounding a player, lacking material news."
+      },
+      "title:real madrid vinicius jrs little dig in story": {
+        "title": "Real Madrid: Vinicius Jr’s little dig in story",
+        "link": "https://frenchfootballweekly.com/2026/12/30/real-madrid-vinicius-jrs-little-dig-in-story",
+        "rejections": 2,
+        "reason": "Vague report about social media activity and debate surrounding a player, lacking material news."
       }
     }
-  },
-  "https://frenchfootballweekly.com/2026/12/23/ac-milan-season-over-for-mario-gila": {
-    "title": "AC Milan: season over for Mario Gila",
-    "normalized_title": "ac milan season over for mario gila",
-    "source": "French Football Weekly",
-    "published": "2026-12-23T12:20:22+00:00",
-    "sent_at": "2026-12-23T12:21:29.708541+00:00"
   },
   "https://www.football365.com/news/man-city-ffp-expert-appropriate-punishment-claim-appeal-hearing-settlement-off": {
     "title": "Man City FFP: Expert makes ‘appropriate punishment’ claim after appeal hearing with settlement off",
