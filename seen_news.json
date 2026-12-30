@@ -24775,18 +24775,32 @@
         "last_reason": "Routine transfer speculation regarding a potential permanent exit for Wesley Fofana."
       },
       "url:https://www.football365.com/news/man-utd-matanovic-freiburg-transfer-bayern-munich": {
-        "count": 1,
+        "count": 2,
         "title": "Record-equalling Man Utd transfer takes shape for striker with rivals ‘quite far behind’",
         "link": "https://www.football365.com/news/man-utd-matanovic-freiburg-transfer-bayern-munich",
-        "last_score": 58,
-        "last_reason": "Preliminary transfer speculation regarding a potential move for Freiburg striker Igor Matanovic."
+        "last_score": 68,
+        "last_reason": "Vague speculative report about Manchester United tracking Igor Matanovic without concrete bids or agreements."
       },
       "title:record-equalling man utd transfer takes shape for striker with rivals quite far behind": {
-        "count": 1,
+        "count": 2,
         "title": "Record-equalling Man Utd transfer takes shape for striker with rivals ‘quite far behind’",
         "link": "https://www.football365.com/news/man-utd-matanovic-freiburg-transfer-bayern-munich",
-        "last_score": 58,
-        "last_reason": "Preliminary transfer speculation regarding a potential move for Freiburg striker Igor Matanovic."
+        "last_score": 68,
+        "last_reason": "Vague speculative report about Manchester United tracking Igor Matanovic without concrete bids or agreements."
+      },
+      "url:https://www.caughtoffside.com/2026/12/30/man-united-ready-to-sanction-amad-diallo-transfer-exit": {
+        "count": 1,
+        "title": "Three top clubs eyeing Manchester United star who’s available for £50m",
+        "link": "https://www.caughtoffside.com/2026/12/30/man-united-ready-to-sanction-amad-diallo-transfer-exit",
+        "last_score": 70,
+        "last_reason": "Routine transfer interest and speculation regarding Amad Diallo's potential valuation and suitors."
+      },
+      "title:three top clubs eyeing manchester united star whos available for £50m": {
+        "count": 1,
+        "title": "Three top clubs eyeing Manchester United star who’s available for £50m",
+        "link": "https://www.caughtoffside.com/2026/12/30/man-united-ready-to-sanction-amad-diallo-transfer-exit",
+        "last_score": 70,
+        "last_reason": "Routine transfer interest and speculation regarding Amad Diallo's potential valuation and suitors."
       }
     },
     "blacklist": {
@@ -45441,6 +45455,18 @@
         "link": "https://www.caughtoffside.com/2026/12/30/latest-arsenal-handed-major-challenge-attacker-yildiz",
         "rejections": 2,
         "reason": "Speculative transfer competition report involving Arsenal and PSG for Kenan Yildiz."
+      },
+      "url:https://www.football365.com/news/man-utd-matanovic-freiburg-transfer-bayern-munich": {
+        "title": "Record-equalling Man Utd transfer takes shape for striker with rivals ‘quite far behind’",
+        "link": "https://www.football365.com/news/man-utd-matanovic-freiburg-transfer-bayern-munich",
+        "rejections": 2,
+        "reason": "Vague speculative report about Manchester United tracking Igor Matanovic without concrete bids or agreements."
+      },
+      "title:record-equalling man utd transfer takes shape for striker with rivals quite far behind": {
+        "title": "Record-equalling Man Utd transfer takes shape for striker with rivals ‘quite far behind’",
+        "link": "https://www.football365.com/news/man-utd-matanovic-freiburg-transfer-bayern-munich",
+        "rejections": 2,
+        "reason": "Vague speculative report about Manchester United tracking Igor Matanovic without concrete bids or agreements."
       }
     }
   },
