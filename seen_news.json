@@ -24817,32 +24817,60 @@
         "last_reason": "Vague transfer interest and speculation regarding Anis Hadj Moussa without any confirmed negotiations or bids."
       },
       "url:https://www.fourfourtwo.com/quiz/quiz-can-you-name-every-team-to-have-been-top-of-the-premier-league-on-christmas-day": {
-        "count": 1,
+        "count": 2,
         "title": "Quiz! Can you name every team to have been top of the Premier League on Christmas Day?",
         "link": "https://www.fourfourtwo.com/quiz/quiz-can-you-name-every-team-to-have-been-top-of-the-premier-league-on-christmas-day",
         "last_score": 10,
-        "last_reason": "This is a trivia quiz article, which falls under prohibited content types."
+        "last_reason": "This is a trivia quiz, which is explicitly excluded from publication."
       },
       "title:quiz can you name every team to have been top of the premier league on christmas day": {
-        "count": 1,
+        "count": 2,
         "title": "Quiz! Can you name every team to have been top of the Premier League on Christmas Day?",
         "link": "https://www.fourfourtwo.com/quiz/quiz-can-you-name-every-team-to-have-been-top-of-the-premier-league-on-christmas-day",
         "last_score": 10,
-        "last_reason": "This is a trivia quiz article, which falls under prohibited content types."
+        "last_reason": "This is a trivia quiz, which is explicitly excluded from publication."
       },
       "url:https://www.football365.com/news/arsenal-transfer-boly-psg-offer": {
-        "count": 1,
+        "count": 2,
         "title": "Rival offer sees Arsenal transfer plans in tatters for talented star who’s at a crossroads",
         "link": "https://www.football365.com/news/arsenal-transfer-boly-psg-offer",
         "last_score": 68,
-        "last_reason": "Vague transfer speculation about Arsenal potentially missing out on a young player due to a rival offer."
+        "last_reason": "Speculative transfer report regarding a potential missed signing due to a rival offer, lacking a confirmed deal."
       },
       "title:rival offer sees arsenal transfer plans in tatters for talented star whos at a crossroads": {
-        "count": 1,
+        "count": 2,
         "title": "Rival offer sees Arsenal transfer plans in tatters for talented star who’s at a crossroads",
         "link": "https://www.football365.com/news/arsenal-transfer-boly-psg-offer",
         "last_score": 68,
-        "last_reason": "Vague transfer speculation about Arsenal potentially missing out on a young player due to a rival offer."
+        "last_reason": "Speculative transfer report regarding a potential missed signing due to a rival offer, lacking a confirmed deal."
+      },
+      "url:https://www.transfermarkt.co.uk/premier-league-players-to-gain-most-market-value-in-2026-cherki-2nd-scott-8th/view/news/492806": {
+        "count": 1,
+        "title": "Premier League players to gain most market value in 2026: Rayan Cherki 2nd, Alex Scott 8th",
+        "link": "https://www.transfermarkt.co.uk/premier-league-players-to-gain-most-market-value-in-2026-cherki-2nd-scott-8th/view/news/492806",
+        "last_score": 40,
+        "last_reason": "General market value rankings and review of the year, lacking specific immediate news value."
+      },
+      "title:premier league players to gain most market value in 2026 rayan cherki 2nd alex scott 8th": {
+        "count": 1,
+        "title": "Premier League players to gain most market value in 2026: Rayan Cherki 2nd, Alex Scott 8th",
+        "link": "https://www.transfermarkt.co.uk/premier-league-players-to-gain-most-market-value-in-2026-cherki-2nd-scott-8th/view/news/492806",
+        "last_score": 40,
+        "last_reason": "General market value rankings and review of the year, lacking specific immediate news value."
+      },
+      "url:https://as.com/futbol/videos/la-peticion-de-mijatovic-al-madridista-por-vinicius-ha-estado-dentro-del-vestuario-y-deja-una-reflexion-interesante-f202612-v": {
+        "count": 1,
+        "title": "La petición de Mijatovic al madridista por Vinicius: ha estado dentro del vestuario y deja una reflexión interesante",
+        "link": "https://as.com/futbol/videos/la-peticion-de-mijatovic-al-madridista-por-vinicius-ha-estado-dentro-del-vestuario-y-deja-una-reflexion-interesante-f202612-v",
+        "last_score": 35,
+        "last_reason": "Generic radio commentary and opinion regarding a player's situation, which falls under excluded routine interviews or opinion."
+      },
+      "title:la petición de mijatovic al madridista por vinicius ha estado dentro del vestuario y deja una reflexión interesante": {
+        "count": 1,
+        "title": "La petición de Mijatovic al madridista por Vinicius: ha estado dentro del vestuario y deja una reflexión interesante",
+        "link": "https://as.com/futbol/videos/la-peticion-de-mijatovic-al-madridista-por-vinicius-ha-estado-dentro-del-vestuario-y-deja-una-reflexion-interesante-f202612-v",
+        "last_score": 35,
+        "last_reason": "Generic radio commentary and opinion regarding a player's situation, which falls under excluded routine interviews or opinion."
       }
     },
     "blacklist": {
@@ -45533,6 +45561,30 @@
         "link": "https://www.caughtoffside.com/2026/12/30/man-united-ready-to-sanction-amad-diallo-transfer-exit",
         "rejections": 2,
         "reason": "Speculative transfer report concerning potential interest from multiple clubs in Manchester United's Amad Diallo."
+      },
+      "url:https://www.fourfourtwo.com/quiz/quiz-can-you-name-every-team-to-have-been-top-of-the-premier-league-on-christmas-day": {
+        "title": "Quiz! Can you name every team to have been top of the Premier League on Christmas Day?",
+        "link": "https://www.fourfourtwo.com/quiz/quiz-can-you-name-every-team-to-have-been-top-of-the-premier-league-on-christmas-day",
+        "rejections": 2,
+        "reason": "This is a trivia quiz, which is explicitly excluded from publication."
+      },
+      "title:quiz can you name every team to have been top of the premier league on christmas day": {
+        "title": "Quiz! Can you name every team to have been top of the Premier League on Christmas Day?",
+        "link": "https://www.fourfourtwo.com/quiz/quiz-can-you-name-every-team-to-have-been-top-of-the-premier-league-on-christmas-day",
+        "rejections": 2,
+        "reason": "This is a trivia quiz, which is explicitly excluded from publication."
+      },
+      "url:https://www.football365.com/news/arsenal-transfer-boly-psg-offer": {
+        "title": "Rival offer sees Arsenal transfer plans in tatters for talented star who’s at a crossroads",
+        "link": "https://www.football365.com/news/arsenal-transfer-boly-psg-offer",
+        "rejections": 2,
+        "reason": "Speculative transfer report regarding a potential missed signing due to a rival offer, lacking a confirmed deal."
+      },
+      "title:rival offer sees arsenal transfer plans in tatters for talented star whos at a crossroads": {
+        "title": "Rival offer sees Arsenal transfer plans in tatters for talented star who’s at a crossroads",
+        "link": "https://www.football365.com/news/arsenal-transfer-boly-psg-offer",
+        "rejections": 2,
+        "reason": "Speculative transfer report regarding a potential missed signing due to a rival offer, lacking a confirmed deal."
       }
     }
   },
