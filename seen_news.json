@@ -27463,18 +27463,32 @@
         "last_reason": "Routine transfer speculation regarding ongoing negotiations for a lower-tier young player without an official agreement."
       },
       "url:https://www.101greatgoals.com/match-reports/fulham-1-2-arsenal-gunners-fight-back-to-go-six-clear": {
-        "count": 1,
+        "count": 2,
         "title": "Fulham 1-2 Arsenal: Gunners fight back to go six clear",
         "link": "https://www.101greatgoals.com/match-reports/fulham-1-2-arsenal-gunners-fight-back-to-go-six-clear",
-        "last_score": 48,
-        "last_reason": "Post-match result coverage which is handled by separate match-results and live-event coverage."
+        "last_score": 58,
+        "last_reason": "Match result summary, which is excluded as the channel handles match results separately."
       },
       "title:fulham 1-2 arsenal gunners fight back to go six clear": {
-        "count": 1,
+        "count": 2,
         "title": "Fulham 1-2 Arsenal: Gunners fight back to go six clear",
         "link": "https://www.101greatgoals.com/match-reports/fulham-1-2-arsenal-gunners-fight-back-to-go-six-clear",
-        "last_score": 48,
-        "last_reason": "Post-match result coverage which is handled by separate match-results and live-event coverage."
+        "last_score": 58,
+        "last_reason": "Match result summary, which is excluded as the channel handles match results separately."
+      },
+      "url:https://www.101greatgoals.com/match-reports/manchester-united-2-0-sunderland-report-result-goals": {
+        "count": 1,
+        "title": "Manchester United 2-0 Sunderland: Rashford stars as Red Devils record back-to-back wins",
+        "link": "https://www.101greatgoals.com/match-reports/manchester-united-2-0-sunderland-report-result-goals",
+        "last_score": 58,
+        "last_reason": "Match report and highlights, which are excluded since the channel handles match results separately."
+      },
+      "title:manchester united 2-0 sunderland rashford stars as red devils record back-to-back wins": {
+        "count": 1,
+        "title": "Manchester United 2-0 Sunderland: Rashford stars as Red Devils record back-to-back wins",
+        "link": "https://www.101greatgoals.com/match-reports/manchester-united-2-0-sunderland-report-result-goals",
+        "last_score": 58,
+        "last_reason": "Match report and highlights, which are excluded since the channel handles match results separately."
       }
     },
     "blacklist": {
@@ -50349,6 +50363,18 @@
         "link": "https://www.caughtoffside.com/2026/12/30/david-raya-incredible-throw-arsenal-christos-tzolis-goal-fulham",
         "rejections": 2,
         "reason": "Describes a routine in-game action and player reactions during a match rather than a major administrative, disciplinary, or transfer news event."
+      },
+      "url:https://www.101greatgoals.com/match-reports/fulham-1-2-arsenal-gunners-fight-back-to-go-six-clear": {
+        "title": "Fulham 1-2 Arsenal: Gunners fight back to go six clear",
+        "link": "https://www.101greatgoals.com/match-reports/fulham-1-2-arsenal-gunners-fight-back-to-go-six-clear",
+        "rejections": 2,
+        "reason": "Match result summary, which is excluded as the channel handles match results separately."
+      },
+      "title:fulham 1-2 arsenal gunners fight back to go six clear": {
+        "title": "Fulham 1-2 Arsenal: Gunners fight back to go six clear",
+        "link": "https://www.101greatgoals.com/match-reports/fulham-1-2-arsenal-gunners-fight-back-to-go-six-clear",
+        "rejections": 2,
+        "reason": "Match result summary, which is excluded as the channel handles match results separately."
       }
     }
   },
@@ -52493,5 +52519,12 @@
     "source": "CaughtOffside",
     "published": "2026-12-30T21:10:47+00:00",
     "sent_at": "2026-12-30T21:12:16.172146+00:00"
+  },
+  "https://www.caughtoffside.com/2026/12/30/manchester-united-close-in-on-deal-for-highly-rated-french-wonderkid": {
+    "title": "Manchester United close in on deal for highly-rated French wonderkid",
+    "normalized_title": "manchester united close in on deal for highly-rated french wonderkid",
+    "source": "CaughtOffside",
+    "published": "2026-12-30T21:30:00+00:00",
+    "sent_at": "2026-12-30T21:36:16.673338+00:00"
   }
 }
