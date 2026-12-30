@@ -24565,18 +24565,32 @@
         "last_reason": "Routine transfer speculation and links regarding a potential future transfer without a confirmed bid or agreement."
       },
       "url:https://www.caughtoffside.com/2026/12/30/alonso-backs-under-fire-chelsea-player-criticism-from-fans": {
-        "count": 1,
+        "count": 2,
         "title": "“No doubts” – Alonso backs under-fire Chelsea player getting criticism from fans",
         "link": "https://www.caughtoffside.com/2026/12/30/alonso-backs-under-fire-chelsea-player-criticism-from-fans",
-        "last_score": 48,
-        "last_reason": "Routine manager press conference quotes defending a player against fan criticism, lacking significant newsworthy development."
+        "last_score": 53,
+        "last_reason": "Routine manager press conference quotes defending a player against fan criticism, lacking major news value."
       },
       "title:no doubts – alonso backs under-fire chelsea player getting criticism from fans": {
-        "count": 1,
+        "count": 2,
         "title": "“No doubts” – Alonso backs under-fire Chelsea player getting criticism from fans",
         "link": "https://www.caughtoffside.com/2026/12/30/alonso-backs-under-fire-chelsea-player-criticism-from-fans",
+        "last_score": 53,
+        "last_reason": "Routine manager press conference quotes defending a player against fan criticism, lacking major news value."
+      },
+      "url:https://www.caughtoffside.com/2026/12/30/pochettino-warned-over-man-united-interest-english-attacker": {
+        "count": 1,
+        "title": "“It’s pretty unlikely” – Pochettino warned over Man United interest in English attacker",
+        "link": "https://www.caughtoffside.com/2026/12/30/pochettino-warned-over-man-united-interest-english-attacker",
         "last_score": 48,
-        "last_reason": "Routine manager press conference quotes defending a player against fan criticism, lacking significant newsworthy development."
+        "last_reason": "Routine financial expert speculation regarding potential January transfer window difficulties for Manchester United."
+      },
+      "title:its pretty unlikely – pochettino warned over man united interest in english attacker": {
+        "count": 1,
+        "title": "“It’s pretty unlikely” – Pochettino warned over Man United interest in English attacker",
+        "link": "https://www.caughtoffside.com/2026/12/30/pochettino-warned-over-man-united-interest-english-attacker",
+        "last_score": 48,
+        "last_reason": "Routine financial expert speculation regarding potential January transfer window difficulties for Manchester United."
       }
     },
     "blacklist": {
@@ -45051,6 +45065,18 @@
         "link": "https://www.caughtoffside.com/2026/12/30/man-united-eye-former-liverpool-defender-jarell-quansah",
         "rejections": 2,
         "reason": "Routine transfer speculation and links regarding a potential future transfer without a confirmed bid or agreement."
+      },
+      "url:https://www.caughtoffside.com/2026/12/30/alonso-backs-under-fire-chelsea-player-criticism-from-fans": {
+        "title": "“No doubts” – Alonso backs under-fire Chelsea player getting criticism from fans",
+        "link": "https://www.caughtoffside.com/2026/12/30/alonso-backs-under-fire-chelsea-player-criticism-from-fans",
+        "rejections": 2,
+        "reason": "Routine manager press conference quotes defending a player against fan criticism, lacking major news value."
+      },
+      "title:no doubts – alonso backs under-fire chelsea player getting criticism from fans": {
+        "title": "“No doubts” – Alonso backs under-fire Chelsea player getting criticism from fans",
+        "link": "https://www.caughtoffside.com/2026/12/30/alonso-backs-under-fire-chelsea-player-criticism-from-fans",
+        "rejections": 2,
+        "reason": "Routine manager press conference quotes defending a player against fan criticism, lacking major news value."
       }
     }
   },
