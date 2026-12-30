@@ -25685,32 +25685,46 @@
         "last_reason": "This is a nostalgic retrospective article about historical kit designs and football sticker books, not actual news."
       },
       "url:https://www.caughtoffside.com/2026/12/30/man-united-urged-to-axe-martinez-zirkzee-and-mount": {
-        "count": 1,
+        "count": 2,
         "title": "Wayne Rooney urges Manchester United to get rid of three players regardless of the money",
         "link": "https://www.caughtoffside.com/2026/12/30/man-united-urged-to-axe-martinez-zirkzee-and-mount",
-        "last_score": 53,
-        "last_reason": "This is a pundit's opinion and personal advice from Wayne Rooney regarding player sales, rather than a club decision or concrete transfer development."
+        "last_score": 43,
+        "last_reason": "Pundit opinion and commentary from Wayne Rooney regarding player sales, lacking official club action."
       },
       "title:wayne rooney urges manchester united to get rid of three players regardless of the money": {
-        "count": 1,
+        "count": 2,
         "title": "Wayne Rooney urges Manchester United to get rid of three players regardless of the money",
         "link": "https://www.caughtoffside.com/2026/12/30/man-united-urged-to-axe-martinez-zirkzee-and-mount",
-        "last_score": 53,
-        "last_reason": "This is a pundit's opinion and personal advice from Wayne Rooney regarding player sales, rather than a club decision or concrete transfer development."
+        "last_score": 43,
+        "last_reason": "Pundit opinion and commentary from Wayne Rooney regarding player sales, lacking official club action."
       },
       "url:https://www.football365.com/news/alexis-mac-allister-liverpool-contract-latest": {
-        "count": 1,
+        "count": 2,
         "title": "Alexis Mac Allister reveals Liverpool contract latest – ‘I’ll thank them…’",
         "link": "https://www.football365.com/news/alexis-mac-allister-liverpool-contract-latest",
-        "last_score": 48,
-        "last_reason": "The summary contains vague remarks about contract negotiations without a confirmed agreement or official update."
+        "last_score": 53,
+        "last_reason": "Vague contract negotiation comments without a confirmed agreement or official club development."
       },
       "title:alexis mac allister reveals liverpool contract latest – ill thank them…": {
-        "count": 1,
+        "count": 2,
         "title": "Alexis Mac Allister reveals Liverpool contract latest – ‘I’ll thank them…’",
         "link": "https://www.football365.com/news/alexis-mac-allister-liverpool-contract-latest",
-        "last_score": 48,
-        "last_reason": "The summary contains vague remarks about contract negotiations without a confirmed agreement or official update."
+        "last_score": 53,
+        "last_reason": "Vague contract negotiation comments without a confirmed agreement or official club development."
+      },
+      "url:https://www.football365.com/news/unai-emery-bold-liverpool-premier-league-title-claim-aston-villa-clash": {
+        "count": 1,
+        "title": "Unai Emery makes bold Liverpool Premier League title claim ahead of Aston Villa clash",
+        "link": "https://www.football365.com/news/unai-emery-bold-liverpool-premier-league-title-claim-aston-villa-clash",
+        "last_score": 28,
+        "last_reason": "Pre-match manager comments and opinions ahead of an upcoming fixture."
+      },
+      "title:unai emery makes bold liverpool premier league title claim ahead of aston villa clash": {
+        "count": 1,
+        "title": "Unai Emery makes bold Liverpool Premier League title claim ahead of Aston Villa clash",
+        "link": "https://www.football365.com/news/unai-emery-bold-liverpool-premier-league-title-claim-aston-villa-clash",
+        "last_score": 28,
+        "last_reason": "Pre-match manager comments and opinions ahead of an upcoming fixture."
       }
     },
     "blacklist": {
@@ -47145,15 +47159,32 @@
         "link": "https://www.fourfourtwo.com/products-kit/in-1993-pony-trotted-onto-the-scene-and-proceeded-to-obliterate-the-rule-book-how-did-they-get-away-with-using-a-tick-southampton-home-1993-95-the-shirts-a-bit-special-12",
         "rejections": 2,
         "reason": "This is a nostalgic retrospective article about historical kit designs and football sticker books, not actual news."
+      },
+      "url:https://www.caughtoffside.com/2026/12/30/man-united-urged-to-axe-martinez-zirkzee-and-mount": {
+        "title": "Wayne Rooney urges Manchester United to get rid of three players regardless of the money",
+        "link": "https://www.caughtoffside.com/2026/12/30/man-united-urged-to-axe-martinez-zirkzee-and-mount",
+        "rejections": 2,
+        "reason": "Pundit opinion and commentary from Wayne Rooney regarding player sales, lacking official club action."
+      },
+      "title:wayne rooney urges manchester united to get rid of three players regardless of the money": {
+        "title": "Wayne Rooney urges Manchester United to get rid of three players regardless of the money",
+        "link": "https://www.caughtoffside.com/2026/12/30/man-united-urged-to-axe-martinez-zirkzee-and-mount",
+        "rejections": 2,
+        "reason": "Pundit opinion and commentary from Wayne Rooney regarding player sales, lacking official club action."
+      },
+      "url:https://www.football365.com/news/alexis-mac-allister-liverpool-contract-latest": {
+        "title": "Alexis Mac Allister reveals Liverpool contract latest – ‘I’ll thank them…’",
+        "link": "https://www.football365.com/news/alexis-mac-allister-liverpool-contract-latest",
+        "rejections": 2,
+        "reason": "Vague contract negotiation comments without a confirmed agreement or official club development."
+      },
+      "title:alexis mac allister reveals liverpool contract latest – ill thank them…": {
+        "title": "Alexis Mac Allister reveals Liverpool contract latest – ‘I’ll thank them…’",
+        "link": "https://www.football365.com/news/alexis-mac-allister-liverpool-contract-latest",
+        "rejections": 2,
+        "reason": "Vague contract negotiation comments without a confirmed agreement or official club development."
       }
     }
-  },
-  "https://www.caughtoffside.com/2026/12/23/from-spain-man-city-identify-exciting-defensive-talent": {
-    "title": "From Spain: Man City identify exciting defensive talent for summer signing",
-    "normalized_title": "from spain man city identify exciting defensive talent for summer signing",
-    "source": "CaughtOffside",
-    "published": "2026-12-23T11:06:45+00:00",
-    "sent_at": "2026-12-23T11:11:34.467453+00:00"
   },
   "https://football-italia.net/lazio-win-supercoppa-gattuso-trend-to-reverse": {
     "title": "Lazio win Supercoppa Italiana but Gattuso has another trend to reverse in Serie A",
