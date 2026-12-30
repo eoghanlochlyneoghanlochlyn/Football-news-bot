@@ -27113,46 +27113,60 @@
         "last_reason": "The summary is too vague and lacks specific details or facts about the alleged transfer talks."
       },
       "url:https://www.caughtoffside.com/2026/12/30/everton-and-aston-villa-target-21-year-old-argentine-midfielder-as-chelsea-owners-enter-race": {
-        "count": 1,
+        "count": 2,
         "title": "Everton and Aston Villa target 21-year-old Argentine midfielder as Chelsea owners enter race",
         "link": "https://www.caughtoffside.com/2026/12/30/everton-and-aston-villa-target-21-year-old-argentine-midfielder-as-chelsea-owners-enter-race",
-        "last_score": 58,
-        "last_reason": "Routine transfer speculation linking multiple clubs with a young midfielder without any advanced negotiations or official bids."
+        "last_score": 68,
+        "last_reason": "Speculative reporting regarding multiple clubs monitoring a young player without a confirmed bid or agreement."
       },
       "title:everton and aston villa target 21-year-old argentine midfielder as chelsea owners enter race": {
-        "count": 1,
+        "count": 2,
         "title": "Everton and Aston Villa target 21-year-old Argentine midfielder as Chelsea owners enter race",
         "link": "https://www.caughtoffside.com/2026/12/30/everton-and-aston-villa-target-21-year-old-argentine-midfielder-as-chelsea-owners-enter-race",
-        "last_score": 58,
-        "last_reason": "Routine transfer speculation linking multiple clubs with a young midfielder without any advanced negotiations or official bids."
+        "last_score": 68,
+        "last_reason": "Speculative reporting regarding multiple clubs monitoring a young player without a confirmed bid or agreement."
       },
       "url:https://football-italia.net/former-napoli-midfielder-defends-allegri": {
-        "count": 1,
+        "count": 2,
         "title": "Former Napoli midfielder defends Allegri: ‘Betrayed by his key players’",
         "link": "https://football-italia.net/former-napoli-midfielder-defends-allegri",
-        "last_score": 40,
-        "last_reason": "Pundit commentary and generic opinion regarding a manager and players' performances."
+        "last_score": 55,
+        "last_reason": "Generic pundit opinion and commentary on a manager and squad performance rather than a definitive club decision."
       },
       "title:former napoli midfielder defends allegri betrayed by his key players": {
-        "count": 1,
+        "count": 2,
         "title": "Former Napoli midfielder defends Allegri: ‘Betrayed by his key players’",
         "link": "https://football-italia.net/former-napoli-midfielder-defends-allegri",
-        "last_score": 40,
-        "last_reason": "Pundit commentary and generic opinion regarding a manager and players' performances."
+        "last_score": 55,
+        "last_reason": "Generic pundit opinion and commentary on a manager and squad performance rather than a definitive club decision."
       },
       "url:https://www.footballfancast.com/tottenham-hold-agent-talks-igor-matanovic-omar-marmoush-transfer": {
-        "count": 1,
+        "count": 2,
         "title": "Tottenham hold agent talks to sign £50m striker after De Zerbi reaches Marmoush verdict",
         "link": "https://www.footballfancast.com/tottenham-hold-agent-talks-igor-matanovic-omar-marmoush-transfer",
-        "last_score": 65,
-        "last_reason": "Preliminary agent talks and manager quotes about squad selection rather than a confirmed major transfer or club decision."
+        "last_score": 60,
+        "last_reason": "Preliminary agent talks and generalized transfer speculation lacking a confirmed deal."
       },
       "title:tottenham hold agent talks to sign £50m striker after de zerbi reaches marmoush verdict": {
-        "count": 1,
+        "count": 2,
         "title": "Tottenham hold agent talks to sign £50m striker after De Zerbi reaches Marmoush verdict",
         "link": "https://www.footballfancast.com/tottenham-hold-agent-talks-igor-matanovic-omar-marmoush-transfer",
-        "last_score": 65,
-        "last_reason": "Preliminary agent talks and manager quotes about squad selection rather than a confirmed major transfer or club decision."
+        "last_score": 60,
+        "last_reason": "Preliminary agent talks and generalized transfer speculation lacking a confirmed deal."
+      },
+      "url:https://www.caughtoffside.com/2026/12/30/arsenal-liverpool-chelsea-and-tottenham-eye-e70m-bundesliga-attacking-sensation": {
+        "count": 1,
+        "title": "Arsenal, Liverpool, Chelsea and Tottenham eye €70m Bundesliga attacking sensation",
+        "link": "https://www.caughtoffside.com/2026/12/30/arsenal-liverpool-chelsea-and-tottenham-eye-e70m-bundesliga-attacking-sensation",
+        "last_score": 66,
+        "last_reason": "General interest and scouting reports involving multiple clubs without a concrete bid or official negotiation."
+      },
+      "title:arsenal liverpool chelsea and tottenham eye €70m bundesliga attacking sensation": {
+        "count": 1,
+        "title": "Arsenal, Liverpool, Chelsea and Tottenham eye €70m Bundesliga attacking sensation",
+        "link": "https://www.caughtoffside.com/2026/12/30/arsenal-liverpool-chelsea-and-tottenham-eye-e70m-bundesliga-attacking-sensation",
+        "last_score": 66,
+        "last_reason": "General interest and scouting reports involving multiple clubs without a concrete bid or official negotiation."
       }
     },
     "blacklist": {
@@ -49775,6 +49789,42 @@
         "link": "https://www.football365.com/news/romano-real-madrid-decision-selling-ex-chelsea-star-man-utd-surprise-talks",
         "rejections": 2,
         "reason": "The summary is too vague and lacks specific details or facts about the alleged transfer talks."
+      },
+      "url:https://www.caughtoffside.com/2026/12/30/everton-and-aston-villa-target-21-year-old-argentine-midfielder-as-chelsea-owners-enter-race": {
+        "title": "Everton and Aston Villa target 21-year-old Argentine midfielder as Chelsea owners enter race",
+        "link": "https://www.caughtoffside.com/2026/12/30/everton-and-aston-villa-target-21-year-old-argentine-midfielder-as-chelsea-owners-enter-race",
+        "rejections": 2,
+        "reason": "Speculative reporting regarding multiple clubs monitoring a young player without a confirmed bid or agreement."
+      },
+      "title:everton and aston villa target 21-year-old argentine midfielder as chelsea owners enter race": {
+        "title": "Everton and Aston Villa target 21-year-old Argentine midfielder as Chelsea owners enter race",
+        "link": "https://www.caughtoffside.com/2026/12/30/everton-and-aston-villa-target-21-year-old-argentine-midfielder-as-chelsea-owners-enter-race",
+        "rejections": 2,
+        "reason": "Speculative reporting regarding multiple clubs monitoring a young player without a confirmed bid or agreement."
+      },
+      "url:https://football-italia.net/former-napoli-midfielder-defends-allegri": {
+        "title": "Former Napoli midfielder defends Allegri: ‘Betrayed by his key players’",
+        "link": "https://football-italia.net/former-napoli-midfielder-defends-allegri",
+        "rejections": 2,
+        "reason": "Generic pundit opinion and commentary on a manager and squad performance rather than a definitive club decision."
+      },
+      "title:former napoli midfielder defends allegri betrayed by his key players": {
+        "title": "Former Napoli midfielder defends Allegri: ‘Betrayed by his key players’",
+        "link": "https://football-italia.net/former-napoli-midfielder-defends-allegri",
+        "rejections": 2,
+        "reason": "Generic pundit opinion and commentary on a manager and squad performance rather than a definitive club decision."
+      },
+      "url:https://www.footballfancast.com/tottenham-hold-agent-talks-igor-matanovic-omar-marmoush-transfer": {
+        "title": "Tottenham hold agent talks to sign £50m striker after De Zerbi reaches Marmoush verdict",
+        "link": "https://www.footballfancast.com/tottenham-hold-agent-talks-igor-matanovic-omar-marmoush-transfer",
+        "rejections": 2,
+        "reason": "Preliminary agent talks and generalized transfer speculation lacking a confirmed deal."
+      },
+      "title:tottenham hold agent talks to sign £50m striker after de zerbi reaches marmoush verdict": {
+        "title": "Tottenham hold agent talks to sign £50m striker after De Zerbi reaches Marmoush verdict",
+        "link": "https://www.footballfancast.com/tottenham-hold-agent-talks-igor-matanovic-omar-marmoush-transfer",
+        "rejections": 2,
+        "reason": "Preliminary agent talks and generalized transfer speculation lacking a confirmed deal."
       }
     }
   },
