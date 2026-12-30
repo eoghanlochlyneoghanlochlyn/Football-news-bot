@@ -27225,18 +27225,46 @@
         "last_reason": "The summary is too vague and lacks sufficient concrete details about the case to meet the publication threshold."
       },
       "url:https://www.caughtoffside.com/2026/12/30/man-united-scouts-impressed-by-explosive-south-american-talent-with-e20m-release-clause": {
-        "count": 1,
+        "count": 2,
         "title": "Man United scouts impressed by explosive South American talent with €20m release clause",
         "link": "https://www.caughtoffside.com/2026/12/30/man-united-scouts-impressed-by-explosive-south-american-talent-with-e20m-release-clause",
         "last_score": 48,
-        "last_reason": "Routine scouting reports and speculative interest without a confirmed bid or decisive negotiation."
+        "last_reason": "Routine scouting speculation and interest in a young player without a confirmed bid or decisive negotiation."
       },
       "title:man united scouts impressed by explosive south american talent with €20m release clause": {
-        "count": 1,
+        "count": 2,
         "title": "Man United scouts impressed by explosive South American talent with €20m release clause",
         "link": "https://www.caughtoffside.com/2026/12/30/man-united-scouts-impressed-by-explosive-south-american-talent-with-e20m-release-clause",
         "last_score": 48,
-        "last_reason": "Routine scouting reports and speculative interest without a confirmed bid or decisive negotiation."
+        "last_reason": "Routine scouting speculation and interest in a young player without a confirmed bid or decisive negotiation."
+      },
+      "url:https://bulinews.com/schalke-04-weighing-move-for-besiktas-winger-vaclav-erny": {
+        "count": 1,
+        "title": "Schalke 04 weighing up move for Besiktas winger Václav Černý",
+        "link": "https://bulinews.com/schalke-04-weighing-move-for-besiktas-winger-vaclav-erny",
+        "last_score": 35,
+        "last_reason": "Vague exploratory interest in a player without any formal bids or advanced negotiations reported."
+      },
+      "title:schalke 04 weighing up move for besiktas winger václav černý": {
+        "count": 1,
+        "title": "Schalke 04 weighing up move for Besiktas winger Václav Černý",
+        "link": "https://bulinews.com/schalke-04-weighing-move-for-besiktas-winger-vaclav-erny",
+        "last_score": 35,
+        "last_reason": "Vague exploratory interest in a player without any formal bids or advanced negotiations reported."
+      },
+      "url:https://www.football365.com/news/arsenal-berta-sign-bundseliga-captain-now-club-record-transfer": {
+        "count": 1,
+        "title": "Arsenal: Andrea Berta wants to sign Bundesliga captain ‘right now’ in club-record transfer",
+        "link": "https://www.football365.com/news/arsenal-berta-sign-bundseliga-captain-now-club-record-transfer",
+        "last_score": 38,
+        "last_reason": "Speculative transfer report lacking specific player names or concrete negotiated terms."
+      },
+      "title:arsenal andrea berta wants to sign bundesliga captain right now in club-record transfer": {
+        "count": 1,
+        "title": "Arsenal: Andrea Berta wants to sign Bundesliga captain ‘right now’ in club-record transfer",
+        "link": "https://www.football365.com/news/arsenal-berta-sign-bundseliga-captain-now-club-record-transfer",
+        "last_score": 38,
+        "last_reason": "Speculative transfer report lacking specific player names or concrete negotiated terms."
       }
     },
     "blacklist": {
@@ -49955,15 +49983,20 @@
         "link": "https://frenchfootballweekly.com/2026/12/30/barca-wins-its-case-in-the-julian-alvarez-case",
         "rejections": 2,
         "reason": "The summary is too vague and lacks sufficient concrete details about the case to meet the publication threshold."
+      },
+      "url:https://www.caughtoffside.com/2026/12/30/man-united-scouts-impressed-by-explosive-south-american-talent-with-e20m-release-clause": {
+        "title": "Man United scouts impressed by explosive South American talent with €20m release clause",
+        "link": "https://www.caughtoffside.com/2026/12/30/man-united-scouts-impressed-by-explosive-south-american-talent-with-e20m-release-clause",
+        "rejections": 2,
+        "reason": "Routine scouting speculation and interest in a young player without a confirmed bid or decisive negotiation."
+      },
+      "title:man united scouts impressed by explosive south american talent with €20m release clause": {
+        "title": "Man United scouts impressed by explosive South American talent with €20m release clause",
+        "link": "https://www.caughtoffside.com/2026/12/30/man-united-scouts-impressed-by-explosive-south-american-talent-with-e20m-release-clause",
+        "rejections": 2,
+        "reason": "Routine scouting speculation and interest in a young player without a confirmed bid or decisive negotiation."
       }
     }
-  },
-  "https://football-italia.net/mastantuono-frustration-fiorentina-time": {
-    "title": "Mastantuono frustration not reflected in Fiorentina playing time",
-    "normalized_title": "mastantuono frustration not reflected in fiorentina playing time",
-    "source": "Football Italia",
-    "published": "2026-12-23T19:40:10+00:00",
-    "sent_at": "2026-12-23T19:41:13.690165+00:00"
   },
   "https://football-italia.net/tchatchoua-wolverhampton-situation-udinese": {
     "title": "Tchatchoua Wolverhampton situation a problem for Udinese",
