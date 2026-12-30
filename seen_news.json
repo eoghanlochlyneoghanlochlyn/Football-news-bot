@@ -25991,6 +25991,20 @@
         "link": "https://www.football365.com/news/man-utd-arsenal-asking-price-amad-diallo-transfer-january",
         "last_score": 53,
         "last_reason": "Vague valuation reports and general interest regarding a player do not meet the threshold for a decisive transfer negotiation or confirmed bid."
+      },
+      "url:https://www.football365.com/news/worst-predictions-2026-amorim-arsenal-guardiola-leeds-relegation": {
+        "count": 1,
+        "title": "Amorim, Arsenal, Guardiola and Leeds relegation star in worst predictions of 2026",
+        "link": "https://www.football365.com/news/worst-predictions-2026-amorim-arsenal-guardiola-leeds-relegation",
+        "last_score": 28,
+        "last_reason": "Review of predictions, which is generic opinion content and explicitly excluded."
+      },
+      "title:amorim arsenal guardiola and leeds relegation star in worst predictions of 2026": {
+        "count": 1,
+        "title": "Amorim, Arsenal, Guardiola and Leeds relegation star in worst predictions of 2026",
+        "link": "https://www.football365.com/news/worst-predictions-2026-amorim-arsenal-guardiola-leeds-relegation",
+        "last_score": 28,
+        "last_reason": "Review of predictions, which is generic opinion content and explicitly excluded."
       }
     },
     "blacklist": {
@@ -49861,5 +49875,12 @@
     "source": "AS - Barcelona",
     "published": "2026-12-30T12:25:20+00:00",
     "sent_at": "2026-12-30T12:31:44.790325+00:00"
+  },
+  "https://www.football365.com/news/arsenal-receive-immediate-response-gunners-submit-double-offer-sign-next-gabriel": {
+    "title": "Arsenal receive immediate response as Gunners submit double offer to sign ‘next Gabriel’",
+    "normalized_title": "arsenal receive immediate response as gunners submit double offer to sign next gabriel",
+    "source": "Football365",
+    "published": "2026-12-30T12:36:28+00:00",
+    "sent_at": "2026-12-30T12:41:12.755983+00:00"
   }
 }
