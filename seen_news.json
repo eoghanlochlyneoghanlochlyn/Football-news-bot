@@ -27701,46 +27701,60 @@
         "last_reason": "Routine round-up of standard league match results."
       },
       "url:https://www.bbc.co.uk/sport/football/videos/crkgv00eq2z2o": {
-        "count": 1,
+        "count": 2,
         "title": "Back-to-back wins for Man Utd as they beat Sunderland",
         "link": "https://www.bbc.co.uk/sport/football/videos/crkgv00eq2z2o",
-        "last_score": 53,
-        "last_reason": "Routine match report covering a standard league fixture result."
+        "last_score": 58,
+        "last_reason": "Routine match result and summary, not meeting the threshold for exceptional importance."
       },
       "title:back-to-back wins for man utd as they beat sunderland": {
-        "count": 1,
+        "count": 2,
         "title": "Back-to-back wins for Man Utd as they beat Sunderland",
         "link": "https://www.bbc.co.uk/sport/football/videos/crkgv00eq2z2o",
-        "last_score": 53,
-        "last_reason": "Routine match report covering a standard league fixture result."
+        "last_score": 58,
+        "last_reason": "Routine match result and summary, not meeting the threshold for exceptional importance."
       },
       "url:https://www.bbc.co.uk/sport/football/videos/c5gm3eeepypro": {
-        "count": 1,
+        "count": 2,
         "title": "Arsenal extend lead at the top after fighting back to beat Fulham",
         "link": "https://www.bbc.co.uk/sport/football/videos/c5gm3eeepypro",
-        "last_score": 53,
-        "last_reason": "Routine match report covering a standard league fixture result."
+        "last_score": 63,
+        "last_reason": "Routine match result and league standings update, lacking major distinctiveness."
       },
       "title:arsenal extend lead at the top after fighting back to beat fulham": {
-        "count": 1,
+        "count": 2,
         "title": "Arsenal extend lead at the top after fighting back to beat Fulham",
         "link": "https://www.bbc.co.uk/sport/football/videos/c5gm3eeepypro",
-        "last_score": 53,
-        "last_reason": "Routine match report covering a standard league fixture result."
+        "last_score": 63,
+        "last_reason": "Routine match result and league standings update, lacking major distinctiveness."
       },
       "url:https://www.bbc.co.uk/sport/football/videos/cm0rkxx0l85no": {
-        "count": 1,
+        "count": 2,
         "title": "Rogers scores stunner as Chelsea add to Ipswich's woes",
         "link": "https://www.bbc.co.uk/sport/football/videos/cm0rkxx0l85no",
-        "last_score": 53,
-        "last_reason": "Routine match report covering a standard league fixture result."
+        "last_score": 58,
+        "last_reason": "Routine match result and summary, not meeting the threshold for exceptional importance."
       },
       "title:rogers scores stunner as chelsea add to ipswichs woes": {
-        "count": 1,
+        "count": 2,
         "title": "Rogers scores stunner as Chelsea add to Ipswich's woes",
         "link": "https://www.bbc.co.uk/sport/football/videos/cm0rkxx0l85no",
-        "last_score": 53,
-        "last_reason": "Routine match report covering a standard league fixture result."
+        "last_score": 58,
+        "last_reason": "Routine match result and summary, not meeting the threshold for exceptional importance."
+      },
+      "url:https://www.bbc.co.uk/sport/football/videos/cqdj1770xlyeo": {
+        "count": 1,
+        "title": "Nottingham Forest fight back to snatch draw against Newcastle",
+        "link": "https://www.bbc.co.uk/sport/football/videos/cqdj1770xlyeo",
+        "last_score": 45,
+        "last_reason": "Routine match result and summary, lacking major news value."
+      },
+      "title:nottingham forest fight back to snatch draw against newcastle": {
+        "count": 1,
+        "title": "Nottingham Forest fight back to snatch draw against Newcastle",
+        "link": "https://www.bbc.co.uk/sport/football/videos/cqdj1770xlyeo",
+        "last_score": 45,
+        "last_reason": "Routine match result and summary, lacking major news value."
       }
     },
     "blacklist": {
@@ -50819,6 +50833,42 @@
         "link": "https://www.101greatgoals.com/football/premier-league/premier-league-round-up-newcastle-forest-brentford-bournemouth",
         "rejections": 2,
         "reason": "Routine round-up of standard league match results."
+      },
+      "url:https://www.bbc.co.uk/sport/football/videos/crkgv00eq2z2o": {
+        "title": "Back-to-back wins for Man Utd as they beat Sunderland",
+        "link": "https://www.bbc.co.uk/sport/football/videos/crkgv00eq2z2o",
+        "rejections": 2,
+        "reason": "Routine match result and summary, not meeting the threshold for exceptional importance."
+      },
+      "title:back-to-back wins for man utd as they beat sunderland": {
+        "title": "Back-to-back wins for Man Utd as they beat Sunderland",
+        "link": "https://www.bbc.co.uk/sport/football/videos/crkgv00eq2z2o",
+        "rejections": 2,
+        "reason": "Routine match result and summary, not meeting the threshold for exceptional importance."
+      },
+      "url:https://www.bbc.co.uk/sport/football/videos/c5gm3eeepypro": {
+        "title": "Arsenal extend lead at the top after fighting back to beat Fulham",
+        "link": "https://www.bbc.co.uk/sport/football/videos/c5gm3eeepypro",
+        "rejections": 2,
+        "reason": "Routine match result and league standings update, lacking major distinctiveness."
+      },
+      "title:arsenal extend lead at the top after fighting back to beat fulham": {
+        "title": "Arsenal extend lead at the top after fighting back to beat Fulham",
+        "link": "https://www.bbc.co.uk/sport/football/videos/c5gm3eeepypro",
+        "rejections": 2,
+        "reason": "Routine match result and league standings update, lacking major distinctiveness."
+      },
+      "url:https://www.bbc.co.uk/sport/football/videos/cm0rkxx0l85no": {
+        "title": "Rogers scores stunner as Chelsea add to Ipswich's woes",
+        "link": "https://www.bbc.co.uk/sport/football/videos/cm0rkxx0l85no",
+        "rejections": 2,
+        "reason": "Routine match result and summary, not meeting the threshold for exceptional importance."
+      },
+      "title:rogers scores stunner as chelsea add to ipswichs woes": {
+        "title": "Rogers scores stunner as Chelsea add to Ipswich's woes",
+        "link": "https://www.bbc.co.uk/sport/football/videos/cm0rkxx0l85no",
+        "rejections": 2,
+        "reason": "Routine match result and summary, not meeting the threshold for exceptional importance."
       }
     }
   },
