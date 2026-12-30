@@ -26245,18 +26245,32 @@
         "last_reason": "This is a pundit's opinion and prediction for an upcoming match, which falls under generic opinion and match previews."
       },
       "url:https://www.football365.com/news/everton-set-beat-man-utd-newcastle-seal-january-double-deal-toffees-close-agreement": {
-        "count": 1,
+        "count": 2,
         "title": "Everton set to beat Man Utd, Newcastle to seal January double deal with Toffees ‘close to agreement’",
         "link": "https://www.football365.com/news/everton-set-beat-man-utd-newcastle-seal-january-double-deal-toffees-close-agreement",
-        "last_score": 48,
-        "last_reason": "Vague transfer speculation about an impending double deal without concrete confirmed details or agreements."
+        "last_score": 58,
+        "last_reason": "Speculative report about Everton being close to an agreement for a double deal without official confirmation."
       },
       "title:everton set to beat man utd newcastle to seal january double deal with toffees close to agreement": {
-        "count": 1,
+        "count": 2,
         "title": "Everton set to beat Man Utd, Newcastle to seal January double deal with Toffees ‘close to agreement’",
         "link": "https://www.football365.com/news/everton-set-beat-man-utd-newcastle-seal-january-double-deal-toffees-close-agreement",
-        "last_score": 48,
-        "last_reason": "Vague transfer speculation about an impending double deal without concrete confirmed details or agreements."
+        "last_score": 58,
+        "last_reason": "Speculative report about Everton being close to an agreement for a double deal without official confirmation."
+      },
+      "url:https://football-italia.net/nottingham-forest-push-for-araujo-ederson": {
+        "count": 1,
+        "title": "Nottingham Forest push for Milan target Araújo and Atalanta’s Éderson",
+        "link": "https://football-italia.net/nottingham-forest-push-for-araujo-ederson",
+        "last_score": 68,
+        "last_reason": "Reports of ongoing negotiations and interest without a completed deal or definitive agreement."
+      },
+      "title:nottingham forest push for milan target araújo and atalantas éderson": {
+        "count": 1,
+        "title": "Nottingham Forest push for Milan target Araújo and Atalanta’s Éderson",
+        "link": "https://football-italia.net/nottingham-forest-push-for-araujo-ederson",
+        "last_score": 68,
+        "last_reason": "Reports of ongoing negotiations and interest without a completed deal or definitive agreement."
       }
     },
     "blacklist": {
@@ -48171,6 +48185,18 @@
         "link": "https://www.football365.com/news/chris-sutton-not-convinced-liverpool-alexander-isak-aston-villa",
         "rejections": 2,
         "reason": "This is a pundit's opinion and prediction for an upcoming match, which falls under generic opinion and match previews."
+      },
+      "url:https://www.football365.com/news/everton-set-beat-man-utd-newcastle-seal-january-double-deal-toffees-close-agreement": {
+        "title": "Everton set to beat Man Utd, Newcastle to seal January double deal with Toffees ‘close to agreement’",
+        "link": "https://www.football365.com/news/everton-set-beat-man-utd-newcastle-seal-january-double-deal-toffees-close-agreement",
+        "rejections": 2,
+        "reason": "Speculative report about Everton being close to an agreement for a double deal without official confirmation."
+      },
+      "title:everton set to beat man utd newcastle to seal january double deal with toffees close to agreement": {
+        "title": "Everton set to beat Man Utd, Newcastle to seal January double deal with Toffees ‘close to agreement’",
+        "link": "https://www.football365.com/news/everton-set-beat-man-utd-newcastle-seal-january-double-deal-toffees-close-agreement",
+        "rejections": 2,
+        "reason": "Speculative report about Everton being close to an agreement for a double deal without official confirmation."
       }
     }
   },
@@ -50364,5 +50390,12 @@
     "source": "Football Italia",
     "published": "2026-12-30T13:33:52+00:00",
     "sent_at": "2026-12-30T13:36:19.633089+00:00"
+  },
+  "https://as.com/futbol/thiago-pitarch-salir-cedido-era-lo-mejor-para-el-real-madrid-y-para-mi-f202612-n": {
+    "title": "Thiago Pitarch: “Salir cedido era lo mejor para el Real Madrid y para mi”",
+    "normalized_title": "thiago pitarch salir cedido era lo mejor para el real madrid y para mi",
+    "source": "AS - Real Madrid",
+    "published": "2026-12-30T13:30:59+00:00",
+    "sent_at": "2026-12-30T13:46:25.252121+00:00"
   }
 }
