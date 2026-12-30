@@ -26609,18 +26609,18 @@
         "last_reason": "Match prediction and preview content, which is excluded from publication."
       },
       "url:https://www.footballfancast.com/hell-make-marmoush-unstoppable-spurs-start-work-on-deal-to-sign-aranda": {
-        "count": 1,
+        "count": 2,
         "title": "He'll make Marmoush unstoppable: Spurs start work on deal to sign £17m star",
         "link": "https://www.footballfancast.com/hell-make-marmoush-unstoppable-spurs-start-work-on-deal-to-sign-aranda",
         "last_score": 40,
-        "last_reason": "Speculative transfer report and rumours regarding Tottenham Hotspur without a confirmed bid or agreement."
+        "last_reason": "Vague speculation and opinion piece about potential Tottenham transfer activity without concrete confirmed bids or agreements."
       },
       "title:hell make marmoush unstoppable spurs start work on deal to sign £17m star": {
-        "count": 1,
+        "count": 2,
         "title": "He'll make Marmoush unstoppable: Spurs start work on deal to sign £17m star",
         "link": "https://www.footballfancast.com/hell-make-marmoush-unstoppable-spurs-start-work-on-deal-to-sign-aranda",
         "last_score": 40,
-        "last_reason": "Speculative transfer report and rumours regarding Tottenham Hotspur without a confirmed bid or agreement."
+        "last_reason": "Vague speculation and opinion piece about potential Tottenham transfer activity without concrete confirmed bids or agreements."
       }
     },
     "blacklist": {
@@ -48811,15 +48811,20 @@
         "link": "https://www.football365.com/match-preview/aston-villa-vs-liverpool-prediction-take-a-shot-on-szoboszlai-in-score-draw",
         "rejections": 2,
         "reason": "Match prediction and preview content, which is excluded from publication."
+      },
+      "url:https://www.footballfancast.com/hell-make-marmoush-unstoppable-spurs-start-work-on-deal-to-sign-aranda": {
+        "title": "He'll make Marmoush unstoppable: Spurs start work on deal to sign £17m star",
+        "link": "https://www.footballfancast.com/hell-make-marmoush-unstoppable-spurs-start-work-on-deal-to-sign-aranda",
+        "rejections": 2,
+        "reason": "Vague speculation and opinion piece about potential Tottenham transfer activity without concrete confirmed bids or agreements."
+      },
+      "title:hell make marmoush unstoppable spurs start work on deal to sign £17m star": {
+        "title": "He'll make Marmoush unstoppable: Spurs start work on deal to sign £17m star",
+        "link": "https://www.footballfancast.com/hell-make-marmoush-unstoppable-spurs-start-work-on-deal-to-sign-aranda",
+        "rejections": 2,
+        "reason": "Vague speculation and opinion piece about potential Tottenham transfer activity without concrete confirmed bids or agreements."
       }
     }
-  },
-  "https://football-italia.net/mandas-target-real-madrid-atletico-madrid": {
-    "title": "Report Mandas targeted by Real Madrid and Atletico Madrid after heroic Lazio displays",
-    "normalized_title": "report mandas targeted by real madrid and atletico madrid after heroic lazio displays",
-    "source": "Football Italia",
-    "published": "2026-12-23T16:14:17+00:00",
-    "sent_at": "2026-12-23T16:16:05.888695+00:00"
   },
   "https://bulinews.com/heidenheim-sign-austrian-youth-international-filip-milojevic": {
     "title": "Heidenheim sign Austrian youth international Filip Milojević",
@@ -51018,5 +51023,12 @@
     "source": "FootballFanCast",
     "published": "2026-12-30T15:22:50+00:00",
     "sent_at": "2026-12-30T15:31:27.383287+00:00"
+  },
+  "https://football-italia.net/juventus-injury-news-thuram-targets-return": {
+    "title": "Juventus injury news: Thuram targets mid-January return to training",
+    "normalized_title": "juventus injury news thuram targets mid-january return to training",
+    "source": "Football Italia",
+    "published": "2026-12-30T16:12:41+00:00",
+    "sent_at": "2026-12-30T16:16:32.566890+00:00"
   }
 }
