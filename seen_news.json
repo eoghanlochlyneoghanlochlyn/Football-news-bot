@@ -26455,18 +26455,32 @@
         "last_reason": "The report speculates that Bukayo Saka could potentially return from injury for tonight's match, but his availability is not yet guaranteed."
       },
       "url:https://frenchfootballweekly.com/2026/12/30/psg-strong-words-from-luis-enrique-on-milizac": {
-        "count": 1,
+        "count": 2,
         "title": "PSG: strong words from Luis Enrique on Milizac",
         "link": "https://frenchfootballweekly.com/2026/12/30/psg-strong-words-from-luis-enrique-on-milizac",
         "last_score": 48,
-        "last_reason": "Routine match reaction and press conference comments from a cup game against amateur opposition."
+        "last_reason": "Routine post-match comments by a manager following a cup win against amateur opposition, lacking major news value."
       },
       "title:psg strong words from luis enrique on milizac": {
-        "count": 1,
+        "count": 2,
         "title": "PSG: strong words from Luis Enrique on Milizac",
         "link": "https://frenchfootballweekly.com/2026/12/30/psg-strong-words-from-luis-enrique-on-milizac",
         "last_score": 48,
-        "last_reason": "Routine match reaction and press conference comments from a cup game against amateur opposition."
+        "last_reason": "Routine post-match comments by a manager following a cup win against amateur opposition, lacking major news value."
+      },
+      "url:https://www.footballfancast.com/fabrizio-romano-confirms-arsenal-leading-antonio-nusa-transfer-race": {
+        "count": 1,
+        "title": "Fabrizio Romano confirms Arsenal are leading the race to sign £109m PSG target",
+        "link": "https://www.footballfancast.com/fabrizio-romano-confirms-arsenal-leading-antonio-nusa-transfer-race",
+        "last_score": 63,
+        "last_reason": "Recycled transfer speculation and opinion regarding Arsenal leading the race for Antonio Nusa."
+      },
+      "title:fabrizio romano confirms arsenal are leading the race to sign £109m psg target": {
+        "count": 1,
+        "title": "Fabrizio Romano confirms Arsenal are leading the race to sign £109m PSG target",
+        "link": "https://www.footballfancast.com/fabrizio-romano-confirms-arsenal-leading-antonio-nusa-transfer-race",
+        "last_score": 63,
+        "last_reason": "Recycled transfer speculation and opinion regarding Arsenal leading the race for Antonio Nusa."
       }
     },
     "blacklist": {
@@ -48537,6 +48551,18 @@
         "link": "https://www.caughtoffside.com/2026/12/30/arsenal-could-get-bukayo-saka-back-vs-fulham-tonight",
         "rejections": 2,
         "reason": "The report speculates that Bukayo Saka could potentially return from injury for tonight's match, but his availability is not yet guaranteed."
+      },
+      "url:https://frenchfootballweekly.com/2026/12/30/psg-strong-words-from-luis-enrique-on-milizac": {
+        "title": "PSG: strong words from Luis Enrique on Milizac",
+        "link": "https://frenchfootballweekly.com/2026/12/30/psg-strong-words-from-luis-enrique-on-milizac",
+        "rejections": 2,
+        "reason": "Routine post-match comments by a manager following a cup win against amateur opposition, lacking major news value."
+      },
+      "title:psg strong words from luis enrique on milizac": {
+        "title": "PSG: strong words from Luis Enrique on Milizac",
+        "link": "https://frenchfootballweekly.com/2026/12/30/psg-strong-words-from-luis-enrique-on-milizac",
+        "rejections": 2,
+        "reason": "Routine post-match comments by a manager following a cup win against amateur opposition, lacking major news value."
       }
     }
   },
