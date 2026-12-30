@@ -26917,18 +26917,18 @@
         "last_reason": "Vague profile and speculation about a young player ahead of the transfer window without concrete offers or moves."
       },
       "url:https://www.cbssports.com/soccer/news/gianluigi-donnarumma-open-to-leaving-manchester-city-inter-expected-to-explore-deal": {
-        "count": 1,
+        "count": 2,
         "title": "Gianluigi Donnarumma open to leaving Manchester City with Inter expected to explore deal in 2027",
         "link": "https://www.cbssports.com/soccer/news/gianluigi-donnarumma-open-to-leaving-manchester-city-inter-expected-to-explore-deal",
-        "last_score": 68,
-        "last_reason": "Vague speculation about a player being open to leaving and a club expected to explore a deal in the future."
+        "last_score": 63,
+        "last_reason": "Speculative report about a distant future possibility and current benching, not a decisive transfer development."
       },
       "title:gianluigi donnarumma open to leaving manchester city with inter expected to explore deal in 2027": {
-        "count": 1,
+        "count": 2,
         "title": "Gianluigi Donnarumma open to leaving Manchester City with Inter expected to explore deal in 2027",
         "link": "https://www.cbssports.com/soccer/news/gianluigi-donnarumma-open-to-leaving-manchester-city-inter-expected-to-explore-deal",
-        "last_score": 68,
-        "last_reason": "Vague speculation about a player being open to leaving and a club expected to explore a deal in the future."
+        "last_score": 63,
+        "last_reason": "Speculative report about a distant future possibility and current benching, not a decisive transfer development."
       },
       "url:https://as.com/futbol/videos/la-masterclass-del-racing-sobre-por-que-no-puede-fichar-a-endrick-f202612-v": {
         "count": 2,
@@ -26945,18 +26945,18 @@
         "last_reason": "Routine sporting director comments about not being able to sign a player, lacking significant transfer news."
       },
       "url:https://thehardtackle.com/transfer-news/2026/12/30/roberto-fernandez-closing-in-on-joining-everton": {
-        "count": 1,
+        "count": 2,
         "title": "Roberto Fernandez closing in on joining Everton",
         "link": "https://thehardtackle.com/transfer-news/2026/12/30/roberto-fernandez-closing-in-on-joining-everton",
-        "last_score": 60,
-        "last_reason": "Routine transfer speculation regarding talks without a confirmed deal or official announcement."
+        "last_score": 68,
+        "last_reason": "Reports talks are ongoing for a transfer, falling short of a confirmed bid or final agreement."
       },
       "title:roberto fernandez closing in on joining everton": {
-        "count": 1,
+        "count": 2,
         "title": "Roberto Fernandez closing in on joining Everton",
         "link": "https://thehardtackle.com/transfer-news/2026/12/30/roberto-fernandez-closing-in-on-joining-everton",
-        "last_score": 60,
-        "last_reason": "Routine transfer speculation regarding talks without a confirmed deal or official announcement."
+        "last_score": 68,
+        "last_reason": "Reports talks are ongoing for a transfer, falling short of a confirmed bid or final agreement."
       },
       "url:https://thehardtackle.com/transfer-news/2026/12/30/manchester-united-ready-to-submit-offer-to-sign-fikayo-tomori": {
         "count": 1,
@@ -27015,18 +27015,18 @@
         "last_reason": "Speculative report about potential future transfer targets linked to an incoming sporting director."
       },
       "url:https://www.cbssports.com/soccer/news/cinderellas-stunners-and-more-womens-soccers-top-10-moments-of-2026": {
-        "count": 1,
+        "count": 2,
         "title": "Cinderellas, stunners and more: Women's soccer's top 10 moments of 2026",
         "link": "https://www.cbssports.com/soccer/news/cinderellas-stunners-and-more-womens-soccers-top-10-moments-of-2026",
         "last_score": 30,
-        "last_reason": "Generic retrospective list of top moments in women's soccer without a significant breaking news event."
+        "last_reason": "Retrospective list of top moments, not a news event."
       },
       "title:cinderellas stunners and more womens soccers top 10 moments of 2026": {
-        "count": 1,
+        "count": 2,
         "title": "Cinderellas, stunners and more: Women's soccer's top 10 moments of 2026",
         "link": "https://www.cbssports.com/soccer/news/cinderellas-stunners-and-more-womens-soccers-top-10-moments-of-2026",
         "last_score": 30,
-        "last_reason": "Generic retrospective list of top moments in women's soccer without a significant breaking news event."
+        "last_reason": "Retrospective list of top moments, not a news event."
       }
     },
     "blacklist": {
@@ -49517,6 +49517,42 @@
         "link": "https://www.caughtoffside.com/2026/12/30/de-zerbi-could-land-22-year-old-midfielder-through-tottenhams-new-sporting-director",
         "rejections": 2,
         "reason": "Speculative report about potential future transfer targets linked to an incoming sporting director."
+      },
+      "url:https://www.cbssports.com/soccer/news/gianluigi-donnarumma-open-to-leaving-manchester-city-inter-expected-to-explore-deal": {
+        "title": "Gianluigi Donnarumma open to leaving Manchester City with Inter expected to explore deal in 2027",
+        "link": "https://www.cbssports.com/soccer/news/gianluigi-donnarumma-open-to-leaving-manchester-city-inter-expected-to-explore-deal",
+        "rejections": 2,
+        "reason": "Speculative report about a distant future possibility and current benching, not a decisive transfer development."
+      },
+      "title:gianluigi donnarumma open to leaving manchester city with inter expected to explore deal in 2027": {
+        "title": "Gianluigi Donnarumma open to leaving Manchester City with Inter expected to explore deal in 2027",
+        "link": "https://www.cbssports.com/soccer/news/gianluigi-donnarumma-open-to-leaving-manchester-city-inter-expected-to-explore-deal",
+        "rejections": 2,
+        "reason": "Speculative report about a distant future possibility and current benching, not a decisive transfer development."
+      },
+      "url:https://www.cbssports.com/soccer/news/cinderellas-stunners-and-more-womens-soccers-top-10-moments-of-2026": {
+        "title": "Cinderellas, stunners and more: Women's soccer's top 10 moments of 2026",
+        "link": "https://www.cbssports.com/soccer/news/cinderellas-stunners-and-more-womens-soccers-top-10-moments-of-2026",
+        "rejections": 2,
+        "reason": "Retrospective list of top moments, not a news event."
+      },
+      "title:cinderellas stunners and more womens soccers top 10 moments of 2026": {
+        "title": "Cinderellas, stunners and more: Women's soccer's top 10 moments of 2026",
+        "link": "https://www.cbssports.com/soccer/news/cinderellas-stunners-and-more-womens-soccers-top-10-moments-of-2026",
+        "rejections": 2,
+        "reason": "Retrospective list of top moments, not a news event."
+      },
+      "url:https://thehardtackle.com/transfer-news/2026/12/30/roberto-fernandez-closing-in-on-joining-everton": {
+        "title": "Roberto Fernandez closing in on joining Everton",
+        "link": "https://thehardtackle.com/transfer-news/2026/12/30/roberto-fernandez-closing-in-on-joining-everton",
+        "rejections": 2,
+        "reason": "Reports talks are ongoing for a transfer, falling short of a confirmed bid or final agreement."
+      },
+      "title:roberto fernandez closing in on joining everton": {
+        "title": "Roberto Fernandez closing in on joining Everton",
+        "link": "https://thehardtackle.com/transfer-news/2026/12/30/roberto-fernandez-closing-in-on-joining-everton",
+        "rejections": 2,
+        "reason": "Reports talks are ongoing for a transfer, falling short of a confirmed bid or final agreement."
       }
     }
   },
