@@ -27239,32 +27239,46 @@
         "last_reason": "Routine scouting speculation and interest in a young player without a confirmed bid or decisive negotiation."
       },
       "url:https://bulinews.com/schalke-04-weighing-move-for-besiktas-winger-vaclav-erny": {
-        "count": 1,
+        "count": 2,
         "title": "Schalke 04 weighing up move for Besiktas winger Václav Černý",
         "link": "https://bulinews.com/schalke-04-weighing-move-for-besiktas-winger-vaclav-erny",
-        "last_score": 35,
-        "last_reason": "Vague exploratory interest in a player without any formal bids or advanced negotiations reported."
+        "last_score": 50,
+        "last_reason": "The report only mentions Schalke 04 weighing up a move, representing early speculation rather than a concrete deal."
       },
       "title:schalke 04 weighing up move for besiktas winger václav černý": {
-        "count": 1,
+        "count": 2,
         "title": "Schalke 04 weighing up move for Besiktas winger Václav Černý",
         "link": "https://bulinews.com/schalke-04-weighing-move-for-besiktas-winger-vaclav-erny",
-        "last_score": 35,
-        "last_reason": "Vague exploratory interest in a player without any formal bids or advanced negotiations reported."
+        "last_score": 50,
+        "last_reason": "The report only mentions Schalke 04 weighing up a move, representing early speculation rather than a concrete deal."
       },
       "url:https://www.football365.com/news/arsenal-berta-sign-bundseliga-captain-now-club-record-transfer": {
-        "count": 1,
+        "count": 2,
         "title": "Arsenal: Andrea Berta wants to sign Bundesliga captain ‘right now’ in club-record transfer",
         "link": "https://www.football365.com/news/arsenal-berta-sign-bundseliga-captain-now-club-record-transfer",
-        "last_score": 38,
-        "last_reason": "Speculative transfer report lacking specific player names or concrete negotiated terms."
+        "last_score": 48,
+        "last_reason": "The report refers to vague interest and a desire to sign a player without naming the specific individual or providing a confirmed bid."
       },
       "title:arsenal andrea berta wants to sign bundesliga captain right now in club-record transfer": {
-        "count": 1,
+        "count": 2,
         "title": "Arsenal: Andrea Berta wants to sign Bundesliga captain ‘right now’ in club-record transfer",
         "link": "https://www.football365.com/news/arsenal-berta-sign-bundseliga-captain-now-club-record-transfer",
-        "last_score": 38,
-        "last_reason": "Speculative transfer report lacking specific player names or concrete negotiated terms."
+        "last_score": 48,
+        "last_reason": "The report refers to vague interest and a desire to sign a player without naming the specific individual or providing a confirmed bid."
+      },
+      "url:https://football-italia.net/besiktas-close-in-on-deal-for-napoli-rrahmani": {
+        "count": 1,
+        "title": "Besiktas close in on deal for Napoli defender Rrahmani",
+        "link": "https://football-italia.net/besiktas-close-in-on-deal-for-napoli-rrahmani",
+        "last_score": 68,
+        "last_reason": "Besiktas are only closing in on a deal and negotiations are ongoing, which falls short of a finalized transfer."
+      },
+      "title:besiktas close in on deal for napoli defender rrahmani": {
+        "count": 1,
+        "title": "Besiktas close in on deal for Napoli defender Rrahmani",
+        "link": "https://football-italia.net/besiktas-close-in-on-deal-for-napoli-rrahmani",
+        "last_score": 68,
+        "last_reason": "Besiktas are only closing in on a deal and negotiations are ongoing, which falls short of a finalized transfer."
       }
     },
     "blacklist": {
@@ -49995,6 +50009,30 @@
         "link": "https://www.caughtoffside.com/2026/12/30/man-united-scouts-impressed-by-explosive-south-american-talent-with-e20m-release-clause",
         "rejections": 2,
         "reason": "Routine scouting speculation and interest in a young player without a confirmed bid or decisive negotiation."
+      },
+      "url:https://bulinews.com/schalke-04-weighing-move-for-besiktas-winger-vaclav-erny": {
+        "title": "Schalke 04 weighing up move for Besiktas winger Václav Černý",
+        "link": "https://bulinews.com/schalke-04-weighing-move-for-besiktas-winger-vaclav-erny",
+        "rejections": 2,
+        "reason": "The report only mentions Schalke 04 weighing up a move, representing early speculation rather than a concrete deal."
+      },
+      "title:schalke 04 weighing up move for besiktas winger václav černý": {
+        "title": "Schalke 04 weighing up move for Besiktas winger Václav Černý",
+        "link": "https://bulinews.com/schalke-04-weighing-move-for-besiktas-winger-vaclav-erny",
+        "rejections": 2,
+        "reason": "The report only mentions Schalke 04 weighing up a move, representing early speculation rather than a concrete deal."
+      },
+      "url:https://www.football365.com/news/arsenal-berta-sign-bundseliga-captain-now-club-record-transfer": {
+        "title": "Arsenal: Andrea Berta wants to sign Bundesliga captain ‘right now’ in club-record transfer",
+        "link": "https://www.football365.com/news/arsenal-berta-sign-bundseliga-captain-now-club-record-transfer",
+        "rejections": 2,
+        "reason": "The report refers to vague interest and a desire to sign a player without naming the specific individual or providing a confirmed bid."
+      },
+      "title:arsenal andrea berta wants to sign bundesliga captain right now in club-record transfer": {
+        "title": "Arsenal: Andrea Berta wants to sign Bundesliga captain ‘right now’ in club-record transfer",
+        "link": "https://www.football365.com/news/arsenal-berta-sign-bundseliga-captain-now-club-record-transfer",
+        "rejections": 2,
+        "reason": "The report refers to vague interest and a desire to sign a player without naming the specific individual or providing a confirmed bid."
       }
     }
   },
