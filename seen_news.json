@@ -27435,18 +27435,18 @@
         "last_reason": "Routine match coverage and video highlight of a game in progress rather than a definitive news development."
       },
       "url:https://www.caughtoffside.com/2026/12/30/david-raya-incredible-throw-arsenal-christos-tzolis-goal-fulham": {
-        "count": 1,
+        "count": 2,
         "title": "BBC reporter spots what several Arsenal players did instead of celebrating with Christos Tzolis after his goal",
         "link": "https://www.caughtoffside.com/2026/12/30/david-raya-incredible-throw-arsenal-christos-tzolis-goal-fulham",
-        "last_score": 58,
-        "last_reason": "Describes routine in-match events and tactical analysis of a goal celebration, which falls below the strict news threshold."
+        "last_score": 68,
+        "last_reason": "Describes a routine in-game action and player reactions during a match rather than a major administrative, disciplinary, or transfer news event."
       },
       "title:bbc reporter spots what several arsenal players did instead of celebrating with christos tzolis after his goal": {
-        "count": 1,
+        "count": 2,
         "title": "BBC reporter spots what several Arsenal players did instead of celebrating with Christos Tzolis after his goal",
         "link": "https://www.caughtoffside.com/2026/12/30/david-raya-incredible-throw-arsenal-christos-tzolis-goal-fulham",
-        "last_score": 58,
-        "last_reason": "Describes routine in-match events and tactical analysis of a goal celebration, which falls below the strict news threshold."
+        "last_score": 68,
+        "last_reason": "Describes a routine in-game action and player reactions during a match rather than a major administrative, disciplinary, or transfer news event."
       }
     },
     "blacklist": {
@@ -50309,6 +50309,18 @@
         "link": "https://www.101greatgoals.com/football/premier-league/watch-pau-torres-john-mcginn-stun-liverpool-aston-villa",
         "rejections": 2,
         "reason": "Routine match coverage and video highlight of a game in progress rather than a definitive news development."
+      },
+      "url:https://www.caughtoffside.com/2026/12/30/david-raya-incredible-throw-arsenal-christos-tzolis-goal-fulham": {
+        "title": "BBC reporter spots what several Arsenal players did instead of celebrating with Christos Tzolis after his goal",
+        "link": "https://www.caughtoffside.com/2026/12/30/david-raya-incredible-throw-arsenal-christos-tzolis-goal-fulham",
+        "rejections": 2,
+        "reason": "Describes a routine in-game action and player reactions during a match rather than a major administrative, disciplinary, or transfer news event."
+      },
+      "title:bbc reporter spots what several arsenal players did instead of celebrating with christos tzolis after his goal": {
+        "title": "BBC reporter spots what several Arsenal players did instead of celebrating with Christos Tzolis after his goal",
+        "link": "https://www.caughtoffside.com/2026/12/30/david-raya-incredible-throw-arsenal-christos-tzolis-goal-fulham",
+        "rejections": 2,
+        "reason": "Describes a routine in-game action and player reactions during a match rather than a major administrative, disciplinary, or transfer news event."
       }
     }
   },
