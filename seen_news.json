@@ -27939,46 +27939,74 @@
         "last_reason": "Routine post-match managerial complaints about refereeing decisions."
       },
       "url:https://www.bbc.co.uk/sport/football/videos/c60rr8zzl7glo": {
-        "count": 1,
+        "count": 2,
         "title": "Alonso post-match interview - Ipswich Town 0-4 Chelsea",
         "link": "https://www.bbc.co.uk/sport/football/videos/c60rr8zzl7glo",
-        "last_score": 38,
+        "last_score": 48,
         "last_reason": "Routine post-match manager interview."
       },
       "title:alonso post-match interview - ipswich town 0-4 chelsea": {
-        "count": 1,
+        "count": 2,
         "title": "Alonso post-match interview - Ipswich Town 0-4 Chelsea",
         "link": "https://www.bbc.co.uk/sport/football/videos/c60rr8zzl7glo",
-        "last_score": 38,
+        "last_score": 48,
         "last_reason": "Routine post-match manager interview."
       },
       "url:https://www.bbc.co.uk/sport/football/videos/c95yy0rgrjyzo": {
-        "count": 1,
+        "count": 2,
         "title": "Sone Aluko post-match interview - Ipswich Town 0-4 Chelsea",
         "link": "https://www.bbc.co.uk/sport/football/videos/c95yy0rgrjyzo",
-        "last_score": 38,
-        "last_reason": "Routine post-match manager interview."
+        "last_score": 48,
+        "last_reason": "Routine post-match interim manager interview."
       },
       "title:sone aluko post-match interview - ipswich town 0-4 chelsea": {
-        "count": 1,
+        "count": 2,
         "title": "Sone Aluko post-match interview - Ipswich Town 0-4 Chelsea",
         "link": "https://www.bbc.co.uk/sport/football/videos/c95yy0rgrjyzo",
-        "last_score": 38,
-        "last_reason": "Routine post-match manager interview."
+        "last_score": 48,
+        "last_reason": "Routine post-match interim manager interview."
       },
       "url:https://frenchfootballweekly.com/2026/12/30/mercato-ol-a-french-striker-in-the-sights": {
-        "count": 1,
+        "count": 2,
         "title": "Mercato OL: A French striker in the sights",
         "link": "https://frenchfootballweekly.com/2026/12/30/mercato-ol-a-french-striker-in-the-sights",
-        "last_score": 40,
+        "last_score": 35,
         "last_reason": "Vague transfer speculation regarding an unnamed French striker."
       },
       "title:mercato ol a french striker in the sights": {
-        "count": 1,
+        "count": 2,
         "title": "Mercato OL: A French striker in the sights",
         "link": "https://frenchfootballweekly.com/2026/12/30/mercato-ol-a-french-striker-in-the-sights",
-        "last_score": 40,
+        "last_score": 35,
         "last_reason": "Vague transfer speculation regarding an unnamed French striker."
+      },
+      "url:https://www.bbc.co.uk/sport/football/videos/cxlyy26j2v56o": {
+        "count": 1,
+        "title": "Thomas Frank post-match interview - Crystal Palace 0-2 Bournemouth",
+        "link": "https://www.bbc.co.uk/sport/football/videos/cxlyy26j2v56o",
+        "last_score": 40,
+        "last_reason": "Routine post-match manager interview."
+      },
+      "title:thomas frank post-match interview - crystal palace 0-2 bournemouth": {
+        "count": 1,
+        "title": "Thomas Frank post-match interview - Crystal Palace 0-2 Bournemouth",
+        "link": "https://www.bbc.co.uk/sport/football/videos/cxlyy26j2v56o",
+        "last_score": 40,
+        "last_reason": "Routine post-match manager interview."
+      },
+      "url:https://www.bbc.co.uk/sport/football/videos/cqx220gnrypzo": {
+        "count": 1,
+        "title": "Marco Rose post-match interview - Crystal Palace 0-2 Bournemouth",
+        "link": "https://www.bbc.co.uk/sport/football/videos/cqx220gnrypzo",
+        "last_score": 40,
+        "last_reason": "Routine post-match manager interview."
+      },
+      "title:marco rose post-match interview - crystal palace 0-2 bournemouth": {
+        "count": 1,
+        "title": "Marco Rose post-match interview - Crystal Palace 0-2 Bournemouth",
+        "link": "https://www.bbc.co.uk/sport/football/videos/cqx220gnrypzo",
+        "last_score": 40,
+        "last_reason": "Routine post-match manager interview."
       }
     },
     "blacklist": {
@@ -51249,6 +51277,42 @@
         "link": "https://www.101greatgoals.com/football/premier-league/unai-emery-var-referee-red-card-aston-villa-liverpool",
         "rejections": 2,
         "reason": "Generic manager comments questioning VAR consistency after a match."
+      },
+      "url:https://www.bbc.co.uk/sport/football/videos/c60rr8zzl7glo": {
+        "title": "Alonso post-match interview - Ipswich Town 0-4 Chelsea",
+        "link": "https://www.bbc.co.uk/sport/football/videos/c60rr8zzl7glo",
+        "rejections": 2,
+        "reason": "Routine post-match manager interview."
+      },
+      "title:alonso post-match interview - ipswich town 0-4 chelsea": {
+        "title": "Alonso post-match interview - Ipswich Town 0-4 Chelsea",
+        "link": "https://www.bbc.co.uk/sport/football/videos/c60rr8zzl7glo",
+        "rejections": 2,
+        "reason": "Routine post-match manager interview."
+      },
+      "url:https://www.bbc.co.uk/sport/football/videos/c95yy0rgrjyzo": {
+        "title": "Sone Aluko post-match interview - Ipswich Town 0-4 Chelsea",
+        "link": "https://www.bbc.co.uk/sport/football/videos/c95yy0rgrjyzo",
+        "rejections": 2,
+        "reason": "Routine post-match interim manager interview."
+      },
+      "title:sone aluko post-match interview - ipswich town 0-4 chelsea": {
+        "title": "Sone Aluko post-match interview - Ipswich Town 0-4 Chelsea",
+        "link": "https://www.bbc.co.uk/sport/football/videos/c95yy0rgrjyzo",
+        "rejections": 2,
+        "reason": "Routine post-match interim manager interview."
+      },
+      "url:https://frenchfootballweekly.com/2026/12/30/mercato-ol-a-french-striker-in-the-sights": {
+        "title": "Mercato OL: A French striker in the sights",
+        "link": "https://frenchfootballweekly.com/2026/12/30/mercato-ol-a-french-striker-in-the-sights",
+        "rejections": 2,
+        "reason": "Vague transfer speculation regarding an unnamed French striker."
+      },
+      "title:mercato ol a french striker in the sights": {
+        "title": "Mercato OL: A French striker in the sights",
+        "link": "https://frenchfootballweekly.com/2026/12/30/mercato-ol-a-french-striker-in-the-sights",
+        "rejections": 2,
+        "reason": "Vague transfer speculation regarding an unnamed French striker."
       }
     }
   },
@@ -53428,5 +53492,12 @@
     "source": "AS - Real Madrid",
     "published": "2026-12-30T22:54:37+00:00",
     "sent_at": "2026-12-30T22:56:17.272577+00:00"
+  },
+  "https://www.bbc.co.uk/sport/football/videos/ck244317813zo": {
+    "title": "'I was furious' - Jaissle criticises fourth official over Burn red card",
+    "normalized_title": "i was furious - jaissle criticises fourth official over burn red card",
+    "source": "BBC Sport",
+    "published": "2026-12-30T23:15:21+00:00",
+    "sent_at": "2026-12-30T23:26:15.091206+00:00"
   }
 }
