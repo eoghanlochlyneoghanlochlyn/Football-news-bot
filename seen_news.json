@@ -26749,32 +26749,32 @@
         "last_reason": "Routine match watch guide and streaming information, which falls under excluded content rules."
       },
       "url:https://www.fourfourtwo.com/competition/watch-coventry-city-vs-brentford-premier-league-2026-27": {
-        "count": 1,
+        "count": 2,
         "title": "How to watch Coventry City vs Brentford: Live streams",
         "link": "https://www.fourfourtwo.com/competition/watch-coventry-city-vs-brentford-premier-league-2026-27",
-        "last_score": 0,
-        "last_reason": "Routine match watch guide and streaming information, which falls under excluded content rules."
+        "last_score": 20,
+        "last_reason": "Routine match broadcast guide and viewing instructions, explicitly excluded from publication."
       },
       "title:how to watch coventry city vs brentford live streams": {
-        "count": 1,
+        "count": 2,
         "title": "How to watch Coventry City vs Brentford: Live streams",
         "link": "https://www.fourfourtwo.com/competition/watch-coventry-city-vs-brentford-premier-league-2026-27",
-        "last_score": 0,
-        "last_reason": "Routine match watch guide and streaming information, which falls under excluded content rules."
+        "last_score": 20,
+        "last_reason": "Routine match broadcast guide and viewing instructions, explicitly excluded from publication."
       },
       "url:https://www.fourfourtwo.com/person/player/before-matches-hed-say-confidence-play-with-freedom-and-dont-worry-about-anything-that-stuck-with-me-felipe-anderson-on-the-ex-manchester-city-and-west-ham-united-boss-he-considers-the-best-manager-he-ever-had": {
-        "count": 1,
+        "count": 2,
         "title": "“Before matches he'd say, ‘Confidence! Play with freedom and don’t worry about anything’ That stuck with me” Felipe Anderson on the ex-Manchester City and West Ham United boss he considers the best manager he ever had",
         "link": "https://www.fourfourtwo.com/person/player/before-matches-hed-say-confidence-play-with-freedom-and-dont-worry-about-anything-that-stuck-with-me-felipe-anderson-on-the-ex-manchester-city-and-west-ham-united-boss-he-considers-the-best-manager-he-ever-had",
-        "last_score": 8,
-        "last_reason": "Routine player interview and retrospective comments, which fall under excluded content rules."
+        "last_score": 23,
+        "last_reason": "Routine player interview and retrospective career comments, lacking material news value."
       },
       "title:before matches hed say confidence play with freedom and dont worry about anything that stuck with me felipe anderson on the ex-manchester city and west ham united boss he considers the best manager he ever had": {
-        "count": 1,
+        "count": 2,
         "title": "“Before matches he'd say, ‘Confidence! Play with freedom and don’t worry about anything’ That stuck with me” Felipe Anderson on the ex-Manchester City and West Ham United boss he considers the best manager he ever had",
         "link": "https://www.fourfourtwo.com/person/player/before-matches-hed-say-confidence-play-with-freedom-and-dont-worry-about-anything-that-stuck-with-me-felipe-anderson-on-the-ex-manchester-city-and-west-ham-united-boss-he-considers-the-best-manager-he-ever-had",
-        "last_score": 8,
-        "last_reason": "Routine player interview and retrospective comments, which fall under excluded content rules."
+        "last_score": 23,
+        "last_reason": "Routine player interview and retrospective career comments, lacking material news value."
       }
     },
     "blacklist": {
@@ -49085,6 +49085,30 @@
         "link": "https://www.fourfourtwo.com/competition/watch-newcastle-united-vs-nottingham-forest-premier-league-2026-27",
         "rejections": 2,
         "reason": "Routine match watch guide and streaming information, which falls under excluded content rules."
+      },
+      "url:https://www.fourfourtwo.com/competition/watch-coventry-city-vs-brentford-premier-league-2026-27": {
+        "title": "How to watch Coventry City vs Brentford: Live streams",
+        "link": "https://www.fourfourtwo.com/competition/watch-coventry-city-vs-brentford-premier-league-2026-27",
+        "rejections": 2,
+        "reason": "Routine match broadcast guide and viewing instructions, explicitly excluded from publication."
+      },
+      "title:how to watch coventry city vs brentford live streams": {
+        "title": "How to watch Coventry City vs Brentford: Live streams",
+        "link": "https://www.fourfourtwo.com/competition/watch-coventry-city-vs-brentford-premier-league-2026-27",
+        "rejections": 2,
+        "reason": "Routine match broadcast guide and viewing instructions, explicitly excluded from publication."
+      },
+      "url:https://www.fourfourtwo.com/person/player/before-matches-hed-say-confidence-play-with-freedom-and-dont-worry-about-anything-that-stuck-with-me-felipe-anderson-on-the-ex-manchester-city-and-west-ham-united-boss-he-considers-the-best-manager-he-ever-had": {
+        "title": "“Before matches he'd say, ‘Confidence! Play with freedom and don’t worry about anything’ That stuck with me” Felipe Anderson on the ex-Manchester City and West Ham United boss he considers the best manager he ever had",
+        "link": "https://www.fourfourtwo.com/person/player/before-matches-hed-say-confidence-play-with-freedom-and-dont-worry-about-anything-that-stuck-with-me-felipe-anderson-on-the-ex-manchester-city-and-west-ham-united-boss-he-considers-the-best-manager-he-ever-had",
+        "rejections": 2,
+        "reason": "Routine player interview and retrospective career comments, lacking material news value."
+      },
+      "title:before matches hed say confidence play with freedom and dont worry about anything that stuck with me felipe anderson on the ex-manchester city and west ham united boss he considers the best manager he ever had": {
+        "title": "“Before matches he'd say, ‘Confidence! Play with freedom and don’t worry about anything’ That stuck with me” Felipe Anderson on the ex-Manchester City and West Ham United boss he considers the best manager he ever had",
+        "link": "https://www.fourfourtwo.com/person/player/before-matches-hed-say-confidence-play-with-freedom-and-dont-worry-about-anything-that-stuck-with-me-felipe-anderson-on-the-ex-manchester-city-and-west-ham-united-boss-he-considers-the-best-manager-he-ever-had",
+        "rejections": 2,
+        "reason": "Routine player interview and retrospective career comments, lacking material news value."
       }
     }
   },
