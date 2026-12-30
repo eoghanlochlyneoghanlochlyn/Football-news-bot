@@ -26469,18 +26469,18 @@
         "last_reason": "Routine post-match comments by a manager following a cup win against amateur opposition, lacking major news value."
       },
       "url:https://www.footballfancast.com/fabrizio-romano-confirms-arsenal-leading-antonio-nusa-transfer-race": {
-        "count": 1,
+        "count": 2,
         "title": "Fabrizio Romano confirms Arsenal are leading the race to sign £109m PSG target",
         "link": "https://www.footballfancast.com/fabrizio-romano-confirms-arsenal-leading-antonio-nusa-transfer-race",
         "last_score": 63,
-        "last_reason": "Recycled transfer speculation and opinion regarding Arsenal leading the race for Antonio Nusa."
+        "last_reason": "Routine transfer speculation and race reporting regarding Antonio Nusa without a confirmed official agreement."
       },
       "title:fabrizio romano confirms arsenal are leading the race to sign £109m psg target": {
-        "count": 1,
+        "count": 2,
         "title": "Fabrizio Romano confirms Arsenal are leading the race to sign £109m PSG target",
         "link": "https://www.footballfancast.com/fabrizio-romano-confirms-arsenal-leading-antonio-nusa-transfer-race",
         "last_score": 63,
-        "last_reason": "Recycled transfer speculation and opinion regarding Arsenal leading the race for Antonio Nusa."
+        "last_reason": "Routine transfer speculation and race reporting regarding Antonio Nusa without a confirmed official agreement."
       }
     },
     "blacklist": {
@@ -48563,15 +48563,20 @@
         "link": "https://frenchfootballweekly.com/2026/12/30/psg-strong-words-from-luis-enrique-on-milizac",
         "rejections": 2,
         "reason": "Routine post-match comments by a manager following a cup win against amateur opposition, lacking major news value."
+      },
+      "url:https://www.footballfancast.com/fabrizio-romano-confirms-arsenal-leading-antonio-nusa-transfer-race": {
+        "title": "Fabrizio Romano confirms Arsenal are leading the race to sign £109m PSG target",
+        "link": "https://www.footballfancast.com/fabrizio-romano-confirms-arsenal-leading-antonio-nusa-transfer-race",
+        "rejections": 2,
+        "reason": "Routine transfer speculation and race reporting regarding Antonio Nusa without a confirmed official agreement."
+      },
+      "title:fabrizio romano confirms arsenal are leading the race to sign £109m psg target": {
+        "title": "Fabrizio Romano confirms Arsenal are leading the race to sign £109m PSG target",
+        "link": "https://www.footballfancast.com/fabrizio-romano-confirms-arsenal-leading-antonio-nusa-transfer-race",
+        "rejections": 2,
+        "reason": "Routine transfer speculation and race reporting regarding Antonio Nusa without a confirmed official agreement."
       }
     }
-  },
-  "https://football-italia.net/abraham-frosinone-medical-4m-raimondo-bologna": {
-    "title": "Abraham has Frosinone medical in €4m deal, as Bologna ready to recall Raimondo",
-    "normalized_title": "abraham has frosinone medical in €4m deal as bologna ready to recall raimondo",
-    "source": "Football Italia",
-    "published": "2026-12-23T15:27:45+00:00",
-    "sent_at": "2026-12-23T15:31:57.548332+00:00"
   },
   "https://www.bbc.co.uk/sport/football/articles/cqm22yl2gp78o": {
     "title": "Ekitike, Bradley recovery 'slower than expected' - Iraola",
