@@ -27601,6 +27601,62 @@
         "link": "https://frenchfootballweekly.com/2026/12/30/psg-dro-fernandez-sent-a-new-strong-message-to-luis-enrique",
         "last_score": 48,
         "last_reason": "Vague player commentary and subjective performance assessment lacking concrete news value."
+      },
+      "url:https://www.footballfancast.com/man-utd-open-transfer-talks-to-sign-igor-matanovic-january": {
+        "count": 1,
+        "title": "Man Utd open talks to sign £50m striker who's keen to join in January",
+        "link": "https://www.footballfancast.com/man-utd-open-transfer-talks-to-sign-igor-matanovic-january",
+        "last_score": 63,
+        "last_reason": "Routine transfer speculation regarding talks to sign a player without official confirmation."
+      },
+      "title:man utd open talks to sign £50m striker whos keen to join in january": {
+        "count": 1,
+        "title": "Man Utd open talks to sign £50m striker who's keen to join in January",
+        "link": "https://www.footballfancast.com/man-utd-open-transfer-talks-to-sign-igor-matanovic-january",
+        "last_score": 63,
+        "last_reason": "Routine transfer speculation regarding talks to sign a player without official confirmation."
+      },
+      "url:https://as.com/us/videos/asi-es-la-fiesta-de-cumpleanos-de-un-fan-del-real-madrid-que-se-ha-vuelto-viral-en-redes-sociales-f202612-v": {
+        "count": 1,
+        "title": "Así es la fiesta de cumpleaños de un fan del Real Madrid que se ha vuelto viral en redes sociales",
+        "link": "https://as.com/us/videos/asi-es-la-fiesta-de-cumpleanos-de-un-fan-del-real-madrid-que-se-ha-vuelto-viral-en-redes-sociales-f202612-v",
+        "last_score": 28,
+        "last_reason": "Viral social media story about a fan's birthday party, lacking any sporting significance."
+      },
+      "title:así es la fiesta de cumpleaños de un fan del real madrid que se ha vuelto viral en redes sociales": {
+        "count": 1,
+        "title": "Así es la fiesta de cumpleaños de un fan del Real Madrid que se ha vuelto viral en redes sociales",
+        "link": "https://as.com/us/videos/asi-es-la-fiesta-de-cumpleanos-de-un-fan-del-real-madrid-que-se-ha-vuelto-viral-en-redes-sociales-f202612-v",
+        "last_score": 28,
+        "last_reason": "Viral social media story about a fan's birthday party, lacking any sporting significance."
+      },
+      "url:https://as.com/futbol/primera/operacion-remontada-f202612-n": {
+        "count": 1,
+        "title": "Operación Remontada",
+        "link": "https://as.com/futbol/primera/operacion-remontada-f202612-n",
+        "last_score": 45,
+        "last_reason": "Opinion and statistical speculation piece about a team's potential league comeback."
+      },
+      "title:operación remontada": {
+        "count": 1,
+        "title": "Operación Remontada",
+        "link": "https://as.com/futbol/primera/operacion-remontada-f202612-n",
+        "last_score": 45,
+        "last_reason": "Opinion and statistical speculation piece about a team's potential league comeback."
+      },
+      "url:https://www.bbc.co.uk/sport/football/videos/ckreg111019po": {
+        "count": 1,
+        "title": "Brentford get back to winning ways after beating Coventry",
+        "link": "https://www.bbc.co.uk/sport/football/videos/ckreg111019po",
+        "last_score": 65,
+        "last_reason": "Routine match report for a completed league game."
+      },
+      "title:brentford get back to winning ways after beating coventry": {
+        "count": 1,
+        "title": "Brentford get back to winning ways after beating Coventry",
+        "link": "https://www.bbc.co.uk/sport/football/videos/ckreg111019po",
+        "last_score": 65,
+        "last_reason": "Routine match report for a completed league game."
       }
     },
     "blacklist": {
@@ -52746,5 +52802,26 @@
     "source": "FootballFanCast",
     "published": "2026-12-30T22:15:19+00:00",
     "sent_at": "2026-12-30T22:16:18.615207+00:00"
+  },
+  "https://www.101greatgoals.com/match-reports/aston-villa-2-5-liverpool-report-result-goals": {
+    "title": "Aston Villa 2-5 Liverpool: Reds stage stunning comeback after Mings sees red",
+    "normalized_title": "aston villa 2-5 liverpool reds stage stunning comeback after mings sees red",
+    "source": "101 Great Goals",
+    "published": "2026-12-30T22:28:28+00:00",
+    "sent_at": "2026-12-30T22:31:24.476928+00:00"
+  },
+  "https://www.bbc.co.uk/sport/football/videos/crkgv00eq2z2o": {
+    "title": "Back-to-back wins for Man Utd as they beat Sunderland",
+    "normalized_title": "back-to-back wins for man utd as they beat sunderland",
+    "source": "BBC Sport",
+    "published": "2026-12-30T22:28:36+00:00",
+    "sent_at": "2026-12-30T22:31:32.097225+00:00"
+  },
+  "https://www.bbc.co.uk/sport/football/videos/c5gm3eeepypro": {
+    "title": "Arsenal extend lead at the top after fighting back to beat Fulham",
+    "normalized_title": "arsenal extend lead at the top after fighting back to beat fulham",
+    "source": "BBC Sport",
+    "published": "2026-12-30T22:28:49+00:00",
+    "sent_at": "2026-12-30T22:31:39.011505+00:00"
   }
 }
