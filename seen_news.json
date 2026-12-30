@@ -26721,18 +26721,18 @@
         "last_reason": "A match preview and TV guide, which is explicitly excluded."
       },
       "url:https://www.caughtoffside.com/2026/12/30/chelsea-step-up-pursuit-of-16-year-old-wonderkid-as-barcelona-and-bayern-enter-race": {
-        "count": 1,
+        "count": 2,
         "title": "Chelsea step up pursuit of 16-year-old wonderkid as Barcelona and Bayern enter race",
         "link": "https://www.caughtoffside.com/2026/12/30/chelsea-step-up-pursuit-of-16-year-old-wonderkid-as-barcelona-and-bayern-enter-race",
-        "last_score": 68,
-        "last_reason": "Early scouting and general interest in a young player without a confirmed bid or signed contract."
+        "last_score": 63,
+        "last_reason": "Routine transfer speculation and reported interest involving a young prospect without any confirmed agreement or bid."
       },
       "title:chelsea step up pursuit of 16-year-old wonderkid as barcelona and bayern enter race": {
-        "count": 1,
+        "count": 2,
         "title": "Chelsea step up pursuit of 16-year-old wonderkid as Barcelona and Bayern enter race",
         "link": "https://www.caughtoffside.com/2026/12/30/chelsea-step-up-pursuit-of-16-year-old-wonderkid-as-barcelona-and-bayern-enter-race",
-        "last_score": 68,
-        "last_reason": "Early scouting and general interest in a young player without a confirmed bid or signed contract."
+        "last_score": 63,
+        "last_reason": "Routine transfer speculation and reported interest involving a young prospect without any confirmed agreement or bid."
       }
     },
     "blacklist": {
@@ -49019,6 +49019,18 @@
         "link": "https://www.fourfourtwo.com/competition/watch-manchester-united-vs-sunderland-premier-league-2026-27",
         "rejections": 2,
         "reason": "A match preview and TV guide, which is explicitly excluded."
+      },
+      "url:https://www.caughtoffside.com/2026/12/30/chelsea-step-up-pursuit-of-16-year-old-wonderkid-as-barcelona-and-bayern-enter-race": {
+        "title": "Chelsea step up pursuit of 16-year-old wonderkid as Barcelona and Bayern enter race",
+        "link": "https://www.caughtoffside.com/2026/12/30/chelsea-step-up-pursuit-of-16-year-old-wonderkid-as-barcelona-and-bayern-enter-race",
+        "rejections": 2,
+        "reason": "Routine transfer speculation and reported interest involving a young prospect without any confirmed agreement or bid."
+      },
+      "title:chelsea step up pursuit of 16-year-old wonderkid as barcelona and bayern enter race": {
+        "title": "Chelsea step up pursuit of 16-year-old wonderkid as Barcelona and Bayern enter race",
+        "link": "https://www.caughtoffside.com/2026/12/30/chelsea-step-up-pursuit-of-16-year-old-wonderkid-as-barcelona-and-bayern-enter-race",
+        "rejections": 2,
+        "reason": "Routine transfer speculation and reported interest involving a young prospect without any confirmed agreement or bid."
       }
     }
   },
