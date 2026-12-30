@@ -27533,32 +27533,60 @@
         "last_reason": "Routine speculative interest and scouting reports without concrete bids or negotiations."
       },
       "url:https://as.com/futbol/videos/el-espanyol-calienta-el-derbi-con-este-potente-video-el-club-de-la-barcelona-autentica-f202612-v": {
-        "count": 1,
+        "count": 2,
         "title": "El Espanyol calienta el derbi con este potente vídeo: “El club de la Barcelona auténtica...”",
         "link": "https://as.com/futbol/videos/el-espanyol-calienta-el-derbi-con-este-potente-video-el-club-de-la-barcelona-autentica-f202612-v",
         "last_score": 28,
-        "last_reason": "Promotional derby video and social media content lacking substantive news value."
+        "last_reason": "Routine promotional video and social media post ahead of a derby match without material news value."
       },
       "title:el espanyol calienta el derbi con este potente vídeo el club de la barcelona auténtica": {
-        "count": 1,
+        "count": 2,
         "title": "El Espanyol calienta el derbi con este potente vídeo: “El club de la Barcelona auténtica...”",
         "link": "https://as.com/futbol/videos/el-espanyol-calienta-el-derbi-con-este-potente-video-el-club-de-la-barcelona-autentica-f202612-v",
         "last_score": 28,
-        "last_reason": "Promotional derby video and social media content lacking substantive news value."
+        "last_reason": "Routine promotional video and social media post ahead of a derby match without material news value."
       },
       "url:https://www.101greatgoals.com/football/premier-league/mauricio-pochettino-kobbie-mainoo-best-midfielders-world-man-utd": {
-        "count": 1,
+        "count": 2,
         "title": "Mauricio Pochettino hails Kobbie Mainoo as ‘one of the best midfielders’ in the world after Manchester United win",
         "link": "https://www.101greatgoals.com/football/premier-league/mauricio-pochettino-kobbie-mainoo-best-midfielders-world-man-utd",
         "last_score": 38,
-        "last_reason": "Post-match manager praise and generic compliments, constituting routine press conference quotes."
+        "last_reason": "Routine post-match manager praise and generic quotes."
       },
       "title:mauricio pochettino hails kobbie mainoo as one of the best midfielders in the world after manchester united win": {
-        "count": 1,
+        "count": 2,
         "title": "Mauricio Pochettino hails Kobbie Mainoo as ‘one of the best midfielders’ in the world after Manchester United win",
         "link": "https://www.101greatgoals.com/football/premier-league/mauricio-pochettino-kobbie-mainoo-best-midfielders-world-man-utd",
         "last_score": 38,
-        "last_reason": "Post-match manager praise and generic compliments, constituting routine press conference quotes."
+        "last_reason": "Routine post-match manager praise and generic quotes."
+      },
+      "url:https://as.com/us/videos/as-mundial/as-mundial-30-de-diciembre-la-tragedia-alcanza-el-futbol-mercado-de-fichajes-invernal-f202612-v": {
+        "count": 1,
+        "title": "AS Mundial |30 de diciembre: La tragedia alcanza el fútbol, Mercado de fichajes invernal...",
+        "link": "https://as.com/us/videos/as-mundial/as-mundial-30-de-diciembre-la-tragedia-alcanza-el-futbol-mercado-de-fichajes-invernal-f202612-v",
+        "last_score": 15,
+        "last_reason": "General daily round-up show promotion rather than a specific breaking news story."
+      },
+      "title:as mundial |30 de diciembre la tragedia alcanza el fútbol mercado de fichajes invernal": {
+        "count": 1,
+        "title": "AS Mundial |30 de diciembre: La tragedia alcanza el fútbol, Mercado de fichajes invernal...",
+        "link": "https://as.com/us/videos/as-mundial/as-mundial-30-de-diciembre-la-tragedia-alcanza-el-futbol-mercado-de-fichajes-invernal-f202612-v",
+        "last_score": 15,
+        "last_reason": "General daily round-up show promotion rather than a specific breaking news story."
+      },
+      "url:https://www.101greatgoals.com/football/premier-league/ipswich-0-4-chelsea-back-to-back-wins-for-blues-as-bottom-club-routed-again": {
+        "count": 1,
+        "title": "Ipswich 0-4 Chelsea: Back-to-back wins for Blues as bottom club routed again",
+        "link": "https://www.101greatgoals.com/football/premier-league/ipswich-0-4-chelsea-back-to-back-wins-for-blues-as-bottom-club-routed-again",
+        "last_score": 33,
+        "last_reason": "Routine match result summary for a completed fixture."
+      },
+      "title:ipswich 0-4 chelsea back-to-back wins for blues as bottom club routed again": {
+        "count": 1,
+        "title": "Ipswich 0-4 Chelsea: Back-to-back wins for Blues as bottom club routed again",
+        "link": "https://www.101greatgoals.com/football/premier-league/ipswich-0-4-chelsea-back-to-back-wins-for-blues-as-bottom-club-routed-again",
+        "last_score": 33,
+        "last_reason": "Routine match result summary for a completed fixture."
       }
     },
     "blacklist": {
@@ -50493,6 +50521,30 @@
         "link": "https://www.caughtoffside.com/2026/12/30/manchester-united-join-barcelona-and-tottenham-in-race-for-e78m-rated-la-liga-ace",
         "rejections": 2,
         "reason": "Routine speculative interest and scouting reports without concrete bids or negotiations."
+      },
+      "url:https://as.com/futbol/videos/el-espanyol-calienta-el-derbi-con-este-potente-video-el-club-de-la-barcelona-autentica-f202612-v": {
+        "title": "El Espanyol calienta el derbi con este potente vídeo: “El club de la Barcelona auténtica...”",
+        "link": "https://as.com/futbol/videos/el-espanyol-calienta-el-derbi-con-este-potente-video-el-club-de-la-barcelona-autentica-f202612-v",
+        "rejections": 2,
+        "reason": "Routine promotional video and social media post ahead of a derby match without material news value."
+      },
+      "title:el espanyol calienta el derbi con este potente vídeo el club de la barcelona auténtica": {
+        "title": "El Espanyol calienta el derbi con este potente vídeo: “El club de la Barcelona auténtica...”",
+        "link": "https://as.com/futbol/videos/el-espanyol-calienta-el-derbi-con-este-potente-video-el-club-de-la-barcelona-autentica-f202612-v",
+        "rejections": 2,
+        "reason": "Routine promotional video and social media post ahead of a derby match without material news value."
+      },
+      "url:https://www.101greatgoals.com/football/premier-league/mauricio-pochettino-kobbie-mainoo-best-midfielders-world-man-utd": {
+        "title": "Mauricio Pochettino hails Kobbie Mainoo as ‘one of the best midfielders’ in the world after Manchester United win",
+        "link": "https://www.101greatgoals.com/football/premier-league/mauricio-pochettino-kobbie-mainoo-best-midfielders-world-man-utd",
+        "rejections": 2,
+        "reason": "Routine post-match manager praise and generic quotes."
+      },
+      "title:mauricio pochettino hails kobbie mainoo as one of the best midfielders in the world after manchester united win": {
+        "title": "Mauricio Pochettino hails Kobbie Mainoo as ‘one of the best midfielders’ in the world after Manchester United win",
+        "link": "https://www.101greatgoals.com/football/premier-league/mauricio-pochettino-kobbie-mainoo-best-midfielders-world-man-utd",
+        "rejections": 2,
+        "reason": "Routine post-match manager praise and generic quotes."
       }
     }
   },
