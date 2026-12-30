@@ -28037,18 +28037,18 @@
         "last_reason": "Post-match manager complaints about VAR and a red card are routine match reactions rather than major disciplinary or governance developments."
       },
       "url:https://www.bbc.co.uk/sport/football/videos/c6y88933j152o": {
-        "count": 1,
+        "count": 2,
         "title": "Andoni Iraola post-match interview - Aston Villa 2-5 Liverpool",
         "link": "https://www.bbc.co.uk/sport/football/videos/c6y88933j152o",
-        "last_score": 48,
-        "last_reason": "Post-match interviews containing generic reaction to a match result do not meet the high-value news threshold."
+        "last_score": 28,
+        "last_reason": "Routine post-match interview and reaction content, which is excluded from publication."
       },
       "title:andoni iraola post-match interview - aston villa 2-5 liverpool": {
-        "count": 1,
+        "count": 2,
         "title": "Andoni Iraola post-match interview - Aston Villa 2-5 Liverpool",
         "link": "https://www.bbc.co.uk/sport/football/videos/c6y88933j152o",
-        "last_score": 48,
-        "last_reason": "Post-match interviews containing generic reaction to a match result do not meet the high-value news threshold."
+        "last_score": 28,
+        "last_reason": "Routine post-match interview and reaction content, which is excluded from publication."
       }
     },
     "blacklist": {
@@ -51415,6 +51415,18 @@
         "link": "https://www.bbc.co.uk/sport/football/videos/c3x225gggg2ro",
         "rejections": 2,
         "reason": "Post-match manager complaints about VAR and a red card are routine match reactions rather than major disciplinary or governance developments."
+      },
+      "url:https://www.bbc.co.uk/sport/football/videos/c6y88933j152o": {
+        "title": "Andoni Iraola post-match interview - Aston Villa 2-5 Liverpool",
+        "link": "https://www.bbc.co.uk/sport/football/videos/c6y88933j152o",
+        "rejections": 2,
+        "reason": "Routine post-match interview and reaction content, which is excluded from publication."
+      },
+      "title:andoni iraola post-match interview - aston villa 2-5 liverpool": {
+        "title": "Andoni Iraola post-match interview - Aston Villa 2-5 Liverpool",
+        "link": "https://www.bbc.co.uk/sport/football/videos/c6y88933j152o",
+        "rejections": 2,
+        "reason": "Routine post-match interview and reaction content, which is excluded from publication."
       }
     }
   },
