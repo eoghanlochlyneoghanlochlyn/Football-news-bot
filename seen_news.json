@@ -27925,18 +27925,18 @@
         "last_reason": "Generic manager comments questioning VAR consistency after a match."
       },
       "url:https://www.bbc.co.uk/sport/football/videos/ck244317813zo": {
-        "count": 1,
+        "count": 2,
         "title": "'I was furious' - Jaissle criticises fourth official over Burn red card",
         "link": "https://www.bbc.co.uk/sport/football/videos/ck244317813zo",
-        "last_score": 35,
-        "last_reason": "Routine post-match managerial complaints about refereeing decisions."
+        "last_score": 50,
+        "last_reason": "Routine post-match manager complaint about a refereeing decision and a red card, lacking sufficient overall news significance."
       },
       "title:i was furious - jaissle criticises fourth official over burn red card": {
-        "count": 1,
+        "count": 2,
         "title": "'I was furious' - Jaissle criticises fourth official over Burn red card",
         "link": "https://www.bbc.co.uk/sport/football/videos/ck244317813zo",
-        "last_score": 35,
-        "last_reason": "Routine post-match managerial complaints about refereeing decisions."
+        "last_score": 50,
+        "last_reason": "Routine post-match manager complaint about a refereeing decision and a red card, lacking sufficient overall news significance."
       },
       "url:https://www.bbc.co.uk/sport/football/videos/c60rr8zzl7glo": {
         "count": 2,
@@ -27981,32 +27981,46 @@
         "last_reason": "Vague transfer speculation regarding an unnamed French striker."
       },
       "url:https://www.bbc.co.uk/sport/football/videos/cxlyy26j2v56o": {
-        "count": 1,
+        "count": 2,
         "title": "Thomas Frank post-match interview - Crystal Palace 0-2 Bournemouth",
         "link": "https://www.bbc.co.uk/sport/football/videos/cxlyy26j2v56o",
-        "last_score": 40,
+        "last_score": 20,
         "last_reason": "Routine post-match manager interview."
       },
       "title:thomas frank post-match interview - crystal palace 0-2 bournemouth": {
-        "count": 1,
+        "count": 2,
         "title": "Thomas Frank post-match interview - Crystal Palace 0-2 Bournemouth",
         "link": "https://www.bbc.co.uk/sport/football/videos/cxlyy26j2v56o",
-        "last_score": 40,
+        "last_score": 20,
         "last_reason": "Routine post-match manager interview."
       },
       "url:https://www.bbc.co.uk/sport/football/videos/cqx220gnrypzo": {
-        "count": 1,
+        "count": 2,
         "title": "Marco Rose post-match interview - Crystal Palace 0-2 Bournemouth",
         "link": "https://www.bbc.co.uk/sport/football/videos/cqx220gnrypzo",
-        "last_score": 40,
+        "last_score": 20,
         "last_reason": "Routine post-match manager interview."
       },
       "title:marco rose post-match interview - crystal palace 0-2 bournemouth": {
-        "count": 1,
+        "count": 2,
         "title": "Marco Rose post-match interview - Crystal Palace 0-2 Bournemouth",
         "link": "https://www.bbc.co.uk/sport/football/videos/cqx220gnrypzo",
-        "last_score": 40,
+        "last_score": 20,
         "last_reason": "Routine post-match manager interview."
+      },
+      "url:https://www.caughtoffside.com/2026/12/30/florian-wirtz-incredible-stats-liverpool-aston-villa-masterclass": {
+        "count": 1,
+        "title": "41 final-third passes, four chances created: Liverpool star produces attacking masterclass against Aston Villa",
+        "link": "https://www.caughtoffside.com/2026/12/30/florian-wirtz-incredible-stats-liverpool-aston-villa-masterclass",
+        "last_score": 53,
+        "last_reason": "Generic match performance analysis and player statistics, which falls under tactical analysis and player ratings."
+      },
+      "title:41 final-third passes four chances created liverpool star produces attacking masterclass against aston villa": {
+        "count": 1,
+        "title": "41 final-third passes, four chances created: Liverpool star produces attacking masterclass against Aston Villa",
+        "link": "https://www.caughtoffside.com/2026/12/30/florian-wirtz-incredible-stats-liverpool-aston-villa-masterclass",
+        "last_score": 53,
+        "last_reason": "Generic match performance analysis and player statistics, which falls under tactical analysis and player ratings."
       }
     },
     "blacklist": {
@@ -51313,6 +51327,42 @@
         "link": "https://frenchfootballweekly.com/2026/12/30/mercato-ol-a-french-striker-in-the-sights",
         "rejections": 2,
         "reason": "Vague transfer speculation regarding an unnamed French striker."
+      },
+      "url:https://www.bbc.co.uk/sport/football/videos/ck244317813zo": {
+        "title": "'I was furious' - Jaissle criticises fourth official over Burn red card",
+        "link": "https://www.bbc.co.uk/sport/football/videos/ck244317813zo",
+        "rejections": 2,
+        "reason": "Routine post-match manager complaint about a refereeing decision and a red card, lacking sufficient overall news significance."
+      },
+      "title:i was furious - jaissle criticises fourth official over burn red card": {
+        "title": "'I was furious' - Jaissle criticises fourth official over Burn red card",
+        "link": "https://www.bbc.co.uk/sport/football/videos/ck244317813zo",
+        "rejections": 2,
+        "reason": "Routine post-match manager complaint about a refereeing decision and a red card, lacking sufficient overall news significance."
+      },
+      "url:https://www.bbc.co.uk/sport/football/videos/cxlyy26j2v56o": {
+        "title": "Thomas Frank post-match interview - Crystal Palace 0-2 Bournemouth",
+        "link": "https://www.bbc.co.uk/sport/football/videos/cxlyy26j2v56o",
+        "rejections": 2,
+        "reason": "Routine post-match manager interview."
+      },
+      "title:thomas frank post-match interview - crystal palace 0-2 bournemouth": {
+        "title": "Thomas Frank post-match interview - Crystal Palace 0-2 Bournemouth",
+        "link": "https://www.bbc.co.uk/sport/football/videos/cxlyy26j2v56o",
+        "rejections": 2,
+        "reason": "Routine post-match manager interview."
+      },
+      "url:https://www.bbc.co.uk/sport/football/videos/cqx220gnrypzo": {
+        "title": "Marco Rose post-match interview - Crystal Palace 0-2 Bournemouth",
+        "link": "https://www.bbc.co.uk/sport/football/videos/cqx220gnrypzo",
+        "rejections": 2,
+        "reason": "Routine post-match manager interview."
+      },
+      "title:marco rose post-match interview - crystal palace 0-2 bournemouth": {
+        "title": "Marco Rose post-match interview - Crystal Palace 0-2 Bournemouth",
+        "link": "https://www.bbc.co.uk/sport/football/videos/cqx220gnrypzo",
+        "rejections": 2,
+        "reason": "Routine post-match manager interview."
       }
     }
   },
