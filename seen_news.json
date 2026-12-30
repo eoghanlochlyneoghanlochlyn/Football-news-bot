@@ -27337,18 +27337,18 @@
         "last_reason": "Report covers routine transfer speculation and interest regarding John Stones without a confirmed agreement."
       },
       "url:https://www.bbc.co.uk/sport/football/articles/cm755dweyy73o": {
-        "count": 1,
+        "count": 2,
         "title": "Picked ahead of Welbeck and Estevao - who is Chelsea teenager Ezenwata?",
         "link": "https://www.bbc.co.uk/sport/football/articles/cm755dweyy73o",
         "last_score": 53,
-        "last_reason": "Profile piece and speculation about a teenager's selection, lacking major decisive news."
+        "last_reason": "Focuses on a player profile and tactical selection query rather than a major definitive club decision or transfer."
       },
       "title:picked ahead of welbeck and estevao - who is chelsea teenager ezenwata": {
-        "count": 1,
+        "count": 2,
         "title": "Picked ahead of Welbeck and Estevao - who is Chelsea teenager Ezenwata?",
         "link": "https://www.bbc.co.uk/sport/football/articles/cm755dweyy73o",
         "last_score": 53,
-        "last_reason": "Profile piece and speculation about a teenager's selection, lacking major decisive news."
+        "last_reason": "Focuses on a player profile and tactical selection query rather than a major definitive club decision or transfer."
       }
     },
     "blacklist": {
@@ -50139,6 +50139,18 @@
         "link": "https://www.caughtoffside.com/2026/12/30/manchester-united-face-everton-competition-for-32-year-old-bargain-signing-in-january",
         "rejections": 2,
         "reason": "Report covers routine transfer speculation and interest regarding John Stones without a confirmed agreement."
+      },
+      "url:https://www.bbc.co.uk/sport/football/articles/cm755dweyy73o": {
+        "title": "Picked ahead of Welbeck and Estevao - who is Chelsea teenager Ezenwata?",
+        "link": "https://www.bbc.co.uk/sport/football/articles/cm755dweyy73o",
+        "rejections": 2,
+        "reason": "Focuses on a player profile and tactical selection query rather than a major definitive club decision or transfer."
+      },
+      "title:picked ahead of welbeck and estevao - who is chelsea teenager ezenwata": {
+        "title": "Picked ahead of Welbeck and Estevao - who is Chelsea teenager Ezenwata?",
+        "link": "https://www.bbc.co.uk/sport/football/articles/cm755dweyy73o",
+        "rejections": 2,
+        "reason": "Focuses on a player profile and tactical selection query rather than a major definitive club decision or transfer."
       }
     }
   },
