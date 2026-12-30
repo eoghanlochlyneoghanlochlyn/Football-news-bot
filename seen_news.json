@@ -24467,18 +24467,32 @@
         "last_reason": "The article discusses a speculative desire or dream by Qatar to organize a match, lacking any official confirmation, signed agreement, or concrete negotiation."
       },
       "url:https://www.fourfourtwo.com/quiz/quickfire-quiz-278": {
-        "count": 1,
+        "count": 2,
         "title": "Quickfire Quiz 278: Can you answer 10 questions in 90 seconds?",
         "link": "https://www.fourfourtwo.com/quiz/quickfire-quiz-278",
         "last_score": 0,
-        "last_reason": "This is a routine football trivia quiz and promotional content, which is explicitly excluded from publication."
+        "last_reason": "This is a routine football trivia quiz and does not contain any news value."
       },
       "title:quickfire quiz 278 can you answer 10 questions in 90 seconds": {
-        "count": 1,
+        "count": 2,
         "title": "Quickfire Quiz 278: Can you answer 10 questions in 90 seconds?",
         "link": "https://www.fourfourtwo.com/quiz/quickfire-quiz-278",
         "last_score": 0,
-        "last_reason": "This is a routine football trivia quiz and promotional content, which is explicitly excluded from publication."
+        "last_reason": "This is a routine football trivia quiz and does not contain any news value."
+      },
+      "url:https://www.footballfancast.com/instead-of-nusa-arsenal-actively-working-to-sign-manzambi": {
+        "count": 1,
+        "title": "Instead of Nusa: Arsenal actively working to sign £84m Tzolis upgrade",
+        "link": "https://www.footballfancast.com/instead-of-nusa-arsenal-actively-working-to-sign-manzambi",
+        "last_score": 53,
+        "last_reason": "The summary relies on vague transfer speculation regarding Arsenal's interest in a player without official bids, confirmed negotiations, or a completed deal."
+      },
+      "title:instead of nusa arsenal actively working to sign £84m tzolis upgrade": {
+        "count": 1,
+        "title": "Instead of Nusa: Arsenal actively working to sign £84m Tzolis upgrade",
+        "link": "https://www.footballfancast.com/instead-of-nusa-arsenal-actively-working-to-sign-manzambi",
+        "last_score": 53,
+        "last_reason": "The summary relies on vague transfer speculation regarding Arsenal's interest in a player without official bids, confirmed negotiations, or a completed deal."
       }
     },
     "blacklist": {
@@ -44881,6 +44895,18 @@
         "link": "https://frenchfootballweekly.com/2026/12/30/liga-qatar-dreams-of-organizing-a-clasico-between-real-madrid-and-barca",
         "rejections": 2,
         "reason": "The article discusses a speculative desire or dream by Qatar to organize a match, lacking any official confirmation, signed agreement, or concrete negotiation."
+      },
+      "url:https://www.fourfourtwo.com/quiz/quickfire-quiz-278": {
+        "title": "Quickfire Quiz 278: Can you answer 10 questions in 90 seconds?",
+        "link": "https://www.fourfourtwo.com/quiz/quickfire-quiz-278",
+        "rejections": 2,
+        "reason": "This is a routine football trivia quiz and does not contain any news value."
+      },
+      "title:quickfire quiz 278 can you answer 10 questions in 90 seconds": {
+        "title": "Quickfire Quiz 278: Can you answer 10 questions in 90 seconds?",
+        "link": "https://www.fourfourtwo.com/quiz/quickfire-quiz-278",
+        "rejections": 2,
+        "reason": "This is a routine football trivia quiz and does not contain any news value."
       }
     }
   },
