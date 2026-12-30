@@ -26371,18 +26371,32 @@
         "last_reason": "Speculative report regarding potential future transfer targets by an incoming director."
       },
       "url:https://www.caughtoffside.com/2026/12/30/man-united-interested-in-ollie-watkins-transfer-says-romano": {
-        "count": 1,
+        "count": 2,
         "title": "“We have to mention…” – Fabrizio Romano teases potential Man United transfer deal",
         "link": "https://www.caughtoffside.com/2026/12/30/man-united-interested-in-ollie-watkins-transfer-says-romano",
-        "last_score": 68,
-        "last_reason": "Reports of general interest and internal discussions without any concrete bid or completed deal."
+        "last_score": 58,
+        "last_reason": "Routine transfer speculation and internal appreciation mention, with the article itself noting the deal looks difficult."
       },
       "title:we have to mention… – fabrizio romano teases potential man united transfer deal": {
-        "count": 1,
+        "count": 2,
         "title": "“We have to mention…” – Fabrizio Romano teases potential Man United transfer deal",
         "link": "https://www.caughtoffside.com/2026/12/30/man-united-interested-in-ollie-watkins-transfer-says-romano",
-        "last_score": 68,
-        "last_reason": "Reports of general interest and internal discussions without any concrete bid or completed deal."
+        "last_score": 58,
+        "last_reason": "Routine transfer speculation and internal appreciation mention, with the article itself noting the deal looks difficult."
+      },
+      "url:https://www.football365.com/news/man-utd-told-how-sign-nico-schlotterbeck-january-fabrizio-romano-reveals-crazy-update": {
+        "count": 1,
+        "title": "Man Utd told how to sign Nico Schlotterbeck in January as Fabrizio Romano reveals ‘crazy’ update",
+        "link": "https://www.football365.com/news/man-utd-told-how-sign-nico-schlotterbeck-january-fabrizio-romano-reveals-crazy-update",
+        "last_score": 48,
+        "last_reason": "Vague summary lacking concrete details on bids, agreements, or decisive negotiations for Nico Schlotterbeck."
+      },
+      "title:man utd told how to sign nico schlotterbeck in january as fabrizio romano reveals crazy update": {
+        "count": 1,
+        "title": "Man Utd told how to sign Nico Schlotterbeck in January as Fabrizio Romano reveals ‘crazy’ update",
+        "link": "https://www.football365.com/news/man-utd-told-how-sign-nico-schlotterbeck-january-fabrizio-romano-reveals-crazy-update",
+        "last_score": 48,
+        "last_reason": "Vague summary lacking concrete details on bids, agreements, or decisive negotiations for Nico Schlotterbeck."
       }
     },
     "blacklist": {
@@ -48381,6 +48395,18 @@
         "link": "https://www.football365.com/news/tottenham-four-signings-inter-milan-ausilio-thuram-esposito",
         "rejections": 2,
         "reason": "Speculative report regarding potential future transfer targets by an incoming director."
+      },
+      "url:https://www.caughtoffside.com/2026/12/30/man-united-interested-in-ollie-watkins-transfer-says-romano": {
+        "title": "“We have to mention…” – Fabrizio Romano teases potential Man United transfer deal",
+        "link": "https://www.caughtoffside.com/2026/12/30/man-united-interested-in-ollie-watkins-transfer-says-romano",
+        "rejections": 2,
+        "reason": "Routine transfer speculation and internal appreciation mention, with the article itself noting the deal looks difficult."
+      },
+      "title:we have to mention… – fabrizio romano teases potential man united transfer deal": {
+        "title": "“We have to mention…” – Fabrizio Romano teases potential Man United transfer deal",
+        "link": "https://www.caughtoffside.com/2026/12/30/man-united-interested-in-ollie-watkins-transfer-says-romano",
+        "rejections": 2,
+        "reason": "Routine transfer speculation and internal appreciation mention, with the article itself noting the deal looks difficult."
       }
     }
   },
@@ -50609,5 +50635,12 @@
     "source": "Football365",
     "published": "2026-12-30T14:23:15+00:00",
     "sent_at": "2026-12-30T14:26:36.167371+00:00"
+  },
+  "https://football-italia.net/french-as-psg-and-juventus-yildiz": {
+    "title": "French media sceptical as PSG and Juventus haggle over Yildiz",
+    "normalized_title": "french media sceptical as psg and juventus haggle over yildiz",
+    "source": "Football Italia",
+    "published": "2026-12-30T14:30:00+00:00",
+    "sent_at": "2026-12-30T14:32:06.144173+00:00"
   }
 }
