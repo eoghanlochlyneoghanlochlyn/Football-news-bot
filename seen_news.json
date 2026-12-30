@@ -24971,32 +24971,46 @@
         "last_reason": "Consists of a routine player quote expressing personal sentiment rather than any material news."
       },
       "url:https://www.caughtoffside.com/2026/12/30/liverpool-could-sanction-january-exit-for-out-of-favour-winger": {
-        "count": 1,
+        "count": 2,
         "title": "Liverpool could sanction January exit for out-of-favour winger struggling for minutes",
         "link": "https://www.caughtoffside.com/2026/12/30/liverpool-could-sanction-january-exit-for-out-of-favour-winger",
-        "last_score": 58,
-        "last_reason": "Involves preliminary agent discussions and tentative interest without any confirmed bid, advanced negotiation, or official agreement."
+        "last_score": 63,
+        "last_reason": "Speculative transfer report regarding a fringe player offering services to clubs, lacking a confirmed bid or official agreement."
       },
       "title:liverpool could sanction january exit for out-of-favour winger struggling for minutes": {
-        "count": 1,
+        "count": 2,
         "title": "Liverpool could sanction January exit for out-of-favour winger struggling for minutes",
         "link": "https://www.caughtoffside.com/2026/12/30/liverpool-could-sanction-january-exit-for-out-of-favour-winger",
-        "last_score": 58,
-        "last_reason": "Involves preliminary agent discussions and tentative interest without any confirmed bid, advanced negotiation, or official agreement."
+        "last_score": 63,
+        "last_reason": "Speculative transfer report regarding a fringe player offering services to clubs, lacking a confirmed bid or official agreement."
       },
       "url:https://football-italia.net/todays-papers-donnarumma-inter-chiesa-roma": {
-        "count": 1,
+        "count": 2,
         "title": "Today’s Papers – Donnarumma closer to Inter, Chiesa wants Roma move",
         "link": "https://football-italia.net/todays-papers-donnarumma-inter-chiesa-roma",
-        "last_score": 38,
-        "last_reason": "A general newspaper round-up containing various unverified transfer rumours and speculative links rather than confirmed news."
+        "last_score": 58,
+        "last_reason": "A press review roundup containing multiple unconfirmed transfer rumours and speculative reports without official confirmation."
       },
       "title:todays papers – donnarumma closer to inter chiesa wants roma move": {
-        "count": 1,
+        "count": 2,
         "title": "Today’s Papers – Donnarumma closer to Inter, Chiesa wants Roma move",
         "link": "https://football-italia.net/todays-papers-donnarumma-inter-chiesa-roma",
+        "last_score": 58,
+        "last_reason": "A press review roundup containing multiple unconfirmed transfer rumours and speculative reports without official confirmation."
+      },
+      "url:https://www.caughtoffside.com/2026/12/30/arsenal-player-urged-to-leave-real-madrid-or-barca": {
+        "count": 1,
+        "title": "‘He can do everything’ – Arsenal player urged to leave for a move to Real Madrid or Barca",
+        "link": "https://www.caughtoffside.com/2026/12/30/arsenal-player-urged-to-leave-real-madrid-or-barca",
         "last_score": 38,
-        "last_reason": "A general newspaper round-up containing various unverified transfer rumours and speculative links rather than confirmed news."
+        "last_reason": "Generic opinion and punditry commentary from a former player suggesting a move to another club, containing no actual transfer news."
+      },
+      "title:he can do everything – arsenal player urged to leave for a move to real madrid or barca": {
+        "count": 1,
+        "title": "‘He can do everything’ – Arsenal player urged to leave for a move to Real Madrid or Barca",
+        "link": "https://www.caughtoffside.com/2026/12/30/arsenal-player-urged-to-leave-real-madrid-or-barca",
+        "last_score": 38,
+        "last_reason": "Generic opinion and punditry commentary from a former player suggesting a move to another club, containing no actual transfer news."
       }
     },
     "blacklist": {
@@ -45819,6 +45833,30 @@
         "link": "https://frenchfootballweekly.com/2026/12/30/lucas-hernandez-psg-its-the-best-club-of-my-career",
         "rejections": 2,
         "reason": "Consists of a routine player quote expressing personal sentiment rather than any material news."
+      },
+      "url:https://www.caughtoffside.com/2026/12/30/liverpool-could-sanction-january-exit-for-out-of-favour-winger": {
+        "title": "Liverpool could sanction January exit for out-of-favour winger struggling for minutes",
+        "link": "https://www.caughtoffside.com/2026/12/30/liverpool-could-sanction-january-exit-for-out-of-favour-winger",
+        "rejections": 2,
+        "reason": "Speculative transfer report regarding a fringe player offering services to clubs, lacking a confirmed bid or official agreement."
+      },
+      "title:liverpool could sanction january exit for out-of-favour winger struggling for minutes": {
+        "title": "Liverpool could sanction January exit for out-of-favour winger struggling for minutes",
+        "link": "https://www.caughtoffside.com/2026/12/30/liverpool-could-sanction-january-exit-for-out-of-favour-winger",
+        "rejections": 2,
+        "reason": "Speculative transfer report regarding a fringe player offering services to clubs, lacking a confirmed bid or official agreement."
+      },
+      "url:https://football-italia.net/todays-papers-donnarumma-inter-chiesa-roma": {
+        "title": "Today’s Papers – Donnarumma closer to Inter, Chiesa wants Roma move",
+        "link": "https://football-italia.net/todays-papers-donnarumma-inter-chiesa-roma",
+        "rejections": 2,
+        "reason": "A press review roundup containing multiple unconfirmed transfer rumours and speculative reports without official confirmation."
+      },
+      "title:todays papers – donnarumma closer to inter chiesa wants roma move": {
+        "title": "Today’s Papers – Donnarumma closer to Inter, Chiesa wants Roma move",
+        "link": "https://football-italia.net/todays-papers-donnarumma-inter-chiesa-roma",
+        "rejections": 2,
+        "reason": "A press review roundup containing multiple unconfirmed transfer rumours and speculative reports without official confirmation."
       }
     }
   },
