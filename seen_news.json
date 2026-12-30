@@ -24495,18 +24495,32 @@
         "last_reason": "The item discusses speculative transfer interest without an official bid, confirmed agreement, or decisive negotiation."
       },
       "url:https://www.footballfancast.com/pochs-own-rvp-one-of-the-best-cfs-in-the-pl-wants-to-join-man-utd": {
-        "count": 1,
+        "count": 2,
         "title": "Poch’s own RVP: “One of the best CFs in the PL” wants to join Man Utd",
         "link": "https://www.footballfancast.com/pochs-own-rvp-one-of-the-best-cfs-in-the-pl-wants-to-join-man-utd",
         "last_score": 48,
-        "last_reason": "The summary relies on vague speculation about a player wanting to join Manchester United without confirmed talks or official bids."
+        "last_reason": "Speculative transfer report based on general interest and subjective commentary without concrete bids or negotiations."
       },
       "title:pochs own rvp one of the best cfs in the pl wants to join man utd": {
-        "count": 1,
+        "count": 2,
         "title": "Poch’s own RVP: “One of the best CFs in the PL” wants to join Man Utd",
         "link": "https://www.footballfancast.com/pochs-own-rvp-one-of-the-best-cfs-in-the-pl-wants-to-join-man-utd",
         "last_score": 48,
-        "last_reason": "The summary relies on vague speculation about a player wanting to join Manchester United without confirmed talks or official bids."
+        "last_reason": "Speculative transfer report based on general interest and subjective commentary without concrete bids or negotiations."
+      },
+      "url:https://thehardtackle.com/transfer-news/2026/12/30/chelsea-have-no-interest-in-offloading-wesley-fofana-despite-recent-controversy": {
+        "count": 1,
+        "title": "Chelsea have no interest in offloading Wesley Fofana despite recent controversy",
+        "link": "https://thehardtackle.com/transfer-news/2026/12/30/chelsea-have-no-interest-in-offloading-wesley-fofana-despite-recent-controversy",
+        "last_score": 58,
+        "last_reason": "Vague report about a club having no intention to sell a player amid minor controversy, representing routine club stance rather than major news."
+      },
+      "title:chelsea have no interest in offloading wesley fofana despite recent controversy": {
+        "count": 1,
+        "title": "Chelsea have no interest in offloading Wesley Fofana despite recent controversy",
+        "link": "https://thehardtackle.com/transfer-news/2026/12/30/chelsea-have-no-interest-in-offloading-wesley-fofana-despite-recent-controversy",
+        "last_score": 58,
+        "last_reason": "Vague report about a club having no intention to sell a player amid minor controversy, representing routine club stance rather than major news."
       }
     },
     "blacklist": {
@@ -44933,15 +44947,20 @@
         "link": "https://www.footballfancast.com/instead-of-nusa-arsenal-actively-working-to-sign-manzambi",
         "rejections": 2,
         "reason": "The item discusses speculative transfer interest without an official bid, confirmed agreement, or decisive negotiation."
+      },
+      "url:https://www.footballfancast.com/pochs-own-rvp-one-of-the-best-cfs-in-the-pl-wants-to-join-man-utd": {
+        "title": "Poch’s own RVP: “One of the best CFs in the PL” wants to join Man Utd",
+        "link": "https://www.footballfancast.com/pochs-own-rvp-one-of-the-best-cfs-in-the-pl-wants-to-join-man-utd",
+        "rejections": 2,
+        "reason": "Speculative transfer report based on general interest and subjective commentary without concrete bids or negotiations."
+      },
+      "title:pochs own rvp one of the best cfs in the pl wants to join man utd": {
+        "title": "Poch’s own RVP: “One of the best CFs in the PL” wants to join Man Utd",
+        "link": "https://www.footballfancast.com/pochs-own-rvp-one-of-the-best-cfs-in-the-pl-wants-to-join-man-utd",
+        "rejections": 2,
+        "reason": "Speculative transfer report based on general interest and subjective commentary without concrete bids or negotiations."
       }
     }
-  },
-  "https://www.cbssports.com/soccer/news/gennaro-gattuso-comeback-reaches-new-heights-lazio-2-1-supercoppa-italiana-win-over-inter": {
-    "title": "Gennaro Gattuso's comeback reaches new heights with Lazio's 2-1 Supercoppa Italiana win over Inter",
-    "normalized_title": "gennaro gattusos comeback reaches new heights with lazios 2-1 supercoppa italiana win over inter",
-    "source": "CBS Sports",
-    "published": "2026-12-23T00:42:47+00:00",
-    "sent_at": "2026-12-23T01:31:21.477395+00:00"
   },
   "https://thehardtackle.com/transfer-news/2026/12/23/richarlison-agrees-to-join-trabzonspor-first-part-of-medical-complete": {
     "title": "Richarlison agrees to join Trabzonspor, first part of medical complete",
@@ -47035,5 +47054,19 @@
     "source": "BBC Sport",
     "published": "2026-12-29T23:12:26+00:00",
     "sent_at": "2026-12-29T23:21:06.328502+00:00"
+  },
+  "https://thehardtackle.com/transfer-news/2026/12/30/roberto-fernandez-snubs-everton-for-espanyol-stay-manchester-united-also-set-to-miss-out": {
+    "title": "Roberto Fernandez snubs Everton for Espanyol stay, Manchester United also set to miss out",
+    "normalized_title": "roberto fernandez snubs everton for espanyol stay manchester united also set to miss out",
+    "source": "The Hard Tackle",
+    "published": "2026-12-30T05:52:36+00:00",
+    "sent_at": "2026-12-30T06:21:18.853237+00:00"
+  },
+  "https://frenchfootballweekly.com/2026/12/30/aston-villa-unai-emery-confirms-alejandro-garnachos-desire-to-leave": {
+    "title": "Aston Villa: Unai Emery confirms Alejandro Garnacho’s desire to leave",
+    "normalized_title": "aston villa unai emery confirms alejandro garnachos desire to leave",
+    "source": "French Football Weekly",
+    "published": "2026-12-30T06:20:21+00:00",
+    "sent_at": "2026-12-30T06:21:26.157884+00:00"
   }
 }
