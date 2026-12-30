@@ -25615,18 +25615,46 @@
         "last_reason": "Early-stage admiration and routine transfer speculation without any concrete bid or advanced talks."
       },
       "url:https://football-italia.net/woltemade-juventus-spalletti-kolo-klopp-liv": {
-        "count": 1,
+        "count": 2,
         "title": "Woltemade on Juventus goals, Spalletti, Kolo Muani and how Klopp made Liverpool ‘so great’",
         "link": "https://football-italia.net/woltemade-juventus-spalletti-kolo-klopp-liv",
         "last_score": 58,
-        "last_reason": "Routine player interview discussing tactics, personal style, and general career thoughts, lacking a major definitive club decision or new official transfer action."
+        "last_reason": "Routine player interview discussing tactical preferences and general opinions without major news value."
       },
       "title:woltemade on juventus goals spalletti kolo muani and how klopp made liverpool so great": {
-        "count": 1,
+        "count": 2,
         "title": "Woltemade on Juventus goals, Spalletti, Kolo Muani and how Klopp made Liverpool ‘so great’",
         "link": "https://football-italia.net/woltemade-juventus-spalletti-kolo-klopp-liv",
         "last_score": 58,
-        "last_reason": "Routine player interview discussing tactics, personal style, and general career thoughts, lacking a major definitive club decision or new official transfer action."
+        "last_reason": "Routine player interview discussing tactical preferences and general opinions without major news value."
+      },
+      "url:https://www.transfermarkt.co.uk/premier-league-transfer-latest-man-utd-ready-to-cash-in-amad-diallo-spurs-track-oscar-gloukh/view/news/488436": {
+        "count": 1,
+        "title": "Premier League transfer LATEST: Man Utd ready to cash in Amad Diallo, Spurs track Oscar Gloukh",
+        "link": "https://www.transfermarkt.co.uk/premier-league-transfer-latest-man-utd-ready-to-cash-in-amad-diallo-spurs-track-oscar-gloukh/view/news/488436",
+        "last_score": 53,
+        "last_reason": "Routine transfer speculation and recycled rumors about Manchester United and Tottenham."
+      },
+      "title:premier league transfer latest man utd ready to cash in amad diallo spurs track oscar gloukh": {
+        "count": 1,
+        "title": "Premier League transfer LATEST: Man Utd ready to cash in Amad Diallo, Spurs track Oscar Gloukh",
+        "link": "https://www.transfermarkt.co.uk/premier-league-transfer-latest-man-utd-ready-to-cash-in-amad-diallo-spurs-track-oscar-gloukh/view/news/488436",
+        "last_score": 53,
+        "last_reason": "Routine transfer speculation and recycled rumors about Manchester United and Tottenham."
+      },
+      "url:https://as.com/futbol/con-el-espanyol-entre-ceja-y-ceja-f202612-n": {
+        "count": 1,
+        "title": "Con el Espanyol entre ceja y ceja",
+        "link": "https://as.com/futbol/con-el-espanyol-entre-ceja-y-ceja-f202612-n",
+        "last_score": 30,
+        "last_reason": "General match preview and routine commentary about a rivalry game ahead of a fixture."
+      },
+      "title:con el espanyol entre ceja y ceja": {
+        "count": 1,
+        "title": "Con el Espanyol entre ceja y ceja",
+        "link": "https://as.com/futbol/con-el-espanyol-entre-ceja-y-ceja-f202612-n",
+        "last_score": 30,
+        "last_reason": "General match preview and routine commentary about a rivalry game ahead of a fixture."
       }
     },
     "blacklist": {
@@ -47001,6 +47029,18 @@
         "link": "https://www.caughtoffside.com/2026/12/30/chelsea-eye-harrison-armstrong-transfer-from-everton",
         "rejections": 2,
         "reason": "Early-stage admiration and routine transfer speculation without any concrete bid or advanced talks."
+      },
+      "url:https://football-italia.net/woltemade-juventus-spalletti-kolo-klopp-liv": {
+        "title": "Woltemade on Juventus goals, Spalletti, Kolo Muani and how Klopp made Liverpool ‘so great’",
+        "link": "https://football-italia.net/woltemade-juventus-spalletti-kolo-klopp-liv",
+        "rejections": 2,
+        "reason": "Routine player interview discussing tactical preferences and general opinions without major news value."
+      },
+      "title:woltemade on juventus goals spalletti kolo muani and how klopp made liverpool so great": {
+        "title": "Woltemade on Juventus goals, Spalletti, Kolo Muani and how Klopp made Liverpool ‘so great’",
+        "link": "https://football-italia.net/woltemade-juventus-spalletti-kolo-klopp-liv",
+        "rejections": 2,
+        "reason": "Routine player interview discussing tactical preferences and general opinions without major news value."
       }
     }
   },
