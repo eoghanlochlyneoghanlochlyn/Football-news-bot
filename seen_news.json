@@ -27323,18 +27323,18 @@
         "last_reason": "Chelsea banning players from playing Fantasy Premier League is an interesting internal club restriction, but falls below the major news threshold."
       },
       "url:https://www.caughtoffside.com/2026/12/30/manchester-united-face-everton-competition-for-32-year-old-bargain-signing-in-january": {
-        "count": 1,
+        "count": 2,
         "title": "Manchester United face Everton competition for 32-year-old bargain signing in January",
         "link": "https://www.caughtoffside.com/2026/12/30/manchester-united-face-everton-competition-for-32-year-old-bargain-signing-in-january",
         "last_score": 68,
-        "last_reason": "Recycled transfer speculation and vague interest regarding John Stones potentially leaving Inter Milan."
+        "last_reason": "Report covers routine transfer speculation and interest regarding John Stones without a confirmed agreement."
       },
       "title:manchester united face everton competition for 32-year-old bargain signing in january": {
-        "count": 1,
+        "count": 2,
         "title": "Manchester United face Everton competition for 32-year-old bargain signing in January",
         "link": "https://www.caughtoffside.com/2026/12/30/manchester-united-face-everton-competition-for-32-year-old-bargain-signing-in-january",
         "last_score": 68,
-        "last_reason": "Recycled transfer speculation and vague interest regarding John Stones potentially leaving Inter Milan."
+        "last_reason": "Report covers routine transfer speculation and interest regarding John Stones without a confirmed agreement."
       }
     },
     "blacklist": {
@@ -50113,6 +50113,18 @@
         "link": "https://football-italia.net/como-chief-big-clubs-chased-fabregas",
         "rejections": 2,
         "reason": "Routine interview comments praising a manager and discussing past interest, lacking an immediate concrete news event."
+      },
+      "url:https://www.caughtoffside.com/2026/12/30/manchester-united-face-everton-competition-for-32-year-old-bargain-signing-in-january": {
+        "title": "Manchester United face Everton competition for 32-year-old bargain signing in January",
+        "link": "https://www.caughtoffside.com/2026/12/30/manchester-united-face-everton-competition-for-32-year-old-bargain-signing-in-january",
+        "rejections": 2,
+        "reason": "Report covers routine transfer speculation and interest regarding John Stones without a confirmed agreement."
+      },
+      "title:manchester united face everton competition for 32-year-old bargain signing in january": {
+        "title": "Manchester United face Everton competition for 32-year-old bargain signing in January",
+        "link": "https://www.caughtoffside.com/2026/12/30/manchester-united-face-everton-competition-for-32-year-old-bargain-signing-in-january",
+        "rejections": 2,
+        "reason": "Report covers routine transfer speculation and interest regarding John Stones without a confirmed agreement."
       }
     }
   },
