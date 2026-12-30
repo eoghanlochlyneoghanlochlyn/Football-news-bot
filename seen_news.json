@@ -24733,32 +24733,60 @@
         "last_reason": "Vague transfer interest and contact between clubs for Igor Matanovic without concrete negotiations or a completed deal."
       },
       "url:https://thehardtackle.com/transfer-news/2026/12/30/arsenal-hold-preliminary-talks-to-sign-johan-manzambi": {
-        "count": 1,
+        "count": 2,
         "title": "Arsenal hold preliminary talks to sign Johan Manzambi",
         "link": "https://thehardtackle.com/transfer-news/2026/12/30/arsenal-hold-preliminary-talks-to-sign-johan-manzambi",
-        "last_score": 58,
-        "last_reason": "Vague preliminary transfer talks without a finalized agreement or major development."
+        "last_score": 48,
+        "last_reason": "Vague preliminary transfer talks lacking concrete agreement or official status."
       },
       "title:arsenal hold preliminary talks to sign johan manzambi": {
-        "count": 1,
+        "count": 2,
         "title": "Arsenal hold preliminary talks to sign Johan Manzambi",
         "link": "https://thehardtackle.com/transfer-news/2026/12/30/arsenal-hold-preliminary-talks-to-sign-johan-manzambi",
-        "last_score": 58,
-        "last_reason": "Vague preliminary transfer talks without a finalized agreement or major development."
+        "last_score": 48,
+        "last_reason": "Vague preliminary transfer talks lacking concrete agreement or official status."
       },
       "url:https://www.caughtoffside.com/2026/12/30/latest-arsenal-handed-major-challenge-attacker-yildiz": {
-        "count": 1,
+        "count": 2,
         "title": "Latest: Arsenal handed major challenge in pursuit of €120m attacker Yildiz",
         "link": "https://www.caughtoffside.com/2026/12/30/latest-arsenal-handed-major-challenge-attacker-yildiz",
         "last_score": 68,
-        "last_reason": "Routine transfer competition and speculation regarding interest in Juventus forward Kenan Yildiz."
+        "last_reason": "Speculative transfer competition report involving Arsenal and PSG for Kenan Yildiz."
       },
       "title:latest arsenal handed major challenge in pursuit of €120m attacker yildiz": {
-        "count": 1,
+        "count": 2,
         "title": "Latest: Arsenal handed major challenge in pursuit of €120m attacker Yildiz",
         "link": "https://www.caughtoffside.com/2026/12/30/latest-arsenal-handed-major-challenge-attacker-yildiz",
         "last_score": 68,
-        "last_reason": "Routine transfer competition and speculation regarding interest in Juventus forward Kenan Yildiz."
+        "last_reason": "Speculative transfer competition report involving Arsenal and PSG for Kenan Yildiz."
+      },
+      "url:https://www.caughtoffside.com/2026/12/30/chelsea-make-wesley-fofana-transfer-decision": {
+        "count": 1,
+        "title": "Chelsea decide transfer stance for star who’s fallen out of favour with Xabi Alonso",
+        "link": "https://www.caughtoffside.com/2026/12/30/chelsea-make-wesley-fofana-transfer-decision",
+        "last_score": 63,
+        "last_reason": "Routine transfer speculation regarding a potential permanent exit for Wesley Fofana."
+      },
+      "title:chelsea decide transfer stance for star whos fallen out of favour with xabi alonso": {
+        "count": 1,
+        "title": "Chelsea decide transfer stance for star who’s fallen out of favour with Xabi Alonso",
+        "link": "https://www.caughtoffside.com/2026/12/30/chelsea-make-wesley-fofana-transfer-decision",
+        "last_score": 63,
+        "last_reason": "Routine transfer speculation regarding a potential permanent exit for Wesley Fofana."
+      },
+      "url:https://www.football365.com/news/man-utd-matanovic-freiburg-transfer-bayern-munich": {
+        "count": 1,
+        "title": "Record-equalling Man Utd transfer takes shape for striker with rivals ‘quite far behind’",
+        "link": "https://www.football365.com/news/man-utd-matanovic-freiburg-transfer-bayern-munich",
+        "last_score": 58,
+        "last_reason": "Preliminary transfer speculation regarding a potential move for Freiburg striker Igor Matanovic."
+      },
+      "title:record-equalling man utd transfer takes shape for striker with rivals quite far behind": {
+        "count": 1,
+        "title": "Record-equalling Man Utd transfer takes shape for striker with rivals ‘quite far behind’",
+        "link": "https://www.football365.com/news/man-utd-matanovic-freiburg-transfer-bayern-munich",
+        "last_score": 58,
+        "last_reason": "Preliminary transfer speculation regarding a potential move for Freiburg striker Igor Matanovic."
       }
     },
     "blacklist": {
@@ -45389,6 +45417,30 @@
         "link": "https://thehardtackle.com/transfer-news/2026/12/30/manchester-united-tottenham-in-contact-for-igor-matanovic-move",
         "rejections": 2,
         "reason": "Vague transfer interest and contact between clubs for Igor Matanovic without concrete negotiations or a completed deal."
+      },
+      "url:https://thehardtackle.com/transfer-news/2026/12/30/arsenal-hold-preliminary-talks-to-sign-johan-manzambi": {
+        "title": "Arsenal hold preliminary talks to sign Johan Manzambi",
+        "link": "https://thehardtackle.com/transfer-news/2026/12/30/arsenal-hold-preliminary-talks-to-sign-johan-manzambi",
+        "rejections": 2,
+        "reason": "Vague preliminary transfer talks lacking concrete agreement or official status."
+      },
+      "title:arsenal hold preliminary talks to sign johan manzambi": {
+        "title": "Arsenal hold preliminary talks to sign Johan Manzambi",
+        "link": "https://thehardtackle.com/transfer-news/2026/12/30/arsenal-hold-preliminary-talks-to-sign-johan-manzambi",
+        "rejections": 2,
+        "reason": "Vague preliminary transfer talks lacking concrete agreement or official status."
+      },
+      "url:https://www.caughtoffside.com/2026/12/30/latest-arsenal-handed-major-challenge-attacker-yildiz": {
+        "title": "Latest: Arsenal handed major challenge in pursuit of €120m attacker Yildiz",
+        "link": "https://www.caughtoffside.com/2026/12/30/latest-arsenal-handed-major-challenge-attacker-yildiz",
+        "rejections": 2,
+        "reason": "Speculative transfer competition report involving Arsenal and PSG for Kenan Yildiz."
+      },
+      "title:latest arsenal handed major challenge in pursuit of €120m attacker yildiz": {
+        "title": "Latest: Arsenal handed major challenge in pursuit of €120m attacker Yildiz",
+        "link": "https://www.caughtoffside.com/2026/12/30/latest-arsenal-handed-major-challenge-attacker-yildiz",
+        "rejections": 2,
+        "reason": "Speculative transfer competition report involving Arsenal and PSG for Kenan Yildiz."
       }
     }
   },
