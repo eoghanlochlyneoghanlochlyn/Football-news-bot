@@ -27183,18 +27183,32 @@
         "last_reason": "Routine match preview and confirmed lineups, which are excluded from coverage."
       },
       "url:https://www.101greatgoals.com/match-previews/premier-league-matches/ipswich-vs-chelsea-live-team-news-line-ups-where-to-watch-tv-channel-online-stream": {
-        "count": 1,
+        "count": 2,
         "title": "Ipswich vs Chelsea live: Confirmed teams and line ups in Premier League",
         "link": "https://www.101greatgoals.com/match-previews/premier-league-matches/ipswich-vs-chelsea-live-team-news-line-ups-where-to-watch-tv-channel-online-stream",
         "last_score": 18,
-        "last_reason": "Routine match preview and confirmed lineups, which are excluded from coverage."
+        "last_reason": "Match lineup/team news preview, explicitly excluded from publication."
       },
       "title:ipswich vs chelsea live confirmed teams and line ups in premier league": {
-        "count": 1,
+        "count": 2,
         "title": "Ipswich vs Chelsea live: Confirmed teams and line ups in Premier League",
         "link": "https://www.101greatgoals.com/match-previews/premier-league-matches/ipswich-vs-chelsea-live-team-news-line-ups-where-to-watch-tv-channel-online-stream",
         "last_score": 18,
-        "last_reason": "Routine match preview and confirmed lineups, which are excluded from coverage."
+        "last_reason": "Match lineup/team news preview, explicitly excluded from publication."
+      },
+      "url:https://bulinews.com/arsenal-eye-rieder-move": {
+        "count": 1,
+        "title": "Arsenal eye January move for Augsburg star",
+        "link": "https://bulinews.com/arsenal-eye-rieder-move",
+        "last_score": 48,
+        "last_reason": "Vague routine transfer rumor with no confirmed bid or advanced negotiation."
+      },
+      "title:arsenal eye january move for augsburg star": {
+        "count": 1,
+        "title": "Arsenal eye January move for Augsburg star",
+        "link": "https://bulinews.com/arsenal-eye-rieder-move",
+        "last_score": 48,
+        "last_reason": "Vague routine transfer rumor with no confirmed bid or advanced negotiation."
       }
     },
     "blacklist": {
@@ -49877,22 +49891,20 @@
         "link": "https://www.101greatgoals.com/football/premier-league/aston-villa-vs-liverpool-live-team-news-line-ups-where-to-watch-tv-channel-online-stream",
         "rejections": 2,
         "reason": "Routine match preview and confirmed lineups, which are excluded from coverage."
+      },
+      "url:https://www.101greatgoals.com/match-previews/premier-league-matches/ipswich-vs-chelsea-live-team-news-line-ups-where-to-watch-tv-channel-online-stream": {
+        "title": "Ipswich vs Chelsea live: Confirmed teams and line ups in Premier League",
+        "link": "https://www.101greatgoals.com/match-previews/premier-league-matches/ipswich-vs-chelsea-live-team-news-line-ups-where-to-watch-tv-channel-online-stream",
+        "rejections": 2,
+        "reason": "Match lineup/team news preview, explicitly excluded from publication."
+      },
+      "title:ipswich vs chelsea live confirmed teams and line ups in premier league": {
+        "title": "Ipswich vs Chelsea live: Confirmed teams and line ups in Premier League",
+        "link": "https://www.101greatgoals.com/match-previews/premier-league-matches/ipswich-vs-chelsea-live-team-news-line-ups-where-to-watch-tv-channel-online-stream",
+        "rejections": 2,
+        "reason": "Match lineup/team news preview, explicitly excluded from publication."
       }
     }
-  },
-  "https://football-italia.net/mastantuono-worry-fiorentina-real-madrid": {
-    "title": "Mastantuono worry sees Fiorentina and Real Madrid have crisis meeting",
-    "normalized_title": "mastantuono worry sees fiorentina and real madrid have crisis meeting",
-    "source": "Football Italia",
-    "published": "2026-12-23T19:06:33+00:00",
-    "sent_at": "2026-12-23T19:11:15.266898+00:00"
-  },
-  "https://bulinews.com/official-1-nurnberg-sign-argentine-prospect-felipe-obradovich": {
-    "title": "Official: 1.FC Nürnberg sign Argentine prospect Felipe Obradovich",
-    "normalized_title": "official 1fc nürnberg sign argentine prospect felipe obradovich",
-    "source": "Bulinews",
-    "published": "2026-12-23T19:08:00+00:00",
-    "sent_at": "2026-12-23T19:11:28.625129+00:00"
   },
   "https://football-italia.net/mastantuono-frustration-fiorentina-time": {
     "title": "Mastantuono frustration not reflected in Fiorentina playing time",
