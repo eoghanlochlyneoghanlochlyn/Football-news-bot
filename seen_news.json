@@ -25907,6 +25907,20 @@
         "link": "https://football-italia.net/donnarumma-man-city-benching-fuels-inter-links",
         "last_score": 68,
         "last_reason": "Speculation and informal talks regarding a potential summer move, with no active January deal."
+      },
+      "url:https://www.bbc.co.uk/sport/football/articles/cr1eenwx0y47o": {
+        "count": 1,
+        "title": "Freedman leaves role amid Premier League return links",
+        "link": "https://www.bbc.co.uk/sport/football/articles/cr1eenwx0y47o",
+        "last_score": 65,
+        "last_reason": "Dougie Freedman has left his role at Diriyah, but links to a Premier League return remain speculative."
+      },
+      "title:freedman leaves role amid premier league return links": {
+        "count": 1,
+        "title": "Freedman leaves role amid Premier League return links",
+        "link": "https://www.bbc.co.uk/sport/football/articles/cr1eenwx0y47o",
+        "last_score": 65,
+        "last_reason": "Dougie Freedman has left his role at Diriyah, but links to a Premier League return remain speculative."
       }
     },
     "blacklist": {
@@ -47535,27 +47549,6 @@
         "reason": "Speculation and informal talks regarding a potential summer move, with no active January deal."
       }
     }
-  },
-  "https://www.football365.com/news/tottenham-agreement-man-utd-target-spurs-accelerate-priority-first-2027-signing": {
-    "title": "Tottenham reach agreement with Man Utd target as Spurs ‘accelerate’ priority first 2027 signing",
-    "normalized_title": "tottenham reach agreement with man utd target as spurs accelerate priority first 2027 signing",
-    "source": "Football365",
-    "published": "2026-12-23T11:56:34+00:00",
-    "sent_at": "2026-12-23T12:06:06.523959+00:00"
-  },
-  "https://as.com/futbol/primera/oficial-marc-bernal-renovado-hasta-2031-f202612-n": {
-    "title": "Oficial: Marc Bernal, renovado hasta 2031",
-    "normalized_title": "oficial marc bernal renovado hasta 2031",
-    "source": "AS - Barcelona",
-    "published": "2026-12-23T12:03:31+00:00",
-    "sent_at": "2026-12-23T12:06:13.644932+00:00"
-  },
-  "https://football-italia.net/malen-could-become-romas-highest-paid-player": {
-    "title": "Malen could become Roma’s highest-paid player with new contract to fend off Man United",
-    "normalized_title": "malen could become romas highest-paid player with new contract to fend off man united",
-    "source": "Football Italia",
-    "published": "2026-12-23T11:56:02+00:00",
-    "sent_at": "2026-12-23T12:11:13.867866+00:00"
   },
   "https://frenchfootballweekly.com/2026/12/23/ac-milan-season-over-for-mario-gila": {
     "title": "AC Milan: season over for Mario Gila",
