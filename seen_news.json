@@ -25237,18 +25237,18 @@
         "last_reason": "Vague summary about a player facing fan anger following an interview, lacking concrete disciplinary or transfer action."
       },
       "url:https://as.com/futbol/primera/flick-lo-vuelve-a-hacer-recupera-al-mejor-kounde-f202612-n": {
-        "count": 1,
+        "count": 2,
         "title": "Flick lo vuelve a hacer: recupera al mejor Koundé",
         "link": "https://as.com/futbol/primera/flick-lo-vuelve-a-hacer-recupera-al-mejor-kounde-f202612-n",
-        "last_score": 25,
-        "last_reason": "Generic opinion and tactical praise article about a player's performance."
+        "last_score": 35,
+        "last_reason": "Generic opinion and tactical analysis piece about Hansi Flick and Jules Koundé's form."
       },
       "title:flick lo vuelve a hacer recupera al mejor koundé": {
-        "count": 1,
+        "count": 2,
         "title": "Flick lo vuelve a hacer: recupera al mejor Koundé",
         "link": "https://as.com/futbol/primera/flick-lo-vuelve-a-hacer-recupera-al-mejor-kounde-f202612-n",
-        "last_score": 25,
-        "last_reason": "Generic opinion and tactical praise article about a player's performance."
+        "last_score": 35,
+        "last_reason": "Generic opinion and tactical analysis piece about Hansi Flick and Jules Koundé's form."
       },
       "url:https://www.football365.com/news/rio-ngumoha-liverpool-deal-marcus-rashford-bayern-munich-man-utd": {
         "count": 1,
@@ -25265,18 +25265,18 @@
         "last_reason": "Relies on speculative reporting about closing in on a deal and shifting focus to other players without an official confirmation."
       },
       "url:https://www.football365.com/news/arsenal-transfer-declan-rice-leave-real-madrid-arnautovic": {
-        "count": 1,
+        "count": 2,
         "title": "Arsenal transfer: Declan Rice tipped to leave for Real Madrid: ‘You’re 100 per cent there’",
         "link": "https://www.football365.com/news/arsenal-transfer-declan-rice-leave-real-madrid-arnautovic",
-        "last_score": 48,
-        "last_reason": "Based on routine opinion and advice from a former teammate rather than concrete transfer news or official negotiations."
+        "last_score": 28,
+        "last_reason": "Generic opinion and pundit speculation about Declan Rice moving to Real Madrid."
       },
       "title:arsenal transfer declan rice tipped to leave for real madrid youre 100 per cent there": {
-        "count": 1,
+        "count": 2,
         "title": "Arsenal transfer: Declan Rice tipped to leave for Real Madrid: ‘You’re 100 per cent there’",
         "link": "https://www.football365.com/news/arsenal-transfer-declan-rice-leave-real-madrid-arnautovic",
-        "last_score": 48,
-        "last_reason": "Based on routine opinion and advice from a former teammate rather than concrete transfer news or official negotiations."
+        "last_score": 28,
+        "last_reason": "Generic opinion and pundit speculation about Declan Rice moving to Real Madrid."
       }
     },
     "blacklist": {
@@ -46315,6 +46315,30 @@
         "link": "https://frenchfootballweekly.com/2026/12/30/a-blue-from-deschamps-in-turmoil",
         "rejections": 2,
         "reason": "Vague summary about a player facing fan anger following an interview, lacking concrete disciplinary or transfer action."
+      },
+      "url:https://as.com/futbol/primera/flick-lo-vuelve-a-hacer-recupera-al-mejor-kounde-f202612-n": {
+        "title": "Flick lo vuelve a hacer: recupera al mejor Koundé",
+        "link": "https://as.com/futbol/primera/flick-lo-vuelve-a-hacer-recupera-al-mejor-kounde-f202612-n",
+        "rejections": 2,
+        "reason": "Generic opinion and tactical analysis piece about Hansi Flick and Jules Koundé's form."
+      },
+      "title:flick lo vuelve a hacer recupera al mejor koundé": {
+        "title": "Flick lo vuelve a hacer: recupera al mejor Koundé",
+        "link": "https://as.com/futbol/primera/flick-lo-vuelve-a-hacer-recupera-al-mejor-kounde-f202612-n",
+        "rejections": 2,
+        "reason": "Generic opinion and tactical analysis piece about Hansi Flick and Jules Koundé's form."
+      },
+      "url:https://www.football365.com/news/arsenal-transfer-declan-rice-leave-real-madrid-arnautovic": {
+        "title": "Arsenal transfer: Declan Rice tipped to leave for Real Madrid: ‘You’re 100 per cent there’",
+        "link": "https://www.football365.com/news/arsenal-transfer-declan-rice-leave-real-madrid-arnautovic",
+        "rejections": 2,
+        "reason": "Generic opinion and pundit speculation about Declan Rice moving to Real Madrid."
+      },
+      "title:arsenal transfer declan rice tipped to leave for real madrid youre 100 per cent there": {
+        "title": "Arsenal transfer: Declan Rice tipped to leave for Real Madrid: ‘You’re 100 per cent there’",
+        "link": "https://www.football365.com/news/arsenal-transfer-declan-rice-leave-real-madrid-arnautovic",
+        "rejections": 2,
+        "reason": "Generic opinion and pundit speculation about Declan Rice moving to Real Madrid."
       }
     }
   },
@@ -48473,5 +48497,19 @@
     "source": "FootballFanCast",
     "published": "2026-12-30T09:10:19+00:00",
     "sent_at": "2026-12-30T09:11:17.912515+00:00"
+  },
+  "https://www.football365.com/news/rio-ngumoha-liverpool-deal-marcus-rashford-bayern-munich-man-utd": {
+    "title": "Liverpool closing in on crucial Rio Ngumoha deal as Bayern Munich switch focus to Man Utd star",
+    "normalized_title": "liverpool closing in on crucial rio ngumoha deal as bayern munich switch focus to man utd star",
+    "source": "Football365",
+    "published": "2026-12-30T09:29:04+00:00",
+    "sent_at": "2026-12-30T09:36:18.826822+00:00"
+  },
+  "https://www.caughtoffside.com/2026/12/30/man-united-face-forest-competition-for-maxi-araujo-transfer": {
+    "title": "Talks held: Man United risk missing out on €40m transfer target to PL relegation rivals",
+    "normalized_title": "talks held man united risk missing out on €40m transfer target to pl relegation rivals",
+    "source": "CaughtOffside",
+    "published": "2026-12-30T09:34:29+00:00",
+    "sent_at": "2026-12-30T09:36:36.529898+00:00"
   }
 }
