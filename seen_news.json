@@ -24383,18 +24383,18 @@
         "last_reason": "This is a generic opinion piece and fan perspective about Leeds United's league position, lacking hard news value."
       },
       "url:https://as.com/futbol/primera/gerard-martin-trae-de-vuelta-el-perfil-bajo-f202612-n": {
-        "count": 1,
+        "count": 2,
         "title": "Gerard Martín trae de vuelta el perfil bajo",
         "link": "https://as.com/futbol/primera/gerard-martin-trae-de-vuelta-el-perfil-bajo-f202612-n",
         "last_score": 35,
-        "last_reason": "Generic profile and opinion piece about a player's character and progression, lacking a major concrete news event."
+        "last_reason": "This is a generic player profile and opinion piece about Gerard Martin's personality and progress, not a major club decision, official transfer, or significant news event."
       },
       "title:gerard martín trae de vuelta el perfil bajo": {
-        "count": 1,
+        "count": 2,
         "title": "Gerard Martín trae de vuelta el perfil bajo",
         "link": "https://as.com/futbol/primera/gerard-martin-trae-de-vuelta-el-perfil-bajo-f202612-n",
         "last_score": 35,
-        "last_reason": "Generic profile and opinion piece about a player's character and progression, lacking a major concrete news event."
+        "last_reason": "This is a generic player profile and opinion piece about Gerard Martin's personality and progress, not a major club decision, official transfer, or significant news event."
       }
     },
     "blacklist": {
@@ -44725,6 +44725,18 @@
         "link": "https://www.bbc.co.uk/sport/football/articles/cm3vvw70lek6o",
         "rejections": 2,
         "reason": "This is a speculative analysis piece and writer's opinion regarding Tottenham's need for a striker, not a confirmed transfer development."
+      },
+      "url:https://as.com/futbol/primera/gerard-martin-trae-de-vuelta-el-perfil-bajo-f202612-n": {
+        "title": "Gerard Martín trae de vuelta el perfil bajo",
+        "link": "https://as.com/futbol/primera/gerard-martin-trae-de-vuelta-el-perfil-bajo-f202612-n",
+        "rejections": 2,
+        "reason": "This is a generic player profile and opinion piece about Gerard Martin's personality and progress, not a major club decision, official transfer, or significant news event."
+      },
+      "title:gerard martín trae de vuelta el perfil bajo": {
+        "title": "Gerard Martín trae de vuelta el perfil bajo",
+        "link": "https://as.com/futbol/primera/gerard-martin-trae-de-vuelta-el-perfil-bajo-f202612-n",
+        "rejections": 2,
+        "reason": "This is a generic player profile and opinion piece about Gerard Martin's personality and progress, not a major club decision, official transfer, or significant news event."
       }
     }
   },
