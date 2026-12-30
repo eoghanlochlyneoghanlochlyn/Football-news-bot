@@ -25349,18 +25349,46 @@
         "last_reason": "Speculation and internal club reconsideration regarding transfer priorities based on recent performances, not an official club decision or signed deal."
       },
       "url:https://www.football365.com/news/conor-gallagher-sold-tottenham-roberto-de-zerbi-claims-dismissed": {
-        "count": 1,
+        "count": 2,
         "title": "Conor Gallagher ‘will’ be sold by Tottenham as De Zerbi claims dismissed by ex-scout",
         "link": "https://www.football365.com/news/conor-gallagher-sold-tottenham-roberto-de-zerbi-claims-dismissed",
-        "last_score": 40,
-        "last_reason": "Vague speculative claim about a future transfer based on opinion and commentary without concrete agreement details."
+        "last_score": 50,
+        "last_reason": "Speculative opinion piece regarding Conor Gallagher's future and dismissed scout claims, lacking official club action."
       },
       "title:conor gallagher will be sold by tottenham as de zerbi claims dismissed by ex-scout": {
-        "count": 1,
+        "count": 2,
         "title": "Conor Gallagher ‘will’ be sold by Tottenham as De Zerbi claims dismissed by ex-scout",
         "link": "https://www.football365.com/news/conor-gallagher-sold-tottenham-roberto-de-zerbi-claims-dismissed",
-        "last_score": 40,
-        "last_reason": "Vague speculative claim about a future transfer based on opinion and commentary without concrete agreement details."
+        "last_score": 50,
+        "last_reason": "Speculative opinion piece regarding Conor Gallagher's future and dismissed scout claims, lacking official club action."
+      },
+      "url:https://thehardtackle.com/transfer-news/2026/12/30/amad-diallo-increasingly-likely-to-leave-manchester-united-as-ac-milan-line-up-50-million-move": {
+        "count": 1,
+        "title": "Amad Diallo increasingly likely to leave Manchester United as AC Milan line up £50 million move",
+        "link": "https://thehardtackle.com/transfer-news/2026/12/30/amad-diallo-increasingly-likely-to-leave-manchester-united-as-ac-milan-line-up-50-million-move",
+        "last_score": 68,
+        "last_reason": "Vague transfer speculation regarding Amad Diallo without official club statements or concrete agreements."
+      },
+      "title:amad diallo increasingly likely to leave manchester united as ac milan line up £50 million move": {
+        "count": 1,
+        "title": "Amad Diallo increasingly likely to leave Manchester United as AC Milan line up £50 million move",
+        "link": "https://thehardtackle.com/transfer-news/2026/12/30/amad-diallo-increasingly-likely-to-leave-manchester-united-as-ac-milan-line-up-50-million-move",
+        "last_score": 68,
+        "last_reason": "Vague transfer speculation regarding Amad Diallo without official club statements or concrete agreements."
+      },
+      "url:https://thehardtackle.com/transfer-news/2026/12/30/djylian-nguessan-set-to-complete-liverpool-arrival-in-january": {
+        "count": 1,
+        "title": "Djylian N’Guessan set to complete Liverpool arrival in January",
+        "link": "https://thehardtackle.com/transfer-news/2026/12/30/djylian-nguessan-set-to-complete-liverpool-arrival-in-january",
+        "last_score": 63,
+        "last_reason": "Brief report of an impending youth player arrival without official confirmation from Liverpool."
+      },
+      "title:djylian nguessan set to complete liverpool arrival in january": {
+        "count": 1,
+        "title": "Djylian N’Guessan set to complete Liverpool arrival in January",
+        "link": "https://thehardtackle.com/transfer-news/2026/12/30/djylian-nguessan-set-to-complete-liverpool-arrival-in-january",
+        "last_score": 63,
+        "last_reason": "Brief report of an impending youth player arrival without official confirmation from Liverpool."
       }
     },
     "blacklist": {
@@ -46495,15 +46523,20 @@
         "link": "https://as.com/futbol/videos/es-una-de-las-obras-de-arte-mas-impactantes-de-lamine-yamal-en-un-entrenamiento-disfruten-porque-es-muy-top-f202612-v",
         "rejections": 2,
         "reason": "Routine training footage of a player scoring a goal, which falls under prohibited training updates."
+      },
+      "url:https://www.football365.com/news/conor-gallagher-sold-tottenham-roberto-de-zerbi-claims-dismissed": {
+        "title": "Conor Gallagher ‘will’ be sold by Tottenham as De Zerbi claims dismissed by ex-scout",
+        "link": "https://www.football365.com/news/conor-gallagher-sold-tottenham-roberto-de-zerbi-claims-dismissed",
+        "rejections": 2,
+        "reason": "Speculative opinion piece regarding Conor Gallagher's future and dismissed scout claims, lacking official club action."
+      },
+      "title:conor gallagher will be sold by tottenham as de zerbi claims dismissed by ex-scout": {
+        "title": "Conor Gallagher ‘will’ be sold by Tottenham as De Zerbi claims dismissed by ex-scout",
+        "link": "https://www.football365.com/news/conor-gallagher-sold-tottenham-roberto-de-zerbi-claims-dismissed",
+        "rejections": 2,
+        "reason": "Speculative opinion piece regarding Conor Gallagher's future and dismissed scout claims, lacking official club action."
       }
     }
-  },
-  "https://football-italia.net/chivu-not-at-immediate-risk-supercoppa-loss": {
-    "title": "Chivu not at immediate risk despite Supercoppa Italiana disappointment against Lazio",
-    "normalized_title": "chivu not at immediate risk despite supercoppa italiana disappointment against lazio",
-    "source": "Football Italia",
-    "published": "2026-12-23T09:54:10+00:00",
-    "sent_at": "2026-12-23T10:01:29.713396+00:00"
   },
   "https://www.caughtoffside.com/2026/12/23/five-clubs-monitoring-man-united-defender-january-shake-up": {
     "title": "Five clubs monitoring Man United defender as Pochettino considers January shake-up",
