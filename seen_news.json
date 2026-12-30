@@ -24509,18 +24509,32 @@
         "last_reason": "Speculative transfer report based on general interest and subjective commentary without concrete bids or negotiations."
       },
       "url:https://thehardtackle.com/transfer-news/2026/12/30/chelsea-have-no-interest-in-offloading-wesley-fofana-despite-recent-controversy": {
-        "count": 1,
+        "count": 2,
         "title": "Chelsea have no interest in offloading Wesley Fofana despite recent controversy",
         "link": "https://thehardtackle.com/transfer-news/2026/12/30/chelsea-have-no-interest-in-offloading-wesley-fofana-despite-recent-controversy",
-        "last_score": 58,
-        "last_reason": "Vague report about a club having no intention to sell a player amid minor controversy, representing routine club stance rather than major news."
+        "last_score": 53,
+        "last_reason": "Vague transfer/retention stance based on recycled rumors and unsupported speculation."
       },
       "title:chelsea have no interest in offloading wesley fofana despite recent controversy": {
-        "count": 1,
+        "count": 2,
         "title": "Chelsea have no interest in offloading Wesley Fofana despite recent controversy",
         "link": "https://thehardtackle.com/transfer-news/2026/12/30/chelsea-have-no-interest-in-offloading-wesley-fofana-despite-recent-controversy",
+        "last_score": 53,
+        "last_reason": "Vague transfer/retention stance based on recycled rumors and unsupported speculation."
+      },
+      "url:https://thehardtackle.com/transfer-news/2026/12/30/roberto-fernandez-snubs-everton-for-espanyol-stay-manchester-united-also-set-to-miss-out": {
+        "count": 1,
+        "title": "Roberto Fernandez snubs Everton for Espanyol stay, Manchester United also set to miss out",
+        "link": "https://thehardtackle.com/transfer-news/2026/12/30/roberto-fernandez-snubs-everton-for-espanyol-stay-manchester-united-also-set-to-miss-out",
         "last_score": 58,
-        "last_reason": "Vague report about a club having no intention to sell a player amid minor controversy, representing routine club stance rather than major news."
+        "last_reason": "Routine transfer speculation regarding a player staying at their current club, falling below the publication threshold."
+      },
+      "title:roberto fernandez snubs everton for espanyol stay manchester united also set to miss out": {
+        "count": 1,
+        "title": "Roberto Fernandez snubs Everton for Espanyol stay, Manchester United also set to miss out",
+        "link": "https://thehardtackle.com/transfer-news/2026/12/30/roberto-fernandez-snubs-everton-for-espanyol-stay-manchester-united-also-set-to-miss-out",
+        "last_score": 58,
+        "last_reason": "Routine transfer speculation regarding a player staying at their current club, falling below the publication threshold."
       }
     },
     "blacklist": {
@@ -44959,6 +44973,18 @@
         "link": "https://www.footballfancast.com/pochs-own-rvp-one-of-the-best-cfs-in-the-pl-wants-to-join-man-utd",
         "rejections": 2,
         "reason": "Speculative transfer report based on general interest and subjective commentary without concrete bids or negotiations."
+      },
+      "url:https://thehardtackle.com/transfer-news/2026/12/30/chelsea-have-no-interest-in-offloading-wesley-fofana-despite-recent-controversy": {
+        "title": "Chelsea have no interest in offloading Wesley Fofana despite recent controversy",
+        "link": "https://thehardtackle.com/transfer-news/2026/12/30/chelsea-have-no-interest-in-offloading-wesley-fofana-despite-recent-controversy",
+        "rejections": 2,
+        "reason": "Vague transfer/retention stance based on recycled rumors and unsupported speculation."
+      },
+      "title:chelsea have no interest in offloading wesley fofana despite recent controversy": {
+        "title": "Chelsea have no interest in offloading Wesley Fofana despite recent controversy",
+        "link": "https://thehardtackle.com/transfer-news/2026/12/30/chelsea-have-no-interest-in-offloading-wesley-fofana-despite-recent-controversy",
+        "rejections": 2,
+        "reason": "Vague transfer/retention stance based on recycled rumors and unsupported speculation."
       }
     }
   },
