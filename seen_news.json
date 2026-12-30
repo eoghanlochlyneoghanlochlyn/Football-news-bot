@@ -25489,46 +25489,60 @@
         "last_reason": "Vague snippet about past Bayern Munich interest in Jude Bellingham without concrete new details."
       },
       "url:https://thehardtackle.com/transfer-news/2026/12/30/fikayo-tomori-offered-to-manchester-united-stance-for-january-deal-revealed": {
-        "count": 1,
+        "count": 2,
         "title": "Fikayo Tomori offered to Manchester United, stance for January deal revealed",
         "link": "https://thehardtackle.com/transfer-news/2026/12/30/fikayo-tomori-offered-to-manchester-united-stance-for-january-deal-revealed",
-        "last_score": 68,
-        "last_reason": "Speculative report about Fikayo Tomori being offered to Manchester United."
+        "last_score": 58,
+        "last_reason": "Vague transfer speculation regarding Fikayo Tomori being offered to Manchester United without concrete negotiation details."
       },
       "title:fikayo tomori offered to manchester united stance for january deal revealed": {
-        "count": 1,
+        "count": 2,
         "title": "Fikayo Tomori offered to Manchester United, stance for January deal revealed",
         "link": "https://thehardtackle.com/transfer-news/2026/12/30/fikayo-tomori-offered-to-manchester-united-stance-for-january-deal-revealed",
-        "last_score": 68,
-        "last_reason": "Speculative report about Fikayo Tomori being offered to Manchester United."
+        "last_score": 58,
+        "last_reason": "Vague transfer speculation regarding Fikayo Tomori being offered to Manchester United without concrete negotiation details."
       },
       "url:https://thehardtackle.com/transfer-news/2026/12/30/kenan-yildiz-wants-psg-move-amid-arsenal-links-but-will-not-force-juventus-exit": {
-        "count": 1,
+        "count": 2,
         "title": "Kenan Yildiz wants PSG move amid Arsenal links but will not force Juventus exit",
         "link": "https://thehardtackle.com/transfer-news/2026/12/30/kenan-yildiz-wants-psg-move-amid-arsenal-links-but-will-not-force-juventus-exit",
-        "last_score": 68,
-        "last_reason": "Unsubstantiated transfer interest and preferences regarding Kenan Yildiz."
+        "last_score": 53,
+        "last_reason": "Speculative report about Kenan Yildiz's preferences without any confirmed bids or advanced club negotiations."
       },
       "title:kenan yildiz wants psg move amid arsenal links but will not force juventus exit": {
-        "count": 1,
+        "count": 2,
         "title": "Kenan Yildiz wants PSG move amid Arsenal links but will not force Juventus exit",
         "link": "https://thehardtackle.com/transfer-news/2026/12/30/kenan-yildiz-wants-psg-move-amid-arsenal-links-but-will-not-force-juventus-exit",
-        "last_score": 68,
-        "last_reason": "Unsubstantiated transfer interest and preferences regarding Kenan Yildiz."
+        "last_score": 53,
+        "last_reason": "Speculative report about Kenan Yildiz's preferences without any confirmed bids or advanced club negotiations."
       },
       "url:https://www.caughtoffside.com/2026/12/30/pundit-launches-scathing-attack-influential-man-united-player": {
-        "count": 1,
+        "count": 2,
         "title": "“Linked to failure”: Pundit launches scathing attack on influential Man United player",
         "link": "https://www.caughtoffside.com/2026/12/30/pundit-launches-scathing-attack-influential-man-united-player",
-        "last_score": 43,
-        "last_reason": "Generic pundit opinion and criticism regarding Bruno Fernandes."
+        "last_score": 28,
+        "last_reason": "Generic pundit opinion and criticism regarding Bruno Fernandes' personality and leadership."
       },
       "title:linked to failure pundit launches scathing attack on influential man united player": {
-        "count": 1,
+        "count": 2,
         "title": "“Linked to failure”: Pundit launches scathing attack on influential Man United player",
         "link": "https://www.caughtoffside.com/2026/12/30/pundit-launches-scathing-attack-influential-man-united-player",
-        "last_score": 43,
-        "last_reason": "Generic pundit opinion and criticism regarding Bruno Fernandes."
+        "last_score": 28,
+        "last_reason": "Generic pundit opinion and criticism regarding Bruno Fernandes' personality and leadership."
+      },
+      "url:https://football-italia.net/maresca-donnarumma-professional-man-city-bench": {
+        "count": 1,
+        "title": "Maresca: Donnarumma ‘very professional’ after Man City benching",
+        "link": "https://football-italia.net/maresca-donnarumma-professional-man-city-bench",
+        "last_score": 68,
+        "last_reason": "Post-match press conference comments about a manager's tactical decision to bench a player for a single match, lacking major structural news."
+      },
+      "title:maresca donnarumma very professional after man city benching": {
+        "count": 1,
+        "title": "Maresca: Donnarumma ‘very professional’ after Man City benching",
+        "link": "https://football-italia.net/maresca-donnarumma-professional-man-city-bench",
+        "last_score": 68,
+        "last_reason": "Post-match press conference comments about a manager's tactical decision to bench a player for a single match, lacking major structural news."
       }
     },
     "blacklist": {
@@ -46783,6 +46797,42 @@
         "link": "https://frenchfootballweekly.com/2026/12/30/real-madrid-bayern-munich-tried-jude-bellingham",
         "rejections": 2,
         "reason": "Vague snippet about past Bayern Munich interest in Jude Bellingham without concrete new details."
+      },
+      "url:https://thehardtackle.com/transfer-news/2026/12/30/fikayo-tomori-offered-to-manchester-united-stance-for-january-deal-revealed": {
+        "title": "Fikayo Tomori offered to Manchester United, stance for January deal revealed",
+        "link": "https://thehardtackle.com/transfer-news/2026/12/30/fikayo-tomori-offered-to-manchester-united-stance-for-january-deal-revealed",
+        "rejections": 2,
+        "reason": "Vague transfer speculation regarding Fikayo Tomori being offered to Manchester United without concrete negotiation details."
+      },
+      "title:fikayo tomori offered to manchester united stance for january deal revealed": {
+        "title": "Fikayo Tomori offered to Manchester United, stance for January deal revealed",
+        "link": "https://thehardtackle.com/transfer-news/2026/12/30/fikayo-tomori-offered-to-manchester-united-stance-for-january-deal-revealed",
+        "rejections": 2,
+        "reason": "Vague transfer speculation regarding Fikayo Tomori being offered to Manchester United without concrete negotiation details."
+      },
+      "url:https://thehardtackle.com/transfer-news/2026/12/30/kenan-yildiz-wants-psg-move-amid-arsenal-links-but-will-not-force-juventus-exit": {
+        "title": "Kenan Yildiz wants PSG move amid Arsenal links but will not force Juventus exit",
+        "link": "https://thehardtackle.com/transfer-news/2026/12/30/kenan-yildiz-wants-psg-move-amid-arsenal-links-but-will-not-force-juventus-exit",
+        "rejections": 2,
+        "reason": "Speculative report about Kenan Yildiz's preferences without any confirmed bids or advanced club negotiations."
+      },
+      "title:kenan yildiz wants psg move amid arsenal links but will not force juventus exit": {
+        "title": "Kenan Yildiz wants PSG move amid Arsenal links but will not force Juventus exit",
+        "link": "https://thehardtackle.com/transfer-news/2026/12/30/kenan-yildiz-wants-psg-move-amid-arsenal-links-but-will-not-force-juventus-exit",
+        "rejections": 2,
+        "reason": "Speculative report about Kenan Yildiz's preferences without any confirmed bids or advanced club negotiations."
+      },
+      "url:https://www.caughtoffside.com/2026/12/30/pundit-launches-scathing-attack-influential-man-united-player": {
+        "title": "“Linked to failure”: Pundit launches scathing attack on influential Man United player",
+        "link": "https://www.caughtoffside.com/2026/12/30/pundit-launches-scathing-attack-influential-man-united-player",
+        "rejections": 2,
+        "reason": "Generic pundit opinion and criticism regarding Bruno Fernandes' personality and leadership."
+      },
+      "title:linked to failure pundit launches scathing attack on influential man united player": {
+        "title": "“Linked to failure”: Pundit launches scathing attack on influential Man United player",
+        "link": "https://www.caughtoffside.com/2026/12/30/pundit-launches-scathing-attack-influential-man-united-player",
+        "rejections": 2,
+        "reason": "Generic pundit opinion and criticism regarding Bruno Fernandes' personality and leadership."
       }
     }
   },
