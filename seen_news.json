@@ -28051,18 +28051,18 @@
         "last_reason": "Routine post-match interview and reaction content, which is excluded from publication."
       },
       "url:https://www.bbc.co.uk/sport/football/articles/cx4gg2mj93lvo": {
-        "count": 1,
+        "count": 2,
         "title": "'He's a player I love' - Arteta rules out Lewis-Skelly move",
         "link": "https://www.bbc.co.uk/sport/football/articles/cx4gg2mj93lvo",
         "last_score": 35,
-        "last_reason": "Routine manager quotes about a player's squad omission without any major transfer, injury, or disciplinary news."
+        "last_reason": "Routine manager quotes about a player's squad exclusion without major injury, transfer or disciplinary news."
       },
       "title:hes a player i love - arteta rules out lewis-skelly move": {
-        "count": 1,
+        "count": 2,
         "title": "'He's a player I love' - Arteta rules out Lewis-Skelly move",
         "link": "https://www.bbc.co.uk/sport/football/articles/cx4gg2mj93lvo",
         "last_score": 35,
-        "last_reason": "Routine manager quotes about a player's squad omission without any major transfer, injury, or disciplinary news."
+        "last_reason": "Routine manager quotes about a player's squad exclusion without major injury, transfer or disciplinary news."
       }
     },
     "blacklist": {
@@ -51441,6 +51441,18 @@
         "link": "https://www.bbc.co.uk/sport/football/videos/c6y88933j152o",
         "rejections": 2,
         "reason": "Routine post-match interview and reaction content, which is excluded from publication."
+      },
+      "url:https://www.bbc.co.uk/sport/football/articles/cx4gg2mj93lvo": {
+        "title": "'He's a player I love' - Arteta rules out Lewis-Skelly move",
+        "link": "https://www.bbc.co.uk/sport/football/articles/cx4gg2mj93lvo",
+        "rejections": 2,
+        "reason": "Routine manager quotes about a player's squad exclusion without major injury, transfer or disciplinary news."
+      },
+      "title:hes a player i love - arteta rules out lewis-skelly move": {
+        "title": "'He's a player I love' - Arteta rules out Lewis-Skelly move",
+        "link": "https://www.bbc.co.uk/sport/football/articles/cx4gg2mj93lvo",
+        "rejections": 2,
+        "reason": "Routine manager quotes about a player's squad exclusion without major injury, transfer or disciplinary news."
       }
     }
   },
