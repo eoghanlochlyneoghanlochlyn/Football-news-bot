@@ -24915,46 +24915,60 @@
         "last_reason": "Speculative transfer article discussing potential targets."
       },
       "url:https://www.football365.com/news/chelsea-decide-accept-suitable-offer-sell-wesley-fofana-january-alonso-demand": {
-        "count": 1,
+        "count": 2,
         "title": "Chelsea decide to accept ‘suitable offer’ to sell Wesley Fofana in January after Alonso makes demand",
         "link": "https://www.football365.com/news/chelsea-decide-accept-suitable-offer-sell-wesley-fofana-january-alonso-demand",
         "last_score": 68,
-        "last_reason": "Routine transfer speculation regarding a potential January departure."
+        "last_reason": "Routine transfer speculation lacking a formal bid, agreement, or decisive club confirmation."
       },
       "title:chelsea decide to accept suitable offer to sell wesley fofana in january after alonso makes demand": {
-        "count": 1,
+        "count": 2,
         "title": "Chelsea decide to accept ‘suitable offer’ to sell Wesley Fofana in January after Alonso makes demand",
         "link": "https://www.football365.com/news/chelsea-decide-accept-suitable-offer-sell-wesley-fofana-january-alonso-demand",
         "last_score": 68,
-        "last_reason": "Routine transfer speculation regarding a potential January departure."
+        "last_reason": "Routine transfer speculation lacking a formal bid, agreement, or decisive club confirmation."
       },
       "url:https://www.football365.com/news/top-10-premier-league-managers-2026-calendar-year": {
-        "count": 1,
+        "count": 2,
         "title": "Top 10 Premier League managers of 2026 features Man Utd boss and back-to-back winner",
         "link": "https://www.football365.com/news/top-10-premier-league-managers-2026-calendar-year",
-        "last_score": 33,
-        "last_reason": "Opinion list and rankings of managers without a concrete news event."
+        "last_score": 38,
+        "last_reason": "Generic opinion piece and ranking list without a meaningful news event."
       },
       "title:top 10 premier league managers of 2026 features man utd boss and back-to-back winner": {
-        "count": 1,
+        "count": 2,
         "title": "Top 10 Premier League managers of 2026 features Man Utd boss and back-to-back winner",
         "link": "https://www.football365.com/news/top-10-premier-league-managers-2026-calendar-year",
-        "last_score": 33,
-        "last_reason": "Opinion list and rankings of managers without a concrete news event."
+        "last_score": 38,
+        "last_reason": "Generic opinion piece and ranking list without a meaningful news event."
       },
       "url:https://www.football365.com/news/what-should-footballs-environmental-new-years-resolutions-be-2027": {
-        "count": 1,
+        "count": 2,
         "title": "What should football’s environmental New Year’s resolutions be for 2027?",
         "link": "https://www.football365.com/news/what-should-footballs-environmental-new-years-resolutions-be-2027",
         "last_score": 20,
-        "last_reason": "Generic opinion piece discussing environmental resolutions."
+        "last_reason": "Generic evergreen opinion piece on environmental resolutions."
       },
       "title:what should footballs environmental new years resolutions be for 2027": {
-        "count": 1,
+        "count": 2,
         "title": "What should football’s environmental New Year’s resolutions be for 2027?",
         "link": "https://www.football365.com/news/what-should-footballs-environmental-new-years-resolutions-be-2027",
         "last_score": 20,
-        "last_reason": "Generic opinion piece discussing environmental resolutions."
+        "last_reason": "Generic evergreen opinion piece on environmental resolutions."
+      },
+      "url:https://frenchfootballweekly.com/2026/12/30/lucas-hernandez-psg-its-the-best-club-of-my-career": {
+        "count": 1,
+        "title": "Lucas Hernandez: “PSG? It’s the best club of my career”",
+        "link": "https://frenchfootballweekly.com/2026/12/30/lucas-hernandez-psg-its-the-best-club-of-my-career",
+        "last_score": 43,
+        "last_reason": "Routine player interview quotes expressing personal opinion about their club."
+      },
+      "title:lucas hernandez psg its the best club of my career": {
+        "count": 1,
+        "title": "Lucas Hernandez: “PSG? It’s the best club of my career”",
+        "link": "https://frenchfootballweekly.com/2026/12/30/lucas-hernandez-psg-its-the-best-club-of-my-career",
+        "last_score": 43,
+        "last_reason": "Routine player interview quotes expressing personal opinion about their club."
       }
     },
     "blacklist": {
@@ -45717,6 +45731,42 @@
         "link": "https://www.footballfancast.com/newcastle-can-sign-better-striker-than-fernandez-pardo-duran",
         "rejections": 2,
         "reason": "Speculative transfer article discussing potential targets."
+      },
+      "url:https://www.football365.com/news/chelsea-decide-accept-suitable-offer-sell-wesley-fofana-january-alonso-demand": {
+        "title": "Chelsea decide to accept ‘suitable offer’ to sell Wesley Fofana in January after Alonso makes demand",
+        "link": "https://www.football365.com/news/chelsea-decide-accept-suitable-offer-sell-wesley-fofana-january-alonso-demand",
+        "rejections": 2,
+        "reason": "Routine transfer speculation lacking a formal bid, agreement, or decisive club confirmation."
+      },
+      "title:chelsea decide to accept suitable offer to sell wesley fofana in january after alonso makes demand": {
+        "title": "Chelsea decide to accept ‘suitable offer’ to sell Wesley Fofana in January after Alonso makes demand",
+        "link": "https://www.football365.com/news/chelsea-decide-accept-suitable-offer-sell-wesley-fofana-january-alonso-demand",
+        "rejections": 2,
+        "reason": "Routine transfer speculation lacking a formal bid, agreement, or decisive club confirmation."
+      },
+      "url:https://www.football365.com/news/top-10-premier-league-managers-2026-calendar-year": {
+        "title": "Top 10 Premier League managers of 2026 features Man Utd boss and back-to-back winner",
+        "link": "https://www.football365.com/news/top-10-premier-league-managers-2026-calendar-year",
+        "rejections": 2,
+        "reason": "Generic opinion piece and ranking list without a meaningful news event."
+      },
+      "title:top 10 premier league managers of 2026 features man utd boss and back-to-back winner": {
+        "title": "Top 10 Premier League managers of 2026 features Man Utd boss and back-to-back winner",
+        "link": "https://www.football365.com/news/top-10-premier-league-managers-2026-calendar-year",
+        "rejections": 2,
+        "reason": "Generic opinion piece and ranking list without a meaningful news event."
+      },
+      "url:https://www.football365.com/news/what-should-footballs-environmental-new-years-resolutions-be-2027": {
+        "title": "What should football’s environmental New Year’s resolutions be for 2027?",
+        "link": "https://www.football365.com/news/what-should-footballs-environmental-new-years-resolutions-be-2027",
+        "rejections": 2,
+        "reason": "Generic evergreen opinion piece on environmental resolutions."
+      },
+      "title:what should footballs environmental new years resolutions be for 2027": {
+        "title": "What should football’s environmental New Year’s resolutions be for 2027?",
+        "link": "https://www.football365.com/news/what-should-footballs-environmental-new-years-resolutions-be-2027",
+        "rejections": 2,
+        "reason": "Generic evergreen opinion piece on environmental resolutions."
       }
     }
   },
