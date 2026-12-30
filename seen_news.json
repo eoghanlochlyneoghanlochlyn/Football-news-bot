@@ -24579,18 +24579,32 @@
         "last_reason": "Routine manager press conference quotes defending a player against fan criticism, lacking major news value."
       },
       "url:https://www.caughtoffside.com/2026/12/30/pochettino-warned-over-man-united-interest-english-attacker": {
-        "count": 1,
+        "count": 2,
         "title": "“It’s pretty unlikely” – Pochettino warned over Man United interest in English attacker",
         "link": "https://www.caughtoffside.com/2026/12/30/pochettino-warned-over-man-united-interest-english-attacker",
-        "last_score": 48,
-        "last_reason": "Routine financial expert speculation regarding potential January transfer window difficulties for Manchester United."
+        "last_score": 58,
+        "last_reason": "Speculative financial analysis and opinion regarding potential transfer targets."
       },
       "title:its pretty unlikely – pochettino warned over man united interest in english attacker": {
-        "count": 1,
+        "count": 2,
         "title": "“It’s pretty unlikely” – Pochettino warned over Man United interest in English attacker",
         "link": "https://www.caughtoffside.com/2026/12/30/pochettino-warned-over-man-united-interest-english-attacker",
-        "last_score": 48,
-        "last_reason": "Routine financial expert speculation regarding potential January transfer window difficulties for Manchester United."
+        "last_score": 58,
+        "last_reason": "Speculative financial analysis and opinion regarding potential transfer targets."
+      },
+      "url:https://www.caughtoffside.com/2026/12/30/report-man-united-handed-potential-opportunity-defender": {
+        "count": 1,
+        "title": "Report: Man United handed potential opportunity to sign Premier League defender",
+        "link": "https://www.caughtoffside.com/2026/12/30/report-man-united-handed-potential-opportunity-defender",
+        "last_score": 63,
+        "last_reason": "Speculative report based on a former scout's opinion about a potential transfer."
+      },
+      "title:report man united handed potential opportunity to sign premier league defender": {
+        "count": 1,
+        "title": "Report: Man United handed potential opportunity to sign Premier League defender",
+        "link": "https://www.caughtoffside.com/2026/12/30/report-man-united-handed-potential-opportunity-defender",
+        "last_score": 63,
+        "last_reason": "Speculative report based on a former scout's opinion about a potential transfer."
       }
     },
     "blacklist": {
@@ -45077,6 +45091,18 @@
         "link": "https://www.caughtoffside.com/2026/12/30/alonso-backs-under-fire-chelsea-player-criticism-from-fans",
         "rejections": 2,
         "reason": "Routine manager press conference quotes defending a player against fan criticism, lacking major news value."
+      },
+      "url:https://www.caughtoffside.com/2026/12/30/pochettino-warned-over-man-united-interest-english-attacker": {
+        "title": "“It’s pretty unlikely” – Pochettino warned over Man United interest in English attacker",
+        "link": "https://www.caughtoffside.com/2026/12/30/pochettino-warned-over-man-united-interest-english-attacker",
+        "rejections": 2,
+        "reason": "Speculative financial analysis and opinion regarding potential transfer targets."
+      },
+      "title:its pretty unlikely – pochettino warned over man united interest in english attacker": {
+        "title": "“It’s pretty unlikely” – Pochettino warned over Man United interest in English attacker",
+        "link": "https://www.caughtoffside.com/2026/12/30/pochettino-warned-over-man-united-interest-english-attacker",
+        "rejections": 2,
+        "reason": "Speculative financial analysis and opinion regarding potential transfer targets."
       }
     }
   },
