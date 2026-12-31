@@ -28961,32 +28961,60 @@
         "last_reason": "Summary only mentions a routine coach praise after a match, lacking major transfer or structural news."
       },
       "url:https://www.footballfancast.com/because-of-kim-no-one-is-talking-about-rangers-rommens-vs-dundee": {
-        "count": 1,
+        "count": 2,
         "title": "Because of Kim: No one is talking about how good 8/10 Rangers star was vs Dundee",
         "link": "https://www.footballfancast.com/because-of-kim-no-one-is-talking-about-rangers-rommens-vs-dundee",
-        "last_score": 15,
-        "last_reason": "Routine player performance commentary and match reaction without significant independent news value."
+        "last_score": 20,
+        "last_reason": "Routine player performance praise and match summary."
       },
       "title:because of kim no one is talking about how good 8/10 rangers star was vs dundee": {
-        "count": 1,
+        "count": 2,
         "title": "Because of Kim: No one is talking about how good 8/10 Rangers star was vs Dundee",
         "link": "https://www.footballfancast.com/because-of-kim-no-one-is-talking-about-rangers-rommens-vs-dundee",
-        "last_score": 15,
-        "last_reason": "Routine player performance commentary and match reaction without significant independent news value."
+        "last_score": 20,
+        "last_reason": "Routine player performance praise and match summary."
       },
       "url:https://www.footballfancast.com/frustrating-farke-leeds-stach-injury-question-mark-ahead-of-everton": {
-        "count": 1,
+        "count": 2,
         "title": "Frustrating for Farke: Leeds have injury question mark ahead of Everton",
         "link": "https://www.footballfancast.com/frustrating-farke-leeds-stach-injury-question-mark-ahead-of-everton",
         "last_score": 40,
-        "last_reason": "Vague injury doubt heading into a match without definitive confirmation of a significant absence."
+        "last_reason": "Vague injury doubt ahead of a routine fixture without specific player names or confirmed severity."
       },
       "title:frustrating for farke leeds have injury question mark ahead of everton": {
-        "count": 1,
+        "count": 2,
         "title": "Frustrating for Farke: Leeds have injury question mark ahead of Everton",
         "link": "https://www.footballfancast.com/frustrating-farke-leeds-stach-injury-question-mark-ahead-of-everton",
         "last_score": 40,
-        "last_reason": "Vague injury doubt heading into a match without definitive confirmation of a significant absence."
+        "last_reason": "Vague injury doubt ahead of a routine fixture without specific player names or confirmed severity."
+      },
+      "url:https://www.footballfancast.com/tottenham-transfers-spurs-gleison-bremer-juventus": {
+        "count": 1,
+        "title": "Tottenham hold talks with Brazilian's camp as Spurs eye club's centerpiece star",
+        "link": "https://www.footballfancast.com/tottenham-transfers-spurs-gleison-bremer-juventus",
+        "last_score": 35,
+        "last_reason": "Vague preliminary talks and transfer speculation involving Tottenham and Liverpool."
+      },
+      "title:tottenham hold talks with brazilians camp as spurs eye clubs centerpiece star": {
+        "count": 1,
+        "title": "Tottenham hold talks with Brazilian's camp as Spurs eye club's centerpiece star",
+        "link": "https://www.footballfancast.com/tottenham-transfers-spurs-gleison-bremer-juventus",
+        "last_score": 35,
+        "last_reason": "Vague preliminary talks and transfer speculation involving Tottenham and Liverpool."
+      },
+      "url:https://frenchfootballweekly.com/2026/12/31/barca-and-kvaratskhelia-will-meet-in-january": {
+        "count": 1,
+        "title": "Barça and Kvaratskhelia will meet in January!",
+        "link": "https://frenchfootballweekly.com/2026/12/31/barca-and-kvaratskhelia-will-meet-in-january",
+        "last_score": 33,
+        "last_reason": "Vague and unclear report about a meeting regarding a player's family/entourage without concrete transfer substance."
+      },
+      "title:barça and kvaratskhelia will meet in january": {
+        "count": 1,
+        "title": "Barça and Kvaratskhelia will meet in January!",
+        "link": "https://frenchfootballweekly.com/2026/12/31/barca-and-kvaratskhelia-will-meet-in-january",
+        "last_score": 33,
+        "last_reason": "Vague and unclear report about a meeting regarding a player's family/entourage without concrete transfer substance."
       }
     },
     "blacklist": {
@@ -53121,6 +53149,30 @@
         "link": "https://www.football365.com/news/liverpool-chiesa-january-transfer-roma-iraola-future-hint",
         "rejections": 2,
         "reason": "Summary only mentions a routine coach praise after a match, lacking major transfer or structural news."
+      },
+      "url:https://www.footballfancast.com/because-of-kim-no-one-is-talking-about-rangers-rommens-vs-dundee": {
+        "title": "Because of Kim: No one is talking about how good 8/10 Rangers star was vs Dundee",
+        "link": "https://www.footballfancast.com/because-of-kim-no-one-is-talking-about-rangers-rommens-vs-dundee",
+        "rejections": 2,
+        "reason": "Routine player performance praise and match summary."
+      },
+      "title:because of kim no one is talking about how good 8/10 rangers star was vs dundee": {
+        "title": "Because of Kim: No one is talking about how good 8/10 Rangers star was vs Dundee",
+        "link": "https://www.footballfancast.com/because-of-kim-no-one-is-talking-about-rangers-rommens-vs-dundee",
+        "rejections": 2,
+        "reason": "Routine player performance praise and match summary."
+      },
+      "url:https://www.footballfancast.com/frustrating-farke-leeds-stach-injury-question-mark-ahead-of-everton": {
+        "title": "Frustrating for Farke: Leeds have injury question mark ahead of Everton",
+        "link": "https://www.footballfancast.com/frustrating-farke-leeds-stach-injury-question-mark-ahead-of-everton",
+        "rejections": 2,
+        "reason": "Vague injury doubt ahead of a routine fixture without specific player names or confirmed severity."
+      },
+      "title:frustrating for farke leeds have injury question mark ahead of everton": {
+        "title": "Frustrating for Farke: Leeds have injury question mark ahead of Everton",
+        "link": "https://www.footballfancast.com/frustrating-farke-leeds-stach-injury-question-mark-ahead-of-everton",
+        "rejections": 2,
+        "reason": "Vague injury doubt ahead of a routine fixture without specific player names or confirmed severity."
       }
     }
   },
