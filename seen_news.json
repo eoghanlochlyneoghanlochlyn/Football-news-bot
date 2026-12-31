@@ -30401,6 +30401,20 @@
         "link": "https://www.fourfourtwo.com/team/i-grabbed-that-youth-coach-by-the-collar-and-said-we-dont-do-things-like-that-as-long-as-im-here-guus-hiddink-recalls-the-shocking-moment-he-had-to-intervene-on-the-training-pitch",
         "last_score": 40,
         "last_reason": "Retrospective interview and personal anecdote from Guus Hiddink, lacking immediate competitive news value."
+      },
+      "url:https://www.footballfancast.com/west-ham-discovered-their-most-important-player-since-declan-rice": {
+        "count": 1,
+        "title": "West Ham have just discovered their most important player since Declan Rice",
+        "link": "https://www.footballfancast.com/west-ham-discovered-their-most-important-player-since-declan-rice",
+        "last_score": 40,
+        "last_reason": "Generic opinion and commentary piece about a player's importance rather than a hard news event."
+      },
+      "title:west ham have just discovered their most important player since declan rice": {
+        "count": 1,
+        "title": "West Ham have just discovered their most important player since Declan Rice",
+        "link": "https://www.footballfancast.com/west-ham-discovered-their-most-important-player-since-declan-rice",
+        "last_score": 40,
+        "last_reason": "Generic opinion and commentary piece about a player's importance rather than a hard news event."
       }
     },
     "blacklist": {
@@ -55690,20 +55704,6 @@
       }
     }
   },
-  "https://thehardtackle.com/transfer-news/2026/12/24/crystal-palace-set-to-open-talks-to-sign-baris-alper-yilmaz": {
-    "title": "Crystal Palace set to open talks to sign Baris Alper Yilmaz",
-    "normalized_title": "crystal palace set to open talks to sign baris alper yilmaz",
-    "source": "The Hard Tackle",
-    "published": "2026-12-24T16:30:13+00:00",
-    "sent_at": "2026-12-24T17:06:40.000434+00:00"
-  },
-  "https://football-italia.net/tottenham-linked-varela-2-serie-a-lead-race": {
-    "title": "Tottenham linked with Varela, but two Serie A clubs lead race",
-    "normalized_title": "tottenham linked with varela but two serie a clubs lead race",
-    "source": "Football Italia",
-    "published": "2026-12-24T17:00:00+00:00",
-    "sent_at": "2026-12-24T17:07:10.356218+00:00"
-  },
   "https://frenchfootballweekly.com/2026/12/24/arsenal-announce-timber-extension": {
     "title": "Arsenal announce Timber extension",
     "normalized_title": "arsenal announce timber extension",
@@ -57915,5 +57915,12 @@
     "source": "AS - Real Madrid",
     "published": "2026-12-31T17:05:08+00:00",
     "sent_at": "2026-12-31T17:06:15.943977+00:00"
+  },
+  "https://www.bbc.co.uk/sport/football/articles/c6pwwzjvd2ddo": {
+    "title": "Everton aiming to have new owners by summer 2027",
+    "normalized_title": "everton aiming to have new owners by summer 2027",
+    "source": "BBC Sport",
+    "published": "2026-12-31T17:01:59+00:00",
+    "sent_at": "2026-12-31T17:11:09.775857+00:00"
   }
 }
