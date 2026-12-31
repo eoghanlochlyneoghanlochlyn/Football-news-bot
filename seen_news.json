@@ -29612,18 +29612,46 @@
         "last_reason": "Vague summary regarding Liverpool decisions without concrete details."
       },
       "url:https://as.com/futbol/visita-sorpresa-de-koeman-f202612-n": {
-        "count": 1,
+        "count": 2,
         "title": "Visita sorpresa de Koeman",
         "link": "https://as.com/futbol/visita-sorpresa-de-koeman-f202612-n",
         "last_score": 20,
-        "last_reason": "Routine courtesy visit by a former coach to a training ground."
+        "last_reason": "A routine social visit by a former coach to greet staff and players carries no significant news value."
       },
       "title:visita sorpresa de koeman": {
-        "count": 1,
+        "count": 2,
         "title": "Visita sorpresa de Koeman",
         "link": "https://as.com/futbol/visita-sorpresa-de-koeman-f202612-n",
         "last_score": 20,
-        "last_reason": "Routine courtesy visit by a former coach to a training ground."
+        "last_reason": "A routine social visit by a former coach to greet staff and players carries no significant news value."
+      },
+      "url:https://www.bbc.co.uk/sport/football/articles/cvlyyw1zk193o": {
+        "count": 1,
+        "title": "Man Utd have clicked under Pochettino - Mainoo",
+        "link": "https://www.bbc.co.uk/sport/football/articles/cvlyyw1zk193o",
+        "last_score": 48,
+        "last_reason": "Player quotes about the team's progress under a coach constitute generic opinion rather than hard news."
+      },
+      "title:man utd have clicked under pochettino - mainoo": {
+        "count": 1,
+        "title": "Man Utd have clicked under Pochettino - Mainoo",
+        "link": "https://www.bbc.co.uk/sport/football/articles/cvlyyw1zk193o",
+        "last_score": 48,
+        "last_reason": "Player quotes about the team's progress under a coach constitute generic opinion rather than hard news."
+      },
+      "url:https://bulinews.com/tah-names-upamecano-alongside-psg-and-barcelona-stars-world-best-centre-backs": {
+        "count": 1,
+        "title": "Tah names Upamecano alongside PSG and Barcelona stars as world's best centre-backs",
+        "link": "https://bulinews.com/tah-names-upamecano-alongside-psg-and-barcelona-stars-world-best-centre-backs",
+        "last_score": 38,
+        "last_reason": "A player's personal opinion on who the world's best centre-backs are is generic commentary."
+      },
+      "title:tah names upamecano alongside psg and barcelona stars as worlds best centre-backs": {
+        "count": 1,
+        "title": "Tah names Upamecano alongside PSG and Barcelona stars as world's best centre-backs",
+        "link": "https://bulinews.com/tah-names-upamecano-alongside-psg-and-barcelona-stars-world-best-centre-backs",
+        "last_score": 38,
+        "last_reason": "A player's personal opinion on who the world's best centre-backs are is generic commentary."
       }
     },
     "blacklist": {
@@ -54262,6 +54290,18 @@
         "link": "https://football-italia.net/milans-pulisic-backs-ramos-and-praises-endrick",
         "rejections": 2,
         "reason": "Primarily interview quotes and recycled transfer speculation rather than a confirmed deal."
+      },
+      "url:https://as.com/futbol/visita-sorpresa-de-koeman-f202612-n": {
+        "title": "Visita sorpresa de Koeman",
+        "link": "https://as.com/futbol/visita-sorpresa-de-koeman-f202612-n",
+        "rejections": 2,
+        "reason": "A routine social visit by a former coach to greet staff and players carries no significant news value."
+      },
+      "title:visita sorpresa de koeman": {
+        "title": "Visita sorpresa de Koeman",
+        "link": "https://as.com/futbol/visita-sorpresa-de-koeman-f202612-n",
+        "rejections": 2,
+        "reason": "A routine social visit by a former coach to greet staff and players carries no significant news value."
       }
     }
   },
@@ -56420,5 +56460,12 @@
     "source": "Football365",
     "published": "2026-12-31T11:55:21+00:00",
     "sent_at": "2026-12-31T12:01:55.993904+00:00"
+  },
+  "https://www.bbc.co.uk/sport/football/articles/crq55z5j50vjo": {
+    "title": "Arsenal's Dowman signs first professional contract",
+    "normalized_title": "arsenals dowman signs first professional contract",
+    "source": "BBC Sport",
+    "published": "2026-12-31T12:01:21+00:00",
+    "sent_at": "2026-12-31T12:11:38.211965+00:00"
   }
 }
