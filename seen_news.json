@@ -30487,18 +30487,60 @@
         "last_reason": "The item discusses general motivational words and form rather than a decisive club decision or injury news."
       },
       "url:https://www.footballfancast.com/everton-offer-former-chelsea-player-ola-aina-nottingham-forest": {
-        "count": 1,
+        "count": 2,
         "title": "Everton make offer to sign former Chelsea player as he ponders January exit",
         "link": "https://www.footballfancast.com/everton-offer-former-chelsea-player-ola-aina-nottingham-forest",
-        "last_score": 58,
-        "last_reason": "The report refers to vague rumored offers and interest without definitive transfer agreement details."
+        "last_score": 48,
+        "last_reason": "Vague report about a transfer offer for an unnamed player without concrete details."
       },
       "title:everton make offer to sign former chelsea player as he ponders january exit": {
-        "count": 1,
+        "count": 2,
         "title": "Everton make offer to sign former Chelsea player as he ponders January exit",
         "link": "https://www.footballfancast.com/everton-offer-former-chelsea-player-ola-aina-nottingham-forest",
-        "last_score": 58,
-        "last_reason": "The report refers to vague rumored offers and interest without definitive transfer agreement details."
+        "last_score": 48,
+        "last_reason": "Vague report about a transfer offer for an unnamed player without concrete details."
+      },
+      "url:https://bulinews.com/gladbach-coach-daniel-farke-extends-contract-leeds-united": {
+        "count": 1,
+        "title": "Ex-Gladbach coach Daniel Farke extends contract at Leeds United",
+        "link": "https://bulinews.com/gladbach-coach-daniel-farke-extends-contract-leeds-united",
+        "last_score": 45,
+        "last_reason": "Routine coaching contract extension without major breaking news impact."
+      },
+      "title:ex-gladbach coach daniel farke extends contract at leeds united": {
+        "count": 1,
+        "title": "Ex-Gladbach coach Daniel Farke extends contract at Leeds United",
+        "link": "https://bulinews.com/gladbach-coach-daniel-farke-extends-contract-leeds-united",
+        "last_score": 45,
+        "last_reason": "Routine coaching contract extension without major breaking news impact."
+      },
+      "url:https://www.footballfancast.com/daniel-farke-leeds-united-transfers-bilal-el-khannouss": {
+        "count": 1,
+        "title": "Daniel Farke personally eyeing 'exceptional' playmaker for Leeds",
+        "link": "https://www.footballfancast.com/daniel-farke-leeds-united-transfers-bilal-el-khannouss",
+        "last_score": 35,
+        "last_reason": "Speculative reporting regarding potential future transfer targets."
+      },
+      "title:daniel farke personally eyeing exceptional playmaker for leeds": {
+        "count": 1,
+        "title": "Daniel Farke personally eyeing 'exceptional' playmaker for Leeds",
+        "link": "https://www.footballfancast.com/daniel-farke-leeds-united-transfers-bilal-el-khannouss",
+        "last_score": 35,
+        "last_reason": "Speculative reporting regarding potential future transfer targets."
+      },
+      "url:https://as.com/futbol/videos/el-brutal-video-de-jj-gabriel-para-celebrar-su-fichaje-por-el-real-madrid-cumplo-un-sueno-f202612-v": {
+        "count": 1,
+        "title": "El brutal vídeo de JJ Gabriel para celebrar su fichaje por el Real Madrid: “Cumplo un sueño”",
+        "link": "https://as.com/futbol/videos/el-brutal-video-de-jj-gabriel-para-celebrar-su-fichaje-por-el-real-madrid-cumplo-un-sueno-f202612-v",
+        "last_score": 38,
+        "last_reason": "Social media reaction video regarding a completed transfer, offering no new factual information."
+      },
+      "title:el brutal vídeo de jj gabriel para celebrar su fichaje por el real madrid cumplo un sueño": {
+        "count": 1,
+        "title": "El brutal vídeo de JJ Gabriel para celebrar su fichaje por el Real Madrid: “Cumplo un sueño”",
+        "link": "https://as.com/futbol/videos/el-brutal-video-de-jj-gabriel-para-celebrar-su-fichaje-por-el-real-madrid-cumplo-un-sueno-f202612-v",
+        "last_score": 38,
+        "last_reason": "Social media reaction video regarding a completed transfer, offering no new factual information."
       }
     },
     "blacklist": {
@@ -55857,6 +55899,18 @@
         "link": "https://frenchfootballweekly.com/2026/12/31/tottenham-strong-words-from-de-zerbi-to-revive-dominic-solanke",
         "rejections": 2,
         "reason": "The item discusses general motivational words and form rather than a decisive club decision or injury news."
+      },
+      "url:https://www.footballfancast.com/everton-offer-former-chelsea-player-ola-aina-nottingham-forest": {
+        "title": "Everton make offer to sign former Chelsea player as he ponders January exit",
+        "link": "https://www.footballfancast.com/everton-offer-former-chelsea-player-ola-aina-nottingham-forest",
+        "rejections": 2,
+        "reason": "Vague report about a transfer offer for an unnamed player without concrete details."
+      },
+      "title:everton make offer to sign former chelsea player as he ponders january exit": {
+        "title": "Everton make offer to sign former Chelsea player as he ponders January exit",
+        "link": "https://www.footballfancast.com/everton-offer-former-chelsea-player-ola-aina-nottingham-forest",
+        "rejections": 2,
+        "reason": "Vague report about a transfer offer for an unnamed player without concrete details."
       }
     }
   },
