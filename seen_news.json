@@ -28331,18 +28331,46 @@
         "last_reason": "The article discusses general popularity rankings outside of football news relevance."
       },
       "url:https://thehardtackle.com/transfer-news/2026/12/31/roberto-fernandez-snubs-newcastle-united-everton-await-response": {
-        "count": 1,
+        "count": 2,
         "title": "Roberto Fernandez snubs Newcastle United, Everton await response",
         "link": "https://thehardtackle.com/transfer-news/2026/12/31/roberto-fernandez-snubs-newcastle-united-everton-await-response",
-        "last_score": 65,
-        "last_reason": "The report covers a rejected transfer approach and ongoing speculation involving Everton without a finalized deal or major official club decision."
+        "last_score": 50,
+        "last_reason": "Transfer rumour regarding a player rejecting one club and awaiting another, lacking official club confirmation."
       },
       "title:roberto fernandez snubs newcastle united everton await response": {
-        "count": 1,
+        "count": 2,
         "title": "Roberto Fernandez snubs Newcastle United, Everton await response",
         "link": "https://thehardtackle.com/transfer-news/2026/12/31/roberto-fernandez-snubs-newcastle-united-everton-await-response",
-        "last_score": 65,
-        "last_reason": "The report covers a rejected transfer approach and ongoing speculation involving Everton without a finalized deal or major official club decision."
+        "last_score": 50,
+        "last_reason": "Transfer rumour regarding a player rejecting one club and awaiting another, lacking official club confirmation."
+      },
+      "url:https://thehardtackle.com/transfer-news/2026/12/31/liverpool-tottenham-rival-manchester-united-in-gleison-bremer-race": {
+        "count": 1,
+        "title": "Liverpool, Tottenham rival Manchester United in Gleison Bremer race",
+        "link": "https://thehardtackle.com/transfer-news/2026/12/31/liverpool-tottenham-rival-manchester-united-in-gleison-bremer-race",
+        "last_score": 53,
+        "last_reason": "Routine transfer speculation regarding general interest from multiple clubs without confirmed bids or advanced negotiations."
+      },
+      "title:liverpool tottenham rival manchester united in gleison bremer race": {
+        "count": 1,
+        "title": "Liverpool, Tottenham rival Manchester United in Gleison Bremer race",
+        "link": "https://thehardtackle.com/transfer-news/2026/12/31/liverpool-tottenham-rival-manchester-united-in-gleison-bremer-race",
+        "last_score": 53,
+        "last_reason": "Routine transfer speculation regarding general interest from multiple clubs without confirmed bids or advanced negotiations."
+      },
+      "url:https://thehardtackle.com/round-up/2026/12/31/fulham-1-2-arsenal-report-and-player-ratings-as-quickfire-direct-goals-lead-to-a-deserved-comback": {
+        "count": 1,
+        "title": "Fulham 1-2 Arsenal: Report and Player Ratings as quickfire, direct goals lead to a deserved comback",
+        "link": "https://thehardtackle.com/round-up/2026/12/31/fulham-1-2-arsenal-report-and-player-ratings-as-quickfire-direct-goals-lead-to-a-deserved-comback",
+        "last_score": 48,
+        "last_reason": "Match report containing player ratings, which is explicitly excluded from publication."
+      },
+      "title:fulham 1-2 arsenal report and player ratings as quickfire direct goals lead to a deserved comback": {
+        "count": 1,
+        "title": "Fulham 1-2 Arsenal: Report and Player Ratings as quickfire, direct goals lead to a deserved comback",
+        "link": "https://thehardtackle.com/round-up/2026/12/31/fulham-1-2-arsenal-report-and-player-ratings-as-quickfire-direct-goals-lead-to-a-deserved-comback",
+        "last_score": 48,
+        "last_reason": "Match report containing player ratings, which is explicitly excluded from publication."
       }
     },
     "blacklist": {
@@ -51949,6 +51977,18 @@
         "link": "https://frenchfootballweekly.com/2026/12/31/leon-marchand-even-higher",
         "rejections": 2,
         "reason": "The article discusses general popularity rankings outside of football news relevance."
+      },
+      "url:https://thehardtackle.com/transfer-news/2026/12/31/roberto-fernandez-snubs-newcastle-united-everton-await-response": {
+        "title": "Roberto Fernandez snubs Newcastle United, Everton await response",
+        "link": "https://thehardtackle.com/transfer-news/2026/12/31/roberto-fernandez-snubs-newcastle-united-everton-await-response",
+        "rejections": 2,
+        "reason": "Transfer rumour regarding a player rejecting one club and awaiting another, lacking official club confirmation."
+      },
+      "title:roberto fernandez snubs newcastle united everton await response": {
+        "title": "Roberto Fernandez snubs Newcastle United, Everton await response",
+        "link": "https://thehardtackle.com/transfer-news/2026/12/31/roberto-fernandez-snubs-newcastle-united-everton-await-response",
+        "rejections": 2,
+        "reason": "Transfer rumour regarding a player rejecting one club and awaiting another, lacking official club confirmation."
       }
     }
   },
