@@ -28247,32 +28247,46 @@
         "last_reason": "Routine transfer speculation reporting general interest and monitoring without any formal bids or concrete negotiations."
       },
       "url:https://www.fourfourtwo.com/quiz/quickfire-quiz-279": {
-        "count": 1,
+        "count": 2,
         "title": "Quickfire Quiz 279: Can you answer 10 questions in 90 seconds?",
         "link": "https://www.fourfourtwo.com/quiz/quickfire-quiz-279",
         "last_score": 10,
-        "last_reason": "This is a routine trivia quiz and promotional content, not a news story."
+        "last_reason": "The item is a routine football trivia quiz and promotional content, which does not meet the publication threshold."
       },
       "title:quickfire quiz 279 can you answer 10 questions in 90 seconds": {
-        "count": 1,
+        "count": 2,
         "title": "Quickfire Quiz 279: Can you answer 10 questions in 90 seconds?",
         "link": "https://www.fourfourtwo.com/quiz/quickfire-quiz-279",
         "last_score": 10,
-        "last_reason": "This is a routine trivia quiz and promotional content, not a news story."
+        "last_reason": "The item is a routine football trivia quiz and promotional content, which does not meet the publication threshold."
       },
       "url:https://as.com/futbol/vinicius-se-prepara-para-todo-f202612-n": {
-        "count": 1,
+        "count": 2,
         "title": "Vinicius se prepara para todo",
         "link": "https://as.com/futbol/vinicius-se-prepara-para-todo-f202612-n",
-        "last_score": 30,
-        "last_reason": "Routine training and personal preparation update during a player's holiday, lacking significant club-level news."
+        "last_score": 45,
+        "last_reason": "The summary describes a player's vacation training routine and social media posts, lacking any confirmed transfer, official decision, or major news event."
       },
       "title:vinicius se prepara para todo": {
-        "count": 1,
+        "count": 2,
         "title": "Vinicius se prepara para todo",
         "link": "https://as.com/futbol/vinicius-se-prepara-para-todo-f202612-n",
-        "last_score": 30,
-        "last_reason": "Routine training and personal preparation update during a player's holiday, lacking significant club-level news."
+        "last_score": 45,
+        "last_reason": "The summary describes a player's vacation training routine and social media posts, lacking any confirmed transfer, official decision, or major news event."
+      },
+      "url:https://as.com/futbol/vuelven-los-conciertos-al-bernabeu-f202612-n": {
+        "count": 1,
+        "title": "Vuelven los conciertos al Bernabéu",
+        "link": "https://as.com/futbol/vuelven-los-conciertos-al-bernabeu-f202612-n",
+        "last_score": 60,
+        "last_reason": "The article discusses the resumption of stadium concerts at the Santiago Bernabéu following soundproofing investments, which is a club infrastructure update rather than major sporting news."
+      },
+      "title:vuelven los conciertos al bernabéu": {
+        "count": 1,
+        "title": "Vuelven los conciertos al Bernabéu",
+        "link": "https://as.com/futbol/vuelven-los-conciertos-al-bernabeu-f202612-n",
+        "last_score": 60,
+        "last_reason": "The article discusses the resumption of stadium concerts at the Santiago Bernabéu following soundproofing investments, which is a club infrastructure update rather than major sporting news."
       }
     },
     "blacklist": {
@@ -51807,6 +51821,30 @@
         "link": "https://www.caughtoffside.com/2026/12/31/arsenal-man-utd-and-tottenham-battle-for-e40m-frenchman-after-impressive-la-liga-displays",
         "rejections": 2,
         "reason": "Routine transfer speculation reporting general interest and monitoring without any formal bids or concrete negotiations."
+      },
+      "url:https://www.fourfourtwo.com/quiz/quickfire-quiz-279": {
+        "title": "Quickfire Quiz 279: Can you answer 10 questions in 90 seconds?",
+        "link": "https://www.fourfourtwo.com/quiz/quickfire-quiz-279",
+        "rejections": 2,
+        "reason": "The item is a routine football trivia quiz and promotional content, which does not meet the publication threshold."
+      },
+      "title:quickfire quiz 279 can you answer 10 questions in 90 seconds": {
+        "title": "Quickfire Quiz 279: Can you answer 10 questions in 90 seconds?",
+        "link": "https://www.fourfourtwo.com/quiz/quickfire-quiz-279",
+        "rejections": 2,
+        "reason": "The item is a routine football trivia quiz and promotional content, which does not meet the publication threshold."
+      },
+      "url:https://as.com/futbol/vinicius-se-prepara-para-todo-f202612-n": {
+        "title": "Vinicius se prepara para todo",
+        "link": "https://as.com/futbol/vinicius-se-prepara-para-todo-f202612-n",
+        "rejections": 2,
+        "reason": "The summary describes a player's vacation training routine and social media posts, lacking any confirmed transfer, official decision, or major news event."
+      },
+      "title:vinicius se prepara para todo": {
+        "title": "Vinicius se prepara para todo",
+        "link": "https://as.com/futbol/vinicius-se-prepara-para-todo-f202612-n",
+        "rejections": 2,
+        "reason": "The summary describes a player's vacation training routine and social media posts, lacking any confirmed transfer, official decision, or major news event."
       }
     }
   },
