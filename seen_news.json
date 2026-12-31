@@ -30093,6 +30093,20 @@
         "link": "https://www.caughtoffside.com/2026/12/31/arsenal-alex-scott-transfer-ben-jacobs-chelsea-liverpool",
         "last_score": 58,
         "last_reason": "Routine transfer speculation and reported interest without a confirmed bid or agreement."
+      },
+      "url:https://as.com/futbol/jose-alberto-thiago-pitarch-tiene-mucho-nivel-lo-demostro-en-el-real-madrid-f202612-n": {
+        "count": 1,
+        "title": "José Alberto: “Thiago Pitarch tiene mucho nivel, lo demostró en el Real Madrid”",
+        "link": "https://as.com/futbol/jose-alberto-thiago-pitarch-tiene-mucho-nivel-lo-demostro-en-el-real-madrid-f202612-n",
+        "last_score": 48,
+        "last_reason": "Routine press conference quotes and match preview remarks that do not constitute a confirmed transfer or major news event."
+      },
+      "title:josé alberto thiago pitarch tiene mucho nivel lo demostró en el real madrid": {
+        "count": 1,
+        "title": "José Alberto: “Thiago Pitarch tiene mucho nivel, lo demostró en el Real Madrid”",
+        "link": "https://as.com/futbol/jose-alberto-thiago-pitarch-tiene-mucho-nivel-lo-demostro-en-el-real-madrid-f202612-n",
+        "last_score": 48,
+        "last_reason": "Routine press conference quotes and match preview remarks that do not constitute a confirmed transfer or major news event."
       }
     },
     "blacklist": {
@@ -55130,13 +55144,6 @@
       }
     }
   },
-  "https://www.caughtoffside.com/2026/12/24/patrick-dorgu-roma-manchester-united-transfer-david-raum": {
-    "title": "European giants eye January move for Man United star in deal that could pave way for £10m signing",
-    "normalized_title": "european giants eye january move for man united star in deal that could pave way for £10m signing",
-    "source": "CaughtOffside",
-    "published": "2026-12-24T15:13:56+00:00",
-    "sent_at": "2026-12-24T15:16:06.247056+00:00"
-  },
   "https://football-italia.net/mancinis-italy-assistant-bonucci-offered-lecce": {
     "title": "Mancini’s Italy assistant Bonucci offered Lecce job",
     "normalized_title": "mancinis italy assistant bonucci offered lecce job",
@@ -57299,5 +57306,12 @@
     "source": "Bulinews",
     "published": "2026-12-31T15:13:00+00:00",
     "sent_at": "2026-12-31T15:16:12.202829+00:00"
+  },
+  "https://frenchfootballweekly.com/2026/12/31/psg-prepares-a-titanic-offer-for-kenan-yildiz": {
+    "title": "PSG prepares a titanic offer for Kenan Yildiz",
+    "normalized_title": "psg prepares a titanic offer for kenan yildiz",
+    "source": "French Football Weekly",
+    "published": "2026-12-31T15:20:23+00:00",
+    "sent_at": "2026-12-31T15:21:21.919906+00:00"
   }
 }
