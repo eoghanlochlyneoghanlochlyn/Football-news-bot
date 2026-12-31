@@ -30317,6 +30317,20 @@
         "link": "https://www.footballfancast.com/forget-toney-man-utd-hold-talks-to-sign-pochettinos-next-harry-kane",
         "last_score": 53,
         "last_reason": "Vague transfer speculation about talks without official confirmation."
+      },
+      "url:https://www.footballfancast.com/tottenham-join-january-transfer-race-to-sign-marcus-thuram-ausilio": {
+        "count": 1,
+        "title": "Tottenham join January race to sign £80m striker who's a top target for Ausilio",
+        "link": "https://www.footballfancast.com/tottenham-join-january-transfer-race-to-sign-marcus-thuram-ausilio",
+        "last_score": 40,
+        "last_reason": "Routine transfer speculation linking a player to a new club without official bids or decisive negotiations."
+      },
+      "title:tottenham join january race to sign £80m striker whos a top target for ausilio": {
+        "count": 1,
+        "title": "Tottenham join January race to sign £80m striker who's a top target for Ausilio",
+        "link": "https://www.footballfancast.com/tottenham-join-january-transfer-race-to-sign-marcus-thuram-ausilio",
+        "last_score": 40,
+        "last_reason": "Routine transfer speculation linking a player to a new club without official bids or decisive negotiations."
       }
     },
     "blacklist": {
@@ -57729,5 +57743,12 @@
     "source": "Bulinews",
     "published": "2026-12-31T16:14:00+00:00",
     "sent_at": "2026-12-31T16:16:14.720703+00:00"
+  },
+  "https://frenchfootballweekly.com/2026/12/31/fc-barcelona-immersed-in-a-new-scandal-involving-lionel-messis-family": {
+    "title": "FC Barcelona immersed in a new scandal involving Lionel Messi’s family",
+    "normalized_title": "fc barcelona immersed in a new scandal involving lionel messis family",
+    "source": "French Football Weekly",
+    "published": "2026-12-31T16:20:22+00:00",
+    "sent_at": "2026-12-31T16:21:15.567883+00:00"
   }
 }
