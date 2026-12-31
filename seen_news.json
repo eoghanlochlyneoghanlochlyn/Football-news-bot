@@ -30389,18 +30389,18 @@
         "last_reason": "Routine transfer speculation and rumours regarding potential January signings without a confirmed bid or deal."
       },
       "url:https://www.fourfourtwo.com/team/i-grabbed-that-youth-coach-by-the-collar-and-said-we-dont-do-things-like-that-as-long-as-im-here-guus-hiddink-recalls-the-shocking-moment-he-had-to-intervene-on-the-training-pitch": {
-        "count": 1,
+        "count": 2,
         "title": "“I grabbed that youth coach by the collar and said: ‘We don’t do things like that as long as I’m here’” Guus Hiddink recalls the shocking moment he had to intervene on the training pitch",
         "link": "https://www.fourfourtwo.com/team/i-grabbed-that-youth-coach-by-the-collar-and-said-we-dont-do-things-like-that-as-long-as-im-here-guus-hiddink-recalls-the-shocking-moment-he-had-to-intervene-on-the-training-pitch",
-        "last_score": 30,
-        "last_reason": "Retrospective interview anecdote about past coaching experiences lacking current news value."
+        "last_score": 40,
+        "last_reason": "Retrospective interview and personal anecdote from Guus Hiddink, lacking immediate competitive news value."
       },
       "title:i grabbed that youth coach by the collar and said we dont do things like that as long as im here guus hiddink recalls the shocking moment he had to intervene on the training pitch": {
-        "count": 1,
+        "count": 2,
         "title": "“I grabbed that youth coach by the collar and said: ‘We don’t do things like that as long as I’m here’” Guus Hiddink recalls the shocking moment he had to intervene on the training pitch",
         "link": "https://www.fourfourtwo.com/team/i-grabbed-that-youth-coach-by-the-collar-and-said-we-dont-do-things-like-that-as-long-as-im-here-guus-hiddink-recalls-the-shocking-moment-he-had-to-intervene-on-the-training-pitch",
-        "last_score": 30,
-        "last_reason": "Retrospective interview anecdote about past coaching experiences lacking current news value."
+        "last_score": 40,
+        "last_reason": "Retrospective interview and personal anecdote from Guus Hiddink, lacking immediate competitive news value."
       }
     },
     "blacklist": {
@@ -55675,6 +55675,18 @@
         "link": "https://www.caughtoffside.com/2026/12/31/federico-chiesa-liverpool-surplus-requirements-january-transfer-exit",
         "rejections": 2,
         "reason": "Routine speculation and media preview regarding a potential transfer exit."
+      },
+      "url:https://www.fourfourtwo.com/team/i-grabbed-that-youth-coach-by-the-collar-and-said-we-dont-do-things-like-that-as-long-as-im-here-guus-hiddink-recalls-the-shocking-moment-he-had-to-intervene-on-the-training-pitch": {
+        "title": "“I grabbed that youth coach by the collar and said: ‘We don’t do things like that as long as I’m here’” Guus Hiddink recalls the shocking moment he had to intervene on the training pitch",
+        "link": "https://www.fourfourtwo.com/team/i-grabbed-that-youth-coach-by-the-collar-and-said-we-dont-do-things-like-that-as-long-as-im-here-guus-hiddink-recalls-the-shocking-moment-he-had-to-intervene-on-the-training-pitch",
+        "rejections": 2,
+        "reason": "Retrospective interview and personal anecdote from Guus Hiddink, lacking immediate competitive news value."
+      },
+      "title:i grabbed that youth coach by the collar and said we dont do things like that as long as im here guus hiddink recalls the shocking moment he had to intervene on the training pitch": {
+        "title": "“I grabbed that youth coach by the collar and said: ‘We don’t do things like that as long as I’m here’” Guus Hiddink recalls the shocking moment he had to intervene on the training pitch",
+        "link": "https://www.fourfourtwo.com/team/i-grabbed-that-youth-coach-by-the-collar-and-said-we-dont-do-things-like-that-as-long-as-im-here-guus-hiddink-recalls-the-shocking-moment-he-had-to-intervene-on-the-training-pitch",
+        "rejections": 2,
+        "reason": "Retrospective interview and personal anecdote from Guus Hiddink, lacking immediate competitive news value."
       }
     }
   },
@@ -57896,5 +57908,12 @@
     "source": "Football Italia",
     "published": "2026-12-31T17:00:00+00:00",
     "sent_at": "2026-12-31T17:01:37.626854+00:00"
+  },
+  "https://as.com/futbol/primera-rfef/oficial-jj-gabriel-al-real-madrid-f202612-n": {
+    "title": "Oficial: JJ Gabriel, al Real Madrid",
+    "normalized_title": "oficial jj gabriel al real madrid",
+    "source": "AS - Real Madrid",
+    "published": "2026-12-31T17:05:08+00:00",
+    "sent_at": "2026-12-31T17:06:15.943977+00:00"
   }
 }
