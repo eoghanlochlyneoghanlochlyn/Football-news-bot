@@ -30151,18 +30151,74 @@
         "last_reason": "Vague transfer speculation and unconfirmed offers without a formal agreement."
       },
       "url:https://as.com/futbol/thiago-pitarch-centra-la-atencion-ante-el-susto-con-yassir-zabiri-f202612-n": {
-        "count": 1,
+        "count": 2,
         "title": "Thiago Pitarch centra la atención ante el susto con Yassir Zabiri",
         "link": "https://as.com/futbol/thiago-pitarch-centra-la-atencion-ante-el-susto-con-yassir-zabiri-f202612-n",
-        "last_score": 30,
-        "last_reason": "Routine training updates, general squad notes, and holiday open-door session coverage."
+        "last_score": 25,
+        "last_reason": "Routine training and match buildup content without significant news value."
       },
       "title:thiago pitarch centra la atención ante el susto con yassir zabiri": {
-        "count": 1,
+        "count": 2,
         "title": "Thiago Pitarch centra la atención ante el susto con Yassir Zabiri",
         "link": "https://as.com/futbol/thiago-pitarch-centra-la-atencion-ante-el-susto-con-yassir-zabiri-f202612-n",
-        "last_score": 30,
-        "last_reason": "Routine training updates, general squad notes, and holiday open-door session coverage."
+        "last_score": 25,
+        "last_reason": "Routine training and match buildup content without significant news value."
+      },
+      "url:https://www.bbc.co.uk/sport/football/articles/cmx22eqvyr2do": {
+        "count": 1,
+        "title": "Sutton's predictions v singer-songwriter & Spurs fan Nippa",
+        "link": "https://www.bbc.co.uk/sport/football/articles/cmx22eqvyr2do",
+        "last_score": 10,
+        "last_reason": "Match predictions and routine punditry content, explicitly excluded."
+      },
+      "title:suttons predictions v singer-songwriter & spurs fan nippa": {
+        "count": 1,
+        "title": "Sutton's predictions v singer-songwriter & Spurs fan Nippa",
+        "link": "https://www.bbc.co.uk/sport/football/articles/cmx22eqvyr2do",
+        "last_score": 10,
+        "last_reason": "Match predictions and routine punditry content, explicitly excluded."
+      },
+      "url:https://www.football365.com/news/gary-neville-huge-man-utd-relegation-claim-issues-clear-verdict-mauricio-pochettino": {
+        "count": 1,
+        "title": "Gary Neville makes huge Man Utd relegation claim as he issues clear verdict on Mauricio Pochettino",
+        "link": "https://www.football365.com/news/gary-neville-huge-man-utd-relegation-claim-issues-clear-verdict-mauricio-pochettino",
+        "last_score": 38,
+        "last_reason": "Generic pundit opinion and commentary, explicitly excluded."
+      },
+      "title:gary neville makes huge man utd relegation claim as he issues clear verdict on mauricio pochettino": {
+        "count": 1,
+        "title": "Gary Neville makes huge Man Utd relegation claim as he issues clear verdict on Mauricio Pochettino",
+        "link": "https://www.football365.com/news/gary-neville-huge-man-utd-relegation-claim-issues-clear-verdict-mauricio-pochettino",
+        "last_score": 38,
+        "last_reason": "Generic pundit opinion and commentary, explicitly excluded."
+      },
+      "url:https://bulinews.com/klopp-hails-bayern-for-staying-title-race-after-incredibly-difficult-season-date": {
+        "count": 1,
+        "title": "Klopp hails Bayern for staying in title race after \"incredibly difficult\" season to date",
+        "link": "https://bulinews.com/klopp-hails-bayern-for-staying-title-race-after-incredibly-difficult-season-date",
+        "last_score": 28,
+        "last_reason": "Routine managerial quotes and praise, lacking concrete news value."
+      },
+      "title:klopp hails bayern for staying in title race after incredibly difficult season to date": {
+        "count": 1,
+        "title": "Klopp hails Bayern for staying in title race after \"incredibly difficult\" season to date",
+        "link": "https://bulinews.com/klopp-hails-bayern-for-staying-title-race-after-incredibly-difficult-season-date",
+        "last_score": 28,
+        "last_reason": "Routine managerial quotes and praise, lacking concrete news value."
+      },
+      "url:https://as.com/tikitakas/videos/la-durisima-secuela-fisica-de-un-ex-jugador-del-barcelona-y-campeon-del-mundo-impresiona-verlo-f202612-v": {
+        "count": 1,
+        "title": "La durísima secuela física de un ex jugador del Barcelona y campéon del mundo: impresiona verlo",
+        "link": "https://as.com/tikitakas/videos/la-durisima-secuela-fisica-de-un-ex-jugador-del-barcelona-y-campeon-del-mundo-impresiona-verlo-f202612-v",
+        "last_score": 43,
+        "last_reason": "Feature piece on a former player's past physical condition, not a breaking or crucial news development."
+      },
+      "title:la durísima secuela física de un ex jugador del barcelona y campéon del mundo impresiona verlo": {
+        "count": 1,
+        "title": "La durísima secuela física de un ex jugador del Barcelona y campéon del mundo: impresiona verlo",
+        "link": "https://as.com/tikitakas/videos/la-durisima-secuela-fisica-de-un-ex-jugador-del-barcelona-y-campeon-del-mundo-impresiona-verlo-f202612-v",
+        "last_score": 43,
+        "last_reason": "Feature piece on a former player's past physical condition, not a breaking or crucial news development."
       }
     },
     "blacklist": {
@@ -55245,6 +55301,18 @@
         "link": "https://www.cbssports.com/soccer/news/january-transfer-window-preview-antonio-nusa-folarin-balogun-arsenal-manchester-united",
         "rejections": 2,
         "reason": "Routine transfer preview and rumors article without official deals."
+      },
+      "url:https://as.com/futbol/thiago-pitarch-centra-la-atencion-ante-el-susto-con-yassir-zabiri-f202612-n": {
+        "title": "Thiago Pitarch centra la atención ante el susto con Yassir Zabiri",
+        "link": "https://as.com/futbol/thiago-pitarch-centra-la-atencion-ante-el-susto-con-yassir-zabiri-f202612-n",
+        "rejections": 2,
+        "reason": "Routine training and match buildup content without significant news value."
+      },
+      "title:thiago pitarch centra la atención ante el susto con yassir zabiri": {
+        "title": "Thiago Pitarch centra la atención ante el susto con Yassir Zabiri",
+        "link": "https://as.com/futbol/thiago-pitarch-centra-la-atencion-ante-el-susto-con-yassir-zabiri-f202612-n",
+        "rejections": 2,
+        "reason": "Routine training and match buildup content without significant news value."
       }
     }
   },
