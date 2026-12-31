@@ -28569,18 +28569,32 @@
         "last_reason": "Generic press conference comments from a manager about working on potential January transfers without any concrete signings or bids confirmed."
       },
       "url:https://www.footballfancast.com/alongside-burn-jaissle-must-drop-newcastle-dud-murphy": {
-        "count": 1,
+        "count": 2,
         "title": "Alongside Burn: Newcastle dud is on borrowed time after 3/10 display vs Forest",
         "link": "https://www.footballfancast.com/alongside-burn-jaissle-must-drop-newcastle-dud-murphy",
-        "last_score": 30,
-        "last_reason": "Opinion-based player critique and match reaction lacking significant news value."
+        "last_score": 20,
+        "last_reason": "Opinion piece and player performance critique following a match, lacking any major news value."
       },
       "title:alongside burn newcastle dud is on borrowed time after 3/10 display vs forest": {
-        "count": 1,
+        "count": 2,
         "title": "Alongside Burn: Newcastle dud is on borrowed time after 3/10 display vs Forest",
         "link": "https://www.footballfancast.com/alongside-burn-jaissle-must-drop-newcastle-dud-murphy",
+        "last_score": 20,
+        "last_reason": "Opinion piece and player performance critique following a match, lacking any major news value."
+      },
+      "url:https://thehardtackle.com/round-up/2026/12/31/crystal-palace-0-2-bournemouth-reports-and-player-ratings-as-cherries-end-dreadful-run": {
+        "count": 1,
+        "title": "Crystal Palace 0-2 Bournemouth: Reports and Player Ratings as Cherries end dreadful run",
+        "link": "https://thehardtackle.com/round-up/2026/12/31/crystal-palace-0-2-bournemouth-reports-and-player-ratings-as-cherries-end-dreadful-run",
         "last_score": 30,
-        "last_reason": "Opinion-based player critique and match reaction lacking significant news value."
+        "last_reason": "Routine match report and player ratings, which are excluded from coverage."
+      },
+      "title:crystal palace 0-2 bournemouth reports and player ratings as cherries end dreadful run": {
+        "count": 1,
+        "title": "Crystal Palace 0-2 Bournemouth: Reports and Player Ratings as Cherries end dreadful run",
+        "link": "https://thehardtackle.com/round-up/2026/12/31/crystal-palace-0-2-bournemouth-reports-and-player-ratings-as-cherries-end-dreadful-run",
+        "last_score": 30,
+        "last_reason": "Routine match report and player ratings, which are excluded from coverage."
       }
     },
     "blacklist": {
@@ -52367,6 +52381,18 @@
         "link": "https://www.footballfancast.com/spurs-want-to-secure-a-better-signing-than-gustavo-varela",
         "rejections": 2,
         "reason": "Speculative transfer report lacking concrete bids, confirmed negotiations, or official developments."
+      },
+      "url:https://www.footballfancast.com/alongside-burn-jaissle-must-drop-newcastle-dud-murphy": {
+        "title": "Alongside Burn: Newcastle dud is on borrowed time after 3/10 display vs Forest",
+        "link": "https://www.footballfancast.com/alongside-burn-jaissle-must-drop-newcastle-dud-murphy",
+        "rejections": 2,
+        "reason": "Opinion piece and player performance critique following a match, lacking any major news value."
+      },
+      "title:alongside burn newcastle dud is on borrowed time after 3/10 display vs forest": {
+        "title": "Alongside Burn: Newcastle dud is on borrowed time after 3/10 display vs Forest",
+        "link": "https://www.footballfancast.com/alongside-burn-jaissle-must-drop-newcastle-dud-murphy",
+        "rejections": 2,
+        "reason": "Opinion piece and player performance critique following a match, lacking any major news value."
       }
     }
   },
@@ -54532,5 +54558,12 @@
     "source": "CaughtOffside",
     "published": "2026-12-31T06:43:17+00:00",
     "sent_at": "2026-12-31T06:46:12.563397+00:00"
+  },
+  "https://www.caughtoffside.com/2026/12/31/pochettino-confirms-major-man-united-update-new-signings": {
+    "title": "Pochettino confirms major Man United update in terms of new signings in January",
+    "normalized_title": "pochettino confirms major man united update in terms of new signings in january",
+    "source": "CaughtOffside",
+    "published": "2026-12-31T07:38:16+00:00",
+    "sent_at": "2026-12-31T07:46:14.367191+00:00"
   }
 }
