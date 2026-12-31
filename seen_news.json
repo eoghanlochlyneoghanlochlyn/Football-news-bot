@@ -29045,18 +29045,32 @@
         "last_reason": "This is a routine live stream announcement of an open training session, which falls under prohibited training updates."
       },
       "url:https://www.caughtoffside.com/2026/12/31/liverpool-man-united-are-closely-monitoring-modern-midfielder": {
-        "count": 1,
+        "count": 2,
         "title": "Liverpool and Man United are closely monitoring ‘modern midfielder’ worth €50m",
         "link": "https://www.caughtoffside.com/2026/12/31/liverpool-man-united-are-closely-monitoring-modern-midfielder",
-        "last_score": 53,
-        "last_reason": "Routine scouting interest and monitoring without any bids or advanced negotiations."
+        "last_score": 58,
+        "last_reason": "Routine scouting interest and monitoring without any formal bids or decisive negotiations."
       },
       "title:liverpool and man united are closely monitoring modern midfielder worth €50m": {
-        "count": 1,
+        "count": 2,
         "title": "Liverpool and Man United are closely monitoring ‘modern midfielder’ worth €50m",
         "link": "https://www.caughtoffside.com/2026/12/31/liverpool-man-united-are-closely-monitoring-modern-midfielder",
-        "last_score": 53,
-        "last_reason": "Routine scouting interest and monitoring without any bids or advanced negotiations."
+        "last_score": 58,
+        "last_reason": "Routine scouting interest and monitoring without any formal bids or decisive negotiations."
+      },
+      "url:https://as.com/futbol/primera/bryan-zaragoza-vitamina-anti-barca-f202612-n": {
+        "count": 1,
+        "title": "Bryan Zaragoza, vitamina anti-Barça",
+        "link": "https://as.com/futbol/primera/bryan-zaragoza-vitamina-anti-barca-f202612-n",
+        "last_score": 38,
+        "last_reason": "Routine match build-up and quotes ahead of a derby."
+      },
+      "title:bryan zaragoza vitamina anti-barça": {
+        "count": 1,
+        "title": "Bryan Zaragoza, vitamina anti-Barça",
+        "link": "https://as.com/futbol/primera/bryan-zaragoza-vitamina-anti-barca-f202612-n",
+        "last_score": 38,
+        "last_reason": "Routine match build-up and quotes ahead of a derby."
       }
     },
     "blacklist": {
@@ -53263,6 +53277,18 @@
         "link": "https://as.com/futbol/videos/en-directo-entrenamiento-del-real-madrid-a-puertas-abiertas-en-valdebebas-f202612-v",
         "rejections": 2,
         "reason": "This is a routine live stream announcement of an open training session, which falls under prohibited training updates."
+      },
+      "url:https://www.caughtoffside.com/2026/12/31/liverpool-man-united-are-closely-monitoring-modern-midfielder": {
+        "title": "Liverpool and Man United are closely monitoring ‘modern midfielder’ worth €50m",
+        "link": "https://www.caughtoffside.com/2026/12/31/liverpool-man-united-are-closely-monitoring-modern-midfielder",
+        "rejections": 2,
+        "reason": "Routine scouting interest and monitoring without any formal bids or decisive negotiations."
+      },
+      "title:liverpool and man united are closely monitoring modern midfielder worth €50m": {
+        "title": "Liverpool and Man United are closely monitoring ‘modern midfielder’ worth €50m",
+        "link": "https://www.caughtoffside.com/2026/12/31/liverpool-man-united-are-closely-monitoring-modern-midfielder",
+        "rejections": 2,
+        "reason": "Routine scouting interest and monitoring without any formal bids or decisive negotiations."
       }
     }
   },
