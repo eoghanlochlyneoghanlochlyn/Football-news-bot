@@ -30361,18 +30361,32 @@
         "last_reason": "The summary is too vague and lacks sufficient concrete details regarding the alleged legal scandal involving FC Barcelona."
       },
       "url:https://as.com/futbol/rodri-the-boss-f202612-n": {
-        "count": 1,
+        "count": 2,
         "title": "Rodri, ‘the Boss’",
         "link": "https://as.com/futbol/rodri-the-boss-f202612-n",
-        "last_score": 30,
-        "last_reason": "Generic opinion and tactical analysis piece about a player's impact."
+        "last_score": 40,
+        "last_reason": "Generic opinion and tactical commentary piece about Rodri rather than hard news."
       },
       "title:rodri the boss": {
-        "count": 1,
+        "count": 2,
         "title": "Rodri, ‘the Boss’",
         "link": "https://as.com/futbol/rodri-the-boss-f202612-n",
-        "last_score": 30,
-        "last_reason": "Generic opinion and tactical analysis piece about a player's impact."
+        "last_score": 40,
+        "last_reason": "Generic opinion and tactical commentary piece about Rodri rather than hard news."
+      },
+      "url:https://www.footballfancast.com/liverpool-clear-favourites-to-sign-lamine-camara-transfer-iraola-fsg": {
+        "count": 1,
+        "title": "Liverpool clear favourites to sign £59m star in January, Iraola urging FSG to bid",
+        "link": "https://www.footballfancast.com/liverpool-clear-favourites-to-sign-lamine-camara-transfer-iraola-fsg",
+        "last_score": 53,
+        "last_reason": "Speculative transfer report about Liverpool being frontrunners for Lamine Camara without a completed bid or agreement."
+      },
+      "title:liverpool clear favourites to sign £59m star in january iraola urging fsg to bid": {
+        "count": 1,
+        "title": "Liverpool clear favourites to sign £59m star in January, Iraola urging FSG to bid",
+        "link": "https://www.footballfancast.com/liverpool-clear-favourites-to-sign-lamine-camara-transfer-iraola-fsg",
+        "last_score": 53,
+        "last_reason": "Speculative transfer report about Liverpool being frontrunners for Lamine Camara without a completed bid or agreement."
       }
     },
     "blacklist": {
@@ -55611,6 +55625,18 @@
         "link": "https://www.footballfancast.com/tottenham-join-january-transfer-race-to-sign-marcus-thuram-ausilio",
         "rejections": 2,
         "reason": "Routine transfer speculation regarding Tottenham's interest in a striker without a confirmed bid or agreement."
+      },
+      "url:https://as.com/futbol/rodri-the-boss-f202612-n": {
+        "title": "Rodri, ‘the Boss’",
+        "link": "https://as.com/futbol/rodri-the-boss-f202612-n",
+        "rejections": 2,
+        "reason": "Generic opinion and tactical commentary piece about Rodri rather than hard news."
+      },
+      "title:rodri the boss": {
+        "title": "Rodri, ‘the Boss’",
+        "link": "https://as.com/futbol/rodri-the-boss-f202612-n",
+        "rejections": 2,
+        "reason": "Generic opinion and tactical commentary piece about Rodri rather than hard news."
       }
     }
   },
