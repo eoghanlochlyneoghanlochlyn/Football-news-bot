@@ -30039,18 +30039,46 @@
         "last_reason": "Generic tactical analysis and opinion piece about Brighton's playing style."
       },
       "url:https://football-italia.net/capello-responds-to-del-piero-10-v-10-proposal": {
-        "count": 1,
+        "count": 2,
         "title": "Capello responds to Del Piero’s 10 vs. 10 proposal: ‘Squad sizes would decrease’",
         "link": "https://football-italia.net/capello-responds-to-del-piero-10-v-10-proposal",
         "last_score": 35,
-        "last_reason": "Generic opinion and discussion about a rule change proposal rather than a concrete governance decision or major news event."
+        "last_reason": "Generic opinion piece discussing a conceptual rule change suggestion."
       },
       "title:capello responds to del pieros 10 vs 10 proposal squad sizes would decrease": {
-        "count": 1,
+        "count": 2,
         "title": "Capello responds to Del Piero’s 10 vs. 10 proposal: ‘Squad sizes would decrease’",
         "link": "https://football-italia.net/capello-responds-to-del-piero-10-v-10-proposal",
         "last_score": 35,
-        "last_reason": "Generic opinion and discussion about a rule change proposal rather than a concrete governance decision or major news event."
+        "last_reason": "Generic opinion piece discussing a conceptual rule change suggestion."
+      },
+      "url:https://www.football365.com/news/man-utd-told-sign-ex-liverpool-star-surprise-deal-romano-chances-january-transfer": {
+        "count": 1,
+        "title": "Man Utd told to sign ex-Liverpool star in ‘surprise’ deal as Romano reveals chances of January transfer",
+        "link": "https://www.football365.com/news/man-utd-told-sign-ex-liverpool-star-surprise-deal-romano-chances-january-transfer",
+        "last_score": 48,
+        "last_reason": "Speculative advice and opinion regarding a potential surprise transfer."
+      },
+      "title:man utd told to sign ex-liverpool star in surprise deal as romano reveals chances of january transfer": {
+        "count": 1,
+        "title": "Man Utd told to sign ex-Liverpool star in ‘surprise’ deal as Romano reveals chances of January transfer",
+        "link": "https://www.football365.com/news/man-utd-told-sign-ex-liverpool-star-surprise-deal-romano-chances-january-transfer",
+        "last_score": 48,
+        "last_reason": "Speculative advice and opinion regarding a potential surprise transfer."
+      },
+      "url:https://www.football365.com/news/romano-drops-stunning-lukaku-to-man-utd-transfer-update-after-green-light-to-leave-fenerbahce": {
+        "count": 1,
+        "title": "Romano drops stunning Lukaku to Man Utd transfer update after green light to leave Fenerbahce",
+        "link": "https://www.football365.com/news/romano-drops-stunning-lukaku-to-man-utd-transfer-update-after-green-light-to-leave-fenerbahce",
+        "last_score": 53,
+        "last_reason": "Speculative transfer update about a player's potential move between clubs without a confirmed bid or official agreement."
+      },
+      "title:romano drops stunning lukaku to man utd transfer update after green light to leave fenerbahce": {
+        "count": 1,
+        "title": "Romano drops stunning Lukaku to Man Utd transfer update after green light to leave Fenerbahce",
+        "link": "https://www.football365.com/news/romano-drops-stunning-lukaku-to-man-utd-transfer-update-after-green-light-to-leave-fenerbahce",
+        "last_score": 53,
+        "last_reason": "Speculative transfer update about a player's potential move between clubs without a confirmed bid or official agreement."
       }
     },
     "blacklist": {
@@ -55037,15 +55065,20 @@
         "link": "https://www.fourfourtwo.com/tactic/why-brightons-black-box-tactics-are-breaking-premier-league-managers-brains",
         "rejections": 2,
         "reason": "Generic tactical analysis and opinion piece about Brighton's playing style."
+      },
+      "url:https://football-italia.net/capello-responds-to-del-piero-10-v-10-proposal": {
+        "title": "Capello responds to Del Piero’s 10 vs. 10 proposal: ‘Squad sizes would decrease’",
+        "link": "https://football-italia.net/capello-responds-to-del-piero-10-v-10-proposal",
+        "rejections": 2,
+        "reason": "Generic opinion piece discussing a conceptual rule change suggestion."
+      },
+      "title:capello responds to del pieros 10 vs 10 proposal squad sizes would decrease": {
+        "title": "Capello responds to Del Piero’s 10 vs. 10 proposal: ‘Squad sizes would decrease’",
+        "link": "https://football-italia.net/capello-responds-to-del-piero-10-v-10-proposal",
+        "rejections": 2,
+        "reason": "Generic opinion piece discussing a conceptual rule change suggestion."
       }
     }
-  },
-  "https://football-italia.net/tassotti-warns-milan-next-signing-tomori": {
-    "title": "Tassotti warns Milan’s next signing about competition with Tomori",
-    "normalized_title": "tassotti warns milans next signing about competition with tomori",
-    "source": "Football Italia",
-    "published": "2026-12-24T15:00:00+00:00",
-    "sent_at": "2026-12-24T15:01:43.590813+00:00"
   },
   "https://bulinews.com/fortuna-dusseldorf-promote-langeneke-permanent-head-coach": {
     "title": "Fortuna Düsseldorf promote Langeneke as permanent head coach",
@@ -57209,5 +57242,12 @@
     "source": "Football Italia",
     "published": "2026-12-31T14:00:00+00:00",
     "sent_at": "2026-12-31T14:02:10.501593+00:00"
+  },
+  "https://bulinews.com/mainz-forward-suffers-another-cruel-season-ending-acl-tear": {
+    "title": "Mainz forward suffers another cruel season-ending ACL tear",
+    "normalized_title": "mainz forward suffers another cruel season-ending acl tear",
+    "source": "Bulinews",
+    "published": "2026-12-31T15:00:00+00:00",
+    "sent_at": "2026-12-31T15:06:18.031503+00:00"
   }
 }
