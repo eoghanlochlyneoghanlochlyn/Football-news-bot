@@ -28513,46 +28513,46 @@
         "last_reason": "Routine post-match player comments and quotes defending a teammate after a match, lacking significant news value."
       },
       "url:https://www.footballfancast.com/liverpool-nyoni-officially-dethroned-wirtz-as-best-player": {
-        "count": 1,
+        "count": 2,
         "title": "129-touch Liverpool star just dethroned Wirtz as their best player",
         "link": "https://www.footballfancast.com/liverpool-nyoni-officially-dethroned-wirtz-as-best-player",
-        "last_score": 43,
-        "last_reason": "Generic player rating/opinion piece about a match performance."
+        "last_score": 48,
+        "last_reason": "Generic opinion piece and player ranking based on a match result rather than hard news."
       },
       "title:129-touch liverpool star just dethroned wirtz as their best player": {
-        "count": 1,
+        "count": 2,
         "title": "129-touch Liverpool star just dethroned Wirtz as their best player",
         "link": "https://www.footballfancast.com/liverpool-nyoni-officially-dethroned-wirtz-as-best-player",
-        "last_score": 43,
-        "last_reason": "Generic player rating/opinion piece about a match performance."
+        "last_score": 48,
+        "last_reason": "Generic opinion piece and player ranking based on a match result rather than hard news."
       },
       "url:https://www.footballfancast.com/bigger-talent-than-fernandez-everton-enter-talks-to-sign-yilmaz": {
-        "count": 1,
+        "count": 2,
         "title": "Bigger talent than Fernandez: Everton enter talks to sign £35m star",
         "link": "https://www.footballfancast.com/bigger-talent-than-fernandez-everton-enter-talks-to-sign-yilmaz",
         "last_score": 45,
-        "last_reason": "Vague transfer speculation about Everton entering talks to sign an unnamed £35m star without concrete official bids or confirmed agreements."
+        "last_reason": "Vague transfer speculation regarding Everton entering talks without official or advanced agreement details."
       },
       "title:bigger talent than fernandez everton enter talks to sign £35m star": {
-        "count": 1,
+        "count": 2,
         "title": "Bigger talent than Fernandez: Everton enter talks to sign £35m star",
         "link": "https://www.footballfancast.com/bigger-talent-than-fernandez-everton-enter-talks-to-sign-yilmaz",
         "last_score": 45,
-        "last_reason": "Vague transfer speculation about Everton entering talks to sign an unnamed £35m star without concrete official bids or confirmed agreements."
+        "last_reason": "Vague transfer speculation regarding Everton entering talks without official or advanced agreement details."
       },
       "url:https://www.footballfancast.com/spurs-want-to-secure-a-better-signing-than-gustavo-varela": {
-        "count": 1,
+        "count": 2,
         "title": "Spurs now want to secure a better signing than Gustavo Varela",
         "link": "https://www.footballfancast.com/spurs-want-to-secure-a-better-signing-than-gustavo-varela",
         "last_score": 40,
-        "last_reason": "Vague transfer speculation about Tottenham Hotspur looking for January signings without concrete offers or completed deals."
+        "last_reason": "Speculative transfer report lacking concrete bids, confirmed negotiations, or official developments."
       },
       "title:spurs now want to secure a better signing than gustavo varela": {
-        "count": 1,
+        "count": 2,
         "title": "Spurs now want to secure a better signing than Gustavo Varela",
         "link": "https://www.footballfancast.com/spurs-want-to-secure-a-better-signing-than-gustavo-varela",
         "last_score": 40,
-        "last_reason": "Vague transfer speculation about Tottenham Hotspur looking for January signings without concrete offers or completed deals."
+        "last_reason": "Speculative transfer report lacking concrete bids, confirmed negotiations, or official developments."
       }
     },
     "blacklist": {
@@ -52303,6 +52303,42 @@
         "link": "https://www.caughtoffside.com/2026/12/31/man-united-captain-bruno-fernandes-defends-teammate",
         "rejections": 2,
         "reason": "Routine post-match player comments and quotes defending a teammate after a match, lacking significant news value."
+      },
+      "url:https://www.footballfancast.com/liverpool-nyoni-officially-dethroned-wirtz-as-best-player": {
+        "title": "129-touch Liverpool star just dethroned Wirtz as their best player",
+        "link": "https://www.footballfancast.com/liverpool-nyoni-officially-dethroned-wirtz-as-best-player",
+        "rejections": 2,
+        "reason": "Generic opinion piece and player ranking based on a match result rather than hard news."
+      },
+      "title:129-touch liverpool star just dethroned wirtz as their best player": {
+        "title": "129-touch Liverpool star just dethroned Wirtz as their best player",
+        "link": "https://www.footballfancast.com/liverpool-nyoni-officially-dethroned-wirtz-as-best-player",
+        "rejections": 2,
+        "reason": "Generic opinion piece and player ranking based on a match result rather than hard news."
+      },
+      "url:https://www.footballfancast.com/bigger-talent-than-fernandez-everton-enter-talks-to-sign-yilmaz": {
+        "title": "Bigger talent than Fernandez: Everton enter talks to sign £35m star",
+        "link": "https://www.footballfancast.com/bigger-talent-than-fernandez-everton-enter-talks-to-sign-yilmaz",
+        "rejections": 2,
+        "reason": "Vague transfer speculation regarding Everton entering talks without official or advanced agreement details."
+      },
+      "title:bigger talent than fernandez everton enter talks to sign £35m star": {
+        "title": "Bigger talent than Fernandez: Everton enter talks to sign £35m star",
+        "link": "https://www.footballfancast.com/bigger-talent-than-fernandez-everton-enter-talks-to-sign-yilmaz",
+        "rejections": 2,
+        "reason": "Vague transfer speculation regarding Everton entering talks without official or advanced agreement details."
+      },
+      "url:https://www.footballfancast.com/spurs-want-to-secure-a-better-signing-than-gustavo-varela": {
+        "title": "Spurs now want to secure a better signing than Gustavo Varela",
+        "link": "https://www.footballfancast.com/spurs-want-to-secure-a-better-signing-than-gustavo-varela",
+        "rejections": 2,
+        "reason": "Speculative transfer report lacking concrete bids, confirmed negotiations, or official developments."
+      },
+      "title:spurs now want to secure a better signing than gustavo varela": {
+        "title": "Spurs now want to secure a better signing than Gustavo Varela",
+        "link": "https://www.footballfancast.com/spurs-want-to-secure-a-better-signing-than-gustavo-varela",
+        "rejections": 2,
+        "reason": "Speculative transfer report lacking concrete bids, confirmed negotiations, or official developments."
       }
     }
   },
