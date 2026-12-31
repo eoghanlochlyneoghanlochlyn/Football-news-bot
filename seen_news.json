@@ -30599,46 +30599,46 @@
         "last_reason": "Generic year-in-review summary lacking specific, actionable news developments."
       },
       "url:https://www.footballfancast.com/man-utd-and-newcastle-join-transfer-race-paul-wanner-bayern-munich": {
-        "count": 1,
+        "count": 2,
         "title": "Man Utd and Newcastle join race to sign £42m former Bayern Munich player",
         "link": "https://www.footballfancast.com/man-utd-and-newcastle-join-transfer-race-paul-wanner-bayern-munich",
-        "last_score": 53,
-        "last_reason": "Vague transfer speculation regarding interest in a player without any official bids or advanced negotiations."
+        "last_score": 43,
+        "last_reason": "Routine transfer speculation about vague interest in a player."
       },
       "title:man utd and newcastle join race to sign £42m former bayern munich player": {
-        "count": 1,
+        "count": 2,
         "title": "Man Utd and Newcastle join race to sign £42m former Bayern Munich player",
         "link": "https://www.footballfancast.com/man-utd-and-newcastle-join-transfer-race-paul-wanner-bayern-munich",
-        "last_score": 53,
-        "last_reason": "Vague transfer speculation regarding interest in a player without any official bids or advanced negotiations."
+        "last_score": 43,
+        "last_reason": "Routine transfer speculation about vague interest in a player."
       },
       "url:https://www.footballfancast.com/camara-alternative-paul-wanner-january-transfer-target-liverpool": {
-        "count": 1,
+        "count": 2,
         "title": "Camara alternative: £42m midfielder named as January target for Liverpool",
         "link": "https://www.footballfancast.com/camara-alternative-paul-wanner-january-transfer-target-liverpool",
-        "last_score": 53,
-        "last_reason": "Routine transfer speculation about winter targets without concrete bids or confirmed negotiations."
+        "last_score": 48,
+        "last_reason": "Routine transfer speculation and recycled transfer links without a confirmed bid or agreement."
       },
       "title:camara alternative £42m midfielder named as january target for liverpool": {
-        "count": 1,
+        "count": 2,
         "title": "Camara alternative: £42m midfielder named as January target for Liverpool",
         "link": "https://www.footballfancast.com/camara-alternative-paul-wanner-january-transfer-target-liverpool",
-        "last_score": 53,
-        "last_reason": "Routine transfer speculation about winter targets without concrete bids or confirmed negotiations."
+        "last_score": 48,
+        "last_reason": "Routine transfer speculation and recycled transfer links without a confirmed bid or agreement."
       },
       "url:https://www.football365.com/news/liverpool-reach-decision-selling-rio-ngumoha-bayern-munich-january-deal-on-claim": {
-        "count": 1,
+        "count": 2,
         "title": "Liverpool reach decision on selling Rio Ngumoha to Bayern Munich in January amid ‘deal on’ claim",
         "link": "https://www.football365.com/news/liverpool-reach-decision-selling-rio-ngumoha-bayern-munich-january-deal-on-claim",
-        "last_score": 58,
-        "last_reason": "Report mentions fresh interest and a reported response, but lacks a definitive club decision or completed transfer development."
+        "last_score": 53,
+        "last_reason": "Vague report about a club reaching a decision on transfer interest without concrete terms or a finalized deal."
       },
       "title:liverpool reach decision on selling rio ngumoha to bayern munich in january amid deal on claim": {
-        "count": 1,
+        "count": 2,
         "title": "Liverpool reach decision on selling Rio Ngumoha to Bayern Munich in January amid ‘deal on’ claim",
         "link": "https://www.football365.com/news/liverpool-reach-decision-selling-rio-ngumoha-bayern-munich-january-deal-on-claim",
-        "last_score": 58,
-        "last_reason": "Report mentions fresh interest and a reported response, but lacks a definitive club decision or completed transfer development."
+        "last_score": 53,
+        "last_reason": "Vague report about a club reaching a decision on transfer interest without concrete terms or a finalized deal."
       }
     },
     "blacklist": {
@@ -56093,6 +56093,42 @@
         "link": "https://www.cbssports.com/soccer/news/a-year-to-forget-for-italian-soccer-leadership-turmoil-world-cup-heartbreak-new-hopes",
         "rejections": 2,
         "reason": "Generic year-in-review summary lacking specific, actionable news developments."
+      },
+      "url:https://www.footballfancast.com/man-utd-and-newcastle-join-transfer-race-paul-wanner-bayern-munich": {
+        "title": "Man Utd and Newcastle join race to sign £42m former Bayern Munich player",
+        "link": "https://www.footballfancast.com/man-utd-and-newcastle-join-transfer-race-paul-wanner-bayern-munich",
+        "rejections": 2,
+        "reason": "Routine transfer speculation about vague interest in a player."
+      },
+      "title:man utd and newcastle join race to sign £42m former bayern munich player": {
+        "title": "Man Utd and Newcastle join race to sign £42m former Bayern Munich player",
+        "link": "https://www.footballfancast.com/man-utd-and-newcastle-join-transfer-race-paul-wanner-bayern-munich",
+        "rejections": 2,
+        "reason": "Routine transfer speculation about vague interest in a player."
+      },
+      "url:https://www.footballfancast.com/camara-alternative-paul-wanner-january-transfer-target-liverpool": {
+        "title": "Camara alternative: £42m midfielder named as January target for Liverpool",
+        "link": "https://www.footballfancast.com/camara-alternative-paul-wanner-january-transfer-target-liverpool",
+        "rejections": 2,
+        "reason": "Routine transfer speculation and recycled transfer links without a confirmed bid or agreement."
+      },
+      "title:camara alternative £42m midfielder named as january target for liverpool": {
+        "title": "Camara alternative: £42m midfielder named as January target for Liverpool",
+        "link": "https://www.footballfancast.com/camara-alternative-paul-wanner-january-transfer-target-liverpool",
+        "rejections": 2,
+        "reason": "Routine transfer speculation and recycled transfer links without a confirmed bid or agreement."
+      },
+      "url:https://www.football365.com/news/liverpool-reach-decision-selling-rio-ngumoha-bayern-munich-january-deal-on-claim": {
+        "title": "Liverpool reach decision on selling Rio Ngumoha to Bayern Munich in January amid ‘deal on’ claim",
+        "link": "https://www.football365.com/news/liverpool-reach-decision-selling-rio-ngumoha-bayern-munich-january-deal-on-claim",
+        "rejections": 2,
+        "reason": "Vague report about a club reaching a decision on transfer interest without concrete terms or a finalized deal."
+      },
+      "title:liverpool reach decision on selling rio ngumoha to bayern munich in january amid deal on claim": {
+        "title": "Liverpool reach decision on selling Rio Ngumoha to Bayern Munich in January amid ‘deal on’ claim",
+        "link": "https://www.football365.com/news/liverpool-reach-decision-selling-rio-ngumoha-bayern-munich-january-deal-on-claim",
+        "rejections": 2,
+        "reason": "Vague report about a club reaching a decision on transfer interest without concrete terms or a finalized deal."
       }
     }
   },
