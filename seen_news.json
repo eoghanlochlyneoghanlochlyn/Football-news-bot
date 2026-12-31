@@ -30263,60 +30263,60 @@
         "last_reason": "Generic panel discussion and opinions on VAR technology, not a concrete news event."
       },
       "url:https://bulinews.com/bayern-munich-inform-liverpool-their-interest-rio-ngumoha": {
-        "count": 1,
+        "count": 2,
         "title": "Bayern Munich inform Liverpool of their interest in Rio Ngumoha",
         "link": "https://bulinews.com/bayern-munich-inform-liverpool-their-interest-rio-ngumoha",
-        "last_score": 68,
-        "last_reason": "Routine transfer interest and reporting without a completed deal or bid."
+        "last_score": 58,
+        "last_reason": "Routine transfer interest and speculation without a confirmed bid or decisive agreement."
       },
       "title:bayern munich inform liverpool of their interest in rio ngumoha": {
-        "count": 1,
+        "count": 2,
         "title": "Bayern Munich inform Liverpool of their interest in Rio Ngumoha",
         "link": "https://bulinews.com/bayern-munich-inform-liverpool-their-interest-rio-ngumoha",
-        "last_score": 68,
-        "last_reason": "Routine transfer interest and reporting without a completed deal or bid."
+        "last_score": 58,
+        "last_reason": "Routine transfer interest and speculation without a confirmed bid or decisive agreement."
       },
       "url:https://www.football365.com/news/rio-ngumoha-deal-on-bayern-munich-take-official-step-sign-liverpool-star": {
-        "count": 1,
+        "count": 2,
         "title": "Rio Ngumoha: ‘Deal on’ as Bayern Munich take ‘official’ step to sign Liverpool sensation in January",
         "link": "https://www.football365.com/news/rio-ngumoha-deal-on-bayern-munich-take-official-step-sign-liverpool-star",
-        "last_score": 68,
-        "last_reason": "Speculative transfer report regarding future windows and expressed interest."
+        "last_score": 63,
+        "last_reason": "Speculative transfer report regarding future interest without a formal agreement."
       },
       "title:rio ngumoha deal on as bayern munich take official step to sign liverpool sensation in january": {
-        "count": 1,
+        "count": 2,
         "title": "Rio Ngumoha: ‘Deal on’ as Bayern Munich take ‘official’ step to sign Liverpool sensation in January",
         "link": "https://www.football365.com/news/rio-ngumoha-deal-on-bayern-munich-take-official-step-sign-liverpool-star",
-        "last_score": 68,
-        "last_reason": "Speculative transfer report regarding future windows and expressed interest."
+        "last_score": 63,
+        "last_reason": "Speculative transfer report regarding future interest without a formal agreement."
       },
       "url:https://www.transfermarkt.co.uk/premier-league-transfer-latest-man-utd-fight-for-matanovic-as-spurs-eye-thuram-swoop/view/news/488436": {
-        "count": 1,
+        "count": 2,
         "title": "Premier League transfer LATEST: Man Utd want Matanović, Spurs eye Thuram",
         "link": "https://www.transfermarkt.co.uk/premier-league-transfer-latest-man-utd-fight-for-matanovic-as-spurs-eye-thuram-swoop/view/news/488436",
-        "last_score": 38,
-        "last_reason": "Routine transfer rumour roundup column."
+        "last_score": 48,
+        "last_reason": "General summary of past transfer window spending rather than a specific actionable development."
       },
       "title:premier league transfer latest man utd want matanović spurs eye thuram": {
-        "count": 1,
+        "count": 2,
         "title": "Premier League transfer LATEST: Man Utd want Matanović, Spurs eye Thuram",
         "link": "https://www.transfermarkt.co.uk/premier-league-transfer-latest-man-utd-fight-for-matanovic-as-spurs-eye-thuram-swoop/view/news/488436",
-        "last_score": 38,
-        "last_reason": "Routine transfer rumour roundup column."
+        "last_score": 48,
+        "last_reason": "General summary of past transfer window spending rather than a specific actionable development."
       },
       "url:https://www.footballfancast.com/forget-toney-man-utd-hold-talks-to-sign-pochettinos-next-harry-kane": {
-        "count": 1,
+        "count": 2,
         "title": "Forget Toney: Man Utd hold talks to sign Pochettino's next Harry Kane",
         "link": "https://www.footballfancast.com/forget-toney-man-utd-hold-talks-to-sign-pochettinos-next-harry-kane",
         "last_score": 53,
-        "last_reason": "Speculative transfer talks headline lacking official confirmation."
+        "last_reason": "Vague transfer speculation about talks without official confirmation."
       },
       "title:forget toney man utd hold talks to sign pochettinos next harry kane": {
-        "count": 1,
+        "count": 2,
         "title": "Forget Toney: Man Utd hold talks to sign Pochettino's next Harry Kane",
         "link": "https://www.footballfancast.com/forget-toney-man-utd-hold-talks-to-sign-pochettinos-next-harry-kane",
         "last_score": 53,
-        "last_reason": "Speculative transfer talks headline lacking official confirmation."
+        "last_reason": "Vague transfer speculation about talks without official confirmation."
       }
     },
     "blacklist": {
@@ -55495,15 +55495,56 @@
         "link": "https://www.fourfourtwo.com/person/if-id-come-into-your-dressing-room-after-the-1999-champions-league-final-at-camp-nou-to-apologise-for-disallowing-ole-gunnar-solskjaers-goal-you-would-have-reacted-furiously-pierluigi-collina-and-peter-schmeichel-sit-down-to-debate-var",
         "rejections": 2,
         "reason": "Generic panel discussion and opinions on VAR technology, not a concrete news event."
+      },
+      "url:https://bulinews.com/bayern-munich-inform-liverpool-their-interest-rio-ngumoha": {
+        "title": "Bayern Munich inform Liverpool of their interest in Rio Ngumoha",
+        "link": "https://bulinews.com/bayern-munich-inform-liverpool-their-interest-rio-ngumoha",
+        "rejections": 2,
+        "reason": "Routine transfer interest and speculation without a confirmed bid or decisive agreement."
+      },
+      "title:bayern munich inform liverpool of their interest in rio ngumoha": {
+        "title": "Bayern Munich inform Liverpool of their interest in Rio Ngumoha",
+        "link": "https://bulinews.com/bayern-munich-inform-liverpool-their-interest-rio-ngumoha",
+        "rejections": 2,
+        "reason": "Routine transfer interest and speculation without a confirmed bid or decisive agreement."
+      },
+      "url:https://www.football365.com/news/rio-ngumoha-deal-on-bayern-munich-take-official-step-sign-liverpool-star": {
+        "title": "Rio Ngumoha: ‘Deal on’ as Bayern Munich take ‘official’ step to sign Liverpool sensation in January",
+        "link": "https://www.football365.com/news/rio-ngumoha-deal-on-bayern-munich-take-official-step-sign-liverpool-star",
+        "rejections": 2,
+        "reason": "Speculative transfer report regarding future interest without a formal agreement."
+      },
+      "title:rio ngumoha deal on as bayern munich take official step to sign liverpool sensation in january": {
+        "title": "Rio Ngumoha: ‘Deal on’ as Bayern Munich take ‘official’ step to sign Liverpool sensation in January",
+        "link": "https://www.football365.com/news/rio-ngumoha-deal-on-bayern-munich-take-official-step-sign-liverpool-star",
+        "rejections": 2,
+        "reason": "Speculative transfer report regarding future interest without a formal agreement."
+      },
+      "url:https://www.transfermarkt.co.uk/premier-league-transfer-latest-man-utd-fight-for-matanovic-as-spurs-eye-thuram-swoop/view/news/488436": {
+        "title": "Premier League transfer LATEST: Man Utd want Matanović, Spurs eye Thuram",
+        "link": "https://www.transfermarkt.co.uk/premier-league-transfer-latest-man-utd-fight-for-matanovic-as-spurs-eye-thuram-swoop/view/news/488436",
+        "rejections": 2,
+        "reason": "General summary of past transfer window spending rather than a specific actionable development."
+      },
+      "title:premier league transfer latest man utd want matanović spurs eye thuram": {
+        "title": "Premier League transfer LATEST: Man Utd want Matanović, Spurs eye Thuram",
+        "link": "https://www.transfermarkt.co.uk/premier-league-transfer-latest-man-utd-fight-for-matanovic-as-spurs-eye-thuram-swoop/view/news/488436",
+        "rejections": 2,
+        "reason": "General summary of past transfer window spending rather than a specific actionable development."
+      },
+      "url:https://www.footballfancast.com/forget-toney-man-utd-hold-talks-to-sign-pochettinos-next-harry-kane": {
+        "title": "Forget Toney: Man Utd hold talks to sign Pochettino's next Harry Kane",
+        "link": "https://www.footballfancast.com/forget-toney-man-utd-hold-talks-to-sign-pochettinos-next-harry-kane",
+        "rejections": 2,
+        "reason": "Vague transfer speculation about talks without official confirmation."
+      },
+      "title:forget toney man utd hold talks to sign pochettinos next harry kane": {
+        "title": "Forget Toney: Man Utd hold talks to sign Pochettino's next Harry Kane",
+        "link": "https://www.footballfancast.com/forget-toney-man-utd-hold-talks-to-sign-pochettinos-next-harry-kane",
+        "rejections": 2,
+        "reason": "Vague transfer speculation about talks without official confirmation."
       }
     }
-  },
-  "https://bulinews.com/bayern-produce-loan-offer-santos-daiber-espanyol": {
-    "title": "Bayern produce loan offer of Santos Daiber to Espanyol",
-    "normalized_title": "bayern produce loan offer of santos daiber to espanyol",
-    "source": "Bulinews",
-    "published": "2026-12-24T16:09:00+00:00",
-    "sent_at": "2026-12-24T16:11:12.781740+00:00"
   },
   "https://thehardtackle.com/transfer-news/2026/12/24/crystal-palace-set-to-open-talks-to-sign-baris-alper-yilmaz": {
     "title": "Crystal Palace set to open talks to sign Baris Alper Yilmaz",
@@ -57681,5 +57722,12 @@
     "source": "CaughtOffside",
     "published": "2026-12-31T15:59:22+00:00",
     "sent_at": "2026-12-31T16:02:18.307484+00:00"
+  },
+  "https://bulinews.com/official-frankfurt-women-team-seal-lea-schuller-loan-manchester-united": {
+    "title": "Official: Frankfurt women's team seal Lea Schüller loan from Manchester United",
+    "normalized_title": "official frankfurt womens team seal lea schüller loan from manchester united",
+    "source": "Bulinews",
+    "published": "2026-12-31T16:14:00+00:00",
+    "sent_at": "2026-12-31T16:16:14.720703+00:00"
   }
 }
