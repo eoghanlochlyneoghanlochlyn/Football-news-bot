@@ -30571,18 +30571,18 @@
         "last_reason": "The report indicates only severe cramp with no structural damage and potential rest as a precaution, which does not constitute a significant long-term injury news threshold."
       },
       "url:https://www.football365.com/match-preview/leeds-vs-everton-prediction-moyes-can-keep-a-lid-on-in-form-hosts-in-2027-opener": {
-        "count": 1,
+        "count": 2,
         "title": "Leeds vs Everton prediction: Moyes can keep a lid on in-form hosts in 2027 opener",
         "link": "https://www.football365.com/match-preview/leeds-vs-everton-prediction-moyes-can-keep-a-lid-on-in-form-hosts-in-2027-opener",
-        "last_score": 15,
-        "last_reason": "Routine match prediction and preview, which falls under explicitly excluded content types."
+        "last_score": 20,
+        "last_reason": "Routine match prediction and preview content, which is excluded from publication."
       },
       "title:leeds vs everton prediction moyes can keep a lid on in-form hosts in 2027 opener": {
-        "count": 1,
+        "count": 2,
         "title": "Leeds vs Everton prediction: Moyes can keep a lid on in-form hosts in 2027 opener",
         "link": "https://www.football365.com/match-preview/leeds-vs-everton-prediction-moyes-can-keep-a-lid-on-in-form-hosts-in-2027-opener",
-        "last_score": 15,
-        "last_reason": "Routine match prediction and preview, which falls under explicitly excluded content types."
+        "last_score": 20,
+        "last_reason": "Routine match prediction and preview content, which is excluded from publication."
       }
     },
     "blacklist": {
@@ -56013,6 +56013,18 @@
         "link": "https://www.caughtoffside.com/2026/12/31/bradley-barcola-injury-update-liverpool-aston-villa-coventry",
         "rejections": 2,
         "reason": "The report indicates only severe cramp with no structural damage and potential rest as a precaution, which does not constitute a significant long-term injury news threshold."
+      },
+      "url:https://www.football365.com/match-preview/leeds-vs-everton-prediction-moyes-can-keep-a-lid-on-in-form-hosts-in-2027-opener": {
+        "title": "Leeds vs Everton prediction: Moyes can keep a lid on in-form hosts in 2027 opener",
+        "link": "https://www.football365.com/match-preview/leeds-vs-everton-prediction-moyes-can-keep-a-lid-on-in-form-hosts-in-2027-opener",
+        "rejections": 2,
+        "reason": "Routine match prediction and preview content, which is excluded from publication."
+      },
+      "title:leeds vs everton prediction moyes can keep a lid on in-form hosts in 2027 opener": {
+        "title": "Leeds vs Everton prediction: Moyes can keep a lid on in-form hosts in 2027 opener",
+        "link": "https://www.football365.com/match-preview/leeds-vs-everton-prediction-moyes-can-keep-a-lid-on-in-form-hosts-in-2027-opener",
+        "rejections": 2,
+        "reason": "Routine match prediction and preview content, which is excluded from publication."
       }
     }
   },
