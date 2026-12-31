@@ -28555,18 +28555,18 @@
         "last_reason": "Speculative transfer report lacking concrete bids, confirmed negotiations, or official developments."
       },
       "url:https://www.caughtoffside.com/2026/12/31/pochettino-confirms-major-man-united-update-new-signings": {
-        "count": 1,
+        "count": 2,
         "title": "Pochettino confirms major Man United update in terms of new signings in January",
         "link": "https://www.caughtoffside.com/2026/12/31/pochettino-confirms-major-man-united-update-new-signings",
-        "last_score": 68,
-        "last_reason": "Generic press conference comments from a manager about working on potential January transfers without any concrete signings or bids confirmed."
+        "last_score": 63,
+        "last_reason": "Managerial press conference comments about working on potential January signings without specific confirmed bids or deals do not meet the major transfer threshold."
       },
       "title:pochettino confirms major man united update in terms of new signings in january": {
-        "count": 1,
+        "count": 2,
         "title": "Pochettino confirms major Man United update in terms of new signings in January",
         "link": "https://www.caughtoffside.com/2026/12/31/pochettino-confirms-major-man-united-update-new-signings",
-        "last_score": 68,
-        "last_reason": "Generic press conference comments from a manager about working on potential January transfers without any concrete signings or bids confirmed."
+        "last_score": 63,
+        "last_reason": "Managerial press conference comments about working on potential January signings without specific confirmed bids or deals do not meet the major transfer threshold."
       },
       "url:https://www.footballfancast.com/alongside-burn-jaissle-must-drop-newcastle-dud-murphy": {
         "count": 2,
@@ -28625,18 +28625,46 @@
         "last_reason": "The item is based on unconfirmed reports about a player watching a match from the directors' box and vague claims of an offer."
       },
       "url:https://www.caughtoffside.com/2026/12/31/mikel-arteta-why-myles-lewis-skelly-remains-arsenal-squad": {
-        "count": 1,
+        "count": 2,
         "title": "Mikel Arteta explains why Myles Lewis-Skelly remains out of Arsenal squad",
         "link": "https://www.caughtoffside.com/2026/12/31/mikel-arteta-why-myles-lewis-skelly-remains-arsenal-squad",
         "last_score": 53,
-        "last_reason": "This is a routine manager press conference explanation regarding squad selection and player omissions, not a major news event."
+        "last_reason": "Routine manager explanation regarding squad selection and a player's absence from recent matchday squads is not a significant injury or suspension news item."
       },
       "title:mikel arteta explains why myles lewis-skelly remains out of arsenal squad": {
-        "count": 1,
+        "count": 2,
         "title": "Mikel Arteta explains why Myles Lewis-Skelly remains out of Arsenal squad",
         "link": "https://www.caughtoffside.com/2026/12/31/mikel-arteta-why-myles-lewis-skelly-remains-arsenal-squad",
         "last_score": 53,
-        "last_reason": "This is a routine manager press conference explanation regarding squad selection and player omissions, not a major news event."
+        "last_reason": "Routine manager explanation regarding squad selection and a player's absence from recent matchday squads is not a significant injury or suspension news item."
+      },
+      "url:https://www.football365.com/news/arsenal-reach-final-decision-lewis-skelly-man-utd-january": {
+        "count": 1,
+        "title": "Arsenal reach final decision on selling Myles Lewis-Skelly to Man Utd in January",
+        "link": "https://www.football365.com/news/arsenal-reach-final-decision-lewis-skelly-man-utd-january",
+        "last_score": 38,
+        "last_reason": "The summary is missing and too vague to establish importance or any concrete transfer news."
+      },
+      "title:arsenal reach final decision on selling myles lewis-skelly to man utd in january": {
+        "count": 1,
+        "title": "Arsenal reach final decision on selling Myles Lewis-Skelly to Man Utd in January",
+        "link": "https://www.football365.com/news/arsenal-reach-final-decision-lewis-skelly-man-utd-january",
+        "last_score": 38,
+        "last_reason": "The summary is missing and too vague to establish importance or any concrete transfer news."
+      },
+      "url:https://www.fourfourtwo.com/quiz/the-big-quiz-of-2026": {
+        "count": 1,
+        "title": "FourFourTwo's Big Football Quiz of 2026",
+        "link": "https://www.fourfourtwo.com/quiz/the-big-quiz-of-2026",
+        "last_score": 10,
+        "last_reason": "This is a routine football quiz and promotional content, which is explicitly excluded from publication."
+      },
+      "title:fourfourtwos big football quiz of 2026": {
+        "count": 1,
+        "title": "FourFourTwo's Big Football Quiz of 2026",
+        "link": "https://www.fourfourtwo.com/quiz/the-big-quiz-of-2026",
+        "last_score": 10,
+        "last_reason": "This is a routine football quiz and promotional content, which is explicitly excluded from publication."
       }
     },
     "blacklist": {
@@ -52471,6 +52499,30 @@
         "link": "https://www.football365.com/news/man-utd-van-bommel-sunderland-directors-box-concrete-offer-psv",
         "rejections": 2,
         "reason": "The item is based on unconfirmed reports about a player watching a match from the directors' box and vague claims of an offer."
+      },
+      "url:https://www.caughtoffside.com/2026/12/31/pochettino-confirms-major-man-united-update-new-signings": {
+        "title": "Pochettino confirms major Man United update in terms of new signings in January",
+        "link": "https://www.caughtoffside.com/2026/12/31/pochettino-confirms-major-man-united-update-new-signings",
+        "rejections": 2,
+        "reason": "Managerial press conference comments about working on potential January signings without specific confirmed bids or deals do not meet the major transfer threshold."
+      },
+      "title:pochettino confirms major man united update in terms of new signings in january": {
+        "title": "Pochettino confirms major Man United update in terms of new signings in January",
+        "link": "https://www.caughtoffside.com/2026/12/31/pochettino-confirms-major-man-united-update-new-signings",
+        "rejections": 2,
+        "reason": "Managerial press conference comments about working on potential January signings without specific confirmed bids or deals do not meet the major transfer threshold."
+      },
+      "url:https://www.caughtoffside.com/2026/12/31/mikel-arteta-why-myles-lewis-skelly-remains-arsenal-squad": {
+        "title": "Mikel Arteta explains why Myles Lewis-Skelly remains out of Arsenal squad",
+        "link": "https://www.caughtoffside.com/2026/12/31/mikel-arteta-why-myles-lewis-skelly-remains-arsenal-squad",
+        "rejections": 2,
+        "reason": "Routine manager explanation regarding squad selection and a player's absence from recent matchday squads is not a significant injury or suspension news item."
+      },
+      "title:mikel arteta explains why myles lewis-skelly remains out of arsenal squad": {
+        "title": "Mikel Arteta explains why Myles Lewis-Skelly remains out of Arsenal squad",
+        "link": "https://www.caughtoffside.com/2026/12/31/mikel-arteta-why-myles-lewis-skelly-remains-arsenal-squad",
+        "rejections": 2,
+        "reason": "Routine manager explanation regarding squad selection and a player's absence from recent matchday squads is not a significant injury or suspension news item."
       }
     }
   },
