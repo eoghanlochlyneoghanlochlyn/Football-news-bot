@@ -29752,32 +29752,46 @@
         "last_reason": "Punt pundit opinion and generic post-match reaction from Jamie Carragher."
       },
       "url:https://www.footballfancast.com/man-utd-make-transfer-contact-to-sign-dusan-vlahovic-igor-matanovic": {
-        "count": 1,
+        "count": 2,
         "title": "Man Utd make contact to sign one of Europe's best strikers instead of Matanovic",
         "link": "https://www.footballfancast.com/man-utd-make-transfer-contact-to-sign-dusan-vlahovic-igor-matanovic",
-        "last_score": 53,
-        "last_reason": "Routine transfer speculation regarding Manchester United's interest in signing a striker."
+        "last_score": 58,
+        "last_reason": "Routine transfer speculation regarding Manchester United making contact for a player."
       },
       "title:man utd make contact to sign one of europes best strikers instead of matanovic": {
-        "count": 1,
+        "count": 2,
         "title": "Man Utd make contact to sign one of Europe's best strikers instead of Matanovic",
         "link": "https://www.footballfancast.com/man-utd-make-transfer-contact-to-sign-dusan-vlahovic-igor-matanovic",
-        "last_score": 53,
-        "last_reason": "Routine transfer speculation regarding Manchester United's interest in signing a striker."
+        "last_score": 58,
+        "last_reason": "Routine transfer speculation regarding Manchester United making contact for a player."
       },
       "url:https://www.101greatgoals.com/match-previews/leeds-v-everton-preview-expected-line-ups-stats-and-where-to-watch": {
-        "count": 1,
+        "count": 2,
         "title": "Leeds v Everton: Preview, expected line-ups, stats and where to watch",
         "link": "https://www.101greatgoals.com/match-previews/leeds-v-everton-preview-expected-line-ups-stats-and-where-to-watch",
         "last_score": 10,
-        "last_reason": "Routine match preview, expected line-ups, and watch guide which are explicitly excluded from publication."
+        "last_reason": "Routine match preview and where-to-watch guide."
       },
       "title:leeds v everton preview expected line-ups stats and where to watch": {
-        "count": 1,
+        "count": 2,
         "title": "Leeds v Everton: Preview, expected line-ups, stats and where to watch",
         "link": "https://www.101greatgoals.com/match-previews/leeds-v-everton-preview-expected-line-ups-stats-and-where-to-watch",
         "last_score": 10,
-        "last_reason": "Routine match preview, expected line-ups, and watch guide which are explicitly excluded from publication."
+        "last_reason": "Routine match preview and where-to-watch guide."
+      },
+      "url:https://www.football365.com/news/liverpool-romano-camara-concrete-update-decision-reached-agreement-2027-transfer": {
+        "count": 1,
+        "title": "Liverpool: Romano reveals Camara ‘concrete’ update as decision reached amid transfer agreement",
+        "link": "https://www.football365.com/news/liverpool-romano-camara-concrete-update-decision-reached-agreement-2027-transfer",
+        "last_score": 63,
+        "last_reason": "Transfer speculation and unfinalized concrete updates regarding Lamine Camara to Liverpool."
+      },
+      "title:liverpool romano reveals camara concrete update as decision reached amid transfer agreement": {
+        "count": 1,
+        "title": "Liverpool: Romano reveals Camara ‘concrete’ update as decision reached amid transfer agreement",
+        "link": "https://www.football365.com/news/liverpool-romano-camara-concrete-update-decision-reached-agreement-2027-transfer",
+        "last_score": 63,
+        "last_reason": "Transfer speculation and unfinalized concrete updates regarding Lamine Camara to Liverpool."
       }
     },
     "blacklist": {
@@ -54548,6 +54562,30 @@
         "link": "https://www.football365.com/news/liverpool-carragher-not-acceptable-aston-villa-worry",
         "rejections": 2,
         "reason": "Punt pundit opinion and generic post-match reaction from Jamie Carragher."
+      },
+      "url:https://www.footballfancast.com/man-utd-make-transfer-contact-to-sign-dusan-vlahovic-igor-matanovic": {
+        "title": "Man Utd make contact to sign one of Europe's best strikers instead of Matanovic",
+        "link": "https://www.footballfancast.com/man-utd-make-transfer-contact-to-sign-dusan-vlahovic-igor-matanovic",
+        "rejections": 2,
+        "reason": "Routine transfer speculation regarding Manchester United making contact for a player."
+      },
+      "title:man utd make contact to sign one of europes best strikers instead of matanovic": {
+        "title": "Man Utd make contact to sign one of Europe's best strikers instead of Matanovic",
+        "link": "https://www.footballfancast.com/man-utd-make-transfer-contact-to-sign-dusan-vlahovic-igor-matanovic",
+        "rejections": 2,
+        "reason": "Routine transfer speculation regarding Manchester United making contact for a player."
+      },
+      "url:https://www.101greatgoals.com/match-previews/leeds-v-everton-preview-expected-line-ups-stats-and-where-to-watch": {
+        "title": "Leeds v Everton: Preview, expected line-ups, stats and where to watch",
+        "link": "https://www.101greatgoals.com/match-previews/leeds-v-everton-preview-expected-line-ups-stats-and-where-to-watch",
+        "rejections": 2,
+        "reason": "Routine match preview and where-to-watch guide."
+      },
+      "title:leeds v everton preview expected line-ups stats and where to watch": {
+        "title": "Leeds v Everton: Preview, expected line-ups, stats and where to watch",
+        "link": "https://www.101greatgoals.com/match-previews/leeds-v-everton-preview-expected-line-ups-stats-and-where-to-watch",
+        "rejections": 2,
+        "reason": "Routine match preview and where-to-watch guide."
       }
     }
   },
