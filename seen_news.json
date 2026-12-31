@@ -30359,6 +30359,20 @@
         "link": "https://frenchfootballweekly.com/2026/12/31/fc-barcelona-immersed-in-a-new-scandal-involving-lionel-messis-family",
         "last_score": 58,
         "last_reason": "The summary is too vague and lacks sufficient concrete details regarding the alleged legal scandal involving FC Barcelona."
+      },
+      "url:https://as.com/futbol/rodri-the-boss-f202612-n": {
+        "count": 1,
+        "title": "Rodri, ‘the Boss’",
+        "link": "https://as.com/futbol/rodri-the-boss-f202612-n",
+        "last_score": 30,
+        "last_reason": "Generic opinion and tactical analysis piece about a player's impact."
+      },
+      "title:rodri the boss": {
+        "count": 1,
+        "title": "Rodri, ‘the Boss’",
+        "link": "https://as.com/futbol/rodri-the-boss-f202612-n",
+        "last_score": 30,
+        "last_reason": "Generic opinion and tactical analysis piece about a player's impact."
       }
     },
     "blacklist": {
@@ -57804,5 +57818,12 @@
     "source": "Bulinews",
     "published": "2026-12-31T16:32:00+00:00",
     "sent_at": "2026-12-31T16:36:02.571771+00:00"
+  },
+  "https://www.bbc.co.uk/sport/football/articles/cjy566g6ggvro": {
+    "title": "Real Madrid agree to sign Gabriel on three-year deal",
+    "normalized_title": "real madrid agree to sign gabriel on three-year deal",
+    "source": "BBC Sport",
+    "published": "2026-12-31T16:28:02+00:00",
+    "sent_at": "2026-12-31T16:41:17.841867+00:00"
   }
 }
