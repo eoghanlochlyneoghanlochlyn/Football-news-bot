@@ -29444,18 +29444,32 @@
         "last_reason": "Routine public training session event without any significant news development."
       },
       "url:https://www.101greatgoals.com/football/premier-league/premier-league-predictions-manchester-city-tottenham-arsenal-gw19": {
-        "count": 1,
+        "count": 2,
         "title": "Premier League predictions: Manchester City host Tottenham as Arsenal look to extend lead at the top",
         "link": "https://www.101greatgoals.com/football/premier-league/premier-league-predictions-manchester-city-tottenham-arsenal-gw19",
         "last_score": 18,
-        "last_reason": "Match predictions and previews are explicitly excluded from publication."
+        "last_reason": "Routine match predictions and previews do not meet the publication threshold."
       },
       "title:premier league predictions manchester city host tottenham as arsenal look to extend lead at the top": {
-        "count": 1,
+        "count": 2,
         "title": "Premier League predictions: Manchester City host Tottenham as Arsenal look to extend lead at the top",
         "link": "https://www.101greatgoals.com/football/premier-league/premier-league-predictions-manchester-city-tottenham-arsenal-gw19",
         "last_score": 18,
-        "last_reason": "Match predictions and previews are explicitly excluded from publication."
+        "last_reason": "Routine match predictions and previews do not meet the publication threshold."
+      },
+      "url:https://www.football365.com/news/premier-league-calendar-year-table-2026-arsenal-champions-again-man-utd-improve": {
+        "count": 1,
+        "title": "Arsenal crowned Premier League champions of 2026 with Man Utd among most improved…",
+        "link": "https://www.football365.com/news/premier-league-calendar-year-table-2026-arsenal-champions-again-man-utd-improve",
+        "last_score": 28,
+        "last_reason": "Review of a calendar year's performance and stats without a concrete news event."
+      },
+      "title:arsenal crowned premier league champions of 2026 with man utd among most improved…": {
+        "count": 1,
+        "title": "Arsenal crowned Premier League champions of 2026 with Man Utd among most improved…",
+        "link": "https://www.football365.com/news/premier-league-calendar-year-table-2026-arsenal-champions-again-man-utd-improve",
+        "last_score": 28,
+        "last_reason": "Review of a calendar year's performance and stats without a concrete news event."
       }
     },
     "blacklist": {
@@ -53974,6 +53988,18 @@
         "link": "https://as.com/futbol/primera/fiesta-en-el-real-madrid-noto-que-me-quieren-f202612-n",
         "rejections": 2,
         "reason": "Routine public training session event without any significant news development."
+      },
+      "url:https://www.101greatgoals.com/football/premier-league/premier-league-predictions-manchester-city-tottenham-arsenal-gw19": {
+        "title": "Premier League predictions: Manchester City host Tottenham as Arsenal look to extend lead at the top",
+        "link": "https://www.101greatgoals.com/football/premier-league/premier-league-predictions-manchester-city-tottenham-arsenal-gw19",
+        "rejections": 2,
+        "reason": "Routine match predictions and previews do not meet the publication threshold."
+      },
+      "title:premier league predictions manchester city host tottenham as arsenal look to extend lead at the top": {
+        "title": "Premier League predictions: Manchester City host Tottenham as Arsenal look to extend lead at the top",
+        "link": "https://www.101greatgoals.com/football/premier-league/premier-league-predictions-manchester-city-tottenham-arsenal-gw19",
+        "rejections": 2,
+        "reason": "Routine match predictions and previews do not meet the publication threshold."
       }
     }
   },
@@ -56139,5 +56165,19 @@
     "source": "Bulinews",
     "published": "2026-12-31T11:11:00+00:00",
     "sent_at": "2026-12-31T11:16:42.386273+00:00"
+  },
+  "https://as.com/futbol/fotorrelato/el-ultimo-entrenamiento-del-ano-del-real-madrid-a-puerta-abierta-f202612-f": {
+    "title": "El último entrenamiento del año del Real Madrid, a puerta abierta",
+    "normalized_title": "el último entrenamiento del año del real madrid a puerta abierta",
+    "source": "AS - Real Madrid",
+    "published": "2026-12-31T11:24:19+00:00",
+    "sent_at": "2026-12-31T11:31:47.004695+00:00"
+  },
+  "https://bulinews.com/bayern-and-barcelona-dashed-club-brugge-consider-tresoldi-too-important-sell": {
+    "title": "Bayern and Barcelona dashed as Club Brugge consider Tresoldi too important to sell",
+    "normalized_title": "bayern and barcelona dashed as club brugge consider tresoldi too important to sell",
+    "source": "Bulinews",
+    "published": "2026-12-31T11:30:00+00:00",
+    "sent_at": "2026-12-31T11:31:57.481768+00:00"
   }
 }
