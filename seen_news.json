@@ -30219,6 +30219,20 @@
         "link": "https://as.com/tikitakas/videos/la-durisima-secuela-fisica-de-un-ex-jugador-del-barcelona-y-campeon-del-mundo-impresiona-verlo-f202612-v",
         "last_score": 38,
         "last_reason": "Human interest retrospective piece about a former player's physical condition rather than an active club or match development."
+      },
+      "url:https://as.com/futbol/videos/y-volvio-loco-a-los-mas-de-5000-presentes-la-locura-de-mbappe-que-querran-ver-una-y-otra-vez-f202612-v": {
+        "count": 1,
+        "title": "Y volvió loco a los más de 5.000 presentes: la locura de Mbappé que querrán ver una y otra vez",
+        "link": "https://as.com/futbol/videos/y-volvio-loco-a-los-mas-de-5000-presentes-la-locura-de-mbappe-que-querran-ver-una-y-otra-vez-f202612-v",
+        "last_score": 30,
+        "last_reason": "Routine training footage and promotional content without significant news value."
+      },
+      "title:y volvió loco a los más de 5000 presentes la locura de mbappé que querrán ver una y otra vez": {
+        "count": 1,
+        "title": "Y volvió loco a los más de 5.000 presentes: la locura de Mbappé que querrán ver una y otra vez",
+        "link": "https://as.com/futbol/videos/y-volvio-loco-a-los-mas-de-5000-presentes-la-locura-de-mbappe-que-querran-ver-una-y-otra-vez-f202612-v",
+        "last_score": 30,
+        "last_reason": "Routine training footage and promotional content without significant news value."
       }
     },
     "blacklist": {
@@ -57526,5 +57540,12 @@
     "source": "French Football Weekly",
     "published": "2026-12-31T15:20:23+00:00",
     "sent_at": "2026-12-31T15:21:21.919906+00:00"
+  },
+  "https://www.101greatgoals.com/football/premier-league/daniel-farke-leeds-united-new-contract-2029": {
+    "title": "Daniel Farke signs new Leeds United contract until 2029",
+    "normalized_title": "daniel farke signs new leeds united contract until 2029",
+    "source": "101 Great Goals",
+    "published": "2026-12-31T15:53:10+00:00",
+    "sent_at": "2026-12-31T15:56:10.841539+00:00"
   }
 }
