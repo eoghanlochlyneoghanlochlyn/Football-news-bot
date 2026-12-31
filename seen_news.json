@@ -28485,18 +28485,32 @@
         "last_reason": "Routine transfer speculation regarding a player not for sale in January; lacks a signed contract, confirmed bid, or decisive negotiation."
       },
       "url:https://www.fourfourtwo.com/team/forgotten-manchester-united-nightmare-on-new-years-eve-changed-the-course-of-premier-league-history": {
-        "count": 1,
+        "count": 2,
         "title": "Forgotten Manchester United nightmare on New Year's Eve changed the course of Premier League history",
         "link": "https://www.fourfourtwo.com/team/forgotten-manchester-united-nightmare-on-new-years-eve-changed-the-course-of-premier-league-history",
         "last_score": 38,
-        "last_reason": "Evergreen historical retrospective piece looking back at past Premier League seasons, not a current news event."
+        "last_reason": "Historical lookback article on a past Premier League season, not current news."
       },
       "title:forgotten manchester united nightmare on new years eve changed the course of premier league history": {
-        "count": 1,
+        "count": 2,
         "title": "Forgotten Manchester United nightmare on New Year's Eve changed the course of Premier League history",
         "link": "https://www.fourfourtwo.com/team/forgotten-manchester-united-nightmare-on-new-years-eve-changed-the-course-of-premier-league-history",
         "last_score": 38,
-        "last_reason": "Evergreen historical retrospective piece looking back at past Premier League seasons, not a current news event."
+        "last_reason": "Historical lookback article on a past Premier League season, not current news."
+      },
+      "url:https://www.caughtoffside.com/2026/12/31/man-united-captain-bruno-fernandes-defends-teammate": {
+        "count": 1,
+        "title": "“People maybe misunderstand” – Man United captain Bruno Fernandes defends teammate",
+        "link": "https://www.caughtoffside.com/2026/12/31/man-united-captain-bruno-fernandes-defends-teammate",
+        "last_score": 48,
+        "last_reason": "Routine post-match player quotes and teammate defense, lacking hard news value."
+      },
+      "title:people maybe misunderstand – man united captain bruno fernandes defends teammate": {
+        "count": 1,
+        "title": "“People maybe misunderstand” – Man United captain Bruno Fernandes defends teammate",
+        "link": "https://www.caughtoffside.com/2026/12/31/man-united-captain-bruno-fernandes-defends-teammate",
+        "last_score": 48,
+        "last_reason": "Routine post-match player quotes and teammate defense, lacking hard news value."
       }
     },
     "blacklist": {
@@ -52223,15 +52237,20 @@
         "link": "https://www.caughtoffside.com/2026/12/31/mainoo-explains-what-has-changed-inside-man-united",
         "rejections": 2,
         "reason": "Routine post-match player interview and generic comments about team confidence and manager influence."
+      },
+      "url:https://www.fourfourtwo.com/team/forgotten-manchester-united-nightmare-on-new-years-eve-changed-the-course-of-premier-league-history": {
+        "title": "Forgotten Manchester United nightmare on New Year's Eve changed the course of Premier League history",
+        "link": "https://www.fourfourtwo.com/team/forgotten-manchester-united-nightmare-on-new-years-eve-changed-the-course-of-premier-league-history",
+        "rejections": 2,
+        "reason": "Historical lookback article on a past Premier League season, not current news."
+      },
+      "title:forgotten manchester united nightmare on new years eve changed the course of premier league history": {
+        "title": "Forgotten Manchester United nightmare on New Year's Eve changed the course of Premier League history",
+        "link": "https://www.fourfourtwo.com/team/forgotten-manchester-united-nightmare-on-new-years-eve-changed-the-course-of-premier-league-history",
+        "rejections": 2,
+        "reason": "Historical lookback article on a past Premier League season, not current news."
       }
     }
-  },
-  "https://www.caughtoffside.com/2026/12/24/iraola-confirms-timely-injury-boost-for-liverpool-period": {
-    "title": "Iraola confirms timely injury boost for Liverpool ahead of busy festive period",
-    "normalized_title": "iraola confirms timely injury boost for liverpool ahead of busy festive period",
-    "source": "CaughtOffside",
-    "published": "2026-12-24T07:01:08+00:00",
-    "sent_at": "2026-12-24T07:06:01.892303+00:00"
   },
   "https://as.com/futbol/internacional/hay-caso-mastantuono-f202612-n": {
     "title": "Hay caso Mastantuono",
