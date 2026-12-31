@@ -28947,18 +28947,46 @@
         "last_reason": "Retrospective feature about a past tournament and player fame rather than hard current news."
       },
       "url:https://www.football365.com/news/liverpool-chiesa-january-transfer-roma-iraola-future-hint": {
-        "count": 1,
+        "count": 2,
         "title": "Liverpool star chooses next club ahead of January window despite Iraola future hint",
         "link": "https://www.football365.com/news/liverpool-chiesa-january-transfer-roma-iraola-future-hint",
-        "last_score": 63,
-        "last_reason": "Vague headline and summary lacking concrete transfer details or confirmed developments."
+        "last_score": 28,
+        "last_reason": "Summary only mentions a routine coach praise after a match, lacking major transfer or structural news."
       },
       "title:liverpool star chooses next club ahead of january window despite iraola future hint": {
-        "count": 1,
+        "count": 2,
         "title": "Liverpool star chooses next club ahead of January window despite Iraola future hint",
         "link": "https://www.football365.com/news/liverpool-chiesa-january-transfer-roma-iraola-future-hint",
-        "last_score": 63,
-        "last_reason": "Vague headline and summary lacking concrete transfer details or confirmed developments."
+        "last_score": 28,
+        "last_reason": "Summary only mentions a routine coach praise after a match, lacking major transfer or structural news."
+      },
+      "url:https://www.footballfancast.com/because-of-kim-no-one-is-talking-about-rangers-rommens-vs-dundee": {
+        "count": 1,
+        "title": "Because of Kim: No one is talking about how good 8/10 Rangers star was vs Dundee",
+        "link": "https://www.footballfancast.com/because-of-kim-no-one-is-talking-about-rangers-rommens-vs-dundee",
+        "last_score": 15,
+        "last_reason": "Routine player performance commentary and match reaction without significant independent news value."
+      },
+      "title:because of kim no one is talking about how good 8/10 rangers star was vs dundee": {
+        "count": 1,
+        "title": "Because of Kim: No one is talking about how good 8/10 Rangers star was vs Dundee",
+        "link": "https://www.footballfancast.com/because-of-kim-no-one-is-talking-about-rangers-rommens-vs-dundee",
+        "last_score": 15,
+        "last_reason": "Routine player performance commentary and match reaction without significant independent news value."
+      },
+      "url:https://www.footballfancast.com/frustrating-farke-leeds-stach-injury-question-mark-ahead-of-everton": {
+        "count": 1,
+        "title": "Frustrating for Farke: Leeds have injury question mark ahead of Everton",
+        "link": "https://www.footballfancast.com/frustrating-farke-leeds-stach-injury-question-mark-ahead-of-everton",
+        "last_score": 40,
+        "last_reason": "Vague injury doubt heading into a match without definitive confirmation of a significant absence."
+      },
+      "title:frustrating for farke leeds have injury question mark ahead of everton": {
+        "count": 1,
+        "title": "Frustrating for Farke: Leeds have injury question mark ahead of Everton",
+        "link": "https://www.footballfancast.com/frustrating-farke-leeds-stach-injury-question-mark-ahead-of-everton",
+        "last_score": 40,
+        "last_reason": "Vague injury doubt heading into a match without definitive confirmation of a significant absence."
       }
     },
     "blacklist": {
@@ -53081,15 +53109,20 @@
         "link": "https://www.fourfourtwo.com/person/vozinha-became-a-global-phenomenon-bubista-on-the-extraordinary-attention-cape-verdes-goalkeeper-attracted-at-the-world-cup",
         "rejections": 2,
         "reason": "Retrospective feature about a past tournament and player fame rather than hard current news."
+      },
+      "url:https://www.football365.com/news/liverpool-chiesa-january-transfer-roma-iraola-future-hint": {
+        "title": "Liverpool star chooses next club ahead of January window despite Iraola future hint",
+        "link": "https://www.football365.com/news/liverpool-chiesa-january-transfer-roma-iraola-future-hint",
+        "rejections": 2,
+        "reason": "Summary only mentions a routine coach praise after a match, lacking major transfer or structural news."
+      },
+      "title:liverpool star chooses next club ahead of january window despite iraola future hint": {
+        "title": "Liverpool star chooses next club ahead of January window despite Iraola future hint",
+        "link": "https://www.football365.com/news/liverpool-chiesa-january-transfer-roma-iraola-future-hint",
+        "rejections": 2,
+        "reason": "Summary only mentions a routine coach praise after a match, lacking major transfer or structural news."
       }
     }
-  },
-  "https://www.caughtoffside.com/2026/12/24/report-liverpool-make-decision-on-signing-29-year-old": {
-    "title": "Report: Liverpool make decision on signing 29-year-old in January",
-    "normalized_title": "report liverpool make decision on signing 29-year-old in january",
-    "source": "CaughtOffside",
-    "published": "2026-12-24T09:03:31+00:00",
-    "sent_at": "2026-12-24T09:11:16.783252+00:00"
   },
   "https://frenchfootballweekly.com/2026/12/24/e167-million-for-real-and-barca-e42-million-for-oviedo-la-liga-reveals-the-shocking-amounts-of-its-tv-rights": {
     "title": "€167 million for Real and Barça, €42 million for Oviedo, La Liga reveals the shocking amounts of its TV rights",
