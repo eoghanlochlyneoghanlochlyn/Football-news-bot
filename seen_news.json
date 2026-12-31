@@ -28667,32 +28667,60 @@
         "last_reason": "This is a routine trivia quiz and promotional content, which does not meet the publication threshold."
       },
       "url:https://www.transfermarkt.co.uk/premier-league-players-to-lose-the-most-market-value-in-2026-saka-2nd-isak-6th/view/news/492829": {
-        "count": 1,
+        "count": 2,
         "title": "Premier League players to lose the most market value in 2026: Bukayo Saka 2nd, Alexander Isak 6th",
         "link": "https://www.transfermarkt.co.uk/premier-league-players-to-lose-the-most-market-value-in-2026-saka-2nd-isak-6th/view/news/492829",
-        "last_score": 35,
-        "last_reason": "This is a generic statistical overview and market value ranking at the end of the year, lacking a specific breaking news event."
+        "last_score": 45,
+        "last_reason": "This is a statistical/market value projection piece rather than a confirmed major news event."
       },
       "title:premier league players to lose the most market value in 2026 bukayo saka 2nd alexander isak 6th": {
-        "count": 1,
+        "count": 2,
         "title": "Premier League players to lose the most market value in 2026: Bukayo Saka 2nd, Alexander Isak 6th",
         "link": "https://www.transfermarkt.co.uk/premier-league-players-to-lose-the-most-market-value-in-2026-saka-2nd-isak-6th/view/news/492829",
-        "last_score": 35,
-        "last_reason": "This is a generic statistical overview and market value ranking at the end of the year, lacking a specific breaking news event."
+        "last_score": 45,
+        "last_reason": "This is a statistical/market value projection piece rather than a confirmed major news event."
       },
       "url:https://www.football365.com/news/every-premier-league-club-most-disappointing-player-in-2026": {
-        "count": 1,
+        "count": 2,
         "title": "Five record signings among every Prem club’s most disappointing player in 2026",
         "link": "https://www.football365.com/news/every-premier-league-club-most-disappointing-player-in-2026",
-        "last_score": 20,
-        "last_reason": "This is an opinion-based year-end review piece rather than a substantive news report."
+        "last_score": 30,
+        "last_reason": "This is a generic opinion-based listicle reviewing disappointing players of the year."
       },
       "title:five record signings among every prem clubs most disappointing player in 2026": {
-        "count": 1,
+        "count": 2,
         "title": "Five record signings among every Prem club’s most disappointing player in 2026",
         "link": "https://www.football365.com/news/every-premier-league-club-most-disappointing-player-in-2026",
-        "last_score": 20,
-        "last_reason": "This is an opinion-based year-end review piece rather than a substantive news report."
+        "last_score": 30,
+        "last_reason": "This is a generic opinion-based listicle reviewing disappointing players of the year."
+      },
+      "url:https://www.bbc.co.uk/sport/football/articles/cm2l5d5kkywxo": {
+        "count": 1,
+        "title": "Transfer sagas and wonder kids - young players to watch in 2027",
+        "link": "https://www.bbc.co.uk/sport/football/articles/cm2l5d5kkywxo",
+        "last_score": 25,
+        "last_reason": "This is an evergreen/predictive preview feature about young players to watch, lacking a concrete news event."
+      },
+      "title:transfer sagas and wonder kids - young players to watch in 2027": {
+        "count": 1,
+        "title": "Transfer sagas and wonder kids - young players to watch in 2027",
+        "link": "https://www.bbc.co.uk/sport/football/articles/cm2l5d5kkywxo",
+        "last_score": 25,
+        "last_reason": "This is an evergreen/predictive preview feature about young players to watch, lacking a concrete news event."
+      },
+      "url:https://www.footballfancast.com/better-than-lavia-chelsea-expected-to-enter-fresh-talks-scott": {
+        "count": 1,
+        "title": "Better than Lavia: Chelsea expected to enter fresh talks to sign £100m star",
+        "link": "https://www.footballfancast.com/better-than-lavia-chelsea-expected-to-enter-fresh-talks-scott",
+        "last_score": 48,
+        "last_reason": "This is speculative transfer reporting about expected future talks without a confirmed bid or agreement."
+      },
+      "title:better than lavia chelsea expected to enter fresh talks to sign £100m star": {
+        "count": 1,
+        "title": "Better than Lavia: Chelsea expected to enter fresh talks to sign £100m star",
+        "link": "https://www.footballfancast.com/better-than-lavia-chelsea-expected-to-enter-fresh-talks-scott",
+        "last_score": 48,
+        "last_reason": "This is speculative transfer reporting about expected future talks without a confirmed bid or agreement."
       }
     },
     "blacklist": {
@@ -52575,15 +52603,32 @@
         "link": "https://www.fourfourtwo.com/quiz/the-big-quiz-of-2026",
         "rejections": 2,
         "reason": "This is a routine trivia quiz and promotional content, which does not meet the publication threshold."
+      },
+      "url:https://www.transfermarkt.co.uk/premier-league-players-to-lose-the-most-market-value-in-2026-saka-2nd-isak-6th/view/news/492829": {
+        "title": "Premier League players to lose the most market value in 2026: Bukayo Saka 2nd, Alexander Isak 6th",
+        "link": "https://www.transfermarkt.co.uk/premier-league-players-to-lose-the-most-market-value-in-2026-saka-2nd-isak-6th/view/news/492829",
+        "rejections": 2,
+        "reason": "This is a statistical/market value projection piece rather than a confirmed major news event."
+      },
+      "title:premier league players to lose the most market value in 2026 bukayo saka 2nd alexander isak 6th": {
+        "title": "Premier League players to lose the most market value in 2026: Bukayo Saka 2nd, Alexander Isak 6th",
+        "link": "https://www.transfermarkt.co.uk/premier-league-players-to-lose-the-most-market-value-in-2026-saka-2nd-isak-6th/view/news/492829",
+        "rejections": 2,
+        "reason": "This is a statistical/market value projection piece rather than a confirmed major news event."
+      },
+      "url:https://www.football365.com/news/every-premier-league-club-most-disappointing-player-in-2026": {
+        "title": "Five record signings among every Prem club’s most disappointing player in 2026",
+        "link": "https://www.football365.com/news/every-premier-league-club-most-disappointing-player-in-2026",
+        "rejections": 2,
+        "reason": "This is a generic opinion-based listicle reviewing disappointing players of the year."
+      },
+      "title:five record signings among every prem clubs most disappointing player in 2026": {
+        "title": "Five record signings among every Prem club’s most disappointing player in 2026",
+        "link": "https://www.football365.com/news/every-premier-league-club-most-disappointing-player-in-2026",
+        "rejections": 2,
+        "reason": "This is a generic opinion-based listicle reviewing disappointing players of the year."
       }
     }
-  },
-  "https://www.football365.com/news/man-utd-transfer-romano-balogun-update": {
-    "title": "Romano delivers huge Balogun to Man Utd transfer update: ‘The feeling is’",
-    "normalized_title": "romano delivers huge balogun to man utd transfer update the feeling is",
-    "source": "Football365",
-    "published": "2026-12-24T08:02:39+00:00",
-    "sent_at": "2026-12-24T08:05:59.029102+00:00"
   },
   "https://bulinews.com/ricken-gadou": {
     "title": "Dortmund send clear message to clubs interested in key defender",
@@ -54740,5 +54785,12 @@
     "source": "CaughtOffside",
     "published": "2026-12-31T07:38:16+00:00",
     "sent_at": "2026-12-31T07:46:14.367191+00:00"
+  },
+  "https://www.caughtoffside.com/2026/12/31/pochettino-hints-man-united-transfer-rethink-successive-wins": {
+    "title": "“He’s our player” – Pochettino hints at Man United transfer rethink after successive wins",
+    "normalized_title": "hes our player – pochettino hints at man united transfer rethink after successive wins",
+    "source": "CaughtOffside",
+    "published": "2026-12-31T08:09:12+00:00",
+    "sent_at": "2026-12-31T08:11:13.452149+00:00"
   }
 }
