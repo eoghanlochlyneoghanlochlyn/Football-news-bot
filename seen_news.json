@@ -29724,32 +29724,32 @@
         "last_reason": "Routine match prediction and commentary by a pundit, which does not meet the news threshold."
       },
       "url:https://football-italia.net/milan-identify-man-utd-winger-amad-diallo": {
-        "count": 1,
+        "count": 2,
         "title": "Milan identify Man Utd winger Amad Diallo as Endrick alternative",
         "link": "https://football-italia.net/milan-identify-man-utd-winger-amad-diallo",
-        "last_score": 48,
-        "last_reason": "Speculative transfer interest and monitoring without any formal bids or concrete negotiations."
+        "last_score": 68,
+        "last_reason": "The report details preliminary interest and scouting alternatives rather than a confirmed bid or decisive negotiation."
       },
       "title:milan identify man utd winger amad diallo as endrick alternative": {
-        "count": 1,
+        "count": 2,
         "title": "Milan identify Man Utd winger Amad Diallo as Endrick alternative",
         "link": "https://football-italia.net/milan-identify-man-utd-winger-amad-diallo",
-        "last_score": 48,
-        "last_reason": "Speculative transfer interest and monitoring without any formal bids or concrete negotiations."
+        "last_score": 68,
+        "last_reason": "The report details preliminary interest and scouting alternatives rather than a confirmed bid or decisive negotiation."
       },
       "url:https://www.football365.com/news/liverpool-carragher-not-acceptable-aston-villa-worry": {
-        "count": 1,
+        "count": 2,
         "title": "Liverpool: Carragher slams ‘not acceptable’ Reds as he picks out ‘worry’ in Aston Villa win",
         "link": "https://www.football365.com/news/liverpool-carragher-not-acceptable-aston-villa-worry",
-        "last_score": 58,
-        "last_reason": "Generic pundit opinion and reaction following a match."
+        "last_score": 48,
+        "last_reason": "Punt pundit opinion and generic post-match reaction from Jamie Carragher."
       },
       "title:liverpool carragher slams not acceptable reds as he picks out worry in aston villa win": {
-        "count": 1,
+        "count": 2,
         "title": "Liverpool: Carragher slams ‘not acceptable’ Reds as he picks out ‘worry’ in Aston Villa win",
         "link": "https://www.football365.com/news/liverpool-carragher-not-acceptable-aston-villa-worry",
-        "last_score": 58,
-        "last_reason": "Generic pundit opinion and reaction following a match."
+        "last_score": 48,
+        "last_reason": "Punt pundit opinion and generic post-match reaction from Jamie Carragher."
       }
     },
     "blacklist": {
@@ -54496,6 +54496,30 @@
         "link": "https://www.football365.com/news/rio-ferdinand-bold-man-utd-prediction-ahead-of-brighton-match",
         "rejections": 2,
         "reason": "Routine match prediction and commentary by a pundit, which does not meet the news threshold."
+      },
+      "url:https://football-italia.net/milan-identify-man-utd-winger-amad-diallo": {
+        "title": "Milan identify Man Utd winger Amad Diallo as Endrick alternative",
+        "link": "https://football-italia.net/milan-identify-man-utd-winger-amad-diallo",
+        "rejections": 2,
+        "reason": "The report details preliminary interest and scouting alternatives rather than a confirmed bid or decisive negotiation."
+      },
+      "title:milan identify man utd winger amad diallo as endrick alternative": {
+        "title": "Milan identify Man Utd winger Amad Diallo as Endrick alternative",
+        "link": "https://football-italia.net/milan-identify-man-utd-winger-amad-diallo",
+        "rejections": 2,
+        "reason": "The report details preliminary interest and scouting alternatives rather than a confirmed bid or decisive negotiation."
+      },
+      "url:https://www.football365.com/news/liverpool-carragher-not-acceptable-aston-villa-worry": {
+        "title": "Liverpool: Carragher slams ‘not acceptable’ Reds as he picks out ‘worry’ in Aston Villa win",
+        "link": "https://www.football365.com/news/liverpool-carragher-not-acceptable-aston-villa-worry",
+        "rejections": 2,
+        "reason": "Punt pundit opinion and generic post-match reaction from Jamie Carragher."
+      },
+      "title:liverpool carragher slams not acceptable reds as he picks out worry in aston villa win": {
+        "title": "Liverpool: Carragher slams ‘not acceptable’ Reds as he picks out ‘worry’ in Aston Villa win",
+        "link": "https://www.football365.com/news/liverpool-carragher-not-acceptable-aston-villa-worry",
+        "rejections": 2,
+        "reason": "Punt pundit opinion and generic post-match reaction from Jamie Carragher."
       }
     }
   },
@@ -56675,5 +56699,12 @@
     "source": "Football Italia",
     "published": "2026-12-31T12:30:00+00:00",
     "sent_at": "2026-12-31T12:36:37.128294+00:00"
+  },
+  "https://www.footballfancast.com/man-utd-make-transfer-contact-to-sign-dusan-vlahovic-igor-matanovic": {
+    "title": "Man Utd make contact to sign one of Europe's best strikers instead of Matanovic",
+    "normalized_title": "man utd make contact to sign one of europes best strikers instead of matanovic",
+    "source": "FootballFanCast",
+    "published": "2026-12-31T12:38:04+00:00",
+    "sent_at": "2026-12-31T12:41:48.227507+00:00"
   }
 }
