@@ -28821,18 +28821,46 @@
         "last_reason": "Vague report about ongoing talks without a confirmed agreement or official bid."
       },
       "url:https://www.caughtoffside.com/2026/12/31/fabrizio-romano-explains-endrick-join-man-united-real-madrid": {
-        "count": 1,
+        "count": 2,
         "title": "Fabrizio Romano explains why Endrick is unlikely to join Man United from Real Madrid",
         "link": "https://www.caughtoffside.com/2026/12/31/fabrizio-romano-explains-endrick-join-man-united-real-madrid",
-        "last_score": 58,
-        "last_reason": "Discusses a player who is not joining the club and amounts to routine transfer speculation and non-movement."
+        "last_score": 63,
+        "last_reason": "This is speculative reporting explaining why a player is NOT joining a club, lacking any concrete bid or official agreement."
       },
       "title:fabrizio romano explains why endrick is unlikely to join man united from real madrid": {
-        "count": 1,
+        "count": 2,
         "title": "Fabrizio Romano explains why Endrick is unlikely to join Man United from Real Madrid",
         "link": "https://www.caughtoffside.com/2026/12/31/fabrizio-romano-explains-endrick-join-man-united-real-madrid",
-        "last_score": 58,
-        "last_reason": "Discusses a player who is not joining the club and amounts to routine transfer speculation and non-movement."
+        "last_score": 63,
+        "last_reason": "This is speculative reporting explaining why a player is NOT joining a club, lacking any concrete bid or official agreement."
+      },
+      "url:https://www.football365.com/news/mailbox-liverpool-isak-szoboszlai-arsenal-man-utd-man-city": {
+        "count": 1,
+        "title": "Time for Liverpool to bench Schrodinger’s striker and the star who makes them worse…",
+        "link": "https://www.football365.com/news/mailbox-liverpool-isak-szoboszlai-arsenal-man-utd-man-city",
+        "last_score": 23,
+        "last_reason": "Generic opinion piece and mailbox discussion with no hard news value."
+      },
+      "title:time for liverpool to bench schrodingers striker and the star who makes them worse…": {
+        "count": 1,
+        "title": "Time for Liverpool to bench Schrodinger’s striker and the star who makes them worse…",
+        "link": "https://www.football365.com/news/mailbox-liverpool-isak-szoboszlai-arsenal-man-utd-man-city",
+        "last_score": 23,
+        "last_reason": "Generic opinion piece and mailbox discussion with no hard news value."
+      },
+      "url:https://as.com/futbol/primera/pesquer-y-el-tapon-del-lateral-izquierdo-f202612-n": {
+        "count": 1,
+        "title": "Pesquer y el tapón del lateral izquierdo",
+        "link": "https://as.com/futbol/primera/pesquer-y-el-tapon-del-lateral-izquierdo-f202612-n",
+        "last_score": 65,
+        "last_reason": "Routine contract renewal negotiations for a youth player, falling below the major transfer or official signing threshold."
+      },
+      "title:pesquer y el tapón del lateral izquierdo": {
+        "count": 1,
+        "title": "Pesquer y el tapón del lateral izquierdo",
+        "link": "https://as.com/futbol/primera/pesquer-y-el-tapon-del-lateral-izquierdo-f202612-n",
+        "last_score": 65,
+        "last_reason": "Routine contract renewal negotiations for a youth player, falling below the major transfer or official signing threshold."
       }
     },
     "blacklist": {
@@ -52847,6 +52875,18 @@
         "link": "https://www.footballfancast.com/man-utd-transfers-lloyd-kelly-juventus-update-talks",
         "rejections": 2,
         "reason": "Vague report about ongoing talks without a confirmed agreement or official bid."
+      },
+      "url:https://www.caughtoffside.com/2026/12/31/fabrizio-romano-explains-endrick-join-man-united-real-madrid": {
+        "title": "Fabrizio Romano explains why Endrick is unlikely to join Man United from Real Madrid",
+        "link": "https://www.caughtoffside.com/2026/12/31/fabrizio-romano-explains-endrick-join-man-united-real-madrid",
+        "rejections": 2,
+        "reason": "This is speculative reporting explaining why a player is NOT joining a club, lacking any concrete bid or official agreement."
+      },
+      "title:fabrizio romano explains why endrick is unlikely to join man united from real madrid": {
+        "title": "Fabrizio Romano explains why Endrick is unlikely to join Man United from Real Madrid",
+        "link": "https://www.caughtoffside.com/2026/12/31/fabrizio-romano-explains-endrick-join-man-united-real-madrid",
+        "rejections": 2,
+        "reason": "This is speculative reporting explaining why a player is NOT joining a club, lacking any concrete bid or official agreement."
       }
     }
   },
