@@ -29911,6 +29911,34 @@
         "link": "https://www.football365.com/news/man-utd-reach-firm-verdict-signing-fikayo-tomori-january-offer-made-ex-chelsea-star",
         "last_score": 63,
         "last_reason": "Vague transfer rumour regarding Manchester United and Fikayo Tomori based on a reporter's commentary."
+      },
+      "url:https://as.com/futbol/primera/mbappe-rey-indiscutible-f202612-n": {
+        "count": 1,
+        "title": "Mbappé, rey indiscutible",
+        "link": "https://as.com/futbol/primera/mbappe-rey-indiscutible-f202612-n",
+        "last_score": 20,
+        "last_reason": "Fan poll results and awards based on user voting do not constitute official or significant news."
+      },
+      "title:mbappé rey indiscutible": {
+        "count": 1,
+        "title": "Mbappé, rey indiscutible",
+        "link": "https://as.com/futbol/primera/mbappe-rey-indiscutible-f202612-n",
+        "last_score": 20,
+        "last_reason": "Fan poll results and awards based on user voting do not constitute official or significant news."
+      },
+      "url:https://as.com/futbol/joan-garcia-apuesta-fuerte-f202612-n": {
+        "count": 1,
+        "title": "Joan García apuesta fuerte",
+        "link": "https://as.com/futbol/joan-garcia-apuesta-fuerte-f202612-n",
+        "last_score": 40,
+        "last_reason": "Routine training availability update and fitness doubt ahead of a match do not meet the major news threshold."
+      },
+      "title:joan garcía apuesta fuerte": {
+        "count": 1,
+        "title": "Joan García apuesta fuerte",
+        "link": "https://as.com/futbol/joan-garcia-apuesta-fuerte-f202612-n",
+        "last_score": 40,
+        "last_reason": "Routine training availability update and fitness doubt ahead of a match do not meet the major news threshold."
       }
     },
     "blacklist": {
@@ -56968,5 +56996,19 @@
     "source": "Football365",
     "published": "2026-12-31T13:39:49+00:00",
     "sent_at": "2026-12-31T13:46:27.217494+00:00"
+  },
+  "https://www.bbc.co.uk/sport/football/articles/cw244qg6n9d2o": {
+    "title": "Farke signs new Leeds deal until 2029",
+    "normalized_title": "farke signs new leeds deal until 2029",
+    "source": "BBC Sport",
+    "published": "2026-12-31T13:59:50+00:00",
+    "sent_at": "2026-12-31T14:02:00.822911+00:00"
+  },
+  "https://football-italia.net/report-inter-have-not-ruled-out-donnarumma-jan": {
+    "title": "Report: Inter have not ruled out bringing Donnarumma transfer forward to January",
+    "normalized_title": "report inter have not ruled out bringing donnarumma transfer forward to january",
+    "source": "Football Italia",
+    "published": "2026-12-31T14:00:00+00:00",
+    "sent_at": "2026-12-31T14:02:10.501593+00:00"
   }
 }
