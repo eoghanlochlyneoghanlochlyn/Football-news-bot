@@ -29185,18 +29185,18 @@
         "last_reason": "Vague managerial statements regarding potential departures without concrete actions or decisions."
       },
       "url:https://www.caughtoffside.com/2026/12/31/tottenham-could-abandon-january-striker-plans-summer-target": {
-        "count": 1,
+        "count": 2,
         "title": "Just in: Tottenham could abandon January striker plans to land £100m summer target",
         "link": "https://www.caughtoffside.com/2026/12/31/tottenham-could-abandon-january-striker-plans-summer-target",
         "last_score": 50,
-        "last_reason": "Speculative transfer report about Tottenham potentially abandoning or delaying their striker plans."
+        "last_reason": "The report discusses potential transfer strategy and speculation regarding Tottenham's summer targets rather than a confirmed deal or bid."
       },
       "title:just in tottenham could abandon january striker plans to land £100m summer target": {
-        "count": 1,
+        "count": 2,
         "title": "Just in: Tottenham could abandon January striker plans to land £100m summer target",
         "link": "https://www.caughtoffside.com/2026/12/31/tottenham-could-abandon-january-striker-plans-summer-target",
         "last_score": 50,
-        "last_reason": "Speculative transfer report about Tottenham potentially abandoning or delaying their striker plans."
+        "last_reason": "The report discusses potential transfer strategy and speculation regarding Tottenham's summer targets rather than a confirmed deal or bid."
       }
     },
     "blacklist": {
@@ -53523,6 +53523,18 @@
         "link": "https://frenchfootballweekly.com/2026/12/31/mu-mauricio-pochettino-closes-the-door-to-departures",
         "rejections": 2,
         "reason": "Vague managerial statements regarding potential departures without concrete actions or decisions."
+      },
+      "url:https://www.caughtoffside.com/2026/12/31/tottenham-could-abandon-january-striker-plans-summer-target": {
+        "title": "Just in: Tottenham could abandon January striker plans to land £100m summer target",
+        "link": "https://www.caughtoffside.com/2026/12/31/tottenham-could-abandon-january-striker-plans-summer-target",
+        "rejections": 2,
+        "reason": "The report discusses potential transfer strategy and speculation regarding Tottenham's summer targets rather than a confirmed deal or bid."
+      },
+      "title:just in tottenham could abandon january striker plans to land £100m summer target": {
+        "title": "Just in: Tottenham could abandon January striker plans to land £100m summer target",
+        "link": "https://www.caughtoffside.com/2026/12/31/tottenham-could-abandon-january-striker-plans-summer-target",
+        "rejections": 2,
+        "reason": "The report discusses potential transfer strategy and speculation regarding Tottenham's summer targets rather than a confirmed deal or bid."
       }
     }
   },
@@ -55667,5 +55679,12 @@
     "source": "Football365",
     "published": "2026-12-31T10:23:57+00:00",
     "sent_at": "2026-12-31T10:26:05.018038+00:00"
+  },
+  "https://football-italia.net/leoni-finally-earns-premier-league-debut": {
+    "title": "Leoni finally earns Premier League debut 16 months on from €35m Parma transfer",
+    "normalized_title": "leoni finally earns premier league debut 16 months on from €35m parma transfer",
+    "source": "Football Italia",
+    "published": "2026-12-31T10:18:26+00:00",
+    "sent_at": "2026-12-31T10:31:17.874993+00:00"
   }
 }
