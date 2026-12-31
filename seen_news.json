@@ -28499,18 +28499,60 @@
         "last_reason": "Historical lookback article on a past Premier League season, not current news."
       },
       "url:https://www.caughtoffside.com/2026/12/31/man-united-captain-bruno-fernandes-defends-teammate": {
-        "count": 1,
+        "count": 2,
         "title": "“People maybe misunderstand” – Man United captain Bruno Fernandes defends teammate",
         "link": "https://www.caughtoffside.com/2026/12/31/man-united-captain-bruno-fernandes-defends-teammate",
         "last_score": 48,
-        "last_reason": "Routine post-match player quotes and teammate defense, lacking hard news value."
+        "last_reason": "Routine post-match player comments and quotes defending a teammate after a match, lacking significant news value."
       },
       "title:people maybe misunderstand – man united captain bruno fernandes defends teammate": {
-        "count": 1,
+        "count": 2,
         "title": "“People maybe misunderstand” – Man United captain Bruno Fernandes defends teammate",
         "link": "https://www.caughtoffside.com/2026/12/31/man-united-captain-bruno-fernandes-defends-teammate",
         "last_score": 48,
-        "last_reason": "Routine post-match player quotes and teammate defense, lacking hard news value."
+        "last_reason": "Routine post-match player comments and quotes defending a teammate after a match, lacking significant news value."
+      },
+      "url:https://www.footballfancast.com/liverpool-nyoni-officially-dethroned-wirtz-as-best-player": {
+        "count": 1,
+        "title": "129-touch Liverpool star just dethroned Wirtz as their best player",
+        "link": "https://www.footballfancast.com/liverpool-nyoni-officially-dethroned-wirtz-as-best-player",
+        "last_score": 43,
+        "last_reason": "Generic player rating/opinion piece about a match performance."
+      },
+      "title:129-touch liverpool star just dethroned wirtz as their best player": {
+        "count": 1,
+        "title": "129-touch Liverpool star just dethroned Wirtz as their best player",
+        "link": "https://www.footballfancast.com/liverpool-nyoni-officially-dethroned-wirtz-as-best-player",
+        "last_score": 43,
+        "last_reason": "Generic player rating/opinion piece about a match performance."
+      },
+      "url:https://www.footballfancast.com/bigger-talent-than-fernandez-everton-enter-talks-to-sign-yilmaz": {
+        "count": 1,
+        "title": "Bigger talent than Fernandez: Everton enter talks to sign £35m star",
+        "link": "https://www.footballfancast.com/bigger-talent-than-fernandez-everton-enter-talks-to-sign-yilmaz",
+        "last_score": 45,
+        "last_reason": "Vague transfer speculation about Everton entering talks to sign an unnamed £35m star without concrete official bids or confirmed agreements."
+      },
+      "title:bigger talent than fernandez everton enter talks to sign £35m star": {
+        "count": 1,
+        "title": "Bigger talent than Fernandez: Everton enter talks to sign £35m star",
+        "link": "https://www.footballfancast.com/bigger-talent-than-fernandez-everton-enter-talks-to-sign-yilmaz",
+        "last_score": 45,
+        "last_reason": "Vague transfer speculation about Everton entering talks to sign an unnamed £35m star without concrete official bids or confirmed agreements."
+      },
+      "url:https://www.footballfancast.com/spurs-want-to-secure-a-better-signing-than-gustavo-varela": {
+        "count": 1,
+        "title": "Spurs now want to secure a better signing than Gustavo Varela",
+        "link": "https://www.footballfancast.com/spurs-want-to-secure-a-better-signing-than-gustavo-varela",
+        "last_score": 40,
+        "last_reason": "Vague transfer speculation about Tottenham Hotspur looking for January signings without concrete offers or completed deals."
+      },
+      "title:spurs now want to secure a better signing than gustavo varela": {
+        "count": 1,
+        "title": "Spurs now want to secure a better signing than Gustavo Varela",
+        "link": "https://www.footballfancast.com/spurs-want-to-secure-a-better-signing-than-gustavo-varela",
+        "last_score": 40,
+        "last_reason": "Vague transfer speculation about Tottenham Hotspur looking for January signings without concrete offers or completed deals."
       }
     },
     "blacklist": {
@@ -52249,6 +52291,18 @@
         "link": "https://www.fourfourtwo.com/team/forgotten-manchester-united-nightmare-on-new-years-eve-changed-the-course-of-premier-league-history",
         "rejections": 2,
         "reason": "Historical lookback article on a past Premier League season, not current news."
+      },
+      "url:https://www.caughtoffside.com/2026/12/31/man-united-captain-bruno-fernandes-defends-teammate": {
+        "title": "“People maybe misunderstand” – Man United captain Bruno Fernandes defends teammate",
+        "link": "https://www.caughtoffside.com/2026/12/31/man-united-captain-bruno-fernandes-defends-teammate",
+        "rejections": 2,
+        "reason": "Routine post-match player comments and quotes defending a teammate after a match, lacking significant news value."
+      },
+      "title:people maybe misunderstand – man united captain bruno fernandes defends teammate": {
+        "title": "“People maybe misunderstand” – Man United captain Bruno Fernandes defends teammate",
+        "link": "https://www.caughtoffside.com/2026/12/31/man-united-captain-bruno-fernandes-defends-teammate",
+        "rejections": 2,
+        "reason": "Routine post-match player comments and quotes defending a teammate after a match, lacking significant news value."
       }
     }
   },
