@@ -30753,32 +30753,32 @@
         "last_reason": "Generic speculation about Manchester United transfer targets without official bids or concrete news."
       },
       "url:https://www.footballfancast.com/how-iraola-finally-unearthed-liverpools-best-duo-since-salah-and-mane": {
-        "count": 1,
+        "count": 2,
         "title": "How Iraola finally unearthed Liverpool's best duo since Salah and Mane",
         "link": "https://www.footballfancast.com/how-iraola-finally-unearthed-liverpools-best-duo-since-salah-and-mane",
-        "last_score": 40,
-        "last_reason": "Match tactical review and analysis rather than hard news."
+        "last_score": 20,
+        "last_reason": "This is a tactical and match analysis piece discussing a past game and partnership, not a major news event."
       },
       "title:how iraola finally unearthed liverpools best duo since salah and mane": {
-        "count": 1,
+        "count": 2,
         "title": "How Iraola finally unearthed Liverpool's best duo since Salah and Mane",
         "link": "https://www.footballfancast.com/how-iraola-finally-unearthed-liverpools-best-duo-since-salah-and-mane",
-        "last_score": 40,
-        "last_reason": "Match tactical review and analysis rather than hard news."
+        "last_score": 20,
+        "last_reason": "This is a tactical and match analysis piece discussing a past game and partnership, not a major news event."
       },
       "url:https://www.footballfancast.com/better-signing-than-aghehowa-spurs-working-on-deal-to-sign-mikautadze": {
-        "count": 1,
+        "count": 2,
         "title": "Better signing than Aghehowa: Spurs working on deal to sign £65m talisman",
         "link": "https://www.footballfancast.com/better-signing-than-aghehowa-spurs-working-on-deal-to-sign-mikautadze",
-        "last_score": 30,
-        "last_reason": "Vague transfer speculation regarding a Tottenham striker target."
+        "last_score": 35,
+        "last_reason": "The summary only describes generic priority planning for a new striker without any official bid, confirmed negotiation, or completed deal."
       },
       "title:better signing than aghehowa spurs working on deal to sign £65m talisman": {
-        "count": 1,
+        "count": 2,
         "title": "Better signing than Aghehowa: Spurs working on deal to sign £65m talisman",
         "link": "https://www.footballfancast.com/better-signing-than-aghehowa-spurs-working-on-deal-to-sign-mikautadze",
-        "last_score": 30,
-        "last_reason": "Vague transfer speculation regarding a Tottenham striker target."
+        "last_score": 35,
+        "last_reason": "The summary only describes generic priority planning for a new striker without any official bid, confirmed negotiation, or completed deal."
       }
     },
     "blacklist": {
@@ -56353,6 +56353,30 @@
         "link": "https://www.footballfancast.com/levels-above-rashford-man-utd-targeting-move-to-sign-mikautadze",
         "rejections": 2,
         "reason": "Generic speculation about Manchester United transfer targets without official bids or concrete news."
+      },
+      "url:https://www.footballfancast.com/how-iraola-finally-unearthed-liverpools-best-duo-since-salah-and-mane": {
+        "title": "How Iraola finally unearthed Liverpool's best duo since Salah and Mane",
+        "link": "https://www.footballfancast.com/how-iraola-finally-unearthed-liverpools-best-duo-since-salah-and-mane",
+        "rejections": 2,
+        "reason": "This is a tactical and match analysis piece discussing a past game and partnership, not a major news event."
+      },
+      "title:how iraola finally unearthed liverpools best duo since salah and mane": {
+        "title": "How Iraola finally unearthed Liverpool's best duo since Salah and Mane",
+        "link": "https://www.footballfancast.com/how-iraola-finally-unearthed-liverpools-best-duo-since-salah-and-mane",
+        "rejections": 2,
+        "reason": "This is a tactical and match analysis piece discussing a past game and partnership, not a major news event."
+      },
+      "url:https://www.footballfancast.com/better-signing-than-aghehowa-spurs-working-on-deal-to-sign-mikautadze": {
+        "title": "Better signing than Aghehowa: Spurs working on deal to sign £65m talisman",
+        "link": "https://www.footballfancast.com/better-signing-than-aghehowa-spurs-working-on-deal-to-sign-mikautadze",
+        "rejections": 2,
+        "reason": "The summary only describes generic priority planning for a new striker without any official bid, confirmed negotiation, or completed deal."
+      },
+      "title:better signing than aghehowa spurs working on deal to sign £65m talisman": {
+        "title": "Better signing than Aghehowa: Spurs working on deal to sign £65m talisman",
+        "link": "https://www.footballfancast.com/better-signing-than-aghehowa-spurs-working-on-deal-to-sign-mikautadze",
+        "rejections": 2,
+        "reason": "The summary only describes generic priority planning for a new striker without any official bid, confirmed negotiation, or completed deal."
       }
     }
   },
