@@ -28429,32 +28429,32 @@
         "last_reason": "Routine transfer speculation and unconfirmed links."
       },
       "url:https://thehardtackle.com/round-up/2026/12/31/aston-villa-2-5-liverpool-resurgent-reds-come-back-from-two-goals-to-dwn-10-man-villa": {
-        "count": 1,
+        "count": 2,
         "title": "Aston Villa 2-5 Liverpool: Report and Player Ratings as Wirtz steals the show",
         "link": "https://thehardtackle.com/round-up/2026/12/31/aston-villa-2-5-liverpool-resurgent-reds-come-back-from-two-goals-to-dwn-10-man-villa",
         "last_score": 43,
-        "last_reason": "Match report and player ratings, which are explicitly excluded from publication."
+        "last_reason": "Routine match report and player ratings, which are excluded from publication."
       },
       "title:aston villa 2-5 liverpool report and player ratings as wirtz steals the show": {
-        "count": 1,
+        "count": 2,
         "title": "Aston Villa 2-5 Liverpool: Report and Player Ratings as Wirtz steals the show",
         "link": "https://thehardtackle.com/round-up/2026/12/31/aston-villa-2-5-liverpool-resurgent-reds-come-back-from-two-goals-to-dwn-10-man-villa",
         "last_score": 43,
-        "last_reason": "Match report and player ratings, which are explicitly excluded from publication."
+        "last_reason": "Routine match report and player ratings, which are excluded from publication."
       },
       "url:https://www.caughtoffside.com/2026/12/31/liverpool-defender-makes-january-transfer-decision": {
-        "count": 1,
+        "count": 2,
         "title": "Liverpool defender makes January transfer decision amid European interest",
         "link": "https://www.caughtoffside.com/2026/12/31/liverpool-defender-makes-january-transfer-decision",
         "last_score": 68,
-        "last_reason": "Player intention to stay during the winter window, lacking a concrete transfer agreement or decisive negotiation."
+        "last_reason": "Routine transfer speculation regarding a player's intention to stay, lacking any official club action or agreement."
       },
       "title:liverpool defender makes january transfer decision amid european interest": {
-        "count": 1,
+        "count": 2,
         "title": "Liverpool defender makes January transfer decision amid European interest",
         "link": "https://www.caughtoffside.com/2026/12/31/liverpool-defender-makes-january-transfer-decision",
         "last_score": 68,
-        "last_reason": "Player intention to stay during the winter window, lacking a concrete transfer agreement or decisive negotiation."
+        "last_reason": "Routine transfer speculation regarding a player's intention to stay, lacking any official club action or agreement."
       }
     },
     "blacklist": {
@@ -52145,6 +52145,30 @@
         "link": "https://thehardtackle.com/transfer-news/2026/12/31/everton-front-runners-to-sign-john-stones",
         "rejections": 2,
         "reason": "Routine transfer speculation and unconfirmed links."
+      },
+      "url:https://thehardtackle.com/round-up/2026/12/31/aston-villa-2-5-liverpool-resurgent-reds-come-back-from-two-goals-to-dwn-10-man-villa": {
+        "title": "Aston Villa 2-5 Liverpool: Report and Player Ratings as Wirtz steals the show",
+        "link": "https://thehardtackle.com/round-up/2026/12/31/aston-villa-2-5-liverpool-resurgent-reds-come-back-from-two-goals-to-dwn-10-man-villa",
+        "rejections": 2,
+        "reason": "Routine match report and player ratings, which are excluded from publication."
+      },
+      "title:aston villa 2-5 liverpool report and player ratings as wirtz steals the show": {
+        "title": "Aston Villa 2-5 Liverpool: Report and Player Ratings as Wirtz steals the show",
+        "link": "https://thehardtackle.com/round-up/2026/12/31/aston-villa-2-5-liverpool-resurgent-reds-come-back-from-two-goals-to-dwn-10-man-villa",
+        "rejections": 2,
+        "reason": "Routine match report and player ratings, which are excluded from publication."
+      },
+      "url:https://www.caughtoffside.com/2026/12/31/liverpool-defender-makes-january-transfer-decision": {
+        "title": "Liverpool defender makes January transfer decision amid European interest",
+        "link": "https://www.caughtoffside.com/2026/12/31/liverpool-defender-makes-january-transfer-decision",
+        "rejections": 2,
+        "reason": "Routine transfer speculation regarding a player's intention to stay, lacking any official club action or agreement."
+      },
+      "title:liverpool defender makes january transfer decision amid european interest": {
+        "title": "Liverpool defender makes January transfer decision amid European interest",
+        "link": "https://www.caughtoffside.com/2026/12/31/liverpool-defender-makes-january-transfer-decision",
+        "rejections": 2,
+        "reason": "Routine transfer speculation regarding a player's intention to stay, lacking any official club action or agreement."
       }
     }
   },
