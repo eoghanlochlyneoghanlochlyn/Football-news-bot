@@ -28695,32 +28695,60 @@
         "last_reason": "This is a generic opinion-based listicle reviewing disappointing players of the year."
       },
       "url:https://www.bbc.co.uk/sport/football/articles/cm2l5d5kkywxo": {
-        "count": 1,
+        "count": 2,
         "title": "Transfer sagas and wonder kids - young players to watch in 2027",
         "link": "https://www.bbc.co.uk/sport/football/articles/cm2l5d5kkywxo",
-        "last_score": 25,
-        "last_reason": "This is an evergreen/predictive preview feature about young players to watch, lacking a concrete news event."
+        "last_score": 15,
+        "last_reason": "This is a speculative youth watch list feature, not a significant transfer or news event."
       },
       "title:transfer sagas and wonder kids - young players to watch in 2027": {
-        "count": 1,
+        "count": 2,
         "title": "Transfer sagas and wonder kids - young players to watch in 2027",
         "link": "https://www.bbc.co.uk/sport/football/articles/cm2l5d5kkywxo",
-        "last_score": 25,
-        "last_reason": "This is an evergreen/predictive preview feature about young players to watch, lacking a concrete news event."
+        "last_score": 15,
+        "last_reason": "This is a speculative youth watch list feature, not a significant transfer or news event."
       },
       "url:https://www.footballfancast.com/better-than-lavia-chelsea-expected-to-enter-fresh-talks-scott": {
-        "count": 1,
+        "count": 2,
         "title": "Better than Lavia: Chelsea expected to enter fresh talks to sign £100m star",
         "link": "https://www.footballfancast.com/better-than-lavia-chelsea-expected-to-enter-fresh-talks-scott",
-        "last_score": 48,
-        "last_reason": "This is speculative transfer reporting about expected future talks without a confirmed bid or agreement."
+        "last_score": 38,
+        "last_reason": "Routine transfer speculation about expected talks without a confirmed bid or decisive negotiation."
       },
       "title:better than lavia chelsea expected to enter fresh talks to sign £100m star": {
-        "count": 1,
+        "count": 2,
         "title": "Better than Lavia: Chelsea expected to enter fresh talks to sign £100m star",
         "link": "https://www.footballfancast.com/better-than-lavia-chelsea-expected-to-enter-fresh-talks-scott",
-        "last_score": 48,
-        "last_reason": "This is speculative transfer reporting about expected future talks without a confirmed bid or agreement."
+        "last_score": 38,
+        "last_reason": "Routine transfer speculation about expected talks without a confirmed bid or decisive negotiation."
+      },
+      "url:https://www.football365.com/news/2026-heroes-villains-infantino-bellingham-man-city": {
+        "count": 1,
+        "title": "Manchester City and Infantino among 2026 villains of football as heroes crowned too",
+        "link": "https://www.football365.com/news/2026-heroes-villains-infantino-bellingham-man-city",
+        "last_score": 18,
+        "last_reason": "Opinion-based listicles and awards commentary do not constitute hard news."
+      },
+      "title:manchester city and infantino among 2026 villains of football as heroes crowned too": {
+        "count": 1,
+        "title": "Manchester City and Infantino among 2026 villains of football as heroes crowned too",
+        "link": "https://www.football365.com/news/2026-heroes-villains-infantino-bellingham-man-city",
+        "last_score": 18,
+        "last_reason": "Opinion-based listicles and awards commentary do not constitute hard news."
+      },
+      "url:https://www.footballfancast.com/west-ham-can-sign-piroe-upgrade-with-championship-draper": {
+        "count": 1,
+        "title": "West Ham can sign a Piroe upgrade with move for Championship striker",
+        "link": "https://www.footballfancast.com/west-ham-can-sign-piroe-upgrade-with-championship-draper",
+        "last_score": 20,
+        "last_reason": "Speculative transfer rumor regarding potential Championship targets."
+      },
+      "title:west ham can sign a piroe upgrade with move for championship striker": {
+        "count": 1,
+        "title": "West Ham can sign a Piroe upgrade with move for Championship striker",
+        "link": "https://www.footballfancast.com/west-ham-can-sign-piroe-upgrade-with-championship-draper",
+        "last_score": 20,
+        "last_reason": "Speculative transfer rumor regarding potential Championship targets."
       }
     },
     "blacklist": {
@@ -52627,15 +52655,32 @@
         "link": "https://www.football365.com/news/every-premier-league-club-most-disappointing-player-in-2026",
         "rejections": 2,
         "reason": "This is a generic opinion-based listicle reviewing disappointing players of the year."
+      },
+      "url:https://www.bbc.co.uk/sport/football/articles/cm2l5d5kkywxo": {
+        "title": "Transfer sagas and wonder kids - young players to watch in 2027",
+        "link": "https://www.bbc.co.uk/sport/football/articles/cm2l5d5kkywxo",
+        "rejections": 2,
+        "reason": "This is a speculative youth watch list feature, not a significant transfer or news event."
+      },
+      "title:transfer sagas and wonder kids - young players to watch in 2027": {
+        "title": "Transfer sagas and wonder kids - young players to watch in 2027",
+        "link": "https://www.bbc.co.uk/sport/football/articles/cm2l5d5kkywxo",
+        "rejections": 2,
+        "reason": "This is a speculative youth watch list feature, not a significant transfer or news event."
+      },
+      "url:https://www.footballfancast.com/better-than-lavia-chelsea-expected-to-enter-fresh-talks-scott": {
+        "title": "Better than Lavia: Chelsea expected to enter fresh talks to sign £100m star",
+        "link": "https://www.footballfancast.com/better-than-lavia-chelsea-expected-to-enter-fresh-talks-scott",
+        "rejections": 2,
+        "reason": "Routine transfer speculation about expected talks without a confirmed bid or decisive negotiation."
+      },
+      "title:better than lavia chelsea expected to enter fresh talks to sign £100m star": {
+        "title": "Better than Lavia: Chelsea expected to enter fresh talks to sign £100m star",
+        "link": "https://www.footballfancast.com/better-than-lavia-chelsea-expected-to-enter-fresh-talks-scott",
+        "rejections": 2,
+        "reason": "Routine transfer speculation about expected talks without a confirmed bid or decisive negotiation."
       }
     }
-  },
-  "https://bulinews.com/ricken-gadou": {
-    "title": "Dortmund send clear message to clubs interested in key defender",
-    "normalized_title": "dortmund send clear message to clubs interested in key defender",
-    "source": "Bulinews",
-    "published": "2026-12-24T08:12:00+00:00",
-    "sent_at": "2026-12-24T08:16:01.283651+00:00"
   },
   "https://www.caughtoffside.com/2026/12/24/pochettino-eyes-defensive-boost-man-united-enquire-defender": {
     "title": "Pochettino eyes defensive boost as Man United enquire about €50m-rated defender",
