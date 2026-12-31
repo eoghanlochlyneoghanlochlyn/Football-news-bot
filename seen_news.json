@@ -30823,18 +30823,18 @@
         "last_reason": "The summary contains vague transfer speculation without an official bid, confirmed contract, or decisive negotiation."
       },
       "url:https://frenchfootballweekly.com/2026/12/31/real-madrid-the-new-explosive-revelations-on-the-disagreement-between-mbappe-and-casado": {
-        "count": 1,
+        "count": 2,
         "title": "Real Madrid: the new explosive revelations on the disagreement between Mbappé and Casadó",
         "link": "https://frenchfootballweekly.com/2026/12/31/real-madrid-the-new-explosive-revelations-on-the-disagreement-between-mbappe-and-casado",
         "last_score": 48,
-        "last_reason": "Relates to vague behind-the-scenes disagreement speculation rather than a decisive club or player news event."
+        "last_reason": "Vague and speculative reporting about alleged behind-the-scenes disagreements, lacking official confirmation or material news value."
       },
       "title:real madrid the new explosive revelations on the disagreement between mbappé and casadó": {
-        "count": 1,
+        "count": 2,
         "title": "Real Madrid: the new explosive revelations on the disagreement between Mbappé and Casadó",
         "link": "https://frenchfootballweekly.com/2026/12/31/real-madrid-the-new-explosive-revelations-on-the-disagreement-between-mbappe-and-casado",
         "last_score": 48,
-        "last_reason": "Relates to vague behind-the-scenes disagreement speculation rather than a decisive club or player news event."
+        "last_reason": "Vague and speculative reporting about alleged behind-the-scenes disagreements, lacking official confirmation or material news value."
       }
     },
     "blacklist": {
@@ -56481,6 +56481,18 @@
         "link": "https://frenchfootballweekly.com/2026/12/31/mercato-a-club-wants-to-revive-the-ailing-gianluigi-donnarumma",
         "rejections": 2,
         "reason": "The summary contains vague transfer speculation without an official bid, confirmed contract, or decisive negotiation."
+      },
+      "url:https://frenchfootballweekly.com/2026/12/31/real-madrid-the-new-explosive-revelations-on-the-disagreement-between-mbappe-and-casado": {
+        "title": "Real Madrid: the new explosive revelations on the disagreement between Mbappé and Casadó",
+        "link": "https://frenchfootballweekly.com/2026/12/31/real-madrid-the-new-explosive-revelations-on-the-disagreement-between-mbappe-and-casado",
+        "rejections": 2,
+        "reason": "Vague and speculative reporting about alleged behind-the-scenes disagreements, lacking official confirmation or material news value."
+      },
+      "title:real madrid the new explosive revelations on the disagreement between mbappé and casadó": {
+        "title": "Real Madrid: the new explosive revelations on the disagreement between Mbappé and Casadó",
+        "link": "https://frenchfootballweekly.com/2026/12/31/real-madrid-the-new-explosive-revelations-on-the-disagreement-between-mbappe-and-casado",
+        "rejections": 2,
+        "reason": "Vague and speculative reporting about alleged behind-the-scenes disagreements, lacking official confirmation or material news value."
       }
     }
   },
