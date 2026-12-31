@@ -29836,18 +29836,18 @@
         "last_reason": "Vague transfer speculation regarding Noussair Mazraoui rejecting interest, lacking concrete official bids or decisive negotiations."
       },
       "url:https://www.football365.com/news/every-premier-league-clubs-standout-players-2026": {
-        "count": 1,
+        "count": 2,
         "title": "Haaland, Rice and Fernandes among every Premier League club’s standout players of 2026",
         "link": "https://www.football365.com/news/every-premier-league-clubs-standout-players-2026",
-        "last_score": 10,
-        "last_reason": "Generic year-end review list of standout players, lacking hard news value."
+        "last_score": 20,
+        "last_reason": "Generic year-end review list of standout players, which is explicitly barred."
       },
       "title:haaland rice and fernandes among every premier league clubs standout players of 2026": {
-        "count": 1,
+        "count": 2,
         "title": "Haaland, Rice and Fernandes among every Premier League club’s standout players of 2026",
         "link": "https://www.football365.com/news/every-premier-league-clubs-standout-players-2026",
-        "last_score": 10,
-        "last_reason": "Generic year-end review list of standout players, lacking hard news value."
+        "last_score": 20,
+        "last_reason": "Generic year-end review list of standout players, which is explicitly barred."
       },
       "url:https://www.football365.com/news/man-utd-reach-firm-verdict-signing-fikayo-tomori-january-offer-made-ex-chelsea-star": {
         "count": 1,
@@ -29862,6 +29862,20 @@
         "link": "https://www.football365.com/news/man-utd-reach-firm-verdict-signing-fikayo-tomori-january-offer-made-ex-chelsea-star",
         "last_score": 53,
         "last_reason": "Vague transfer speculation regarding Manchester United and Fikayo Tomori without a confirmed agreement."
+      },
+      "url:https://as.com/futbol/bernardo-silva-galactico-terrenal-f202612-n": {
+        "count": 1,
+        "title": "Bernardo Silva, galáctico terrenal",
+        "link": "https://as.com/futbol/bernardo-silva-galactico-terrenal-f202612-n",
+        "last_score": 40,
+        "last_reason": "Profile piece and career retrospective on Bernardo Silva, lacking any immediate decisive news event."
+      },
+      "title:bernardo silva galáctico terrenal": {
+        "count": 1,
+        "title": "Bernardo Silva, galáctico terrenal",
+        "link": "https://as.com/futbol/bernardo-silva-galactico-terrenal-f202612-n",
+        "last_score": 40,
+        "last_reason": "Profile piece and career retrospective on Bernardo Silva, lacking any immediate decisive news event."
       }
     },
     "blacklist": {
@@ -54704,6 +54718,18 @@
         "link": "https://www.football365.com/news/man-utd-mazraoui-verdict-leaving-january-turkey-offers",
         "rejections": 2,
         "reason": "Vague transfer speculation regarding Noussair Mazraoui rejecting interest, lacking concrete official bids or decisive negotiations."
+      },
+      "url:https://www.football365.com/news/every-premier-league-clubs-standout-players-2026": {
+        "title": "Haaland, Rice and Fernandes among every Premier League club’s standout players of 2026",
+        "link": "https://www.football365.com/news/every-premier-league-clubs-standout-players-2026",
+        "rejections": 2,
+        "reason": "Generic year-end review list of standout players, which is explicitly barred."
+      },
+      "title:haaland rice and fernandes among every premier league clubs standout players of 2026": {
+        "title": "Haaland, Rice and Fernandes among every Premier League club’s standout players of 2026",
+        "link": "https://www.football365.com/news/every-premier-league-clubs-standout-players-2026",
+        "rejections": 2,
+        "reason": "Generic year-end review list of standout players, which is explicitly barred."
       }
     }
   },
@@ -56883,5 +56909,12 @@
     "source": "CBS Sports",
     "published": "2026-12-31T12:00:23+00:00",
     "sent_at": "2026-12-31T12:56:26.642769+00:00"
+  },
+  "https://www.football365.com/news/man-utd-reach-firm-verdict-signing-fikayo-tomori-january-offer-made-ex-chelsea-star": {
+    "title": "Man Utd reach firm verdict on signing Fikayo Tomori in January as offer made for ex-Chelsea star",
+    "normalized_title": "man utd reach firm verdict on signing fikayo tomori in january as offer made for ex-chelsea star",
+    "source": "Football365",
+    "published": "2026-12-31T13:39:49+00:00",
+    "sent_at": "2026-12-31T13:46:27.217494+00:00"
   }
 }
