@@ -28457,18 +28457,46 @@
         "last_reason": "Routine transfer speculation regarding a player's intention to stay, lacking any official club action or agreement."
       },
       "url:https://www.caughtoffside.com/2026/12/31/mainoo-explains-what-has-changed-inside-man-united": {
-        "count": 1,
+        "count": 2,
         "title": "Kobbie Mainoo explains what has changed inside Man United dressing room",
         "link": "https://www.caughtoffside.com/2026/12/31/mainoo-explains-what-has-changed-inside-man-united",
-        "last_score": 58,
-        "last_reason": "Routine player interview and post-match comments about team confidence and manager influence, lacking major news value."
+        "last_score": 53,
+        "last_reason": "Routine post-match player interview and generic comments about team confidence and manager influence."
       },
       "title:kobbie mainoo explains what has changed inside man united dressing room": {
-        "count": 1,
+        "count": 2,
         "title": "Kobbie Mainoo explains what has changed inside Man United dressing room",
         "link": "https://www.caughtoffside.com/2026/12/31/mainoo-explains-what-has-changed-inside-man-united",
-        "last_score": 58,
-        "last_reason": "Routine player interview and post-match comments about team confidence and manager influence, lacking major news value."
+        "last_score": 53,
+        "last_reason": "Routine post-match player interview and generic comments about team confidence and manager influence."
+      },
+      "url:https://www.caughtoffside.com/2026/12/31/not-for-sale-arsenal-face-growing-uncertainty-marquee-transfer": {
+        "count": 1,
+        "title": "“Not for sale” – Arsenal face growing uncertainty over marquee transfer",
+        "link": "https://www.caughtoffside.com/2026/12/31/not-for-sale-arsenal-face-growing-uncertainty-marquee-transfer",
+        "last_score": 63,
+        "last_reason": "Routine transfer speculation regarding a player not for sale in January; lacks a signed contract, confirmed bid, or decisive negotiation."
+      },
+      "title:not for sale – arsenal face growing uncertainty over marquee transfer": {
+        "count": 1,
+        "title": "“Not for sale” – Arsenal face growing uncertainty over marquee transfer",
+        "link": "https://www.caughtoffside.com/2026/12/31/not-for-sale-arsenal-face-growing-uncertainty-marquee-transfer",
+        "last_score": 63,
+        "last_reason": "Routine transfer speculation regarding a player not for sale in January; lacks a signed contract, confirmed bid, or decisive negotiation."
+      },
+      "url:https://www.fourfourtwo.com/team/forgotten-manchester-united-nightmare-on-new-years-eve-changed-the-course-of-premier-league-history": {
+        "count": 1,
+        "title": "Forgotten Manchester United nightmare on New Year's Eve changed the course of Premier League history",
+        "link": "https://www.fourfourtwo.com/team/forgotten-manchester-united-nightmare-on-new-years-eve-changed-the-course-of-premier-league-history",
+        "last_score": 38,
+        "last_reason": "Evergreen historical retrospective piece looking back at past Premier League seasons, not a current news event."
+      },
+      "title:forgotten manchester united nightmare on new years eve changed the course of premier league history": {
+        "count": 1,
+        "title": "Forgotten Manchester United nightmare on New Year's Eve changed the course of Premier League history",
+        "link": "https://www.fourfourtwo.com/team/forgotten-manchester-united-nightmare-on-new-years-eve-changed-the-course-of-premier-league-history",
+        "last_score": 38,
+        "last_reason": "Evergreen historical retrospective piece looking back at past Premier League seasons, not a current news event."
       }
     },
     "blacklist": {
@@ -52183,6 +52211,18 @@
         "link": "https://www.caughtoffside.com/2026/12/31/liverpool-defender-makes-january-transfer-decision",
         "rejections": 2,
         "reason": "Routine transfer speculation regarding a player's intention to stay, lacking any official club action or agreement."
+      },
+      "url:https://www.caughtoffside.com/2026/12/31/mainoo-explains-what-has-changed-inside-man-united": {
+        "title": "Kobbie Mainoo explains what has changed inside Man United dressing room",
+        "link": "https://www.caughtoffside.com/2026/12/31/mainoo-explains-what-has-changed-inside-man-united",
+        "rejections": 2,
+        "reason": "Routine post-match player interview and generic comments about team confidence and manager influence."
+      },
+      "title:kobbie mainoo explains what has changed inside man united dressing room": {
+        "title": "Kobbie Mainoo explains what has changed inside Man United dressing room",
+        "link": "https://www.caughtoffside.com/2026/12/31/mainoo-explains-what-has-changed-inside-man-united",
+        "rejections": 2,
+        "reason": "Routine post-match player interview and generic comments about team confidence and manager influence."
       }
     }
   },
