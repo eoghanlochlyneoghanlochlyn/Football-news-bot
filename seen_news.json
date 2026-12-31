@@ -29472,18 +29472,18 @@
         "last_reason": "Calendar-year statistical ranking and summary, lacks immediate official match or transfer news value."
       },
       "url:https://as.com/futbol/fotorrelato/el-ultimo-entrenamiento-del-ano-del-real-madrid-a-puerta-abierta-f202612-f": {
-        "count": 1,
+        "count": 2,
         "title": "El último entrenamiento del año del Real Madrid, a puerta abierta",
         "link": "https://as.com/futbol/fotorrelato/el-ultimo-entrenamiento-del-ano-del-real-madrid-a-puerta-abierta-f202612-f",
         "last_score": 48,
-        "last_reason": "Routine training update and duplicate coverage of the Real Madrid open training session."
+        "last_reason": "Routine open training session update, largely duplicating the specific injury news covered in item 0."
       },
       "title:el último entrenamiento del año del real madrid a puerta abierta": {
-        "count": 1,
+        "count": 2,
         "title": "El último entrenamiento del año del Real Madrid, a puerta abierta",
         "link": "https://as.com/futbol/fotorrelato/el-ultimo-entrenamiento-del-ano-del-real-madrid-a-puerta-abierta-f202612-f",
         "last_score": 48,
-        "last_reason": "Routine training update and duplicate coverage of the Real Madrid open training session."
+        "last_reason": "Routine open training session update, largely duplicating the specific injury news covered in item 0."
       },
       "url:https://bulinews.com/bayern-and-barcelona-dashed-club-brugge-consider-tresoldi-too-important-sell": {
         "count": 1,
@@ -29500,18 +29500,32 @@
         "last_reason": "Speculative transfer report regarding Club Brugge's valuation and refusal to sell."
       },
       "url:https://as.com/futbol/primera/bano-de-masas-para-roberto-y-un-espanyol-enganchado-al-derbi-f202612-n": {
-        "count": 1,
+        "count": 2,
         "title": "Baño de masas para Roberto y un Espanyol enganchado al derbi",
         "link": "https://as.com/futbol/primera/bano-de-masas-para-roberto-y-un-espanyol-enganchado-al-derbi-f202612-n",
-        "last_score": 45,
-        "last_reason": "Routine open training session and fan event without major news impact."
+        "last_score": 50,
+        "last_reason": "Routine open training session report and fan event ahead of a derby, lacking significant standalone news value."
       },
       "title:baño de masas para roberto y un espanyol enganchado al derbi": {
-        "count": 1,
+        "count": 2,
         "title": "Baño de masas para Roberto y un Espanyol enganchado al derbi",
         "link": "https://as.com/futbol/primera/bano-de-masas-para-roberto-y-un-espanyol-enganchado-al-derbi-f202612-n",
-        "last_score": 45,
-        "last_reason": "Routine open training session and fan event without major news impact."
+        "last_score": 50,
+        "last_reason": "Routine open training session report and fan event ahead of a derby, lacking significant standalone news value."
+      },
+      "url:https://www.football365.com/news/arsenal-transfer-record-breaking-rieder-augsburg-stance-berta": {
+        "count": 1,
+        "title": "Record-breaking Arsenal transfer sanctioned as Bundesliga side give stance on Berta favourite",
+        "link": "https://www.football365.com/news/arsenal-transfer-record-breaking-rieder-augsburg-stance-berta",
+        "last_score": 63,
+        "last_reason": "Vague transfer rumours regarding Arsenal and Augsburg player Fabian Rieder without a confirmed bid or official agreement."
+      },
+      "title:record-breaking arsenal transfer sanctioned as bundesliga side give stance on berta favourite": {
+        "count": 1,
+        "title": "Record-breaking Arsenal transfer sanctioned as Bundesliga side give stance on Berta favourite",
+        "link": "https://www.football365.com/news/arsenal-transfer-record-breaking-rieder-augsburg-stance-berta",
+        "last_score": 63,
+        "last_reason": "Vague transfer rumours regarding Arsenal and Augsburg player Fabian Rieder without a confirmed bid or official agreement."
       }
     },
     "blacklist": {
@@ -54054,15 +54068,32 @@
         "link": "https://www.football365.com/news/premier-league-calendar-year-table-2026-arsenal-champions-again-man-utd-improve",
         "rejections": 2,
         "reason": "Calendar-year statistical ranking and summary, lacks immediate official match or transfer news value."
+      },
+      "url:https://as.com/futbol/fotorrelato/el-ultimo-entrenamiento-del-ano-del-real-madrid-a-puerta-abierta-f202612-f": {
+        "title": "El último entrenamiento del año del Real Madrid, a puerta abierta",
+        "link": "https://as.com/futbol/fotorrelato/el-ultimo-entrenamiento-del-ano-del-real-madrid-a-puerta-abierta-f202612-f",
+        "rejections": 2,
+        "reason": "Routine open training session update, largely duplicating the specific injury news covered in item 0."
+      },
+      "title:el último entrenamiento del año del real madrid a puerta abierta": {
+        "title": "El último entrenamiento del año del Real Madrid, a puerta abierta",
+        "link": "https://as.com/futbol/fotorrelato/el-ultimo-entrenamiento-del-ano-del-real-madrid-a-puerta-abierta-f202612-f",
+        "rejections": 2,
+        "reason": "Routine open training session update, largely duplicating the specific injury news covered in item 0."
+      },
+      "url:https://as.com/futbol/primera/bano-de-masas-para-roberto-y-un-espanyol-enganchado-al-derbi-f202612-n": {
+        "title": "Baño de masas para Roberto y un Espanyol enganchado al derbi",
+        "link": "https://as.com/futbol/primera/bano-de-masas-para-roberto-y-un-espanyol-enganchado-al-derbi-f202612-n",
+        "rejections": 2,
+        "reason": "Routine open training session report and fan event ahead of a derby, lacking significant standalone news value."
+      },
+      "title:baño de masas para roberto y un espanyol enganchado al derbi": {
+        "title": "Baño de masas para Roberto y un Espanyol enganchado al derbi",
+        "link": "https://as.com/futbol/primera/bano-de-masas-para-roberto-y-un-espanyol-enganchado-al-derbi-f202612-n",
+        "rejections": 2,
+        "reason": "Routine open training session report and fan event ahead of a derby, lacking significant standalone news value."
       }
     }
-  },
-  "https://www.football365.com/news/liverpool-harvey-elliott-decision-terminate-valencia-loan": {
-    "title": "Liverpool: Harvey Elliott makes decision on terminating his Valencia loan spell",
-    "normalized_title": "liverpool harvey elliott makes decision on terminating his valencia loan spell",
-    "source": "Football365",
-    "published": "2026-12-24T11:40:10+00:00",
-    "sent_at": "2026-12-24T11:46:08.143282+00:00"
   },
   "https://football-italia.net/mastantuono-agents-fiorentina-madrid-stance": {
     "title": "Mastantuono’s agents to meet Fiorentina as Real Madrid transfer stance revealed",
