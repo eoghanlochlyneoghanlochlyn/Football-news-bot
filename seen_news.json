@@ -28121,11 +28121,11 @@
         "last_reason": "Hypothetical calendar year league table projections do not represent a genuine news event."
       },
       "url:https://www.bbc.co.uk/sport/football/videos/cwr7788rl9llo": {
-        "count": 1,
-        "title": "Coventry can't afford defensive errors",
+        "count": 2,
+        "title": "Coventry can't afford defensive errors - Warnock",
         "link": "https://www.bbc.co.uk/sport/football/videos/cwr7788rl9llo",
-        "last_score": 25,
-        "last_reason": "Match analysis and pundit commentary on a completed match are routine content."
+        "last_score": 30,
+        "last_reason": "Generic pundit analysis and post-match commentary on a defeat."
       },
       "title:coventry cant afford defensive errors": {
         "count": 1,
@@ -28135,11 +28135,11 @@
         "last_reason": "Match analysis and pundit commentary on a completed match are routine content."
       },
       "url:https://www.bbc.co.uk/sport/football/articles/c65yy5xl4k5qo": {
-        "count": 1,
-        "title": "Why Rashford future dictates Man Utd's January agenda",
+        "count": 2,
+        "title": "Why Man Utd's January agenda hangs on Rashford's future",
         "link": "https://www.bbc.co.uk/sport/football/articles/c65yy5xl4k5qo",
-        "last_score": 30,
-        "last_reason": "Manager quotes discussing general transfer window plans and speculation do not constitute a concrete transfer development or official signing."
+        "last_score": 45,
+        "last_reason": "Vague transfer speculation and generic management comments without a confirmed deal or decisive negotiation."
       },
       "title:why rashford future dictates man utds january agenda": {
         "count": 1,
@@ -28147,6 +28147,20 @@
         "link": "https://www.bbc.co.uk/sport/football/articles/c65yy5xl4k5qo",
         "last_score": 30,
         "last_reason": "Manager quotes discussing general transfer window plans and speculation do not constitute a concrete transfer development or official signing."
+      },
+      "title:coventry cant afford defensive errors - warnock": {
+        "count": 2,
+        "title": "Coventry can't afford defensive errors - Warnock",
+        "link": "https://www.bbc.co.uk/sport/football/videos/cwr7788rl9llo",
+        "last_score": 30,
+        "last_reason": "Generic pundit analysis and post-match commentary on a defeat."
+      },
+      "title:why man utds january agenda hangs on rashfords future": {
+        "count": 2,
+        "title": "Why Man Utd's January agenda hangs on Rashford's future",
+        "link": "https://www.bbc.co.uk/sport/football/articles/c65yy5xl4k5qo",
+        "last_score": 45,
+        "last_reason": "Vague transfer speculation and generic management comments without a confirmed deal or decisive negotiation."
       }
     },
     "blacklist": {
@@ -51585,6 +51599,30 @@
         "link": "https://www.bbc.co.uk/sport/football/articles/cr622x74pg6xo",
         "rejections": 2,
         "reason": "Hypothetical calendar year league table projections do not represent a genuine news event."
+      },
+      "url:https://www.bbc.co.uk/sport/football/videos/cwr7788rl9llo": {
+        "title": "Coventry can't afford defensive errors - Warnock",
+        "link": "https://www.bbc.co.uk/sport/football/videos/cwr7788rl9llo",
+        "rejections": 2,
+        "reason": "Generic pundit analysis and post-match commentary on a defeat."
+      },
+      "title:coventry cant afford defensive errors - warnock": {
+        "title": "Coventry can't afford defensive errors - Warnock",
+        "link": "https://www.bbc.co.uk/sport/football/videos/cwr7788rl9llo",
+        "rejections": 2,
+        "reason": "Generic pundit analysis and post-match commentary on a defeat."
+      },
+      "url:https://www.bbc.co.uk/sport/football/articles/c65yy5xl4k5qo": {
+        "title": "Why Man Utd's January agenda hangs on Rashford's future",
+        "link": "https://www.bbc.co.uk/sport/football/articles/c65yy5xl4k5qo",
+        "rejections": 2,
+        "reason": "Vague transfer speculation and generic management comments without a confirmed deal or decisive negotiation."
+      },
+      "title:why man utds january agenda hangs on rashfords future": {
+        "title": "Why Man Utd's January agenda hangs on Rashford's future",
+        "link": "https://www.bbc.co.uk/sport/football/articles/c65yy5xl4k5qo",
+        "rejections": 2,
+        "reason": "Vague transfer speculation and generic management comments without a confirmed deal or decisive negotiation."
       }
     }
   },
