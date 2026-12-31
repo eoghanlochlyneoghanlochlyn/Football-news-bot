@@ -29255,18 +29255,60 @@
         "last_reason": "Routine substitute appearance following a long-term recovery, lacking major standalone transfer or governance news value."
       },
       "url:https://as.com/futbol/primera/eric-hely-konate-era-centrocampista-pero-le-convencimos-para-ser-un-fabuloso-central-f202612-n": {
-        "count": 1,
+        "count": 2,
         "title": "Éric Hély: “Konaté era centrocampista, pero le convencimos para ser un fabuloso central”",
         "link": "https://as.com/futbol/primera/eric-hely-konate-era-centrocampista-pero-le-convencimos-para-ser-un-fabuloso-central-f202612-n",
         "last_score": 30,
-        "last_reason": "Retrospective interview profile about a player's youth academy development rather than hard current news."
+        "last_reason": "Retrospective interview and profile about a player's youth academy background, lacking immediate news value."
       },
       "title:éric hély konaté era centrocampista pero le convencimos para ser un fabuloso central": {
-        "count": 1,
+        "count": 2,
         "title": "Éric Hély: “Konaté era centrocampista, pero le convencimos para ser un fabuloso central”",
         "link": "https://as.com/futbol/primera/eric-hely-konate-era-centrocampista-pero-le-convencimos-para-ser-un-fabuloso-central-f202612-n",
         "last_score": 30,
-        "last_reason": "Retrospective interview profile about a player's youth academy development rather than hard current news."
+        "last_reason": "Retrospective interview and profile about a player's youth academy background, lacking immediate news value."
+      },
+      "url:https://www.football365.com/news/liverpool-formal-offer-e70m-lamine-camara-agrees-join-january": {
+        "count": 1,
+        "title": "Liverpool to launch formal offer after €70m star agrees to join in January",
+        "link": "https://www.football365.com/news/liverpool-formal-offer-e70m-lamine-camara-agrees-join-january",
+        "last_score": 58,
+        "last_reason": "Speculative transfer report regarding an expected formal offer and a player allegedly agreeing personal terms."
+      },
+      "title:liverpool to launch formal offer after €70m star agrees to join in january": {
+        "count": 1,
+        "title": "Liverpool to launch formal offer after €70m star agrees to join in January",
+        "link": "https://www.football365.com/news/liverpool-formal-offer-e70m-lamine-camara-agrees-join-january",
+        "last_score": 58,
+        "last_reason": "Speculative transfer report regarding an expected formal offer and a player allegedly agreeing personal terms."
+      },
+      "url:https://www.football365.com/news/man-utd-vlahovic-reaches-decision-transfer-january-approach": {
+        "count": 1,
+        "title": "Man Utd transfer: 134-goal striker reaches decision on joining Red Devils in January after approach",
+        "link": "https://www.football365.com/news/man-utd-vlahovic-reaches-decision-transfer-january-approach",
+        "last_score": 48,
+        "last_reason": "Routine transfer speculation about contact between clubs without a confirmed agreement."
+      },
+      "title:man utd transfer 134-goal striker reaches decision on joining red devils in january after approach": {
+        "count": 1,
+        "title": "Man Utd transfer: 134-goal striker reaches decision on joining Red Devils in January after approach",
+        "link": "https://www.football365.com/news/man-utd-vlahovic-reaches-decision-transfer-january-approach",
+        "last_score": 48,
+        "last_reason": "Routine transfer speculation about contact between clubs without a confirmed agreement."
+      },
+      "url:https://www.transfermarkt.co.uk/the-2026-premier-league-table-bournemouth-3rd-chelsea-10th-spurs-16th/view/news/492976": {
+        "count": 1,
+        "title": "The 2026 Premier League table: Bournemouth 3rd, Chelsea 10th, Spurs 16th",
+        "link": "https://www.transfermarkt.co.uk/the-2026-premier-league-table-bournemouth-3rd-chelsea-10th-spurs-16th/view/news/492976",
+        "last_score": 28,
+        "last_reason": "Routine calendar-year rankings and statistical review of the Premier League table."
+      },
+      "title:the 2026 premier league table bournemouth 3rd chelsea 10th spurs 16th": {
+        "count": 1,
+        "title": "The 2026 Premier League table: Bournemouth 3rd, Chelsea 10th, Spurs 16th",
+        "link": "https://www.transfermarkt.co.uk/the-2026-premier-league-table-bournemouth-3rd-chelsea-10th-spurs-16th/view/news/492976",
+        "last_score": 28,
+        "last_reason": "Routine calendar-year rankings and statistical review of the Premier League table."
       }
     },
     "blacklist": {
@@ -53629,6 +53671,18 @@
         "link": "https://thehardtackle.com/transfer-news/2026/12/31/crystal-palace-ponder-re-signing-joachim-andersen-as-talks-held",
         "rejections": 2,
         "reason": "Vague transfer speculation regarding a potential re-signing and preliminary talks."
+      },
+      "url:https://as.com/futbol/primera/eric-hely-konate-era-centrocampista-pero-le-convencimos-para-ser-un-fabuloso-central-f202612-n": {
+        "title": "Éric Hély: “Konaté era centrocampista, pero le convencimos para ser un fabuloso central”",
+        "link": "https://as.com/futbol/primera/eric-hely-konate-era-centrocampista-pero-le-convencimos-para-ser-un-fabuloso-central-f202612-n",
+        "rejections": 2,
+        "reason": "Retrospective interview and profile about a player's youth academy background, lacking immediate news value."
+      },
+      "title:éric hély konaté era centrocampista pero le convencimos para ser un fabuloso central": {
+        "title": "Éric Hély: “Konaté era centrocampista, pero le convencimos para ser un fabuloso central”",
+        "link": "https://as.com/futbol/primera/eric-hely-konate-era-centrocampista-pero-le-convencimos-para-ser-un-fabuloso-central-f202612-n",
+        "rejections": 2,
+        "reason": "Retrospective interview and profile about a player's youth academy background, lacking immediate news value."
       }
     }
   },
