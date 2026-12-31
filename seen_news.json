@@ -30669,18 +30669,32 @@
         "last_reason": "Routine human-interest story about a player surprising young fans, lacking significant news value."
       },
       "url:https://as.com/us/videos/de-ganar-la-champions-a-aprender-a-conducir-los-propositos-de-ano-nuevo-del-real-madrid-f202612-v": {
-        "count": 1,
+        "count": 2,
         "title": "¡De ganar la Champions a aprender a conducir! Los propósitos de Año Nuevo del Real Madrid",
         "link": "https://as.com/us/videos/de-ganar-la-champions-a-aprender-a-conducir-los-propositos-de-ano-nuevo-del-real-madrid-f202612-v",
         "last_score": 23,
-        "last_reason": "Routine promotional content and player interviews regarding New Year resolutions."
+        "last_reason": "Routine promotional content and player interviews regarding New Year resolutions, lacking any serious news value."
       },
       "title:¡de ganar la champions a aprender a conducir los propósitos de año nuevo del real madrid": {
-        "count": 1,
+        "count": 2,
         "title": "¡De ganar la Champions a aprender a conducir! Los propósitos de Año Nuevo del Real Madrid",
         "link": "https://as.com/us/videos/de-ganar-la-champions-a-aprender-a-conducir-los-propositos-de-ano-nuevo-del-real-madrid-f202612-v",
         "last_score": 23,
-        "last_reason": "Routine promotional content and player interviews regarding New Year resolutions."
+        "last_reason": "Routine promotional content and player interviews regarding New Year resolutions, lacking any serious news value."
+      },
+      "url:https://www.football365.com/news/myles-lewis-skelly-private-verdict-leaving-arsenal-revealed-man-utd-told-how-seal-signing": {
+        "count": 1,
+        "title": "Myles Lewis-Skelly private verdict on leaving Arsenal revealed as Man Utd told how to seal signing",
+        "link": "https://www.football365.com/news/myles-lewis-skelly-private-verdict-leaving-arsenal-revealed-man-utd-told-how-seal-signing",
+        "last_score": 43,
+        "last_reason": "Vague transfer speculation and reports of player frustration without a confirmed bid or concrete club action."
+      },
+      "title:myles lewis-skelly private verdict on leaving arsenal revealed as man utd told how to seal signing": {
+        "count": 1,
+        "title": "Myles Lewis-Skelly private verdict on leaving Arsenal revealed as Man Utd told how to seal signing",
+        "link": "https://www.football365.com/news/myles-lewis-skelly-private-verdict-leaving-arsenal-revealed-man-utd-told-how-seal-signing",
+        "last_score": 43,
+        "last_reason": "Vague transfer speculation and reports of player frustration without a confirmed bid or concrete club action."
       }
     },
     "blacklist": {
@@ -56195,6 +56209,18 @@
         "link": "https://frenchfootballweekly.com/2026/12/31/psg-vitinhas-very-nice-surprise-to-two-young-supporters",
         "rejections": 2,
         "reason": "Routine human-interest story about a player surprising young fans, lacking significant news value."
+      },
+      "url:https://as.com/us/videos/de-ganar-la-champions-a-aprender-a-conducir-los-propositos-de-ano-nuevo-del-real-madrid-f202612-v": {
+        "title": "¡De ganar la Champions a aprender a conducir! Los propósitos de Año Nuevo del Real Madrid",
+        "link": "https://as.com/us/videos/de-ganar-la-champions-a-aprender-a-conducir-los-propositos-de-ano-nuevo-del-real-madrid-f202612-v",
+        "rejections": 2,
+        "reason": "Routine promotional content and player interviews regarding New Year resolutions, lacking any serious news value."
+      },
+      "title:¡de ganar la champions a aprender a conducir los propósitos de año nuevo del real madrid": {
+        "title": "¡De ganar la Champions a aprender a conducir! Los propósitos de Año Nuevo del Real Madrid",
+        "link": "https://as.com/us/videos/de-ganar-la-champions-a-aprender-a-conducir-los-propositos-de-ano-nuevo-del-real-madrid-f202612-v",
+        "rejections": 2,
+        "reason": "Routine promotional content and player interviews regarding New Year resolutions, lacking any serious news value."
       }
     }
   },
