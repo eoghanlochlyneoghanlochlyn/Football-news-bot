@@ -29059,18 +29059,46 @@
         "last_reason": "Routine scouting interest and monitoring without any formal bids or decisive negotiations."
       },
       "url:https://as.com/futbol/primera/bryan-zaragoza-vitamina-anti-barca-f202612-n": {
-        "count": 1,
+        "count": 2,
         "title": "Bryan Zaragoza, vitamina anti-Barça",
         "link": "https://as.com/futbol/primera/bryan-zaragoza-vitamina-anti-barca-f202612-n",
-        "last_score": 38,
-        "last_reason": "Routine match build-up and quotes ahead of a derby."
+        "last_score": 28,
+        "last_reason": "Routine promotional interview and preview regarding Bryan Zaragoza before a derby match, lacking hard news value."
       },
       "title:bryan zaragoza vitamina anti-barça": {
-        "count": 1,
+        "count": 2,
         "title": "Bryan Zaragoza, vitamina anti-Barça",
         "link": "https://as.com/futbol/primera/bryan-zaragoza-vitamina-anti-barca-f202612-n",
+        "last_score": 28,
+        "last_reason": "Routine promotional interview and preview regarding Bryan Zaragoza before a derby match, lacking hard news value."
+      },
+      "url:https://www.football365.com/news/man-utd-tipped-rashford-sale-january-final-decision": {
+        "count": 1,
+        "title": "Man Utd tipped to ‘take’ £35m for Rashford in January after final transfer decision",
+        "link": "https://www.football365.com/news/man-utd-tipped-rashford-sale-january-final-decision",
         "last_score": 38,
-        "last_reason": "Routine match build-up and quotes ahead of a derby."
+        "last_reason": "Speculative opinion from an ex-Premier League CEO regarding a potential valuation for Marcus Rashford, constituting routine transfer speculation."
+      },
+      "title:man utd tipped to take £35m for rashford in january after final transfer decision": {
+        "count": 1,
+        "title": "Man Utd tipped to ‘take’ £35m for Rashford in January after final transfer decision",
+        "link": "https://www.football365.com/news/man-utd-tipped-rashford-sale-january-final-decision",
+        "last_score": 38,
+        "last_reason": "Speculative opinion from an ex-Premier League CEO regarding a potential valuation for Marcus Rashford, constituting routine transfer speculation."
+      },
+      "url:https://football-italia.net/chiesa-reacts-after-first-epl-goal-2026-27": {
+        "count": 1,
+        "title": "Chiesa reacts after first Premier League goal of 2026-27: ‘I’ve done my job and I’m happy’",
+        "link": "https://football-italia.net/chiesa-reacts-after-first-epl-goal-2026-27",
+        "last_score": 40,
+        "last_reason": "Post-match quotes and player reactions from Federico Chiesa, largely repetitive of his scoring milestone covered in another item."
+      },
+      "title:chiesa reacts after first premier league goal of 2026-27 ive done my job and im happy": {
+        "count": 1,
+        "title": "Chiesa reacts after first Premier League goal of 2026-27: ‘I’ve done my job and I’m happy’",
+        "link": "https://football-italia.net/chiesa-reacts-after-first-epl-goal-2026-27",
+        "last_score": 40,
+        "last_reason": "Post-match quotes and player reactions from Federico Chiesa, largely repetitive of his scoring milestone covered in another item."
       }
     },
     "blacklist": {
@@ -53289,6 +53317,18 @@
         "link": "https://www.caughtoffside.com/2026/12/31/liverpool-man-united-are-closely-monitoring-modern-midfielder",
         "rejections": 2,
         "reason": "Routine scouting interest and monitoring without any formal bids or decisive negotiations."
+      },
+      "url:https://as.com/futbol/primera/bryan-zaragoza-vitamina-anti-barca-f202612-n": {
+        "title": "Bryan Zaragoza, vitamina anti-Barça",
+        "link": "https://as.com/futbol/primera/bryan-zaragoza-vitamina-anti-barca-f202612-n",
+        "rejections": 2,
+        "reason": "Routine promotional interview and preview regarding Bryan Zaragoza before a derby match, lacking hard news value."
+      },
+      "title:bryan zaragoza vitamina anti-barça": {
+        "title": "Bryan Zaragoza, vitamina anti-Barça",
+        "link": "https://as.com/futbol/primera/bryan-zaragoza-vitamina-anti-barca-f202612-n",
+        "rejections": 2,
+        "reason": "Routine promotional interview and preview regarding Bryan Zaragoza before a derby match, lacking hard news value."
       }
     }
   },
@@ -55412,5 +55452,19 @@
     "source": "Football Italia",
     "published": "2026-12-31T09:45:00+00:00",
     "sent_at": "2026-12-31T09:46:27.211762+00:00"
+  },
+  "https://www.football-espana.net/2026/12/31/disney-and-premier-sports-to-share-every-laliga-match-in-uk-and-ireland-from-january": {
+    "title": "Disney+ and Premier Sports to share every LaLiga match in UK and Ireland from January",
+    "normalized_title": "disney+ and premier sports to share every laliga match in uk and ireland from january",
+    "source": "Football España",
+    "published": "2026-12-31T09:48:31+00:00",
+    "sent_at": "2026-12-31T09:56:31.868709+00:00"
+  },
+  "https://www.caughtoffside.com/2026/12/31/pochettino-confirms-injury-to-man-united-midfielder": {
+    "title": "“For a few weeks” – Pochettino confirms injury to Man United midfielder",
+    "normalized_title": "for a few weeks – pochettino confirms injury to man united midfielder",
+    "source": "CaughtOffside",
+    "published": "2026-12-31T09:51:54+00:00",
+    "sent_at": "2026-12-31T09:56:40.842638+00:00"
   }
 }
