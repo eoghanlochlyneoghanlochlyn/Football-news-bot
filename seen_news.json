@@ -30431,18 +30431,18 @@
         "last_reason": "The update only states that Everton are optimistic about new owners by summer 2027, which is a speculative timeline rather than a definitive sale."
       },
       "url:https://as.com/futbol/primera/adios-al-ano-de-los-34-puntos-hola-al-derbi-f202612-n": {
-        "count": 1,
+        "count": 2,
         "title": "Adiós al año de los 34 puntos, hola al derbi",
         "link": "https://as.com/futbol/primera/adios-al-ano-de-los-34-puntos-hola-al-derbi-f202612-n",
-        "last_score": 40,
-        "last_reason": "Routine review of a team's calendar year performance without a major standalone news event."
+        "last_score": 30,
+        "last_reason": "The item is a review/summary of Espanyol's calendar year performance rather than a major news event."
       },
       "title:adiós al año de los 34 puntos hola al derbi": {
-        "count": 1,
+        "count": 2,
         "title": "Adiós al año de los 34 puntos, hola al derbi",
         "link": "https://as.com/futbol/primera/adios-al-ano-de-los-34-puntos-hola-al-derbi-f202612-n",
-        "last_score": 40,
-        "last_reason": "Routine review of a team's calendar year performance without a major standalone news event."
+        "last_score": 30,
+        "last_reason": "The item is a review/summary of Espanyol's calendar year performance rather than a major news event."
       },
       "url:https://www.football365.com/news/man-utd-reach-decision-re-signing-danny-welbeck-january-chelsea-verdict-selling": {
         "count": 2,
@@ -30459,32 +30459,46 @@
         "last_reason": "Report focuses on speculative transfer decisions and unconfirmed internal club stances regarding Danny Welbeck."
       },
       "url:https://www.cbssports.com/soccer/news/seven-bold-soccer-predictions-for-2027-ballon-dor-manchester-city-womens-world-cup-and-more": {
-        "count": 1,
+        "count": 2,
         "title": "Seven bold soccer predictions for 2027: Ballon d'Or, Manchester City's future, Women's World Cup and more",
         "link": "https://www.cbssports.com/soccer/news/seven-bold-soccer-predictions-for-2027-ballon-dor-manchester-city-womens-world-cup-and-more",
-        "last_score": 40,
-        "last_reason": "Routine predictions and opinion pieces do not meet the publication threshold for news."
+        "last_score": 20,
+        "last_reason": "The item is generic opinion and predictions content, which is excluded by editorial rules."
       },
       "title:seven bold soccer predictions for 2027 ballon dor manchester citys future womens world cup and more": {
-        "count": 1,
+        "count": 2,
         "title": "Seven bold soccer predictions for 2027: Ballon d'Or, Manchester City's future, Women's World Cup and more",
         "link": "https://www.cbssports.com/soccer/news/seven-bold-soccer-predictions-for-2027-ballon-dor-manchester-city-womens-world-cup-and-more",
-        "last_score": 40,
-        "last_reason": "Routine predictions and opinion pieces do not meet the publication threshold for news."
+        "last_score": 20,
+        "last_reason": "The item is generic opinion and predictions content, which is excluded by editorial rules."
       },
       "url:https://frenchfootballweekly.com/2026/12/31/tottenham-strong-words-from-de-zerbi-to-revive-dominic-solanke": {
-        "count": 1,
+        "count": 2,
         "title": "Tottenham: strong words from De Zerbi to revive Dominic Solanke",
         "link": "https://frenchfootballweekly.com/2026/12/31/tottenham-strong-words-from-de-zerbi-to-revive-dominic-solanke",
-        "last_score": 45,
-        "last_reason": "Routine coaching quotes and motivational management talk do not constitute a major news event."
+        "last_score": 40,
+        "last_reason": "The item discusses general motivational words and form rather than a decisive club decision or injury news."
       },
       "title:tottenham strong words from de zerbi to revive dominic solanke": {
-        "count": 1,
+        "count": 2,
         "title": "Tottenham: strong words from De Zerbi to revive Dominic Solanke",
         "link": "https://frenchfootballweekly.com/2026/12/31/tottenham-strong-words-from-de-zerbi-to-revive-dominic-solanke",
-        "last_score": 45,
-        "last_reason": "Routine coaching quotes and motivational management talk do not constitute a major news event."
+        "last_score": 40,
+        "last_reason": "The item discusses general motivational words and form rather than a decisive club decision or injury news."
+      },
+      "url:https://www.footballfancast.com/everton-offer-former-chelsea-player-ola-aina-nottingham-forest": {
+        "count": 1,
+        "title": "Everton make offer to sign former Chelsea player as he ponders January exit",
+        "link": "https://www.footballfancast.com/everton-offer-former-chelsea-player-ola-aina-nottingham-forest",
+        "last_score": 58,
+        "last_reason": "The report refers to vague rumored offers and interest without definitive transfer agreement details."
+      },
+      "title:everton make offer to sign former chelsea player as he ponders january exit": {
+        "count": 1,
+        "title": "Everton make offer to sign former Chelsea player as he ponders January exit",
+        "link": "https://www.footballfancast.com/everton-offer-former-chelsea-player-ola-aina-nottingham-forest",
+        "last_score": 58,
+        "last_reason": "The report refers to vague rumored offers and interest without definitive transfer agreement details."
       }
     },
     "blacklist": {
@@ -55807,15 +55821,44 @@
         "link": "https://www.football365.com/news/man-utd-reach-decision-re-signing-danny-welbeck-january-chelsea-verdict-selling",
         "rejections": 2,
         "reason": "Report focuses on speculative transfer decisions and unconfirmed internal club stances regarding Danny Welbeck."
+      },
+      "url:https://www.cbssports.com/soccer/news/seven-bold-soccer-predictions-for-2027-ballon-dor-manchester-city-womens-world-cup-and-more": {
+        "title": "Seven bold soccer predictions for 2027: Ballon d'Or, Manchester City's future, Women's World Cup and more",
+        "link": "https://www.cbssports.com/soccer/news/seven-bold-soccer-predictions-for-2027-ballon-dor-manchester-city-womens-world-cup-and-more",
+        "rejections": 2,
+        "reason": "The item is generic opinion and predictions content, which is excluded by editorial rules."
+      },
+      "title:seven bold soccer predictions for 2027 ballon dor manchester citys future womens world cup and more": {
+        "title": "Seven bold soccer predictions for 2027: Ballon d'Or, Manchester City's future, Women's World Cup and more",
+        "link": "https://www.cbssports.com/soccer/news/seven-bold-soccer-predictions-for-2027-ballon-dor-manchester-city-womens-world-cup-and-more",
+        "rejections": 2,
+        "reason": "The item is generic opinion and predictions content, which is excluded by editorial rules."
+      },
+      "url:https://as.com/futbol/primera/adios-al-ano-de-los-34-puntos-hola-al-derbi-f202612-n": {
+        "title": "Adiós al año de los 34 puntos, hola al derbi",
+        "link": "https://as.com/futbol/primera/adios-al-ano-de-los-34-puntos-hola-al-derbi-f202612-n",
+        "rejections": 2,
+        "reason": "The item is a review/summary of Espanyol's calendar year performance rather than a major news event."
+      },
+      "title:adiós al año de los 34 puntos hola al derbi": {
+        "title": "Adiós al año de los 34 puntos, hola al derbi",
+        "link": "https://as.com/futbol/primera/adios-al-ano-de-los-34-puntos-hola-al-derbi-f202612-n",
+        "rejections": 2,
+        "reason": "The item is a review/summary of Espanyol's calendar year performance rather than a major news event."
+      },
+      "url:https://frenchfootballweekly.com/2026/12/31/tottenham-strong-words-from-de-zerbi-to-revive-dominic-solanke": {
+        "title": "Tottenham: strong words from De Zerbi to revive Dominic Solanke",
+        "link": "https://frenchfootballweekly.com/2026/12/31/tottenham-strong-words-from-de-zerbi-to-revive-dominic-solanke",
+        "rejections": 2,
+        "reason": "The item discusses general motivational words and form rather than a decisive club decision or injury news."
+      },
+      "title:tottenham strong words from de zerbi to revive dominic solanke": {
+        "title": "Tottenham: strong words from De Zerbi to revive Dominic Solanke",
+        "link": "https://frenchfootballweekly.com/2026/12/31/tottenham-strong-words-from-de-zerbi-to-revive-dominic-solanke",
+        "rejections": 2,
+        "reason": "The item discusses general motivational words and form rather than a decisive club decision or injury news."
       }
     }
-  },
-  "https://frenchfootballweekly.com/2026/12/24/arsenal-announce-timber-extension": {
-    "title": "Arsenal announce Timber extension",
-    "normalized_title": "arsenal announce timber extension",
-    "source": "French Football Weekly",
-    "published": "2026-12-24T17:20:21+00:00",
-    "sent_at": "2026-12-24T17:22:03.019158+00:00"
   },
   "https://www.footballfancast.com/fabrizio-romano-everton-january-bid-luis-suarez-sporting-cp": {
     "title": "Fabrizio Romano: Everton make January bid for club captain with response given",
