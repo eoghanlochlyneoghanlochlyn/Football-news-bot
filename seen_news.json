@@ -28639,32 +28639,60 @@
         "last_reason": "Routine manager explanation regarding squad selection and a player's absence from recent matchday squads is not a significant injury or suspension news item."
       },
       "url:https://www.football365.com/news/arsenal-reach-final-decision-lewis-skelly-man-utd-january": {
-        "count": 1,
+        "count": 2,
         "title": "Arsenal reach final decision on selling Myles Lewis-Skelly to Man Utd in January",
         "link": "https://www.football365.com/news/arsenal-reach-final-decision-lewis-skelly-man-utd-january",
-        "last_score": 38,
-        "last_reason": "The summary is missing and too vague to establish importance or any concrete transfer news."
+        "last_score": 58,
+        "last_reason": "The summary only teases a decision without providing any actual details about the transfer or the decision itself."
       },
       "title:arsenal reach final decision on selling myles lewis-skelly to man utd in january": {
-        "count": 1,
+        "count": 2,
         "title": "Arsenal reach final decision on selling Myles Lewis-Skelly to Man Utd in January",
         "link": "https://www.football365.com/news/arsenal-reach-final-decision-lewis-skelly-man-utd-january",
-        "last_score": 38,
-        "last_reason": "The summary is missing and too vague to establish importance or any concrete transfer news."
+        "last_score": 58,
+        "last_reason": "The summary only teases a decision without providing any actual details about the transfer or the decision itself."
       },
       "url:https://www.fourfourtwo.com/quiz/the-big-quiz-of-2026": {
-        "count": 1,
+        "count": 2,
         "title": "FourFourTwo's Big Football Quiz of 2026",
         "link": "https://www.fourfourtwo.com/quiz/the-big-quiz-of-2026",
         "last_score": 10,
-        "last_reason": "This is a routine football quiz and promotional content, which is explicitly excluded from publication."
+        "last_reason": "This is a routine trivia quiz and promotional content, which does not meet the publication threshold."
       },
       "title:fourfourtwos big football quiz of 2026": {
-        "count": 1,
+        "count": 2,
         "title": "FourFourTwo's Big Football Quiz of 2026",
         "link": "https://www.fourfourtwo.com/quiz/the-big-quiz-of-2026",
         "last_score": 10,
-        "last_reason": "This is a routine football quiz and promotional content, which is explicitly excluded from publication."
+        "last_reason": "This is a routine trivia quiz and promotional content, which does not meet the publication threshold."
+      },
+      "url:https://www.transfermarkt.co.uk/premier-league-players-to-lose-the-most-market-value-in-2026-saka-2nd-isak-6th/view/news/492829": {
+        "count": 1,
+        "title": "Premier League players to lose the most market value in 2026: Bukayo Saka 2nd, Alexander Isak 6th",
+        "link": "https://www.transfermarkt.co.uk/premier-league-players-to-lose-the-most-market-value-in-2026-saka-2nd-isak-6th/view/news/492829",
+        "last_score": 35,
+        "last_reason": "This is a generic statistical overview and market value ranking at the end of the year, lacking a specific breaking news event."
+      },
+      "title:premier league players to lose the most market value in 2026 bukayo saka 2nd alexander isak 6th": {
+        "count": 1,
+        "title": "Premier League players to lose the most market value in 2026: Bukayo Saka 2nd, Alexander Isak 6th",
+        "link": "https://www.transfermarkt.co.uk/premier-league-players-to-lose-the-most-market-value-in-2026-saka-2nd-isak-6th/view/news/492829",
+        "last_score": 35,
+        "last_reason": "This is a generic statistical overview and market value ranking at the end of the year, lacking a specific breaking news event."
+      },
+      "url:https://www.football365.com/news/every-premier-league-club-most-disappointing-player-in-2026": {
+        "count": 1,
+        "title": "Five record signings among every Prem club’s most disappointing player in 2026",
+        "link": "https://www.football365.com/news/every-premier-league-club-most-disappointing-player-in-2026",
+        "last_score": 20,
+        "last_reason": "This is an opinion-based year-end review piece rather than a substantive news report."
+      },
+      "title:five record signings among every prem clubs most disappointing player in 2026": {
+        "count": 1,
+        "title": "Five record signings among every Prem club’s most disappointing player in 2026",
+        "link": "https://www.football365.com/news/every-premier-league-club-most-disappointing-player-in-2026",
+        "last_score": 20,
+        "last_reason": "This is an opinion-based year-end review piece rather than a substantive news report."
       }
     },
     "blacklist": {
@@ -52523,6 +52551,30 @@
         "link": "https://www.caughtoffside.com/2026/12/31/mikel-arteta-why-myles-lewis-skelly-remains-arsenal-squad",
         "rejections": 2,
         "reason": "Routine manager explanation regarding squad selection and a player's absence from recent matchday squads is not a significant injury or suspension news item."
+      },
+      "url:https://www.football365.com/news/arsenal-reach-final-decision-lewis-skelly-man-utd-january": {
+        "title": "Arsenal reach final decision on selling Myles Lewis-Skelly to Man Utd in January",
+        "link": "https://www.football365.com/news/arsenal-reach-final-decision-lewis-skelly-man-utd-january",
+        "rejections": 2,
+        "reason": "The summary only teases a decision without providing any actual details about the transfer or the decision itself."
+      },
+      "title:arsenal reach final decision on selling myles lewis-skelly to man utd in january": {
+        "title": "Arsenal reach final decision on selling Myles Lewis-Skelly to Man Utd in January",
+        "link": "https://www.football365.com/news/arsenal-reach-final-decision-lewis-skelly-man-utd-january",
+        "rejections": 2,
+        "reason": "The summary only teases a decision without providing any actual details about the transfer or the decision itself."
+      },
+      "url:https://www.fourfourtwo.com/quiz/the-big-quiz-of-2026": {
+        "title": "FourFourTwo's Big Football Quiz of 2026",
+        "link": "https://www.fourfourtwo.com/quiz/the-big-quiz-of-2026",
+        "rejections": 2,
+        "reason": "This is a routine trivia quiz and promotional content, which does not meet the publication threshold."
+      },
+      "title:fourfourtwos big football quiz of 2026": {
+        "title": "FourFourTwo's Big Football Quiz of 2026",
+        "link": "https://www.fourfourtwo.com/quiz/the-big-quiz-of-2026",
+        "rejections": 2,
+        "reason": "This is a routine trivia quiz and promotional content, which does not meet the publication threshold."
       }
     }
   },
