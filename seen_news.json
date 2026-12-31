@@ -30417,18 +30417,18 @@
         "last_reason": "Generic opinion piece and analysis rather than a hard news development."
       },
       "url:https://www.bbc.co.uk/sport/football/articles/c6pwwzjvd2ddo": {
-        "count": 1,
+        "count": 2,
         "title": "Everton aiming to have new owners by summer 2027",
         "link": "https://www.bbc.co.uk/sport/football/articles/c6pwwzjvd2ddo",
         "last_score": 65,
-        "last_reason": "The update only states that Everton are optimistic about new owners by summer 2027, which is a speculative timeline rather than a definitive sale."
+        "last_reason": "Vague and speculative timeline regarding future club ownership without a definitive current corporate agreement."
       },
       "title:everton aiming to have new owners by summer 2027": {
-        "count": 1,
+        "count": 2,
         "title": "Everton aiming to have new owners by summer 2027",
         "link": "https://www.bbc.co.uk/sport/football/articles/c6pwwzjvd2ddo",
         "last_score": 65,
-        "last_reason": "The update only states that Everton are optimistic about new owners by summer 2027, which is a speculative timeline rather than a definitive sale."
+        "last_reason": "Vague and speculative timeline regarding future club ownership without a definitive current corporate agreement."
       },
       "url:https://as.com/futbol/primera/adios-al-ano-de-los-34-puntos-hola-al-derbi-f202612-n": {
         "count": 2,
@@ -30515,32 +30515,32 @@
         "last_reason": "Routine coaching contract extension without major breaking news impact."
       },
       "url:https://www.footballfancast.com/daniel-farke-leeds-united-transfers-bilal-el-khannouss": {
-        "count": 1,
+        "count": 2,
         "title": "Daniel Farke personally eyeing 'exceptional' playmaker for Leeds",
         "link": "https://www.footballfancast.com/daniel-farke-leeds-united-transfers-bilal-el-khannouss",
-        "last_score": 35,
-        "last_reason": "Speculative reporting regarding potential future transfer targets."
+        "last_score": 40,
+        "last_reason": "Routine transfer speculation regarding a manager eyeing an unnamed or vaguely described playmaker."
       },
       "title:daniel farke personally eyeing exceptional playmaker for leeds": {
-        "count": 1,
+        "count": 2,
         "title": "Daniel Farke personally eyeing 'exceptional' playmaker for Leeds",
         "link": "https://www.footballfancast.com/daniel-farke-leeds-united-transfers-bilal-el-khannouss",
-        "last_score": 35,
-        "last_reason": "Speculative reporting regarding potential future transfer targets."
+        "last_score": 40,
+        "last_reason": "Routine transfer speculation regarding a manager eyeing an unnamed or vaguely described playmaker."
       },
       "url:https://as.com/futbol/videos/el-brutal-video-de-jj-gabriel-para-celebrar-su-fichaje-por-el-real-madrid-cumplo-un-sueno-f202612-v": {
-        "count": 1,
+        "count": 2,
         "title": "El brutal vídeo de JJ Gabriel para celebrar su fichaje por el Real Madrid: “Cumplo un sueño”",
         "link": "https://as.com/futbol/videos/el-brutal-video-de-jj-gabriel-para-celebrar-su-fichaje-por-el-real-madrid-cumplo-un-sueno-f202612-v",
-        "last_score": 38,
-        "last_reason": "Social media reaction video regarding a completed transfer, offering no new factual information."
+        "last_score": 43,
+        "last_reason": "Social media reaction video accompanying a completed transfer, offering no new substantive news value."
       },
       "title:el brutal vídeo de jj gabriel para celebrar su fichaje por el real madrid cumplo un sueño": {
-        "count": 1,
+        "count": 2,
         "title": "El brutal vídeo de JJ Gabriel para celebrar su fichaje por el Real Madrid: “Cumplo un sueño”",
         "link": "https://as.com/futbol/videos/el-brutal-video-de-jj-gabriel-para-celebrar-su-fichaje-por-el-real-madrid-cumplo-un-sueno-f202612-v",
-        "last_score": 38,
-        "last_reason": "Social media reaction video regarding a completed transfer, offering no new factual information."
+        "last_score": 43,
+        "last_reason": "Social media reaction video accompanying a completed transfer, offering no new substantive news value."
       }
     },
     "blacklist": {
@@ -55911,6 +55911,42 @@
         "link": "https://www.footballfancast.com/everton-offer-former-chelsea-player-ola-aina-nottingham-forest",
         "rejections": 2,
         "reason": "Vague report about a transfer offer for an unnamed player without concrete details."
+      },
+      "url:https://www.bbc.co.uk/sport/football/articles/c6pwwzjvd2ddo": {
+        "title": "Everton aiming to have new owners by summer 2027",
+        "link": "https://www.bbc.co.uk/sport/football/articles/c6pwwzjvd2ddo",
+        "rejections": 2,
+        "reason": "Vague and speculative timeline regarding future club ownership without a definitive current corporate agreement."
+      },
+      "title:everton aiming to have new owners by summer 2027": {
+        "title": "Everton aiming to have new owners by summer 2027",
+        "link": "https://www.bbc.co.uk/sport/football/articles/c6pwwzjvd2ddo",
+        "rejections": 2,
+        "reason": "Vague and speculative timeline regarding future club ownership without a definitive current corporate agreement."
+      },
+      "url:https://www.footballfancast.com/daniel-farke-leeds-united-transfers-bilal-el-khannouss": {
+        "title": "Daniel Farke personally eyeing 'exceptional' playmaker for Leeds",
+        "link": "https://www.footballfancast.com/daniel-farke-leeds-united-transfers-bilal-el-khannouss",
+        "rejections": 2,
+        "reason": "Routine transfer speculation regarding a manager eyeing an unnamed or vaguely described playmaker."
+      },
+      "title:daniel farke personally eyeing exceptional playmaker for leeds": {
+        "title": "Daniel Farke personally eyeing 'exceptional' playmaker for Leeds",
+        "link": "https://www.footballfancast.com/daniel-farke-leeds-united-transfers-bilal-el-khannouss",
+        "rejections": 2,
+        "reason": "Routine transfer speculation regarding a manager eyeing an unnamed or vaguely described playmaker."
+      },
+      "url:https://as.com/futbol/videos/el-brutal-video-de-jj-gabriel-para-celebrar-su-fichaje-por-el-real-madrid-cumplo-un-sueno-f202612-v": {
+        "title": "El brutal vídeo de JJ Gabriel para celebrar su fichaje por el Real Madrid: “Cumplo un sueño”",
+        "link": "https://as.com/futbol/videos/el-brutal-video-de-jj-gabriel-para-celebrar-su-fichaje-por-el-real-madrid-cumplo-un-sueno-f202612-v",
+        "rejections": 2,
+        "reason": "Social media reaction video accompanying a completed transfer, offering no new substantive news value."
+      },
+      "title:el brutal vídeo de jj gabriel para celebrar su fichaje por el real madrid cumplo un sueño": {
+        "title": "El brutal vídeo de JJ Gabriel para celebrar su fichaje por el Real Madrid: “Cumplo un sueño”",
+        "link": "https://as.com/futbol/videos/el-brutal-video-de-jj-gabriel-para-celebrar-su-fichaje-por-el-real-madrid-cumplo-un-sueno-f202612-v",
+        "rejections": 2,
+        "reason": "Social media reaction video accompanying a completed transfer, offering no new substantive news value."
       }
     }
   },
@@ -58125,5 +58161,12 @@
     "source": "BBC Sport",
     "published": "2026-12-31T17:01:59+00:00",
     "sent_at": "2026-12-31T17:11:09.775857+00:00"
+  },
+  "https://www.caughtoffside.com/2026/12/31/bradley-barcola-injury-update-liverpool-aston-villa-coventry": {
+    "title": "Encouraging injury update emerges from France after Liverpool star limped off against Aston Villa",
+    "normalized_title": "encouraging injury update emerges from france after liverpool star limped off against aston villa",
+    "source": "CaughtOffside",
+    "published": "2026-12-31T17:32:56+00:00",
+    "sent_at": "2026-12-31T17:36:14.823605+00:00"
   }
 }
