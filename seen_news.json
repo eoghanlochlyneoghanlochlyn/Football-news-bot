@@ -30375,18 +30375,18 @@
         "last_reason": "Generic opinion and tactical commentary piece about Rodri rather than hard news."
       },
       "url:https://www.footballfancast.com/liverpool-clear-favourites-to-sign-lamine-camara-transfer-iraola-fsg": {
-        "count": 1,
+        "count": 2,
         "title": "Liverpool clear favourites to sign £59m star in January, Iraola urging FSG to bid",
         "link": "https://www.footballfancast.com/liverpool-clear-favourites-to-sign-lamine-camara-transfer-iraola-fsg",
-        "last_score": 53,
-        "last_reason": "Speculative transfer report about Liverpool being frontrunners for Lamine Camara without a completed bid or agreement."
+        "last_score": 63,
+        "last_reason": "Routine transfer speculation and rumours regarding potential January signings without a confirmed bid or deal."
       },
       "title:liverpool clear favourites to sign £59m star in january iraola urging fsg to bid": {
-        "count": 1,
+        "count": 2,
         "title": "Liverpool clear favourites to sign £59m star in January, Iraola urging FSG to bid",
         "link": "https://www.footballfancast.com/liverpool-clear-favourites-to-sign-lamine-camara-transfer-iraola-fsg",
-        "last_score": 53,
-        "last_reason": "Speculative transfer report about Liverpool being frontrunners for Lamine Camara without a completed bid or agreement."
+        "last_score": 63,
+        "last_reason": "Routine transfer speculation and rumours regarding potential January signings without a confirmed bid or deal."
       }
     },
     "blacklist": {
@@ -55637,6 +55637,18 @@
         "link": "https://as.com/futbol/rodri-the-boss-f202612-n",
         "rejections": 2,
         "reason": "Generic opinion and tactical commentary piece about Rodri rather than hard news."
+      },
+      "url:https://www.footballfancast.com/liverpool-clear-favourites-to-sign-lamine-camara-transfer-iraola-fsg": {
+        "title": "Liverpool clear favourites to sign £59m star in January, Iraola urging FSG to bid",
+        "link": "https://www.footballfancast.com/liverpool-clear-favourites-to-sign-lamine-camara-transfer-iraola-fsg",
+        "rejections": 2,
+        "reason": "Routine transfer speculation and rumours regarding potential January signings without a confirmed bid or deal."
+      },
+      "title:liverpool clear favourites to sign £59m star in january iraola urging fsg to bid": {
+        "title": "Liverpool clear favourites to sign £59m star in January, Iraola urging FSG to bid",
+        "link": "https://www.footballfancast.com/liverpool-clear-favourites-to-sign-lamine-camara-transfer-iraola-fsg",
+        "rejections": 2,
+        "reason": "Routine transfer speculation and rumours regarding potential January signings without a confirmed bid or deal."
       }
     }
   },
