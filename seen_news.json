@@ -28373,18 +28373,18 @@
         "last_reason": "Match report and player ratings, which are explicitly excluded from publication."
       },
       "url:https://www.caughtoffside.com/2026/12/31/man-utd-weigh-up-move-for-29-year-old-serie-a-winner-ahead-of-january-window": {
-        "count": 1,
+        "count": 2,
         "title": "Man Utd weigh up move for 29-year-old Serie A winner ahead of January window",
         "link": "https://www.caughtoffside.com/2026/12/31/man-utd-weigh-up-move-for-29-year-old-serie-a-winner-ahead-of-january-window",
-        "last_score": 48,
-        "last_reason": "Preliminary transfer interest and routine speculation ahead of the window, lacking an official bid or agreement."
+        "last_score": 63,
+        "last_reason": "Routine transfer speculation and vague interest without a confirmed bid, agreement, or decisive negotiation."
       },
       "title:man utd weigh up move for 29-year-old serie a winner ahead of january window": {
-        "count": 1,
+        "count": 2,
         "title": "Man Utd weigh up move for 29-year-old Serie A winner ahead of January window",
         "link": "https://www.caughtoffside.com/2026/12/31/man-utd-weigh-up-move-for-29-year-old-serie-a-winner-ahead-of-january-window",
-        "last_score": 48,
-        "last_reason": "Preliminary transfer interest and routine speculation ahead of the window, lacking an official bid or agreement."
+        "last_score": 63,
+        "last_reason": "Routine transfer speculation and vague interest without a confirmed bid, agreement, or decisive negotiation."
       }
     },
     "blacklist": {
@@ -52027,6 +52027,18 @@
         "link": "https://thehardtackle.com/round-up/2026/12/31/fulham-1-2-arsenal-report-and-player-ratings-as-quickfire-direct-goals-lead-to-a-deserved-comback",
         "rejections": 2,
         "reason": "Match report and player ratings, which are explicitly excluded from publication."
+      },
+      "url:https://www.caughtoffside.com/2026/12/31/man-utd-weigh-up-move-for-29-year-old-serie-a-winner-ahead-of-january-window": {
+        "title": "Man Utd weigh up move for 29-year-old Serie A winner ahead of January window",
+        "link": "https://www.caughtoffside.com/2026/12/31/man-utd-weigh-up-move-for-29-year-old-serie-a-winner-ahead-of-january-window",
+        "rejections": 2,
+        "reason": "Routine transfer speculation and vague interest without a confirmed bid, agreement, or decisive negotiation."
+      },
+      "title:man utd weigh up move for 29-year-old serie a winner ahead of january window": {
+        "title": "Man Utd weigh up move for 29-year-old Serie A winner ahead of January window",
+        "link": "https://www.caughtoffside.com/2026/12/31/man-utd-weigh-up-move-for-29-year-old-serie-a-winner-ahead-of-january-window",
+        "rejections": 2,
+        "reason": "Routine transfer speculation and vague interest without a confirmed bid, agreement, or decisive negotiation."
       }
     }
   },
