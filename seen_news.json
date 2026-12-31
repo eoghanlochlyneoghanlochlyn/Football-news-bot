@@ -28317,18 +28317,32 @@
         "last_reason": "The article focuses on subjective player performance analysis rather than significant news."
       },
       "url:https://frenchfootballweekly.com/2026/12/31/leon-marchand-even-higher": {
-        "count": 1,
+        "count": 2,
         "title": "Léon Marchand, even higher",
         "link": "https://frenchfootballweekly.com/2026/12/31/leon-marchand-even-higher",
-        "last_score": 20,
-        "last_reason": "The article is about a non-football personality's popularity ranking and lacks football-related news value."
+        "last_score": 40,
+        "last_reason": "The article discusses general popularity rankings outside of football news relevance."
       },
       "title:léon marchand even higher": {
-        "count": 1,
+        "count": 2,
         "title": "Léon Marchand, even higher",
         "link": "https://frenchfootballweekly.com/2026/12/31/leon-marchand-even-higher",
-        "last_score": 20,
-        "last_reason": "The article is about a non-football personality's popularity ranking and lacks football-related news value."
+        "last_score": 40,
+        "last_reason": "The article discusses general popularity rankings outside of football news relevance."
+      },
+      "url:https://thehardtackle.com/transfer-news/2026/12/31/roberto-fernandez-snubs-newcastle-united-everton-await-response": {
+        "count": 1,
+        "title": "Roberto Fernandez snubs Newcastle United, Everton await response",
+        "link": "https://thehardtackle.com/transfer-news/2026/12/31/roberto-fernandez-snubs-newcastle-united-everton-await-response",
+        "last_score": 65,
+        "last_reason": "The report covers a rejected transfer approach and ongoing speculation involving Everton without a finalized deal or major official club decision."
+      },
+      "title:roberto fernandez snubs newcastle united everton await response": {
+        "count": 1,
+        "title": "Roberto Fernandez snubs Newcastle United, Everton await response",
+        "link": "https://thehardtackle.com/transfer-news/2026/12/31/roberto-fernandez-snubs-newcastle-united-everton-await-response",
+        "last_score": 65,
+        "last_reason": "The report covers a rejected transfer approach and ongoing speculation involving Everton without a finalized deal or major official club decision."
       }
     },
     "blacklist": {
@@ -51923,6 +51937,18 @@
         "link": "https://www.footballfancast.com/better-than-tzolis-arsenal-guimaraes-undroppable-after-fulham",
         "rejections": 2,
         "reason": "The article focuses on subjective player performance analysis rather than significant news."
+      },
+      "url:https://frenchfootballweekly.com/2026/12/31/leon-marchand-even-higher": {
+        "title": "Léon Marchand, even higher",
+        "link": "https://frenchfootballweekly.com/2026/12/31/leon-marchand-even-higher",
+        "rejections": 2,
+        "reason": "The article discusses general popularity rankings outside of football news relevance."
+      },
+      "title:léon marchand even higher": {
+        "title": "Léon Marchand, even higher",
+        "link": "https://frenchfootballweekly.com/2026/12/31/leon-marchand-even-higher",
+        "rejections": 2,
+        "reason": "The article discusses general popularity rankings outside of football news relevance."
       }
     }
   },
