@@ -29850,11 +29850,11 @@
         "last_reason": "Generic year-end review list of standout players, which is explicitly barred."
       },
       "url:https://www.football365.com/news/man-utd-reach-firm-verdict-signing-fikayo-tomori-january-offer-made-ex-chelsea-star": {
-        "count": 1,
-        "title": "Man Utd reach firm verdict on signing Fikayo Tomori in January as offer made for ex-Chelsea star",
+        "count": 2,
+        "title": "Man Utd reach firm verdict on signing ex-Chelsea star Fikayo Tomori in January as offer made",
         "link": "https://www.football365.com/news/man-utd-reach-firm-verdict-signing-fikayo-tomori-january-offer-made-ex-chelsea-star",
-        "last_score": 53,
-        "last_reason": "Vague transfer speculation regarding Manchester United and Fikayo Tomori without a confirmed agreement."
+        "last_score": 63,
+        "last_reason": "Vague transfer rumour regarding Manchester United and Fikayo Tomori based on a reporter's commentary."
       },
       "title:man utd reach firm verdict on signing fikayo tomori in january as offer made for ex-chelsea star": {
         "count": 1,
@@ -29864,18 +29864,53 @@
         "last_reason": "Vague transfer speculation regarding Manchester United and Fikayo Tomori without a confirmed agreement."
       },
       "url:https://as.com/futbol/bernardo-silva-galactico-terrenal-f202612-n": {
-        "count": 1,
+        "count": 2,
         "title": "Bernardo Silva, galáctico terrenal",
         "link": "https://as.com/futbol/bernardo-silva-galactico-terrenal-f202612-n",
-        "last_score": 40,
-        "last_reason": "Profile piece and career retrospective on Bernardo Silva, lacking any immediate decisive news event."
+        "last_score": 30,
+        "last_reason": "General profile and opinion piece on a player rather than a significant news event."
       },
       "title:bernardo silva galáctico terrenal": {
-        "count": 1,
+        "count": 2,
         "title": "Bernardo Silva, galáctico terrenal",
         "link": "https://as.com/futbol/bernardo-silva-galactico-terrenal-f202612-n",
-        "last_score": 40,
-        "last_reason": "Profile piece and career retrospective on Bernardo Silva, lacking any immediate decisive news event."
+        "last_score": 30,
+        "last_reason": "General profile and opinion piece on a player rather than a significant news event."
+      },
+      "url:https://thehardtackle.com/transfer-news/2026/12/31/chelsea-accelerate-move-to-sign-mo-missanga-amid-arsenal-leeds-united-links": {
+        "count": 1,
+        "title": "Chelsea accelerate move to sign Mo Missanga amid Arsenal, Leeds United links",
+        "link": "https://thehardtackle.com/transfer-news/2026/12/31/chelsea-accelerate-move-to-sign-mo-missanga-amid-arsenal-leeds-united-links",
+        "last_score": 58,
+        "last_reason": "Routine transfer speculation regarding a teenager without a confirmed agreement."
+      },
+      "title:chelsea accelerate move to sign mo missanga amid arsenal leeds united links": {
+        "count": 1,
+        "title": "Chelsea accelerate move to sign Mo Missanga amid Arsenal, Leeds United links",
+        "link": "https://thehardtackle.com/transfer-news/2026/12/31/chelsea-accelerate-move-to-sign-mo-missanga-amid-arsenal-leeds-united-links",
+        "last_score": 58,
+        "last_reason": "Routine transfer speculation regarding a teenager without a confirmed agreement."
+      },
+      "url:https://thehardtackle.com/news/2026/12/31/nottingham-forest-working-to-steal-a-march-on-manchester-united-in-dougie-freedman-race": {
+        "count": 1,
+        "title": "Nottingham Forest working to steal a march on Manchester United in Dougie Freedman race",
+        "link": "https://thehardtackle.com/news/2026/12/31/nottingham-forest-working-to-steal-a-march-on-manchester-united-in-dougie-freedman-race",
+        "last_score": 53,
+        "last_reason": "Speculative report about executive staff interest without an official appointment or departure."
+      },
+      "title:nottingham forest working to steal a march on manchester united in dougie freedman race": {
+        "count": 1,
+        "title": "Nottingham Forest working to steal a march on Manchester United in Dougie Freedman race",
+        "link": "https://thehardtackle.com/news/2026/12/31/nottingham-forest-working-to-steal-a-march-on-manchester-united-in-dougie-freedman-race",
+        "last_score": 53,
+        "last_reason": "Speculative report about executive staff interest without an official appointment or departure."
+      },
+      "title:man utd reach firm verdict on signing ex-chelsea star fikayo tomori in january as offer made": {
+        "count": 2,
+        "title": "Man Utd reach firm verdict on signing ex-Chelsea star Fikayo Tomori in January as offer made",
+        "link": "https://www.football365.com/news/man-utd-reach-firm-verdict-signing-fikayo-tomori-january-offer-made-ex-chelsea-star",
+        "last_score": 63,
+        "last_reason": "Vague transfer rumour regarding Manchester United and Fikayo Tomori based on a reporter's commentary."
       }
     },
     "blacklist": {
@@ -54730,15 +54765,32 @@
         "link": "https://www.football365.com/news/every-premier-league-clubs-standout-players-2026",
         "rejections": 2,
         "reason": "Generic year-end review list of standout players, which is explicitly barred."
+      },
+      "url:https://as.com/futbol/bernardo-silva-galactico-terrenal-f202612-n": {
+        "title": "Bernardo Silva, galáctico terrenal",
+        "link": "https://as.com/futbol/bernardo-silva-galactico-terrenal-f202612-n",
+        "rejections": 2,
+        "reason": "General profile and opinion piece on a player rather than a significant news event."
+      },
+      "title:bernardo silva galáctico terrenal": {
+        "title": "Bernardo Silva, galáctico terrenal",
+        "link": "https://as.com/futbol/bernardo-silva-galactico-terrenal-f202612-n",
+        "rejections": 2,
+        "reason": "General profile and opinion piece on a player rather than a significant news event."
+      },
+      "url:https://www.football365.com/news/man-utd-reach-firm-verdict-signing-fikayo-tomori-january-offer-made-ex-chelsea-star": {
+        "title": "Man Utd reach firm verdict on signing ex-Chelsea star Fikayo Tomori in January as offer made",
+        "link": "https://www.football365.com/news/man-utd-reach-firm-verdict-signing-fikayo-tomori-january-offer-made-ex-chelsea-star",
+        "rejections": 2,
+        "reason": "Vague transfer rumour regarding Manchester United and Fikayo Tomori based on a reporter's commentary."
+      },
+      "title:man utd reach firm verdict on signing ex-chelsea star fikayo tomori in january as offer made": {
+        "title": "Man Utd reach firm verdict on signing ex-Chelsea star Fikayo Tomori in January as offer made",
+        "link": "https://www.football365.com/news/man-utd-reach-firm-verdict-signing-fikayo-tomori-january-offer-made-ex-chelsea-star",
+        "rejections": 2,
+        "reason": "Vague transfer rumour regarding Manchester United and Fikayo Tomori based on a reporter's commentary."
       }
     }
-  },
-  "https://www.101greatgoals.com/football/premier-league/tottenham-confirm-10m-richarlison-transfer": {
-    "title": "Tottenham confirm £10m Richarlison transfer as striker prepares to join Mohamed Salah at Trabzonspor",
-    "normalized_title": "tottenham confirm £10m richarlison transfer as striker prepares to join mohamed salah at trabzonspor",
-    "source": "101 Great Goals",
-    "published": "2026-12-24T13:46:47+00:00",
-    "sent_at": "2026-12-24T13:51:03.927582+00:00"
   },
   "https://football-italia.net/inter-simakan-atletico-madrid-le-normand-2027": {
     "title": "Inter target Simakan as Atletico Madrid open door to Le Normand exit",
