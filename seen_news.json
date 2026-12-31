@@ -30319,18 +30319,18 @@
         "last_reason": "Vague transfer speculation about talks without official confirmation."
       },
       "url:https://www.footballfancast.com/tottenham-join-january-transfer-race-to-sign-marcus-thuram-ausilio": {
-        "count": 1,
+        "count": 2,
         "title": "Tottenham join January race to sign £80m striker who's a top target for Ausilio",
         "link": "https://www.footballfancast.com/tottenham-join-january-transfer-race-to-sign-marcus-thuram-ausilio",
         "last_score": 40,
-        "last_reason": "Routine transfer speculation linking a player to a new club without official bids or decisive negotiations."
+        "last_reason": "Routine transfer speculation regarding Tottenham's interest in a striker without a confirmed bid or agreement."
       },
       "title:tottenham join january race to sign £80m striker whos a top target for ausilio": {
-        "count": 1,
+        "count": 2,
         "title": "Tottenham join January race to sign £80m striker who's a top target for Ausilio",
         "link": "https://www.footballfancast.com/tottenham-join-january-transfer-race-to-sign-marcus-thuram-ausilio",
         "last_score": 40,
-        "last_reason": "Routine transfer speculation linking a player to a new club without official bids or decisive negotiations."
+        "last_reason": "Routine transfer speculation regarding Tottenham's interest in a striker without a confirmed bid or agreement."
       }
     },
     "blacklist": {
@@ -55557,6 +55557,18 @@
         "link": "https://www.footballfancast.com/forget-toney-man-utd-hold-talks-to-sign-pochettinos-next-harry-kane",
         "rejections": 2,
         "reason": "Vague transfer speculation about talks without official confirmation."
+      },
+      "url:https://www.footballfancast.com/tottenham-join-january-transfer-race-to-sign-marcus-thuram-ausilio": {
+        "title": "Tottenham join January race to sign £80m striker who's a top target for Ausilio",
+        "link": "https://www.footballfancast.com/tottenham-join-january-transfer-race-to-sign-marcus-thuram-ausilio",
+        "rejections": 2,
+        "reason": "Routine transfer speculation regarding Tottenham's interest in a striker without a confirmed bid or agreement."
+      },
+      "title:tottenham join january race to sign £80m striker whos a top target for ausilio": {
+        "title": "Tottenham join January race to sign £80m striker who's a top target for Ausilio",
+        "link": "https://www.footballfancast.com/tottenham-join-january-transfer-race-to-sign-marcus-thuram-ausilio",
+        "rejections": 2,
+        "reason": "Routine transfer speculation regarding Tottenham's interest in a striker without a confirmed bid or agreement."
       }
     }
   },
@@ -57750,5 +57762,12 @@
     "source": "French Football Weekly",
     "published": "2026-12-31T16:20:22+00:00",
     "sent_at": "2026-12-31T16:21:15.567883+00:00"
+  },
+  "https://www.football365.com/news/man-utd-romano-reveals-here-we-go-first-2027-transfer-real-madrid-deal-signed": {
+    "title": "Man Utd: Romano reveals ‘here we go’ for first 2027 transfer as Real Madrid deal ‘signed and sealed’",
+    "normalized_title": "man utd romano reveals here we go for first 2027 transfer as real madrid deal signed and sealed",
+    "source": "Football365",
+    "published": "2026-12-31T16:22:38+00:00",
+    "sent_at": "2026-12-31T16:26:15.755732+00:00"
   }
 }
