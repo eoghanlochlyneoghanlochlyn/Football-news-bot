@@ -30235,18 +30235,32 @@
         "last_reason": "Routine training footage and skills highlight, not a significant news event."
       },
       "url:https://football-italia.net/pjanic-juventus-senior-players-taught-us": {
-        "count": 1,
+        "count": 2,
         "title": "Pjanic: ‘Juventus senior players taught us the weight of the shirt’",
         "link": "https://football-italia.net/pjanic-juventus-senior-players-taught-us",
-        "last_score": 43,
-        "last_reason": "Routine retrospective interview quotes from a former player, lacking significant current news value."
+        "last_score": 48,
+        "last_reason": "Routine retrospective interview quotes from Miralem Pjanic about his time at Juventus."
       },
       "title:pjanic juventus senior players taught us the weight of the shirt": {
-        "count": 1,
+        "count": 2,
         "title": "Pjanic: ‘Juventus senior players taught us the weight of the shirt’",
         "link": "https://football-italia.net/pjanic-juventus-senior-players-taught-us",
-        "last_score": 43,
-        "last_reason": "Routine retrospective interview quotes from a former player, lacking significant current news value."
+        "last_score": 48,
+        "last_reason": "Routine retrospective interview quotes from Miralem Pjanic about his time at Juventus."
+      },
+      "url:https://www.fourfourtwo.com/person/if-id-come-into-your-dressing-room-after-the-1999-champions-league-final-at-camp-nou-to-apologise-for-disallowing-ole-gunnar-solskjaers-goal-you-would-have-reacted-furiously-pierluigi-collina-and-peter-schmeichel-sit-down-to-debate-var": {
+        "count": 1,
+        "title": "‘If I’d come into your dressing room after the 1999 Champions League final at Camp Nou to apologise for disallowing Ole Gunnar Solskjaer’s goal, you would have reacted furiously’ Pierluigi Collina and Peter Schmeichel sit down to debate VAR",
+        "link": "https://www.fourfourtwo.com/person/if-id-come-into-your-dressing-room-after-the-1999-champions-league-final-at-camp-nou-to-apologise-for-disallowing-ole-gunnar-solskjaers-goal-you-would-have-reacted-furiously-pierluigi-collina-and-peter-schmeichel-sit-down-to-debate-var",
+        "last_score": 50,
+        "last_reason": "Generic panel discussion and opinions on VAR and past refereeing, lacking immediate news value."
+      },
+      "title:if id come into your dressing room after the 1999 champions league final at camp nou to apologise for disallowing ole gunnar solskjaers goal you would have reacted furiously pierluigi collina and peter schmeichel sit down to debate var": {
+        "count": 1,
+        "title": "‘If I’d come into your dressing room after the 1999 Champions League final at Camp Nou to apologise for disallowing Ole Gunnar Solskjaer’s goal, you would have reacted furiously’ Pierluigi Collina and Peter Schmeichel sit down to debate VAR",
+        "link": "https://www.fourfourtwo.com/person/if-id-come-into-your-dressing-room-after-the-1999-champions-league-final-at-camp-nou-to-apologise-for-disallowing-ole-gunnar-solskjaers-goal-you-would-have-reacted-furiously-pierluigi-collina-and-peter-schmeichel-sit-down-to-debate-var",
+        "last_score": 50,
+        "last_reason": "Generic panel discussion and opinions on VAR and past refereeing, lacking immediate news value."
       }
     },
     "blacklist": {
@@ -55401,6 +55415,18 @@
         "link": "https://as.com/futbol/videos/y-volvio-loco-a-los-mas-de-5000-presentes-la-locura-de-mbappe-que-querran-ver-una-y-otra-vez-f202612-v",
         "rejections": 2,
         "reason": "Routine training footage and skills highlight, not a significant news event."
+      },
+      "url:https://football-italia.net/pjanic-juventus-senior-players-taught-us": {
+        "title": "Pjanic: ‘Juventus senior players taught us the weight of the shirt’",
+        "link": "https://football-italia.net/pjanic-juventus-senior-players-taught-us",
+        "rejections": 2,
+        "reason": "Routine retrospective interview quotes from Miralem Pjanic about his time at Juventus."
+      },
+      "title:pjanic juventus senior players taught us the weight of the shirt": {
+        "title": "Pjanic: ‘Juventus senior players taught us the weight of the shirt’",
+        "link": "https://football-italia.net/pjanic-juventus-senior-players-taught-us",
+        "rejections": 2,
+        "reason": "Routine retrospective interview quotes from Miralem Pjanic about his time at Juventus."
       }
     }
   },
