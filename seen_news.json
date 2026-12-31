@@ -29822,18 +29822,18 @@
         "last_reason": "The summary is incomplete and cuts off before providing any details about the supposed sanction."
       },
       "url:https://www.football365.com/news/man-utd-mazraoui-verdict-leaving-january-turkey-offers": {
-        "count": 1,
+        "count": 2,
         "title": "Man Utd star reaches verdict on leaving in January after receiving multiple offers",
         "link": "https://www.football365.com/news/man-utd-mazraoui-verdict-leaving-january-turkey-offers",
         "last_score": 58,
-        "last_reason": "Routine transfer speculation regarding Noussair Mazraoui rejecting interest to stay at Manchester United."
+        "last_reason": "Vague transfer speculation regarding Noussair Mazraoui rejecting interest, lacking concrete official bids or decisive negotiations."
       },
       "title:man utd star reaches verdict on leaving in january after receiving multiple offers": {
-        "count": 1,
+        "count": 2,
         "title": "Man Utd star reaches verdict on leaving in January after receiving multiple offers",
         "link": "https://www.football365.com/news/man-utd-mazraoui-verdict-leaving-january-turkey-offers",
         "last_score": 58,
-        "last_reason": "Routine transfer speculation regarding Noussair Mazraoui rejecting interest to stay at Manchester United."
+        "last_reason": "Vague transfer speculation regarding Noussair Mazraoui rejecting interest, lacking concrete official bids or decisive negotiations."
       }
     },
     "blacklist": {
@@ -54664,6 +54664,18 @@
         "link": "https://frenchfootballweekly.com/2026/12/31/kylian-mbappe-the-sanction-falls-3",
         "rejections": 2,
         "reason": "The summary is incomplete and cuts off before providing any details about the supposed sanction."
+      },
+      "url:https://www.football365.com/news/man-utd-mazraoui-verdict-leaving-january-turkey-offers": {
+        "title": "Man Utd star reaches verdict on leaving in January after receiving multiple offers",
+        "link": "https://www.football365.com/news/man-utd-mazraoui-verdict-leaving-january-turkey-offers",
+        "rejections": 2,
+        "reason": "Vague transfer speculation regarding Noussair Mazraoui rejecting interest, lacking concrete official bids or decisive negotiations."
+      },
+      "title:man utd star reaches verdict on leaving in january after receiving multiple offers": {
+        "title": "Man Utd star reaches verdict on leaving in January after receiving multiple offers",
+        "link": "https://www.football365.com/news/man-utd-mazraoui-verdict-leaving-january-turkey-offers",
+        "rejections": 2,
+        "reason": "Vague transfer speculation regarding Noussair Mazraoui rejecting interest, lacking concrete official bids or decisive negotiations."
       }
     }
   },
