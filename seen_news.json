@@ -29736,6 +29736,20 @@
         "link": "https://football-italia.net/milan-identify-man-utd-winger-amad-diallo",
         "last_score": 48,
         "last_reason": "Speculative transfer interest and monitoring without any formal bids or concrete negotiations."
+      },
+      "url:https://www.football365.com/news/liverpool-carragher-not-acceptable-aston-villa-worry": {
+        "count": 1,
+        "title": "Liverpool: Carragher slams ‘not acceptable’ Reds as he picks out ‘worry’ in Aston Villa win",
+        "link": "https://www.football365.com/news/liverpool-carragher-not-acceptable-aston-villa-worry",
+        "last_score": 58,
+        "last_reason": "Generic pundit opinion and reaction following a match."
+      },
+      "title:liverpool carragher slams not acceptable reds as he picks out worry in aston villa win": {
+        "count": 1,
+        "title": "Liverpool: Carragher slams ‘not acceptable’ Reds as he picks out ‘worry’ in Aston Villa win",
+        "link": "https://www.football365.com/news/liverpool-carragher-not-acceptable-aston-villa-worry",
+        "last_score": 58,
+        "last_reason": "Generic pundit opinion and reaction following a match."
       }
     },
     "blacklist": {
@@ -56654,5 +56668,12 @@
     "source": "Football Italia",
     "published": "2026-12-31T12:21:53+00:00",
     "sent_at": "2026-12-31T12:31:42.519571+00:00"
+  },
+  "https://football-italia.net/milan-identify-man-utd-winger-amad-diallo": {
+    "title": "Milan identify Man Utd winger Amad Diallo as Endrick alternative",
+    "normalized_title": "milan identify man utd winger amad diallo as endrick alternative",
+    "source": "Football Italia",
+    "published": "2026-12-31T12:30:00+00:00",
+    "sent_at": "2026-12-31T12:36:37.128294+00:00"
   }
 }
