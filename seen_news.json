@@ -29367,32 +29367,46 @@
         "last_reason": "Generic artist interview and lifestyle feature mentioning football cultural references, lacking hard news value."
       },
       "url:https://as.com/futbol/videos/el-momentazo-de-rodrygo-con-arda-guler-y-su-espanol-ahora-contesta-a-la-pregunta-f202612-v": {
-        "count": 1,
+        "count": 2,
         "title": "El momentazo de Rodrygo con Arda Güler y su español: “Ahora, contesta a la pregunta”",
         "link": "https://as.com/futbol/videos/el-momentazo-de-rodrygo-con-arda-guler-y-su-espanol-ahora-contesta-a-la-pregunta-f202612-v",
-        "last_score": 15,
-        "last_reason": "Routine training ground banter and social video content between players."
+        "last_score": 30,
+        "last_reason": "Routine training banter and lighthearted moments between players."
       },
       "title:el momentazo de rodrygo con arda güler y su español ahora contesta a la pregunta": {
-        "count": 1,
+        "count": 2,
         "title": "El momentazo de Rodrygo con Arda Güler y su español: “Ahora, contesta a la pregunta”",
         "link": "https://as.com/futbol/videos/el-momentazo-de-rodrygo-con-arda-guler-y-su-espanol-ahora-contesta-a-la-pregunta-f202612-v",
-        "last_score": 15,
-        "last_reason": "Routine training ground banter and social video content between players."
+        "last_score": 30,
+        "last_reason": "Routine training banter and lighthearted moments between players."
       },
       "url:https://as.com/futbol/videos/que-fantasia-el-golazo-de-mbappe-en-plena-guerra-de-goles-con-brahim-que-dejo-a-muchos-en-shock-en-valdebebas-f202612-v": {
-        "count": 1,
+        "count": 2,
         "title": "¡Qué fantasía! El golazo de Mbappé en plena guerra de goles con Brahim que dejó a muchos en shock en Valdebebas",
         "link": "https://as.com/futbol/videos/que-fantasia-el-golazo-de-mbappe-en-plena-guerra-de-goles-con-brahim-que-dejo-a-muchos-en-shock-en-valdebebas-f202612-v",
-        "last_score": 15,
-        "last_reason": "Routine training ground shooting practice video highlights, not a competitive match event or official news."
+        "last_score": 30,
+        "last_reason": "Routine training session highlights and goal practice."
       },
       "title:¡qué fantasía el golazo de mbappé en plena guerra de goles con brahim que dejó a muchos en shock en valdebebas": {
-        "count": 1,
+        "count": 2,
         "title": "¡Qué fantasía! El golazo de Mbappé en plena guerra de goles con Brahim que dejó a muchos en shock en Valdebebas",
         "link": "https://as.com/futbol/videos/que-fantasia-el-golazo-de-mbappe-en-plena-guerra-de-goles-con-brahim-que-dejo-a-muchos-en-shock-en-valdebebas-f202612-v",
-        "last_score": 15,
-        "last_reason": "Routine training ground shooting practice video highlights, not a competitive match event or official news."
+        "last_score": 30,
+        "last_reason": "Routine training session highlights and goal practice."
+      },
+      "url:https://www.footballfancast.com/newcastle-considering-january-transfer-move-younes-ebnoutalib-jaissle": {
+        "count": 1,
+        "title": "Great news for Jaissle: Newcastle manager's top striker target available for just £35m",
+        "link": "https://www.footballfancast.com/newcastle-considering-january-transfer-move-younes-ebnoutalib-jaissle",
+        "last_score": 60,
+        "last_reason": "Speculative transfer planning regarding Newcastle plotting a move for a striker."
+      },
+      "title:great news for jaissle newcastle managers top striker target available for just £35m": {
+        "count": 1,
+        "title": "Great news for Jaissle: Newcastle manager's top striker target available for just £35m",
+        "link": "https://www.footballfancast.com/newcastle-considering-january-transfer-move-younes-ebnoutalib-jaissle",
+        "last_score": 60,
+        "last_reason": "Speculative transfer planning regarding Newcastle plotting a move for a striker."
       }
     },
     "blacklist": {
@@ -53839,15 +53853,32 @@
         "link": "https://as.com/tikitakas/musica/nacho-nos-inspiro-es-la-metafora-de-cuando-una-chica-te-deja-en-el-banquillo-f202612-n",
         "rejections": 2,
         "reason": "Generic artist interview and lifestyle feature mentioning football cultural references, lacking hard news value."
+      },
+      "url:https://as.com/futbol/videos/el-momentazo-de-rodrygo-con-arda-guler-y-su-espanol-ahora-contesta-a-la-pregunta-f202612-v": {
+        "title": "El momentazo de Rodrygo con Arda Güler y su español: “Ahora, contesta a la pregunta”",
+        "link": "https://as.com/futbol/videos/el-momentazo-de-rodrygo-con-arda-guler-y-su-espanol-ahora-contesta-a-la-pregunta-f202612-v",
+        "rejections": 2,
+        "reason": "Routine training banter and lighthearted moments between players."
+      },
+      "title:el momentazo de rodrygo con arda güler y su español ahora contesta a la pregunta": {
+        "title": "El momentazo de Rodrygo con Arda Güler y su español: “Ahora, contesta a la pregunta”",
+        "link": "https://as.com/futbol/videos/el-momentazo-de-rodrygo-con-arda-guler-y-su-espanol-ahora-contesta-a-la-pregunta-f202612-v",
+        "rejections": 2,
+        "reason": "Routine training banter and lighthearted moments between players."
+      },
+      "url:https://as.com/futbol/videos/que-fantasia-el-golazo-de-mbappe-en-plena-guerra-de-goles-con-brahim-que-dejo-a-muchos-en-shock-en-valdebebas-f202612-v": {
+        "title": "¡Qué fantasía! El golazo de Mbappé en plena guerra de goles con Brahim que dejó a muchos en shock en Valdebebas",
+        "link": "https://as.com/futbol/videos/que-fantasia-el-golazo-de-mbappe-en-plena-guerra-de-goles-con-brahim-que-dejo-a-muchos-en-shock-en-valdebebas-f202612-v",
+        "rejections": 2,
+        "reason": "Routine training session highlights and goal practice."
+      },
+      "title:¡qué fantasía el golazo de mbappé en plena guerra de goles con brahim que dejó a muchos en shock en valdebebas": {
+        "title": "¡Qué fantasía! El golazo de Mbappé en plena guerra de goles con Brahim que dejó a muchos en shock en Valdebebas",
+        "link": "https://as.com/futbol/videos/que-fantasia-el-golazo-de-mbappe-en-plena-guerra-de-goles-con-brahim-que-dejo-a-muchos-en-shock-en-valdebebas-f202612-v",
+        "rejections": 2,
+        "reason": "Routine training session highlights and goal practice."
       }
     }
-  },
-  "https://www.caughtoffside.com/2026/12/24/just-in-liverpool-step-up-recruitment-overhaul-spaniard": {
-    "title": "Just in: Liverpool step up recruitment overhaul with move for highly rated Spaniard",
-    "normalized_title": "just in liverpool step up recruitment overhaul with move for highly rated spaniard",
-    "source": "CaughtOffside",
-    "published": "2026-12-24T11:13:05+00:00",
-    "sent_at": "2026-12-24T11:16:09.594190+00:00"
   },
   "https://bulinews.com/official-club-captain-schuhen-signs-contract-extension-darmstadt-98": {
     "title": "Official: Club captain Schuhen signs contract extension at SV Darmstadt 98",
@@ -56004,5 +56035,12 @@
     "source": "Football365",
     "published": "2026-12-31T11:07:23+00:00",
     "sent_at": "2026-12-31T11:11:28.372404+00:00"
+  },
+  "https://bulinews.com/manchester-united-not-make-easy-sign-bayern-linked-rashford": {
+    "title": "Manchester United \"will not make it easy\" to sign Bayern-linked Rashford",
+    "normalized_title": "manchester united will not make it easy to sign bayern-linked rashford",
+    "source": "Bulinews",
+    "published": "2026-12-31T11:11:00+00:00",
+    "sent_at": "2026-12-31T11:16:42.386273+00:00"
   }
 }
