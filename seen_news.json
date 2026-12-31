@@ -28345,32 +28345,46 @@
         "last_reason": "Transfer rumour regarding a player rejecting one club and awaiting another, lacking official club confirmation."
       },
       "url:https://thehardtackle.com/transfer-news/2026/12/31/liverpool-tottenham-rival-manchester-united-in-gleison-bremer-race": {
-        "count": 1,
+        "count": 2,
         "title": "Liverpool, Tottenham rival Manchester United in Gleison Bremer race",
         "link": "https://thehardtackle.com/transfer-news/2026/12/31/liverpool-tottenham-rival-manchester-united-in-gleison-bremer-race",
-        "last_score": 53,
-        "last_reason": "Routine transfer speculation regarding general interest from multiple clubs without confirmed bids or advanced negotiations."
+        "last_score": 43,
+        "last_reason": "Routine transfer speculation linking a player with multiple clubs without a confirmed bid or decisive negotiation."
       },
       "title:liverpool tottenham rival manchester united in gleison bremer race": {
-        "count": 1,
+        "count": 2,
         "title": "Liverpool, Tottenham rival Manchester United in Gleison Bremer race",
         "link": "https://thehardtackle.com/transfer-news/2026/12/31/liverpool-tottenham-rival-manchester-united-in-gleison-bremer-race",
-        "last_score": 53,
-        "last_reason": "Routine transfer speculation regarding general interest from multiple clubs without confirmed bids or advanced negotiations."
+        "last_score": 43,
+        "last_reason": "Routine transfer speculation linking a player with multiple clubs without a confirmed bid or decisive negotiation."
       },
       "url:https://thehardtackle.com/round-up/2026/12/31/fulham-1-2-arsenal-report-and-player-ratings-as-quickfire-direct-goals-lead-to-a-deserved-comback": {
-        "count": 1,
+        "count": 2,
         "title": "Fulham 1-2 Arsenal: Report and Player Ratings as quickfire, direct goals lead to a deserved comback",
         "link": "https://thehardtackle.com/round-up/2026/12/31/fulham-1-2-arsenal-report-and-player-ratings-as-quickfire-direct-goals-lead-to-a-deserved-comback",
-        "last_score": 48,
-        "last_reason": "Match report containing player ratings, which is explicitly excluded from publication."
+        "last_score": 33,
+        "last_reason": "Match report and player ratings, which are explicitly excluded from publication."
       },
       "title:fulham 1-2 arsenal report and player ratings as quickfire direct goals lead to a deserved comback": {
-        "count": 1,
+        "count": 2,
         "title": "Fulham 1-2 Arsenal: Report and Player Ratings as quickfire, direct goals lead to a deserved comback",
         "link": "https://thehardtackle.com/round-up/2026/12/31/fulham-1-2-arsenal-report-and-player-ratings-as-quickfire-direct-goals-lead-to-a-deserved-comback",
+        "last_score": 33,
+        "last_reason": "Match report and player ratings, which are explicitly excluded from publication."
+      },
+      "url:https://www.caughtoffside.com/2026/12/31/man-utd-weigh-up-move-for-29-year-old-serie-a-winner-ahead-of-january-window": {
+        "count": 1,
+        "title": "Man Utd weigh up move for 29-year-old Serie A winner ahead of January window",
+        "link": "https://www.caughtoffside.com/2026/12/31/man-utd-weigh-up-move-for-29-year-old-serie-a-winner-ahead-of-january-window",
         "last_score": 48,
-        "last_reason": "Match report containing player ratings, which is explicitly excluded from publication."
+        "last_reason": "Preliminary transfer interest and routine speculation ahead of the window, lacking an official bid or agreement."
+      },
+      "title:man utd weigh up move for 29-year-old serie a winner ahead of january window": {
+        "count": 1,
+        "title": "Man Utd weigh up move for 29-year-old Serie A winner ahead of January window",
+        "link": "https://www.caughtoffside.com/2026/12/31/man-utd-weigh-up-move-for-29-year-old-serie-a-winner-ahead-of-january-window",
+        "last_score": 48,
+        "last_reason": "Preliminary transfer interest and routine speculation ahead of the window, lacking an official bid or agreement."
       }
     },
     "blacklist": {
@@ -51989,6 +52003,30 @@
         "link": "https://thehardtackle.com/transfer-news/2026/12/31/roberto-fernandez-snubs-newcastle-united-everton-await-response",
         "rejections": 2,
         "reason": "Transfer rumour regarding a player rejecting one club and awaiting another, lacking official club confirmation."
+      },
+      "url:https://thehardtackle.com/transfer-news/2026/12/31/liverpool-tottenham-rival-manchester-united-in-gleison-bremer-race": {
+        "title": "Liverpool, Tottenham rival Manchester United in Gleison Bremer race",
+        "link": "https://thehardtackle.com/transfer-news/2026/12/31/liverpool-tottenham-rival-manchester-united-in-gleison-bremer-race",
+        "rejections": 2,
+        "reason": "Routine transfer speculation linking a player with multiple clubs without a confirmed bid or decisive negotiation."
+      },
+      "title:liverpool tottenham rival manchester united in gleison bremer race": {
+        "title": "Liverpool, Tottenham rival Manchester United in Gleison Bremer race",
+        "link": "https://thehardtackle.com/transfer-news/2026/12/31/liverpool-tottenham-rival-manchester-united-in-gleison-bremer-race",
+        "rejections": 2,
+        "reason": "Routine transfer speculation linking a player with multiple clubs without a confirmed bid or decisive negotiation."
+      },
+      "url:https://thehardtackle.com/round-up/2026/12/31/fulham-1-2-arsenal-report-and-player-ratings-as-quickfire-direct-goals-lead-to-a-deserved-comback": {
+        "title": "Fulham 1-2 Arsenal: Report and Player Ratings as quickfire, direct goals lead to a deserved comback",
+        "link": "https://thehardtackle.com/round-up/2026/12/31/fulham-1-2-arsenal-report-and-player-ratings-as-quickfire-direct-goals-lead-to-a-deserved-comback",
+        "rejections": 2,
+        "reason": "Match report and player ratings, which are explicitly excluded from publication."
+      },
+      "title:fulham 1-2 arsenal report and player ratings as quickfire direct goals lead to a deserved comback": {
+        "title": "Fulham 1-2 Arsenal: Report and Player Ratings as quickfire, direct goals lead to a deserved comback",
+        "link": "https://thehardtackle.com/round-up/2026/12/31/fulham-1-2-arsenal-report-and-player-ratings-as-quickfire-direct-goals-lead-to-a-deserved-comback",
+        "rejections": 2,
+        "reason": "Match report and player ratings, which are explicitly excluded from publication."
       }
     }
   },
