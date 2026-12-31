@@ -28289,32 +28289,46 @@
         "last_reason": "The article discusses the return of concerts to the Santiago Bernabéu stadium rather than football-related news."
       },
       "url:https://www.footballfancast.com/man-utd-star-was-even-better-than-rashford-vs-sunderland": {
-        "count": 1,
+        "count": 2,
         "title": "9/10 Man Utd star was even better than Rashford vs Sunderland",
         "link": "https://www.footballfancast.com/man-utd-star-was-even-better-than-rashford-vs-sunderland",
-        "last_score": 43,
-        "last_reason": "The article focuses on player ratings and subjective opinion about a match performance."
+        "last_score": 38,
+        "last_reason": "The article provides subjective player ratings and opinion rather than significant news."
       },
       "title:9/10 man utd star was even better than rashford vs sunderland": {
-        "count": 1,
+        "count": 2,
         "title": "9/10 Man Utd star was even better than Rashford vs Sunderland",
         "link": "https://www.footballfancast.com/man-utd-star-was-even-better-than-rashford-vs-sunderland",
-        "last_score": 43,
-        "last_reason": "The article focuses on player ratings and subjective opinion about a match performance."
+        "last_score": 38,
+        "last_reason": "The article provides subjective player ratings and opinion rather than significant news."
       },
       "url:https://www.footballfancast.com/better-than-tzolis-arsenal-guimaraes-undroppable-after-fulham": {
-        "count": 1,
+        "count": 2,
         "title": "Even better than Tzolis: 9/10 Arsenal is officially undroppable after Fulham",
         "link": "https://www.footballfancast.com/better-than-tzolis-arsenal-guimaraes-undroppable-after-fulham",
         "last_score": 43,
-        "last_reason": "The article consists of subjective player evaluations and opinion rather than a major news event."
+        "last_reason": "The article focuses on subjective player performance analysis rather than significant news."
       },
       "title:even better than tzolis 9/10 arsenal is officially undroppable after fulham": {
-        "count": 1,
+        "count": 2,
         "title": "Even better than Tzolis: 9/10 Arsenal is officially undroppable after Fulham",
         "link": "https://www.footballfancast.com/better-than-tzolis-arsenal-guimaraes-undroppable-after-fulham",
         "last_score": 43,
-        "last_reason": "The article consists of subjective player evaluations and opinion rather than a major news event."
+        "last_reason": "The article focuses on subjective player performance analysis rather than significant news."
+      },
+      "url:https://frenchfootballweekly.com/2026/12/31/leon-marchand-even-higher": {
+        "count": 1,
+        "title": "Léon Marchand, even higher",
+        "link": "https://frenchfootballweekly.com/2026/12/31/leon-marchand-even-higher",
+        "last_score": 20,
+        "last_reason": "The article is about a non-football personality's popularity ranking and lacks football-related news value."
+      },
+      "title:léon marchand even higher": {
+        "count": 1,
+        "title": "Léon Marchand, even higher",
+        "link": "https://frenchfootballweekly.com/2026/12/31/leon-marchand-even-higher",
+        "last_score": 20,
+        "last_reason": "The article is about a non-football personality's popularity ranking and lacks football-related news value."
       }
     },
     "blacklist": {
@@ -51885,6 +51899,30 @@
         "link": "https://as.com/futbol/vuelven-los-conciertos-al-bernabeu-f202612-n",
         "rejections": 2,
         "reason": "The article discusses the return of concerts to the Santiago Bernabéu stadium rather than football-related news."
+      },
+      "url:https://www.footballfancast.com/man-utd-star-was-even-better-than-rashford-vs-sunderland": {
+        "title": "9/10 Man Utd star was even better than Rashford vs Sunderland",
+        "link": "https://www.footballfancast.com/man-utd-star-was-even-better-than-rashford-vs-sunderland",
+        "rejections": 2,
+        "reason": "The article provides subjective player ratings and opinion rather than significant news."
+      },
+      "title:9/10 man utd star was even better than rashford vs sunderland": {
+        "title": "9/10 Man Utd star was even better than Rashford vs Sunderland",
+        "link": "https://www.footballfancast.com/man-utd-star-was-even-better-than-rashford-vs-sunderland",
+        "rejections": 2,
+        "reason": "The article provides subjective player ratings and opinion rather than significant news."
+      },
+      "url:https://www.footballfancast.com/better-than-tzolis-arsenal-guimaraes-undroppable-after-fulham": {
+        "title": "Even better than Tzolis: 9/10 Arsenal is officially undroppable after Fulham",
+        "link": "https://www.footballfancast.com/better-than-tzolis-arsenal-guimaraes-undroppable-after-fulham",
+        "rejections": 2,
+        "reason": "The article focuses on subjective player performance analysis rather than significant news."
+      },
+      "title:even better than tzolis 9/10 arsenal is officially undroppable after fulham": {
+        "title": "Even better than Tzolis: 9/10 Arsenal is officially undroppable after Fulham",
+        "link": "https://www.footballfancast.com/better-than-tzolis-arsenal-guimaraes-undroppable-after-fulham",
+        "rejections": 2,
+        "reason": "The article focuses on subjective player performance analysis rather than significant news."
       }
     }
   },
