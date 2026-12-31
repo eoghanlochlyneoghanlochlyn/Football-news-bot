@@ -29808,18 +29808,32 @@
         "last_reason": "Retrospective interview and reflections on a past match without new material news value."
       },
       "url:https://frenchfootballweekly.com/2026/12/31/kylian-mbappe-the-sanction-falls-3": {
-        "count": 1,
+        "count": 2,
         "title": "Kylian Mbappé, the sanction falls",
         "link": "https://frenchfootballweekly.com/2026/12/31/kylian-mbappe-the-sanction-falls-3",
-        "last_score": 45,
-        "last_reason": "The summary is incomplete and cuts off, failing to provide meaningful details about the sanction."
+        "last_score": 40,
+        "last_reason": "The summary is incomplete and cuts off before providing any details about the supposed sanction."
       },
       "title:kylian mbappé the sanction falls": {
-        "count": 1,
+        "count": 2,
         "title": "Kylian Mbappé, the sanction falls",
         "link": "https://frenchfootballweekly.com/2026/12/31/kylian-mbappe-the-sanction-falls-3",
-        "last_score": 45,
-        "last_reason": "The summary is incomplete and cuts off, failing to provide meaningful details about the sanction."
+        "last_score": 40,
+        "last_reason": "The summary is incomplete and cuts off before providing any details about the supposed sanction."
+      },
+      "url:https://www.football365.com/news/man-utd-mazraoui-verdict-leaving-january-turkey-offers": {
+        "count": 1,
+        "title": "Man Utd star reaches verdict on leaving in January after receiving multiple offers",
+        "link": "https://www.football365.com/news/man-utd-mazraoui-verdict-leaving-january-turkey-offers",
+        "last_score": 58,
+        "last_reason": "Routine transfer speculation regarding Noussair Mazraoui rejecting interest to stay at Manchester United."
+      },
+      "title:man utd star reaches verdict on leaving in january after receiving multiple offers": {
+        "count": 1,
+        "title": "Man Utd star reaches verdict on leaving in January after receiving multiple offers",
+        "link": "https://www.football365.com/news/man-utd-mazraoui-verdict-leaving-january-turkey-offers",
+        "last_score": 58,
+        "last_reason": "Routine transfer speculation regarding Noussair Mazraoui rejecting interest to stay at Manchester United."
       }
     },
     "blacklist": {
@@ -54638,6 +54652,18 @@
         "link": "https://www.fourfourtwo.com/person/player/it-was-less-a-game-of-football-and-more-a-religious-experience-pat-nevin-and-gordon-strachan-on-scotlands-unforgettable-hampden-park-night-against-denmark",
         "rejections": 2,
         "reason": "Retrospective interview and reflections on a past match without new material news value."
+      },
+      "url:https://frenchfootballweekly.com/2026/12/31/kylian-mbappe-the-sanction-falls-3": {
+        "title": "Kylian Mbappé, the sanction falls",
+        "link": "https://frenchfootballweekly.com/2026/12/31/kylian-mbappe-the-sanction-falls-3",
+        "rejections": 2,
+        "reason": "The summary is incomplete and cuts off before providing any details about the supposed sanction."
+      },
+      "title:kylian mbappé the sanction falls": {
+        "title": "Kylian Mbappé, the sanction falls",
+        "link": "https://frenchfootballweekly.com/2026/12/31/kylian-mbappe-the-sanction-falls-3",
+        "rejections": 2,
+        "reason": "The summary is incomplete and cuts off before providing any details about the supposed sanction."
       }
     }
   },
