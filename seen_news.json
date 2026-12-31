@@ -29556,46 +29556,74 @@
         "last_reason": "Vague summer transfer linkage and speculation without concrete bids or advanced negotiations."
       },
       "url:https://as.com/futbol/primera/lamine-ya-tiene-historia-en-cornella-f202612-n": {
-        "count": 1,
+        "count": 2,
         "title": "Lamine ya tiene historia en Cornellà",
         "link": "https://as.com/futbol/primera/lamine-ya-tiene-historia-en-cornella-f202612-n",
-        "last_score": 40,
-        "last_reason": "Article is a retrospective feature piece about Lamine Yamal's past history at Cornellà rather than a breaking news event."
+        "last_score": 30,
+        "last_reason": "Review of past match events and reminiscences rather than breaking news."
       },
       "title:lamine ya tiene historia en cornellà": {
-        "count": 1,
+        "count": 2,
         "title": "Lamine ya tiene historia en Cornellà",
         "link": "https://as.com/futbol/primera/lamine-ya-tiene-historia-en-cornella-f202612-n",
-        "last_score": 40,
-        "last_reason": "Article is a retrospective feature piece about Lamine Yamal's past history at Cornellà rather than a breaking news event."
+        "last_score": 30,
+        "last_reason": "Review of past match events and reminiscences rather than breaking news."
       },
       "url:https://as.com/futbol/primera/38-fichajes-para-enero-f202612-n": {
-        "count": 1,
+        "count": 2,
         "title": "38 fichajes para enero",
         "link": "https://as.com/futbol/primera/38-fichajes-para-enero-f202612-n",
         "last_score": 35,
-        "last_reason": "General overview of La Liga January transfer window trends and numbers without specific confirmed moves."
+        "last_reason": "Generic overview of La Liga winter transfer window expectations without a specific decisive negotiation."
       },
       "title:38 fichajes para enero": {
-        "count": 1,
+        "count": 2,
         "title": "38 fichajes para enero",
         "link": "https://as.com/futbol/primera/38-fichajes-para-enero-f202612-n",
         "last_score": 35,
-        "last_reason": "General overview of La Liga January transfer window trends and numbers without specific confirmed moves."
+        "last_reason": "Generic overview of La Liga winter transfer window expectations without a specific decisive negotiation."
       },
       "url:https://football-italia.net/milans-pulisic-backs-ramos-and-praises-endrick": {
-        "count": 1,
+        "count": 2,
         "title": "Milan’s Pulisic backs Ramos and praises ‘strong’ Endrick amid transfer links",
         "link": "https://football-italia.net/milans-pulisic-backs-ramos-and-praises-endrick",
-        "last_score": 68,
-        "last_reason": "Contains player comments and mentions transfer links/bids for Endrick, but lacks a confirmed official transfer agreement."
+        "last_score": 50,
+        "last_reason": "Primarily interview quotes and recycled transfer speculation rather than a confirmed deal."
       },
       "title:milans pulisic backs ramos and praises strong endrick amid transfer links": {
-        "count": 1,
+        "count": 2,
         "title": "Milan’s Pulisic backs Ramos and praises ‘strong’ Endrick amid transfer links",
         "link": "https://football-italia.net/milans-pulisic-backs-ramos-and-praises-endrick",
-        "last_score": 68,
-        "last_reason": "Contains player comments and mentions transfer links/bids for Endrick, but lacks a confirmed official transfer agreement."
+        "last_score": 50,
+        "last_reason": "Primarily interview quotes and recycled transfer speculation rather than a confirmed deal."
+      },
+      "url:https://www.football365.com/news/liverpool-reach-decisions-giovanni-leoni-federico-chiesa-exits-january": {
+        "count": 1,
+        "title": "Liverpool reach decisions on Giovanni Leoni, Federico Chiesa exits in January",
+        "link": "https://www.football365.com/news/liverpool-reach-decisions-giovanni-leoni-federico-chiesa-exits-january",
+        "last_score": 48,
+        "last_reason": "Vague summary regarding Liverpool decisions without concrete details."
+      },
+      "title:liverpool reach decisions on giovanni leoni federico chiesa exits in january": {
+        "count": 1,
+        "title": "Liverpool reach decisions on Giovanni Leoni, Federico Chiesa exits in January",
+        "link": "https://www.football365.com/news/liverpool-reach-decisions-giovanni-leoni-federico-chiesa-exits-january",
+        "last_score": 48,
+        "last_reason": "Vague summary regarding Liverpool decisions without concrete details."
+      },
+      "url:https://as.com/futbol/visita-sorpresa-de-koeman-f202612-n": {
+        "count": 1,
+        "title": "Visita sorpresa de Koeman",
+        "link": "https://as.com/futbol/visita-sorpresa-de-koeman-f202612-n",
+        "last_score": 20,
+        "last_reason": "Routine courtesy visit by a former coach to a training ground."
+      },
+      "title:visita sorpresa de koeman": {
+        "count": 1,
+        "title": "Visita sorpresa de Koeman",
+        "link": "https://as.com/futbol/visita-sorpresa-de-koeman-f202612-n",
+        "last_score": 20,
+        "last_reason": "Routine courtesy visit by a former coach to a training ground."
       }
     },
     "blacklist": {
@@ -54198,15 +54226,44 @@
         "link": "https://bulinews.com/bayern-linked-summer-swoop-for-newcastle-marksman-woltemade",
         "rejections": 2,
         "reason": "Vague summer transfer linkage and speculation without concrete bids or advanced negotiations."
+      },
+      "url:https://as.com/futbol/primera/lamine-ya-tiene-historia-en-cornella-f202612-n": {
+        "title": "Lamine ya tiene historia en Cornellà",
+        "link": "https://as.com/futbol/primera/lamine-ya-tiene-historia-en-cornella-f202612-n",
+        "rejections": 2,
+        "reason": "Review of past match events and reminiscences rather than breaking news."
+      },
+      "title:lamine ya tiene historia en cornellà": {
+        "title": "Lamine ya tiene historia en Cornellà",
+        "link": "https://as.com/futbol/primera/lamine-ya-tiene-historia-en-cornella-f202612-n",
+        "rejections": 2,
+        "reason": "Review of past match events and reminiscences rather than breaking news."
+      },
+      "url:https://as.com/futbol/primera/38-fichajes-para-enero-f202612-n": {
+        "title": "38 fichajes para enero",
+        "link": "https://as.com/futbol/primera/38-fichajes-para-enero-f202612-n",
+        "rejections": 2,
+        "reason": "Generic overview of La Liga winter transfer window expectations without a specific decisive negotiation."
+      },
+      "title:38 fichajes para enero": {
+        "title": "38 fichajes para enero",
+        "link": "https://as.com/futbol/primera/38-fichajes-para-enero-f202612-n",
+        "rejections": 2,
+        "reason": "Generic overview of La Liga winter transfer window expectations without a specific decisive negotiation."
+      },
+      "url:https://football-italia.net/milans-pulisic-backs-ramos-and-praises-endrick": {
+        "title": "Milan’s Pulisic backs Ramos and praises ‘strong’ Endrick amid transfer links",
+        "link": "https://football-italia.net/milans-pulisic-backs-ramos-and-praises-endrick",
+        "rejections": 2,
+        "reason": "Primarily interview quotes and recycled transfer speculation rather than a confirmed deal."
+      },
+      "title:milans pulisic backs ramos and praises strong endrick amid transfer links": {
+        "title": "Milan’s Pulisic backs Ramos and praises ‘strong’ Endrick amid transfer links",
+        "link": "https://football-italia.net/milans-pulisic-backs-ramos-and-praises-endrick",
+        "rejections": 2,
+        "reason": "Primarily interview quotes and recycled transfer speculation rather than a confirmed deal."
       }
     }
-  },
-  "https://www.bbc.co.uk/sport/football/articles/cmwyyxrj9g3wo": {
-    "title": "Fajardo set to become Liverpool technical director",
-    "normalized_title": "fajardo set to become liverpool technical director",
-    "source": "BBC Sport",
-    "published": "2026-12-24T12:01:03+00:00",
-    "sent_at": "2026-12-24T12:06:03.722805+00:00"
   },
   "https://www.bbc.co.uk/sport/football/articles/cwd00g71kdk4o": {
     "title": "Richarlison departs Spurs to join Trabzonspor in £10m deal",
