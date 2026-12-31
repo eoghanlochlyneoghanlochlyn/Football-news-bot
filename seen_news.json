@@ -30053,32 +30053,46 @@
         "last_reason": "Generic opinion piece discussing a conceptual rule change suggestion."
       },
       "url:https://www.football365.com/news/man-utd-told-sign-ex-liverpool-star-surprise-deal-romano-chances-january-transfer": {
-        "count": 1,
+        "count": 2,
         "title": "Man Utd told to sign ex-Liverpool star in ‘surprise’ deal as Romano reveals chances of January transfer",
         "link": "https://www.football365.com/news/man-utd-told-sign-ex-liverpool-star-surprise-deal-romano-chances-january-transfer",
-        "last_score": 48,
-        "last_reason": "Speculative advice and opinion regarding a potential surprise transfer."
+        "last_score": 53,
+        "last_reason": "Routine transfer speculation and pundit opinion regarding a potential surprise deal."
       },
       "title:man utd told to sign ex-liverpool star in surprise deal as romano reveals chances of january transfer": {
-        "count": 1,
+        "count": 2,
         "title": "Man Utd told to sign ex-Liverpool star in ‘surprise’ deal as Romano reveals chances of January transfer",
         "link": "https://www.football365.com/news/man-utd-told-sign-ex-liverpool-star-surprise-deal-romano-chances-january-transfer",
-        "last_score": 48,
-        "last_reason": "Speculative advice and opinion regarding a potential surprise transfer."
+        "last_score": 53,
+        "last_reason": "Routine transfer speculation and pundit opinion regarding a potential surprise deal."
       },
       "url:https://www.football365.com/news/romano-drops-stunning-lukaku-to-man-utd-transfer-update-after-green-light-to-leave-fenerbahce": {
-        "count": 1,
+        "count": 2,
         "title": "Romano drops stunning Lukaku to Man Utd transfer update after green light to leave Fenerbahce",
         "link": "https://www.football365.com/news/romano-drops-stunning-lukaku-to-man-utd-transfer-update-after-green-light-to-leave-fenerbahce",
-        "last_score": 53,
-        "last_reason": "Speculative transfer update about a player's potential move between clubs without a confirmed bid or official agreement."
+        "last_score": 48,
+        "last_reason": "Speculative transfer report and commentary without any confirmed bid or advanced official negotiation."
       },
       "title:romano drops stunning lukaku to man utd transfer update after green light to leave fenerbahce": {
-        "count": 1,
+        "count": 2,
         "title": "Romano drops stunning Lukaku to Man Utd transfer update after green light to leave Fenerbahce",
         "link": "https://www.football365.com/news/romano-drops-stunning-lukaku-to-man-utd-transfer-update-after-green-light-to-leave-fenerbahce",
-        "last_score": 53,
-        "last_reason": "Speculative transfer update about a player's potential move between clubs without a confirmed bid or official agreement."
+        "last_score": 48,
+        "last_reason": "Speculative transfer report and commentary without any confirmed bid or advanced official negotiation."
+      },
+      "url:https://www.caughtoffside.com/2026/12/31/arsenal-alex-scott-transfer-ben-jacobs-chelsea-liverpool": {
+        "count": 1,
+        "title": "‘A serious contender’: Ben Jacobs reveals Arsenal are emerging in race to sign £100m-rated Premier League star",
+        "link": "https://www.caughtoffside.com/2026/12/31/arsenal-alex-scott-transfer-ben-jacobs-chelsea-liverpool",
+        "last_score": 63,
+        "last_reason": "General transfer speculation and reporting on club interest ahead of an upcoming window, lacking an official bid or agreement."
+      },
+      "title:a serious contender ben jacobs reveals arsenal are emerging in race to sign £100m-rated premier league star": {
+        "count": 1,
+        "title": "‘A serious contender’: Ben Jacobs reveals Arsenal are emerging in race to sign £100m-rated Premier League star",
+        "link": "https://www.caughtoffside.com/2026/12/31/arsenal-alex-scott-transfer-ben-jacobs-chelsea-liverpool",
+        "last_score": 63,
+        "last_reason": "General transfer speculation and reporting on club interest ahead of an upcoming window, lacking an official bid or agreement."
       }
     },
     "blacklist": {
@@ -55077,6 +55091,30 @@
         "link": "https://football-italia.net/capello-responds-to-del-piero-10-v-10-proposal",
         "rejections": 2,
         "reason": "Generic opinion piece discussing a conceptual rule change suggestion."
+      },
+      "url:https://www.football365.com/news/man-utd-told-sign-ex-liverpool-star-surprise-deal-romano-chances-january-transfer": {
+        "title": "Man Utd told to sign ex-Liverpool star in ‘surprise’ deal as Romano reveals chances of January transfer",
+        "link": "https://www.football365.com/news/man-utd-told-sign-ex-liverpool-star-surprise-deal-romano-chances-january-transfer",
+        "rejections": 2,
+        "reason": "Routine transfer speculation and pundit opinion regarding a potential surprise deal."
+      },
+      "title:man utd told to sign ex-liverpool star in surprise deal as romano reveals chances of january transfer": {
+        "title": "Man Utd told to sign ex-Liverpool star in ‘surprise’ deal as Romano reveals chances of January transfer",
+        "link": "https://www.football365.com/news/man-utd-told-sign-ex-liverpool-star-surprise-deal-romano-chances-january-transfer",
+        "rejections": 2,
+        "reason": "Routine transfer speculation and pundit opinion regarding a potential surprise deal."
+      },
+      "url:https://www.football365.com/news/romano-drops-stunning-lukaku-to-man-utd-transfer-update-after-green-light-to-leave-fenerbahce": {
+        "title": "Romano drops stunning Lukaku to Man Utd transfer update after green light to leave Fenerbahce",
+        "link": "https://www.football365.com/news/romano-drops-stunning-lukaku-to-man-utd-transfer-update-after-green-light-to-leave-fenerbahce",
+        "rejections": 2,
+        "reason": "Speculative transfer report and commentary without any confirmed bid or advanced official negotiation."
+      },
+      "title:romano drops stunning lukaku to man utd transfer update after green light to leave fenerbahce": {
+        "title": "Romano drops stunning Lukaku to Man Utd transfer update after green light to leave Fenerbahce",
+        "link": "https://www.football365.com/news/romano-drops-stunning-lukaku-to-man-utd-transfer-update-after-green-light-to-leave-fenerbahce",
+        "rejections": 2,
+        "reason": "Speculative transfer report and commentary without any confirmed bid or advanced official negotiation."
       }
     }
   },
