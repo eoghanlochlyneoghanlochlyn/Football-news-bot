@@ -29941,18 +29941,18 @@
         "last_reason": "Routine injury and training status update about a player's mask adaptation ahead of a derby."
       },
       "url:https://www.fourfourtwo.com/person/player/im-fit-and-training-for-the-next-step-whether-that-means-playing-for-france-winning-the-champions-league-or-just-enjoying-the-game-former-manchester-united-star-paul-pogba-outlines-future-plans-at-summit": {
-        "count": 1,
+        "count": 2,
         "title": "‘I’m fit and training for the next step, whether that means playing for France, winning the Champions League or just enjoying the game’ Former Manchester United star Paul Pogba outlines future plans at summit",
         "link": "https://www.fourfourtwo.com/person/player/im-fit-and-training-for-the-next-step-whether-that-means-playing-for-france-winning-the-champions-league-or-just-enjoying-the-game-former-manchester-united-star-paul-pogba-outlines-future-plans-at-summit",
-        "last_score": 53,
-        "last_reason": "Routine summit comments and general statements by Paul Pogba about his fitness and future plans without a confirmed transfer or club signing."
+        "last_score": 48,
+        "last_reason": "Routine player interview and general comments about future plans without a confirmed transfer or club decision."
       },
       "title:im fit and training for the next step whether that means playing for france winning the champions league or just enjoying the game former manchester united star paul pogba outlines future plans at summit": {
-        "count": 1,
+        "count": 2,
         "title": "‘I’m fit and training for the next step, whether that means playing for France, winning the Champions League or just enjoying the game’ Former Manchester United star Paul Pogba outlines future plans at summit",
         "link": "https://www.fourfourtwo.com/person/player/im-fit-and-training-for-the-next-step-whether-that-means-playing-for-france-winning-the-champions-league-or-just-enjoying-the-game-former-manchester-united-star-paul-pogba-outlines-future-plans-at-summit",
-        "last_score": 53,
-        "last_reason": "Routine summit comments and general statements by Paul Pogba about his fitness and future plans without a confirmed transfer or club signing."
+        "last_score": 48,
+        "last_reason": "Routine player interview and general comments about future plans without a confirmed transfer or club decision."
       }
     },
     "blacklist": {
@@ -54855,6 +54855,18 @@
         "link": "https://as.com/futbol/joan-garcia-apuesta-fuerte-f202612-n",
         "rejections": 2,
         "reason": "Routine injury and training status update about a player's mask adaptation ahead of a derby."
+      },
+      "url:https://www.fourfourtwo.com/person/player/im-fit-and-training-for-the-next-step-whether-that-means-playing-for-france-winning-the-champions-league-or-just-enjoying-the-game-former-manchester-united-star-paul-pogba-outlines-future-plans-at-summit": {
+        "title": "‘I’m fit and training for the next step, whether that means playing for France, winning the Champions League or just enjoying the game’ Former Manchester United star Paul Pogba outlines future plans at summit",
+        "link": "https://www.fourfourtwo.com/person/player/im-fit-and-training-for-the-next-step-whether-that-means-playing-for-france-winning-the-champions-league-or-just-enjoying-the-game-former-manchester-united-star-paul-pogba-outlines-future-plans-at-summit",
+        "rejections": 2,
+        "reason": "Routine player interview and general comments about future plans without a confirmed transfer or club decision."
+      },
+      "title:im fit and training for the next step whether that means playing for france winning the champions league or just enjoying the game former manchester united star paul pogba outlines future plans at summit": {
+        "title": "‘I’m fit and training for the next step, whether that means playing for France, winning the Champions League or just enjoying the game’ Former Manchester United star Paul Pogba outlines future plans at summit",
+        "link": "https://www.fourfourtwo.com/person/player/im-fit-and-training-for-the-next-step-whether-that-means-playing-for-france-winning-the-champions-league-or-just-enjoying-the-game-former-manchester-united-star-paul-pogba-outlines-future-plans-at-summit",
+        "rejections": 2,
+        "reason": "Routine player interview and general comments about future plans without a confirmed transfer or club decision."
       }
     }
   },
