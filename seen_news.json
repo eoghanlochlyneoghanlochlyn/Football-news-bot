@@ -30683,18 +30683,18 @@
         "last_reason": "Routine promotional content and player interviews regarding New Year resolutions, lacking any serious news value."
       },
       "url:https://www.football365.com/news/myles-lewis-skelly-private-verdict-leaving-arsenal-revealed-man-utd-told-how-seal-signing": {
-        "count": 1,
+        "count": 2,
         "title": "Myles Lewis-Skelly private verdict on leaving Arsenal revealed as Man Utd told how to seal signing",
         "link": "https://www.football365.com/news/myles-lewis-skelly-private-verdict-leaving-arsenal-revealed-man-utd-told-how-seal-signing",
-        "last_score": 43,
-        "last_reason": "Vague transfer speculation and reports of player frustration without a confirmed bid or concrete club action."
+        "last_score": 53,
+        "last_reason": "Vague speculative report about a player being frustrated and potential interest without a confirmed bid or decisive negotiation."
       },
       "title:myles lewis-skelly private verdict on leaving arsenal revealed as man utd told how to seal signing": {
-        "count": 1,
+        "count": 2,
         "title": "Myles Lewis-Skelly private verdict on leaving Arsenal revealed as Man Utd told how to seal signing",
         "link": "https://www.football365.com/news/myles-lewis-skelly-private-verdict-leaving-arsenal-revealed-man-utd-told-how-seal-signing",
-        "last_score": 43,
-        "last_reason": "Vague transfer speculation and reports of player frustration without a confirmed bid or concrete club action."
+        "last_score": 53,
+        "last_reason": "Vague speculative report about a player being frustrated and potential interest without a confirmed bid or decisive negotiation."
       }
     },
     "blacklist": {
@@ -56221,6 +56221,18 @@
         "link": "https://as.com/us/videos/de-ganar-la-champions-a-aprender-a-conducir-los-propositos-de-ano-nuevo-del-real-madrid-f202612-v",
         "rejections": 2,
         "reason": "Routine promotional content and player interviews regarding New Year resolutions, lacking any serious news value."
+      },
+      "url:https://www.football365.com/news/myles-lewis-skelly-private-verdict-leaving-arsenal-revealed-man-utd-told-how-seal-signing": {
+        "title": "Myles Lewis-Skelly private verdict on leaving Arsenal revealed as Man Utd told how to seal signing",
+        "link": "https://www.football365.com/news/myles-lewis-skelly-private-verdict-leaving-arsenal-revealed-man-utd-told-how-seal-signing",
+        "rejections": 2,
+        "reason": "Vague speculative report about a player being frustrated and potential interest without a confirmed bid or decisive negotiation."
+      },
+      "title:myles lewis-skelly private verdict on leaving arsenal revealed as man utd told how to seal signing": {
+        "title": "Myles Lewis-Skelly private verdict on leaving Arsenal revealed as Man Utd told how to seal signing",
+        "link": "https://www.football365.com/news/myles-lewis-skelly-private-verdict-leaving-arsenal-revealed-man-utd-told-how-seal-signing",
+        "rejections": 2,
+        "reason": "Vague speculative report about a player being frustrated and potential interest without a confirmed bid or decisive negotiation."
       }
     }
   },
