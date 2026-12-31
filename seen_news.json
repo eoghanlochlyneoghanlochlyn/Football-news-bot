@@ -29780,18 +29780,18 @@
         "last_reason": "Routine match preview and where-to-watch guide."
       },
       "url:https://www.football365.com/news/liverpool-romano-camara-concrete-update-decision-reached-agreement-2027-transfer": {
-        "count": 1,
+        "count": 2,
         "title": "Liverpool: Romano reveals Camara ‘concrete’ update as decision reached amid transfer agreement",
         "link": "https://www.football365.com/news/liverpool-romano-camara-concrete-update-decision-reached-agreement-2027-transfer",
-        "last_score": 63,
-        "last_reason": "Transfer speculation and unfinalized concrete updates regarding Lamine Camara to Liverpool."
+        "last_score": 68,
+        "last_reason": "The report only discusses a concrete topic and ongoing transfer speculation ahead of the window, lacking a finalized deal or decisive negotiation."
       },
       "title:liverpool romano reveals camara concrete update as decision reached amid transfer agreement": {
-        "count": 1,
+        "count": 2,
         "title": "Liverpool: Romano reveals Camara ‘concrete’ update as decision reached amid transfer agreement",
         "link": "https://www.football365.com/news/liverpool-romano-camara-concrete-update-decision-reached-agreement-2027-transfer",
-        "last_score": 63,
-        "last_reason": "Transfer speculation and unfinalized concrete updates regarding Lamine Camara to Liverpool."
+        "last_score": 68,
+        "last_reason": "The report only discusses a concrete topic and ongoing transfer speculation ahead of the window, lacking a finalized deal or decisive negotiation."
       }
     },
     "blacklist": {
@@ -54586,6 +54586,18 @@
         "link": "https://www.101greatgoals.com/match-previews/leeds-v-everton-preview-expected-line-ups-stats-and-where-to-watch",
         "rejections": 2,
         "reason": "Routine match preview and where-to-watch guide."
+      },
+      "url:https://www.football365.com/news/liverpool-romano-camara-concrete-update-decision-reached-agreement-2027-transfer": {
+        "title": "Liverpool: Romano reveals Camara ‘concrete’ update as decision reached amid transfer agreement",
+        "link": "https://www.football365.com/news/liverpool-romano-camara-concrete-update-decision-reached-agreement-2027-transfer",
+        "rejections": 2,
+        "reason": "The report only discusses a concrete topic and ongoing transfer speculation ahead of the window, lacking a finalized deal or decisive negotiation."
+      },
+      "title:liverpool romano reveals camara concrete update as decision reached amid transfer agreement": {
+        "title": "Liverpool: Romano reveals Camara ‘concrete’ update as decision reached amid transfer agreement",
+        "link": "https://www.football365.com/news/liverpool-romano-camara-concrete-update-decision-reached-agreement-2027-transfer",
+        "rejections": 2,
+        "reason": "The report only discusses a concrete topic and ongoing transfer speculation ahead of the window, lacking a finalized deal or decisive negotiation."
       }
     }
   },
@@ -56772,5 +56784,12 @@
     "source": "FootballFanCast",
     "published": "2026-12-31T12:38:04+00:00",
     "sent_at": "2026-12-31T12:41:48.227507+00:00"
+  },
+  "https://www.cbssports.com/soccer/news/teen-phenom-max-dowman-commits-to-arsenal-with-long-term-contract": {
+    "title": "Teen phenom Max Dowman commits to Arsenal with long-term contract",
+    "normalized_title": "teen phenom max dowman commits to arsenal with long-term contract",
+    "source": "CBS Sports",
+    "published": "2026-12-31T12:00:23+00:00",
+    "sent_at": "2026-12-31T12:56:26.642769+00:00"
   }
 }
