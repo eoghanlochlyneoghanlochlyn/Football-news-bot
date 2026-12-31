@@ -30781,18 +30781,18 @@
         "last_reason": "The summary only describes generic priority planning for a new striker without any official bid, confirmed negotiation, or completed deal."
       },
       "url:https://frenchfootballweekly.com/2026/12/31/against-psg-and-real-madrid-bayern-munich-pulls-out-all-the-stops-for-michael-olise": {
-        "count": 1,
+        "count": 2,
         "title": "Against PSG and Real Madrid, Bayern Munich pulls out all the stops for Michael Olise",
         "link": "https://frenchfootballweekly.com/2026/12/31/against-psg-and-real-madrid-bayern-munich-pulls-out-all-the-stops-for-michael-olise",
         "last_score": 48,
-        "last_reason": "The summary is vague and amounts to a general, non-news feature piece about a player's form and status without a concrete new event or decision."
+        "last_reason": "The summary offers generic praise and promotional content about a player without reporting any specific news event."
       },
       "title:against psg and real madrid bayern munich pulls out all the stops for michael olise": {
-        "count": 1,
+        "count": 2,
         "title": "Against PSG and Real Madrid, Bayern Munich pulls out all the stops for Michael Olise",
         "link": "https://frenchfootballweekly.com/2026/12/31/against-psg-and-real-madrid-bayern-munich-pulls-out-all-the-stops-for-michael-olise",
         "last_score": 48,
-        "last_reason": "The summary is vague and amounts to a general, non-news feature piece about a player's form and status without a concrete new event or decision."
+        "last_reason": "The summary offers generic praise and promotional content about a player without reporting any specific news event."
       }
     },
     "blacklist": {
@@ -56403,6 +56403,18 @@
         "link": "https://www.footballfancast.com/david-ornstein-everton-transfer-talks-roberto-fernandez",
         "rejections": 2,
         "reason": "Lacks specific player name and concrete bid details compared to the detailed report in item 1."
+      },
+      "url:https://frenchfootballweekly.com/2026/12/31/against-psg-and-real-madrid-bayern-munich-pulls-out-all-the-stops-for-michael-olise": {
+        "title": "Against PSG and Real Madrid, Bayern Munich pulls out all the stops for Michael Olise",
+        "link": "https://frenchfootballweekly.com/2026/12/31/against-psg-and-real-madrid-bayern-munich-pulls-out-all-the-stops-for-michael-olise",
+        "rejections": 2,
+        "reason": "The summary offers generic praise and promotional content about a player without reporting any specific news event."
+      },
+      "title:against psg and real madrid bayern munich pulls out all the stops for michael olise": {
+        "title": "Against PSG and Real Madrid, Bayern Munich pulls out all the stops for Michael Olise",
+        "link": "https://frenchfootballweekly.com/2026/12/31/against-psg-and-real-madrid-bayern-munich-pulls-out-all-the-stops-for-michael-olise",
+        "rejections": 2,
+        "reason": "The summary offers generic praise and promotional content about a player without reporting any specific news event."
       }
     }
   },
