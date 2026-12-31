@@ -30725,32 +30725,60 @@
         "last_reason": "The summary mentions an offer and talks for an unnamed Spain international without providing concrete details or official confirmation of a completed deal."
       },
       "url:https://www.footballfancast.com/bye-bye-lewis-skelly-arsenal-now-want-move-to-sign-alex-scott": {
-        "count": 1,
+        "count": 2,
         "title": "Bye-bye Lewis Skelly: Arsenal now want move to sign £100m sensation",
         "link": "https://www.footballfancast.com/bye-bye-lewis-skelly-arsenal-now-want-move-to-sign-alex-scott",
-        "last_score": 48,
-        "last_reason": "Vague speculation and routine transfer rumour regarding Arsenal without confirmed bids or concrete negotiations."
+        "last_score": 38,
+        "last_reason": "Speculative transfer clickbait without concrete offers or official negotiations."
       },
       "title:bye-bye lewis skelly arsenal now want move to sign £100m sensation": {
-        "count": 1,
+        "count": 2,
         "title": "Bye-bye Lewis Skelly: Arsenal now want move to sign £100m sensation",
         "link": "https://www.footballfancast.com/bye-bye-lewis-skelly-arsenal-now-want-move-to-sign-alex-scott",
-        "last_score": 48,
-        "last_reason": "Vague speculation and routine transfer rumour regarding Arsenal without confirmed bids or concrete negotiations."
+        "last_score": 38,
+        "last_reason": "Speculative transfer clickbait without concrete offers or official negotiations."
       },
       "url:https://www.footballfancast.com/levels-above-rashford-man-utd-targeting-move-to-sign-mikautadze": {
-        "count": 1,
+        "count": 2,
         "title": "Levels above Rashford: Man Utd targeting move to sign £65m talisman",
         "link": "https://www.footballfancast.com/levels-above-rashford-man-utd-targeting-move-to-sign-mikautadze",
-        "last_score": 48,
-        "last_reason": "Generic transfer speculation linking Manchester United to an unnamed £65m talisman without concrete offers or official updates."
+        "last_score": 38,
+        "last_reason": "Generic speculation about Manchester United transfer targets without official bids or concrete news."
       },
       "title:levels above rashford man utd targeting move to sign £65m talisman": {
-        "count": 1,
+        "count": 2,
         "title": "Levels above Rashford: Man Utd targeting move to sign £65m talisman",
         "link": "https://www.footballfancast.com/levels-above-rashford-man-utd-targeting-move-to-sign-mikautadze",
-        "last_score": 48,
-        "last_reason": "Generic transfer speculation linking Manchester United to an unnamed £65m talisman without concrete offers or official updates."
+        "last_score": 38,
+        "last_reason": "Generic speculation about Manchester United transfer targets without official bids or concrete news."
+      },
+      "url:https://www.footballfancast.com/how-iraola-finally-unearthed-liverpools-best-duo-since-salah-and-mane": {
+        "count": 1,
+        "title": "How Iraola finally unearthed Liverpool's best duo since Salah and Mane",
+        "link": "https://www.footballfancast.com/how-iraola-finally-unearthed-liverpools-best-duo-since-salah-and-mane",
+        "last_score": 40,
+        "last_reason": "Match tactical review and analysis rather than hard news."
+      },
+      "title:how iraola finally unearthed liverpools best duo since salah and mane": {
+        "count": 1,
+        "title": "How Iraola finally unearthed Liverpool's best duo since Salah and Mane",
+        "link": "https://www.footballfancast.com/how-iraola-finally-unearthed-liverpools-best-duo-since-salah-and-mane",
+        "last_score": 40,
+        "last_reason": "Match tactical review and analysis rather than hard news."
+      },
+      "url:https://www.footballfancast.com/better-signing-than-aghehowa-spurs-working-on-deal-to-sign-mikautadze": {
+        "count": 1,
+        "title": "Better signing than Aghehowa: Spurs working on deal to sign £65m talisman",
+        "link": "https://www.footballfancast.com/better-signing-than-aghehowa-spurs-working-on-deal-to-sign-mikautadze",
+        "last_score": 30,
+        "last_reason": "Vague transfer speculation regarding a Tottenham striker target."
+      },
+      "title:better signing than aghehowa spurs working on deal to sign £65m talisman": {
+        "count": 1,
+        "title": "Better signing than Aghehowa: Spurs working on deal to sign £65m talisman",
+        "link": "https://www.footballfancast.com/better-signing-than-aghehowa-spurs-working-on-deal-to-sign-mikautadze",
+        "last_score": 30,
+        "last_reason": "Vague transfer speculation regarding a Tottenham striker target."
       }
     },
     "blacklist": {
@@ -56301,6 +56329,30 @@
         "link": "https://frenchfootballweekly.com/2026/12/31/2026-who-were-the-top-club-scorers",
         "rejections": 2,
         "reason": "Generic year-end scoring statistics and rankings without major breaking news value."
+      },
+      "url:https://www.footballfancast.com/bye-bye-lewis-skelly-arsenal-now-want-move-to-sign-alex-scott": {
+        "title": "Bye-bye Lewis Skelly: Arsenal now want move to sign £100m sensation",
+        "link": "https://www.footballfancast.com/bye-bye-lewis-skelly-arsenal-now-want-move-to-sign-alex-scott",
+        "rejections": 2,
+        "reason": "Speculative transfer clickbait without concrete offers or official negotiations."
+      },
+      "title:bye-bye lewis skelly arsenal now want move to sign £100m sensation": {
+        "title": "Bye-bye Lewis Skelly: Arsenal now want move to sign £100m sensation",
+        "link": "https://www.footballfancast.com/bye-bye-lewis-skelly-arsenal-now-want-move-to-sign-alex-scott",
+        "rejections": 2,
+        "reason": "Speculative transfer clickbait without concrete offers or official negotiations."
+      },
+      "url:https://www.footballfancast.com/levels-above-rashford-man-utd-targeting-move-to-sign-mikautadze": {
+        "title": "Levels above Rashford: Man Utd targeting move to sign £65m talisman",
+        "link": "https://www.footballfancast.com/levels-above-rashford-man-utd-targeting-move-to-sign-mikautadze",
+        "rejections": 2,
+        "reason": "Generic speculation about Manchester United transfer targets without official bids or concrete news."
+      },
+      "title:levels above rashford man utd targeting move to sign £65m talisman": {
+        "title": "Levels above Rashford: Man Utd targeting move to sign £65m talisman",
+        "link": "https://www.footballfancast.com/levels-above-rashford-man-utd-targeting-move-to-sign-mikautadze",
+        "rejections": 2,
+        "reason": "Generic speculation about Manchester United transfer targets without official bids or concrete news."
       }
     }
   },
