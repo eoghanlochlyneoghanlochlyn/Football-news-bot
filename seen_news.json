@@ -28107,18 +28107,46 @@
         "last_reason": "Post-match pundit analysis and praise of player performances from a completed match."
       },
       "url:https://www.bbc.co.uk/sport/football/articles/cr622x74pg6xo": {
-        "count": 1,
+        "count": 2,
         "title": "Arsenal top, Spurs 15th again - how a 2026 Premier League table would look",
         "link": "https://www.bbc.co.uk/sport/football/articles/cr622x74pg6xo",
-        "last_score": 28,
-        "last_reason": "Hypothetical calendar-year league table ranking, lacks real news value."
+        "last_score": 23,
+        "last_reason": "Hypothetical calendar year league table projections do not represent a genuine news event."
       },
       "title:arsenal top spurs 15th again - how a 2026 premier league table would look": {
-        "count": 1,
+        "count": 2,
         "title": "Arsenal top, Spurs 15th again - how a 2026 Premier League table would look",
         "link": "https://www.bbc.co.uk/sport/football/articles/cr622x74pg6xo",
-        "last_score": 28,
-        "last_reason": "Hypothetical calendar-year league table ranking, lacks real news value."
+        "last_score": 23,
+        "last_reason": "Hypothetical calendar year league table projections do not represent a genuine news event."
+      },
+      "url:https://www.bbc.co.uk/sport/football/videos/cwr7788rl9llo": {
+        "count": 1,
+        "title": "Coventry can't afford defensive errors",
+        "link": "https://www.bbc.co.uk/sport/football/videos/cwr7788rl9llo",
+        "last_score": 25,
+        "last_reason": "Match analysis and pundit commentary on a completed match are routine content."
+      },
+      "title:coventry cant afford defensive errors": {
+        "count": 1,
+        "title": "Coventry can't afford defensive errors",
+        "link": "https://www.bbc.co.uk/sport/football/videos/cwr7788rl9llo",
+        "last_score": 25,
+        "last_reason": "Match analysis and pundit commentary on a completed match are routine content."
+      },
+      "url:https://www.bbc.co.uk/sport/football/articles/c65yy5xl4k5qo": {
+        "count": 1,
+        "title": "Why Rashford future dictates Man Utd's January agenda",
+        "link": "https://www.bbc.co.uk/sport/football/articles/c65yy5xl4k5qo",
+        "last_score": 30,
+        "last_reason": "Manager quotes discussing general transfer window plans and speculation do not constitute a concrete transfer development or official signing."
+      },
+      "title:why rashford future dictates man utds january agenda": {
+        "count": 1,
+        "title": "Why Rashford future dictates Man Utd's January agenda",
+        "link": "https://www.bbc.co.uk/sport/football/articles/c65yy5xl4k5qo",
+        "last_score": 30,
+        "last_reason": "Manager quotes discussing general transfer window plans and speculation do not constitute a concrete transfer development or official signing."
       }
     },
     "blacklist": {
@@ -51545,6 +51573,18 @@
         "link": "https://www.bbc.co.uk/sport/football/videos/cq999pnzr3r7o",
         "rejections": 2,
         "reason": "Post-match pundit analysis and praise of player performances from a completed match."
+      },
+      "url:https://www.bbc.co.uk/sport/football/articles/cr622x74pg6xo": {
+        "title": "Arsenal top, Spurs 15th again - how a 2026 Premier League table would look",
+        "link": "https://www.bbc.co.uk/sport/football/articles/cr622x74pg6xo",
+        "rejections": 2,
+        "reason": "Hypothetical calendar year league table projections do not represent a genuine news event."
+      },
+      "title:arsenal top spurs 15th again - how a 2026 premier league table would look": {
+        "title": "Arsenal top, Spurs 15th again - how a 2026 Premier League table would look",
+        "link": "https://www.bbc.co.uk/sport/football/articles/cr622x74pg6xo",
+        "rejections": 2,
+        "reason": "Hypothetical calendar year league table projections do not represent a genuine news event."
       }
     }
   },
