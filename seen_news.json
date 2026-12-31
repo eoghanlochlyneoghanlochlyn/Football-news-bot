@@ -29542,18 +29542,18 @@
         "last_reason": "Routine transfer speculation involving vague interest from multiple clubs without any official bids or concrete negotiations."
       },
       "url:https://bulinews.com/bayern-linked-summer-swoop-for-newcastle-marksman-woltemade": {
-        "count": 1,
+        "count": 2,
         "title": "Bayern linked with summer swoop for Newcastle marksman Woltemade",
         "link": "https://bulinews.com/bayern-linked-summer-swoop-for-newcastle-marksman-woltemade",
-        "last_score": 38,
-        "last_reason": "Speculative summer transfer link involving Bayern Munich and Juventus without any confirmed negotiations or official bids."
+        "last_score": 63,
+        "last_reason": "Vague summer transfer linkage and speculation without concrete bids or advanced negotiations."
       },
       "title:bayern linked with summer swoop for newcastle marksman woltemade": {
-        "count": 1,
+        "count": 2,
         "title": "Bayern linked with summer swoop for Newcastle marksman Woltemade",
         "link": "https://bulinews.com/bayern-linked-summer-swoop-for-newcastle-marksman-woltemade",
-        "last_score": 38,
-        "last_reason": "Speculative summer transfer link involving Bayern Munich and Juventus without any confirmed negotiations or official bids."
+        "last_score": 63,
+        "last_reason": "Vague summer transfer linkage and speculation without concrete bids or advanced negotiations."
       }
     },
     "blacklist": {
@@ -54144,6 +54144,18 @@
         "link": "https://www.football365.com/news/arsenal-transfer-record-breaking-rieder-augsburg-stance-berta",
         "rejections": 2,
         "reason": "Routine transfer rumour regarding a Bundesliga side's stance amid unconfirmed links to an Arsenal sporting director."
+      },
+      "url:https://bulinews.com/bayern-linked-summer-swoop-for-newcastle-marksman-woltemade": {
+        "title": "Bayern linked with summer swoop for Newcastle marksman Woltemade",
+        "link": "https://bulinews.com/bayern-linked-summer-swoop-for-newcastle-marksman-woltemade",
+        "rejections": 2,
+        "reason": "Vague summer transfer linkage and speculation without concrete bids or advanced negotiations."
+      },
+      "title:bayern linked with summer swoop for newcastle marksman woltemade": {
+        "title": "Bayern linked with summer swoop for Newcastle marksman Woltemade",
+        "link": "https://bulinews.com/bayern-linked-summer-swoop-for-newcastle-marksman-woltemade",
+        "rejections": 2,
+        "reason": "Vague summer transfer linkage and speculation without concrete bids or advanced negotiations."
       }
     }
   },
