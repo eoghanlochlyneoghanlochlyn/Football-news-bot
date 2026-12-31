@@ -30025,18 +30025,18 @@
         "last_reason": "Routine fan chants and player reactions to social media culture do not meet the news value threshold."
       },
       "url:https://www.fourfourtwo.com/tactic/why-brightons-black-box-tactics-are-breaking-premier-league-managers-brains": {
-        "count": 1,
+        "count": 2,
         "title": "Why Brighton's 'black box' tactics are breaking Premier League managers' brains",
         "link": "https://www.fourfourtwo.com/tactic/why-brightons-black-box-tactics-are-breaking-premier-league-managers-brains",
-        "last_score": 20,
-        "last_reason": "Tactical analysis piece about Brighton's playing style, lacking a distinct breaking news event."
+        "last_score": 40,
+        "last_reason": "Generic tactical analysis and opinion piece about Brighton's playing style."
       },
       "title:why brightons black box tactics are breaking premier league managers brains": {
-        "count": 1,
+        "count": 2,
         "title": "Why Brighton's 'black box' tactics are breaking Premier League managers' brains",
         "link": "https://www.fourfourtwo.com/tactic/why-brightons-black-box-tactics-are-breaking-premier-league-managers-brains",
-        "last_score": 20,
-        "last_reason": "Tactical analysis piece about Brighton's playing style, lacking a distinct breaking news event."
+        "last_score": 40,
+        "last_reason": "Generic tactical analysis and opinion piece about Brighton's playing style."
       }
     },
     "blacklist": {
@@ -55011,15 +55011,20 @@
         "link": "https://www.caughtoffside.com/2026/12/31/morgan-rogers-chelsea-fans-x-rated-chant-reaction-ipswich",
         "rejections": 2,
         "reason": "Routine fan chants and player reactions to social media culture do not meet the news value threshold."
+      },
+      "url:https://www.fourfourtwo.com/tactic/why-brightons-black-box-tactics-are-breaking-premier-league-managers-brains": {
+        "title": "Why Brighton's 'black box' tactics are breaking Premier League managers' brains",
+        "link": "https://www.fourfourtwo.com/tactic/why-brightons-black-box-tactics-are-breaking-premier-league-managers-brains",
+        "rejections": 2,
+        "reason": "Generic tactical analysis and opinion piece about Brighton's playing style."
+      },
+      "title:why brightons black box tactics are breaking premier league managers brains": {
+        "title": "Why Brighton's 'black box' tactics are breaking Premier League managers' brains",
+        "link": "https://www.fourfourtwo.com/tactic/why-brightons-black-box-tactics-are-breaking-premier-league-managers-brains",
+        "rejections": 2,
+        "reason": "Generic tactical analysis and opinion piece about Brighton's playing style."
       }
     }
-  },
-  "https://www.caughtoffside.com/2026/12/24/liverpool-manu-fajardo-technical-director-appointment-fabrizio-romano": {
-    "title": "“Liverpool are closing in” – Fabrizio Romano drops exciting Liverpool update ahead of the January transfer window",
-    "normalized_title": "liverpool are closing in – fabrizio romano drops exciting liverpool update ahead of the january transfer window",
-    "source": "CaughtOffside",
-    "published": "2026-12-24T14:42:11+00:00",
-    "sent_at": "2026-12-24T14:46:11.958317+00:00"
   },
   "https://football-italia.net/tassotti-warns-milan-next-signing-tomori": {
     "title": "Tassotti warns Milan’s next signing about competition with Tomori",
