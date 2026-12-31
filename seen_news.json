@@ -29339,18 +29339,18 @@
         "last_reason": "Retrospective magazine review of the year 2026, which is a routine editorial summary rather than a distinct breaking news event."
       },
       "url:https://football-italia.net/psg-yet-to-make-yildiz-offer-juventus": {
-        "count": 1,
+        "count": 2,
         "title": "PSG yet to make Yildiz offer as Juventus set €120m threshold",
         "link": "https://football-italia.net/psg-yet-to-make-yildiz-offer-juventus",
         "last_score": 68,
-        "last_reason": "Transfer speculation regarding Kenan Yildiz and Juventus' valuation, with no concrete or official offer made."
+        "last_reason": "Speculative transfer report regarding lack of offers and a high valuation threshold for Kenan Yildiz without a confirmed bid or decisive negotiation."
       },
       "title:psg yet to make yildiz offer as juventus set €120m threshold": {
-        "count": 1,
+        "count": 2,
         "title": "PSG yet to make Yildiz offer as Juventus set €120m threshold",
         "link": "https://football-italia.net/psg-yet-to-make-yildiz-offer-juventus",
         "last_score": 68,
-        "last_reason": "Transfer speculation regarding Kenan Yildiz and Juventus' valuation, with no concrete or official offer made."
+        "last_reason": "Speculative transfer report regarding lack of offers and a high valuation threshold for Kenan Yildiz without a confirmed bid or decisive negotiation."
       },
       "url:https://as.com/tikitakas/musica/nacho-nos-inspiro-es-la-metafora-de-cuando-una-chica-te-deja-en-el-banquillo-f202612-n": {
         "count": 2,
@@ -29395,18 +29395,46 @@
         "last_reason": "Routine training session highlights and goal practice."
       },
       "url:https://www.footballfancast.com/newcastle-considering-january-transfer-move-younes-ebnoutalib-jaissle": {
-        "count": 1,
+        "count": 2,
         "title": "Great news for Jaissle: Newcastle manager's top striker target available for just £35m",
         "link": "https://www.footballfancast.com/newcastle-considering-january-transfer-move-younes-ebnoutalib-jaissle",
-        "last_score": 60,
-        "last_reason": "Speculative transfer planning regarding Newcastle plotting a move for a striker."
+        "last_score": 45,
+        "last_reason": "Speculative plotting for a January transfer window move, constituting routine transfer speculation."
       },
       "title:great news for jaissle newcastle managers top striker target available for just £35m": {
-        "count": 1,
+        "count": 2,
         "title": "Great news for Jaissle: Newcastle manager's top striker target available for just £35m",
         "link": "https://www.footballfancast.com/newcastle-considering-january-transfer-move-younes-ebnoutalib-jaissle",
-        "last_score": 60,
-        "last_reason": "Speculative transfer planning regarding Newcastle plotting a move for a striker."
+        "last_score": 45,
+        "last_reason": "Speculative plotting for a January transfer window move, constituting routine transfer speculation."
+      },
+      "url:https://bulinews.com/manchester-united-not-make-easy-sign-bayern-linked-rashford": {
+        "count": 1,
+        "title": "Manchester United \"will not make it easy\" to sign Bayern-linked Rashford",
+        "link": "https://bulinews.com/manchester-united-not-make-easy-sign-bayern-linked-rashford",
+        "last_score": 58,
+        "last_reason": "Recycled rumors and manager comments indicating a player will not be leaving, lacking a concrete transfer development."
+      },
+      "title:manchester united will not make it easy to sign bayern-linked rashford": {
+        "count": 1,
+        "title": "Manchester United \"will not make it easy\" to sign Bayern-linked Rashford",
+        "link": "https://bulinews.com/manchester-united-not-make-easy-sign-bayern-linked-rashford",
+        "last_score": 58,
+        "last_reason": "Recycled rumors and manager comments indicating a player will not be leaving, lacking a concrete transfer development."
+      },
+      "url:https://as.com/futbol/primera/fiesta-en-el-real-madrid-noto-que-me-quieren-f202612-n": {
+        "count": 1,
+        "title": "Fiesta en el Real Madrid: “Noto que me quieren”",
+        "link": "https://as.com/futbol/primera/fiesta-en-el-real-madrid-noto-que-me-quieren-f202612-n",
+        "last_score": 38,
+        "last_reason": "Routine public training session update without significant news value."
+      },
+      "title:fiesta en el real madrid noto que me quieren": {
+        "count": 1,
+        "title": "Fiesta en el Real Madrid: “Noto que me quieren”",
+        "link": "https://as.com/futbol/primera/fiesta-en-el-real-madrid-noto-que-me-quieren-f202612-n",
+        "last_score": 38,
+        "last_reason": "Routine public training session update without significant news value."
       }
     },
     "blacklist": {
@@ -53877,6 +53905,30 @@
         "link": "https://as.com/futbol/videos/que-fantasia-el-golazo-de-mbappe-en-plena-guerra-de-goles-con-brahim-que-dejo-a-muchos-en-shock-en-valdebebas-f202612-v",
         "rejections": 2,
         "reason": "Routine training session highlights and goal practice."
+      },
+      "url:https://football-italia.net/psg-yet-to-make-yildiz-offer-juventus": {
+        "title": "PSG yet to make Yildiz offer as Juventus set €120m threshold",
+        "link": "https://football-italia.net/psg-yet-to-make-yildiz-offer-juventus",
+        "rejections": 2,
+        "reason": "Speculative transfer report regarding lack of offers and a high valuation threshold for Kenan Yildiz without a confirmed bid or decisive negotiation."
+      },
+      "title:psg yet to make yildiz offer as juventus set €120m threshold": {
+        "title": "PSG yet to make Yildiz offer as Juventus set €120m threshold",
+        "link": "https://football-italia.net/psg-yet-to-make-yildiz-offer-juventus",
+        "rejections": 2,
+        "reason": "Speculative transfer report regarding lack of offers and a high valuation threshold for Kenan Yildiz without a confirmed bid or decisive negotiation."
+      },
+      "url:https://www.footballfancast.com/newcastle-considering-january-transfer-move-younes-ebnoutalib-jaissle": {
+        "title": "Great news for Jaissle: Newcastle manager's top striker target available for just £35m",
+        "link": "https://www.footballfancast.com/newcastle-considering-january-transfer-move-younes-ebnoutalib-jaissle",
+        "rejections": 2,
+        "reason": "Speculative plotting for a January transfer window move, constituting routine transfer speculation."
+      },
+      "title:great news for jaissle newcastle managers top striker target available for just £35m": {
+        "title": "Great news for Jaissle: Newcastle manager's top striker target available for just £35m",
+        "link": "https://www.footballfancast.com/newcastle-considering-january-transfer-move-younes-ebnoutalib-jaissle",
+        "rejections": 2,
+        "reason": "Speculative plotting for a January transfer window move, constituting routine transfer speculation."
       }
     }
   },
