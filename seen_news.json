@@ -30221,18 +30221,32 @@
         "last_reason": "Human interest retrospective piece about a former player's physical condition rather than an active club or match development."
       },
       "url:https://as.com/futbol/videos/y-volvio-loco-a-los-mas-de-5000-presentes-la-locura-de-mbappe-que-querran-ver-una-y-otra-vez-f202612-v": {
-        "count": 1,
+        "count": 2,
         "title": "Y volvió loco a los más de 5.000 presentes: la locura de Mbappé que querrán ver una y otra vez",
         "link": "https://as.com/futbol/videos/y-volvio-loco-a-los-mas-de-5000-presentes-la-locura-de-mbappe-que-querran-ver-una-y-otra-vez-f202612-v",
         "last_score": 30,
-        "last_reason": "Routine training footage and promotional content without significant news value."
+        "last_reason": "Routine training footage and skills highlight, not a significant news event."
       },
       "title:y volvió loco a los más de 5000 presentes la locura de mbappé que querrán ver una y otra vez": {
-        "count": 1,
+        "count": 2,
         "title": "Y volvió loco a los más de 5.000 presentes: la locura de Mbappé que querrán ver una y otra vez",
         "link": "https://as.com/futbol/videos/y-volvio-loco-a-los-mas-de-5000-presentes-la-locura-de-mbappe-que-querran-ver-una-y-otra-vez-f202612-v",
         "last_score": 30,
-        "last_reason": "Routine training footage and promotional content without significant news value."
+        "last_reason": "Routine training footage and skills highlight, not a significant news event."
+      },
+      "url:https://football-italia.net/pjanic-juventus-senior-players-taught-us": {
+        "count": 1,
+        "title": "Pjanic: ‘Juventus senior players taught us the weight of the shirt’",
+        "link": "https://football-italia.net/pjanic-juventus-senior-players-taught-us",
+        "last_score": 43,
+        "last_reason": "Routine retrospective interview quotes from a former player, lacking significant current news value."
+      },
+      "title:pjanic juventus senior players taught us the weight of the shirt": {
+        "count": 1,
+        "title": "Pjanic: ‘Juventus senior players taught us the weight of the shirt’",
+        "link": "https://football-italia.net/pjanic-juventus-senior-players-taught-us",
+        "last_score": 43,
+        "last_reason": "Routine retrospective interview quotes from a former player, lacking significant current news value."
       }
     },
     "blacklist": {
@@ -55375,15 +55389,20 @@
         "link": "https://as.com/tikitakas/videos/la-durisima-secuela-fisica-de-un-ex-jugador-del-barcelona-y-campeon-del-mundo-impresiona-verlo-f202612-v",
         "rejections": 2,
         "reason": "Human interest retrospective piece about a former player's physical condition rather than an active club or match development."
+      },
+      "url:https://as.com/futbol/videos/y-volvio-loco-a-los-mas-de-5000-presentes-la-locura-de-mbappe-que-querran-ver-una-y-otra-vez-f202612-v": {
+        "title": "Y volvió loco a los más de 5.000 presentes: la locura de Mbappé que querrán ver una y otra vez",
+        "link": "https://as.com/futbol/videos/y-volvio-loco-a-los-mas-de-5000-presentes-la-locura-de-mbappe-que-querran-ver-una-y-otra-vez-f202612-v",
+        "rejections": 2,
+        "reason": "Routine training footage and skills highlight, not a significant news event."
+      },
+      "title:y volvió loco a los más de 5000 presentes la locura de mbappé que querrán ver una y otra vez": {
+        "title": "Y volvió loco a los más de 5.000 presentes: la locura de Mbappé que querrán ver una y otra vez",
+        "link": "https://as.com/futbol/videos/y-volvio-loco-a-los-mas-de-5000-presentes-la-locura-de-mbappe-que-querran-ver-una-y-otra-vez-f202612-v",
+        "rejections": 2,
+        "reason": "Routine training footage and skills highlight, not a significant news event."
       }
     }
-  },
-  "https://football-italia.net/atalanta-ask-price-juventus-target-bernasconi": {
-    "title": "Atalanta set asking price for Juventus target Bernasconi",
-    "normalized_title": "atalanta set asking price for juventus target bernasconi",
-    "source": "Football Italia",
-    "published": "2026-12-24T16:00:00+00:00",
-    "sent_at": "2026-12-24T16:01:45.423291+00:00"
   },
   "https://bulinews.com/bayern-produce-loan-offer-santos-daiber-espanyol": {
     "title": "Bayern produce loan offer of Santos Daiber to Espanyol",
@@ -57547,5 +57566,26 @@
     "source": "101 Great Goals",
     "published": "2026-12-31T15:53:10+00:00",
     "sent_at": "2026-12-31T15:56:10.841539+00:00"
+  },
+  "https://bulinews.com/bayern-munich-inform-liverpool-their-interest-rio-ngumoha": {
+    "title": "Bayern Munich inform Liverpool of their interest in Rio Ngumoha",
+    "normalized_title": "bayern munich inform liverpool of their interest in rio ngumoha",
+    "source": "Bulinews",
+    "published": "2026-12-31T15:56:00+00:00",
+    "sent_at": "2026-12-31T16:01:38.623355+00:00"
+  },
+  "https://www.football365.com/news/rio-ngumoha-deal-on-bayern-munich-take-official-step-sign-liverpool-star": {
+    "title": "Rio Ngumoha: ‘Deal on’ as Bayern Munich take ‘official’ step to sign Liverpool sensation in January",
+    "normalized_title": "rio ngumoha deal on as bayern munich take official step to sign liverpool sensation in january",
+    "source": "Football365",
+    "published": "2026-12-31T15:57:47+00:00",
+    "sent_at": "2026-12-31T16:01:47.392671+00:00"
+  },
+  "https://www.caughtoffside.com/2026/12/31/federico-chiesa-liverpool-surplus-requirements-january-transfer-exit": {
+    "title": "‘Surplus to requirements’: Journalist shares disappointing update on Liverpool fan favourite ahead of January window",
+    "normalized_title": "surplus to requirements journalist shares disappointing update on liverpool fan favourite ahead of january window",
+    "source": "CaughtOffside",
+    "published": "2026-12-31T15:59:22+00:00",
+    "sent_at": "2026-12-31T16:02:18.307484+00:00"
   }
 }
