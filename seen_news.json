@@ -28191,18 +28191,18 @@
         "last_reason": "The summary focuses on match analysis, tactical flaws, and a general review of a past game rather than a major distinct news event."
       },
       "url:https://frenchfootballweekly.com/2026/12/30/marcos-llorente-reacts-to-the-whistles-i-imagine-they-are-left-wing-people": {
-        "count": 1,
+        "count": 2,
         "title": "Marcos Llorente reacts to the whistles: “I imagine they are left-wing people”",
         "link": "https://frenchfootballweekly.com/2026/12/30/marcos-llorente-reacts-to-the-whistles-i-imagine-they-are-left-wing-people",
         "last_score": 35,
-        "last_reason": "The story covers a player's political comments after a match, which is routine reaction/interview content rather than a major club decision, official transfer, or significant news event."
+        "last_reason": "The story covers post-match player comments about fan reactions, which is routine player commentary rather than a major club decision, significant injury, official transfer, or major governance development."
       },
       "title:marcos llorente reacts to the whistles i imagine they are left-wing people": {
-        "count": 1,
+        "count": 2,
         "title": "Marcos Llorente reacts to the whistles: “I imagine they are left-wing people”",
         "link": "https://frenchfootballweekly.com/2026/12/30/marcos-llorente-reacts-to-the-whistles-i-imagine-they-are-left-wing-people",
         "last_score": 35,
-        "last_reason": "The story covers a player's political comments after a match, which is routine reaction/interview content rather than a major club decision, official transfer, or significant news event."
+        "last_reason": "The story covers post-match player comments about fan reactions, which is routine player commentary rather than a major club decision, significant injury, official transfer, or major governance development."
       }
     },
     "blacklist": {
@@ -51689,6 +51689,18 @@
         "link": "https://www.bbc.co.uk/sport/football/articles/cmp331yd7r5lo",
         "rejections": 2,
         "reason": "The summary focuses on match analysis, tactical flaws, and a general review of a past game rather than a major distinct news event."
+      },
+      "url:https://frenchfootballweekly.com/2026/12/30/marcos-llorente-reacts-to-the-whistles-i-imagine-they-are-left-wing-people": {
+        "title": "Marcos Llorente reacts to the whistles: “I imagine they are left-wing people”",
+        "link": "https://frenchfootballweekly.com/2026/12/30/marcos-llorente-reacts-to-the-whistles-i-imagine-they-are-left-wing-people",
+        "rejections": 2,
+        "reason": "The story covers post-match player comments about fan reactions, which is routine player commentary rather than a major club decision, significant injury, official transfer, or major governance development."
+      },
+      "title:marcos llorente reacts to the whistles i imagine they are left-wing people": {
+        "title": "Marcos Llorente reacts to the whistles: “I imagine they are left-wing people”",
+        "link": "https://frenchfootballweekly.com/2026/12/30/marcos-llorente-reacts-to-the-whistles-i-imagine-they-are-left-wing-people",
+        "rejections": 2,
+        "reason": "The story covers post-match player comments about fan reactions, which is routine player commentary rather than a major club decision, significant injury, official transfer, or major governance development."
       }
     }
   },
