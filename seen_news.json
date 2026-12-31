@@ -29997,18 +29997,32 @@
         "last_reason": "Contains generic opinion and observations by Miroslav Klose rather than actionable football news."
       },
       "url:https://www.101greatgoals.com/match-previews/al-nassr-v-al-hilal-saudi-fc-preview-expected-line-ups-stats-and-where-to-watch": {
-        "count": 1,
+        "count": 2,
         "title": "Al-Nassr v Al-Hilal Saudi FC: Preview, expected line-ups, stats and where to watch",
         "link": "https://www.101greatgoals.com/match-previews/al-nassr-v-al-hilal-saudi-fc-preview-expected-line-ups-stats-and-where-to-watch",
         "last_score": 20,
-        "last_reason": "Routine match preview, expected lineups and where-to-watch guide."
+        "last_reason": "This is a routine match preview containing expected lineups, statistics, and a watch guide."
       },
       "title:al-nassr v al-hilal saudi fc preview expected line-ups stats and where to watch": {
-        "count": 1,
+        "count": 2,
         "title": "Al-Nassr v Al-Hilal Saudi FC: Preview, expected line-ups, stats and where to watch",
         "link": "https://www.101greatgoals.com/match-previews/al-nassr-v-al-hilal-saudi-fc-preview-expected-line-ups-stats-and-where-to-watch",
         "last_score": 20,
-        "last_reason": "Routine match preview, expected lineups and where-to-watch guide."
+        "last_reason": "This is a routine match preview containing expected lineups, statistics, and a watch guide."
+      },
+      "url:https://www.caughtoffside.com/2026/12/31/morgan-rogers-chelsea-fans-x-rated-chant-reaction-ipswich": {
+        "count": 1,
+        "title": "Watch: Morgan Rogers reacts to cheeky new Chelsea chant referencing recent hotel incident",
+        "link": "https://www.caughtoffside.com/2026/12/31/morgan-rogers-chelsea-fans-x-rated-chant-reaction-ipswich",
+        "last_score": 48,
+        "last_reason": "The item focuses on player reactions to fan chants and social media humor rather than significant club news or sporting developments."
+      },
+      "title:watch morgan rogers reacts to cheeky new chelsea chant referencing recent hotel incident": {
+        "count": 1,
+        "title": "Watch: Morgan Rogers reacts to cheeky new Chelsea chant referencing recent hotel incident",
+        "link": "https://www.caughtoffside.com/2026/12/31/morgan-rogers-chelsea-fans-x-rated-chant-reaction-ipswich",
+        "last_score": 48,
+        "last_reason": "The item focuses on player reactions to fan chants and social media humor rather than significant club news or sporting developments."
       }
     },
     "blacklist": {
@@ -54959,6 +54973,18 @@
         "link": "https://frenchfootballweekly.com/2026/12/31/the-football-i-knew-no-longer-exists-the-brutal-observation-of-miroslav-klose",
         "rejections": 2,
         "reason": "Contains generic opinion and observations by Miroslav Klose rather than actionable football news."
+      },
+      "url:https://www.101greatgoals.com/match-previews/al-nassr-v-al-hilal-saudi-fc-preview-expected-line-ups-stats-and-where-to-watch": {
+        "title": "Al-Nassr v Al-Hilal Saudi FC: Preview, expected line-ups, stats and where to watch",
+        "link": "https://www.101greatgoals.com/match-previews/al-nassr-v-al-hilal-saudi-fc-preview-expected-line-ups-stats-and-where-to-watch",
+        "rejections": 2,
+        "reason": "This is a routine match preview containing expected lineups, statistics, and a watch guide."
+      },
+      "title:al-nassr v al-hilal saudi fc preview expected line-ups stats and where to watch": {
+        "title": "Al-Nassr v Al-Hilal Saudi FC: Preview, expected line-ups, stats and where to watch",
+        "link": "https://www.101greatgoals.com/match-previews/al-nassr-v-al-hilal-saudi-fc-preview-expected-line-ups-stats-and-where-to-watch",
+        "rejections": 2,
+        "reason": "This is a routine match preview containing expected lineups, statistics, and a watch guide."
       }
     }
   },
