@@ -28065,46 +28065,60 @@
         "last_reason": "Routine manager quotes about a player's squad exclusion without major injury, transfer or disciplinary news."
       },
       "url:https://www.bbc.co.uk/sport/football/videos/cjdxxnq7k22qo": {
-        "count": 1,
+        "count": 2,
         "title": "How Arsenal keep finding different ways to win",
         "link": "https://www.bbc.co.uk/sport/football/videos/cjdxxnq7k22qo",
         "last_score": 38,
-        "last_reason": "Generic tactical analysis and pundit opinion about Arsenal's form."
+        "last_reason": "Generic tactical analysis and pundit commentary on Arsenal's winning form."
       },
       "title:how arsenal keep finding different ways to win": {
-        "count": 1,
+        "count": 2,
         "title": "How Arsenal keep finding different ways to win",
         "link": "https://www.bbc.co.uk/sport/football/videos/cjdxxnq7k22qo",
         "last_score": 38,
-        "last_reason": "Generic tactical analysis and pundit opinion about Arsenal's form."
+        "last_reason": "Generic tactical analysis and pundit commentary on Arsenal's winning form."
       },
       "url:https://www.bbc.co.uk/sport/football/videos/c6m224nj3n0jo": {
-        "count": 1,
+        "count": 2,
         "title": "Man Utd starting to play like a Pochettino team - Hart",
         "link": "https://www.bbc.co.uk/sport/football/videos/c6m224nj3n0jo",
         "last_score": 43,
-        "last_reason": "Pundit opinion and tactical observation regarding Manchester United's playing style."
+        "last_reason": "Pundit opinion and analysis regarding Manchester United's playing style."
       },
       "title:man utd starting to play like a pochettino team - hart": {
-        "count": 1,
+        "count": 2,
         "title": "Man Utd starting to play like a Pochettino team - Hart",
         "link": "https://www.bbc.co.uk/sport/football/videos/c6m224nj3n0jo",
         "last_score": 43,
-        "last_reason": "Pundit opinion and tactical observation regarding Manchester United's playing style."
+        "last_reason": "Pundit opinion and analysis regarding Manchester United's playing style."
       },
       "url:https://www.bbc.co.uk/sport/football/videos/cq999pnzr3r7o": {
-        "count": 1,
+        "count": 2,
         "title": "How Alisson and Nyoni inspired Liverpool's comeback win over Villa",
         "link": "https://www.bbc.co.uk/sport/football/videos/cq999pnzr3r7o",
         "last_score": 40,
-        "last_reason": "Post-match pundit analysis and commentary on a completed match rather than breaking news."
+        "last_reason": "Post-match pundit analysis and praise of player performances from a completed match."
       },
       "title:how alisson and nyoni inspired liverpools comeback win over villa": {
-        "count": 1,
+        "count": 2,
         "title": "How Alisson and Nyoni inspired Liverpool's comeback win over Villa",
         "link": "https://www.bbc.co.uk/sport/football/videos/cq999pnzr3r7o",
         "last_score": 40,
-        "last_reason": "Post-match pundit analysis and commentary on a completed match rather than breaking news."
+        "last_reason": "Post-match pundit analysis and praise of player performances from a completed match."
+      },
+      "url:https://www.bbc.co.uk/sport/football/articles/cr622x74pg6xo": {
+        "count": 1,
+        "title": "Arsenal top, Spurs 15th again - how a 2026 Premier League table would look",
+        "link": "https://www.bbc.co.uk/sport/football/articles/cr622x74pg6xo",
+        "last_score": 28,
+        "last_reason": "Hypothetical calendar-year league table ranking, lacks real news value."
+      },
+      "title:arsenal top spurs 15th again - how a 2026 premier league table would look": {
+        "count": 1,
+        "title": "Arsenal top, Spurs 15th again - how a 2026 Premier League table would look",
+        "link": "https://www.bbc.co.uk/sport/football/articles/cr622x74pg6xo",
+        "last_score": 28,
+        "last_reason": "Hypothetical calendar-year league table ranking, lacks real news value."
       }
     },
     "blacklist": {
@@ -51495,6 +51509,42 @@
         "link": "https://www.bbc.co.uk/sport/football/articles/cx4gg2mj93lvo",
         "rejections": 2,
         "reason": "Routine manager quotes about a player's squad exclusion without major injury, transfer or disciplinary news."
+      },
+      "url:https://www.bbc.co.uk/sport/football/videos/cjdxxnq7k22qo": {
+        "title": "How Arsenal keep finding different ways to win",
+        "link": "https://www.bbc.co.uk/sport/football/videos/cjdxxnq7k22qo",
+        "rejections": 2,
+        "reason": "Generic tactical analysis and pundit commentary on Arsenal's winning form."
+      },
+      "title:how arsenal keep finding different ways to win": {
+        "title": "How Arsenal keep finding different ways to win",
+        "link": "https://www.bbc.co.uk/sport/football/videos/cjdxxnq7k22qo",
+        "rejections": 2,
+        "reason": "Generic tactical analysis and pundit commentary on Arsenal's winning form."
+      },
+      "url:https://www.bbc.co.uk/sport/football/videos/c6m224nj3n0jo": {
+        "title": "Man Utd starting to play like a Pochettino team - Hart",
+        "link": "https://www.bbc.co.uk/sport/football/videos/c6m224nj3n0jo",
+        "rejections": 2,
+        "reason": "Pundit opinion and analysis regarding Manchester United's playing style."
+      },
+      "title:man utd starting to play like a pochettino team - hart": {
+        "title": "Man Utd starting to play like a Pochettino team - Hart",
+        "link": "https://www.bbc.co.uk/sport/football/videos/c6m224nj3n0jo",
+        "rejections": 2,
+        "reason": "Pundit opinion and analysis regarding Manchester United's playing style."
+      },
+      "url:https://www.bbc.co.uk/sport/football/videos/cq999pnzr3r7o": {
+        "title": "How Alisson and Nyoni inspired Liverpool's comeback win over Villa",
+        "link": "https://www.bbc.co.uk/sport/football/videos/cq999pnzr3r7o",
+        "rejections": 2,
+        "reason": "Post-match pundit analysis and praise of player performances from a completed match."
+      },
+      "title:how alisson and nyoni inspired liverpools comeback win over villa": {
+        "title": "How Alisson and Nyoni inspired Liverpool's comeback win over Villa",
+        "link": "https://www.bbc.co.uk/sport/football/videos/cq999pnzr3r7o",
+        "rejections": 2,
+        "reason": "Post-match pundit analysis and praise of player performances from a completed match."
       }
     }
   },
