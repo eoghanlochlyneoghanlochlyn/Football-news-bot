@@ -29554,6 +29554,48 @@
         "link": "https://bulinews.com/bayern-linked-summer-swoop-for-newcastle-marksman-woltemade",
         "last_score": 63,
         "last_reason": "Vague summer transfer linkage and speculation without concrete bids or advanced negotiations."
+      },
+      "url:https://as.com/futbol/primera/lamine-ya-tiene-historia-en-cornella-f202612-n": {
+        "count": 1,
+        "title": "Lamine ya tiene historia en Cornellà",
+        "link": "https://as.com/futbol/primera/lamine-ya-tiene-historia-en-cornella-f202612-n",
+        "last_score": 40,
+        "last_reason": "Article is a retrospective feature piece about Lamine Yamal's past history at Cornellà rather than a breaking news event."
+      },
+      "title:lamine ya tiene historia en cornellà": {
+        "count": 1,
+        "title": "Lamine ya tiene historia en Cornellà",
+        "link": "https://as.com/futbol/primera/lamine-ya-tiene-historia-en-cornella-f202612-n",
+        "last_score": 40,
+        "last_reason": "Article is a retrospective feature piece about Lamine Yamal's past history at Cornellà rather than a breaking news event."
+      },
+      "url:https://as.com/futbol/primera/38-fichajes-para-enero-f202612-n": {
+        "count": 1,
+        "title": "38 fichajes para enero",
+        "link": "https://as.com/futbol/primera/38-fichajes-para-enero-f202612-n",
+        "last_score": 35,
+        "last_reason": "General overview of La Liga January transfer window trends and numbers without specific confirmed moves."
+      },
+      "title:38 fichajes para enero": {
+        "count": 1,
+        "title": "38 fichajes para enero",
+        "link": "https://as.com/futbol/primera/38-fichajes-para-enero-f202612-n",
+        "last_score": 35,
+        "last_reason": "General overview of La Liga January transfer window trends and numbers without specific confirmed moves."
+      },
+      "url:https://football-italia.net/milans-pulisic-backs-ramos-and-praises-endrick": {
+        "count": 1,
+        "title": "Milan’s Pulisic backs Ramos and praises ‘strong’ Endrick amid transfer links",
+        "link": "https://football-italia.net/milans-pulisic-backs-ramos-and-praises-endrick",
+        "last_score": 68,
+        "last_reason": "Contains player comments and mentions transfer links/bids for Endrick, but lacks a confirmed official transfer agreement."
+      },
+      "title:milans pulisic backs ramos and praises strong endrick amid transfer links": {
+        "count": 1,
+        "title": "Milan’s Pulisic backs Ramos and praises ‘strong’ Endrick amid transfer links",
+        "link": "https://football-italia.net/milans-pulisic-backs-ramos-and-praises-endrick",
+        "last_score": 68,
+        "last_reason": "Contains player comments and mentions transfer links/bids for Endrick, but lacks a confirmed official transfer agreement."
       }
     },
     "blacklist": {
@@ -54159,13 +54201,6 @@
       }
     }
   },
-  "https://football-italia.net/mastantuono-agents-fiorentina-madrid-stance": {
-    "title": "Mastantuono’s agents to meet Fiorentina as Real Madrid transfer stance revealed",
-    "normalized_title": "mastantuonos agents to meet fiorentina as real madrid transfer stance revealed",
-    "source": "Football Italia",
-    "published": "2026-12-24T12:00:00+00:00",
-    "sent_at": "2026-12-24T12:01:44.957078+00:00"
-  },
   "https://www.bbc.co.uk/sport/football/articles/cmwyyxrj9g3wo": {
     "title": "Fajardo set to become Liverpool technical director",
     "normalized_title": "fajardo set to become liverpool technical director",
@@ -56321,5 +56356,12 @@
     "source": "Bulinews",
     "published": "2026-12-31T11:30:00+00:00",
     "sent_at": "2026-12-31T11:31:57.481768+00:00"
+  },
+  "https://www.football365.com/news/liverpool-reach-decisions-giovanni-leoni-federico-chiesa-exits-january": {
+    "title": "Liverpool reach decisions on Giovanni Leoni, Federico Chiesa exits in January",
+    "normalized_title": "liverpool reach decisions on giovanni leoni federico chiesa exits in january",
+    "source": "Football365",
+    "published": "2026-12-31T11:55:21+00:00",
+    "sent_at": "2026-12-31T12:01:55.993904+00:00"
   }
 }
