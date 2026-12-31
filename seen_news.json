@@ -30641,18 +30641,18 @@
         "last_reason": "Vague report about a club reaching a decision on transfer interest without concrete terms or a finalized deal."
       },
       "url:https://thehardtackle.com/round-up/2027/01/01/leeds-united-vs-everton-preview-prediction-probable-lineups-tactics-team-news-key-stats": {
-        "count": 1,
+        "count": 2,
         "title": "Leeds United vs Everton Preview: Prediction, Probable Lineups, Tactics, Team News & Key Stats",
         "link": "https://thehardtackle.com/round-up/2027/01/01/leeds-united-vs-everton-preview-prediction-probable-lineups-tactics-team-news-key-stats",
         "last_score": 10,
-        "last_reason": "This is a routine match preview containing predictions, probable lineups, and tactics, which is explicitly excluded from publication."
+        "last_reason": "Routine match preview containing predictions, probable lineups, and tactics, which is explicitly excluded."
       },
       "title:leeds united vs everton preview prediction probable lineups tactics team news & key stats": {
-        "count": 1,
+        "count": 2,
         "title": "Leeds United vs Everton Preview: Prediction, Probable Lineups, Tactics, Team News & Key Stats",
         "link": "https://thehardtackle.com/round-up/2027/01/01/leeds-united-vs-everton-preview-prediction-probable-lineups-tactics-team-news-key-stats",
         "last_score": 10,
-        "last_reason": "This is a routine match preview containing predictions, probable lineups, and tactics, which is explicitly excluded from publication."
+        "last_reason": "Routine match preview containing predictions, probable lineups, and tactics, which is explicitly excluded."
       }
     },
     "blacklist": {
@@ -56143,6 +56143,18 @@
         "link": "https://www.football365.com/news/liverpool-reach-decision-selling-rio-ngumoha-bayern-munich-january-deal-on-claim",
         "rejections": 2,
         "reason": "Vague report about a club reaching a decision on transfer interest without concrete terms or a finalized deal."
+      },
+      "url:https://thehardtackle.com/round-up/2027/01/01/leeds-united-vs-everton-preview-prediction-probable-lineups-tactics-team-news-key-stats": {
+        "title": "Leeds United vs Everton Preview: Prediction, Probable Lineups, Tactics, Team News & Key Stats",
+        "link": "https://thehardtackle.com/round-up/2027/01/01/leeds-united-vs-everton-preview-prediction-probable-lineups-tactics-team-news-key-stats",
+        "rejections": 2,
+        "reason": "Routine match preview containing predictions, probable lineups, and tactics, which is explicitly excluded."
+      },
+      "title:leeds united vs everton preview prediction probable lineups tactics team news & key stats": {
+        "title": "Leeds United vs Everton Preview: Prediction, Probable Lineups, Tactics, Team News & Key Stats",
+        "link": "https://thehardtackle.com/round-up/2027/01/01/leeds-united-vs-everton-preview-prediction-probable-lineups-tactics-team-news-key-stats",
+        "rejections": 2,
+        "reason": "Routine match preview containing predictions, probable lineups, and tactics, which is explicitly excluded."
       }
     }
   },
@@ -58371,5 +58383,12 @@
     "source": "Football Italia",
     "published": "2026-12-31T19:00:00+00:00",
     "sent_at": "2026-12-31T19:01:32.337909+00:00"
+  },
+  "https://www.football365.com/news/everton-offer-pay-fernandez-release-clause-man-utd-arsenal-chances-hijack-revealed": {
+    "title": "Everton offer to pay Roberto Fernandez release clause as Man Utd, Arsenal chances of hijack revealed",
+    "normalized_title": "everton offer to pay roberto fernandez release clause as man utd arsenal chances of hijack revealed",
+    "source": "Football365",
+    "published": "2026-12-31T19:12:31+00:00",
+    "sent_at": "2026-12-31T19:16:22.605917+00:00"
   }
 }
