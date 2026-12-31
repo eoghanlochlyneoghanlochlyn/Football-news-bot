@@ -28793,32 +28793,32 @@
         "last_reason": "The summary only mentions a potential exit update described as a difficult situation, lacking a confirmed transfer, bid, or signed contract."
       },
       "url:https://www.footballfancast.com/arsenal-transfers-breno-sales-vasco-de-gama": {
-        "count": 1,
+        "count": 2,
         "title": "Arsenal prepare double-your-money offer for Brazilian as club respond",
         "link": "https://www.footballfancast.com/arsenal-transfers-breno-sales-vasco-de-gama",
-        "last_score": 68,
-        "last_reason": "The report discusses a rumored offer and ongoing negotiations without a confirmed bid or official agreement."
+        "last_score": 53,
+        "last_reason": "Vague transfer speculation lacking concrete bid details or official status."
       },
       "title:arsenal prepare double-your-money offer for brazilian as club respond": {
-        "count": 1,
+        "count": 2,
         "title": "Arsenal prepare double-your-money offer for Brazilian as club respond",
         "link": "https://www.footballfancast.com/arsenal-transfers-breno-sales-vasco-de-gama",
-        "last_score": 68,
-        "last_reason": "The report discusses a rumored offer and ongoing negotiations without a confirmed bid or official agreement."
+        "last_score": 53,
+        "last_reason": "Vague transfer speculation lacking concrete bid details or official status."
       },
       "url:https://www.footballfancast.com/man-utd-transfers-lloyd-kelly-juventus-update-talks": {
-        "count": 1,
+        "count": 2,
         "title": "Man Utd in \"key talks\" to sign \"complete player\" after working on deal for weeks",
         "link": "https://www.footballfancast.com/man-utd-transfers-lloyd-kelly-juventus-update-talks",
-        "last_score": 70,
-        "last_reason": "The item mentions key talks behind the scenes but does not provide details of an official or decisive transfer agreement."
+        "last_score": 58,
+        "last_reason": "Vague report about ongoing talks without a confirmed agreement or official bid."
       },
       "title:man utd in key talks to sign complete player after working on deal for weeks": {
-        "count": 1,
+        "count": 2,
         "title": "Man Utd in \"key talks\" to sign \"complete player\" after working on deal for weeks",
         "link": "https://www.footballfancast.com/man-utd-transfers-lloyd-kelly-juventus-update-talks",
-        "last_score": 70,
-        "last_reason": "The item mentions key talks behind the scenes but does not provide details of an official or decisive transfer agreement."
+        "last_score": 58,
+        "last_reason": "Vague report about ongoing talks without a confirmed agreement or official bid."
       }
     },
     "blacklist": {
@@ -52809,6 +52809,30 @@
         "link": "https://www.football365.com/news/man-utd-transfer-romano-double-exit-diallo-dorgu",
         "rejections": 2,
         "reason": "The summary only mentions a potential exit update described as a difficult situation, lacking a confirmed transfer, bid, or signed contract."
+      },
+      "url:https://www.footballfancast.com/arsenal-transfers-breno-sales-vasco-de-gama": {
+        "title": "Arsenal prepare double-your-money offer for Brazilian as club respond",
+        "link": "https://www.footballfancast.com/arsenal-transfers-breno-sales-vasco-de-gama",
+        "rejections": 2,
+        "reason": "Vague transfer speculation lacking concrete bid details or official status."
+      },
+      "title:arsenal prepare double-your-money offer for brazilian as club respond": {
+        "title": "Arsenal prepare double-your-money offer for Brazilian as club respond",
+        "link": "https://www.footballfancast.com/arsenal-transfers-breno-sales-vasco-de-gama",
+        "rejections": 2,
+        "reason": "Vague transfer speculation lacking concrete bid details or official status."
+      },
+      "url:https://www.footballfancast.com/man-utd-transfers-lloyd-kelly-juventus-update-talks": {
+        "title": "Man Utd in \"key talks\" to sign \"complete player\" after working on deal for weeks",
+        "link": "https://www.footballfancast.com/man-utd-transfers-lloyd-kelly-juventus-update-talks",
+        "rejections": 2,
+        "reason": "Vague report about ongoing talks without a confirmed agreement or official bid."
+      },
+      "title:man utd in key talks to sign complete player after working on deal for weeks": {
+        "title": "Man Utd in \"key talks\" to sign \"complete player\" after working on deal for weeks",
+        "link": "https://www.footballfancast.com/man-utd-transfers-lloyd-kelly-juventus-update-talks",
+        "rejections": 2,
+        "reason": "Vague report about ongoing talks without a confirmed agreement or official bid."
       }
     }
   },
@@ -54967,5 +54991,12 @@
     "source": "CaughtOffside",
     "published": "2026-12-31T08:09:12+00:00",
     "sent_at": "2026-12-31T08:11:13.452149+00:00"
+  },
+  "https://www.caughtoffside.com/2026/12/31/romano-direct-approach-man-united-real-madrid-defender": {
+    "title": "Romano confirms direct approach from Man United for experienced Real Madrid defender",
+    "normalized_title": "romano confirms direct approach from man united for experienced real madrid defender",
+    "source": "CaughtOffside",
+    "published": "2026-12-31T08:44:52+00:00",
+    "sent_at": "2026-12-31T08:46:14.556070+00:00"
   }
 }
