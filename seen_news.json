@@ -28779,18 +28779,46 @@
         "last_reason": "Vague transfer contact and ongoing talks without a completed or confirmed deal do not constitute a major transfer development."
       },
       "url:https://www.football365.com/news/man-utd-transfer-romano-double-exit-diallo-dorgu": {
-        "count": 1,
+        "count": 2,
         "title": "Man Utd transfer: Romano gives stunning double exit update – ‘It’s a difficult situation’",
         "link": "https://www.football365.com/news/man-utd-transfer-romano-double-exit-diallo-dorgu",
-        "last_score": 53,
-        "last_reason": "The summary lacks concrete news, offering only a vague update on potential transfer exits without a confirmed deal or decisive negotiation."
+        "last_score": 63,
+        "last_reason": "The summary only mentions a potential exit update described as a difficult situation, lacking a confirmed transfer, bid, or signed contract."
       },
       "title:man utd transfer romano gives stunning double exit update – its a difficult situation": {
-        "count": 1,
+        "count": 2,
         "title": "Man Utd transfer: Romano gives stunning double exit update – ‘It’s a difficult situation’",
         "link": "https://www.football365.com/news/man-utd-transfer-romano-double-exit-diallo-dorgu",
-        "last_score": 53,
-        "last_reason": "The summary lacks concrete news, offering only a vague update on potential transfer exits without a confirmed deal or decisive negotiation."
+        "last_score": 63,
+        "last_reason": "The summary only mentions a potential exit update described as a difficult situation, lacking a confirmed transfer, bid, or signed contract."
+      },
+      "url:https://www.footballfancast.com/arsenal-transfers-breno-sales-vasco-de-gama": {
+        "count": 1,
+        "title": "Arsenal prepare double-your-money offer for Brazilian as club respond",
+        "link": "https://www.footballfancast.com/arsenal-transfers-breno-sales-vasco-de-gama",
+        "last_score": 68,
+        "last_reason": "The report discusses a rumored offer and ongoing negotiations without a confirmed bid or official agreement."
+      },
+      "title:arsenal prepare double-your-money offer for brazilian as club respond": {
+        "count": 1,
+        "title": "Arsenal prepare double-your-money offer for Brazilian as club respond",
+        "link": "https://www.footballfancast.com/arsenal-transfers-breno-sales-vasco-de-gama",
+        "last_score": 68,
+        "last_reason": "The report discusses a rumored offer and ongoing negotiations without a confirmed bid or official agreement."
+      },
+      "url:https://www.footballfancast.com/man-utd-transfers-lloyd-kelly-juventus-update-talks": {
+        "count": 1,
+        "title": "Man Utd in \"key talks\" to sign \"complete player\" after working on deal for weeks",
+        "link": "https://www.footballfancast.com/man-utd-transfers-lloyd-kelly-juventus-update-talks",
+        "last_score": 70,
+        "last_reason": "The item mentions key talks behind the scenes but does not provide details of an official or decisive transfer agreement."
+      },
+      "title:man utd in key talks to sign complete player after working on deal for weeks": {
+        "count": 1,
+        "title": "Man Utd in \"key talks\" to sign \"complete player\" after working on deal for weeks",
+        "link": "https://www.footballfancast.com/man-utd-transfers-lloyd-kelly-juventus-update-talks",
+        "last_score": 70,
+        "last_reason": "The item mentions key talks behind the scenes but does not provide details of an official or decisive transfer agreement."
       }
     },
     "blacklist": {
@@ -52769,6 +52797,18 @@
         "link": "https://www.caughtoffside.com/2026/12/31/pochettino-hints-man-united-transfer-rethink-successive-wins",
         "rejections": 2,
         "reason": "Managerial press-conference quotes addressing ongoing transfer speculation about a player do not meet the threshold for a definitive transfer development or major club decision."
+      },
+      "url:https://www.football365.com/news/man-utd-transfer-romano-double-exit-diallo-dorgu": {
+        "title": "Man Utd transfer: Romano gives stunning double exit update – ‘It’s a difficult situation’",
+        "link": "https://www.football365.com/news/man-utd-transfer-romano-double-exit-diallo-dorgu",
+        "rejections": 2,
+        "reason": "The summary only mentions a potential exit update described as a difficult situation, lacking a confirmed transfer, bid, or signed contract."
+      },
+      "title:man utd transfer romano gives stunning double exit update – its a difficult situation": {
+        "title": "Man Utd transfer: Romano gives stunning double exit update – ‘It’s a difficult situation’",
+        "link": "https://www.football365.com/news/man-utd-transfer-romano-double-exit-diallo-dorgu",
+        "rejections": 2,
+        "reason": "The summary only mentions a potential exit update described as a difficult situation, lacking a confirmed transfer, bid, or signed contract."
       }
     }
   },
