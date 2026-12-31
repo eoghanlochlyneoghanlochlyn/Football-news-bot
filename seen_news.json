@@ -30081,18 +30081,18 @@
         "last_reason": "Speculative transfer report and commentary without any confirmed bid or advanced official negotiation."
       },
       "url:https://www.caughtoffside.com/2026/12/31/arsenal-alex-scott-transfer-ben-jacobs-chelsea-liverpool": {
-        "count": 1,
+        "count": 2,
         "title": "‘A serious contender’: Ben Jacobs reveals Arsenal are emerging in race to sign £100m-rated Premier League star",
         "link": "https://www.caughtoffside.com/2026/12/31/arsenal-alex-scott-transfer-ben-jacobs-chelsea-liverpool",
-        "last_score": 63,
-        "last_reason": "General transfer speculation and reporting on club interest ahead of an upcoming window, lacking an official bid or agreement."
+        "last_score": 58,
+        "last_reason": "Routine transfer speculation and reported interest without a confirmed bid or agreement."
       },
       "title:a serious contender ben jacobs reveals arsenal are emerging in race to sign £100m-rated premier league star": {
-        "count": 1,
+        "count": 2,
         "title": "‘A serious contender’: Ben Jacobs reveals Arsenal are emerging in race to sign £100m-rated Premier League star",
         "link": "https://www.caughtoffside.com/2026/12/31/arsenal-alex-scott-transfer-ben-jacobs-chelsea-liverpool",
-        "last_score": 63,
-        "last_reason": "General transfer speculation and reporting on club interest ahead of an upcoming window, lacking an official bid or agreement."
+        "last_score": 58,
+        "last_reason": "Routine transfer speculation and reported interest without a confirmed bid or agreement."
       }
     },
     "blacklist": {
@@ -55115,15 +55115,20 @@
         "link": "https://www.football365.com/news/romano-drops-stunning-lukaku-to-man-utd-transfer-update-after-green-light-to-leave-fenerbahce",
         "rejections": 2,
         "reason": "Speculative transfer report and commentary without any confirmed bid or advanced official negotiation."
+      },
+      "url:https://www.caughtoffside.com/2026/12/31/arsenal-alex-scott-transfer-ben-jacobs-chelsea-liverpool": {
+        "title": "‘A serious contender’: Ben Jacobs reveals Arsenal are emerging in race to sign £100m-rated Premier League star",
+        "link": "https://www.caughtoffside.com/2026/12/31/arsenal-alex-scott-transfer-ben-jacobs-chelsea-liverpool",
+        "rejections": 2,
+        "reason": "Routine transfer speculation and reported interest without a confirmed bid or agreement."
+      },
+      "title:a serious contender ben jacobs reveals arsenal are emerging in race to sign £100m-rated premier league star": {
+        "title": "‘A serious contender’: Ben Jacobs reveals Arsenal are emerging in race to sign £100m-rated Premier League star",
+        "link": "https://www.caughtoffside.com/2026/12/31/arsenal-alex-scott-transfer-ben-jacobs-chelsea-liverpool",
+        "rejections": 2,
+        "reason": "Routine transfer speculation and reported interest without a confirmed bid or agreement."
       }
     }
-  },
-  "https://bulinews.com/fortuna-dusseldorf-promote-langeneke-permanent-head-coach": {
-    "title": "Fortuna Düsseldorf promote Langeneke as permanent head coach",
-    "normalized_title": "fortuna düsseldorf promote langeneke as permanent head coach",
-    "source": "Bulinews",
-    "published": "2026-12-24T15:05:00+00:00",
-    "sent_at": "2026-12-24T15:11:16.180290+00:00"
   },
   "https://www.caughtoffside.com/2026/12/24/patrick-dorgu-roma-manchester-united-transfer-david-raum": {
     "title": "European giants eye January move for Man United star in deal that could pave way for £10m signing",
@@ -57287,5 +57292,12 @@
     "source": "Bulinews",
     "published": "2026-12-31T15:00:00+00:00",
     "sent_at": "2026-12-31T15:06:18.031503+00:00"
+  },
+  "https://bulinews.com/official-greuther-furth-appoint-aleksandro-petrovic-new-head-coach": {
+    "title": "Official: Greuther Fürth appoint Aleksandro Petrovic as new head coach",
+    "normalized_title": "official greuther fürth appoint aleksandro petrovic as new head coach",
+    "source": "Bulinews",
+    "published": "2026-12-31T15:13:00+00:00",
+    "sent_at": "2026-12-31T15:16:12.202829+00:00"
   }
 }
