@@ -29458,18 +29458,18 @@
         "last_reason": "Routine match predictions and previews do not meet the publication threshold."
       },
       "url:https://www.football365.com/news/premier-league-calendar-year-table-2026-arsenal-champions-again-man-utd-improve": {
-        "count": 1,
+        "count": 2,
         "title": "Arsenal crowned Premier League champions of 2026 with Man Utd among most improved…",
         "link": "https://www.football365.com/news/premier-league-calendar-year-table-2026-arsenal-champions-again-man-utd-improve",
-        "last_score": 28,
-        "last_reason": "Review of a calendar year's performance and stats without a concrete news event."
+        "last_score": 38,
+        "last_reason": "Calendar-year statistical ranking and summary, lacks immediate official match or transfer news value."
       },
       "title:arsenal crowned premier league champions of 2026 with man utd among most improved…": {
-        "count": 1,
+        "count": 2,
         "title": "Arsenal crowned Premier League champions of 2026 with Man Utd among most improved…",
         "link": "https://www.football365.com/news/premier-league-calendar-year-table-2026-arsenal-champions-again-man-utd-improve",
-        "last_score": 28,
-        "last_reason": "Review of a calendar year's performance and stats without a concrete news event."
+        "last_score": 38,
+        "last_reason": "Calendar-year statistical ranking and summary, lacks immediate official match or transfer news value."
       }
     },
     "blacklist": {
@@ -54000,15 +54000,20 @@
         "link": "https://www.101greatgoals.com/football/premier-league/premier-league-predictions-manchester-city-tottenham-arsenal-gw19",
         "rejections": 2,
         "reason": "Routine match predictions and previews do not meet the publication threshold."
+      },
+      "url:https://www.football365.com/news/premier-league-calendar-year-table-2026-arsenal-champions-again-man-utd-improve": {
+        "title": "Arsenal crowned Premier League champions of 2026 with Man Utd among most improved…",
+        "link": "https://www.football365.com/news/premier-league-calendar-year-table-2026-arsenal-champions-again-man-utd-improve",
+        "rejections": 2,
+        "reason": "Calendar-year statistical ranking and summary, lacks immediate official match or transfer news value."
+      },
+      "title:arsenal crowned premier league champions of 2026 with man utd among most improved…": {
+        "title": "Arsenal crowned Premier League champions of 2026 with Man Utd among most improved…",
+        "link": "https://www.football365.com/news/premier-league-calendar-year-table-2026-arsenal-champions-again-man-utd-improve",
+        "rejections": 2,
+        "reason": "Calendar-year statistical ranking and summary, lacks immediate official match or transfer news value."
       }
     }
-  },
-  "https://bulinews.com/official-club-captain-schuhen-signs-contract-extension-darmstadt-98": {
-    "title": "Official: Club captain Schuhen signs contract extension at SV Darmstadt 98",
-    "normalized_title": "official club captain schuhen signs contract extension at sv darmstadt 98",
-    "source": "Bulinews",
-    "published": "2026-12-24T11:34:00+00:00",
-    "sent_at": "2026-12-24T11:36:02.130204+00:00"
   },
   "https://www.football365.com/news/liverpool-harvey-elliott-decision-terminate-valencia-loan": {
     "title": "Liverpool: Harvey Elliott makes decision on terminating his Valencia loan spell",
