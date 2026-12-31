@@ -29297,18 +29297,18 @@
         "last_reason": "Routine transfer speculation about contact between clubs without a confirmed agreement."
       },
       "url:https://www.transfermarkt.co.uk/the-2026-premier-league-table-bournemouth-3rd-chelsea-10th-spurs-16th/view/news/492976": {
-        "count": 1,
+        "count": 2,
         "title": "The 2026 Premier League table: Bournemouth 3rd, Chelsea 10th, Spurs 16th",
         "link": "https://www.transfermarkt.co.uk/the-2026-premier-league-table-bournemouth-3rd-chelsea-10th-spurs-16th/view/news/492976",
-        "last_score": 28,
-        "last_reason": "Routine calendar-year rankings and statistical review of the Premier League table."
+        "last_score": 48,
+        "last_reason": "A calendar-year statistical table review rather than a distinct breaking news event."
       },
       "title:the 2026 premier league table bournemouth 3rd chelsea 10th spurs 16th": {
-        "count": 1,
+        "count": 2,
         "title": "The 2026 Premier League table: Bournemouth 3rd, Chelsea 10th, Spurs 16th",
         "link": "https://www.transfermarkt.co.uk/the-2026-premier-league-table-bournemouth-3rd-chelsea-10th-spurs-16th/view/news/492976",
-        "last_score": 28,
-        "last_reason": "Routine calendar-year rankings and statistical review of the Premier League table."
+        "last_score": 48,
+        "last_reason": "A calendar-year statistical table review rather than a distinct breaking news event."
       }
     },
     "blacklist": {
@@ -53683,6 +53683,18 @@
         "link": "https://as.com/futbol/primera/eric-hely-konate-era-centrocampista-pero-le-convencimos-para-ser-un-fabuloso-central-f202612-n",
         "rejections": 2,
         "reason": "Retrospective interview and profile about a player's youth academy background, lacking immediate news value."
+      },
+      "url:https://www.transfermarkt.co.uk/the-2026-premier-league-table-bournemouth-3rd-chelsea-10th-spurs-16th/view/news/492976": {
+        "title": "The 2026 Premier League table: Bournemouth 3rd, Chelsea 10th, Spurs 16th",
+        "link": "https://www.transfermarkt.co.uk/the-2026-premier-league-table-bournemouth-3rd-chelsea-10th-spurs-16th/view/news/492976",
+        "rejections": 2,
+        "reason": "A calendar-year statistical table review rather than a distinct breaking news event."
+      },
+      "title:the 2026 premier league table bournemouth 3rd chelsea 10th spurs 16th": {
+        "title": "The 2026 Premier League table: Bournemouth 3rd, Chelsea 10th, Spurs 16th",
+        "link": "https://www.transfermarkt.co.uk/the-2026-premier-league-table-bournemouth-3rd-chelsea-10th-spurs-16th/view/news/492976",
+        "rejections": 2,
+        "reason": "A calendar-year statistical table review rather than a distinct breaking news event."
       }
     }
   },
