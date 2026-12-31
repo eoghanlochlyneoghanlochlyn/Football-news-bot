@@ -30655,18 +30655,18 @@
         "last_reason": "Routine match preview containing predictions, probable lineups, and tactics, which is explicitly excluded."
       },
       "url:https://frenchfootballweekly.com/2026/12/31/psg-vitinhas-very-nice-surprise-to-two-young-supporters": {
-        "count": 1,
+        "count": 2,
         "title": "PSG: Vitinha’s very nice surprise to two young supporters",
         "link": "https://frenchfootballweekly.com/2026/12/31/psg-vitinhas-very-nice-surprise-to-two-young-supporters",
         "last_score": 48,
-        "last_reason": "Routine promotional or human interest story about a player surprising young supporters, lacking significant news value."
+        "last_reason": "Routine human-interest story about a player surprising young fans, lacking significant news value."
       },
       "title:psg vitinhas very nice surprise to two young supporters": {
-        "count": 1,
+        "count": 2,
         "title": "PSG: Vitinha’s very nice surprise to two young supporters",
         "link": "https://frenchfootballweekly.com/2026/12/31/psg-vitinhas-very-nice-surprise-to-two-young-supporters",
         "last_score": 48,
-        "last_reason": "Routine promotional or human interest story about a player surprising young supporters, lacking significant news value."
+        "last_reason": "Routine human-interest story about a player surprising young fans, lacking significant news value."
       }
     },
     "blacklist": {
@@ -56169,6 +56169,18 @@
         "link": "https://thehardtackle.com/round-up/2027/01/01/leeds-united-vs-everton-preview-prediction-probable-lineups-tactics-team-news-key-stats",
         "rejections": 2,
         "reason": "Routine match preview containing predictions, probable lineups, and tactics, which is explicitly excluded."
+      },
+      "url:https://frenchfootballweekly.com/2026/12/31/psg-vitinhas-very-nice-surprise-to-two-young-supporters": {
+        "title": "PSG: Vitinha’s very nice surprise to two young supporters",
+        "link": "https://frenchfootballweekly.com/2026/12/31/psg-vitinhas-very-nice-surprise-to-two-young-supporters",
+        "rejections": 2,
+        "reason": "Routine human-interest story about a player surprising young fans, lacking significant news value."
+      },
+      "title:psg vitinhas very nice surprise to two young supporters": {
+        "title": "PSG: Vitinha’s very nice surprise to two young supporters",
+        "link": "https://frenchfootballweekly.com/2026/12/31/psg-vitinhas-very-nice-surprise-to-two-young-supporters",
+        "rejections": 2,
+        "reason": "Routine human-interest story about a player surprising young fans, lacking significant news value."
       }
     }
   },
