@@ -29283,18 +29283,18 @@
         "last_reason": "Speculative transfer report regarding an expected formal offer and a player allegedly agreeing personal terms."
       },
       "url:https://www.football365.com/news/man-utd-vlahovic-reaches-decision-transfer-january-approach": {
-        "count": 1,
+        "count": 2,
         "title": "Man Utd transfer: 134-goal striker reaches decision on joining Red Devils in January after approach",
         "link": "https://www.football365.com/news/man-utd-vlahovic-reaches-decision-transfer-january-approach",
-        "last_score": 48,
-        "last_reason": "Routine transfer speculation about contact between clubs without a confirmed agreement."
+        "last_score": 58,
+        "last_reason": "Routine transfer speculation and recycled rumours without a confirmed deal or formal bid."
       },
       "title:man utd transfer 134-goal striker reaches decision on joining red devils in january after approach": {
-        "count": 1,
+        "count": 2,
         "title": "Man Utd transfer: 134-goal striker reaches decision on joining Red Devils in January after approach",
         "link": "https://www.football365.com/news/man-utd-vlahovic-reaches-decision-transfer-january-approach",
-        "last_score": 48,
-        "last_reason": "Routine transfer speculation about contact between clubs without a confirmed agreement."
+        "last_score": 58,
+        "last_reason": "Routine transfer speculation and recycled rumours without a confirmed deal or formal bid."
       },
       "url:https://www.transfermarkt.co.uk/the-2026-premier-league-table-bournemouth-3rd-chelsea-10th-spurs-16th/view/news/492976": {
         "count": 2,
@@ -53695,15 +53695,20 @@
         "link": "https://www.transfermarkt.co.uk/the-2026-premier-league-table-bournemouth-3rd-chelsea-10th-spurs-16th/view/news/492976",
         "rejections": 2,
         "reason": "A calendar-year statistical table review rather than a distinct breaking news event."
+      },
+      "url:https://www.football365.com/news/man-utd-vlahovic-reaches-decision-transfer-january-approach": {
+        "title": "Man Utd transfer: 134-goal striker reaches decision on joining Red Devils in January after approach",
+        "link": "https://www.football365.com/news/man-utd-vlahovic-reaches-decision-transfer-january-approach",
+        "rejections": 2,
+        "reason": "Routine transfer speculation and recycled rumours without a confirmed deal or formal bid."
+      },
+      "title:man utd transfer 134-goal striker reaches decision on joining red devils in january after approach": {
+        "title": "Man Utd transfer: 134-goal striker reaches decision on joining Red Devils in January after approach",
+        "link": "https://www.football365.com/news/man-utd-vlahovic-reaches-decision-transfer-january-approach",
+        "rejections": 2,
+        "reason": "Routine transfer speculation and recycled rumours without a confirmed deal or formal bid."
       }
     }
-  },
-  "https://football-italia.net/roma-meet-chelsea-winger-gittens-agents": {
-    "title": "Roma to meet Chelsea winger Gittens’ agents after Christmas",
-    "normalized_title": "roma to meet chelsea winger gittens agents after christmas",
-    "source": "Football Italia",
-    "published": "2026-12-24T10:50:12+00:00",
-    "sent_at": "2026-12-24T10:51:20.262584+00:00"
   },
   "https://www.caughtoffside.com/2026/12/24/just-in-liverpool-step-up-recruitment-overhaul-spaniard": {
     "title": "Just in: Liverpool step up recruitment overhaul with move for highly rated Spaniard",
@@ -55846,5 +55851,12 @@
     "source": "Football365",
     "published": "2026-12-31T10:36:46+00:00",
     "sent_at": "2026-12-31T10:41:21.930287+00:00"
+  },
+  "https://as.com/futbol/primera/homenaje-navideno-con-runrun-f202612-n": {
+    "title": "Homenaje navideño con runrún",
+    "normalized_title": "homenaje navideño con runrún",
+    "source": "AS - Real Madrid",
+    "published": "2026-12-31T10:48:06+00:00",
+    "sent_at": "2026-12-31T10:56:06.170379+00:00"
   }
 }
