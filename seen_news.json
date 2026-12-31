@@ -30445,18 +30445,46 @@
         "last_reason": "Routine review of a team's calendar year performance without a major standalone news event."
       },
       "url:https://www.football365.com/news/man-utd-reach-decision-re-signing-danny-welbeck-january-chelsea-verdict-selling": {
-        "count": 1,
+        "count": 2,
         "title": "Man Utd reach decision on re-signing Danny Welbeck in January as Chelsea verdict on selling revealed",
         "link": "https://www.football365.com/news/man-utd-reach-decision-re-signing-danny-welbeck-january-chelsea-verdict-selling",
-        "last_score": 58,
-        "last_reason": "The headline mentions a decision on Danny Welbeck, but the summary contains no actual details of the decision."
+        "last_score": 63,
+        "last_reason": "Report focuses on speculative transfer decisions and unconfirmed internal club stances regarding Danny Welbeck."
       },
       "title:man utd reach decision on re-signing danny welbeck in january as chelsea verdict on selling revealed": {
-        "count": 1,
+        "count": 2,
         "title": "Man Utd reach decision on re-signing Danny Welbeck in January as Chelsea verdict on selling revealed",
         "link": "https://www.football365.com/news/man-utd-reach-decision-re-signing-danny-welbeck-january-chelsea-verdict-selling",
-        "last_score": 58,
-        "last_reason": "The headline mentions a decision on Danny Welbeck, but the summary contains no actual details of the decision."
+        "last_score": 63,
+        "last_reason": "Report focuses on speculative transfer decisions and unconfirmed internal club stances regarding Danny Welbeck."
+      },
+      "url:https://www.cbssports.com/soccer/news/seven-bold-soccer-predictions-for-2027-ballon-dor-manchester-city-womens-world-cup-and-more": {
+        "count": 1,
+        "title": "Seven bold soccer predictions for 2027: Ballon d'Or, Manchester City's future, Women's World Cup and more",
+        "link": "https://www.cbssports.com/soccer/news/seven-bold-soccer-predictions-for-2027-ballon-dor-manchester-city-womens-world-cup-and-more",
+        "last_score": 40,
+        "last_reason": "Routine predictions and opinion pieces do not meet the publication threshold for news."
+      },
+      "title:seven bold soccer predictions for 2027 ballon dor manchester citys future womens world cup and more": {
+        "count": 1,
+        "title": "Seven bold soccer predictions for 2027: Ballon d'Or, Manchester City's future, Women's World Cup and more",
+        "link": "https://www.cbssports.com/soccer/news/seven-bold-soccer-predictions-for-2027-ballon-dor-manchester-city-womens-world-cup-and-more",
+        "last_score": 40,
+        "last_reason": "Routine predictions and opinion pieces do not meet the publication threshold for news."
+      },
+      "url:https://frenchfootballweekly.com/2026/12/31/tottenham-strong-words-from-de-zerbi-to-revive-dominic-solanke": {
+        "count": 1,
+        "title": "Tottenham: strong words from De Zerbi to revive Dominic Solanke",
+        "link": "https://frenchfootballweekly.com/2026/12/31/tottenham-strong-words-from-de-zerbi-to-revive-dominic-solanke",
+        "last_score": 45,
+        "last_reason": "Routine coaching quotes and motivational management talk do not constitute a major news event."
+      },
+      "title:tottenham strong words from de zerbi to revive dominic solanke": {
+        "count": 1,
+        "title": "Tottenham: strong words from De Zerbi to revive Dominic Solanke",
+        "link": "https://frenchfootballweekly.com/2026/12/31/tottenham-strong-words-from-de-zerbi-to-revive-dominic-solanke",
+        "last_score": 45,
+        "last_reason": "Routine coaching quotes and motivational management talk do not constitute a major news event."
       }
     },
     "blacklist": {
@@ -55767,6 +55795,18 @@
         "link": "https://www.footballfancast.com/west-ham-discovered-their-most-important-player-since-declan-rice",
         "rejections": 2,
         "reason": "Generic opinion piece and analysis rather than a hard news development."
+      },
+      "url:https://www.football365.com/news/man-utd-reach-decision-re-signing-danny-welbeck-january-chelsea-verdict-selling": {
+        "title": "Man Utd reach decision on re-signing Danny Welbeck in January as Chelsea verdict on selling revealed",
+        "link": "https://www.football365.com/news/man-utd-reach-decision-re-signing-danny-welbeck-january-chelsea-verdict-selling",
+        "rejections": 2,
+        "reason": "Report focuses on speculative transfer decisions and unconfirmed internal club stances regarding Danny Welbeck."
+      },
+      "title:man utd reach decision on re-signing danny welbeck in january as chelsea verdict on selling revealed": {
+        "title": "Man Utd reach decision on re-signing Danny Welbeck in January as Chelsea verdict on selling revealed",
+        "link": "https://www.football365.com/news/man-utd-reach-decision-re-signing-danny-welbeck-january-chelsea-verdict-selling",
+        "rejections": 2,
+        "reason": "Report focuses on speculative transfer decisions and unconfirmed internal club stances regarding Danny Welbeck."
       }
     }
   },
