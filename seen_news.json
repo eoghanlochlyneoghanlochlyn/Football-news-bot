@@ -29710,18 +29710,32 @@
         "last_reason": "Routine player reaction interview after a cup match, lacking major news significance."
       },
       "url:https://www.football365.com/news/rio-ferdinand-bold-man-utd-prediction-ahead-of-brighton-match": {
-        "count": 1,
+        "count": 2,
         "title": "Rio Ferdinand makes bold Man Utd prediction ahead of Brighton match – ‘it’s a tall order’",
         "link": "https://www.football365.com/news/rio-ferdinand-bold-man-utd-prediction-ahead-of-brighton-match",
         "last_score": 28,
-        "last_reason": "Routine pundit match prediction and opinion piece ahead of a fixture."
+        "last_reason": "Routine match prediction and commentary by a pundit, which does not meet the news threshold."
       },
       "title:rio ferdinand makes bold man utd prediction ahead of brighton match – its a tall order": {
-        "count": 1,
+        "count": 2,
         "title": "Rio Ferdinand makes bold Man Utd prediction ahead of Brighton match – ‘it’s a tall order’",
         "link": "https://www.football365.com/news/rio-ferdinand-bold-man-utd-prediction-ahead-of-brighton-match",
         "last_score": 28,
-        "last_reason": "Routine pundit match prediction and opinion piece ahead of a fixture."
+        "last_reason": "Routine match prediction and commentary by a pundit, which does not meet the news threshold."
+      },
+      "url:https://football-italia.net/milan-identify-man-utd-winger-amad-diallo": {
+        "count": 1,
+        "title": "Milan identify Man Utd winger Amad Diallo as Endrick alternative",
+        "link": "https://football-italia.net/milan-identify-man-utd-winger-amad-diallo",
+        "last_score": 48,
+        "last_reason": "Speculative transfer interest and monitoring without any formal bids or concrete negotiations."
+      },
+      "title:milan identify man utd winger amad diallo as endrick alternative": {
+        "count": 1,
+        "title": "Milan identify Man Utd winger Amad Diallo as Endrick alternative",
+        "link": "https://football-italia.net/milan-identify-man-utd-winger-amad-diallo",
+        "last_score": 48,
+        "last_reason": "Speculative transfer interest and monitoring without any formal bids or concrete negotiations."
       }
     },
     "blacklist": {
@@ -54456,6 +54470,18 @@
         "link": "https://frenchfootballweekly.com/2026/12/31/psg-younes-idders-reaction-after-his-goal-in-the-coupe-de-france",
         "rejections": 2,
         "reason": "Routine player reaction interview after a cup match, lacking major news significance."
+      },
+      "url:https://www.football365.com/news/rio-ferdinand-bold-man-utd-prediction-ahead-of-brighton-match": {
+        "title": "Rio Ferdinand makes bold Man Utd prediction ahead of Brighton match – ‘it’s a tall order’",
+        "link": "https://www.football365.com/news/rio-ferdinand-bold-man-utd-prediction-ahead-of-brighton-match",
+        "rejections": 2,
+        "reason": "Routine match prediction and commentary by a pundit, which does not meet the news threshold."
+      },
+      "title:rio ferdinand makes bold man utd prediction ahead of brighton match – its a tall order": {
+        "title": "Rio Ferdinand makes bold Man Utd prediction ahead of Brighton match – ‘it’s a tall order’",
+        "link": "https://www.football365.com/news/rio-ferdinand-bold-man-utd-prediction-ahead-of-brighton-match",
+        "rejections": 2,
+        "reason": "Routine match prediction and commentary by a pundit, which does not meet the news threshold."
       }
     }
   },
@@ -56621,5 +56647,12 @@
     "source": "BBC Sport",
     "published": "2026-12-31T12:01:21+00:00",
     "sent_at": "2026-12-31T12:11:38.211965+00:00"
+  },
+  "https://football-italia.net/done-deal-roma-valencia-dovbyk-agreement": {
+    "title": "Done deal: Roma have agreement to send Dovbyk to Valencia",
+    "normalized_title": "done deal roma have agreement to send dovbyk to valencia",
+    "source": "Football Italia",
+    "published": "2026-12-31T12:21:53+00:00",
+    "sent_at": "2026-12-31T12:31:42.519571+00:00"
   }
 }
