@@ -29073,32 +29073,46 @@
         "last_reason": "Routine promotional interview and preview regarding Bryan Zaragoza before a derby match, lacking hard news value."
       },
       "url:https://www.football365.com/news/man-utd-tipped-rashford-sale-january-final-decision": {
-        "count": 1,
+        "count": 2,
         "title": "Man Utd tipped to ‘take’ £35m for Rashford in January after final transfer decision",
         "link": "https://www.football365.com/news/man-utd-tipped-rashford-sale-january-final-decision",
-        "last_score": 38,
-        "last_reason": "Speculative opinion from an ex-Premier League CEO regarding a potential valuation for Marcus Rashford, constituting routine transfer speculation."
+        "last_score": 48,
+        "last_reason": "Presents speculative opinion and valuation from an ex-CEO regarding Marcus Rashford rather than a concrete transfer development."
       },
       "title:man utd tipped to take £35m for rashford in january after final transfer decision": {
-        "count": 1,
+        "count": 2,
         "title": "Man Utd tipped to ‘take’ £35m for Rashford in January after final transfer decision",
         "link": "https://www.football365.com/news/man-utd-tipped-rashford-sale-january-final-decision",
-        "last_score": 38,
-        "last_reason": "Speculative opinion from an ex-Premier League CEO regarding a potential valuation for Marcus Rashford, constituting routine transfer speculation."
+        "last_score": 48,
+        "last_reason": "Presents speculative opinion and valuation from an ex-CEO regarding Marcus Rashford rather than a concrete transfer development."
       },
       "url:https://football-italia.net/chiesa-reacts-after-first-epl-goal-2026-27": {
-        "count": 1,
+        "count": 2,
         "title": "Chiesa reacts after first Premier League goal of 2026-27: ‘I’ve done my job and I’m happy’",
         "link": "https://football-italia.net/chiesa-reacts-after-first-epl-goal-2026-27",
-        "last_score": 40,
-        "last_reason": "Post-match quotes and player reactions from Federico Chiesa, largely repetitive of his scoring milestone covered in another item."
+        "last_score": 60,
+        "last_reason": "Contains post-match player quotes and reactions following the match against Aston Villa, which is repetitive and lacks standalone news value."
       },
       "title:chiesa reacts after first premier league goal of 2026-27 ive done my job and im happy": {
-        "count": 1,
+        "count": 2,
         "title": "Chiesa reacts after first Premier League goal of 2026-27: ‘I’ve done my job and I’m happy’",
         "link": "https://football-italia.net/chiesa-reacts-after-first-epl-goal-2026-27",
-        "last_score": 40,
-        "last_reason": "Post-match quotes and player reactions from Federico Chiesa, largely repetitive of his scoring milestone covered in another item."
+        "last_score": 60,
+        "last_reason": "Contains post-match player quotes and reactions following the match against Aston Villa, which is repetitive and lacks standalone news value."
+      },
+      "url:https://football-italia.net/modric-undecided-on-milan-future": {
+        "count": 1,
+        "title": "Modric undecided on Milan future but backs Amorim",
+        "link": "https://football-italia.net/modric-undecided-on-milan-future",
+        "last_score": 63,
+        "last_reason": "Features routine interview comments from Luka Modric about his future and praise for his manager, lacking a definitive career announcement."
+      },
+      "title:modric undecided on milan future but backs amorim": {
+        "count": 1,
+        "title": "Modric undecided on Milan future but backs Amorim",
+        "link": "https://football-italia.net/modric-undecided-on-milan-future",
+        "last_score": 63,
+        "last_reason": "Features routine interview comments from Luka Modric about his future and praise for his manager, lacking a definitive career announcement."
       }
     },
     "blacklist": {
@@ -53329,6 +53343,30 @@
         "link": "https://as.com/futbol/primera/bryan-zaragoza-vitamina-anti-barca-f202612-n",
         "rejections": 2,
         "reason": "Routine promotional interview and preview regarding Bryan Zaragoza before a derby match, lacking hard news value."
+      },
+      "url:https://www.football365.com/news/man-utd-tipped-rashford-sale-january-final-decision": {
+        "title": "Man Utd tipped to ‘take’ £35m for Rashford in January after final transfer decision",
+        "link": "https://www.football365.com/news/man-utd-tipped-rashford-sale-january-final-decision",
+        "rejections": 2,
+        "reason": "Presents speculative opinion and valuation from an ex-CEO regarding Marcus Rashford rather than a concrete transfer development."
+      },
+      "title:man utd tipped to take £35m for rashford in january after final transfer decision": {
+        "title": "Man Utd tipped to ‘take’ £35m for Rashford in January after final transfer decision",
+        "link": "https://www.football365.com/news/man-utd-tipped-rashford-sale-january-final-decision",
+        "rejections": 2,
+        "reason": "Presents speculative opinion and valuation from an ex-CEO regarding Marcus Rashford rather than a concrete transfer development."
+      },
+      "url:https://football-italia.net/chiesa-reacts-after-first-epl-goal-2026-27": {
+        "title": "Chiesa reacts after first Premier League goal of 2026-27: ‘I’ve done my job and I’m happy’",
+        "link": "https://football-italia.net/chiesa-reacts-after-first-epl-goal-2026-27",
+        "rejections": 2,
+        "reason": "Contains post-match player quotes and reactions following the match against Aston Villa, which is repetitive and lacks standalone news value."
+      },
+      "title:chiesa reacts after first premier league goal of 2026-27 ive done my job and im happy": {
+        "title": "Chiesa reacts after first Premier League goal of 2026-27: ‘I’ve done my job and I’m happy’",
+        "link": "https://football-italia.net/chiesa-reacts-after-first-epl-goal-2026-27",
+        "rejections": 2,
+        "reason": "Contains post-match player quotes and reactions following the match against Aston Villa, which is repetitive and lacks standalone news value."
       }
     }
   },
@@ -55466,5 +55504,12 @@
     "source": "CaughtOffside",
     "published": "2026-12-31T09:51:54+00:00",
     "sent_at": "2026-12-31T09:56:40.842638+00:00"
+  },
+  "https://as.com/futbol/primera/alarma-con-courtois-f202612-n": {
+    "title": "Alarma con Courtois",
+    "normalized_title": "alarma con courtois",
+    "source": "AS - Real Madrid",
+    "published": "2026-12-31T09:54:40+00:00",
+    "sent_at": "2026-12-31T10:01:34.742367+00:00"
   }
 }
