@@ -30109,18 +30109,18 @@
         "last_reason": "Routine press conference quotes and match preview."
       },
       "url:https://www.cbssports.com/soccer/news/january-transfer-window-preview-antonio-nusa-folarin-balogun-arsenal-manchester-united": {
-        "count": 1,
+        "count": 2,
         "title": "January transfer window preview: Antonio Nusa and Folarin Balogun, plus Arsenal, Manchester United and more",
         "link": "https://www.cbssports.com/soccer/news/january-transfer-window-preview-antonio-nusa-folarin-balogun-arsenal-manchester-united",
-        "last_score": 38,
-        "last_reason": "Routine transfer window preview containing generic rumors and speculation."
+        "last_score": 48,
+        "last_reason": "Routine transfer preview and rumors article without official deals."
       },
       "title:january transfer window preview antonio nusa and folarin balogun plus arsenal manchester united and more": {
-        "count": 1,
+        "count": 2,
         "title": "January transfer window preview: Antonio Nusa and Folarin Balogun, plus Arsenal, Manchester United and more",
         "link": "https://www.cbssports.com/soccer/news/january-transfer-window-preview-antonio-nusa-folarin-balogun-arsenal-manchester-united",
-        "last_score": 38,
-        "last_reason": "Routine transfer window preview containing generic rumors and speculation."
+        "last_score": 48,
+        "last_reason": "Routine transfer preview and rumors article without official deals."
       },
       "url:https://as.com/futbol/videos/sorpresa-en-el-bernabeu-para-el-real-madrid-getafe-f202612-v": {
         "count": 2,
@@ -30149,6 +30149,20 @@
         "link": "https://frenchfootballweekly.com/2026/12/31/psg-prepares-a-titanic-offer-for-kenan-yildiz",
         "last_score": 63,
         "last_reason": "Vague transfer speculation and unconfirmed offers without a formal agreement."
+      },
+      "url:https://as.com/futbol/thiago-pitarch-centra-la-atencion-ante-el-susto-con-yassir-zabiri-f202612-n": {
+        "count": 1,
+        "title": "Thiago Pitarch centra la atención ante el susto con Yassir Zabiri",
+        "link": "https://as.com/futbol/thiago-pitarch-centra-la-atencion-ante-el-susto-con-yassir-zabiri-f202612-n",
+        "last_score": 30,
+        "last_reason": "Routine training updates, general squad notes, and holiday open-door session coverage."
+      },
+      "title:thiago pitarch centra la atención ante el susto con yassir zabiri": {
+        "count": 1,
+        "title": "Thiago Pitarch centra la atención ante el susto con Yassir Zabiri",
+        "link": "https://as.com/futbol/thiago-pitarch-centra-la-atencion-ante-el-susto-con-yassir-zabiri-f202612-n",
+        "last_score": 30,
+        "last_reason": "Routine training updates, general squad notes, and holiday open-door session coverage."
       }
     },
     "blacklist": {
@@ -55219,6 +55233,18 @@
         "link": "https://frenchfootballweekly.com/2026/12/31/psg-prepares-a-titanic-offer-for-kenan-yildiz",
         "rejections": 2,
         "reason": "Vague transfer speculation and unconfirmed offers without a formal agreement."
+      },
+      "url:https://www.cbssports.com/soccer/news/january-transfer-window-preview-antonio-nusa-folarin-balogun-arsenal-manchester-united": {
+        "title": "January transfer window preview: Antonio Nusa and Folarin Balogun, plus Arsenal, Manchester United and more",
+        "link": "https://www.cbssports.com/soccer/news/january-transfer-window-preview-antonio-nusa-folarin-balogun-arsenal-manchester-united",
+        "rejections": 2,
+        "reason": "Routine transfer preview and rumors article without official deals."
+      },
+      "title:january transfer window preview antonio nusa and folarin balogun plus arsenal manchester united and more": {
+        "title": "January transfer window preview: Antonio Nusa and Folarin Balogun, plus Arsenal, Manchester United and more",
+        "link": "https://www.cbssports.com/soccer/news/january-transfer-window-preview-antonio-nusa-folarin-balogun-arsenal-manchester-united",
+        "rejections": 2,
+        "reason": "Routine transfer preview and rumors article without official deals."
       }
     }
   },
