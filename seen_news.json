@@ -30837,18 +30837,18 @@
         "last_reason": "Vague and speculative reporting about alleged behind-the-scenes disagreements, lacking official confirmation or material news value."
       },
       "url:https://www.caughtoffside.com/2026/12/31/martin-zubimendi-arsenal-january-transfer-exit-la-liga-interest": {
-        "count": 1,
+        "count": 2,
         "title": "‘One to watch’: Guardian journalist names £51m Arsenal star who could leave in January",
         "link": "https://www.caughtoffside.com/2026/12/31/martin-zubimendi-arsenal-january-transfer-exit-la-liga-interest",
-        "last_score": 58,
-        "last_reason": "Routine transfer speculation and monitoring without a confirmed bid, agreement, or decisive negotiation."
+        "last_score": 68,
+        "last_reason": "Speculative transfer preview piece discussing a player to watch without any confirmed bid or decisive negotiation."
       },
       "title:one to watch guardian journalist names £51m arsenal star who could leave in january": {
-        "count": 1,
+        "count": 2,
         "title": "‘One to watch’: Guardian journalist names £51m Arsenal star who could leave in January",
         "link": "https://www.caughtoffside.com/2026/12/31/martin-zubimendi-arsenal-january-transfer-exit-la-liga-interest",
-        "last_score": 58,
-        "last_reason": "Routine transfer speculation and monitoring without a confirmed bid, agreement, or decisive negotiation."
+        "last_score": 68,
+        "last_reason": "Speculative transfer preview piece discussing a player to watch without any confirmed bid or decisive negotiation."
       }
     },
     "blacklist": {
@@ -56507,6 +56507,18 @@
         "link": "https://frenchfootballweekly.com/2026/12/31/real-madrid-the-new-explosive-revelations-on-the-disagreement-between-mbappe-and-casado",
         "rejections": 2,
         "reason": "Vague and speculative reporting about alleged behind-the-scenes disagreements, lacking official confirmation or material news value."
+      },
+      "url:https://www.caughtoffside.com/2026/12/31/martin-zubimendi-arsenal-january-transfer-exit-la-liga-interest": {
+        "title": "‘One to watch’: Guardian journalist names £51m Arsenal star who could leave in January",
+        "link": "https://www.caughtoffside.com/2026/12/31/martin-zubimendi-arsenal-january-transfer-exit-la-liga-interest",
+        "rejections": 2,
+        "reason": "Speculative transfer preview piece discussing a player to watch without any confirmed bid or decisive negotiation."
+      },
+      "title:one to watch guardian journalist names £51m arsenal star who could leave in january": {
+        "title": "‘One to watch’: Guardian journalist names £51m Arsenal star who could leave in January",
+        "link": "https://www.caughtoffside.com/2026/12/31/martin-zubimendi-arsenal-january-transfer-exit-la-liga-interest",
+        "rejections": 2,
+        "reason": "Speculative transfer preview piece discussing a player to watch without any confirmed bid or decisive negotiation."
       }
     }
   },
