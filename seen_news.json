@@ -30011,18 +30011,32 @@
         "last_reason": "This is a routine match preview containing expected lineups, statistics, and a watch guide."
       },
       "url:https://www.caughtoffside.com/2026/12/31/morgan-rogers-chelsea-fans-x-rated-chant-reaction-ipswich": {
-        "count": 1,
+        "count": 2,
         "title": "Watch: Morgan Rogers reacts to cheeky new Chelsea chant referencing recent hotel incident",
         "link": "https://www.caughtoffside.com/2026/12/31/morgan-rogers-chelsea-fans-x-rated-chant-reaction-ipswich",
-        "last_score": 48,
-        "last_reason": "The item focuses on player reactions to fan chants and social media humor rather than significant club news or sporting developments."
+        "last_score": 38,
+        "last_reason": "Routine fan chants and player reactions to social media culture do not meet the news value threshold."
       },
       "title:watch morgan rogers reacts to cheeky new chelsea chant referencing recent hotel incident": {
-        "count": 1,
+        "count": 2,
         "title": "Watch: Morgan Rogers reacts to cheeky new Chelsea chant referencing recent hotel incident",
         "link": "https://www.caughtoffside.com/2026/12/31/morgan-rogers-chelsea-fans-x-rated-chant-reaction-ipswich",
-        "last_score": 48,
-        "last_reason": "The item focuses on player reactions to fan chants and social media humor rather than significant club news or sporting developments."
+        "last_score": 38,
+        "last_reason": "Routine fan chants and player reactions to social media culture do not meet the news value threshold."
+      },
+      "url:https://www.fourfourtwo.com/tactic/why-brightons-black-box-tactics-are-breaking-premier-league-managers-brains": {
+        "count": 1,
+        "title": "Why Brighton's 'black box' tactics are breaking Premier League managers' brains",
+        "link": "https://www.fourfourtwo.com/tactic/why-brightons-black-box-tactics-are-breaking-premier-league-managers-brains",
+        "last_score": 20,
+        "last_reason": "Tactical analysis piece about Brighton's playing style, lacking a distinct breaking news event."
+      },
+      "title:why brightons black box tactics are breaking premier league managers brains": {
+        "count": 1,
+        "title": "Why Brighton's 'black box' tactics are breaking Premier League managers' brains",
+        "link": "https://www.fourfourtwo.com/tactic/why-brightons-black-box-tactics-are-breaking-premier-league-managers-brains",
+        "last_score": 20,
+        "last_reason": "Tactical analysis piece about Brighton's playing style, lacking a distinct breaking news event."
       }
     },
     "blacklist": {
@@ -54985,6 +54999,18 @@
         "link": "https://www.101greatgoals.com/match-previews/al-nassr-v-al-hilal-saudi-fc-preview-expected-line-ups-stats-and-where-to-watch",
         "rejections": 2,
         "reason": "This is a routine match preview containing expected lineups, statistics, and a watch guide."
+      },
+      "url:https://www.caughtoffside.com/2026/12/31/morgan-rogers-chelsea-fans-x-rated-chant-reaction-ipswich": {
+        "title": "Watch: Morgan Rogers reacts to cheeky new Chelsea chant referencing recent hotel incident",
+        "link": "https://www.caughtoffside.com/2026/12/31/morgan-rogers-chelsea-fans-x-rated-chant-reaction-ipswich",
+        "rejections": 2,
+        "reason": "Routine fan chants and player reactions to social media culture do not meet the news value threshold."
+      },
+      "title:watch morgan rogers reacts to cheeky new chelsea chant referencing recent hotel incident": {
+        "title": "Watch: Morgan Rogers reacts to cheeky new Chelsea chant referencing recent hotel incident",
+        "link": "https://www.caughtoffside.com/2026/12/31/morgan-rogers-chelsea-fans-x-rated-chant-reaction-ipswich",
+        "rejections": 2,
+        "reason": "Routine fan chants and player reactions to social media culture do not meet the news value threshold."
       }
     }
   },
