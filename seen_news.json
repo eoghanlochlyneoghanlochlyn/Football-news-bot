@@ -28989,32 +28989,32 @@
         "last_reason": "Vague injury doubt ahead of a routine fixture without specific player names or confirmed severity."
       },
       "url:https://www.footballfancast.com/tottenham-transfers-spurs-gleison-bremer-juventus": {
-        "count": 1,
+        "count": 2,
         "title": "Tottenham hold talks with Brazilian's camp as Spurs eye club's centerpiece star",
         "link": "https://www.footballfancast.com/tottenham-transfers-spurs-gleison-bremer-juventus",
-        "last_score": 35,
-        "last_reason": "Vague preliminary talks and transfer speculation involving Tottenham and Liverpool."
+        "last_score": 65,
+        "last_reason": "Vague transfer interest and talks without a formal bid, completed transfer, or advanced decisive negotiations."
       },
       "title:tottenham hold talks with brazilians camp as spurs eye clubs centerpiece star": {
-        "count": 1,
+        "count": 2,
         "title": "Tottenham hold talks with Brazilian's camp as Spurs eye club's centerpiece star",
         "link": "https://www.footballfancast.com/tottenham-transfers-spurs-gleison-bremer-juventus",
-        "last_score": 35,
-        "last_reason": "Vague preliminary talks and transfer speculation involving Tottenham and Liverpool."
+        "last_score": 65,
+        "last_reason": "Vague transfer interest and talks without a formal bid, completed transfer, or advanced decisive negotiations."
       },
       "url:https://frenchfootballweekly.com/2026/12/31/barca-and-kvaratskhelia-will-meet-in-january": {
-        "count": 1,
+        "count": 2,
         "title": "Barça and Kvaratskhelia will meet in January!",
         "link": "https://frenchfootballweekly.com/2026/12/31/barca-and-kvaratskhelia-will-meet-in-january",
-        "last_score": 33,
-        "last_reason": "Vague and unclear report about a meeting regarding a player's family/entourage without concrete transfer substance."
+        "last_score": 48,
+        "last_reason": "Vague and confusing rumor about a meeting that does not represent a concrete, official transfer negotiation or completed deal."
       },
       "title:barça and kvaratskhelia will meet in january": {
-        "count": 1,
+        "count": 2,
         "title": "Barça and Kvaratskhelia will meet in January!",
         "link": "https://frenchfootballweekly.com/2026/12/31/barca-and-kvaratskhelia-will-meet-in-january",
-        "last_score": 33,
-        "last_reason": "Vague and unclear report about a meeting regarding a player's family/entourage without concrete transfer substance."
+        "last_score": 48,
+        "last_reason": "Vague and confusing rumor about a meeting that does not represent a concrete, official transfer negotiation or completed deal."
       }
     },
     "blacklist": {
@@ -53173,22 +53173,32 @@
         "link": "https://www.footballfancast.com/frustrating-farke-leeds-stach-injury-question-mark-ahead-of-everton",
         "rejections": 2,
         "reason": "Vague injury doubt ahead of a routine fixture without specific player names or confirmed severity."
+      },
+      "url:https://www.footballfancast.com/tottenham-transfers-spurs-gleison-bremer-juventus": {
+        "title": "Tottenham hold talks with Brazilian's camp as Spurs eye club's centerpiece star",
+        "link": "https://www.footballfancast.com/tottenham-transfers-spurs-gleison-bremer-juventus",
+        "rejections": 2,
+        "reason": "Vague transfer interest and talks without a formal bid, completed transfer, or advanced decisive negotiations."
+      },
+      "title:tottenham hold talks with brazilians camp as spurs eye clubs centerpiece star": {
+        "title": "Tottenham hold talks with Brazilian's camp as Spurs eye club's centerpiece star",
+        "link": "https://www.footballfancast.com/tottenham-transfers-spurs-gleison-bremer-juventus",
+        "rejections": 2,
+        "reason": "Vague transfer interest and talks without a formal bid, completed transfer, or advanced decisive negotiations."
+      },
+      "url:https://frenchfootballweekly.com/2026/12/31/barca-and-kvaratskhelia-will-meet-in-january": {
+        "title": "Barça and Kvaratskhelia will meet in January!",
+        "link": "https://frenchfootballweekly.com/2026/12/31/barca-and-kvaratskhelia-will-meet-in-january",
+        "rejections": 2,
+        "reason": "Vague and confusing rumor about a meeting that does not represent a concrete, official transfer negotiation or completed deal."
+      },
+      "title:barça and kvaratskhelia will meet in january": {
+        "title": "Barça and Kvaratskhelia will meet in January!",
+        "link": "https://frenchfootballweekly.com/2026/12/31/barca-and-kvaratskhelia-will-meet-in-january",
+        "rejections": 2,
+        "reason": "Vague and confusing rumor about a meeting that does not represent a concrete, official transfer negotiation or completed deal."
       }
     }
-  },
-  "https://frenchfootballweekly.com/2026/12/24/e167-million-for-real-and-barca-e42-million-for-oviedo-la-liga-reveals-the-shocking-amounts-of-its-tv-rights": {
-    "title": "€167 million for Real and Barça, €42 million for Oviedo, La Liga reveals the shocking amounts of its TV rights",
-    "normalized_title": "€167 million for real and barça €42 million for oviedo la liga reveals the shocking amounts of its tv rights",
-    "source": "French Football Weekly",
-    "published": "2026-12-24T09:20:21+00:00",
-    "sent_at": "2026-12-24T09:21:23.251613+00:00"
-  },
-  "https://www.caughtoffside.com/2026/12/24/alan-shearer-only-way-man-united-can-avoid-relegation": {
-    "title": "Alan Shearer explains the only way Man United can avoid relegation this season",
-    "normalized_title": "alan shearer explains the only way man united can avoid relegation this season",
-    "source": "CaughtOffside",
-    "published": "2026-12-24T09:25:13+00:00",
-    "sent_at": "2026-12-24T09:26:11.867340+00:00"
   },
   "https://www.football365.com/news/ornstein-reveals-liverpool-are-working-to-swoop-for-real-betis-sporting-director": {
     "title": "Ornstein reveals Liverpool are ‘working’ to swoop for Real Betis sporting director",
