@@ -30585,18 +30585,60 @@
         "last_reason": "Routine match prediction and preview content, which is excluded from publication."
       },
       "url:https://www.cbssports.com/soccer/news/a-year-to-forget-for-italian-soccer-leadership-turmoil-world-cup-heartbreak-new-hopes": {
-        "count": 1,
+        "count": 2,
         "title": "A year to forget for Italian soccer: Leadership turmoil, World Cup heartbreak, new hopes",
         "link": "https://www.cbssports.com/soccer/news/a-year-to-forget-for-italian-soccer-leadership-turmoil-world-cup-heartbreak-new-hopes",
         "last_score": 40,
-        "last_reason": "The summary provides a generic year-end review without reporting a specific, major news event or official development."
+        "last_reason": "Generic year-in-review summary lacking specific, actionable news developments."
       },
       "title:a year to forget for italian soccer leadership turmoil world cup heartbreak new hopes": {
-        "count": 1,
+        "count": 2,
         "title": "A year to forget for Italian soccer: Leadership turmoil, World Cup heartbreak, new hopes",
         "link": "https://www.cbssports.com/soccer/news/a-year-to-forget-for-italian-soccer-leadership-turmoil-world-cup-heartbreak-new-hopes",
         "last_score": 40,
-        "last_reason": "The summary provides a generic year-end review without reporting a specific, major news event or official development."
+        "last_reason": "Generic year-in-review summary lacking specific, actionable news developments."
+      },
+      "url:https://www.footballfancast.com/man-utd-and-newcastle-join-transfer-race-paul-wanner-bayern-munich": {
+        "count": 1,
+        "title": "Man Utd and Newcastle join race to sign £42m former Bayern Munich player",
+        "link": "https://www.footballfancast.com/man-utd-and-newcastle-join-transfer-race-paul-wanner-bayern-munich",
+        "last_score": 53,
+        "last_reason": "Vague transfer speculation regarding interest in a player without any official bids or advanced negotiations."
+      },
+      "title:man utd and newcastle join race to sign £42m former bayern munich player": {
+        "count": 1,
+        "title": "Man Utd and Newcastle join race to sign £42m former Bayern Munich player",
+        "link": "https://www.footballfancast.com/man-utd-and-newcastle-join-transfer-race-paul-wanner-bayern-munich",
+        "last_score": 53,
+        "last_reason": "Vague transfer speculation regarding interest in a player without any official bids or advanced negotiations."
+      },
+      "url:https://www.footballfancast.com/camara-alternative-paul-wanner-january-transfer-target-liverpool": {
+        "count": 1,
+        "title": "Camara alternative: £42m midfielder named as January target for Liverpool",
+        "link": "https://www.footballfancast.com/camara-alternative-paul-wanner-january-transfer-target-liverpool",
+        "last_score": 53,
+        "last_reason": "Routine transfer speculation about winter targets without concrete bids or confirmed negotiations."
+      },
+      "title:camara alternative £42m midfielder named as january target for liverpool": {
+        "count": 1,
+        "title": "Camara alternative: £42m midfielder named as January target for Liverpool",
+        "link": "https://www.footballfancast.com/camara-alternative-paul-wanner-january-transfer-target-liverpool",
+        "last_score": 53,
+        "last_reason": "Routine transfer speculation about winter targets without concrete bids or confirmed negotiations."
+      },
+      "url:https://www.football365.com/news/liverpool-reach-decision-selling-rio-ngumoha-bayern-munich-january-deal-on-claim": {
+        "count": 1,
+        "title": "Liverpool reach decision on selling Rio Ngumoha to Bayern Munich in January amid ‘deal on’ claim",
+        "link": "https://www.football365.com/news/liverpool-reach-decision-selling-rio-ngumoha-bayern-munich-january-deal-on-claim",
+        "last_score": 58,
+        "last_reason": "Report mentions fresh interest and a reported response, but lacks a definitive club decision or completed transfer development."
+      },
+      "title:liverpool reach decision on selling rio ngumoha to bayern munich in january amid deal on claim": {
+        "count": 1,
+        "title": "Liverpool reach decision on selling Rio Ngumoha to Bayern Munich in January amid ‘deal on’ claim",
+        "link": "https://www.football365.com/news/liverpool-reach-decision-selling-rio-ngumoha-bayern-munich-january-deal-on-claim",
+        "last_score": 58,
+        "last_reason": "Report mentions fresh interest and a reported response, but lacks a definitive club decision or completed transfer development."
       }
     },
     "blacklist": {
@@ -56039,6 +56081,18 @@
         "link": "https://www.football365.com/match-preview/leeds-vs-everton-prediction-moyes-can-keep-a-lid-on-in-form-hosts-in-2027-opener",
         "rejections": 2,
         "reason": "Routine match prediction and preview content, which is excluded from publication."
+      },
+      "url:https://www.cbssports.com/soccer/news/a-year-to-forget-for-italian-soccer-leadership-turmoil-world-cup-heartbreak-new-hopes": {
+        "title": "A year to forget for Italian soccer: Leadership turmoil, World Cup heartbreak, new hopes",
+        "link": "https://www.cbssports.com/soccer/news/a-year-to-forget-for-italian-soccer-leadership-turmoil-world-cup-heartbreak-new-hopes",
+        "rejections": 2,
+        "reason": "Generic year-in-review summary lacking specific, actionable news developments."
+      },
+      "title:a year to forget for italian soccer leadership turmoil world cup heartbreak new hopes": {
+        "title": "A year to forget for Italian soccer: Leadership turmoil, World Cup heartbreak, new hopes",
+        "link": "https://www.cbssports.com/soccer/news/a-year-to-forget-for-italian-soccer-leadership-turmoil-world-cup-heartbreak-new-hopes",
+        "rejections": 2,
+        "reason": "Generic year-in-review summary lacking specific, actionable news developments."
       }
     }
   },
