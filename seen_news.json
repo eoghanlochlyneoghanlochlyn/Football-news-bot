@@ -28765,18 +28765,18 @@
         "last_reason": "Routine press conference quotes and manager comments regarding transfer speculation rather than a definitive transfer action or bid."
       },
       "url:https://www.footballfancast.com/nottingham-forest-contact-ederson-maxi-araujo-oliver-glasner": {
-        "count": 1,
+        "count": 2,
         "title": "Nottingham Forest in contact to sign £33m star with Araujo as Glasner eyes double-swoop",
         "link": "https://www.footballfancast.com/nottingham-forest-contact-ederson-maxi-araujo-oliver-glasner",
-        "last_score": 50,
-        "last_reason": "Preliminary contact regarding a transfer without a completed deal, signed contract, or official bid."
+        "last_score": 60,
+        "last_reason": "Vague transfer contact and ongoing talks without a completed or confirmed deal do not constitute a major transfer development."
       },
       "title:nottingham forest in contact to sign £33m star with araujo as glasner eyes double-swoop": {
-        "count": 1,
+        "count": 2,
         "title": "Nottingham Forest in contact to sign £33m star with Araujo as Glasner eyes double-swoop",
         "link": "https://www.footballfancast.com/nottingham-forest-contact-ederson-maxi-araujo-oliver-glasner",
-        "last_score": 50,
-        "last_reason": "Preliminary contact regarding a transfer without a completed deal, signed contract, or official bid."
+        "last_score": 60,
+        "last_reason": "Vague transfer contact and ongoing talks without a completed or confirmed deal do not constitute a major transfer development."
       }
     },
     "blacklist": {
@@ -52731,6 +52731,18 @@
         "link": "https://www.footballfancast.com/west-ham-can-sign-piroe-upgrade-with-championship-draper",
         "rejections": 2,
         "reason": "Speculative transfer article discussing potential roster upgrades and general interest without confirmed bids or agreements."
+      },
+      "url:https://www.footballfancast.com/nottingham-forest-contact-ederson-maxi-araujo-oliver-glasner": {
+        "title": "Nottingham Forest in contact to sign £33m star with Araujo as Glasner eyes double-swoop",
+        "link": "https://www.footballfancast.com/nottingham-forest-contact-ederson-maxi-araujo-oliver-glasner",
+        "rejections": 2,
+        "reason": "Vague transfer contact and ongoing talks without a completed or confirmed deal do not constitute a major transfer development."
+      },
+      "title:nottingham forest in contact to sign £33m star with araujo as glasner eyes double-swoop": {
+        "title": "Nottingham Forest in contact to sign £33m star with Araujo as Glasner eyes double-swoop",
+        "link": "https://www.footballfancast.com/nottingham-forest-contact-ederson-maxi-araujo-oliver-glasner",
+        "rejections": 2,
+        "reason": "Vague transfer contact and ongoing talks without a completed or confirmed deal do not constitute a major transfer development."
       }
     }
   },
