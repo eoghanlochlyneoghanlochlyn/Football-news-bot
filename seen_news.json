@@ -32118,18 +32118,18 @@
         "last_reason": "Retrospective year-in-review article covering past events rather than breaking news."
       },
       "url:https://www.football365.com/news/myles-lewis-skelly-will-not-join-man-utd-from-arsenal-in-january": {
-        "count": 1,
+        "count": 2,
         "title": "Myles Lewis-Skelly reaches decision on joining Man Utd from Arsenal in January",
         "link": "https://www.football365.com/news/myles-lewis-skelly-will-not-join-man-utd-from-arsenal-in-january",
-        "last_score": 63,
-        "last_reason": "Vague rumour regarding a young player on Manchester United's radar without concrete negotiation details."
+        "last_score": 48,
+        "last_reason": "Speculative report about a young player's radar interest and a potential January move without concrete bids or agreement."
       },
       "title:myles lewis-skelly reaches decision on joining man utd from arsenal in january": {
-        "count": 1,
+        "count": 2,
         "title": "Myles Lewis-Skelly reaches decision on joining Man Utd from Arsenal in January",
         "link": "https://www.football365.com/news/myles-lewis-skelly-will-not-join-man-utd-from-arsenal-in-january",
-        "last_score": 63,
-        "last_reason": "Vague rumour regarding a young player on Manchester United's radar without concrete negotiation details."
+        "last_score": 48,
+        "last_reason": "Speculative report about a young player's radar interest and a potential January move without concrete bids or agreement."
       }
     },
     "blacklist": {
@@ -58874,6 +58874,18 @@
         "link": "https://football-italia.net/milan-2026-in-review-collapse-clear-out-amorim",
         "rejections": 2,
         "reason": "Retrospective year-in-review article covering past events rather than breaking news."
+      },
+      "url:https://www.football365.com/news/myles-lewis-skelly-will-not-join-man-utd-from-arsenal-in-january": {
+        "title": "Myles Lewis-Skelly reaches decision on joining Man Utd from Arsenal in January",
+        "link": "https://www.football365.com/news/myles-lewis-skelly-will-not-join-man-utd-from-arsenal-in-january",
+        "rejections": 2,
+        "reason": "Speculative report about a young player's radar interest and a potential January move without concrete bids or agreement."
+      },
+      "title:myles lewis-skelly reaches decision on joining man utd from arsenal in january": {
+        "title": "Myles Lewis-Skelly reaches decision on joining Man Utd from Arsenal in January",
+        "link": "https://www.football365.com/news/myles-lewis-skelly-will-not-join-man-utd-from-arsenal-in-january",
+        "rejections": 2,
+        "reason": "Speculative report about a young player's radar interest and a potential January move without concrete bids or agreement."
       }
     }
   },
