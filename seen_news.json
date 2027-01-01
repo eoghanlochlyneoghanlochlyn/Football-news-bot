@@ -32622,18 +32622,60 @@
         "last_reason": "Describes general ticket demand and high resale prices for a Copa del Rey match rather than a major sporting news development."
       },
       "url:https://as.com/futbol/primera/el-getafe-llega-al-bernabeu-sin-refuerzos-f202701-n": {
-        "count": 1,
+        "count": 2,
         "title": "El Getafe llega al Bernabéu sin refuerzos",
         "link": "https://as.com/futbol/primera/el-getafe-llega-al-bernabeu-sin-refuerzos-f202701-n",
-        "last_score": 40,
-        "last_reason": "Routine preview/commentary noting that Getafe has not made any new signings yet when opening the winter transfer window."
+        "last_score": 45,
+        "last_reason": "Routine match preview and squad status update prior to a fixture, lacking significant standalone news value."
       },
       "title:el getafe llega al bernabéu sin refuerzos": {
-        "count": 1,
+        "count": 2,
         "title": "El Getafe llega al Bernabéu sin refuerzos",
         "link": "https://as.com/futbol/primera/el-getafe-llega-al-bernabeu-sin-refuerzos-f202701-n",
-        "last_score": 40,
-        "last_reason": "Routine preview/commentary noting that Getafe has not made any new signings yet when opening the winter transfer window."
+        "last_score": 45,
+        "last_reason": "Routine match preview and squad status update prior to a fixture, lacking significant standalone news value."
+      },
+      "url:https://www.footballfancast.com/man-united-transfers-inter-milan-benjamin-pavard": {
+        "count": 1,
+        "title": "Man United open talks for World Cup winner as new 'priority target' emerges",
+        "link": "https://www.footballfancast.com/man-united-transfers-inter-milan-benjamin-pavard",
+        "last_score": 48,
+        "last_reason": "Vague transfer speculation lacking specific names and concrete negotiation details."
+      },
+      "title:man united open talks for world cup winner as new priority target emerges": {
+        "count": 1,
+        "title": "Man United open talks for World Cup winner as new 'priority target' emerges",
+        "link": "https://www.footballfancast.com/man-united-transfers-inter-milan-benjamin-pavard",
+        "last_score": 48,
+        "last_reason": "Vague transfer speculation lacking specific names and concrete negotiation details."
+      },
+      "url:https://www.caughtoffside.com/2027/01/01/chelsea-man-united-and-liverpool-battle-for-frustrated-20-year-old-england-international": {
+        "count": 1,
+        "title": "Chelsea, Man United and Liverpool battle for frustrated 20-year-old England international",
+        "link": "https://www.caughtoffside.com/2027/01/01/chelsea-man-united-and-liverpool-battle-for-frustrated-20-year-old-england-international",
+        "last_score": 68,
+        "last_reason": "Routine speculation regarding monitoring a player's frustration and potential interest from multiple clubs ahead of the transfer window."
+      },
+      "title:chelsea man united and liverpool battle for frustrated 20-year-old england international": {
+        "count": 1,
+        "title": "Chelsea, Man United and Liverpool battle for frustrated 20-year-old England international",
+        "link": "https://www.caughtoffside.com/2027/01/01/chelsea-man-united-and-liverpool-battle-for-frustrated-20-year-old-england-international",
+        "last_score": 68,
+        "last_reason": "Routine speculation regarding monitoring a player's frustration and potential interest from multiple clubs ahead of the transfer window."
+      },
+      "url:https://football-italia.net/napoli-2026-in-review-contes-exit-centenary": {
+        "count": 1,
+        "title": "Napoli: 2026 in review – Conte’s exit and a difficult centenary year",
+        "link": "https://football-italia.net/napoli-2026-in-review-contes-exit-centenary",
+        "last_score": 50,
+        "last_reason": "An evergreen year-in-review summary article looking back at past events rather than reporting breaking or immediate news."
+      },
+      "title:napoli 2026 in review – contes exit and a difficult centenary year": {
+        "count": 1,
+        "title": "Napoli: 2026 in review – Conte’s exit and a difficult centenary year",
+        "link": "https://football-italia.net/napoli-2026-in-review-contes-exit-centenary",
+        "last_score": 50,
+        "last_reason": "An evergreen year-in-review summary article looking back at past events rather than reporting breaking or immediate news."
       }
     },
     "blacklist": {
@@ -59810,6 +59852,18 @@
         "link": "https://as.com/futbol/copa_del_rey/locura-en-la-vila-de-gracia-f202701-n",
         "rejections": 2,
         "reason": "Describes general ticket demand and high resale prices for a Copa del Rey match rather than a major sporting news development."
+      },
+      "url:https://as.com/futbol/primera/el-getafe-llega-al-bernabeu-sin-refuerzos-f202701-n": {
+        "title": "El Getafe llega al Bernabéu sin refuerzos",
+        "link": "https://as.com/futbol/primera/el-getafe-llega-al-bernabeu-sin-refuerzos-f202701-n",
+        "rejections": 2,
+        "reason": "Routine match preview and squad status update prior to a fixture, lacking significant standalone news value."
+      },
+      "title:el getafe llega al bernabéu sin refuerzos": {
+        "title": "El Getafe llega al Bernabéu sin refuerzos",
+        "link": "https://as.com/futbol/primera/el-getafe-llega-al-bernabeu-sin-refuerzos-f202701-n",
+        "rejections": 2,
+        "reason": "Routine match preview and squad status update prior to a fixture, lacking significant standalone news value."
       }
     }
   },
@@ -62136,5 +62190,12 @@
     "source": "AS - Real Madrid",
     "published": "2027-01-01T17:34:28+00:00",
     "sent_at": "2027-01-01T17:51:14.088743+00:00"
+  },
+  "https://www.football365.com/news/man-utd-open-talks-benjamin-pavard": {
+    "title": "Man Utd ‘open talks’ to sign Benjamin Pavard as France defender responds",
+    "normalized_title": "man utd open talks to sign benjamin pavard as france defender responds",
+    "source": "Football365",
+    "published": "2027-01-01T17:59:14+00:00",
+    "sent_at": "2027-01-01T18:01:28.884648+00:00"
   }
 }
