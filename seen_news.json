@@ -32916,18 +32916,18 @@
         "last_reason": "Routine match preview article including predictions, lineups, and tactics."
       },
       "url:https://frenchfootballweekly.com/2027/01/01/man-city-an-old-photo-of-donnarumma-with-the-inter-jersey-ignites-the-transfer-window": {
-        "count": 1,
+        "count": 2,
         "title": "Man City: an old photo of Donnarumma with the Inter jersey ignites the transfer window",
         "link": "https://frenchfootballweekly.com/2027/01/01/man-city-an-old-photo-of-donnarumma-with-the-inter-jersey-ignites-the-transfer-window",
-        "last_score": 38,
-        "last_reason": "Based purely on an old resurfaced photograph rather than concrete transfer negotiations or confirmed developments."
+        "last_score": 23,
+        "last_reason": "The story is based on an old photo and social media speculation rather than a genuine transfer development or official news."
       },
       "title:man city an old photo of donnarumma with the inter jersey ignites the transfer window": {
-        "count": 1,
+        "count": 2,
         "title": "Man City: an old photo of Donnarumma with the Inter jersey ignites the transfer window",
         "link": "https://frenchfootballweekly.com/2027/01/01/man-city-an-old-photo-of-donnarumma-with-the-inter-jersey-ignites-the-transfer-window",
-        "last_score": 38,
-        "last_reason": "Based purely on an old resurfaced photograph rather than concrete transfer negotiations or confirmed developments."
+        "last_score": 23,
+        "last_reason": "The story is based on an old photo and social media speculation rather than a genuine transfer development or official news."
       }
     },
     "blacklist": {
@@ -60356,6 +60356,18 @@
         "link": "https://thehardtackle.com/round-up/2027/01/02/bournemouth-vs-aston-villa-preview-prediction-probable-lineups-tactics-team-news-key-stats",
         "rejections": 2,
         "reason": "Routine match preview article including predictions, lineups, and tactics."
+      },
+      "url:https://frenchfootballweekly.com/2027/01/01/man-city-an-old-photo-of-donnarumma-with-the-inter-jersey-ignites-the-transfer-window": {
+        "title": "Man City: an old photo of Donnarumma with the Inter jersey ignites the transfer window",
+        "link": "https://frenchfootballweekly.com/2027/01/01/man-city-an-old-photo-of-donnarumma-with-the-inter-jersey-ignites-the-transfer-window",
+        "rejections": 2,
+        "reason": "The story is based on an old photo and social media speculation rather than a genuine transfer development or official news."
+      },
+      "title:man city an old photo of donnarumma with the inter jersey ignites the transfer window": {
+        "title": "Man City: an old photo of Donnarumma with the Inter jersey ignites the transfer window",
+        "link": "https://frenchfootballweekly.com/2027/01/01/man-city-an-old-photo-of-donnarumma-with-the-inter-jersey-ignites-the-transfer-window",
+        "rejections": 2,
+        "reason": "The story is based on an old photo and social media speculation rather than a genuine transfer development or official news."
       }
     }
   },
