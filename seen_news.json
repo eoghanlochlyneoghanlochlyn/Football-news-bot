@@ -32258,18 +32258,32 @@
         "last_reason": "Vague transfer speculation regarding Darwin Nunez without concrete offers or confirmed agreements."
       },
       "url:https://www.fourfourtwo.com/team/new-issue-eric-cantona-exclusive-i-regret-nothing-from-my-career-plus-alan-shearer-looks-back-on-his-goals-michael-owen-and-harry-redknapp-on-crossing-divides-on-the-road-with-non-leagues-biggest-character-also-brad-friedel-answers-your-questions": {
-        "count": 1,
+        "count": 2,
         "title": "NEW ISSUE: Eric Cantona Exclusive: I regret nothing from my career PLUS Alan Shearer looks back on his goals, Michael Owen and Harry Redknapp on crossing divides, on the road with non league's biggest character. ALSO Brad Friedel answers your questions",
         "link": "https://www.fourfourtwo.com/team/new-issue-eric-cantona-exclusive-i-regret-nothing-from-my-career-plus-alan-shearer-looks-back-on-his-goals-michael-owen-and-harry-redknapp-on-crossing-divides-on-the-road-with-non-leagues-biggest-character-also-brad-friedel-answers-your-questions",
-        "last_score": 10,
-        "last_reason": "Promotional content for a magazine issue featuring retrospective interviews, not hard news."
+        "last_score": 15,
+        "last_reason": "Promotional content for a magazine issue and retrospective interviews, which falls under routine promotional or opinion material."
       },
       "title:new issue eric cantona exclusive i regret nothing from my career plus alan shearer looks back on his goals michael owen and harry redknapp on crossing divides on the road with non leagues biggest character also brad friedel answers your questions": {
-        "count": 1,
+        "count": 2,
         "title": "NEW ISSUE: Eric Cantona Exclusive: I regret nothing from my career PLUS Alan Shearer looks back on his goals, Michael Owen and Harry Redknapp on crossing divides, on the road with non league's biggest character. ALSO Brad Friedel answers your questions",
         "link": "https://www.fourfourtwo.com/team/new-issue-eric-cantona-exclusive-i-regret-nothing-from-my-career-plus-alan-shearer-looks-back-on-his-goals-michael-owen-and-harry-redknapp-on-crossing-divides-on-the-road-with-non-leagues-biggest-character-also-brad-friedel-answers-your-questions",
-        "last_score": 10,
-        "last_reason": "Promotional content for a magazine issue featuring retrospective interviews, not hard news."
+        "last_score": 15,
+        "last_reason": "Promotional content for a magazine issue and retrospective interviews, which falls under routine promotional or opinion material."
+      },
+      "url:https://thehardtackle.com/round-up/2027/01/01/brighton-vs-manchester-united-preview-prediction-probable-lineups-tactics-team-news-key-stats": {
+        "count": 1,
+        "title": "Brighton vs Manchester United Preview: Prediction, Probable Lineups, Tactics, Team News & Key Stats",
+        "link": "https://thehardtackle.com/round-up/2027/01/01/brighton-vs-manchester-united-preview-prediction-probable-lineups-tactics-team-news-key-stats",
+        "last_score": 18,
+        "last_reason": "This is a routine match preview containing predictions, probable lineups, and tactics, which is explicitly excluded from publication."
+      },
+      "title:brighton vs manchester united preview prediction probable lineups tactics team news & key stats": {
+        "count": 1,
+        "title": "Brighton vs Manchester United Preview: Prediction, Probable Lineups, Tactics, Team News & Key Stats",
+        "link": "https://thehardtackle.com/round-up/2027/01/01/brighton-vs-manchester-united-preview-prediction-probable-lineups-tactics-team-news-key-stats",
+        "last_score": 18,
+        "last_reason": "This is a routine match preview containing predictions, probable lineups, and tactics, which is explicitly excluded from publication."
       }
     },
     "blacklist": {
@@ -59134,6 +59148,18 @@
         "link": "https://www.football365.com/news/darwin-nunez-manchester-united-al-hilal-january-transfer-latest",
         "rejections": 2,
         "reason": "Vague transfer speculation regarding Darwin Nunez without concrete offers or confirmed agreements."
+      },
+      "url:https://www.fourfourtwo.com/team/new-issue-eric-cantona-exclusive-i-regret-nothing-from-my-career-plus-alan-shearer-looks-back-on-his-goals-michael-owen-and-harry-redknapp-on-crossing-divides-on-the-road-with-non-leagues-biggest-character-also-brad-friedel-answers-your-questions": {
+        "title": "NEW ISSUE: Eric Cantona Exclusive: I regret nothing from my career PLUS Alan Shearer looks back on his goals, Michael Owen and Harry Redknapp on crossing divides, on the road with non league's biggest character. ALSO Brad Friedel answers your questions",
+        "link": "https://www.fourfourtwo.com/team/new-issue-eric-cantona-exclusive-i-regret-nothing-from-my-career-plus-alan-shearer-looks-back-on-his-goals-michael-owen-and-harry-redknapp-on-crossing-divides-on-the-road-with-non-leagues-biggest-character-also-brad-friedel-answers-your-questions",
+        "rejections": 2,
+        "reason": "Promotional content for a magazine issue and retrospective interviews, which falls under routine promotional or opinion material."
+      },
+      "title:new issue eric cantona exclusive i regret nothing from my career plus alan shearer looks back on his goals michael owen and harry redknapp on crossing divides on the road with non leagues biggest character also brad friedel answers your questions": {
+        "title": "NEW ISSUE: Eric Cantona Exclusive: I regret nothing from my career PLUS Alan Shearer looks back on his goals, Michael Owen and Harry Redknapp on crossing divides, on the road with non league's biggest character. ALSO Brad Friedel answers your questions",
+        "link": "https://www.fourfourtwo.com/team/new-issue-eric-cantona-exclusive-i-regret-nothing-from-my-career-plus-alan-shearer-looks-back-on-his-goals-michael-owen-and-harry-redknapp-on-crossing-divides-on-the-road-with-non-leagues-biggest-character-also-brad-friedel-answers-your-questions",
+        "rejections": 2,
+        "reason": "Promotional content for a magazine issue and retrospective interviews, which falls under routine promotional or opinion material."
       }
     }
   },
