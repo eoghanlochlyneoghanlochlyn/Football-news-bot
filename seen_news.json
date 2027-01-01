@@ -31390,18 +31390,32 @@
         "last_reason": "The report concerns routine transfer speculation and vague interest without a confirmed bid, signed contract, or decisive negotiation."
       },
       "url:https://www.bbc.co.uk/sport/football/articles/cknvv58z779mo": {
-        "count": 1,
+        "count": 2,
         "title": "Which striker is top priority? FPL gameweek 19 dilemmas",
         "link": "https://www.bbc.co.uk/sport/football/articles/cknvv58z779mo",
         "last_score": 10,
-        "last_reason": "Fantasy Premier League content and advice are excluded from publication."
+        "last_reason": "This is a Fantasy Premier League advice article, which falls under excluded content such as fantasy football and generic opinion."
       },
       "title:which striker is top priority fpl gameweek 19 dilemmas": {
-        "count": 1,
+        "count": 2,
         "title": "Which striker is top priority? FPL gameweek 19 dilemmas",
         "link": "https://www.bbc.co.uk/sport/football/articles/cknvv58z779mo",
         "last_score": 10,
-        "last_reason": "Fantasy Premier League content and advice are excluded from publication."
+        "last_reason": "This is a Fantasy Premier League advice article, which falls under excluded content such as fantasy football and generic opinion."
+      },
+      "url:https://football-italia.net/capello-previews-2027-serie-a-biggest-clubs": {
+        "count": 1,
+        "title": "Capello previews 2027 for Serie A’s biggest clubs and says only one thing can stop Lazio",
+        "link": "https://football-italia.net/capello-previews-2027-serie-a-biggest-clubs",
+        "last_score": 35,
+        "last_reason": "This is a general expert opinion and preview column by Fabio Capello, which does not constitute a major club decision, official transfer, or breaking news event."
+      },
+      "title:capello previews 2027 for serie as biggest clubs and says only one thing can stop lazio": {
+        "count": 1,
+        "title": "Capello previews 2027 for Serie A’s biggest clubs and says only one thing can stop Lazio",
+        "link": "https://football-italia.net/capello-previews-2027-serie-a-biggest-clubs",
+        "last_score": 35,
+        "last_reason": "This is a general expert opinion and preview column by Fabio Capello, which does not constitute a major club decision, official transfer, or breaking news event."
       }
     },
     "blacklist": {
@@ -57534,6 +57548,18 @@
         "link": "https://www.footballfancast.com/emery-green-lights-aston-villa-move-abde-ezzalzouli-lowball-offer-made",
         "rejections": 2,
         "reason": "The report concerns routine transfer speculation and vague interest without a confirmed bid, signed contract, or decisive negotiation."
+      },
+      "url:https://www.bbc.co.uk/sport/football/articles/cknvv58z779mo": {
+        "title": "Which striker is top priority? FPL gameweek 19 dilemmas",
+        "link": "https://www.bbc.co.uk/sport/football/articles/cknvv58z779mo",
+        "rejections": 2,
+        "reason": "This is a Fantasy Premier League advice article, which falls under excluded content such as fantasy football and generic opinion."
+      },
+      "title:which striker is top priority fpl gameweek 19 dilemmas": {
+        "title": "Which striker is top priority? FPL gameweek 19 dilemmas",
+        "link": "https://www.bbc.co.uk/sport/football/articles/cknvv58z779mo",
+        "rejections": 2,
+        "reason": "This is a Fantasy Premier League advice article, which falls under excluded content such as fantasy football and generic opinion."
       }
     }
   },
