@@ -32580,32 +32580,32 @@
         "last_reason": "Routine transfer speculation regarding a rejected enquiry without a completed deal or bid."
       },
       "url:https://www.caughtoffside.com/2027/01/01/tottenham-handed-major-transfer-concern-as-euro-giants-make-enquiry-for-key-star": {
-        "count": 1,
+        "count": 2,
         "title": "Tottenham handed major transfer concern as Euro giants make enquiry for key star",
         "link": "https://www.caughtoffside.com/2027/01/01/tottenham-handed-major-transfer-concern-as-euro-giants-make-enquiry-for-key-star",
-        "last_score": 65,
-        "last_reason": "Vague transfer interest and exploratory enquiries without a confirmed bid or advanced negotiation do not meet the publication threshold."
+        "last_score": 60,
+        "last_reason": "Vague transfer interest and inquiries without any concrete bid or advanced negotiation."
       },
       "title:tottenham handed major transfer concern as euro giants make enquiry for key star": {
-        "count": 1,
+        "count": 2,
         "title": "Tottenham handed major transfer concern as Euro giants make enquiry for key star",
         "link": "https://www.caughtoffside.com/2027/01/01/tottenham-handed-major-transfer-concern-as-euro-giants-make-enquiry-for-key-star",
-        "last_score": 65,
-        "last_reason": "Vague transfer interest and exploratory enquiries without a confirmed bid or advanced negotiation do not meet the publication threshold."
+        "last_score": 60,
+        "last_reason": "Vague transfer interest and inquiries without any concrete bid or advanced negotiation."
       },
       "url:https://www.101greatgoals.com/football/al-nassr-vs-al-hilal-live-watch-video-mandash-cristiano-ronaldo-goal-saudi-pro-league-martinelli": {
-        "count": 1,
+        "count": 2,
         "title": "Al Nassr vs Al Hilal live: Watch Mandash goal for visitors and Cristiano Ronaldo misses",
         "link": "https://www.101greatgoals.com/football/al-nassr-vs-al-hilal-live-watch-video-mandash-cristiano-ronaldo-goal-saudi-pro-league-martinelli",
         "last_score": 48,
-        "last_reason": "This is a live-event match coverage update rather than a major standalone news story."
+        "last_reason": "Live match reporting and in-game updates are excluded per channel guidelines."
       },
       "title:al nassr vs al hilal live watch mandash goal for visitors and cristiano ronaldo misses": {
-        "count": 1,
+        "count": 2,
         "title": "Al Nassr vs Al Hilal live: Watch Mandash goal for visitors and Cristiano Ronaldo misses",
         "link": "https://www.101greatgoals.com/football/al-nassr-vs-al-hilal-live-watch-video-mandash-cristiano-ronaldo-goal-saudi-pro-league-martinelli",
         "last_score": 48,
-        "last_reason": "This is a live-event match coverage update rather than a major standalone news story."
+        "last_reason": "Live match reporting and in-game updates are excluded per channel guidelines."
       }
     },
     "blacklist": {
@@ -59734,6 +59734,30 @@
         "link": "https://frenchfootballweekly.com/2027/01/01/winter-transfer-window-five-flops-for-om",
         "rejections": 2,
         "reason": "This is a generic opinion or retrospective piece about past winter transfer window flops rather than a concrete news event."
+      },
+      "url:https://www.caughtoffside.com/2027/01/01/tottenham-handed-major-transfer-concern-as-euro-giants-make-enquiry-for-key-star": {
+        "title": "Tottenham handed major transfer concern as Euro giants make enquiry for key star",
+        "link": "https://www.caughtoffside.com/2027/01/01/tottenham-handed-major-transfer-concern-as-euro-giants-make-enquiry-for-key-star",
+        "rejections": 2,
+        "reason": "Vague transfer interest and inquiries without any concrete bid or advanced negotiation."
+      },
+      "title:tottenham handed major transfer concern as euro giants make enquiry for key star": {
+        "title": "Tottenham handed major transfer concern as Euro giants make enquiry for key star",
+        "link": "https://www.caughtoffside.com/2027/01/01/tottenham-handed-major-transfer-concern-as-euro-giants-make-enquiry-for-key-star",
+        "rejections": 2,
+        "reason": "Vague transfer interest and inquiries without any concrete bid or advanced negotiation."
+      },
+      "url:https://www.101greatgoals.com/football/al-nassr-vs-al-hilal-live-watch-video-mandash-cristiano-ronaldo-goal-saudi-pro-league-martinelli": {
+        "title": "Al Nassr vs Al Hilal live: Watch Mandash goal for visitors and Cristiano Ronaldo misses",
+        "link": "https://www.101greatgoals.com/football/al-nassr-vs-al-hilal-live-watch-video-mandash-cristiano-ronaldo-goal-saudi-pro-league-martinelli",
+        "rejections": 2,
+        "reason": "Live match reporting and in-game updates are excluded per channel guidelines."
+      },
+      "title:al nassr vs al hilal live watch mandash goal for visitors and cristiano ronaldo misses": {
+        "title": "Al Nassr vs Al Hilal live: Watch Mandash goal for visitors and Cristiano Ronaldo misses",
+        "link": "https://www.101greatgoals.com/football/al-nassr-vs-al-hilal-live-watch-video-mandash-cristiano-ronaldo-goal-saudi-pro-league-martinelli",
+        "rejections": 2,
+        "reason": "Live match reporting and in-game updates are excluded per channel guidelines."
       }
     }
   },
