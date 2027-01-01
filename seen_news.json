@@ -31418,32 +31418,32 @@
         "last_reason": "Generic pundit opinion and predictions piece by Fabio Capello."
       },
       "url:https://www.fourfourtwo.com/person/chelsea-sent-my-agent-fernando-torres-contract-by-mistake-david-luiz-on-his-chaotic-deadline-day-move-to-chelsea": {
-        "count": 1,
+        "count": 2,
         "title": "David Luiz reveals the extraordinary mix-up in his Chelsea transfer",
         "link": "https://www.fourfourtwo.com/person/chelsea-sent-my-agent-fernando-torres-contract-by-mistake-david-luiz-on-his-chaotic-deadline-day-move-to-chelsea",
-        "last_score": 68,
-        "last_reason": "Retrospective interview anecdote about a past transfer rather than breaking news."
+        "last_score": 43,
+        "last_reason": "Retrospective interview about a past transfer containing no new developments or urgent news."
       },
       "title:david luiz reveals the extraordinary mix-up in his chelsea transfer": {
-        "count": 1,
+        "count": 2,
         "title": "David Luiz reveals the extraordinary mix-up in his Chelsea transfer",
         "link": "https://www.fourfourtwo.com/person/chelsea-sent-my-agent-fernando-torres-contract-by-mistake-david-luiz-on-his-chaotic-deadline-day-move-to-chelsea",
-        "last_score": 68,
-        "last_reason": "Retrospective interview anecdote about a past transfer rather than breaking news."
+        "last_score": 43,
+        "last_reason": "Retrospective interview about a past transfer containing no new developments or urgent news."
       },
       "url:https://www.football365.com/news/ben-white-will-not-join-man-utd-from-arsenal-in-january": {
-        "count": 1,
+        "count": 2,
         "title": "Ben White reaches decision on joining Man Utd from Arsenal in January",
         "link": "https://www.football365.com/news/ben-white-will-not-join-man-utd-from-arsenal-in-january",
         "last_score": 48,
-        "last_reason": "Vague transfer speculation lacking concrete developments or official confirmation."
+        "last_reason": "Vague transfer speculation regarding interest from Manchester United in an Arsenal player without confirmed bids or decisive negotiations."
       },
       "title:ben white reaches decision on joining man utd from arsenal in january": {
-        "count": 1,
+        "count": 2,
         "title": "Ben White reaches decision on joining Man Utd from Arsenal in January",
         "link": "https://www.football365.com/news/ben-white-will-not-join-man-utd-from-arsenal-in-january",
         "last_score": 48,
-        "last_reason": "Vague transfer speculation lacking concrete developments or official confirmation."
+        "last_reason": "Vague transfer speculation regarding interest from Manchester United in an Arsenal player without confirmed bids or decisive negotiations."
       }
     },
     "blacklist": {
@@ -57600,6 +57600,30 @@
         "link": "https://football-italia.net/capello-previews-2027-serie-a-biggest-clubs",
         "rejections": 2,
         "reason": "Generic pundit opinion and predictions piece by Fabio Capello."
+      },
+      "url:https://www.fourfourtwo.com/person/chelsea-sent-my-agent-fernando-torres-contract-by-mistake-david-luiz-on-his-chaotic-deadline-day-move-to-chelsea": {
+        "title": "David Luiz reveals the extraordinary mix-up in his Chelsea transfer",
+        "link": "https://www.fourfourtwo.com/person/chelsea-sent-my-agent-fernando-torres-contract-by-mistake-david-luiz-on-his-chaotic-deadline-day-move-to-chelsea",
+        "rejections": 2,
+        "reason": "Retrospective interview about a past transfer containing no new developments or urgent news."
+      },
+      "title:david luiz reveals the extraordinary mix-up in his chelsea transfer": {
+        "title": "David Luiz reveals the extraordinary mix-up in his Chelsea transfer",
+        "link": "https://www.fourfourtwo.com/person/chelsea-sent-my-agent-fernando-torres-contract-by-mistake-david-luiz-on-his-chaotic-deadline-day-move-to-chelsea",
+        "rejections": 2,
+        "reason": "Retrospective interview about a past transfer containing no new developments or urgent news."
+      },
+      "url:https://www.football365.com/news/ben-white-will-not-join-man-utd-from-arsenal-in-january": {
+        "title": "Ben White reaches decision on joining Man Utd from Arsenal in January",
+        "link": "https://www.football365.com/news/ben-white-will-not-join-man-utd-from-arsenal-in-january",
+        "rejections": 2,
+        "reason": "Vague transfer speculation regarding interest from Manchester United in an Arsenal player without confirmed bids or decisive negotiations."
+      },
+      "title:ben white reaches decision on joining man utd from arsenal in january": {
+        "title": "Ben White reaches decision on joining Man Utd from Arsenal in January",
+        "link": "https://www.football365.com/news/ben-white-will-not-join-man-utd-from-arsenal-in-january",
+        "rejections": 2,
+        "reason": "Vague transfer speculation regarding interest from Manchester United in an Arsenal player without confirmed bids or decisive negotiations."
       }
     }
   },
