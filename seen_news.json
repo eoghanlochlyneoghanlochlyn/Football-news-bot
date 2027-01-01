@@ -31990,6 +31990,20 @@
         "link": "https://www.fourfourtwo.com/person/coaches-managers/i-was-only-relegated-once-in-my-final-year-at-burnley-when-i-didnt-make-a-league-appearance-phil-bardsley-looks-back-on-over-10-years-in-the-top-flight-and-the-wembley-final-he-wishes-he-could-have-played-in",
         "last_score": 20,
         "last_reason": "Retrospective player interview and career lookback, lacking current hard news or significant competitive development."
+      },
+      "url:https://as.com/futbol/videos/el-aviso-de-casillas-que-podria-tambalear-laliga-otro-lamine-yamal-f202701-v": {
+        "count": 1,
+        "title": "El aviso de Casillas que podría tambalear LaLiga: otro Lamine Yamal...",
+        "link": "https://as.com/futbol/videos/el-aviso-de-casillas-que-podria-tambalear-laliga-otro-lamine-yamal-f202701-v",
+        "last_score": 20,
+        "last_reason": "Generic opinion and YouTube commentary piece lacking concrete news value."
+      },
+      "title:el aviso de casillas que podría tambalear laliga otro lamine yamal": {
+        "count": 1,
+        "title": "El aviso de Casillas que podría tambalear LaLiga: otro Lamine Yamal...",
+        "link": "https://as.com/futbol/videos/el-aviso-de-casillas-que-podria-tambalear-laliga-otro-lamine-yamal-f202701-v",
+        "last_score": 20,
+        "last_reason": "Generic opinion and YouTube commentary piece lacking concrete news value."
       }
     },
     "blacklist": {
@@ -58641,13 +58655,6 @@
       }
     }
   },
-  "https://www.caughtoffside.com/2026/12/25/chelsea-consider-ambitious-move-for-23-year-old-bundesliga-ace-after-impressive-development": {
-    "title": "Chelsea consider ambitious move for 23-year-old Bundesliga ace after impressive development",
-    "normalized_title": "chelsea consider ambitious move for 23-year-old bundesliga ace after impressive development",
-    "source": "CaughtOffside",
-    "published": "2026-12-25T13:00:00+00:00",
-    "sent_at": "2026-12-25T13:11:08.119339+00:00"
-  },
   "https://frenchfootballweekly.com/2026/12/25/fc-barcelona-pau-cubarsi-broke-joan-garcias-nose": {
     "title": "FC Barcelona: Pau Cubarsi broke Joan Garcia’s nose",
     "normalized_title": "fc barcelona pau cubarsi broke joan garcias nose",
@@ -60915,5 +60922,19 @@
     "source": "CaughtOffside",
     "published": "2027-01-01T13:09:09+00:00",
     "sent_at": "2027-01-01T13:11:07.914907+00:00"
+  },
+  "https://as.com/futbol/primera/el-bernabeu-infinito-esta-cerca-f202701-n": {
+    "title": "El Bernabéu Infinito está cerca",
+    "normalized_title": "el bernabéu infinito está cerca",
+    "source": "AS - Real Madrid",
+    "published": "2027-01-01T13:12:51+00:00",
+    "sent_at": "2027-01-01T13:16:06.517065+00:00"
+  },
+  "https://www.football365.com/news/lamine-camara-chooses-between-liverpool-chelsea-deal-agreed": {
+    "title": "Lamine Camara chooses between Liverpool and Chelsea with deal AGREED",
+    "normalized_title": "lamine camara chooses between liverpool and chelsea with deal agreed",
+    "source": "Football365",
+    "published": "2027-01-01T13:13:09+00:00",
+    "sent_at": "2027-01-01T13:16:38.563919+00:00"
   }
 }
