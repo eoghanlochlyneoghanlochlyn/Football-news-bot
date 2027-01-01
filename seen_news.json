@@ -32440,18 +32440,32 @@
         "last_reason": "Routine confirmed lineups and team news for a match, which are explicitly excluded from publication."
       },
       "url:https://football-italia.net/juventus-2026-in-review-boardroom-europa": {
-        "count": 1,
+        "count": 2,
         "title": "Juventus: 2026 in review – Boardroom change, Europa League and a December revival",
         "link": "https://football-italia.net/juventus-2026-in-review-boardroom-europa",
         "last_score": 58,
-        "last_reason": "The summary provides an annual review and retrospective of past events rather than immediate breaking news."
+        "last_reason": "This is an annual review or retrospective piece looking back at past events rather than a breaking news story."
       },
       "title:juventus 2026 in review – boardroom change europa league and a december revival": {
-        "count": 1,
+        "count": 2,
         "title": "Juventus: 2026 in review – Boardroom change, Europa League and a December revival",
         "link": "https://football-italia.net/juventus-2026-in-review-boardroom-europa",
         "last_score": 58,
-        "last_reason": "The summary provides an annual review and retrospective of past events rather than immediate breaking news."
+        "last_reason": "This is an annual review or retrospective piece looking back at past events rather than a breaking news story."
+      },
+      "url:https://as.com/futbol/primera/espanyol-barcelona-tv-horario-y-como-ver-laliga-ea-sports-online-f202701-n": {
+        "count": 1,
+        "title": "Espanyol - Barcelona: TV, horario y cómo ver LaLiga EA Sports online",
+        "link": "https://as.com/futbol/primera/espanyol-barcelona-tv-horario-y-como-ver-laliga-ea-sports-online-f202701-n",
+        "last_score": 18,
+        "last_reason": "This is a routine match guide and TV schedule preview, which is explicitly excluded from publication."
+      },
+      "title:espanyol - barcelona tv horario y cómo ver laliga ea sports online": {
+        "count": 1,
+        "title": "Espanyol - Barcelona: TV, horario y cómo ver LaLiga EA Sports online",
+        "link": "https://as.com/futbol/primera/espanyol-barcelona-tv-horario-y-como-ver-laliga-ea-sports-online-f202701-n",
+        "last_score": 18,
+        "last_reason": "This is a routine match guide and TV schedule preview, which is explicitly excluded from publication."
       }
     },
     "blacklist": {
@@ -59472,6 +59486,18 @@
         "link": "https://www.101greatgoals.com/football/al-hazem-vs-al-nassr-live-line-ups-cristiano-ronaldo-teams-where-to-watch-saudi-pro-league-tv-channel-live-online-stream",
         "rejections": 2,
         "reason": "Routine confirmed lineups and team news for a match, which are explicitly excluded from publication."
+      },
+      "url:https://football-italia.net/juventus-2026-in-review-boardroom-europa": {
+        "title": "Juventus: 2026 in review – Boardroom change, Europa League and a December revival",
+        "link": "https://football-italia.net/juventus-2026-in-review-boardroom-europa",
+        "rejections": 2,
+        "reason": "This is an annual review or retrospective piece looking back at past events rather than a breaking news story."
+      },
+      "title:juventus 2026 in review – boardroom change europa league and a december revival": {
+        "title": "Juventus: 2026 in review – Boardroom change, Europa League and a December revival",
+        "link": "https://football-italia.net/juventus-2026-in-review-boardroom-europa",
+        "rejections": 2,
+        "reason": "This is an annual review or retrospective piece looking back at past events rather than a breaking news story."
       }
     }
   },
