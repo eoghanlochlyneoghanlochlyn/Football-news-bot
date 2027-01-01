@@ -32762,18 +32762,18 @@
         "last_reason": "Routine match result summary."
       },
       "url:https://www.footballfancast.com/lamine-camara-dreaming-of-joining-liverpool-new-years-day-update": {
-        "count": 1,
+        "count": 2,
         "title": "41-cap star dreaming of joining Liverpool after New Year's Day update",
         "link": "https://www.footballfancast.com/lamine-camara-dreaming-of-joining-liverpool-new-years-day-update",
-        "last_score": 58,
-        "last_reason": "Vague transfer speculation and unverified player interest lacking concrete official negotiations or bids."
+        "last_score": 53,
+        "last_reason": "The summary relies on speculation and vague interest rather than confirmed bids, negotiations, or signed contracts."
       },
       "title:41-cap star dreaming of joining liverpool after new years day update": {
-        "count": 1,
+        "count": 2,
         "title": "41-cap star dreaming of joining Liverpool after New Year's Day update",
         "link": "https://www.footballfancast.com/lamine-camara-dreaming-of-joining-liverpool-new-years-day-update",
-        "last_score": 58,
-        "last_reason": "Vague transfer speculation and unverified player interest lacking concrete official negotiations or bids."
+        "last_score": 53,
+        "last_reason": "The summary relies on speculation and vague interest rather than confirmed bids, negotiations, or signed contracts."
       }
     },
     "blacklist": {
@@ -60070,6 +60070,18 @@
         "link": "https://www.101greatgoals.com/football/al-nassr-al-hilal-report-result-goals-video-highlights-mandash-goal-cristiano-ronaldo",
         "rejections": 2,
         "reason": "Routine match result summary."
+      },
+      "url:https://www.footballfancast.com/lamine-camara-dreaming-of-joining-liverpool-new-years-day-update": {
+        "title": "41-cap star dreaming of joining Liverpool after New Year's Day update",
+        "link": "https://www.footballfancast.com/lamine-camara-dreaming-of-joining-liverpool-new-years-day-update",
+        "rejections": 2,
+        "reason": "The summary relies on speculation and vague interest rather than confirmed bids, negotiations, or signed contracts."
+      },
+      "title:41-cap star dreaming of joining liverpool after new years day update": {
+        "title": "41-cap star dreaming of joining Liverpool after New Year's Day update",
+        "link": "https://www.footballfancast.com/lamine-camara-dreaming-of-joining-liverpool-new-years-day-update",
+        "rejections": 2,
+        "reason": "The summary relies on speculation and vague interest rather than confirmed bids, negotiations, or signed contracts."
       }
     }
   },
