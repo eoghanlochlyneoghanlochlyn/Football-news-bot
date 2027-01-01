@@ -30963,32 +30963,32 @@
         "last_reason": "This is routine transfer speculation about a potential winter move without a confirmed bid or agreement."
       },
       "url:https://thehardtackle.com/transfer-news/2027/01/01/everton-table-bid-to-sign-roberto-fernandez-await-response": {
-        "count": 1,
+        "count": 2,
         "title": "Everton table bid to sign Roberto Fernandez, await response",
         "link": "https://thehardtackle.com/transfer-news/2027/01/01/everton-table-bid-to-sign-roberto-fernandez-await-response",
         "last_score": 65,
-        "last_reason": "Routine transfer speculation involving a bid without a confirmed agreement or official signing."
+        "last_reason": "Routine transfer speculation and a submitted bid awaiting a response do not meet the major transfer threshold."
       },
       "title:everton table bid to sign roberto fernandez await response": {
-        "count": 1,
+        "count": 2,
         "title": "Everton table bid to sign Roberto Fernandez, await response",
         "link": "https://thehardtackle.com/transfer-news/2027/01/01/everton-table-bid-to-sign-roberto-fernandez-await-response",
         "last_score": 65,
-        "last_reason": "Routine transfer speculation involving a bid without a confirmed agreement or official signing."
+        "last_reason": "Routine transfer speculation and a submitted bid awaiting a response do not meet the major transfer threshold."
       },
       "url:https://frenchfootballweekly.com/2027/01/01/psg-faces-a-wall-in-its-recruitment-a-time-bomb-threatens-manchester-united": {
-        "count": 1,
+        "count": 2,
         "title": "PSG faces a wall in its recruitment, a time bomb threatens Manchester United",
         "link": "https://frenchfootballweekly.com/2027/01/01/psg-faces-a-wall-in-its-recruitment-a-time-bomb-threatens-manchester-united",
-        "last_score": 58,
-        "last_reason": "Vague opinion piece regarding recruitment challenges without specific official announcements or actionable news."
+        "last_score": 48,
+        "last_reason": "The summary is too vague and lacks concrete factual news regarding a major club decision or official transfer."
       },
       "title:psg faces a wall in its recruitment a time bomb threatens manchester united": {
-        "count": 1,
+        "count": 2,
         "title": "PSG faces a wall in its recruitment, a time bomb threatens Manchester United",
         "link": "https://frenchfootballweekly.com/2027/01/01/psg-faces-a-wall-in-its-recruitment-a-time-bomb-threatens-manchester-united",
-        "last_score": 58,
-        "last_reason": "Vague opinion piece regarding recruitment challenges without specific official announcements or actionable news."
+        "last_score": 48,
+        "last_reason": "The summary is too vague and lacks concrete factual news regarding a major club decision or official transfer."
       }
     },
     "blacklist": {
@@ -56755,6 +56755,30 @@
         "link": "https://thehardtackle.com/transfer-news/2027/01/01/fulham-in-transfer-tussle-to-sign-luka-stojkovic-price-revealed",
         "rejections": 2,
         "reason": "This is routine transfer speculation about a potential winter move without a confirmed bid or agreement."
+      },
+      "url:https://thehardtackle.com/transfer-news/2027/01/01/everton-table-bid-to-sign-roberto-fernandez-await-response": {
+        "title": "Everton table bid to sign Roberto Fernandez, await response",
+        "link": "https://thehardtackle.com/transfer-news/2027/01/01/everton-table-bid-to-sign-roberto-fernandez-await-response",
+        "rejections": 2,
+        "reason": "Routine transfer speculation and a submitted bid awaiting a response do not meet the major transfer threshold."
+      },
+      "title:everton table bid to sign roberto fernandez await response": {
+        "title": "Everton table bid to sign Roberto Fernandez, await response",
+        "link": "https://thehardtackle.com/transfer-news/2027/01/01/everton-table-bid-to-sign-roberto-fernandez-await-response",
+        "rejections": 2,
+        "reason": "Routine transfer speculation and a submitted bid awaiting a response do not meet the major transfer threshold."
+      },
+      "url:https://frenchfootballweekly.com/2027/01/01/psg-faces-a-wall-in-its-recruitment-a-time-bomb-threatens-manchester-united": {
+        "title": "PSG faces a wall in its recruitment, a time bomb threatens Manchester United",
+        "link": "https://frenchfootballweekly.com/2027/01/01/psg-faces-a-wall-in-its-recruitment-a-time-bomb-threatens-manchester-united",
+        "rejections": 2,
+        "reason": "The summary is too vague and lacks concrete factual news regarding a major club decision or official transfer."
+      },
+      "title:psg faces a wall in its recruitment a time bomb threatens manchester united": {
+        "title": "PSG faces a wall in its recruitment, a time bomb threatens Manchester United",
+        "link": "https://frenchfootballweekly.com/2027/01/01/psg-faces-a-wall-in-its-recruitment-a-time-bomb-threatens-manchester-united",
+        "rejections": 2,
+        "reason": "The summary is too vague and lacks concrete factual news regarding a major club decision or official transfer."
       }
     }
   },
