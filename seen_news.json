@@ -32804,32 +32804,46 @@
         "last_reason": "The text contains column-style commentary and references to past events and fiction rather than a formal standalone injury report with confirmed timelines."
       },
       "url:https://www.caughtoffside.com/2027/01/01/manchester-united-eye-22-year-old-winger-after-impressive-13-g-a-campaign": {
-        "count": 1,
+        "count": 2,
         "title": "Manchester United eye 22-year-old winger after impressive 13-G/A campaign",
         "link": "https://www.caughtoffside.com/2027/01/01/manchester-united-eye-22-year-old-winger-after-impressive-13-g-a-campaign",
-        "last_score": 53,
-        "last_reason": "Represents routine transfer speculation and general interest without a confirmed bid or advanced negotiation."
+        "last_score": 48,
+        "last_reason": "Routine transfer speculation regarding Manchester United's interest in a player without a confirmed bid or agreement."
       },
       "title:manchester united eye 22-year-old winger after impressive 13-g/a campaign": {
-        "count": 1,
+        "count": 2,
         "title": "Manchester United eye 22-year-old winger after impressive 13-G/A campaign",
         "link": "https://www.caughtoffside.com/2027/01/01/manchester-united-eye-22-year-old-winger-after-impressive-13-g-a-campaign",
-        "last_score": 53,
-        "last_reason": "Represents routine transfer speculation and general interest without a confirmed bid or advanced negotiation."
+        "last_score": 48,
+        "last_reason": "Routine transfer speculation regarding Manchester United's interest in a player without a confirmed bid or agreement."
       },
       "url:https://football-italia.net/lazio-2026-in-review-gattuso-turns-crisis": {
-        "count": 1,
+        "count": 2,
         "title": "Lazio: 2026 in review – Gattuso turns crisis into a title race",
         "link": "https://football-italia.net/lazio-2026-in-review-gattuso-turns-crisis",
-        "last_score": 40,
-        "last_reason": "An evergreen review of the past year rather than breaking news or a current club decision."
+        "last_score": 35,
+        "last_reason": "An end-of-year review article summarizing past events rather than a breaking news development."
       },
       "title:lazio 2026 in review – gattuso turns crisis into a title race": {
-        "count": 1,
+        "count": 2,
         "title": "Lazio: 2026 in review – Gattuso turns crisis into a title race",
         "link": "https://football-italia.net/lazio-2026-in-review-gattuso-turns-crisis",
-        "last_score": 40,
-        "last_reason": "An evergreen review of the past year rather than breaking news or a current club decision."
+        "last_score": 35,
+        "last_reason": "An end-of-year review article summarizing past events rather than a breaking news development."
+      },
+      "url:https://www.footballfancast.com/arsenal-final-agreement-kenan-yildiz-fresh-direct-talks": {
+        "count": 1,
+        "title": "Arsenal seeking final agreement with 6 foot 2 forward after ''fresh direct talks\"",
+        "link": "https://www.footballfancast.com/arsenal-final-agreement-kenan-yildiz-fresh-direct-talks",
+        "last_score": 38,
+        "last_reason": "Vague transfer speculation lacking specific details on a concrete bid or signed agreement."
+      },
+      "title:arsenal seeking final agreement with 6 foot 2 forward after fresh direct talks": {
+        "count": 1,
+        "title": "Arsenal seeking final agreement with 6 foot 2 forward after ''fresh direct talks\"",
+        "link": "https://www.footballfancast.com/arsenal-final-agreement-kenan-yildiz-fresh-direct-talks",
+        "last_score": 38,
+        "last_reason": "Vague transfer speculation lacking specific details on a concrete bid or signed agreement."
       }
     },
     "blacklist": {
@@ -60150,6 +60164,30 @@
         "link": "https://www.101greatgoals.com/football/premier-league/leeds-vs-everton-live-team-news-line-ups-where-to-watch-tv-channel-online-stream",
         "rejections": 2,
         "reason": "Routine match lineup and team news coverage, which is excluded from publication."
+      },
+      "url:https://www.caughtoffside.com/2027/01/01/manchester-united-eye-22-year-old-winger-after-impressive-13-g-a-campaign": {
+        "title": "Manchester United eye 22-year-old winger after impressive 13-G/A campaign",
+        "link": "https://www.caughtoffside.com/2027/01/01/manchester-united-eye-22-year-old-winger-after-impressive-13-g-a-campaign",
+        "rejections": 2,
+        "reason": "Routine transfer speculation regarding Manchester United's interest in a player without a confirmed bid or agreement."
+      },
+      "title:manchester united eye 22-year-old winger after impressive 13-g/a campaign": {
+        "title": "Manchester United eye 22-year-old winger after impressive 13-G/A campaign",
+        "link": "https://www.caughtoffside.com/2027/01/01/manchester-united-eye-22-year-old-winger-after-impressive-13-g-a-campaign",
+        "rejections": 2,
+        "reason": "Routine transfer speculation regarding Manchester United's interest in a player without a confirmed bid or agreement."
+      },
+      "url:https://football-italia.net/lazio-2026-in-review-gattuso-turns-crisis": {
+        "title": "Lazio: 2026 in review – Gattuso turns crisis into a title race",
+        "link": "https://football-italia.net/lazio-2026-in-review-gattuso-turns-crisis",
+        "rejections": 2,
+        "reason": "An end-of-year review article summarizing past events rather than a breaking news development."
+      },
+      "title:lazio 2026 in review – gattuso turns crisis into a title race": {
+        "title": "Lazio: 2026 in review – Gattuso turns crisis into a title race",
+        "link": "https://football-italia.net/lazio-2026-in-review-gattuso-turns-crisis",
+        "rejections": 2,
+        "reason": "An end-of-year review article summarizing past events rather than a breaking news development."
       }
     }
   },
