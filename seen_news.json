@@ -30879,18 +30879,18 @@
         "last_reason": "The summary lacks specific official details about a confirmed transfer decision or signed contract, presenting only vague interest."
       },
       "url:https://frenchfootballweekly.com/2026/12/31/daniel-riolo-the-embarrassing-omission": {
-        "count": 1,
+        "count": 2,
         "title": "Daniel Riolo, the embarrassing omission",
         "link": "https://frenchfootballweekly.com/2026/12/31/daniel-riolo-the-embarrassing-omission",
-        "last_score": 15,
-        "last_reason": "The article is a subjective opinion piece about a media figure's commentary and contains no actual football news value."
+        "last_score": 20,
+        "last_reason": "This is a generic opinion piece about a media figure's bias rather than a significant club decision or news event."
       },
       "title:daniel riolo the embarrassing omission": {
-        "count": 1,
+        "count": 2,
         "title": "Daniel Riolo, the embarrassing omission",
         "link": "https://frenchfootballweekly.com/2026/12/31/daniel-riolo-the-embarrassing-omission",
-        "last_score": 15,
-        "last_reason": "The article is a subjective opinion piece about a media figure's commentary and contains no actual football news value."
+        "last_score": 20,
+        "last_reason": "This is a generic opinion piece about a media figure's bias rather than a significant club decision or news event."
       }
     },
     "blacklist": {
@@ -56585,6 +56585,18 @@
         "link": "https://frenchfootballweekly.com/2026/12/31/psg-has-made-its-decision-for-eli-junior-kroupi",
         "rejections": 2,
         "reason": "The summary lacks specific official details about a confirmed transfer decision or signed contract, presenting only vague interest."
+      },
+      "url:https://frenchfootballweekly.com/2026/12/31/daniel-riolo-the-embarrassing-omission": {
+        "title": "Daniel Riolo, the embarrassing omission",
+        "link": "https://frenchfootballweekly.com/2026/12/31/daniel-riolo-the-embarrassing-omission",
+        "rejections": 2,
+        "reason": "This is a generic opinion piece about a media figure's bias rather than a significant club decision or news event."
+      },
+      "title:daniel riolo the embarrassing omission": {
+        "title": "Daniel Riolo, the embarrassing omission",
+        "link": "https://frenchfootballweekly.com/2026/12/31/daniel-riolo-the-embarrassing-omission",
+        "rejections": 2,
+        "reason": "This is a generic opinion piece about a media figure's bias rather than a significant club decision or news event."
       }
     }
   },
