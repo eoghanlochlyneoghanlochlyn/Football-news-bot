@@ -31033,18 +31033,74 @@
         "last_reason": "Routine transfer speculation and player interest without official bids, negotiations, or club confirmation."
       },
       "url:https://www.fourfourtwo.com/team/one-thing-every-premier-league-club-desperately-needs-this-january": {
-        "count": 1,
+        "count": 2,
         "title": "One thing every Premier League club desperately needs this January",
         "link": "https://www.fourfourtwo.com/team/one-thing-every-premier-league-club-desperately-needs-this-january",
-        "last_score": 35,
-        "last_reason": "Generic opinion and wishlist article about January transfer needs without any official transfer news or major club decisions."
+        "last_score": 20,
+        "last_reason": "Generic opinion piece and wish list article about Premier League clubs' needs."
       },
       "title:one thing every premier league club desperately needs this january": {
-        "count": 1,
+        "count": 2,
         "title": "One thing every Premier League club desperately needs this January",
         "link": "https://www.fourfourtwo.com/team/one-thing-every-premier-league-club-desperately-needs-this-january",
-        "last_score": 35,
-        "last_reason": "Generic opinion and wishlist article about January transfer needs without any official transfer news or major club decisions."
+        "last_score": 20,
+        "last_reason": "Generic opinion piece and wish list article about Premier League clubs' needs."
+      },
+      "url:https://thehardtackle.com/transfer-news/2027/01/01/arsenal-make-move-to-beat-chelsea-liverpool-in-alex-scott-chase": {
+        "count": 1,
+        "title": "Arsenal make move to beat Chelsea, Liverpool in Alex Scott chase",
+        "link": "https://thehardtackle.com/transfer-news/2027/01/01/arsenal-make-move-to-beat-chelsea-liverpool-in-alex-scott-chase",
+        "last_score": 63,
+        "last_reason": "Routine transfer speculation regarding interest in a player without a confirmed bid or advanced negotiation."
+      },
+      "title:arsenal make move to beat chelsea liverpool in alex scott chase": {
+        "count": 1,
+        "title": "Arsenal make move to beat Chelsea, Liverpool in Alex Scott chase",
+        "link": "https://thehardtackle.com/transfer-news/2027/01/01/arsenal-make-move-to-beat-chelsea-liverpool-in-alex-scott-chase",
+        "last_score": 63,
+        "last_reason": "Routine transfer speculation regarding interest in a player without a confirmed bid or advanced negotiation."
+      },
+      "url:https://www.footballfancast.com/arsenal-now-moving-to-sign-a-mega-tzolis-upgrade-in-yildiz": {
+        "count": 1,
+        "title": "Arsenal now moving to sign a mega Tzolis upgrade for £84m",
+        "link": "https://www.footballfancast.com/arsenal-now-moving-to-sign-a-mega-tzolis-upgrade-in-yildiz",
+        "last_score": 48,
+        "last_reason": "Vague transfer speculation about attacking reinforcements without concrete details or official bids."
+      },
+      "title:arsenal now moving to sign a mega tzolis upgrade for £84m": {
+        "count": 1,
+        "title": "Arsenal now moving to sign a mega Tzolis upgrade for £84m",
+        "link": "https://www.footballfancast.com/arsenal-now-moving-to-sign-a-mega-tzolis-upgrade-in-yildiz",
+        "last_score": 48,
+        "last_reason": "Vague transfer speculation about attacking reinforcements without concrete details or official bids."
+      },
+      "url:https://www.footballfancast.com/liverpool-discussing-chelsea-hijack-to-sign-alex-scott": {
+        "count": 1,
+        "title": "Liverpool discussing Chelsea hijack to sign \"unbelievable\" star, he's better than Nyoni",
+        "link": "https://www.footballfancast.com/liverpool-discussing-chelsea-hijack-to-sign-alex-scott",
+        "last_score": 53,
+        "last_reason": "Speculative report about clubs tracking a talent without firm negotiations or official bids."
+      },
+      "title:liverpool discussing chelsea hijack to sign unbelievable star hes better than nyoni": {
+        "count": 1,
+        "title": "Liverpool discussing Chelsea hijack to sign \"unbelievable\" star, he's better than Nyoni",
+        "link": "https://www.footballfancast.com/liverpool-discussing-chelsea-hijack-to-sign-alex-scott",
+        "last_score": 53,
+        "last_reason": "Speculative report about clubs tracking a talent without firm negotiations or official bids."
+      },
+      "url:https://www.footballfancast.com/chelsea-already-got-reggie-watson-more-talented-than-ezenwata": {
+        "count": 1,
+        "title": "Chelsea have already got a \"midfield powerhouse\" who's even more talented than Ezenwata",
+        "link": "https://www.footballfancast.com/chelsea-already-got-reggie-watson-more-talented-than-ezenwata",
+        "last_score": 33,
+        "last_reason": "Opinion piece focused on youth players and general club squad talent rather than hard news."
+      },
+      "title:chelsea have already got a midfield powerhouse whos even more talented than ezenwata": {
+        "count": 1,
+        "title": "Chelsea have already got a \"midfield powerhouse\" who's even more talented than Ezenwata",
+        "link": "https://www.footballfancast.com/chelsea-already-got-reggie-watson-more-talented-than-ezenwata",
+        "last_score": 33,
+        "last_reason": "Opinion piece focused on youth players and general club squad talent rather than hard news."
       }
     },
     "blacklist": {
@@ -56871,6 +56927,18 @@
         "link": "https://thehardtackle.com/transfer-news/2027/01/01/lamine-camara-keen-on-joining-liverpool-in-january",
         "rejections": 2,
         "reason": "Routine transfer speculation and player interest without official bids, negotiations, or club confirmation."
+      },
+      "url:https://www.fourfourtwo.com/team/one-thing-every-premier-league-club-desperately-needs-this-january": {
+        "title": "One thing every Premier League club desperately needs this January",
+        "link": "https://www.fourfourtwo.com/team/one-thing-every-premier-league-club-desperately-needs-this-january",
+        "rejections": 2,
+        "reason": "Generic opinion piece and wish list article about Premier League clubs' needs."
+      },
+      "title:one thing every premier league club desperately needs this january": {
+        "title": "One thing every Premier League club desperately needs this January",
+        "link": "https://www.fourfourtwo.com/team/one-thing-every-premier-league-club-desperately-needs-this-january",
+        "rejections": 2,
+        "reason": "Generic opinion piece and wish list article about Premier League clubs' needs."
       }
     }
   },
