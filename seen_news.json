@@ -31572,18 +31572,18 @@
         "last_reason": "The summary is too vague and speculative, only mentioning that Virgil van Dijk made up his mind without providing the actual decision or concrete details."
       },
       "url:https://football-italia.net/busy-start-2027-in-serie-a-biggest-games-tv": {
-        "count": 1,
+        "count": 2,
         "title": "Busy start to 2027 in Serie A: Biggest games to watch",
         "link": "https://football-italia.net/busy-start-2027-in-serie-a-biggest-games-tv",
-        "last_score": 10,
-        "last_reason": "This is a routine match preview and TV schedule guide for Serie A fixtures."
+        "last_score": 20,
+        "last_reason": "Routine match preview and schedule guide for upcoming Serie A fixtures, which falls under excluded content."
       },
       "title:busy start to 2027 in serie a biggest games to watch": {
-        "count": 1,
+        "count": 2,
         "title": "Busy start to 2027 in Serie A: Biggest games to watch",
         "link": "https://football-italia.net/busy-start-2027-in-serie-a-biggest-games-tv",
-        "last_score": 10,
-        "last_reason": "This is a routine match preview and TV schedule guide for Serie A fixtures."
+        "last_score": 20,
+        "last_reason": "Routine match preview and schedule guide for upcoming Serie A fixtures, which falls under excluded content."
       }
     },
     "blacklist": {
@@ -57872,6 +57872,18 @@
         "link": "https://www.football365.com/news/liverpool-react-virgil-van-dijk-reaches-decision-future",
         "rejections": 2,
         "reason": "The summary is too vague and speculative, only mentioning that Virgil van Dijk made up his mind without providing the actual decision or concrete details."
+      },
+      "url:https://football-italia.net/busy-start-2027-in-serie-a-biggest-games-tv": {
+        "title": "Busy start to 2027 in Serie A: Biggest games to watch",
+        "link": "https://football-italia.net/busy-start-2027-in-serie-a-biggest-games-tv",
+        "rejections": 2,
+        "reason": "Routine match preview and schedule guide for upcoming Serie A fixtures, which falls under excluded content."
+      },
+      "title:busy start to 2027 in serie a biggest games to watch": {
+        "title": "Busy start to 2027 in Serie A: Biggest games to watch",
+        "link": "https://football-italia.net/busy-start-2027-in-serie-a-biggest-games-tv",
+        "rejections": 2,
+        "reason": "Routine match preview and schedule guide for upcoming Serie A fixtures, which falls under excluded content."
       }
     }
   },
