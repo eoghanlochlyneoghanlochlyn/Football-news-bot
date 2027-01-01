@@ -31810,18 +31810,18 @@
         "last_reason": "Routine press-conference clarification about a player's condition, lacks major news value."
       },
       "url:https://www.caughtoffside.com/2027/01/01/chelsea-could-favour-lamine-camara-over-alex-scott-transfer": {
-        "count": 1,
+        "count": 2,
         "title": "Report indicates Chelsea are more likely to sign cheap alternative to Alex Scott",
         "link": "https://www.caughtoffside.com/2027/01/01/chelsea-could-favour-lamine-camara-over-alex-scott-transfer",
         "last_score": 63,
-        "last_reason": "Vague transfer speculation and reported preferences rather than a confirmed bid, agreement, or decisive negotiation."
+        "last_reason": "The report discusses routine transfer speculation and vague interest without any confirmed bids, agreements, or decisive negotiations."
       },
       "title:report indicates chelsea are more likely to sign cheap alternative to alex scott": {
-        "count": 1,
+        "count": 2,
         "title": "Report indicates Chelsea are more likely to sign cheap alternative to Alex Scott",
         "link": "https://www.caughtoffside.com/2027/01/01/chelsea-could-favour-lamine-camara-over-alex-scott-transfer",
         "last_score": 63,
-        "last_reason": "Vague transfer speculation and reported preferences rather than a confirmed bid, agreement, or decisive negotiation."
+        "last_reason": "The report discusses routine transfer speculation and vague interest without any confirmed bids, agreements, or decisive negotiations."
       }
     },
     "blacklist": {
@@ -58314,6 +58314,18 @@
         "link": "https://bulinews.com/fly-tokyo-jamal-hoeness-clarifies-controversial-musiala-comments",
         "rejections": 2,
         "reason": "Routine press-conference clarification about a player's condition, lacks major news value."
+      },
+      "url:https://www.caughtoffside.com/2027/01/01/chelsea-could-favour-lamine-camara-over-alex-scott-transfer": {
+        "title": "Report indicates Chelsea are more likely to sign cheap alternative to Alex Scott",
+        "link": "https://www.caughtoffside.com/2027/01/01/chelsea-could-favour-lamine-camara-over-alex-scott-transfer",
+        "rejections": 2,
+        "reason": "The report discusses routine transfer speculation and vague interest without any confirmed bids, agreements, or decisive negotiations."
+      },
+      "title:report indicates chelsea are more likely to sign cheap alternative to alex scott": {
+        "title": "Report indicates Chelsea are more likely to sign cheap alternative to Alex Scott",
+        "link": "https://www.caughtoffside.com/2027/01/01/chelsea-could-favour-lamine-camara-over-alex-scott-transfer",
+        "rejections": 2,
+        "reason": "The report discusses routine transfer speculation and vague interest without any confirmed bids, agreements, or decisive negotiations."
       }
     }
   },
