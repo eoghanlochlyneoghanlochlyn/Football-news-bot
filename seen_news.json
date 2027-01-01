@@ -32202,18 +32202,18 @@
         "last_reason": "This is a generic opinion and speculation piece previewing the transfer window without reporting any specific signed contracts, confirmed bids, or decisive negotiations."
       },
       "url:https://www.football365.com/news/tottenham-react-barcelona-launch-audacious-move-spurs-talisman": {
-        "count": 1,
+        "count": 2,
         "title": "Tottenham react after Barcelona launch audacious move for Spurs talisman",
         "link": "https://www.football365.com/news/tottenham-react-barcelona-launch-audacious-move-spurs-talisman",
-        "last_score": 53,
-        "last_reason": "Vague transfer speculation regarding Barcelona's interest in a Tottenham player without concrete details or confirmed bids."
+        "last_score": 68,
+        "last_reason": "Vague transfer speculation lacking concrete details or confirmed negotiations."
       },
       "title:tottenham react after barcelona launch audacious move for spurs talisman": {
-        "count": 1,
+        "count": 2,
         "title": "Tottenham react after Barcelona launch audacious move for Spurs talisman",
         "link": "https://www.football365.com/news/tottenham-react-barcelona-launch-audacious-move-spurs-talisman",
-        "last_score": 53,
-        "last_reason": "Vague transfer speculation regarding Barcelona's interest in a Tottenham player without concrete details or confirmed bids."
+        "last_score": 68,
+        "last_reason": "Vague transfer speculation lacking concrete details or confirmed negotiations."
       }
     },
     "blacklist": {
@@ -59030,6 +59030,18 @@
         "link": "https://www.cbssports.com/soccer/news/january-transfer-window-shopping-lists-arsenal-psg-real-madrid-champions-league-contenders",
         "rejections": 2,
         "reason": "This is a generic opinion and speculation piece previewing the transfer window without reporting any specific signed contracts, confirmed bids, or decisive negotiations."
+      },
+      "url:https://www.football365.com/news/tottenham-react-barcelona-launch-audacious-move-spurs-talisman": {
+        "title": "Tottenham react after Barcelona launch audacious move for Spurs talisman",
+        "link": "https://www.football365.com/news/tottenham-react-barcelona-launch-audacious-move-spurs-talisman",
+        "rejections": 2,
+        "reason": "Vague transfer speculation lacking concrete details or confirmed negotiations."
+      },
+      "title:tottenham react after barcelona launch audacious move for spurs talisman": {
+        "title": "Tottenham react after Barcelona launch audacious move for Spurs talisman",
+        "link": "https://www.football365.com/news/tottenham-react-barcelona-launch-audacious-move-spurs-talisman",
+        "rejections": 2,
+        "reason": "Vague transfer speculation lacking concrete details or confirmed negotiations."
       }
     }
   },
