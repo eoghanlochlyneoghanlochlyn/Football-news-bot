@@ -32832,18 +32832,32 @@
         "last_reason": "An end-of-year review article summarizing past events rather than a breaking news development."
       },
       "url:https://www.footballfancast.com/arsenal-final-agreement-kenan-yildiz-fresh-direct-talks": {
-        "count": 1,
+        "count": 2,
         "title": "Arsenal seeking final agreement with 6 foot 2 forward after ''fresh direct talks\"",
         "link": "https://www.footballfancast.com/arsenal-final-agreement-kenan-yildiz-fresh-direct-talks",
-        "last_score": 38,
-        "last_reason": "Vague transfer speculation lacking specific details on a concrete bid or signed agreement."
+        "last_score": 58,
+        "last_reason": "Vague transfer speculation and recycled rumors without a confirmed deal or specific player name."
       },
       "title:arsenal seeking final agreement with 6 foot 2 forward after fresh direct talks": {
-        "count": 1,
+        "count": 2,
         "title": "Arsenal seeking final agreement with 6 foot 2 forward after ''fresh direct talks\"",
         "link": "https://www.footballfancast.com/arsenal-final-agreement-kenan-yildiz-fresh-direct-talks",
-        "last_score": 38,
-        "last_reason": "Vague transfer speculation lacking specific details on a concrete bid or signed agreement."
+        "last_score": 58,
+        "last_reason": "Vague transfer speculation and recycled rumors without a confirmed deal or specific player name."
+      },
+      "url:https://as.com/futbol/primera/el-camino-de-los-santiago-tu-al-barca-y-yo-al-espanyol-f202701-n": {
+        "count": 1,
+        "title": "El camino de los Santiago: tú al Barça y yo al Espanyol",
+        "link": "https://as.com/futbol/primera/el-camino-de-los-santiago-tu-al-barca-y-yo-al-espanyol-f202701-n",
+        "last_score": 48,
+        "last_reason": "Routine human interest story previewing an upcoming derby match rather than a major news development."
+      },
+      "title:el camino de los santiago tú al barça y yo al espanyol": {
+        "count": 1,
+        "title": "El camino de los Santiago: tú al Barça y yo al Espanyol",
+        "link": "https://as.com/futbol/primera/el-camino-de-los-santiago-tu-al-barca-y-yo-al-espanyol-f202701-n",
+        "last_score": 48,
+        "last_reason": "Routine human interest story previewing an upcoming derby match rather than a major news development."
       }
     },
     "blacklist": {
@@ -60188,6 +60202,18 @@
         "link": "https://football-italia.net/lazio-2026-in-review-gattuso-turns-crisis",
         "rejections": 2,
         "reason": "An end-of-year review article summarizing past events rather than a breaking news development."
+      },
+      "url:https://www.footballfancast.com/arsenal-final-agreement-kenan-yildiz-fresh-direct-talks": {
+        "title": "Arsenal seeking final agreement with 6 foot 2 forward after ''fresh direct talks\"",
+        "link": "https://www.footballfancast.com/arsenal-final-agreement-kenan-yildiz-fresh-direct-talks",
+        "rejections": 2,
+        "reason": "Vague transfer speculation and recycled rumors without a confirmed deal or specific player name."
+      },
+      "title:arsenal seeking final agreement with 6 foot 2 forward after fresh direct talks": {
+        "title": "Arsenal seeking final agreement with 6 foot 2 forward after ''fresh direct talks\"",
+        "link": "https://www.footballfancast.com/arsenal-final-agreement-kenan-yildiz-fresh-direct-talks",
+        "rejections": 2,
+        "reason": "Vague transfer speculation and recycled rumors without a confirmed deal or specific player name."
       }
     }
   },
