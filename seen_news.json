@@ -33229,6 +33229,20 @@
         "link": "https://www.101greatgoals.com/match-previews/la-liga-matches/espanyol-vs-barcelona-team-news-line-ups-stats-preview-where-to-watch-tv-channel-live-online-stream-prediction",
         "last_score": 18,
         "last_reason": "Routine match preview and lineup predictions, which are excluded from publication."
+      },
+      "url:https://www.bbc.co.uk/sport/football/videos/cwkggnxm5n25o": {
+        "count": 1,
+        "title": "Leeds beat struggling Everton to jump into top four",
+        "link": "https://www.bbc.co.uk/sport/football/videos/cwkggnxm5n25o",
+        "last_score": 40,
+        "last_reason": "Routine match result and league table update."
+      },
+      "title:leeds beat struggling everton to jump into top four": {
+        "count": 1,
+        "title": "Leeds beat struggling Everton to jump into top four",
+        "link": "https://www.bbc.co.uk/sport/football/videos/cwkggnxm5n25o",
+        "last_score": 40,
+        "last_reason": "Routine match result and league table update."
       }
     },
     "blacklist": {
@@ -63296,5 +63310,12 @@
     "source": "BBC Sport",
     "published": "2027-01-01T22:39:12+00:00",
     "sent_at": "2027-01-01T22:46:05.095696+00:00"
+  },
+  "https://www.bbc.co.uk/sport/football/articles/crgqq3ny2q4no": {
+    "title": "My family received death threats - Calvert-Lewin",
+    "normalized_title": "my family received death threats - calvert-lewin",
+    "source": "BBC Sport",
+    "published": "2027-01-01T22:44:00+00:00",
+    "sent_at": "2027-01-01T22:51:09.216654+00:00"
   }
 }
