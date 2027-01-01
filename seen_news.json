@@ -31474,18 +31474,46 @@
         "last_reason": "Generic opinion piece profiling a Leeds United player's form, lacking significant concrete news."
       },
       "url:https://frenchfootballweekly.com/2027/01/01/coupe-de-france-the-complete-draw-for-the-round-of-16-2": {
-        "count": 1,
+        "count": 2,
         "title": "Coupe de France: the complete draw for the round of 16",
         "link": "https://frenchfootballweekly.com/2027/01/01/coupe-de-france-the-complete-draw-for-the-round-of-16-2",
         "last_score": 30,
-        "last_reason": "Routine tournament draw announcement, which falls under general fixtures coverage."
+        "last_reason": "Routine tournament fixture draw announcement, which is excluded from coverage."
       },
       "title:coupe de france the complete draw for the round of 16": {
-        "count": 1,
+        "count": 2,
         "title": "Coupe de France: the complete draw for the round of 16",
         "link": "https://frenchfootballweekly.com/2027/01/01/coupe-de-france-the-complete-draw-for-the-round-of-16-2",
         "last_score": 30,
-        "last_reason": "Routine tournament draw announcement, which falls under general fixtures coverage."
+        "last_reason": "Routine tournament fixture draw announcement, which is excluded from coverage."
+      },
+      "url:https://as.com/futbol/primera/asi-convencieron-a-mourinho-del-fichaje-de-jj-gabriel-f202701-n": {
+        "count": 1,
+        "title": "Así convencieron a Mourinho del fichaje de JJ Gabriel",
+        "link": "https://as.com/futbol/primera/asi-convencieron-a-mourinho-del-fichaje-de-jj-gabriel-f202701-n",
+        "last_score": 50,
+        "last_reason": "Routine retrospective reporting on a past transfer discussion without official confirmation or major new contract development."
+      },
+      "title:así convencieron a mourinho del fichaje de jj gabriel": {
+        "count": 1,
+        "title": "Así convencieron a Mourinho del fichaje de JJ Gabriel",
+        "link": "https://as.com/futbol/primera/asi-convencieron-a-mourinho-del-fichaje-de-jj-gabriel-f202701-n",
+        "last_score": 50,
+        "last_reason": "Routine retrospective reporting on a past transfer discussion without official confirmation or major new contract development."
+      },
+      "url:https://www.football365.com/news/tottenham-fans-new-arsenal-brain-melting-2026": {
+        "count": 1,
+        "title": "Are Tottenham fans the new Arsenal fans after the brain-melting weirdness of Spurs’ 2026?",
+        "link": "https://www.football365.com/news/tottenham-fans-new-arsenal-brain-melting-2026",
+        "last_score": 28,
+        "last_reason": "Generic opinion piece and fan commentary without material news value."
+      },
+      "title:are tottenham fans the new arsenal fans after the brain-melting weirdness of spurs 2026": {
+        "count": 1,
+        "title": "Are Tottenham fans the new Arsenal fans after the brain-melting weirdness of Spurs’ 2026?",
+        "link": "https://www.football365.com/news/tottenham-fans-new-arsenal-brain-melting-2026",
+        "last_score": 28,
+        "last_reason": "Generic opinion piece and fan commentary without material news value."
       }
     },
     "blacklist": {
@@ -57690,6 +57718,18 @@
         "link": "https://www.footballfancast.com/ethan-ampadu-leeds-officially-become-farkes-best-player",
         "rejections": 2,
         "reason": "Generic opinion piece profiling a Leeds United player's form, lacking significant concrete news."
+      },
+      "url:https://frenchfootballweekly.com/2027/01/01/coupe-de-france-the-complete-draw-for-the-round-of-16-2": {
+        "title": "Coupe de France: the complete draw for the round of 16",
+        "link": "https://frenchfootballweekly.com/2027/01/01/coupe-de-france-the-complete-draw-for-the-round-of-16-2",
+        "rejections": 2,
+        "reason": "Routine tournament fixture draw announcement, which is excluded from coverage."
+      },
+      "title:coupe de france the complete draw for the round of 16": {
+        "title": "Coupe de France: the complete draw for the round of 16",
+        "link": "https://frenchfootballweekly.com/2027/01/01/coupe-de-france-the-complete-draw-for-the-round-of-16-2",
+        "rejections": 2,
+        "reason": "Routine tournament fixture draw announcement, which is excluded from coverage."
       }
     }
   },
