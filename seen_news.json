@@ -32160,18 +32160,32 @@
         "last_reason": "Match prediction and team news preview, explicitly excluded by editorial guidelines."
       },
       "url:https://as.com/futbol/flick-aburre-aun-mas-los-derbis-f202701-n": {
-        "count": 1,
+        "count": 2,
         "title": "Flick ‘aburre’ aún más los derbis",
         "link": "https://as.com/futbol/flick-aburre-aun-mas-los-derbis-f202701-n",
-        "last_score": 60,
-        "last_reason": "Statistical summary of a manager's record in derby matches, lacking a major singular news event or milestone of high significance."
+        "last_score": 55,
+        "last_reason": "The article discusses tactical and historical statistics of Flick's derby wins against Espanyol, which constitutes general analytical content rather than a major breaking news event."
       },
       "title:flick aburre aún más los derbis": {
-        "count": 1,
+        "count": 2,
         "title": "Flick ‘aburre’ aún más los derbis",
         "link": "https://as.com/futbol/flick-aburre-aun-mas-los-derbis-f202701-n",
-        "last_score": 60,
-        "last_reason": "Statistical summary of a manager's record in derby matches, lacking a major singular news event or milestone of high significance."
+        "last_score": 55,
+        "last_reason": "The article discusses tactical and historical statistics of Flick's derby wins against Espanyol, which constitutes general analytical content rather than a major breaking news event."
+      },
+      "url:https://frenchfootballweekly.com/2027/01/01/man-city-gianluigi-donnarummas-new-mistake": {
+        "count": 1,
+        "title": "Man City: Gianluigi Donnarumma’s new mistake",
+        "link": "https://frenchfootballweekly.com/2027/01/01/man-city-gianluigi-donnarummas-new-mistake",
+        "last_score": 48,
+        "last_reason": "The summary reports a goalkeeper error in a match, which is a routine match incident rather than a major distinct news development."
+      },
+      "title:man city gianluigi donnarummas new mistake": {
+        "count": 1,
+        "title": "Man City: Gianluigi Donnarumma’s new mistake",
+        "link": "https://frenchfootballweekly.com/2027/01/01/man-city-gianluigi-donnarummas-new-mistake",
+        "last_score": 48,
+        "last_reason": "The summary reports a goalkeeper error in a match, which is a routine match incident rather than a major distinct news development."
       }
     },
     "blacklist": {
@@ -58952,6 +58966,18 @@
         "link": "https://www.football365.com/match-preview/brighton-vs-man-utd-prediction-the-seagulls-to-give-pochettinos-side-a-reality-check",
         "rejections": 2,
         "reason": "Match prediction and team news preview, explicitly excluded by editorial guidelines."
+      },
+      "url:https://as.com/futbol/flick-aburre-aun-mas-los-derbis-f202701-n": {
+        "title": "Flick ‘aburre’ aún más los derbis",
+        "link": "https://as.com/futbol/flick-aburre-aun-mas-los-derbis-f202701-n",
+        "rejections": 2,
+        "reason": "The article discusses tactical and historical statistics of Flick's derby wins against Espanyol, which constitutes general analytical content rather than a major breaking news event."
+      },
+      "title:flick aburre aún más los derbis": {
+        "title": "Flick ‘aburre’ aún más los derbis",
+        "link": "https://as.com/futbol/flick-aburre-aun-mas-los-derbis-f202701-n",
+        "rejections": 2,
+        "reason": "The article discusses tactical and historical statistics of Flick's derby wins against Espanyol, which constitutes general analytical content rather than a major breaking news event."
       }
     }
   },
