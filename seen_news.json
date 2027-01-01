@@ -33245,32 +33245,46 @@
         "last_reason": "Routine match result and league table update without exceptional news significance."
       },
       "url:https://www.bbc.co.uk/sport/football/videos/cm9wwk4nnle5o": {
-        "count": 1,
+        "count": 2,
         "title": "I'm happy to have Calvert-Lewin - Farke",
         "link": "https://www.bbc.co.uk/sport/football/videos/cm9wwk4nnle5o",
-        "last_score": 40,
-        "last_reason": "Routine manager quotes praising a player's performance after a match do not meet the publication threshold."
+        "last_score": 20,
+        "last_reason": "Routine post-match manager comments praising a player do not meet the news threshold."
       },
       "title:im happy to have calvert-lewin - farke": {
-        "count": 1,
+        "count": 2,
         "title": "I'm happy to have Calvert-Lewin - Farke",
         "link": "https://www.bbc.co.uk/sport/football/videos/cm9wwk4nnle5o",
-        "last_score": 40,
-        "last_reason": "Routine manager quotes praising a player's performance after a match do not meet the publication threshold."
+        "last_score": 20,
+        "last_reason": "Routine post-match manager comments praising a player do not meet the news threshold."
       },
       "url:https://www.bbc.co.uk/sport/football/videos/c63rrle3dwq8o": {
-        "count": 1,
+        "count": 2,
         "title": "Everton have been in more difficult positions before - Moyes",
         "link": "https://www.bbc.co.uk/sport/football/videos/c63rrle3dwq8o",
-        "last_score": 35,
-        "last_reason": "Routine manager press conference quotes about a team's league position lack significant newsworthy development."
+        "last_score": 20,
+        "last_reason": "Routine manager quotes about league position and survival prospects are generic opinion."
       },
       "title:everton have been in more difficult positions before - moyes": {
-        "count": 1,
+        "count": 2,
         "title": "Everton have been in more difficult positions before - Moyes",
         "link": "https://www.bbc.co.uk/sport/football/videos/c63rrle3dwq8o",
-        "last_score": 35,
-        "last_reason": "Routine manager press conference quotes about a team's league position lack significant newsworthy development."
+        "last_score": 20,
+        "last_reason": "Routine manager quotes about league position and survival prospects are generic opinion."
+      },
+      "url:https://as.com/futbol/fotorrelato/jugadores-que-militaron-en-el-espanyol-y-en-el-barcelona-f202701-f": {
+        "count": 1,
+        "title": "Jugadores que militaron en el Espanyol y en el Barcelona",
+        "link": "https://as.com/futbol/fotorrelato/jugadores-que-militaron-en-el-espanyol-y-en-el-barcelona-f202701-f",
+        "last_score": 18,
+        "last_reason": "An evergreen historical list of players who played for both Espanyol and Barcelona is routine content without a current news event."
+      },
+      "title:jugadores que militaron en el espanyol y en el barcelona": {
+        "count": 1,
+        "title": "Jugadores que militaron en el Espanyol y en el Barcelona",
+        "link": "https://as.com/futbol/fotorrelato/jugadores-que-militaron-en-el-espanyol-y-en-el-barcelona-f202701-f",
+        "last_score": 18,
+        "last_reason": "An evergreen historical list of players who played for both Espanyol and Barcelona is routine content without a current news event."
       }
     },
     "blacklist": {
@@ -60975,6 +60989,30 @@
         "link": "https://www.bbc.co.uk/sport/football/videos/cwkggnxm5n25o",
         "rejections": 2,
         "reason": "Routine match result and league table update without exceptional news significance."
+      },
+      "url:https://www.bbc.co.uk/sport/football/videos/cm9wwk4nnle5o": {
+        "title": "I'm happy to have Calvert-Lewin - Farke",
+        "link": "https://www.bbc.co.uk/sport/football/videos/cm9wwk4nnle5o",
+        "rejections": 2,
+        "reason": "Routine post-match manager comments praising a player do not meet the news threshold."
+      },
+      "title:im happy to have calvert-lewin - farke": {
+        "title": "I'm happy to have Calvert-Lewin - Farke",
+        "link": "https://www.bbc.co.uk/sport/football/videos/cm9wwk4nnle5o",
+        "rejections": 2,
+        "reason": "Routine post-match manager comments praising a player do not meet the news threshold."
+      },
+      "url:https://www.bbc.co.uk/sport/football/videos/c63rrle3dwq8o": {
+        "title": "Everton have been in more difficult positions before - Moyes",
+        "link": "https://www.bbc.co.uk/sport/football/videos/c63rrle3dwq8o",
+        "rejections": 2,
+        "reason": "Routine manager quotes about league position and survival prospects are generic opinion."
+      },
+      "title:everton have been in more difficult positions before - moyes": {
+        "title": "Everton have been in more difficult positions before - Moyes",
+        "link": "https://www.bbc.co.uk/sport/football/videos/c63rrle3dwq8o",
+        "rejections": 2,
+        "reason": "Routine manager quotes about league position and survival prospects are generic opinion."
       }
     }
   },
