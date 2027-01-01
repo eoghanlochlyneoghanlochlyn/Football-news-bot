@@ -32048,32 +32048,46 @@
         "last_reason": "Routine speculation about contract talks being on hold without a confirmed bid, transfer request, or completed deal."
       },
       "url:https://as.com/futbol/primera/flick-eric-esta-disponible-y-lamine-podra-jugar-no-se-si-de-inicio-f202701-n": {
-        "count": 1,
+        "count": 2,
         "title": "Flick: “Eric está disponible y Lamine podrá jugar, no sé si de inicio”",
         "link": "https://as.com/futbol/primera/flick-eric-esta-disponible-y-lamine-podra-jugar-no-se-si-de-inicio-f202701-n",
-        "last_score": 50,
-        "last_reason": "Routine pre-match press conference quotes about player availability, lacking standalone news significance."
+        "last_score": 40,
+        "last_reason": "Routine press conference quotes regarding player availability ahead of an upcoming match."
       },
       "title:flick eric está disponible y lamine podrá jugar no sé si de inicio": {
-        "count": 1,
+        "count": 2,
         "title": "Flick: “Eric está disponible y Lamine podrá jugar, no sé si de inicio”",
         "link": "https://as.com/futbol/primera/flick-eric-esta-disponible-y-lamine-podra-jugar-no-se-si-de-inicio-f202701-n",
-        "last_score": 50,
-        "last_reason": "Routine pre-match press conference quotes about player availability, lacking standalone news significance."
+        "last_score": 40,
+        "last_reason": "Routine press conference quotes regarding player availability ahead of an upcoming match."
       },
       "url:https://www.caughtoffside.com/2027/01/01/arsenal-and-man-united-eye-sepp-van-den-berg-transfer": {
-        "count": 1,
+        "count": 2,
         "title": "Arsenal & Man United both transfer suitors for €50m Premier League star",
         "link": "https://www.caughtoffside.com/2027/01/01/arsenal-and-man-united-eye-sepp-van-den-berg-transfer",
         "last_score": 63,
-        "last_reason": "Unsubstantiated transfer interest and tracking reports between clubs without a confirmed bid or negotiation."
+        "last_reason": "Routine transfer speculation regarding general interest from Arsenal and Manchester United in Sepp van den Berg."
       },
       "title:arsenal & man united both transfer suitors for €50m premier league star": {
-        "count": 1,
+        "count": 2,
         "title": "Arsenal & Man United both transfer suitors for €50m Premier League star",
         "link": "https://www.caughtoffside.com/2027/01/01/arsenal-and-man-united-eye-sepp-van-den-berg-transfer",
         "last_score": 63,
-        "last_reason": "Unsubstantiated transfer interest and tracking reports between clubs without a confirmed bid or negotiation."
+        "last_reason": "Routine transfer speculation regarding general interest from Arsenal and Manchester United in Sepp van den Berg."
+      },
+      "url:https://as.com/tikitakas/videos/vean-desde-dentro-la-nochevieja-de-fermin-porque-no-tiene-desperdicio-saco-los-prohibidos-f202701-v": {
+        "count": 1,
+        "title": "Vean desde dentro la Nochevieja de Fermín porque no tiene desperdicio: sacó los prohibidos...",
+        "link": "https://as.com/tikitakas/videos/vean-desde-dentro-la-nochevieja-de-fermin-porque-no-tiene-desperdicio-saco-los-prohibidos-f202701-v",
+        "last_score": 10,
+        "last_reason": "Trivial social media content about a player's New Year celebration."
+      },
+      "title:vean desde dentro la nochevieja de fermín porque no tiene desperdicio sacó los prohibidos": {
+        "count": 1,
+        "title": "Vean desde dentro la Nochevieja de Fermín porque no tiene desperdicio: sacó los prohibidos...",
+        "link": "https://as.com/tikitakas/videos/vean-desde-dentro-la-nochevieja-de-fermin-porque-no-tiene-desperdicio-saco-los-prohibidos-f202701-v",
+        "last_score": 10,
+        "last_reason": "Trivial social media content about a player's New Year celebration."
       }
     },
     "blacklist": {
@@ -58758,6 +58772,30 @@
         "link": "https://frenchfootballweekly.com/2027/01/01/barca-fears-a-loss-of-100-million-dollars",
         "rejections": 2,
         "reason": "Vague financial speculation lacking detailed official context or confirmed club data."
+      },
+      "url:https://as.com/futbol/primera/flick-eric-esta-disponible-y-lamine-podra-jugar-no-se-si-de-inicio-f202701-n": {
+        "title": "Flick: “Eric está disponible y Lamine podrá jugar, no sé si de inicio”",
+        "link": "https://as.com/futbol/primera/flick-eric-esta-disponible-y-lamine-podra-jugar-no-se-si-de-inicio-f202701-n",
+        "rejections": 2,
+        "reason": "Routine press conference quotes regarding player availability ahead of an upcoming match."
+      },
+      "title:flick eric está disponible y lamine podrá jugar no sé si de inicio": {
+        "title": "Flick: “Eric está disponible y Lamine podrá jugar, no sé si de inicio”",
+        "link": "https://as.com/futbol/primera/flick-eric-esta-disponible-y-lamine-podra-jugar-no-se-si-de-inicio-f202701-n",
+        "rejections": 2,
+        "reason": "Routine press conference quotes regarding player availability ahead of an upcoming match."
+      },
+      "url:https://www.caughtoffside.com/2027/01/01/arsenal-and-man-united-eye-sepp-van-den-berg-transfer": {
+        "title": "Arsenal & Man United both transfer suitors for €50m Premier League star",
+        "link": "https://www.caughtoffside.com/2027/01/01/arsenal-and-man-united-eye-sepp-van-den-berg-transfer",
+        "rejections": 2,
+        "reason": "Routine transfer speculation regarding general interest from Arsenal and Manchester United in Sepp van den Berg."
+      },
+      "title:arsenal & man united both transfer suitors for €50m premier league star": {
+        "title": "Arsenal & Man United both transfer suitors for €50m Premier League star",
+        "link": "https://www.caughtoffside.com/2027/01/01/arsenal-and-man-united-eye-sepp-van-den-berg-transfer",
+        "rejections": 2,
+        "reason": "Routine transfer speculation regarding general interest from Arsenal and Manchester United in Sepp van den Berg."
       }
     }
   },
