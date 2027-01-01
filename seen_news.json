@@ -32636,46 +32636,46 @@
         "last_reason": "Routine match preview and squad status update prior to a fixture, lacking significant standalone news value."
       },
       "url:https://www.footballfancast.com/man-united-transfers-inter-milan-benjamin-pavard": {
-        "count": 1,
+        "count": 2,
         "title": "Man United open talks for World Cup winner as new 'priority target' emerges",
         "link": "https://www.footballfancast.com/man-united-transfers-inter-milan-benjamin-pavard",
         "last_score": 48,
-        "last_reason": "Vague transfer speculation lacking specific names and concrete negotiation details."
+        "last_reason": "Vague transfer speculation lacking specific names or concrete details."
       },
       "title:man united open talks for world cup winner as new priority target emerges": {
-        "count": 1,
+        "count": 2,
         "title": "Man United open talks for World Cup winner as new 'priority target' emerges",
         "link": "https://www.footballfancast.com/man-united-transfers-inter-milan-benjamin-pavard",
         "last_score": 48,
-        "last_reason": "Vague transfer speculation lacking specific names and concrete negotiation details."
+        "last_reason": "Vague transfer speculation lacking specific names or concrete details."
       },
       "url:https://www.caughtoffside.com/2027/01/01/chelsea-man-united-and-liverpool-battle-for-frustrated-20-year-old-england-international": {
-        "count": 1,
+        "count": 2,
         "title": "Chelsea, Man United and Liverpool battle for frustrated 20-year-old England international",
         "link": "https://www.caughtoffside.com/2027/01/01/chelsea-man-united-and-liverpool-battle-for-frustrated-20-year-old-england-international",
         "last_score": 68,
-        "last_reason": "Routine speculation regarding monitoring a player's frustration and potential interest from multiple clubs ahead of the transfer window."
+        "last_reason": "General monitoring and speculative interest from multiple clubs regarding a young player's lack of playing time rather than concrete bids or advanced talks."
       },
       "title:chelsea man united and liverpool battle for frustrated 20-year-old england international": {
-        "count": 1,
+        "count": 2,
         "title": "Chelsea, Man United and Liverpool battle for frustrated 20-year-old England international",
         "link": "https://www.caughtoffside.com/2027/01/01/chelsea-man-united-and-liverpool-battle-for-frustrated-20-year-old-england-international",
         "last_score": 68,
-        "last_reason": "Routine speculation regarding monitoring a player's frustration and potential interest from multiple clubs ahead of the transfer window."
+        "last_reason": "General monitoring and speculative interest from multiple clubs regarding a young player's lack of playing time rather than concrete bids or advanced talks."
       },
       "url:https://football-italia.net/napoli-2026-in-review-contes-exit-centenary": {
-        "count": 1,
+        "count": 2,
         "title": "Napoli: 2026 in review – Conte’s exit and a difficult centenary year",
         "link": "https://football-italia.net/napoli-2026-in-review-contes-exit-centenary",
-        "last_score": 50,
-        "last_reason": "An evergreen year-in-review summary article looking back at past events rather than reporting breaking or immediate news."
+        "last_score": 45,
+        "last_reason": "An end-of-year retrospective review of past events rather than a breaking news story."
       },
       "title:napoli 2026 in review – contes exit and a difficult centenary year": {
-        "count": 1,
+        "count": 2,
         "title": "Napoli: 2026 in review – Conte’s exit and a difficult centenary year",
         "link": "https://football-italia.net/napoli-2026-in-review-contes-exit-centenary",
-        "last_score": 50,
-        "last_reason": "An evergreen year-in-review summary article looking back at past events rather than reporting breaking or immediate news."
+        "last_score": 45,
+        "last_reason": "An end-of-year retrospective review of past events rather than a breaking news story."
       }
     },
     "blacklist": {
@@ -59864,6 +59864,42 @@
         "link": "https://as.com/futbol/primera/el-getafe-llega-al-bernabeu-sin-refuerzos-f202701-n",
         "rejections": 2,
         "reason": "Routine match preview and squad status update prior to a fixture, lacking significant standalone news value."
+      },
+      "url:https://www.footballfancast.com/man-united-transfers-inter-milan-benjamin-pavard": {
+        "title": "Man United open talks for World Cup winner as new 'priority target' emerges",
+        "link": "https://www.footballfancast.com/man-united-transfers-inter-milan-benjamin-pavard",
+        "rejections": 2,
+        "reason": "Vague transfer speculation lacking specific names or concrete details."
+      },
+      "title:man united open talks for world cup winner as new priority target emerges": {
+        "title": "Man United open talks for World Cup winner as new 'priority target' emerges",
+        "link": "https://www.footballfancast.com/man-united-transfers-inter-milan-benjamin-pavard",
+        "rejections": 2,
+        "reason": "Vague transfer speculation lacking specific names or concrete details."
+      },
+      "url:https://www.caughtoffside.com/2027/01/01/chelsea-man-united-and-liverpool-battle-for-frustrated-20-year-old-england-international": {
+        "title": "Chelsea, Man United and Liverpool battle for frustrated 20-year-old England international",
+        "link": "https://www.caughtoffside.com/2027/01/01/chelsea-man-united-and-liverpool-battle-for-frustrated-20-year-old-england-international",
+        "rejections": 2,
+        "reason": "General monitoring and speculative interest from multiple clubs regarding a young player's lack of playing time rather than concrete bids or advanced talks."
+      },
+      "title:chelsea man united and liverpool battle for frustrated 20-year-old england international": {
+        "title": "Chelsea, Man United and Liverpool battle for frustrated 20-year-old England international",
+        "link": "https://www.caughtoffside.com/2027/01/01/chelsea-man-united-and-liverpool-battle-for-frustrated-20-year-old-england-international",
+        "rejections": 2,
+        "reason": "General monitoring and speculative interest from multiple clubs regarding a young player's lack of playing time rather than concrete bids or advanced talks."
+      },
+      "url:https://football-italia.net/napoli-2026-in-review-contes-exit-centenary": {
+        "title": "Napoli: 2026 in review – Conte’s exit and a difficult centenary year",
+        "link": "https://football-italia.net/napoli-2026-in-review-contes-exit-centenary",
+        "rejections": 2,
+        "reason": "An end-of-year retrospective review of past events rather than a breaking news story."
+      },
+      "title:napoli 2026 in review – contes exit and a difficult centenary year": {
+        "title": "Napoli: 2026 in review – Conte’s exit and a difficult centenary year",
+        "link": "https://football-italia.net/napoli-2026-in-review-contes-exit-centenary",
+        "rejections": 2,
+        "reason": "An end-of-year retrospective review of past events rather than a breaking news story."
       }
     }
   },
