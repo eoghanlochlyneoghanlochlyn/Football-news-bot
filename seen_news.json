@@ -31005,18 +31005,32 @@
         "last_reason": "Routine transfer speculation regarding vague interest and denied links that does not meet the publication threshold."
       },
       "url:https://www.caughtoffside.com/2027/01/01/man-united-tottenham-vangelis-pavlidis-transfer-blow": {
-        "count": 1,
+        "count": 2,
         "title": "35 G/A star makes decision on Manchester United or Tottenham transfer",
         "link": "https://www.caughtoffside.com/2027/01/01/man-united-tottenham-vangelis-pavlidis-transfer-blow",
-        "last_score": 63,
-        "last_reason": "The story relies on vague transfer speculation regarding a potential move that is unlikely to happen this month."
+        "last_score": 53,
+        "last_reason": "Speculative transfer report regarding a player's reluctance to move in the current window, lacking any official club action or confirmed transfer agreement."
       },
       "title:35 g/a star makes decision on manchester united or tottenham transfer": {
-        "count": 1,
+        "count": 2,
         "title": "35 G/A star makes decision on Manchester United or Tottenham transfer",
         "link": "https://www.caughtoffside.com/2027/01/01/man-united-tottenham-vangelis-pavlidis-transfer-blow",
-        "last_score": 63,
-        "last_reason": "The story relies on vague transfer speculation regarding a potential move that is unlikely to happen this month."
+        "last_score": 53,
+        "last_reason": "Speculative transfer report regarding a player's reluctance to move in the current window, lacking any official club action or confirmed transfer agreement."
+      },
+      "url:https://thehardtackle.com/transfer-news/2027/01/01/lamine-camara-keen-on-joining-liverpool-in-january": {
+        "count": 1,
+        "title": "Lamine Camara keen on joining Liverpool in January",
+        "link": "https://thehardtackle.com/transfer-news/2027/01/01/lamine-camara-keen-on-joining-liverpool-in-january",
+        "last_score": 48,
+        "last_reason": "Routine transfer speculation regarding a player's desire to join a club without an official bid, agreement, or decisive negotiation."
+      },
+      "title:lamine camara keen on joining liverpool in january": {
+        "count": 1,
+        "title": "Lamine Camara keen on joining Liverpool in January",
+        "link": "https://thehardtackle.com/transfer-news/2027/01/01/lamine-camara-keen-on-joining-liverpool-in-january",
+        "last_score": 48,
+        "last_reason": "Routine transfer speculation regarding a player's desire to join a club without an official bid, agreement, or decisive negotiation."
       }
     },
     "blacklist": {
@@ -56819,6 +56833,18 @@
         "link": "https://www.caughtoffside.com/2027/01/01/chelsea-expect-danny-welbeck-to-stay-despite-man-utd-links",
         "rejections": 2,
         "reason": "Routine transfer speculation regarding vague interest and denied links that does not meet the publication threshold."
+      },
+      "url:https://www.caughtoffside.com/2027/01/01/man-united-tottenham-vangelis-pavlidis-transfer-blow": {
+        "title": "35 G/A star makes decision on Manchester United or Tottenham transfer",
+        "link": "https://www.caughtoffside.com/2027/01/01/man-united-tottenham-vangelis-pavlidis-transfer-blow",
+        "rejections": 2,
+        "reason": "Speculative transfer report regarding a player's reluctance to move in the current window, lacking any official club action or confirmed transfer agreement."
+      },
+      "title:35 g/a star makes decision on manchester united or tottenham transfer": {
+        "title": "35 G/A star makes decision on Manchester United or Tottenham transfer",
+        "link": "https://www.caughtoffside.com/2027/01/01/man-united-tottenham-vangelis-pavlidis-transfer-blow",
+        "rejections": 2,
+        "reason": "Speculative transfer report regarding a player's reluctance to move in the current window, lacking any official club action or confirmed transfer agreement."
       }
     }
   },
