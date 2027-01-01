@@ -31376,18 +31376,18 @@
         "last_reason": "Generic opinion and match analysis piece discussing team form rather than a significant standalone news event."
       },
       "url:https://www.footballfancast.com/emery-green-lights-aston-villa-move-abde-ezzalzouli-lowball-offer-made": {
-        "count": 1,
+        "count": 2,
         "title": "Emery green-lights Aston Villa move for La Liga star with low-ball offer made",
         "link": "https://www.footballfancast.com/emery-green-lights-aston-villa-move-abde-ezzalzouli-lowball-offer-made",
         "last_score": 50,
-        "last_reason": "Routine transfer speculation involving a reported move and vague offer without a confirmed agreement or decisive negotiation."
+        "last_reason": "The report concerns routine transfer speculation and vague interest without a confirmed bid, signed contract, or decisive negotiation."
       },
       "title:emery green-lights aston villa move for la liga star with low-ball offer made": {
-        "count": 1,
+        "count": 2,
         "title": "Emery green-lights Aston Villa move for La Liga star with low-ball offer made",
         "link": "https://www.footballfancast.com/emery-green-lights-aston-villa-move-abde-ezzalzouli-lowball-offer-made",
         "last_score": 50,
-        "last_reason": "Routine transfer speculation involving a reported move and vague offer without a confirmed agreement or decisive negotiation."
+        "last_reason": "The report concerns routine transfer speculation and vague interest without a confirmed bid, signed contract, or decisive negotiation."
       }
     },
     "blacklist": {
@@ -57508,6 +57508,18 @@
         "link": "https://www.footballfancast.com/how-will-osula-became-newcastles-biggest-problem-under-jaissle",
         "rejections": 2,
         "reason": "Generic opinion and match analysis piece discussing team form rather than a significant standalone news event."
+      },
+      "url:https://www.footballfancast.com/emery-green-lights-aston-villa-move-abde-ezzalzouli-lowball-offer-made": {
+        "title": "Emery green-lights Aston Villa move for La Liga star with low-ball offer made",
+        "link": "https://www.footballfancast.com/emery-green-lights-aston-villa-move-abde-ezzalzouli-lowball-offer-made",
+        "rejections": 2,
+        "reason": "The report concerns routine transfer speculation and vague interest without a confirmed bid, signed contract, or decisive negotiation."
+      },
+      "title:emery green-lights aston villa move for la liga star with low-ball offer made": {
+        "title": "Emery green-lights Aston Villa move for La Liga star with low-ball offer made",
+        "link": "https://www.footballfancast.com/emery-green-lights-aston-villa-move-abde-ezzalzouli-lowball-offer-made",
+        "rejections": 2,
+        "reason": "The report concerns routine transfer speculation and vague interest without a confirmed bid, signed contract, or decisive negotiation."
       }
     }
   },
