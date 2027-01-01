@@ -31488,18 +31488,18 @@
         "last_reason": "Routine tournament fixture draw announcement, which is excluded from coverage."
       },
       "url:https://as.com/futbol/primera/asi-convencieron-a-mourinho-del-fichaje-de-jj-gabriel-f202701-n": {
-        "count": 1,
+        "count": 2,
         "title": "Así convencieron a Mourinho del fichaje de JJ Gabriel",
         "link": "https://as.com/futbol/primera/asi-convencieron-a-mourinho-del-fichaje-de-jj-gabriel-f202701-n",
-        "last_score": 50,
-        "last_reason": "Routine retrospective reporting on a past transfer discussion without official confirmation or major new contract development."
+        "last_score": 45,
+        "last_reason": "The report discusses past internal club discussions regarding a player's signing rather than a confirmed official transfer or decisive recent development meeting the threshold."
       },
       "title:así convencieron a mourinho del fichaje de jj gabriel": {
-        "count": 1,
+        "count": 2,
         "title": "Así convencieron a Mourinho del fichaje de JJ Gabriel",
         "link": "https://as.com/futbol/primera/asi-convencieron-a-mourinho-del-fichaje-de-jj-gabriel-f202701-n",
-        "last_score": 50,
-        "last_reason": "Routine retrospective reporting on a past transfer discussion without official confirmation or major new contract development."
+        "last_score": 45,
+        "last_reason": "The report discusses past internal club discussions regarding a player's signing rather than a confirmed official transfer or decisive recent development meeting the threshold."
       },
       "url:https://www.football365.com/news/tottenham-fans-new-arsenal-brain-melting-2026": {
         "count": 2,
@@ -31516,32 +31516,32 @@
         "last_reason": "Generic opinion piece about Tottenham fans without any concrete news value."
       },
       "url:https://www.football365.com/news/how-pochettino-has-turned-corner-man-utd-surprise-key-man": {
-        "count": 1,
+        "count": 2,
         "title": "How Pochettino has turned corner with Man Utd: surprise key man and three huge factors",
         "link": "https://www.football365.com/news/how-pochettino-has-turned-corner-man-utd-surprise-key-man",
-        "last_score": 33,
-        "last_reason": "Generic tactical analysis and opinion piece on Mauricio Pochettino at Manchester United."
+        "last_score": 38,
+        "last_reason": "Generic tactical opinion piece and analysis, which is excluded under editorial guidelines."
       },
       "title:how pochettino has turned corner with man utd surprise key man and three huge factors": {
-        "count": 1,
+        "count": 2,
         "title": "How Pochettino has turned corner with Man Utd: surprise key man and three huge factors",
         "link": "https://www.football365.com/news/how-pochettino-has-turned-corner-man-utd-surprise-key-man",
-        "last_score": 33,
-        "last_reason": "Generic tactical analysis and opinion piece on Mauricio Pochettino at Manchester United."
+        "last_score": 38,
+        "last_reason": "Generic tactical opinion piece and analysis, which is excluded under editorial guidelines."
       },
       "url:https://www.football365.com/news/manchester-united-must-resist-january-transfer-u-turn-warning-sent": {
-        "count": 1,
+        "count": 2,
         "title": "Manchester United must resist January transfer U-turn as warning sent over ‘procrastination’",
         "link": "https://www.football365.com/news/manchester-united-must-resist-january-transfer-u-turn-warning-sent",
-        "last_score": 28,
-        "last_reason": "Fan opinion article discussing potential January transfer approach without material official news."
+        "last_score": 43,
+        "last_reason": "Opinion and fan perspectives on potential transfer policy rather than a confirmed transfer or concrete club decision."
       },
       "title:manchester united must resist january transfer u-turn as warning sent over procrastination": {
-        "count": 1,
+        "count": 2,
         "title": "Manchester United must resist January transfer U-turn as warning sent over ‘procrastination’",
         "link": "https://www.football365.com/news/manchester-united-must-resist-january-transfer-u-turn-warning-sent",
-        "last_score": 28,
-        "last_reason": "Fan opinion article discussing potential January transfer approach without material official news."
+        "last_score": 43,
+        "last_reason": "Opinion and fan perspectives on potential transfer policy rather than a confirmed transfer or concrete club decision."
       }
     },
     "blacklist": {
@@ -57770,6 +57770,42 @@
         "link": "https://www.football365.com/news/tottenham-fans-new-arsenal-brain-melting-2026",
         "rejections": 2,
         "reason": "Generic opinion piece about Tottenham fans without any concrete news value."
+      },
+      "url:https://as.com/futbol/primera/asi-convencieron-a-mourinho-del-fichaje-de-jj-gabriel-f202701-n": {
+        "title": "Así convencieron a Mourinho del fichaje de JJ Gabriel",
+        "link": "https://as.com/futbol/primera/asi-convencieron-a-mourinho-del-fichaje-de-jj-gabriel-f202701-n",
+        "rejections": 2,
+        "reason": "The report discusses past internal club discussions regarding a player's signing rather than a confirmed official transfer or decisive recent development meeting the threshold."
+      },
+      "title:así convencieron a mourinho del fichaje de jj gabriel": {
+        "title": "Así convencieron a Mourinho del fichaje de JJ Gabriel",
+        "link": "https://as.com/futbol/primera/asi-convencieron-a-mourinho-del-fichaje-de-jj-gabriel-f202701-n",
+        "rejections": 2,
+        "reason": "The report discusses past internal club discussions regarding a player's signing rather than a confirmed official transfer or decisive recent development meeting the threshold."
+      },
+      "url:https://www.football365.com/news/how-pochettino-has-turned-corner-man-utd-surprise-key-man": {
+        "title": "How Pochettino has turned corner with Man Utd: surprise key man and three huge factors",
+        "link": "https://www.football365.com/news/how-pochettino-has-turned-corner-man-utd-surprise-key-man",
+        "rejections": 2,
+        "reason": "Generic tactical opinion piece and analysis, which is excluded under editorial guidelines."
+      },
+      "title:how pochettino has turned corner with man utd surprise key man and three huge factors": {
+        "title": "How Pochettino has turned corner with Man Utd: surprise key man and three huge factors",
+        "link": "https://www.football365.com/news/how-pochettino-has-turned-corner-man-utd-surprise-key-man",
+        "rejections": 2,
+        "reason": "Generic tactical opinion piece and analysis, which is excluded under editorial guidelines."
+      },
+      "url:https://www.football365.com/news/manchester-united-must-resist-january-transfer-u-turn-warning-sent": {
+        "title": "Manchester United must resist January transfer U-turn as warning sent over ‘procrastination’",
+        "link": "https://www.football365.com/news/manchester-united-must-resist-january-transfer-u-turn-warning-sent",
+        "rejections": 2,
+        "reason": "Opinion and fan perspectives on potential transfer policy rather than a confirmed transfer or concrete club decision."
+      },
+      "title:manchester united must resist january transfer u-turn as warning sent over procrastination": {
+        "title": "Manchester United must resist January transfer U-turn as warning sent over ‘procrastination’",
+        "link": "https://www.football365.com/news/manchester-united-must-resist-january-transfer-u-turn-warning-sent",
+        "rejections": 2,
+        "reason": "Opinion and fan perspectives on potential transfer policy rather than a confirmed transfer or concrete club decision."
       }
     }
   },
