@@ -32944,18 +32944,18 @@
         "last_reason": "Routine transfer speculation based on vague interest and unverified reports."
       },
       "url:https://bulinews.com/expected-return-dates-for-bayern-munich-injured-stars-revealed": {
-        "count": 1,
+        "count": 2,
         "title": "Expected return dates for Bayern Munich's injured stars revealed",
         "link": "https://bulinews.com/expected-return-dates-for-bayern-munich-injured-stars-revealed",
-        "last_score": 58,
-        "last_reason": "Routine injury return date updates without a significant or critical new development."
+        "last_score": 68,
+        "last_reason": "The report only provides expected return dates for injured players, which falls under routine injury updates rather than a significant new development."
       },
       "title:expected return dates for bayern munichs injured stars revealed": {
-        "count": 1,
+        "count": 2,
         "title": "Expected return dates for Bayern Munich's injured stars revealed",
         "link": "https://bulinews.com/expected-return-dates-for-bayern-munich-injured-stars-revealed",
-        "last_score": 58,
-        "last_reason": "Routine injury return date updates without a significant or critical new development."
+        "last_score": 68,
+        "last_reason": "The report only provides expected return dates for injured players, which falls under routine injury updates rather than a significant new development."
       }
     },
     "blacklist": {
@@ -60408,6 +60408,18 @@
         "link": "https://www.football365.com/news/coventry-frank-lampard-green-light-tammy-abraham-aston-villa",
         "rejections": 2,
         "reason": "Routine transfer speculation based on vague interest and unverified reports."
+      },
+      "url:https://bulinews.com/expected-return-dates-for-bayern-munich-injured-stars-revealed": {
+        "title": "Expected return dates for Bayern Munich's injured stars revealed",
+        "link": "https://bulinews.com/expected-return-dates-for-bayern-munich-injured-stars-revealed",
+        "rejections": 2,
+        "reason": "The report only provides expected return dates for injured players, which falls under routine injury updates rather than a significant new development."
+      },
+      "title:expected return dates for bayern munichs injured stars revealed": {
+        "title": "Expected return dates for Bayern Munich's injured stars revealed",
+        "link": "https://bulinews.com/expected-return-dates-for-bayern-munich-injured-stars-revealed",
+        "rejections": 2,
+        "reason": "The report only provides expected return dates for injured players, which falls under routine injury updates rather than a significant new development."
       }
     }
   },
