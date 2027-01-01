@@ -32608,18 +32608,32 @@
         "last_reason": "Live match reporting and in-game updates are excluded per channel guidelines."
       },
       "url:https://as.com/futbol/copa_del_rey/locura-en-la-vila-de-gracia-f202701-n": {
-        "count": 1,
+        "count": 2,
         "title": "Locura en la Vila de Gràcia",
         "link": "https://as.com/futbol/copa_del_rey/locura-en-la-vila-de-gracia-f202701-n",
-        "last_score": 60,
-        "last_reason": "General ticket demand and high resale prices for an upcoming cup match rather than a major sporting news event."
+        "last_score": 45,
+        "last_reason": "Describes general ticket demand and high resale prices for a Copa del Rey match rather than a major sporting news development."
       },
       "title:locura en la vila de gràcia": {
-        "count": 1,
+        "count": 2,
         "title": "Locura en la Vila de Gràcia",
         "link": "https://as.com/futbol/copa_del_rey/locura-en-la-vila-de-gracia-f202701-n",
-        "last_score": 60,
-        "last_reason": "General ticket demand and high resale prices for an upcoming cup match rather than a major sporting news event."
+        "last_score": 45,
+        "last_reason": "Describes general ticket demand and high resale prices for a Copa del Rey match rather than a major sporting news development."
+      },
+      "url:https://as.com/futbol/primera/el-getafe-llega-al-bernabeu-sin-refuerzos-f202701-n": {
+        "count": 1,
+        "title": "El Getafe llega al Bernabéu sin refuerzos",
+        "link": "https://as.com/futbol/primera/el-getafe-llega-al-bernabeu-sin-refuerzos-f202701-n",
+        "last_score": 40,
+        "last_reason": "Routine preview/commentary noting that Getafe has not made any new signings yet when opening the winter transfer window."
+      },
+      "title:el getafe llega al bernabéu sin refuerzos": {
+        "count": 1,
+        "title": "El Getafe llega al Bernabéu sin refuerzos",
+        "link": "https://as.com/futbol/primera/el-getafe-llega-al-bernabeu-sin-refuerzos-f202701-n",
+        "last_score": 40,
+        "last_reason": "Routine preview/commentary noting that Getafe has not made any new signings yet when opening the winter transfer window."
       }
     },
     "blacklist": {
@@ -59784,6 +59798,18 @@
         "link": "https://www.caughtoffside.com/2027/01/01/euro-outfit-rejects-fresh-man-utd-enquiry-for-23-year-old-as-january-transfer-hopes-take-a-hit",
         "rejections": 2,
         "reason": "Routine transfer speculation regarding rejected enquiries without a confirmed agreement or bid."
+      },
+      "url:https://as.com/futbol/copa_del_rey/locura-en-la-vila-de-gracia-f202701-n": {
+        "title": "Locura en la Vila de Gràcia",
+        "link": "https://as.com/futbol/copa_del_rey/locura-en-la-vila-de-gracia-f202701-n",
+        "rejections": 2,
+        "reason": "Describes general ticket demand and high resale prices for a Copa del Rey match rather than a major sporting news development."
+      },
+      "title:locura en la vila de gràcia": {
+        "title": "Locura en la Vila de Gràcia",
+        "link": "https://as.com/futbol/copa_del_rey/locura-en-la-vila-de-gracia-f202701-n",
+        "rejections": 2,
+        "reason": "Describes general ticket demand and high resale prices for a Copa del Rey match rather than a major sporting news development."
       }
     }
   },
