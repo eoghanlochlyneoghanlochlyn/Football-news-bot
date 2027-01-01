@@ -31768,18 +31768,18 @@
         "last_reason": "Speculative report about a potential transfer without concrete negotiation details or official club actions."
       },
       "url:https://as.com/futbol/fotorrelato/asi-celebraron-los-deportistas-la-nochevieja-f202701-f": {
-        "count": 1,
+        "count": 2,
         "title": "Así celebraron los deportistas la Nochevieja",
         "link": "https://as.com/futbol/fotorrelato/asi-celebraron-los-deportistas-la-nochevieja-f202701-f",
         "last_score": 10,
-        "last_reason": "This is a lifestyle/promotional piece reviewing how athletes celebrated New Year's Eve, lacking any football news value."
+        "last_reason": "Routine lifestyle and social media review of athletes celebrating New Year's Eve, lacking genuine news value."
       },
       "title:así celebraron los deportistas la nochevieja": {
-        "count": 1,
+        "count": 2,
         "title": "Así celebraron los deportistas la Nochevieja",
         "link": "https://as.com/futbol/fotorrelato/asi-celebraron-los-deportistas-la-nochevieja-f202701-f",
         "last_score": 10,
-        "last_reason": "This is a lifestyle/promotional piece reviewing how athletes celebrated New Year's Eve, lacking any football news value."
+        "last_reason": "Routine lifestyle and social media review of athletes celebrating New Year's Eve, lacking genuine news value."
       }
     },
     "blacklist": {
@@ -58236,6 +58236,18 @@
         "link": "https://frenchfootballweekly.com/2027/01/01/flop-in-rennes-fabian-rieder-could-join-arsenal-for-a-record-fee",
         "rejections": 2,
         "reason": "Speculative report about a potential transfer without concrete negotiation details or official club actions."
+      },
+      "url:https://as.com/futbol/fotorrelato/asi-celebraron-los-deportistas-la-nochevieja-f202701-f": {
+        "title": "Así celebraron los deportistas la Nochevieja",
+        "link": "https://as.com/futbol/fotorrelato/asi-celebraron-los-deportistas-la-nochevieja-f202701-f",
+        "rejections": 2,
+        "reason": "Routine lifestyle and social media review of athletes celebrating New Year's Eve, lacking genuine news value."
+      },
+      "title:así celebraron los deportistas la nochevieja": {
+        "title": "Así celebraron los deportistas la Nochevieja",
+        "link": "https://as.com/futbol/fotorrelato/asi-celebraron-los-deportistas-la-nochevieja-f202701-f",
+        "rejections": 2,
+        "reason": "Routine lifestyle and social media review of athletes celebrating New Year's Eve, lacking genuine news value."
       }
     }
   },
