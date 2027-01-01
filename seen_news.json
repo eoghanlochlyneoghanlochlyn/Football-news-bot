@@ -31936,18 +31936,32 @@
         "last_reason": "This is a routine pre-match press conference preview and live-blog prompt, which does not meet the publication threshold."
       },
       "url:https://www.bbc.co.uk/sport/football/articles/c6r77zny7jd7o": {
-        "count": 1,
+        "count": 2,
         "title": "We discussed following legends - Maresca on Moyes chat",
         "link": "https://www.bbc.co.uk/sport/football/articles/c6r77zny7jd7o",
-        "last_score": 30,
-        "last_reason": "Routine press conference quotes and general discussion about management do not meet the news value threshold."
+        "last_score": 35,
+        "last_reason": "Routine press conference quotes and manager opinions do not meet the publication threshold."
       },
       "title:we discussed following legends - maresca on moyes chat": {
-        "count": 1,
+        "count": 2,
         "title": "We discussed following legends - Maresca on Moyes chat",
         "link": "https://www.bbc.co.uk/sport/football/articles/c6r77zny7jd7o",
-        "last_score": 30,
-        "last_reason": "Routine press conference quotes and general discussion about management do not meet the news value threshold."
+        "last_score": 35,
+        "last_reason": "Routine press conference quotes and manager opinions do not meet the publication threshold."
+      },
+      "url:https://football-italia.net/inter-2026-in-review-chivus-double-big-game": {
+        "count": 1,
+        "title": "Inter: 2026 in review – Chivu’s double and the big-game problem",
+        "link": "https://football-italia.net/inter-2026-in-review-chivus-double-big-game",
+        "last_score": 48,
+        "last_reason": "Retrospective season review and opinion piece looking back at past matches and results."
+      },
+      "title:inter 2026 in review – chivus double and the big-game problem": {
+        "count": 1,
+        "title": "Inter: 2026 in review – Chivu’s double and the big-game problem",
+        "link": "https://football-italia.net/inter-2026-in-review-chivus-double-big-game",
+        "last_score": 48,
+        "last_reason": "Retrospective season review and opinion piece looking back at past matches and results."
       }
     },
     "blacklist": {
@@ -58548,6 +58562,18 @@
         "link": "https://as.com/futbol/primera/rueda-de-prensa-de-flick-en-directo-declaraciones-previas-al-espanyol-barcelona-de-laliga-en-vivo-f202701-d",
         "rejections": 2,
         "reason": "This is a routine pre-match press conference preview and live-blog prompt, which does not meet the publication threshold."
+      },
+      "url:https://www.bbc.co.uk/sport/football/articles/c6r77zny7jd7o": {
+        "title": "We discussed following legends - Maresca on Moyes chat",
+        "link": "https://www.bbc.co.uk/sport/football/articles/c6r77zny7jd7o",
+        "rejections": 2,
+        "reason": "Routine press conference quotes and manager opinions do not meet the publication threshold."
+      },
+      "title:we discussed following legends - maresca on moyes chat": {
+        "title": "We discussed following legends - Maresca on Moyes chat",
+        "link": "https://www.bbc.co.uk/sport/football/articles/c6r77zny7jd7o",
+        "rejections": 2,
+        "reason": "Routine press conference quotes and manager opinions do not meet the publication threshold."
       }
     }
   },
@@ -60818,5 +60844,12 @@
     "source": "Football365",
     "published": "2027-01-01T12:15:32+00:00",
     "sent_at": "2027-01-01T12:16:06.023934+00:00"
+  },
+  "https://www.football365.com/news/leverkusen-reach-decision-selling-jarell-quansah-man-utd": {
+    "title": "Leverkusen reach decision on selling Jarell Quansah to Man Utd after new move made",
+    "normalized_title": "leverkusen reach decision on selling jarell quansah to man utd after new move made",
+    "source": "Football365",
+    "published": "2027-01-01T12:58:05+00:00",
+    "sent_at": "2027-01-01T13:01:24.590728+00:00"
   }
 }
