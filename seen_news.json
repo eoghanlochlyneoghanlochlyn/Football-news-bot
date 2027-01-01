@@ -30921,18 +30921,32 @@
         "last_reason": "The story is based on social media activity and speculation rather than an official transfer, signed contract, or decisive negotiation."
       },
       "url:https://thehardtackle.com/transfer-news/2027/01/01/chelsea-contract-talks-with-levi-colwill-stall": {
-        "count": 1,
+        "count": 2,
         "title": "Chelsea contract talks with Levi Colwill stall",
         "link": "https://thehardtackle.com/transfer-news/2027/01/01/chelsea-contract-talks-with-levi-colwill-stall",
         "last_score": 63,
-        "last_reason": "Routine contract negotiation stall reported by a secondary source without a confirmed official decision or signed agreement."
+        "last_reason": "Routine contract negotiation stall without an official agreement or decisive transfer development."
       },
       "title:chelsea contract talks with levi colwill stall": {
-        "count": 1,
+        "count": 2,
         "title": "Chelsea contract talks with Levi Colwill stall",
         "link": "https://thehardtackle.com/transfer-news/2027/01/01/chelsea-contract-talks-with-levi-colwill-stall",
         "last_score": 63,
-        "last_reason": "Routine contract negotiation stall reported by a secondary source without a confirmed official decision or signed agreement."
+        "last_reason": "Routine contract negotiation stall without an official agreement or decisive transfer development."
+      },
+      "url:https://www.fourfourtwo.com/quiz/quickfire-quiz-280": {
+        "count": 1,
+        "title": "Quickfire Quiz 280: Can you answer 10 questions in 90 seconds?",
+        "link": "https://www.fourfourtwo.com/quiz/quickfire-quiz-280",
+        "last_score": 0,
+        "last_reason": "This is a trivia quiz and promotional content, which does not meet the editorial news criteria."
+      },
+      "title:quickfire quiz 280 can you answer 10 questions in 90 seconds": {
+        "count": 1,
+        "title": "Quickfire Quiz 280: Can you answer 10 questions in 90 seconds?",
+        "link": "https://www.fourfourtwo.com/quiz/quickfire-quiz-280",
+        "last_score": 0,
+        "last_reason": "This is a trivia quiz and promotional content, which does not meet the editorial news criteria."
       }
     },
     "blacklist": {
@@ -56663,6 +56677,18 @@
         "link": "https://frenchfootballweekly.com/2027/01/01/real-madrid-endricks-foot-appeal-to-ac-milan-on-instagram",
         "rejections": 2,
         "reason": "The story is based on social media activity and speculation rather than an official transfer, signed contract, or decisive negotiation."
+      },
+      "url:https://thehardtackle.com/transfer-news/2027/01/01/chelsea-contract-talks-with-levi-colwill-stall": {
+        "title": "Chelsea contract talks with Levi Colwill stall",
+        "link": "https://thehardtackle.com/transfer-news/2027/01/01/chelsea-contract-talks-with-levi-colwill-stall",
+        "rejections": 2,
+        "reason": "Routine contract negotiation stall without an official agreement or decisive transfer development."
+      },
+      "title:chelsea contract talks with levi colwill stall": {
+        "title": "Chelsea contract talks with Levi Colwill stall",
+        "link": "https://thehardtackle.com/transfer-news/2027/01/01/chelsea-contract-talks-with-levi-colwill-stall",
+        "rejections": 2,
+        "reason": "Routine contract negotiation stall without an official agreement or decisive transfer development."
       }
     }
   },
