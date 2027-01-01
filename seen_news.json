@@ -31656,18 +31656,18 @@
         "last_reason": "Generic opinion piece and tactical analysis regarding Gonçalo Ramos's performances for PSG."
       },
       "url:https://www.caughtoffside.com/2027/01/01/arsenals-myles-lewis-skelly-unsettled-has-transfer-suitors": {
-        "count": 1,
+        "count": 2,
         "title": "“Unhappy” Arsenal star puts Liverpool & Chelsea on alert for surprise transfer",
         "link": "https://www.caughtoffside.com/2027/01/01/arsenals-myles-lewis-skelly-unsettled-has-transfer-suitors",
         "last_score": 63,
-        "last_reason": "Routine transfer speculation regarding a player's unhappiness and vague interest from rivals without concrete bids or agreements."
+        "last_reason": "Routine transfer speculation regarding a player's unhappiness and vague interest from rivals without a confirmed bid or agreement."
       },
       "title:unhappy arsenal star puts liverpool & chelsea on alert for surprise transfer": {
-        "count": 1,
+        "count": 2,
         "title": "“Unhappy” Arsenal star puts Liverpool & Chelsea on alert for surprise transfer",
         "link": "https://www.caughtoffside.com/2027/01/01/arsenals-myles-lewis-skelly-unsettled-has-transfer-suitors",
         "last_score": 63,
-        "last_reason": "Routine transfer speculation regarding a player's unhappiness and vague interest from rivals without concrete bids or agreements."
+        "last_reason": "Routine transfer speculation regarding a player's unhappiness and vague interest from rivals without a confirmed bid or agreement."
       }
     },
     "blacklist": {
@@ -58028,6 +58028,18 @@
         "link": "https://frenchfootballweekly.com/2027/01/01/goncalo-ramos-a-prize-that-goes-badly",
         "rejections": 2,
         "reason": "Generic opinion piece and tactical analysis regarding Gonçalo Ramos's performances for PSG."
+      },
+      "url:https://www.caughtoffside.com/2027/01/01/arsenals-myles-lewis-skelly-unsettled-has-transfer-suitors": {
+        "title": "“Unhappy” Arsenal star puts Liverpool & Chelsea on alert for surprise transfer",
+        "link": "https://www.caughtoffside.com/2027/01/01/arsenals-myles-lewis-skelly-unsettled-has-transfer-suitors",
+        "rejections": 2,
+        "reason": "Routine transfer speculation regarding a player's unhappiness and vague interest from rivals without a confirmed bid or agreement."
+      },
+      "title:unhappy arsenal star puts liverpool & chelsea on alert for surprise transfer": {
+        "title": "“Unhappy” Arsenal star puts Liverpool & Chelsea on alert for surprise transfer",
+        "link": "https://www.caughtoffside.com/2027/01/01/arsenals-myles-lewis-skelly-unsettled-has-transfer-suitors",
+        "rejections": 2,
+        "reason": "Routine transfer speculation regarding a player's unhappiness and vague interest from rivals without a confirmed bid or agreement."
       }
     }
   },
