@@ -33049,18 +33049,18 @@
         "last_reason": "Routine schedule overview and match fixture preview without a distinct major news event."
       },
       "url:https://www.101greatgoals.com/football/premier-league/leeds-vs-everton-live-okafor-goal-longstaff": {
-        "count": 1,
+        "count": 2,
         "title": "Leeds vs Everton live: Okafor slots in ‘gift’ opener before Longstaff curls in",
         "link": "https://www.101greatgoals.com/football/premier-league/leeds-vs-everton-live-okafor-goal-longstaff",
-        "last_score": 20,
-        "last_reason": "Live blog or in-game match commentary update, which is excluded per guidelines."
+        "last_score": 30,
+        "last_reason": "This is a live match update/blog coverage, which is excluded under routine match-related events."
       },
       "title:leeds vs everton live okafor slots in gift opener before longstaff curls in": {
-        "count": 1,
+        "count": 2,
         "title": "Leeds vs Everton live: Okafor slots in ‘gift’ opener before Longstaff curls in",
         "link": "https://www.101greatgoals.com/football/premier-league/leeds-vs-everton-live-okafor-goal-longstaff",
-        "last_score": 20,
-        "last_reason": "Live blog or in-game match commentary update, which is excluded per guidelines."
+        "last_score": 30,
+        "last_reason": "This is a live match update/blog coverage, which is excluded under routine match-related events."
       },
       "url:https://www.footballfancast.com/spurs-held-talks-to-sign-vlahovic-better-than-marmoush": {
         "count": 2,
@@ -60623,6 +60623,18 @@
         "link": "https://www.footballfancast.com/spurs-held-talks-to-sign-vlahovic-better-than-marmoush",
         "rejections": 2,
         "reason": "Routine transfer speculation about preliminary talks without concrete offers or completed agreements."
+      },
+      "url:https://www.101greatgoals.com/football/premier-league/leeds-vs-everton-live-okafor-goal-longstaff": {
+        "title": "Leeds vs Everton live: Okafor slots in ‘gift’ opener before Longstaff curls in",
+        "link": "https://www.101greatgoals.com/football/premier-league/leeds-vs-everton-live-okafor-goal-longstaff",
+        "rejections": 2,
+        "reason": "This is a live match update/blog coverage, which is excluded under routine match-related events."
+      },
+      "title:leeds vs everton live okafor slots in gift opener before longstaff curls in": {
+        "title": "Leeds vs Everton live: Okafor slots in ‘gift’ opener before Longstaff curls in",
+        "link": "https://www.101greatgoals.com/football/premier-league/leeds-vs-everton-live-okafor-goal-longstaff",
+        "rejections": 2,
+        "reason": "This is a live match update/blog coverage, which is excluded under routine match-related events."
       }
     }
   },
