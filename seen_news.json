@@ -32188,18 +32188,18 @@
         "last_reason": "Routine match incident and criticism of a player's performance without broader disciplinary, injury, or official club consequences."
       },
       "url:https://www.cbssports.com/soccer/news/january-transfer-window-shopping-lists-arsenal-psg-real-madrid-champions-league-contenders": {
-        "count": 1,
+        "count": 2,
         "title": "January transfer window: Shopping lists for Arsenal, PSG, Real Madrid and more Champions League contenders",
         "link": "https://www.cbssports.com/soccer/news/january-transfer-window-shopping-lists-arsenal-psg-real-madrid-champions-league-contenders",
         "last_score": 38,
-        "last_reason": "Generic transfer speculation and shopping list preview without confirmed bids, signed contracts, or decisive negotiations."
+        "last_reason": "This is a generic opinion and speculation piece previewing the transfer window without reporting any specific signed contracts, confirmed bids, or decisive negotiations."
       },
       "title:january transfer window shopping lists for arsenal psg real madrid and more champions league contenders": {
-        "count": 1,
+        "count": 2,
         "title": "January transfer window: Shopping lists for Arsenal, PSG, Real Madrid and more Champions League contenders",
         "link": "https://www.cbssports.com/soccer/news/january-transfer-window-shopping-lists-arsenal-psg-real-madrid-champions-league-contenders",
         "last_score": 38,
-        "last_reason": "Generic transfer speculation and shopping list preview without confirmed bids, signed contracts, or decisive negotiations."
+        "last_reason": "This is a generic opinion and speculation piece previewing the transfer window without reporting any specific signed contracts, confirmed bids, or decisive negotiations."
       }
     },
     "blacklist": {
@@ -59004,6 +59004,18 @@
         "link": "https://frenchfootballweekly.com/2027/01/01/man-city-gianluigi-donnarummas-new-mistake",
         "rejections": 2,
         "reason": "Routine match incident and criticism of a player's performance without broader disciplinary, injury, or official club consequences."
+      },
+      "url:https://www.cbssports.com/soccer/news/january-transfer-window-shopping-lists-arsenal-psg-real-madrid-champions-league-contenders": {
+        "title": "January transfer window: Shopping lists for Arsenal, PSG, Real Madrid and more Champions League contenders",
+        "link": "https://www.cbssports.com/soccer/news/january-transfer-window-shopping-lists-arsenal-psg-real-madrid-champions-league-contenders",
+        "rejections": 2,
+        "reason": "This is a generic opinion and speculation piece previewing the transfer window without reporting any specific signed contracts, confirmed bids, or decisive negotiations."
+      },
+      "title:january transfer window shopping lists for arsenal psg real madrid and more champions league contenders": {
+        "title": "January transfer window: Shopping lists for Arsenal, PSG, Real Madrid and more Champions League contenders",
+        "link": "https://www.cbssports.com/soccer/news/january-transfer-window-shopping-lists-arsenal-psg-real-madrid-champions-league-contenders",
+        "rejections": 2,
+        "reason": "This is a generic opinion and speculation piece previewing the transfer window without reporting any specific signed contracts, confirmed bids, or decisive negotiations."
       }
     }
   },
