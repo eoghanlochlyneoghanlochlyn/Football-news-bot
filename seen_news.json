@@ -31992,18 +31992,46 @@
         "last_reason": "Retrospective player interview and career lookback, lacking current hard news or significant competitive development."
       },
       "url:https://as.com/futbol/videos/el-aviso-de-casillas-que-podria-tambalear-laliga-otro-lamine-yamal-f202701-v": {
-        "count": 1,
+        "count": 2,
         "title": "El aviso de Casillas que podría tambalear LaLiga: otro Lamine Yamal...",
         "link": "https://as.com/futbol/videos/el-aviso-de-casillas-que-podria-tambalear-laliga-otro-lamine-yamal-f202701-v",
-        "last_score": 20,
-        "last_reason": "Generic opinion and YouTube commentary piece lacking concrete news value."
+        "last_score": 30,
+        "last_reason": "Vague commentary and opinions from a former player without concrete news value."
       },
       "title:el aviso de casillas que podría tambalear laliga otro lamine yamal": {
-        "count": 1,
+        "count": 2,
         "title": "El aviso de Casillas que podría tambalear LaLiga: otro Lamine Yamal...",
         "link": "https://as.com/futbol/videos/el-aviso-de-casillas-que-podria-tambalear-laliga-otro-lamine-yamal-f202701-v",
-        "last_score": 20,
-        "last_reason": "Generic opinion and YouTube commentary piece lacking concrete news value."
+        "last_score": 30,
+        "last_reason": "Vague commentary and opinions from a former player without concrete news value."
+      },
+      "url:https://as.com/futbol/primera/el-bernabeu-infinito-esta-cerca-f202701-n": {
+        "count": 1,
+        "title": "El Bernabéu Infinito está cerca",
+        "link": "https://as.com/futbol/primera/el-bernabeu-infinito-esta-cerca-f202701-n",
+        "last_score": 68,
+        "last_reason": "Speculative future project regarding virtual reality matches in several years, lacking immediate sporting significance."
+      },
+      "title:el bernabéu infinito está cerca": {
+        "count": 1,
+        "title": "El Bernabéu Infinito está cerca",
+        "link": "https://as.com/futbol/primera/el-bernabeu-infinito-esta-cerca-f202701-n",
+        "last_score": 68,
+        "last_reason": "Speculative future project regarding virtual reality matches in several years, lacking immediate sporting significance."
+      },
+      "url:https://frenchfootballweekly.com/2027/01/01/barca-fears-a-loss-of-100-million-dollars": {
+        "count": 1,
+        "title": "Barça fears a loss of 100 million dollars",
+        "link": "https://frenchfootballweekly.com/2027/01/01/barca-fears-a-loss-of-100-million-dollars",
+        "last_score": 68,
+        "last_reason": "Vague financial concerns lacking specific official club announcements or verified hard data."
+      },
+      "title:barça fears a loss of 100 million dollars": {
+        "count": 1,
+        "title": "Barça fears a loss of 100 million dollars",
+        "link": "https://frenchfootballweekly.com/2027/01/01/barca-fears-a-loss-of-100-million-dollars",
+        "last_score": 68,
+        "last_reason": "Vague financial concerns lacking specific official club announcements or verified hard data."
       }
     },
     "blacklist": {
@@ -58652,15 +58680,20 @@
         "link": "https://www.fourfourtwo.com/person/coaches-managers/i-was-only-relegated-once-in-my-final-year-at-burnley-when-i-didnt-make-a-league-appearance-phil-bardsley-looks-back-on-over-10-years-in-the-top-flight-and-the-wembley-final-he-wishes-he-could-have-played-in",
         "rejections": 2,
         "reason": "Retrospective player interview and career lookback, lacking current hard news or significant competitive development."
+      },
+      "url:https://as.com/futbol/videos/el-aviso-de-casillas-que-podria-tambalear-laliga-otro-lamine-yamal-f202701-v": {
+        "title": "El aviso de Casillas que podría tambalear LaLiga: otro Lamine Yamal...",
+        "link": "https://as.com/futbol/videos/el-aviso-de-casillas-que-podria-tambalear-laliga-otro-lamine-yamal-f202701-v",
+        "rejections": 2,
+        "reason": "Vague commentary and opinions from a former player without concrete news value."
+      },
+      "title:el aviso de casillas que podría tambalear laliga otro lamine yamal": {
+        "title": "El aviso de Casillas que podría tambalear LaLiga: otro Lamine Yamal...",
+        "link": "https://as.com/futbol/videos/el-aviso-de-casillas-que-podria-tambalear-laliga-otro-lamine-yamal-f202701-v",
+        "rejections": 2,
+        "reason": "Vague commentary and opinions from a former player without concrete news value."
       }
     }
-  },
-  "https://frenchfootballweekly.com/2026/12/25/fc-barcelona-pau-cubarsi-broke-joan-garcias-nose": {
-    "title": "FC Barcelona: Pau Cubarsi broke Joan Garcia’s nose",
-    "normalized_title": "fc barcelona pau cubarsi broke joan garcias nose",
-    "source": "French Football Weekly",
-    "published": "2026-12-25T13:20:22+00:00",
-    "sent_at": "2026-12-25T13:21:04.888387+00:00"
   },
   "https://frenchfootballweekly.com/2026/12/25/manchester-united-wayne-rooney-demands-the-departure-of-four-executives": {
     "title": "Manchester United: Wayne Rooney demands the departure of four executives",
@@ -60936,5 +60969,12 @@
     "source": "Football365",
     "published": "2027-01-01T13:13:09+00:00",
     "sent_at": "2027-01-01T13:16:38.563919+00:00"
+  },
+  "https://as.com/futbol/joan-garcia-luz-verde-f202701-n": {
+    "title": "Joan García, luz verde",
+    "normalized_title": "joan garcía luz verde",
+    "source": "AS - Barcelona",
+    "published": "2027-01-01T13:17:59+00:00",
+    "sent_at": "2027-01-01T13:21:37.520492+00:00"
   }
 }
