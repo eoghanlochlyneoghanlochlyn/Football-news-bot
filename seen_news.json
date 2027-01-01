@@ -31215,32 +31215,32 @@
         "last_reason": "Mentions official talks for an unnamed former Derby County youngster without sufficient details or confirmed agreement to pass the threshold."
       },
       "url:https://as.com/futbol/primera/montjuic-en-el-horizonte-f202701-n": {
-        "count": 1,
+        "count": 2,
         "title": "Montjuïc, en el horizonte",
         "link": "https://as.com/futbol/primera/montjuic-en-el-horizonte-f202701-n",
-        "last_score": 65,
-        "last_reason": "The report discusses internal concerns and speculation regarding potential stadium delays for future seasons without any definitive official club decision."
+        "last_score": 55,
+        "last_reason": "The article discusses internal club concerns and fears regarding stadium construction timelines and potential financial impacts, which lacks a definitive major club decision or official announcement."
       },
       "title:montjuïc en el horizonte": {
-        "count": 1,
+        "count": 2,
         "title": "Montjuïc, en el horizonte",
         "link": "https://as.com/futbol/primera/montjuic-en-el-horizonte-f202701-n",
-        "last_score": 65,
-        "last_reason": "The report discusses internal concerns and speculation regarding potential stadium delays for future seasons without any definitive official club decision."
+        "last_score": 55,
+        "last_reason": "The article discusses internal club concerns and fears regarding stadium construction timelines and potential financial impacts, which lacks a definitive major club decision or official announcement."
       },
       "url:https://www.footballfancast.com/everton-enter-january-transfer-race-to-sign-vitor-reis-john-stones": {
-        "count": 1,
+        "count": 2,
         "title": "Everton enter January race to sign £40,000-a-week defender instead of Stones",
         "link": "https://www.footballfancast.com/everton-enter-january-transfer-race-to-sign-vitor-reis-john-stones",
-        "last_score": 55,
-        "last_reason": "Routine transfer speculation linking Everton with a defender does not constitute a confirmed bid or decisive negotiation."
+        "last_score": 45,
+        "last_reason": "The report covers routine transfer speculation and interest regarding a player without indicating a confirmed bid, decisive negotiation, or signed contract."
       },
       "title:everton enter january race to sign £40000-a-week defender instead of stones": {
-        "count": 1,
+        "count": 2,
         "title": "Everton enter January race to sign £40,000-a-week defender instead of Stones",
         "link": "https://www.footballfancast.com/everton-enter-january-transfer-race-to-sign-vitor-reis-john-stones",
-        "last_score": 55,
-        "last_reason": "Routine transfer speculation linking Everton with a defender does not constitute a confirmed bid or decisive negotiation."
+        "last_score": 45,
+        "last_reason": "The report covers routine transfer speculation and interest regarding a player without indicating a confirmed bid, decisive negotiation, or signed contract."
       }
     },
     "blacklist": {
@@ -57223,6 +57223,30 @@
         "link": "https://www.footballfancast.com/nottingham-forest-coventry-city-talks-archie-brown",
         "rejections": 2,
         "reason": "Mentions official talks for an unnamed former Derby County youngster without sufficient details or confirmed agreement to pass the threshold."
+      },
+      "url:https://as.com/futbol/primera/montjuic-en-el-horizonte-f202701-n": {
+        "title": "Montjuïc, en el horizonte",
+        "link": "https://as.com/futbol/primera/montjuic-en-el-horizonte-f202701-n",
+        "rejections": 2,
+        "reason": "The article discusses internal club concerns and fears regarding stadium construction timelines and potential financial impacts, which lacks a definitive major club decision or official announcement."
+      },
+      "title:montjuïc en el horizonte": {
+        "title": "Montjuïc, en el horizonte",
+        "link": "https://as.com/futbol/primera/montjuic-en-el-horizonte-f202701-n",
+        "rejections": 2,
+        "reason": "The article discusses internal club concerns and fears regarding stadium construction timelines and potential financial impacts, which lacks a definitive major club decision or official announcement."
+      },
+      "url:https://www.footballfancast.com/everton-enter-january-transfer-race-to-sign-vitor-reis-john-stones": {
+        "title": "Everton enter January race to sign £40,000-a-week defender instead of Stones",
+        "link": "https://www.footballfancast.com/everton-enter-january-transfer-race-to-sign-vitor-reis-john-stones",
+        "rejections": 2,
+        "reason": "The report covers routine transfer speculation and interest regarding a player without indicating a confirmed bid, decisive negotiation, or signed contract."
+      },
+      "title:everton enter january race to sign £40000-a-week defender instead of stones": {
+        "title": "Everton enter January race to sign £40,000-a-week defender instead of Stones",
+        "link": "https://www.footballfancast.com/everton-enter-january-transfer-race-to-sign-vitor-reis-john-stones",
+        "rejections": 2,
+        "reason": "The report covers routine transfer speculation and interest regarding a player without indicating a confirmed bid, decisive negotiation, or signed contract."
       }
     }
   },
