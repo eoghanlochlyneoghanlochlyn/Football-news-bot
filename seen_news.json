@@ -31320,32 +31320,60 @@
         "last_reason": "Match preview and betting tips are excluded from publication."
       },
       "url:https://www.footballfancast.com/the-best-talisman-since-kane-spurs-enter-talks-to-sign-big-money-talent": {
-        "count": 1,
+        "count": 2,
         "title": "The best talisman since Kane: Spurs enter talks to sign big-money talent",
         "link": "https://www.footballfancast.com/the-best-talisman-since-kane-spurs-enter-talks-to-sign-big-money-talent",
         "last_score": 45,
-        "last_reason": "Vague transfer speculation about entering talks without concrete details of a signed contract or confirmed bid."
+        "last_reason": "Vague transfer interest with clickbait framing and no concrete bids or confirmed negotiations."
       },
       "title:the best talisman since kane spurs enter talks to sign big-money talent": {
-        "count": 1,
+        "count": 2,
         "title": "The best talisman since Kane: Spurs enter talks to sign big-money talent",
         "link": "https://www.footballfancast.com/the-best-talisman-since-kane-spurs-enter-talks-to-sign-big-money-talent",
         "last_score": 45,
-        "last_reason": "Vague transfer speculation about entering talks without concrete details of a signed contract or confirmed bid."
+        "last_reason": "Vague transfer interest with clickbait framing and no concrete bids or confirmed negotiations."
       },
       "url:https://www.footballfancast.com/lawrence-shankland-completely-finished-at-rangers-after-naderi-emergence": {
-        "count": 1,
+        "count": 2,
         "title": "McInnes favourite is now completely finished at Rangers after Naderi emergence",
         "link": "https://www.footballfancast.com/lawrence-shankland-completely-finished-at-rangers-after-naderi-emergence",
         "last_score": 40,
-        "last_reason": "Opinion-based piece discussing squad dynamics and player status rather than hard news."
+        "last_reason": "Opinion-based commentary on squad dynamics and player status rather than hard news."
       },
       "title:mcinnes favourite is now completely finished at rangers after naderi emergence": {
-        "count": 1,
+        "count": 2,
         "title": "McInnes favourite is now completely finished at Rangers after Naderi emergence",
         "link": "https://www.footballfancast.com/lawrence-shankland-completely-finished-at-rangers-after-naderi-emergence",
         "last_score": 40,
-        "last_reason": "Opinion-based piece discussing squad dynamics and player status rather than hard news."
+        "last_reason": "Opinion-based commentary on squad dynamics and player status rather than hard news."
+      },
+      "url:https://thehardtackle.com/transfer-news/2027/01/01/newcastle-united-unwilling-to-sell-bazoumana-toure-in-january-loan-exit-possible": {
+        "count": 1,
+        "title": "Newcastle United unwilling to sell Bazoumana Toure in January, loan exit possible",
+        "link": "https://thehardtackle.com/transfer-news/2027/01/01/newcastle-united-unwilling-to-sell-bazoumana-toure-in-january-loan-exit-possible",
+        "last_score": 65,
+        "last_reason": "Routine transfer speculation regarding a potential loan exit without decisive negotiations or official confirmation."
+      },
+      "title:newcastle united unwilling to sell bazoumana toure in january loan exit possible": {
+        "count": 1,
+        "title": "Newcastle United unwilling to sell Bazoumana Toure in January, loan exit possible",
+        "link": "https://thehardtackle.com/transfer-news/2027/01/01/newcastle-united-unwilling-to-sell-bazoumana-toure-in-january-loan-exit-possible",
+        "last_score": 65,
+        "last_reason": "Routine transfer speculation regarding a potential loan exit without decisive negotiations or official confirmation."
+      },
+      "url:https://www.footballfancast.com/how-will-osula-became-newcastles-biggest-problem-under-jaissle": {
+        "count": 1,
+        "title": "How £15m dud went from future star to Newcastle's biggest problem under Jaissle",
+        "link": "https://www.footballfancast.com/how-will-osula-became-newcastles-biggest-problem-under-jaissle",
+        "last_score": 35,
+        "last_reason": "Generic tactical and player performance analysis following a match rather than significant breaking news."
+      },
+      "title:how £15m dud went from future star to newcastles biggest problem under jaissle": {
+        "count": 1,
+        "title": "How £15m dud went from future star to Newcastle's biggest problem under Jaissle",
+        "link": "https://www.footballfancast.com/how-will-osula-became-newcastles-biggest-problem-under-jaissle",
+        "last_score": 35,
+        "last_reason": "Generic tactical and player performance analysis following a match rather than significant breaking news."
       }
     },
     "blacklist": {
@@ -57418,6 +57446,30 @@
         "link": "https://www.fourfourtwo.com/quiz/friday-football-quiz-010127",
         "rejections": 2,
         "reason": "The item is a routine football quiz and trivia article, which is excluded from publication."
+      },
+      "url:https://www.footballfancast.com/the-best-talisman-since-kane-spurs-enter-talks-to-sign-big-money-talent": {
+        "title": "The best talisman since Kane: Spurs enter talks to sign big-money talent",
+        "link": "https://www.footballfancast.com/the-best-talisman-since-kane-spurs-enter-talks-to-sign-big-money-talent",
+        "rejections": 2,
+        "reason": "Vague transfer interest with clickbait framing and no concrete bids or confirmed negotiations."
+      },
+      "title:the best talisman since kane spurs enter talks to sign big-money talent": {
+        "title": "The best talisman since Kane: Spurs enter talks to sign big-money talent",
+        "link": "https://www.footballfancast.com/the-best-talisman-since-kane-spurs-enter-talks-to-sign-big-money-talent",
+        "rejections": 2,
+        "reason": "Vague transfer interest with clickbait framing and no concrete bids or confirmed negotiations."
+      },
+      "url:https://www.footballfancast.com/lawrence-shankland-completely-finished-at-rangers-after-naderi-emergence": {
+        "title": "McInnes favourite is now completely finished at Rangers after Naderi emergence",
+        "link": "https://www.footballfancast.com/lawrence-shankland-completely-finished-at-rangers-after-naderi-emergence",
+        "rejections": 2,
+        "reason": "Opinion-based commentary on squad dynamics and player status rather than hard news."
+      },
+      "title:mcinnes favourite is now completely finished at rangers after naderi emergence": {
+        "title": "McInnes favourite is now completely finished at Rangers after Naderi emergence",
+        "link": "https://www.footballfancast.com/lawrence-shankland-completely-finished-at-rangers-after-naderi-emergence",
+        "rejections": 2,
+        "reason": "Opinion-based commentary on squad dynamics and player status rather than hard news."
       }
     }
   },
