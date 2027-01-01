@@ -32174,18 +32174,32 @@
         "last_reason": "The article discusses tactical and historical statistics of Flick's derby wins against Espanyol, which constitutes general analytical content rather than a major breaking news event."
       },
       "url:https://frenchfootballweekly.com/2027/01/01/man-city-gianluigi-donnarummas-new-mistake": {
-        "count": 1,
+        "count": 2,
         "title": "Man City: Gianluigi Donnarumma’s new mistake",
         "link": "https://frenchfootballweekly.com/2027/01/01/man-city-gianluigi-donnarummas-new-mistake",
-        "last_score": 48,
-        "last_reason": "The summary reports a goalkeeper error in a match, which is a routine match incident rather than a major distinct news development."
+        "last_score": 53,
+        "last_reason": "Routine match incident and criticism of a player's performance without broader disciplinary, injury, or official club consequences."
       },
       "title:man city gianluigi donnarummas new mistake": {
-        "count": 1,
+        "count": 2,
         "title": "Man City: Gianluigi Donnarumma’s new mistake",
         "link": "https://frenchfootballweekly.com/2027/01/01/man-city-gianluigi-donnarummas-new-mistake",
-        "last_score": 48,
-        "last_reason": "The summary reports a goalkeeper error in a match, which is a routine match incident rather than a major distinct news development."
+        "last_score": 53,
+        "last_reason": "Routine match incident and criticism of a player's performance without broader disciplinary, injury, or official club consequences."
+      },
+      "url:https://www.cbssports.com/soccer/news/january-transfer-window-shopping-lists-arsenal-psg-real-madrid-champions-league-contenders": {
+        "count": 1,
+        "title": "January transfer window: Shopping lists for Arsenal, PSG, Real Madrid and more Champions League contenders",
+        "link": "https://www.cbssports.com/soccer/news/january-transfer-window-shopping-lists-arsenal-psg-real-madrid-champions-league-contenders",
+        "last_score": 38,
+        "last_reason": "Generic transfer speculation and shopping list preview without confirmed bids, signed contracts, or decisive negotiations."
+      },
+      "title:january transfer window shopping lists for arsenal psg real madrid and more champions league contenders": {
+        "count": 1,
+        "title": "January transfer window: Shopping lists for Arsenal, PSG, Real Madrid and more Champions League contenders",
+        "link": "https://www.cbssports.com/soccer/news/january-transfer-window-shopping-lists-arsenal-psg-real-madrid-champions-league-contenders",
+        "last_score": 38,
+        "last_reason": "Generic transfer speculation and shopping list preview without confirmed bids, signed contracts, or decisive negotiations."
       }
     },
     "blacklist": {
@@ -58978,6 +58992,18 @@
         "link": "https://as.com/futbol/flick-aburre-aun-mas-los-derbis-f202701-n",
         "rejections": 2,
         "reason": "The article discusses tactical and historical statistics of Flick's derby wins against Espanyol, which constitutes general analytical content rather than a major breaking news event."
+      },
+      "url:https://frenchfootballweekly.com/2027/01/01/man-city-gianluigi-donnarummas-new-mistake": {
+        "title": "Man City: Gianluigi Donnarumma’s new mistake",
+        "link": "https://frenchfootballweekly.com/2027/01/01/man-city-gianluigi-donnarummas-new-mistake",
+        "rejections": 2,
+        "reason": "Routine match incident and criticism of a player's performance without broader disciplinary, injury, or official club consequences."
+      },
+      "title:man city gianluigi donnarummas new mistake": {
+        "title": "Man City: Gianluigi Donnarumma’s new mistake",
+        "link": "https://frenchfootballweekly.com/2027/01/01/man-city-gianluigi-donnarummas-new-mistake",
+        "rejections": 2,
+        "reason": "Routine match incident and criticism of a player's performance without broader disciplinary, injury, or official club consequences."
       }
     }
   },
