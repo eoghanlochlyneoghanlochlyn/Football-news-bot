@@ -31712,32 +31712,32 @@
         "last_reason": "Vague transfer speculation regarding unspecified teenage attackers without concrete negotiations or agreements."
       },
       "url:https://www.caughtoffside.com/2027/01/01/man-united-eye-nico-schlotterbeck-with-160m-transfer-budget": {
-        "count": 1,
+        "count": 2,
         "title": "Man United have £160m transfer budget and know they need this top class Bundesliga star",
         "link": "https://www.caughtoffside.com/2027/01/01/man-united-eye-nico-schlotterbeck-with-160m-transfer-budget",
-        "last_score": 68,
-        "last_reason": "Routine transfer speculation regarding budgets and general interest without concrete bids or agreements."
+        "last_score": 58,
+        "last_reason": "Routine transfer speculation about potential budgets and targets without concrete bids or negotiations."
       },
       "title:man united have £160m transfer budget and know they need this top class bundesliga star": {
-        "count": 1,
+        "count": 2,
         "title": "Man United have £160m transfer budget and know they need this top class Bundesliga star",
         "link": "https://www.caughtoffside.com/2027/01/01/man-united-eye-nico-schlotterbeck-with-160m-transfer-budget",
-        "last_score": 68,
-        "last_reason": "Routine transfer speculation regarding budgets and general interest without concrete bids or agreements."
+        "last_score": 58,
+        "last_reason": "Routine transfer speculation about potential budgets and targets without concrete bids or negotiations."
       },
       "url:https://as.com/futbol/videos/el-proposito-de-bellingham-para-2027-que-ha-sorprendido-a-propios-y-extranos-f202701-v": {
-        "count": 1,
+        "count": 2,
         "title": "El propósito de Bellingham para 2027 que ha sorprendido a propios y extraños",
         "link": "https://as.com/futbol/videos/el-proposito-de-bellingham-para-2027-que-ha-sorprendido-a-propios-y-extranos-f202701-v",
         "last_score": 30,
-        "last_reason": "Routine promotional or social media content from a player without significant news value."
+        "last_reason": "Routine social media content and player interview quotes without meaningful news value."
       },
       "title:el propósito de bellingham para 2027 que ha sorprendido a propios y extraños": {
-        "count": 1,
+        "count": 2,
         "title": "El propósito de Bellingham para 2027 que ha sorprendido a propios y extraños",
         "link": "https://as.com/futbol/videos/el-proposito-de-bellingham-para-2027-que-ha-sorprendido-a-propios-y-extranos-f202701-v",
         "last_score": 30,
-        "last_reason": "Routine promotional or social media content from a player without significant news value."
+        "last_reason": "Routine social media content and player interview quotes without meaningful news value."
       }
     },
     "blacklist": {
@@ -58146,6 +58146,30 @@
         "link": "https://www.footballfancast.com/jacob-steinberg-chelsea-transfers-january-update",
         "rejections": 2,
         "reason": "Vague transfer speculation regarding unspecified teenage attackers without concrete negotiations or agreements."
+      },
+      "url:https://www.caughtoffside.com/2027/01/01/man-united-eye-nico-schlotterbeck-with-160m-transfer-budget": {
+        "title": "Man United have £160m transfer budget and know they need this top class Bundesliga star",
+        "link": "https://www.caughtoffside.com/2027/01/01/man-united-eye-nico-schlotterbeck-with-160m-transfer-budget",
+        "rejections": 2,
+        "reason": "Routine transfer speculation about potential budgets and targets without concrete bids or negotiations."
+      },
+      "title:man united have £160m transfer budget and know they need this top class bundesliga star": {
+        "title": "Man United have £160m transfer budget and know they need this top class Bundesliga star",
+        "link": "https://www.caughtoffside.com/2027/01/01/man-united-eye-nico-schlotterbeck-with-160m-transfer-budget",
+        "rejections": 2,
+        "reason": "Routine transfer speculation about potential budgets and targets without concrete bids or negotiations."
+      },
+      "url:https://as.com/futbol/videos/el-proposito-de-bellingham-para-2027-que-ha-sorprendido-a-propios-y-extranos-f202701-v": {
+        "title": "El propósito de Bellingham para 2027 que ha sorprendido a propios y extraños",
+        "link": "https://as.com/futbol/videos/el-proposito-de-bellingham-para-2027-que-ha-sorprendido-a-propios-y-extranos-f202701-v",
+        "rejections": 2,
+        "reason": "Routine social media content and player interview quotes without meaningful news value."
+      },
+      "title:el propósito de bellingham para 2027 que ha sorprendido a propios y extraños": {
+        "title": "El propósito de Bellingham para 2027 que ha sorprendido a propios y extraños",
+        "link": "https://as.com/futbol/videos/el-proposito-de-bellingham-para-2027-que-ha-sorprendido-a-propios-y-extranos-f202701-v",
+        "rejections": 2,
+        "reason": "Routine social media content and player interview quotes without meaningful news value."
       }
     }
   },
