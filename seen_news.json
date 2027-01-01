@@ -31159,18 +31159,18 @@
         "last_reason": "Routine transfer speculation and rankings of potential targets without confirmed bids or decisive negotiations."
       },
       "url:https://frenchfootballweekly.com/2027/01/01/pl-hull-city-catches-liverpool": {
-        "count": 1,
+        "count": 2,
         "title": "PL: Hull City catches Liverpool",
         "link": "https://frenchfootballweekly.com/2027/01/01/pl-hull-city-catches-liverpool",
-        "last_score": 28,
-        "last_reason": "Routine match result summary lacking significant standalone news value."
+        "last_score": 38,
+        "last_reason": "Routine match report or preview lacking sufficient detail on major news developments."
       },
       "title:pl hull city catches liverpool": {
-        "count": 1,
+        "count": 2,
         "title": "PL: Hull City catches Liverpool",
         "link": "https://frenchfootballweekly.com/2027/01/01/pl-hull-city-catches-liverpool",
-        "last_score": 28,
-        "last_reason": "Routine match result summary lacking significant standalone news value."
+        "last_score": 38,
+        "last_reason": "Routine match report or preview lacking sufficient detail on major news developments."
       }
     },
     "blacklist": {
@@ -57105,6 +57105,18 @@
         "link": "https://www.football365.com/news/donnarumma-replacement-man-city-options-ranked-trafford-kobel-and-verbruggen",
         "rejections": 2,
         "reason": "Routine transfer speculation and rankings of potential targets without confirmed bids or decisive negotiations."
+      },
+      "url:https://frenchfootballweekly.com/2027/01/01/pl-hull-city-catches-liverpool": {
+        "title": "PL: Hull City catches Liverpool",
+        "link": "https://frenchfootballweekly.com/2027/01/01/pl-hull-city-catches-liverpool",
+        "rejections": 2,
+        "reason": "Routine match report or preview lacking sufficient detail on major news developments."
+      },
+      "title:pl hull city catches liverpool": {
+        "title": "PL: Hull City catches Liverpool",
+        "link": "https://frenchfootballweekly.com/2027/01/01/pl-hull-city-catches-liverpool",
+        "rejections": 2,
+        "reason": "Routine match report or preview lacking sufficient detail on major news developments."
       }
     }
   },
