@@ -31173,46 +31173,74 @@
         "last_reason": "Routine match report or preview lacking sufficient detail on major news developments."
       },
       "url:https://www.caughtoffside.com/2027/01/01/chelseas-levi-colwill-contract-talks-on-hold": {
-        "count": 1,
+        "count": 2,
         "title": "Talks on hold: Worrying transfer update for Chelsea",
         "link": "https://www.caughtoffside.com/2027/01/01/chelseas-levi-colwill-contract-talks-on-hold",
-        "last_score": 53,
-        "last_reason": "Routine contract talks update with no imminent departure or signed agreement, and the player's contract runs until 2029 with an extension option."
+        "last_score": 68,
+        "last_reason": "Routine contract talk updates where the player's current deal runs until 2029 and the club holds an extension option do not meet the major transfer news threshold."
       },
       "title:talks on hold worrying transfer update for chelsea": {
-        "count": 1,
+        "count": 2,
         "title": "Talks on hold: Worrying transfer update for Chelsea",
         "link": "https://www.caughtoffside.com/2027/01/01/chelseas-levi-colwill-contract-talks-on-hold",
-        "last_score": 53,
-        "last_reason": "Routine contract talks update with no imminent departure or signed agreement, and the player's contract runs until 2029 with an extension option."
+        "last_score": 68,
+        "last_reason": "Routine contract talk updates where the player's current deal runs until 2029 and the club holds an extension option do not meet the major transfer news threshold."
       },
       "url:https://www.footballfancast.com/celtic-set-sights-on-oskar-spiten-with-high-profile-switch-beckoning": {
-        "count": 1,
+        "count": 2,
         "title": "Celtic set sights on 'magnificent' forward with high-profile switch beckoning",
         "link": "https://www.footballfancast.com/celtic-set-sights-on-oskar-spiten-with-high-profile-switch-beckoning",
-        "last_score": 30,
-        "last_reason": "Vague transfer interest and scouting reports without a confirmed bid or decisive negotiation."
+        "last_score": 45,
+        "last_reason": "Vague scouting interest in a teenage talent lacks concrete negotiations, bids, or a completed transfer."
       },
       "title:celtic set sights on magnificent forward with high-profile switch beckoning": {
-        "count": 1,
+        "count": 2,
         "title": "Celtic set sights on 'magnificent' forward with high-profile switch beckoning",
         "link": "https://www.footballfancast.com/celtic-set-sights-on-oskar-spiten-with-high-profile-switch-beckoning",
-        "last_score": 30,
-        "last_reason": "Vague transfer interest and scouting reports without a confirmed bid or decisive negotiation."
+        "last_score": 45,
+        "last_reason": "Vague scouting interest in a teenage talent lacks concrete negotiations, bids, or a completed transfer."
       },
       "url:https://www.footballfancast.com/nottingham-forest-coventry-city-talks-archie-brown": {
-        "count": 1,
+        "count": 2,
         "title": "Nottingham Forest and Coventry City begin 'official talks' to sign Englishman",
         "link": "https://www.footballfancast.com/nottingham-forest-coventry-city-talks-archie-brown",
-        "last_score": 40,
-        "last_reason": "Preliminary talks between clubs without details of a confirmed agreement or completed transfer."
+        "last_score": 50,
+        "last_reason": "Mentions official talks for an unnamed former Derby County youngster without sufficient details or confirmed agreement to pass the threshold."
       },
       "title:nottingham forest and coventry city begin official talks to sign englishman": {
-        "count": 1,
+        "count": 2,
         "title": "Nottingham Forest and Coventry City begin 'official talks' to sign Englishman",
         "link": "https://www.footballfancast.com/nottingham-forest-coventry-city-talks-archie-brown",
-        "last_score": 40,
-        "last_reason": "Preliminary talks between clubs without details of a confirmed agreement or completed transfer."
+        "last_score": 50,
+        "last_reason": "Mentions official talks for an unnamed former Derby County youngster without sufficient details or confirmed agreement to pass the threshold."
+      },
+      "url:https://as.com/futbol/primera/montjuic-en-el-horizonte-f202701-n": {
+        "count": 1,
+        "title": "Montjuïc, en el horizonte",
+        "link": "https://as.com/futbol/primera/montjuic-en-el-horizonte-f202701-n",
+        "last_score": 65,
+        "last_reason": "The report discusses internal concerns and speculation regarding potential stadium delays for future seasons without any definitive official club decision."
+      },
+      "title:montjuïc en el horizonte": {
+        "count": 1,
+        "title": "Montjuïc, en el horizonte",
+        "link": "https://as.com/futbol/primera/montjuic-en-el-horizonte-f202701-n",
+        "last_score": 65,
+        "last_reason": "The report discusses internal concerns and speculation regarding potential stadium delays for future seasons without any definitive official club decision."
+      },
+      "url:https://www.footballfancast.com/everton-enter-january-transfer-race-to-sign-vitor-reis-john-stones": {
+        "count": 1,
+        "title": "Everton enter January race to sign £40,000-a-week defender instead of Stones",
+        "link": "https://www.footballfancast.com/everton-enter-january-transfer-race-to-sign-vitor-reis-john-stones",
+        "last_score": 55,
+        "last_reason": "Routine transfer speculation linking Everton with a defender does not constitute a confirmed bid or decisive negotiation."
+      },
+      "title:everton enter january race to sign £40000-a-week defender instead of stones": {
+        "count": 1,
+        "title": "Everton enter January race to sign £40,000-a-week defender instead of Stones",
+        "link": "https://www.footballfancast.com/everton-enter-january-transfer-race-to-sign-vitor-reis-john-stones",
+        "last_score": 55,
+        "last_reason": "Routine transfer speculation linking Everton with a defender does not constitute a confirmed bid or decisive negotiation."
       }
     },
     "blacklist": {
@@ -57159,6 +57187,42 @@
         "link": "https://frenchfootballweekly.com/2027/01/01/pl-hull-city-catches-liverpool",
         "rejections": 2,
         "reason": "Routine match report or preview lacking sufficient detail on major news developments."
+      },
+      "url:https://www.caughtoffside.com/2027/01/01/chelseas-levi-colwill-contract-talks-on-hold": {
+        "title": "Talks on hold: Worrying transfer update for Chelsea",
+        "link": "https://www.caughtoffside.com/2027/01/01/chelseas-levi-colwill-contract-talks-on-hold",
+        "rejections": 2,
+        "reason": "Routine contract talk updates where the player's current deal runs until 2029 and the club holds an extension option do not meet the major transfer news threshold."
+      },
+      "title:talks on hold worrying transfer update for chelsea": {
+        "title": "Talks on hold: Worrying transfer update for Chelsea",
+        "link": "https://www.caughtoffside.com/2027/01/01/chelseas-levi-colwill-contract-talks-on-hold",
+        "rejections": 2,
+        "reason": "Routine contract talk updates where the player's current deal runs until 2029 and the club holds an extension option do not meet the major transfer news threshold."
+      },
+      "url:https://www.footballfancast.com/celtic-set-sights-on-oskar-spiten-with-high-profile-switch-beckoning": {
+        "title": "Celtic set sights on 'magnificent' forward with high-profile switch beckoning",
+        "link": "https://www.footballfancast.com/celtic-set-sights-on-oskar-spiten-with-high-profile-switch-beckoning",
+        "rejections": 2,
+        "reason": "Vague scouting interest in a teenage talent lacks concrete negotiations, bids, or a completed transfer."
+      },
+      "title:celtic set sights on magnificent forward with high-profile switch beckoning": {
+        "title": "Celtic set sights on 'magnificent' forward with high-profile switch beckoning",
+        "link": "https://www.footballfancast.com/celtic-set-sights-on-oskar-spiten-with-high-profile-switch-beckoning",
+        "rejections": 2,
+        "reason": "Vague scouting interest in a teenage talent lacks concrete negotiations, bids, or a completed transfer."
+      },
+      "url:https://www.footballfancast.com/nottingham-forest-coventry-city-talks-archie-brown": {
+        "title": "Nottingham Forest and Coventry City begin 'official talks' to sign Englishman",
+        "link": "https://www.footballfancast.com/nottingham-forest-coventry-city-talks-archie-brown",
+        "rejections": 2,
+        "reason": "Mentions official talks for an unnamed former Derby County youngster without sufficient details or confirmed agreement to pass the threshold."
+      },
+      "title:nottingham forest and coventry city begin official talks to sign englishman": {
+        "title": "Nottingham Forest and Coventry City begin 'official talks' to sign Englishman",
+        "link": "https://www.footballfancast.com/nottingham-forest-coventry-city-talks-archie-brown",
+        "rejections": 2,
+        "reason": "Mentions official talks for an unnamed former Derby County youngster without sufficient details or confirmed agreement to pass the threshold."
       }
     }
   },
