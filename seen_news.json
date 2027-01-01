@@ -31880,32 +31880,46 @@
         "last_reason": "Fantasy football captaincy tips and promotional content, explicitly excluded from publication."
       },
       "url:https://www.football365.com/news/man-utd-reach-decision-hijacking-agreed-nottingham-forest-transfer-maxi-araujo": {
-        "count": 1,
+        "count": 2,
         "title": "Man Utd reach decision on hijacking agreed Nott’m Forest deal as star flies to England",
         "link": "https://www.football365.com/news/man-utd-reach-decision-hijacking-agreed-nottingham-forest-transfer-maxi-araujo",
-        "last_score": 68,
-        "last_reason": "Speculation about whether Manchester United will hijack an ongoing transfer deal, lacking official confirmation or final outcome."
+        "last_score": 63,
+        "last_reason": "The summary only discusses transfer speculation and a report on whether a hijack will occur without confirming a decisive negotiation or completed deal."
       },
       "title:man utd reach decision on hijacking agreed nottm forest deal as star flies to england": {
-        "count": 1,
+        "count": 2,
         "title": "Man Utd reach decision on hijacking agreed Nott’m Forest deal as star flies to England",
         "link": "https://www.football365.com/news/man-utd-reach-decision-hijacking-agreed-nottingham-forest-transfer-maxi-araujo",
-        "last_score": 68,
-        "last_reason": "Speculation about whether Manchester United will hijack an ongoing transfer deal, lacking official confirmation or final outcome."
+        "last_score": 63,
+        "last_reason": "The summary only discusses transfer speculation and a report on whether a hijack will occur without confirming a decisive negotiation or completed deal."
       },
       "url:https://frenchfootballweekly.com/2027/01/01/inter-milan-manuel-akanjis-big-rant-on-the-calendar": {
-        "count": 1,
+        "count": 2,
         "title": "Inter Milan: Manuel Akanji’s big rant on the calendar",
         "link": "https://frenchfootballweekly.com/2027/01/01/inter-milan-manuel-akanjis-big-rant-on-the-calendar",
-        "last_score": 48,
-        "last_reason": "Generic player commentary and complaints about the match calendar, lacking significant news value."
+        "last_score": 38,
+        "last_reason": "General player commentary and complaints about the match calendar, lacking specific governance action or news."
       },
       "title:inter milan manuel akanjis big rant on the calendar": {
-        "count": 1,
+        "count": 2,
         "title": "Inter Milan: Manuel Akanji’s big rant on the calendar",
         "link": "https://frenchfootballweekly.com/2027/01/01/inter-milan-manuel-akanjis-big-rant-on-the-calendar",
-        "last_score": 48,
-        "last_reason": "Generic player commentary and complaints about the match calendar, lacking significant news value."
+        "last_score": 38,
+        "last_reason": "General player commentary and complaints about the match calendar, lacking specific governance action or news."
+      },
+      "url:https://as.com/futbol/eric-garcia-baja-por-gripe-en-el-primer-entrenamiento-del-ano-f202701-n": {
+        "count": 1,
+        "title": "Eric García, baja por gripe en el primer entrenamiento del año",
+        "link": "https://as.com/futbol/eric-garcia-baja-por-gripe-en-el-primer-entrenamiento-del-ano-f202701-n",
+        "last_score": 45,
+        "last_reason": "Routine training absence due to a mild flu ahead of a match, which falls under generic training/injury updates rather than major long-term news."
+      },
+      "title:eric garcía baja por gripe en el primer entrenamiento del año": {
+        "count": 1,
+        "title": "Eric García, baja por gripe en el primer entrenamiento del año",
+        "link": "https://as.com/futbol/eric-garcia-baja-por-gripe-en-el-primer-entrenamiento-del-ano-f202701-n",
+        "last_score": 45,
+        "last_reason": "Routine training absence due to a mild flu ahead of a match, which falls under generic training/injury updates rather than major long-term news."
       }
     },
     "blacklist": {
@@ -58458,6 +58472,30 @@
         "link": "https://thehardtackle.com/opinion/wirtz-and-more-tht-fpl-captaincy-pick-tips-gameweek-19",
         "rejections": 2,
         "reason": "Fantasy football captaincy tips and promotional content, explicitly excluded from publication."
+      },
+      "url:https://www.football365.com/news/man-utd-reach-decision-hijacking-agreed-nottingham-forest-transfer-maxi-araujo": {
+        "title": "Man Utd reach decision on hijacking agreed Nott’m Forest deal as star flies to England",
+        "link": "https://www.football365.com/news/man-utd-reach-decision-hijacking-agreed-nottingham-forest-transfer-maxi-araujo",
+        "rejections": 2,
+        "reason": "The summary only discusses transfer speculation and a report on whether a hijack will occur without confirming a decisive negotiation or completed deal."
+      },
+      "title:man utd reach decision on hijacking agreed nottm forest deal as star flies to england": {
+        "title": "Man Utd reach decision on hijacking agreed Nott’m Forest deal as star flies to England",
+        "link": "https://www.football365.com/news/man-utd-reach-decision-hijacking-agreed-nottingham-forest-transfer-maxi-araujo",
+        "rejections": 2,
+        "reason": "The summary only discusses transfer speculation and a report on whether a hijack will occur without confirming a decisive negotiation or completed deal."
+      },
+      "url:https://frenchfootballweekly.com/2027/01/01/inter-milan-manuel-akanjis-big-rant-on-the-calendar": {
+        "title": "Inter Milan: Manuel Akanji’s big rant on the calendar",
+        "link": "https://frenchfootballweekly.com/2027/01/01/inter-milan-manuel-akanjis-big-rant-on-the-calendar",
+        "rejections": 2,
+        "reason": "General player commentary and complaints about the match calendar, lacking specific governance action or news."
+      },
+      "title:inter milan manuel akanjis big rant on the calendar": {
+        "title": "Inter Milan: Manuel Akanji’s big rant on the calendar",
+        "link": "https://frenchfootballweekly.com/2027/01/01/inter-milan-manuel-akanjis-big-rant-on-the-calendar",
+        "rejections": 2,
+        "reason": "General player commentary and complaints about the match calendar, lacking specific governance action or news."
       }
     }
   },
