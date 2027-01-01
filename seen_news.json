@@ -31404,18 +31404,46 @@
         "last_reason": "This is a Fantasy Premier League advice article, which falls under excluded content such as fantasy football and generic opinion."
       },
       "url:https://football-italia.net/capello-previews-2027-serie-a-biggest-clubs": {
-        "count": 1,
+        "count": 2,
         "title": "Capello previews 2027 for Serie A’s biggest clubs and says only one thing can stop Lazio",
         "link": "https://football-italia.net/capello-previews-2027-serie-a-biggest-clubs",
-        "last_score": 35,
-        "last_reason": "This is a general expert opinion and preview column by Fabio Capello, which does not constitute a major club decision, official transfer, or breaking news event."
+        "last_score": 45,
+        "last_reason": "Generic pundit opinion and predictions piece by Fabio Capello."
       },
       "title:capello previews 2027 for serie as biggest clubs and says only one thing can stop lazio": {
-        "count": 1,
+        "count": 2,
         "title": "Capello previews 2027 for Serie A’s biggest clubs and says only one thing can stop Lazio",
         "link": "https://football-italia.net/capello-previews-2027-serie-a-biggest-clubs",
-        "last_score": 35,
-        "last_reason": "This is a general expert opinion and preview column by Fabio Capello, which does not constitute a major club decision, official transfer, or breaking news event."
+        "last_score": 45,
+        "last_reason": "Generic pundit opinion and predictions piece by Fabio Capello."
+      },
+      "url:https://www.fourfourtwo.com/person/chelsea-sent-my-agent-fernando-torres-contract-by-mistake-david-luiz-on-his-chaotic-deadline-day-move-to-chelsea": {
+        "count": 1,
+        "title": "David Luiz reveals the extraordinary mix-up in his Chelsea transfer",
+        "link": "https://www.fourfourtwo.com/person/chelsea-sent-my-agent-fernando-torres-contract-by-mistake-david-luiz-on-his-chaotic-deadline-day-move-to-chelsea",
+        "last_score": 68,
+        "last_reason": "Retrospective interview anecdote about a past transfer rather than breaking news."
+      },
+      "title:david luiz reveals the extraordinary mix-up in his chelsea transfer": {
+        "count": 1,
+        "title": "David Luiz reveals the extraordinary mix-up in his Chelsea transfer",
+        "link": "https://www.fourfourtwo.com/person/chelsea-sent-my-agent-fernando-torres-contract-by-mistake-david-luiz-on-his-chaotic-deadline-day-move-to-chelsea",
+        "last_score": 68,
+        "last_reason": "Retrospective interview anecdote about a past transfer rather than breaking news."
+      },
+      "url:https://www.football365.com/news/ben-white-will-not-join-man-utd-from-arsenal-in-january": {
+        "count": 1,
+        "title": "Ben White reaches decision on joining Man Utd from Arsenal in January",
+        "link": "https://www.football365.com/news/ben-white-will-not-join-man-utd-from-arsenal-in-january",
+        "last_score": 48,
+        "last_reason": "Vague transfer speculation lacking concrete developments or official confirmation."
+      },
+      "title:ben white reaches decision on joining man utd from arsenal in january": {
+        "count": 1,
+        "title": "Ben White reaches decision on joining Man Utd from Arsenal in January",
+        "link": "https://www.football365.com/news/ben-white-will-not-join-man-utd-from-arsenal-in-january",
+        "last_score": 48,
+        "last_reason": "Vague transfer speculation lacking concrete developments or official confirmation."
       }
     },
     "blacklist": {
@@ -57560,22 +57588,20 @@
         "link": "https://www.bbc.co.uk/sport/football/articles/cknvv58z779mo",
         "rejections": 2,
         "reason": "This is a Fantasy Premier League advice article, which falls under excluded content such as fantasy football and generic opinion."
+      },
+      "url:https://football-italia.net/capello-previews-2027-serie-a-biggest-clubs": {
+        "title": "Capello previews 2027 for Serie A’s biggest clubs and says only one thing can stop Lazio",
+        "link": "https://football-italia.net/capello-previews-2027-serie-a-biggest-clubs",
+        "rejections": 2,
+        "reason": "Generic pundit opinion and predictions piece by Fabio Capello."
+      },
+      "title:capello previews 2027 for serie as biggest clubs and says only one thing can stop lazio": {
+        "title": "Capello previews 2027 for Serie A’s biggest clubs and says only one thing can stop Lazio",
+        "link": "https://football-italia.net/capello-previews-2027-serie-a-biggest-clubs",
+        "rejections": 2,
+        "reason": "Generic pundit opinion and predictions piece by Fabio Capello."
       }
     }
-  },
-  "https://as.com/futbol/el-madrid-no-contempla-el-regreso-de-mastantuono-f202612-n": {
-    "title": "El Madrid no contempla el regreso de Mastantuono",
-    "normalized_title": "el madrid no contempla el regreso de mastantuono",
-    "source": "AS - Real Madrid",
-    "published": "2026-12-25T08:01:32+00:00",
-    "sent_at": "2026-12-25T08:06:03.994921+00:00"
-  },
-  "https://bulinews.com/liverpool-priced-out-battle-for-leverkusen-chief-kim-falkenberg": {
-    "title": "Liverpool priced out of battle for Leverkusen chief Kim Falkenberg",
-    "normalized_title": "liverpool priced out of battle for leverkusen chief kim falkenberg",
-    "source": "Bulinews",
-    "published": "2026-12-25T08:48:00+00:00",
-    "sent_at": "2026-12-25T08:56:03.797637+00:00"
   },
   "https://bulinews.com/quansah": {
     "title": "Leverkusen make Quansah transfer decision amid Chelsea and Man United interest as Rolfes confirms Liverpool clause",
@@ -59809,5 +59835,12 @@
     "source": "Football365",
     "published": "2027-01-01T07:52:45+00:00",
     "sent_at": "2027-01-01T08:01:30.387546+00:00"
+  },
+  "https://as.com/futbol/primera/asi-convencieron-a-mourinho-del-fichaje-de-jj-gabriel-f202701-n": {
+    "title": "Así convencieron a Mourinho del fichaje de JJ Gabriel",
+    "normalized_title": "así convencieron a mourinho del fichaje de jj gabriel",
+    "source": "AS - Real Madrid",
+    "published": "2027-01-01T08:54:50+00:00",
+    "sent_at": "2027-01-01T09:06:06.895942+00:00"
   }
 }
