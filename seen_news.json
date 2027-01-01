@@ -32482,18 +32482,18 @@
         "last_reason": "Routine transfer speculation involving multiple clubs monitoring a player without concrete bids or decisive negotiations."
       },
       "url:https://www.football365.com/news/myles-lewis-skelly-surplus-arsenal-mikel-arteta-huge-amount": {
-        "count": 1,
+        "count": 2,
         "title": "Lewis Skelly is ‘surplus’ at Arsenal as Arteta told ‘huge amount’ can go on new No.9",
         "link": "https://www.football365.com/news/myles-lewis-skelly-surplus-arsenal-mikel-arteta-huge-amount",
-        "last_score": 38,
-        "last_reason": "The item is based on pundit opinion and speculation regarding squad planning rather than a confirmed club decision or official transfer development."
+        "last_score": 48,
+        "last_reason": "Based on generic pundit opinion and speculation regarding Myles Lewis-Skelly being surplus at Arsenal rather than hard news."
       },
       "title:lewis skelly is surplus at arsenal as arteta told huge amount can go on new no9": {
-        "count": 1,
+        "count": 2,
         "title": "Lewis Skelly is ‘surplus’ at Arsenal as Arteta told ‘huge amount’ can go on new No.9",
         "link": "https://www.football365.com/news/myles-lewis-skelly-surplus-arsenal-mikel-arteta-huge-amount",
-        "last_score": 38,
-        "last_reason": "The item is based on pundit opinion and speculation regarding squad planning rather than a confirmed club decision or official transfer development."
+        "last_score": 48,
+        "last_reason": "Based on generic pundit opinion and speculation regarding Myles Lewis-Skelly being surplus at Arsenal rather than hard news."
       }
     },
     "blacklist": {
@@ -59550,6 +59550,18 @@
         "link": "https://www.caughtoffside.com/2027/01/01/man-utd-chelsea-and-liverpool-join-tottenham-in-race-for-21-year-old-midfield-talent",
         "rejections": 2,
         "reason": "Routine transfer speculation involving multiple clubs monitoring a player without concrete bids or decisive negotiations."
+      },
+      "url:https://www.football365.com/news/myles-lewis-skelly-surplus-arsenal-mikel-arteta-huge-amount": {
+        "title": "Lewis Skelly is ‘surplus’ at Arsenal as Arteta told ‘huge amount’ can go on new No.9",
+        "link": "https://www.football365.com/news/myles-lewis-skelly-surplus-arsenal-mikel-arteta-huge-amount",
+        "rejections": 2,
+        "reason": "Based on generic pundit opinion and speculation regarding Myles Lewis-Skelly being surplus at Arsenal rather than hard news."
+      },
+      "title:lewis skelly is surplus at arsenal as arteta told huge amount can go on new no9": {
+        "title": "Lewis Skelly is ‘surplus’ at Arsenal as Arteta told ‘huge amount’ can go on new No.9",
+        "link": "https://www.football365.com/news/myles-lewis-skelly-surplus-arsenal-mikel-arteta-huge-amount",
+        "rejections": 2,
+        "reason": "Based on generic pundit opinion and speculation regarding Myles Lewis-Skelly being surplus at Arsenal rather than hard news."
       }
     }
   },
