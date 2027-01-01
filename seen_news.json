@@ -31103,32 +31103,60 @@
         "last_reason": "Generic opinion and youth academy commentary following a match, lacking material news value."
       },
       "url:https://www.football365.com/news/premier-league-preview-manchester-city-tottenham-man-utd-harwood-bellis-alonso": {
-        "count": 1,
+        "count": 2,
         "title": "Big Weekend: Manchester City v Tottenham, Man Utd, Taylor Harwood-Bellis, Xabi Alonso",
         "link": "https://www.football365.com/news/premier-league-preview-manchester-city-tottenham-man-utd-harwood-bellis-alonso",
-        "last_score": 43,
-        "last_reason": "Routine match preview and weekend fixture roundup, which is explicitly excluded from publication."
+        "last_score": 38,
+        "last_reason": "General match weekend preview and opinion piece without significant breaking news."
       },
       "title:big weekend manchester city v tottenham man utd taylor harwood-bellis xabi alonso": {
-        "count": 1,
+        "count": 2,
         "title": "Big Weekend: Manchester City v Tottenham, Man Utd, Taylor Harwood-Bellis, Xabi Alonso",
         "link": "https://www.football365.com/news/premier-league-preview-manchester-city-tottenham-man-utd-harwood-bellis-alonso",
-        "last_score": 43,
-        "last_reason": "Routine match preview and weekend fixture roundup, which is explicitly excluded from publication."
+        "last_score": 38,
+        "last_reason": "General match weekend preview and opinion piece without significant breaking news."
       },
       "url:https://www.footballfancast.com/man-utd-eyeing-deal-to-sign-the-perfect-amad-replacement": {
-        "count": 1,
+        "count": 2,
         "title": "Man Utd eyeing £42m deal to sign the perfect Amad replacement",
         "link": "https://www.footballfancast.com/man-utd-eyeing-deal-to-sign-the-perfect-amad-replacement",
-        "last_score": 58,
-        "last_reason": "Unsubstantiated transfer speculation regarding Manchester United eyeing a January signing."
+        "last_score": 43,
+        "last_reason": "Speculative transfer report regarding a potential signing without a concrete bid or official negotiation."
       },
       "title:man utd eyeing £42m deal to sign the perfect amad replacement": {
-        "count": 1,
+        "count": 2,
         "title": "Man Utd eyeing £42m deal to sign the perfect Amad replacement",
         "link": "https://www.footballfancast.com/man-utd-eyeing-deal-to-sign-the-perfect-amad-replacement",
-        "last_score": 58,
-        "last_reason": "Unsubstantiated transfer speculation regarding Manchester United eyeing a January signing."
+        "last_score": 43,
+        "last_reason": "Speculative transfer report regarding a potential signing without a concrete bid or official negotiation."
+      },
+      "url:https://thehardtackle.com/opinion/szoboszlai-and-more-tht-fpl-top-transfer-tips-gameweek-19": {
+        "count": 1,
+        "title": "Szoboszlai and more – THT FPL Top Transfer Tips: Gameweek 19",
+        "link": "https://thehardtackle.com/opinion/szoboszlai-and-more-tht-fpl-top-transfer-tips-gameweek-19",
+        "last_score": 20,
+        "last_reason": "Fantasy football tips and transfer advice do not meet the news value threshold."
+      },
+      "title:szoboszlai and more – tht fpl top transfer tips gameweek 19": {
+        "count": 1,
+        "title": "Szoboszlai and more – THT FPL Top Transfer Tips: Gameweek 19",
+        "link": "https://thehardtackle.com/opinion/szoboszlai-and-more-tht-fpl-top-transfer-tips-gameweek-19",
+        "last_score": 20,
+        "last_reason": "Fantasy football tips and transfer advice do not meet the news value threshold."
+      },
+      "url:https://www.football365.com/news/donnarumma-replacement-man-city-options-ranked-trafford-kobel-and-verbruggen": {
+        "count": 1,
+        "title": "Trafford, Kobel and Verbruggen among top Man City targets to replace Donnarumma ranked",
+        "link": "https://www.football365.com/news/donnarumma-replacement-man-city-options-ranked-trafford-kobel-and-verbruggen",
+        "last_score": 38,
+        "last_reason": "Speculative ranking and list of potential goalkeeper targets rather than concrete transfer news."
+      },
+      "title:trafford kobel and verbruggen among top man city targets to replace donnarumma ranked": {
+        "count": 1,
+        "title": "Trafford, Kobel and Verbruggen among top Man City targets to replace Donnarumma ranked",
+        "link": "https://www.football365.com/news/donnarumma-replacement-man-city-options-ranked-trafford-kobel-and-verbruggen",
+        "last_score": 38,
+        "last_reason": "Speculative ranking and list of potential goalkeeper targets rather than concrete transfer news."
       }
     },
     "blacklist": {
@@ -57015,6 +57043,30 @@
         "link": "https://www.footballfancast.com/chelsea-already-got-reggie-watson-more-talented-than-ezenwata",
         "rejections": 2,
         "reason": "Generic opinion and youth academy commentary following a match, lacking material news value."
+      },
+      "url:https://www.football365.com/news/premier-league-preview-manchester-city-tottenham-man-utd-harwood-bellis-alonso": {
+        "title": "Big Weekend: Manchester City v Tottenham, Man Utd, Taylor Harwood-Bellis, Xabi Alonso",
+        "link": "https://www.football365.com/news/premier-league-preview-manchester-city-tottenham-man-utd-harwood-bellis-alonso",
+        "rejections": 2,
+        "reason": "General match weekend preview and opinion piece without significant breaking news."
+      },
+      "title:big weekend manchester city v tottenham man utd taylor harwood-bellis xabi alonso": {
+        "title": "Big Weekend: Manchester City v Tottenham, Man Utd, Taylor Harwood-Bellis, Xabi Alonso",
+        "link": "https://www.football365.com/news/premier-league-preview-manchester-city-tottenham-man-utd-harwood-bellis-alonso",
+        "rejections": 2,
+        "reason": "General match weekend preview and opinion piece without significant breaking news."
+      },
+      "url:https://www.footballfancast.com/man-utd-eyeing-deal-to-sign-the-perfect-amad-replacement": {
+        "title": "Man Utd eyeing £42m deal to sign the perfect Amad replacement",
+        "link": "https://www.footballfancast.com/man-utd-eyeing-deal-to-sign-the-perfect-amad-replacement",
+        "rejections": 2,
+        "reason": "Speculative transfer report regarding a potential signing without a concrete bid or official negotiation."
+      },
+      "title:man utd eyeing £42m deal to sign the perfect amad replacement": {
+        "title": "Man Utd eyeing £42m deal to sign the perfect Amad replacement",
+        "link": "https://www.footballfancast.com/man-utd-eyeing-deal-to-sign-the-perfect-amad-replacement",
+        "rejections": 2,
+        "reason": "Speculative transfer report regarding a potential signing without a concrete bid or official negotiation."
       }
     }
   },
@@ -59250,5 +59302,12 @@
     "source": "AS - Real Madrid",
     "published": "2026-12-31T23:00:37+00:00",
     "sent_at": "2026-12-31T23:01:26.343339+00:00"
+  },
+  "https://frenchfootballweekly.com/2027/01/01/pl-hull-city-catches-liverpool": {
+    "title": "PL: Hull City catches Liverpool",
+    "normalized_title": "pl hull city catches liverpool",
+    "source": "French Football Weekly",
+    "published": "2027-01-01T07:20:21+00:00",
+    "sent_at": "2027-01-01T07:21:15.940343+00:00"
   }
 }
