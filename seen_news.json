@@ -33301,46 +33301,60 @@
         "last_reason": "Routine match preview and tactical comparison for an upcoming derby."
       },
       "url:https://as.com/futbol/posible-alineacion-del-barca-ante-el-espanyol-lamine-con-ganas-de-derbi-f202701-n": {
-        "count": 1,
+        "count": 2,
         "title": "Posible alineación del Barça ante el Espanyol: Lamine, con ganas de derbi",
         "link": "https://as.com/futbol/posible-alineacion-del-barca-ante-el-espanyol-lamine-con-ganas-de-derbi-f202701-n",
-        "last_score": 58,
-        "last_reason": "Routine match preview focusing on a player's probable returning lineup and fitness status."
+        "last_score": 48,
+        "last_reason": "This is a routine match preview discussing a probable lineup and return from injury for an upcoming game."
       },
       "title:posible alineación del barça ante el espanyol lamine con ganas de derbi": {
-        "count": 1,
+        "count": 2,
         "title": "Posible alineación del Barça ante el Espanyol: Lamine, con ganas de derbi",
         "link": "https://as.com/futbol/posible-alineacion-del-barca-ante-el-espanyol-lamine-con-ganas-de-derbi-f202701-n",
-        "last_score": 58,
-        "last_reason": "Routine match preview focusing on a player's probable returning lineup and fitness status."
+        "last_score": 48,
+        "last_reason": "This is a routine match preview discussing a probable lineup and return from injury for an upcoming game."
       },
       "url:https://as.com/futbol/primera/alineacion-posible-del-espanyol-ante-el-barcelona-en-laliga-ea-sports-f202701-n": {
-        "count": 1,
+        "count": 2,
         "title": "Alineación posible del Espanyol ante el Barcelona en LaLiga EA Sports",
         "link": "https://as.com/futbol/primera/alineacion-posible-del-espanyol-ante-el-barcelona-en-laliga-ea-sports-f202701-n",
-        "last_score": 53,
-        "last_reason": "Routine match preview detailing team lineup news and a player injury ahead of a game."
+        "last_score": 43,
+        "last_reason": "This is a routine match preview and probable lineup article for an upcoming fixture."
       },
       "title:alineación posible del espanyol ante el barcelona en laliga ea sports": {
-        "count": 1,
+        "count": 2,
         "title": "Alineación posible del Espanyol ante el Barcelona en LaLiga EA Sports",
         "link": "https://as.com/futbol/primera/alineacion-posible-del-espanyol-ante-el-barcelona-en-laliga-ea-sports-f202701-n",
-        "last_score": 53,
-        "last_reason": "Routine match preview detailing team lineup news and a player injury ahead of a game."
+        "last_score": 43,
+        "last_reason": "This is a routine match preview and probable lineup article for an upcoming fixture."
       },
       "url:https://frenchfootballweekly.com/2027/01/01/manchester-united-are-at-the-bottom-of-the-hole-ismaelo-ganiou-in-the-sights-of-ac-milan": {
-        "count": 1,
+        "count": 2,
         "title": "Manchester United are at the bottom of the hole, Ismaëlo Ganiou in the sights of AC Milan",
         "link": "https://frenchfootballweekly.com/2027/01/01/manchester-united-are-at-the-bottom-of-the-hole-ismaelo-ganiou-in-the-sights-of-ac-milan",
         "last_score": 53,
-        "last_reason": "The summary contains routine league standings and a vague transfer rumour regarding AC Milan's interest in Ismaëlo Ganiou, lacking decisive negotiation or official status."
+        "last_reason": "Vague transfer interest in Ismaëlo Ganiou combined with generic commentary on Manchester United's league position."
       },
       "title:manchester united are at the bottom of the hole ismaëlo ganiou in the sights of ac milan": {
-        "count": 1,
+        "count": 2,
         "title": "Manchester United are at the bottom of the hole, Ismaëlo Ganiou in the sights of AC Milan",
         "link": "https://frenchfootballweekly.com/2027/01/01/manchester-united-are-at-the-bottom-of-the-hole-ismaelo-ganiou-in-the-sights-of-ac-milan",
         "last_score": 53,
-        "last_reason": "The summary contains routine league standings and a vague transfer rumour regarding AC Milan's interest in Ismaëlo Ganiou, lacking decisive negotiation or official status."
+        "last_reason": "Vague transfer interest in Ismaëlo Ganiou combined with generic commentary on Manchester United's league position."
+      },
+      "url:https://www.bbc.co.uk/sport/football/articles/cm200xdy25yzo": {
+        "count": 1,
+        "title": "Key man Rice is Arsenal's 'thermostat', says Arteta",
+        "link": "https://www.bbc.co.uk/sport/football/articles/cm200xdy25yzo",
+        "last_score": 30,
+        "last_reason": "Generic manager praise and tactical description of a player, lacking major news value."
+      },
+      "title:key man rice is arsenals thermostat says arteta": {
+        "count": 1,
+        "title": "Key man Rice is Arsenal's 'thermostat', says Arteta",
+        "link": "https://www.bbc.co.uk/sport/football/articles/cm200xdy25yzo",
+        "last_score": 30,
+        "last_reason": "Generic manager praise and tactical description of a player, lacking major news value."
       }
     },
     "blacklist": {
@@ -61093,6 +61107,42 @@
         "link": "https://as.com/futbol/primera/el-derbi-de-las-ideas-f202701-n",
         "rejections": 2,
         "reason": "Routine match preview and tactical comparison for an upcoming derby."
+      },
+      "url:https://as.com/futbol/posible-alineacion-del-barca-ante-el-espanyol-lamine-con-ganas-de-derbi-f202701-n": {
+        "title": "Posible alineación del Barça ante el Espanyol: Lamine, con ganas de derbi",
+        "link": "https://as.com/futbol/posible-alineacion-del-barca-ante-el-espanyol-lamine-con-ganas-de-derbi-f202701-n",
+        "rejections": 2,
+        "reason": "This is a routine match preview discussing a probable lineup and return from injury for an upcoming game."
+      },
+      "title:posible alineación del barça ante el espanyol lamine con ganas de derbi": {
+        "title": "Posible alineación del Barça ante el Espanyol: Lamine, con ganas de derbi",
+        "link": "https://as.com/futbol/posible-alineacion-del-barca-ante-el-espanyol-lamine-con-ganas-de-derbi-f202701-n",
+        "rejections": 2,
+        "reason": "This is a routine match preview discussing a probable lineup and return from injury for an upcoming game."
+      },
+      "url:https://as.com/futbol/primera/alineacion-posible-del-espanyol-ante-el-barcelona-en-laliga-ea-sports-f202701-n": {
+        "title": "Alineación posible del Espanyol ante el Barcelona en LaLiga EA Sports",
+        "link": "https://as.com/futbol/primera/alineacion-posible-del-espanyol-ante-el-barcelona-en-laliga-ea-sports-f202701-n",
+        "rejections": 2,
+        "reason": "This is a routine match preview and probable lineup article for an upcoming fixture."
+      },
+      "title:alineación posible del espanyol ante el barcelona en laliga ea sports": {
+        "title": "Alineación posible del Espanyol ante el Barcelona en LaLiga EA Sports",
+        "link": "https://as.com/futbol/primera/alineacion-posible-del-espanyol-ante-el-barcelona-en-laliga-ea-sports-f202701-n",
+        "rejections": 2,
+        "reason": "This is a routine match preview and probable lineup article for an upcoming fixture."
+      },
+      "url:https://frenchfootballweekly.com/2027/01/01/manchester-united-are-at-the-bottom-of-the-hole-ismaelo-ganiou-in-the-sights-of-ac-milan": {
+        "title": "Manchester United are at the bottom of the hole, Ismaëlo Ganiou in the sights of AC Milan",
+        "link": "https://frenchfootballweekly.com/2027/01/01/manchester-united-are-at-the-bottom-of-the-hole-ismaelo-ganiou-in-the-sights-of-ac-milan",
+        "rejections": 2,
+        "reason": "Vague transfer interest in Ismaëlo Ganiou combined with generic commentary on Manchester United's league position."
+      },
+      "title:manchester united are at the bottom of the hole ismaëlo ganiou in the sights of ac milan": {
+        "title": "Manchester United are at the bottom of the hole, Ismaëlo Ganiou in the sights of AC Milan",
+        "link": "https://frenchfootballweekly.com/2027/01/01/manchester-united-are-at-the-bottom-of-the-hole-ismaelo-ganiou-in-the-sights-of-ac-milan",
+        "rejections": 2,
+        "reason": "Vague transfer interest in Ismaëlo Ganiou combined with generic commentary on Manchester United's league position."
       }
     }
   },
