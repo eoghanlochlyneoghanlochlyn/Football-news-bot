@@ -31019,18 +31019,18 @@
         "last_reason": "Speculative transfer report regarding a player's reluctance to move in the current window, lacking any official club action or confirmed transfer agreement."
       },
       "url:https://thehardtackle.com/transfer-news/2027/01/01/lamine-camara-keen-on-joining-liverpool-in-january": {
-        "count": 1,
+        "count": 2,
         "title": "Lamine Camara keen on joining Liverpool in January",
         "link": "https://thehardtackle.com/transfer-news/2027/01/01/lamine-camara-keen-on-joining-liverpool-in-january",
-        "last_score": 48,
-        "last_reason": "Routine transfer speculation regarding a player's desire to join a club without an official bid, agreement, or decisive negotiation."
+        "last_score": 53,
+        "last_reason": "Routine transfer speculation and player interest without official bids, negotiations, or club confirmation."
       },
       "title:lamine camara keen on joining liverpool in january": {
-        "count": 1,
+        "count": 2,
         "title": "Lamine Camara keen on joining Liverpool in January",
         "link": "https://thehardtackle.com/transfer-news/2027/01/01/lamine-camara-keen-on-joining-liverpool-in-january",
-        "last_score": 48,
-        "last_reason": "Routine transfer speculation regarding a player's desire to join a club without an official bid, agreement, or decisive negotiation."
+        "last_score": 53,
+        "last_reason": "Routine transfer speculation and player interest without official bids, negotiations, or club confirmation."
       }
     },
     "blacklist": {
@@ -56845,6 +56845,18 @@
         "link": "https://www.caughtoffside.com/2027/01/01/man-united-tottenham-vangelis-pavlidis-transfer-blow",
         "rejections": 2,
         "reason": "Speculative transfer report regarding a player's reluctance to move in the current window, lacking any official club action or confirmed transfer agreement."
+      },
+      "url:https://thehardtackle.com/transfer-news/2027/01/01/lamine-camara-keen-on-joining-liverpool-in-january": {
+        "title": "Lamine Camara keen on joining Liverpool in January",
+        "link": "https://thehardtackle.com/transfer-news/2027/01/01/lamine-camara-keen-on-joining-liverpool-in-january",
+        "rejections": 2,
+        "reason": "Routine transfer speculation and player interest without official bids, negotiations, or club confirmation."
+      },
+      "title:lamine camara keen on joining liverpool in january": {
+        "title": "Lamine Camara keen on joining Liverpool in January",
+        "link": "https://thehardtackle.com/transfer-news/2027/01/01/lamine-camara-keen-on-joining-liverpool-in-january",
+        "rejections": 2,
+        "reason": "Routine transfer speculation and player interest without official bids, negotiations, or club confirmation."
       }
     }
   },
