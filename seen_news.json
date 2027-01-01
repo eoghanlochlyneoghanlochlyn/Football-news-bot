@@ -31824,18 +31824,60 @@
         "last_reason": "The report discusses routine transfer speculation and vague interest without any confirmed bids, agreements, or decisive negotiations."
       },
       "url:https://bulinews.com/hoeness-open-january-attacking-signing-bayern-seek-cover-for-kane": {
-        "count": 1,
+        "count": 2,
         "title": "Hoeneß open to January attacking signing as Bayern seek cover for Kane",
         "link": "https://bulinews.com/hoeness-open-january-attacking-signing-bayern-seek-cover-for-kane",
-        "last_score": 63,
-        "last_reason": "Routine speculation about potential transfer windows and squad depth without any concrete bids, negotiations, or signed contracts."
+        "last_score": 68,
+        "last_reason": "General comments from a club official expressing openness to a transfer if an opportunity arises, lacking a concrete bid, agreement, or decisive negotiation."
       },
       "title:hoeneß open to january attacking signing as bayern seek cover for kane": {
-        "count": 1,
+        "count": 2,
         "title": "Hoeneß open to January attacking signing as Bayern seek cover for Kane",
         "link": "https://bulinews.com/hoeness-open-january-attacking-signing-bayern-seek-cover-for-kane",
+        "last_score": 68,
+        "last_reason": "General comments from a club official expressing openness to a transfer if an opportunity arises, lacking a concrete bid, agreement, or decisive negotiation."
+      },
+      "url:https://thehardtackle.com/transfer-news/2027/01/01/bayern-munich-contact-liverpool-for-rio-ngumoha-move": {
+        "count": 1,
+        "title": "Bayern Munich contact Liverpool for Rio Ngumoha move",
+        "link": "https://thehardtackle.com/transfer-news/2027/01/01/bayern-munich-contact-liverpool-for-rio-ngumoha-move",
         "last_score": 63,
-        "last_reason": "Routine speculation about potential transfer windows and squad depth without any concrete bids, negotiations, or signed contracts."
+        "last_reason": "Routine transfer speculation regarding vague interest in a teenage player without concrete bids or official negotiations."
+      },
+      "title:bayern munich contact liverpool for rio ngumoha move": {
+        "count": 1,
+        "title": "Bayern Munich contact Liverpool for Rio Ngumoha move",
+        "link": "https://thehardtackle.com/transfer-news/2027/01/01/bayern-munich-contact-liverpool-for-rio-ngumoha-move",
+        "last_score": 63,
+        "last_reason": "Routine transfer speculation regarding vague interest in a teenage player without concrete bids or official negotiations."
+      },
+      "url:https://thehardtackle.com/transfer-news/2027/01/01/getafe-cool-interest-in-alejandro-garnacho-amid-as-roma-links": {
+        "count": 1,
+        "title": "Getafe cool interest in Alejandro Garnacho amid AS Roma links",
+        "link": "https://thehardtackle.com/transfer-news/2027/01/01/getafe-cool-interest-in-alejandro-garnacho-amid-as-roma-links",
+        "last_score": 50,
+        "last_reason": "Speculative transfer report regarding clubs cooling or showing interest in a player."
+      },
+      "title:getafe cool interest in alejandro garnacho amid as roma links": {
+        "count": 1,
+        "title": "Getafe cool interest in Alejandro Garnacho amid AS Roma links",
+        "link": "https://thehardtackle.com/transfer-news/2027/01/01/getafe-cool-interest-in-alejandro-garnacho-amid-as-roma-links",
+        "last_score": 50,
+        "last_reason": "Speculative transfer report regarding clubs cooling or showing interest in a player."
+      },
+      "url:https://thehardtackle.com/opinion/wirtz-and-more-tht-fpl-captaincy-pick-tips-gameweek-19": {
+        "count": 1,
+        "title": "Wirtz and more – THT FPL Captaincy Pick Tips: Gameweek 19",
+        "link": "https://thehardtackle.com/opinion/wirtz-and-more-tht-fpl-captaincy-pick-tips-gameweek-19",
+        "last_score": 10,
+        "last_reason": "Fantasy football captaincy tips and promotional content, explicitly excluded by editorial guidelines."
+      },
+      "title:wirtz and more – tht fpl captaincy pick tips gameweek 19": {
+        "count": 1,
+        "title": "Wirtz and more – THT FPL Captaincy Pick Tips: Gameweek 19",
+        "link": "https://thehardtackle.com/opinion/wirtz-and-more-tht-fpl-captaincy-pick-tips-gameweek-19",
+        "last_score": 10,
+        "last_reason": "Fantasy football captaincy tips and promotional content, explicitly excluded by editorial guidelines."
       }
     },
     "blacklist": {
@@ -58340,6 +58382,18 @@
         "link": "https://www.caughtoffside.com/2027/01/01/chelsea-could-favour-lamine-camara-over-alex-scott-transfer",
         "rejections": 2,
         "reason": "The report discusses routine transfer speculation and vague interest without any confirmed bids, agreements, or decisive negotiations."
+      },
+      "url:https://bulinews.com/hoeness-open-january-attacking-signing-bayern-seek-cover-for-kane": {
+        "title": "Hoeneß open to January attacking signing as Bayern seek cover for Kane",
+        "link": "https://bulinews.com/hoeness-open-january-attacking-signing-bayern-seek-cover-for-kane",
+        "rejections": 2,
+        "reason": "General comments from a club official expressing openness to a transfer if an opportunity arises, lacking a concrete bid, agreement, or decisive negotiation."
+      },
+      "title:hoeneß open to january attacking signing as bayern seek cover for kane": {
+        "title": "Hoeneß open to January attacking signing as Bayern seek cover for Kane",
+        "link": "https://bulinews.com/hoeness-open-january-attacking-signing-bayern-seek-cover-for-kane",
+        "rejections": 2,
+        "reason": "General comments from a club official expressing openness to a transfer if an opportunity arises, lacking a concrete bid, agreement, or decisive negotiation."
       }
     }
   },
@@ -60603,5 +60657,12 @@
     "source": "CaughtOffside",
     "published": "2027-01-01T11:02:18+00:00",
     "sent_at": "2027-01-01T11:06:10.255258+00:00"
+  },
+  "https://www.football365.com/news/man-utd-reach-decision-hijacking-agreed-nottingham-forest-transfer-maxi-araujo": {
+    "title": "Man Utd reach decision on hijacking agreed Nott’m Forest deal as star flies to England",
+    "normalized_title": "man utd reach decision on hijacking agreed nottm forest deal as star flies to england",
+    "source": "Football365",
+    "published": "2027-01-01T12:15:32+00:00",
+    "sent_at": "2027-01-01T12:16:06.023934+00:00"
   }
 }
