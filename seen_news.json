@@ -32006,32 +32006,32 @@
         "last_reason": "Vague commentary and opinions from a former player without concrete news value."
       },
       "url:https://as.com/futbol/primera/el-bernabeu-infinito-esta-cerca-f202701-n": {
-        "count": 1,
+        "count": 2,
         "title": "El Bernabéu Infinito está cerca",
         "link": "https://as.com/futbol/primera/el-bernabeu-infinito-esta-cerca-f202701-n",
-        "last_score": 68,
-        "last_reason": "Speculative future project regarding virtual reality matches in several years, lacking immediate sporting significance."
+        "last_score": 50,
+        "last_reason": "A long-term technological project and partnership proposal without immediate tangible football or sporting impact."
       },
       "title:el bernabéu infinito está cerca": {
-        "count": 1,
+        "count": 2,
         "title": "El Bernabéu Infinito está cerca",
         "link": "https://as.com/futbol/primera/el-bernabeu-infinito-esta-cerca-f202701-n",
-        "last_score": 68,
-        "last_reason": "Speculative future project regarding virtual reality matches in several years, lacking immediate sporting significance."
+        "last_score": 50,
+        "last_reason": "A long-term technological project and partnership proposal without immediate tangible football or sporting impact."
       },
       "url:https://frenchfootballweekly.com/2027/01/01/barca-fears-a-loss-of-100-million-dollars": {
-        "count": 1,
+        "count": 2,
         "title": "Barça fears a loss of 100 million dollars",
         "link": "https://frenchfootballweekly.com/2027/01/01/barca-fears-a-loss-of-100-million-dollars",
         "last_score": 68,
-        "last_reason": "Vague financial concerns lacking specific official club announcements or verified hard data."
+        "last_reason": "Vague financial speculation lacking detailed official context or confirmed club data."
       },
       "title:barça fears a loss of 100 million dollars": {
-        "count": 1,
+        "count": 2,
         "title": "Barça fears a loss of 100 million dollars",
         "link": "https://frenchfootballweekly.com/2027/01/01/barca-fears-a-loss-of-100-million-dollars",
         "last_score": 68,
-        "last_reason": "Vague financial concerns lacking specific official club announcements or verified hard data."
+        "last_reason": "Vague financial speculation lacking detailed official context or confirmed club data."
       }
     },
     "blacklist": {
@@ -58692,6 +58692,30 @@
         "link": "https://as.com/futbol/videos/el-aviso-de-casillas-que-podria-tambalear-laliga-otro-lamine-yamal-f202701-v",
         "rejections": 2,
         "reason": "Vague commentary and opinions from a former player without concrete news value."
+      },
+      "url:https://as.com/futbol/primera/el-bernabeu-infinito-esta-cerca-f202701-n": {
+        "title": "El Bernabéu Infinito está cerca",
+        "link": "https://as.com/futbol/primera/el-bernabeu-infinito-esta-cerca-f202701-n",
+        "rejections": 2,
+        "reason": "A long-term technological project and partnership proposal without immediate tangible football or sporting impact."
+      },
+      "title:el bernabéu infinito está cerca": {
+        "title": "El Bernabéu Infinito está cerca",
+        "link": "https://as.com/futbol/primera/el-bernabeu-infinito-esta-cerca-f202701-n",
+        "rejections": 2,
+        "reason": "A long-term technological project and partnership proposal without immediate tangible football or sporting impact."
+      },
+      "url:https://frenchfootballweekly.com/2027/01/01/barca-fears-a-loss-of-100-million-dollars": {
+        "title": "Barça fears a loss of 100 million dollars",
+        "link": "https://frenchfootballweekly.com/2027/01/01/barca-fears-a-loss-of-100-million-dollars",
+        "rejections": 2,
+        "reason": "Vague financial speculation lacking detailed official context or confirmed club data."
+      },
+      "title:barça fears a loss of 100 million dollars": {
+        "title": "Barça fears a loss of 100 million dollars",
+        "link": "https://frenchfootballweekly.com/2027/01/01/barca-fears-a-loss-of-100-million-dollars",
+        "rejections": 2,
+        "reason": "Vague financial speculation lacking detailed official context or confirmed club data."
       }
     }
   },
