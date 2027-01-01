@@ -32510,32 +32510,32 @@
         "last_reason": "End-of-year review of Como's 2026 performance and history, constituting an evergreen retrospective rather than breaking news."
       },
       "url:https://www.fourfourtwo.com/competition/watch-leeds-united-vs-everton-premier-league-2026-27": {
-        "count": 1,
+        "count": 2,
         "title": "Watch Leeds United vs Everton: FREE streams and TV channels",
         "link": "https://www.fourfourtwo.com/competition/watch-leeds-united-vs-everton-premier-league-2026-27",
         "last_score": 10,
-        "last_reason": "Match preview and streaming guide for Leeds United vs Everton, which falls under routine fixture coverage."
+        "last_reason": "This is a routine match preview, streaming, and TV channel guide."
       },
       "title:watch leeds united vs everton free streams and tv channels": {
-        "count": 1,
+        "count": 2,
         "title": "Watch Leeds United vs Everton: FREE streams and TV channels",
         "link": "https://www.fourfourtwo.com/competition/watch-leeds-united-vs-everton-premier-league-2026-27",
         "last_score": 10,
-        "last_reason": "Match preview and streaming guide for Leeds United vs Everton, which falls under routine fixture coverage."
+        "last_reason": "This is a routine match preview, streaming, and TV channel guide."
       },
       "url:https://www.fourfourtwo.com/person/player/i-arrived-in-newcastle-at-17-and-walked-through-the-turnstiles-with-the-fans-seeing-them-win-the-league-cup-was-special-tim-krul-on-his-geordie-connection-and-proving-the-doubters-wrong-at-norwich": {
-        "count": 1,
+        "count": 2,
         "title": "“I arrived in Newcastle at 17 and walked through the turnstiles with the fans. Seeing them win the League Cup was special” Tim Krul on his Geordie connection and proving the doubters wrong at Norwich",
         "link": "https://www.fourfourtwo.com/person/player/i-arrived-in-newcastle-at-17-and-walked-through-the-turnstiles-with-the-fans-seeing-them-win-the-league-cup-was-special-tim-krul-on-his-geordie-connection-and-proving-the-doubters-wrong-at-norwich",
-        "last_score": 15,
-        "last_reason": "Routine player retrospective and career reflections, lacking hard news value."
+        "last_score": 20,
+        "last_reason": "This is a routine retrospective player interview rather than breaking news."
       },
       "title:i arrived in newcastle at 17 and walked through the turnstiles with the fans seeing them win the league cup was special tim krul on his geordie connection and proving the doubters wrong at norwich": {
-        "count": 1,
+        "count": 2,
         "title": "“I arrived in Newcastle at 17 and walked through the turnstiles with the fans. Seeing them win the League Cup was special” Tim Krul on his Geordie connection and proving the doubters wrong at Norwich",
         "link": "https://www.fourfourtwo.com/person/player/i-arrived-in-newcastle-at-17-and-walked-through-the-turnstiles-with-the-fans-seeing-them-win-the-league-cup-was-special-tim-krul-on-his-geordie-connection-and-proving-the-doubters-wrong-at-norwich",
-        "last_score": 15,
-        "last_reason": "Routine player retrospective and career reflections, lacking hard news value."
+        "last_score": 20,
+        "last_reason": "This is a routine retrospective player interview rather than breaking news."
       }
     },
     "blacklist": {
@@ -59616,6 +59616,30 @@
         "link": "https://football-italia.net/como-2026-in-review-the-journey-continues",
         "rejections": 2,
         "reason": "End-of-year review of Como's 2026 performance and history, constituting an evergreen retrospective rather than breaking news."
+      },
+      "url:https://www.fourfourtwo.com/competition/watch-leeds-united-vs-everton-premier-league-2026-27": {
+        "title": "Watch Leeds United vs Everton: FREE streams and TV channels",
+        "link": "https://www.fourfourtwo.com/competition/watch-leeds-united-vs-everton-premier-league-2026-27",
+        "rejections": 2,
+        "reason": "This is a routine match preview, streaming, and TV channel guide."
+      },
+      "title:watch leeds united vs everton free streams and tv channels": {
+        "title": "Watch Leeds United vs Everton: FREE streams and TV channels",
+        "link": "https://www.fourfourtwo.com/competition/watch-leeds-united-vs-everton-premier-league-2026-27",
+        "rejections": 2,
+        "reason": "This is a routine match preview, streaming, and TV channel guide."
+      },
+      "url:https://www.fourfourtwo.com/person/player/i-arrived-in-newcastle-at-17-and-walked-through-the-turnstiles-with-the-fans-seeing-them-win-the-league-cup-was-special-tim-krul-on-his-geordie-connection-and-proving-the-doubters-wrong-at-norwich": {
+        "title": "“I arrived in Newcastle at 17 and walked through the turnstiles with the fans. Seeing them win the League Cup was special” Tim Krul on his Geordie connection and proving the doubters wrong at Norwich",
+        "link": "https://www.fourfourtwo.com/person/player/i-arrived-in-newcastle-at-17-and-walked-through-the-turnstiles-with-the-fans-seeing-them-win-the-league-cup-was-special-tim-krul-on-his-geordie-connection-and-proving-the-doubters-wrong-at-norwich",
+        "rejections": 2,
+        "reason": "This is a routine retrospective player interview rather than breaking news."
+      },
+      "title:i arrived in newcastle at 17 and walked through the turnstiles with the fans seeing them win the league cup was special tim krul on his geordie connection and proving the doubters wrong at norwich": {
+        "title": "“I arrived in Newcastle at 17 and walked through the turnstiles with the fans. Seeing them win the League Cup was special” Tim Krul on his Geordie connection and proving the doubters wrong at Norwich",
+        "link": "https://www.fourfourtwo.com/person/player/i-arrived-in-newcastle-at-17-and-walked-through-the-turnstiles-with-the-fans-seeing-them-win-the-league-cup-was-special-tim-krul-on-his-geordie-connection-and-proving-the-doubters-wrong-at-norwich",
+        "rejections": 2,
+        "reason": "This is a routine retrospective player interview rather than breaking news."
       }
     }
   },
