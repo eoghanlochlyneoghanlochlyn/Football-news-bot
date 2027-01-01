@@ -33021,32 +33021,32 @@
         "last_reason": "Routine quotes and outlook from Germany head coach Jürgen Klopp regarding future goals."
       },
       "url:https://www.footballfancast.com/better-than-dorgu-man-utd-interest-in-deal-for-premier-league-mitchell": {
-        "count": 1,
+        "count": 2,
         "title": "Better than Dorgu: Man Utd have growing interest in deal for Premier League star",
         "link": "https://www.footballfancast.com/better-than-dorgu-man-utd-interest-in-deal-for-premier-league-mitchell",
-        "last_score": 28,
-        "last_reason": "Vague transfer speculation linking Manchester United with an unnamed Premier League star."
+        "last_score": 43,
+        "last_reason": "Routine transfer speculation and vague interest without concrete bids or official negotiations."
       },
       "title:better than dorgu man utd have growing interest in deal for premier league star": {
-        "count": 1,
+        "count": 2,
         "title": "Better than Dorgu: Man Utd have growing interest in deal for Premier League star",
         "link": "https://www.footballfancast.com/better-than-dorgu-man-utd-interest-in-deal-for-premier-league-mitchell",
-        "last_score": 28,
-        "last_reason": "Vague transfer speculation linking Manchester United with an unnamed Premier League star."
+        "last_score": 43,
+        "last_reason": "Routine transfer speculation and vague interest without concrete bids or official negotiations."
       },
       "url:https://as.com/futbol/primera/un-enero-de-locura-f202701-n": {
-        "count": 1,
+        "count": 2,
         "title": "Un enero de locura",
         "link": "https://as.com/futbol/primera/un-enero-de-locura-f202701-n",
-        "last_score": 20,
-        "last_reason": "Generic schedule preview and fixture overview for the upcoming month."
+        "last_score": 40,
+        "last_reason": "Routine schedule overview and match fixture preview without a distinct major news event."
       },
       "title:un enero de locura": {
-        "count": 1,
+        "count": 2,
         "title": "Un enero de locura",
         "link": "https://as.com/futbol/primera/un-enero-de-locura-f202701-n",
-        "last_score": 20,
-        "last_reason": "Generic schedule preview and fixture overview for the upcoming month."
+        "last_score": 40,
+        "last_reason": "Routine schedule overview and match fixture preview without a distinct major news event."
       },
       "url:https://www.101greatgoals.com/football/premier-league/leeds-vs-everton-live-okafor-goal-longstaff": {
         "count": 1,
@@ -33063,18 +33063,18 @@
         "last_reason": "Live blog or in-game match commentary update, which is excluded per guidelines."
       },
       "url:https://www.footballfancast.com/spurs-held-talks-to-sign-vlahovic-better-than-marmoush": {
-        "count": 1,
+        "count": 2,
         "title": "Spurs have already held talks to sign star who's better than Marmoush",
         "link": "https://www.footballfancast.com/spurs-held-talks-to-sign-vlahovic-better-than-marmoush",
         "last_score": 35,
-        "last_reason": "Vague and speculative transfer claim about Tottenham holding talks for an unnamed player."
+        "last_reason": "Routine transfer speculation about preliminary talks without concrete offers or completed agreements."
       },
       "title:spurs have already held talks to sign star whos better than marmoush": {
-        "count": 1,
+        "count": 2,
         "title": "Spurs have already held talks to sign star who's better than Marmoush",
         "link": "https://www.footballfancast.com/spurs-held-talks-to-sign-vlahovic-better-than-marmoush",
         "last_score": 35,
-        "last_reason": "Vague and speculative transfer claim about Tottenham holding talks for an unnamed player."
+        "last_reason": "Routine transfer speculation about preliminary talks without concrete offers or completed agreements."
       }
     },
     "blacklist": {
@@ -60587,6 +60587,42 @@
         "link": "https://bulinews.com/klopp-outlines-germany-ambitions-for-2027-not-done-yet",
         "rejections": 2,
         "reason": "Routine quotes and outlook from Germany head coach Jürgen Klopp regarding future goals."
+      },
+      "url:https://www.footballfancast.com/better-than-dorgu-man-utd-interest-in-deal-for-premier-league-mitchell": {
+        "title": "Better than Dorgu: Man Utd have growing interest in deal for Premier League star",
+        "link": "https://www.footballfancast.com/better-than-dorgu-man-utd-interest-in-deal-for-premier-league-mitchell",
+        "rejections": 2,
+        "reason": "Routine transfer speculation and vague interest without concrete bids or official negotiations."
+      },
+      "title:better than dorgu man utd have growing interest in deal for premier league star": {
+        "title": "Better than Dorgu: Man Utd have growing interest in deal for Premier League star",
+        "link": "https://www.footballfancast.com/better-than-dorgu-man-utd-interest-in-deal-for-premier-league-mitchell",
+        "rejections": 2,
+        "reason": "Routine transfer speculation and vague interest without concrete bids or official negotiations."
+      },
+      "url:https://as.com/futbol/primera/un-enero-de-locura-f202701-n": {
+        "title": "Un enero de locura",
+        "link": "https://as.com/futbol/primera/un-enero-de-locura-f202701-n",
+        "rejections": 2,
+        "reason": "Routine schedule overview and match fixture preview without a distinct major news event."
+      },
+      "title:un enero de locura": {
+        "title": "Un enero de locura",
+        "link": "https://as.com/futbol/primera/un-enero-de-locura-f202701-n",
+        "rejections": 2,
+        "reason": "Routine schedule overview and match fixture preview without a distinct major news event."
+      },
+      "url:https://www.footballfancast.com/spurs-held-talks-to-sign-vlahovic-better-than-marmoush": {
+        "title": "Spurs have already held talks to sign star who's better than Marmoush",
+        "link": "https://www.footballfancast.com/spurs-held-talks-to-sign-vlahovic-better-than-marmoush",
+        "rejections": 2,
+        "reason": "Routine transfer speculation about preliminary talks without concrete offers or completed agreements."
+      },
+      "title:spurs have already held talks to sign star whos better than marmoush": {
+        "title": "Spurs have already held talks to sign star who's better than Marmoush",
+        "link": "https://www.footballfancast.com/spurs-held-talks-to-sign-vlahovic-better-than-marmoush",
+        "rejections": 2,
+        "reason": "Routine transfer speculation about preliminary talks without concrete offers or completed agreements."
       }
     }
   },
@@ -62934,5 +62970,12 @@
     "source": "Bulinews",
     "published": "2027-01-01T19:58:00+00:00",
     "sent_at": "2027-01-01T20:01:23.353082+00:00"
+  },
+  "https://www.101greatgoals.com/football/premier-league/leeds-vs-everton-live-okafor-goal-longstaff": {
+    "title": "Leeds vs Everton live: Okafor slots in ‘gift’ opener before Longstaff curls in",
+    "normalized_title": "leeds vs everton live okafor slots in gift opener before longstaff curls in",
+    "source": "101 Great Goals",
+    "published": "2027-01-01T20:42:50+00:00",
+    "sent_at": "2027-01-01T20:51:22.596816+00:00"
   }
 }
