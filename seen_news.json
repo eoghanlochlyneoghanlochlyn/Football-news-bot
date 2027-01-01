@@ -31654,6 +31654,20 @@
         "link": "https://frenchfootballweekly.com/2027/01/01/goncalo-ramos-a-prize-that-goes-badly",
         "last_score": 10,
         "last_reason": "Generic opinion piece and tactical analysis regarding Gonçalo Ramos's performances for PSG."
+      },
+      "url:https://www.caughtoffside.com/2027/01/01/arsenals-myles-lewis-skelly-unsettled-has-transfer-suitors": {
+        "count": 1,
+        "title": "“Unhappy” Arsenal star puts Liverpool & Chelsea on alert for surprise transfer",
+        "link": "https://www.caughtoffside.com/2027/01/01/arsenals-myles-lewis-skelly-unsettled-has-transfer-suitors",
+        "last_score": 63,
+        "last_reason": "Routine transfer speculation regarding a player's unhappiness and vague interest from rivals without concrete bids or agreements."
+      },
+      "title:unhappy arsenal star puts liverpool & chelsea on alert for surprise transfer": {
+        "count": 1,
+        "title": "“Unhappy” Arsenal star puts Liverpool & Chelsea on alert for surprise transfer",
+        "link": "https://www.caughtoffside.com/2027/01/01/arsenals-myles-lewis-skelly-unsettled-has-transfer-suitors",
+        "last_score": 63,
+        "last_reason": "Routine transfer speculation regarding a player's unhappiness and vague interest from rivals without concrete bids or agreements."
       }
     },
     "blacklist": {
@@ -60277,5 +60291,12 @@
     "source": "CaughtOffside",
     "published": "2027-01-01T10:18:55+00:00",
     "sent_at": "2027-01-01T10:21:17.832867+00:00"
+  },
+  "https://www.caughtoffside.com/2027/01/01/arsenal-progressing-on-kenan-yildiz-transfer": {
+    "title": "Direct talks held: Arsenal making “progress” on €100m-plus attacker transfer",
+    "normalized_title": "direct talks held arsenal making progress on €100m-plus attacker transfer",
+    "source": "CaughtOffside",
+    "published": "2027-01-01T10:36:15+00:00",
+    "sent_at": "2027-01-01T10:41:03.936936+00:00"
   }
 }
