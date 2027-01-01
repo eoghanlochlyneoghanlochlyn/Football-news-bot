@@ -31446,32 +31446,46 @@
         "last_reason": "Vague transfer speculation regarding interest from Manchester United in an Arsenal player without confirmed bids or decisive negotiations."
       },
       "url:https://www.footballfancast.com/parkers-problem-solved-taty-castellanos-salvaged-west-ham-career": {
-        "count": 1,
+        "count": 2,
         "title": "Parker's problem solved: How West Ham star salvaged career to become the new Tevez",
         "link": "https://www.footballfancast.com/parkers-problem-solved-taty-castellanos-salvaged-west-ham-career",
-        "last_score": 35,
-        "last_reason": "The summary is an opinion-based article discussing a player's form and team performance rather than reporting a major official development."
+        "last_score": 25,
+        "last_reason": "Generic opinion and tactical analysis piece about West Ham's season, lacking hard news value."
       },
       "title:parkers problem solved how west ham star salvaged career to become the new tevez": {
-        "count": 1,
+        "count": 2,
         "title": "Parker's problem solved: How West Ham star salvaged career to become the new Tevez",
         "link": "https://www.footballfancast.com/parkers-problem-solved-taty-castellanos-salvaged-west-ham-career",
-        "last_score": 35,
-        "last_reason": "The summary is an opinion-based article discussing a player's form and team performance rather than reporting a major official development."
+        "last_score": 25,
+        "last_reason": "Generic opinion and tactical analysis piece about West Ham's season, lacking hard news value."
       },
       "url:https://www.footballfancast.com/ethan-ampadu-leeds-officially-become-farkes-best-player": {
-        "count": 1,
+        "count": 2,
         "title": "How \"outstanding\" Leeds star officially became Daniel Farke's best player",
         "link": "https://www.footballfancast.com/ethan-ampadu-leeds-officially-become-farkes-best-player",
-        "last_score": 30,
-        "last_reason": "The item is a generalized analytical piece on a player's form and team progression rather than a significant news event."
+        "last_score": 20,
+        "last_reason": "Generic opinion piece profiling a Leeds United player's form, lacking significant concrete news."
       },
       "title:how outstanding leeds star officially became daniel farkes best player": {
-        "count": 1,
+        "count": 2,
         "title": "How \"outstanding\" Leeds star officially became Daniel Farke's best player",
         "link": "https://www.footballfancast.com/ethan-ampadu-leeds-officially-become-farkes-best-player",
+        "last_score": 20,
+        "last_reason": "Generic opinion piece profiling a Leeds United player's form, lacking significant concrete news."
+      },
+      "url:https://frenchfootballweekly.com/2027/01/01/coupe-de-france-the-complete-draw-for-the-round-of-16-2": {
+        "count": 1,
+        "title": "Coupe de France: the complete draw for the round of 16",
+        "link": "https://frenchfootballweekly.com/2027/01/01/coupe-de-france-the-complete-draw-for-the-round-of-16-2",
         "last_score": 30,
-        "last_reason": "The item is a generalized analytical piece on a player's form and team progression rather than a significant news event."
+        "last_reason": "Routine tournament draw announcement, which falls under general fixtures coverage."
+      },
+      "title:coupe de france the complete draw for the round of 16": {
+        "count": 1,
+        "title": "Coupe de France: the complete draw for the round of 16",
+        "link": "https://frenchfootballweekly.com/2027/01/01/coupe-de-france-the-complete-draw-for-the-round-of-16-2",
+        "last_score": 30,
+        "last_reason": "Routine tournament draw announcement, which falls under general fixtures coverage."
       }
     },
     "blacklist": {
@@ -57652,6 +57666,30 @@
         "link": "https://www.football365.com/news/ben-white-will-not-join-man-utd-from-arsenal-in-january",
         "rejections": 2,
         "reason": "Vague transfer speculation regarding interest from Manchester United in an Arsenal player without confirmed bids or decisive negotiations."
+      },
+      "url:https://www.footballfancast.com/parkers-problem-solved-taty-castellanos-salvaged-west-ham-career": {
+        "title": "Parker's problem solved: How West Ham star salvaged career to become the new Tevez",
+        "link": "https://www.footballfancast.com/parkers-problem-solved-taty-castellanos-salvaged-west-ham-career",
+        "rejections": 2,
+        "reason": "Generic opinion and tactical analysis piece about West Ham's season, lacking hard news value."
+      },
+      "title:parkers problem solved how west ham star salvaged career to become the new tevez": {
+        "title": "Parker's problem solved: How West Ham star salvaged career to become the new Tevez",
+        "link": "https://www.footballfancast.com/parkers-problem-solved-taty-castellanos-salvaged-west-ham-career",
+        "rejections": 2,
+        "reason": "Generic opinion and tactical analysis piece about West Ham's season, lacking hard news value."
+      },
+      "url:https://www.footballfancast.com/ethan-ampadu-leeds-officially-become-farkes-best-player": {
+        "title": "How \"outstanding\" Leeds star officially became Daniel Farke's best player",
+        "link": "https://www.footballfancast.com/ethan-ampadu-leeds-officially-become-farkes-best-player",
+        "rejections": 2,
+        "reason": "Generic opinion piece profiling a Leeds United player's form, lacking significant concrete news."
+      },
+      "title:how outstanding leeds star officially became daniel farkes best player": {
+        "title": "How \"outstanding\" Leeds star officially became Daniel Farke's best player",
+        "link": "https://www.footballfancast.com/ethan-ampadu-leeds-officially-become-farkes-best-player",
+        "rejections": 2,
+        "reason": "Generic opinion piece profiling a Leeds United player's form, lacking significant concrete news."
       }
     }
   },
@@ -59894,5 +59932,12 @@
     "source": "AS - Real Madrid",
     "published": "2027-01-01T08:54:50+00:00",
     "sent_at": "2027-01-01T09:06:06.895942+00:00"
+  },
+  "https://www.caughtoffside.com/2027/01/01/alejandro-garnacho-transfer-eyed-by-roma": {
+    "title": "“Direct calls” held as Fabrizio Romano names potential transfer destinations for Chelsea misfit",
+    "normalized_title": "direct calls held as fabrizio romano names potential transfer destinations for chelsea misfit",
+    "source": "CaughtOffside",
+    "published": "2027-01-01T09:17:51+00:00",
+    "sent_at": "2027-01-01T09:21:16.996780+00:00"
   }
 }
