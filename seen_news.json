@@ -31558,18 +31558,32 @@
         "last_reason": "This is a journalist's bold prediction and opinion about a potential future managerial change rather than a concrete club decision or news event."
       },
       "url:https://www.football365.com/news/liverpool-react-virgil-van-dijk-reaches-decision-future": {
-        "count": 1,
+        "count": 2,
         "title": "Liverpool react as Virgil van Dijk reaches decision on future",
         "link": "https://www.football365.com/news/liverpool-react-virgil-van-dijk-reaches-decision-future",
-        "last_score": 68,
-        "last_reason": "The summary is too vague and lacks specific details on Virgil van Dijk's actual decision or Liverpool's reaction, falling short of the required threshold."
+        "last_score": 58,
+        "last_reason": "The summary is too vague and speculative, only mentioning that Virgil van Dijk made up his mind without providing the actual decision or concrete details."
       },
       "title:liverpool react as virgil van dijk reaches decision on future": {
-        "count": 1,
+        "count": 2,
         "title": "Liverpool react as Virgil van Dijk reaches decision on future",
         "link": "https://www.football365.com/news/liverpool-react-virgil-van-dijk-reaches-decision-future",
-        "last_score": 68,
-        "last_reason": "The summary is too vague and lacks specific details on Virgil van Dijk's actual decision or Liverpool's reaction, falling short of the required threshold."
+        "last_score": 58,
+        "last_reason": "The summary is too vague and speculative, only mentioning that Virgil van Dijk made up his mind without providing the actual decision or concrete details."
+      },
+      "url:https://football-italia.net/busy-start-2027-in-serie-a-biggest-games-tv": {
+        "count": 1,
+        "title": "Busy start to 2027 in Serie A: Biggest games to watch",
+        "link": "https://football-italia.net/busy-start-2027-in-serie-a-biggest-games-tv",
+        "last_score": 10,
+        "last_reason": "This is a routine match preview and TV schedule guide for Serie A fixtures."
+      },
+      "title:busy start to 2027 in serie a biggest games to watch": {
+        "count": 1,
+        "title": "Busy start to 2027 in Serie A: Biggest games to watch",
+        "link": "https://football-italia.net/busy-start-2027-in-serie-a-biggest-games-tv",
+        "last_score": 10,
+        "last_reason": "This is a routine match preview and TV schedule guide for Serie A fixtures."
       }
     },
     "blacklist": {
@@ -57846,6 +57860,18 @@
         "link": "https://www.caughtoffside.com/2027/01/01/arsenal-tipped-to-replace-mikel-arteta-with-cesc-fabregas",
         "rejections": 2,
         "reason": "This is a journalist's bold prediction and opinion about a potential future managerial change rather than a concrete club decision or news event."
+      },
+      "url:https://www.football365.com/news/liverpool-react-virgil-van-dijk-reaches-decision-future": {
+        "title": "Liverpool react as Virgil van Dijk reaches decision on future",
+        "link": "https://www.football365.com/news/liverpool-react-virgil-van-dijk-reaches-decision-future",
+        "rejections": 2,
+        "reason": "The summary is too vague and speculative, only mentioning that Virgil van Dijk made up his mind without providing the actual decision or concrete details."
+      },
+      "title:liverpool react as virgil van dijk reaches decision on future": {
+        "title": "Liverpool react as Virgil van Dijk reaches decision on future",
+        "link": "https://www.football365.com/news/liverpool-react-virgil-van-dijk-reaches-decision-future",
+        "rejections": 2,
+        "reason": "The summary is too vague and speculative, only mentioning that Virgil van Dijk made up his mind without providing the actual decision or concrete details."
       }
     }
   },
