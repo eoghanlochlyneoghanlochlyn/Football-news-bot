@@ -32928,6 +32928,20 @@
         "link": "https://frenchfootballweekly.com/2027/01/01/man-city-an-old-photo-of-donnarumma-with-the-inter-jersey-ignites-the-transfer-window",
         "last_score": 23,
         "last_reason": "The story is based on an old photo and social media speculation rather than a genuine transfer development or official news."
+      },
+      "url:https://www.football365.com/news/coventry-frank-lampard-green-light-tammy-abraham-aston-villa": {
+        "count": 1,
+        "title": "Rival manager gives green light to sign Aston Villa striker in January",
+        "link": "https://www.football365.com/news/coventry-frank-lampard-green-light-tammy-abraham-aston-villa",
+        "last_score": 30,
+        "last_reason": "Vague transfer speculation lacking specific names or official confirmation."
+      },
+      "title:rival manager gives green light to sign aston villa striker in january": {
+        "count": 1,
+        "title": "Rival manager gives green light to sign Aston Villa striker in January",
+        "link": "https://www.football365.com/news/coventry-frank-lampard-green-light-tammy-abraham-aston-villa",
+        "last_score": 30,
+        "last_reason": "Vague transfer speculation lacking specific names or official confirmation."
       }
     },
     "blacklist": {
@@ -60371,13 +60385,6 @@
       }
     }
   },
-  "https://frenchfootballweekly.com/2026/12/25/200-pantettoni-400-bottles-of-wine-gattusos-gifts-to-lazio-employees": {
-    "title": "200 pantettoni, 400 bottles of wine… Gattuso’s gifts to Lazio employees",
-    "normalized_title": "200 pantettoni 400 bottles of wine… gattusos gifts to lazio employees",
-    "source": "French Football Weekly",
-    "published": "2026-12-25T19:20:22+00:00",
-    "sent_at": "2026-12-25T19:21:06.878958+00:00"
-  },
   "https://frenchfootballweekly.com/2026/12/25/arsenal-manchester-city-var-audios-reveal-a-big-refereeing-error": {
     "title": "Arsenal-Manchester City: VAR audios reveal a big refereeing error",
     "normalized_title": "arsenal-manchester city var audios reveal a big refereeing error",
@@ -62708,5 +62715,12 @@
     "source": "AS - Real Madrid",
     "published": "2027-01-01T18:20:08+00:00",
     "sent_at": "2027-01-01T18:51:05.390058+00:00"
+  },
+  "https://bulinews.com/davie-selke-set-for-bundesliga-return": {
+    "title": "Union Berlin complete Selke signing",
+    "normalized_title": "union berlin complete selke signing",
+    "source": "Bulinews",
+    "published": "2027-01-01T19:47:00+00:00",
+    "sent_at": "2027-01-01T19:51:06.725566+00:00"
   }
 }
