@@ -32538,32 +32538,32 @@
         "last_reason": "This is a routine retrospective player interview rather than breaking news."
       },
       "url:https://www.cbssports.com/soccer/news/how-to-watch-serie-a-on-paramount-fiorentina-vs-lazio-bologna-vs-juventus-and-more": {
-        "count": 1,
+        "count": 2,
         "title": "How to watch Serie A on Paramount+: Fiorentina vs. Lazio, Bologna vs. Juventus and more",
         "link": "https://www.cbssports.com/soccer/news/how-to-watch-serie-a-on-paramount-fiorentina-vs-lazio-bologna-vs-juventus-and-more",
         "last_score": 23,
-        "last_reason": "Routine where-to-watch guide and match preview, which is explicitly excluded from publication."
+        "last_reason": "This is a routine where-to-watch guide and match schedule preview, which does not meet the publication threshold."
       },
       "title:how to watch serie a on paramount+ fiorentina vs lazio bologna vs juventus and more": {
-        "count": 1,
+        "count": 2,
         "title": "How to watch Serie A on Paramount+: Fiorentina vs. Lazio, Bologna vs. Juventus and more",
         "link": "https://www.cbssports.com/soccer/news/how-to-watch-serie-a-on-paramount-fiorentina-vs-lazio-bologna-vs-juventus-and-more",
         "last_score": 23,
-        "last_reason": "Routine where-to-watch guide and match preview, which is explicitly excluded from publication."
+        "last_reason": "This is a routine where-to-watch guide and match schedule preview, which does not meet the publication threshold."
       },
       "url:https://frenchfootballweekly.com/2027/01/01/winter-transfer-window-five-flops-for-om": {
-        "count": 1,
+        "count": 2,
         "title": "Winter transfer window, five flops for OM",
         "link": "https://frenchfootballweekly.com/2027/01/01/winter-transfer-window-five-flops-for-om",
         "last_score": 20,
-        "last_reason": "Generic opinion list about historical transfer flops, lacking any real news value or concrete current transfer development."
+        "last_reason": "This is a generic opinion or retrospective piece about past winter transfer window flops rather than a concrete news event."
       },
       "title:winter transfer window five flops for om": {
-        "count": 1,
+        "count": 2,
         "title": "Winter transfer window, five flops for OM",
         "link": "https://frenchfootballweekly.com/2027/01/01/winter-transfer-window-five-flops-for-om",
         "last_score": 20,
-        "last_reason": "Generic opinion list about historical transfer flops, lacking any real news value or concrete current transfer development."
+        "last_reason": "This is a generic opinion or retrospective piece about past winter transfer window flops rather than a concrete news event."
       }
     },
     "blacklist": {
@@ -59668,6 +59668,30 @@
         "link": "https://www.fourfourtwo.com/person/player/i-arrived-in-newcastle-at-17-and-walked-through-the-turnstiles-with-the-fans-seeing-them-win-the-league-cup-was-special-tim-krul-on-his-geordie-connection-and-proving-the-doubters-wrong-at-norwich",
         "rejections": 2,
         "reason": "This is a routine retrospective player interview rather than breaking news."
+      },
+      "url:https://www.cbssports.com/soccer/news/how-to-watch-serie-a-on-paramount-fiorentina-vs-lazio-bologna-vs-juventus-and-more": {
+        "title": "How to watch Serie A on Paramount+: Fiorentina vs. Lazio, Bologna vs. Juventus and more",
+        "link": "https://www.cbssports.com/soccer/news/how-to-watch-serie-a-on-paramount-fiorentina-vs-lazio-bologna-vs-juventus-and-more",
+        "rejections": 2,
+        "reason": "This is a routine where-to-watch guide and match schedule preview, which does not meet the publication threshold."
+      },
+      "title:how to watch serie a on paramount+ fiorentina vs lazio bologna vs juventus and more": {
+        "title": "How to watch Serie A on Paramount+: Fiorentina vs. Lazio, Bologna vs. Juventus and more",
+        "link": "https://www.cbssports.com/soccer/news/how-to-watch-serie-a-on-paramount-fiorentina-vs-lazio-bologna-vs-juventus-and-more",
+        "rejections": 2,
+        "reason": "This is a routine where-to-watch guide and match schedule preview, which does not meet the publication threshold."
+      },
+      "url:https://frenchfootballweekly.com/2027/01/01/winter-transfer-window-five-flops-for-om": {
+        "title": "Winter transfer window, five flops for OM",
+        "link": "https://frenchfootballweekly.com/2027/01/01/winter-transfer-window-five-flops-for-om",
+        "rejections": 2,
+        "reason": "This is a generic opinion or retrospective piece about past winter transfer window flops rather than a concrete news event."
+      },
+      "title:winter transfer window five flops for om": {
+        "title": "Winter transfer window, five flops for OM",
+        "link": "https://frenchfootballweekly.com/2027/01/01/winter-transfer-window-five-flops-for-om",
+        "rejections": 2,
+        "reason": "This is a generic opinion or retrospective piece about past winter transfer window flops rather than a concrete news event."
       }
     }
   },
