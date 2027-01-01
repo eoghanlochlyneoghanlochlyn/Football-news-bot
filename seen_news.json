@@ -33343,18 +33343,18 @@
         "last_reason": "Vague transfer interest in Ismaëlo Ganiou combined with generic commentary on Manchester United's league position."
       },
       "url:https://www.bbc.co.uk/sport/football/articles/cm200xdy25yzo": {
-        "count": 1,
+        "count": 2,
         "title": "Key man Rice is Arsenal's 'thermostat', says Arteta",
         "link": "https://www.bbc.co.uk/sport/football/articles/cm200xdy25yzo",
         "last_score": 30,
-        "last_reason": "Generic manager praise and tactical description of a player, lacking major news value."
+        "last_reason": "Routine manager comments praising a player constitute generic opinion and do not meet the publication threshold."
       },
       "title:key man rice is arsenals thermostat says arteta": {
-        "count": 1,
+        "count": 2,
         "title": "Key man Rice is Arsenal's 'thermostat', says Arteta",
         "link": "https://www.bbc.co.uk/sport/football/articles/cm200xdy25yzo",
         "last_score": 30,
-        "last_reason": "Generic manager praise and tactical description of a player, lacking major news value."
+        "last_reason": "Routine manager comments praising a player constitute generic opinion and do not meet the publication threshold."
       }
     },
     "blacklist": {
@@ -61143,6 +61143,18 @@
         "link": "https://frenchfootballweekly.com/2027/01/01/manchester-united-are-at-the-bottom-of-the-hole-ismaelo-ganiou-in-the-sights-of-ac-milan",
         "rejections": 2,
         "reason": "Vague transfer interest in Ismaëlo Ganiou combined with generic commentary on Manchester United's league position."
+      },
+      "url:https://www.bbc.co.uk/sport/football/articles/cm200xdy25yzo": {
+        "title": "Key man Rice is Arsenal's 'thermostat', says Arteta",
+        "link": "https://www.bbc.co.uk/sport/football/articles/cm200xdy25yzo",
+        "rejections": 2,
+        "reason": "Routine manager comments praising a player constitute generic opinion and do not meet the publication threshold."
+      },
+      "title:key man rice is arsenals thermostat says arteta": {
+        "title": "Key man Rice is Arsenal's 'thermostat', says Arteta",
+        "link": "https://www.bbc.co.uk/sport/football/articles/cm200xdy25yzo",
+        "rejections": 2,
+        "reason": "Routine manager comments praising a player constitute generic opinion and do not meet the publication threshold."
       }
     }
   },
