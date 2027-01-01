@@ -31285,32 +31285,32 @@
         "last_reason": "Match preview and betting tips are excluded from publication."
       },
       "url:https://thehardtackle.com/transfer-news/2027/01/01/everton-table-bid-to-sign-ola-aina-from-nottingham-forest": {
-        "count": 1,
+        "count": 2,
         "title": "Everton table bid to sign Ola Aina from Nottingham Forest",
         "link": "https://thehardtackle.com/transfer-news/2027/01/01/everton-table-bid-to-sign-ola-aina-from-nottingham-forest",
-        "last_score": 50,
+        "last_score": 65,
         "last_reason": "Routine transfer speculation regarding a bid without confirmation of a completed deal."
       },
       "title:everton table bid to sign ola aina from nottingham forest": {
-        "count": 1,
+        "count": 2,
         "title": "Everton table bid to sign Ola Aina from Nottingham Forest",
         "link": "https://thehardtackle.com/transfer-news/2027/01/01/everton-table-bid-to-sign-ola-aina-from-nottingham-forest",
-        "last_score": 50,
+        "last_score": 65,
         "last_reason": "Routine transfer speculation regarding a bid without confirmation of a completed deal."
       },
       "url:https://www.fourfourtwo.com/quiz/friday-football-quiz-010127": {
-        "count": 1,
+        "count": 2,
         "title": "Friday Football Quiz, episode 148: Can you get 20 correct answers?",
         "link": "https://www.fourfourtwo.com/quiz/friday-football-quiz-010127",
         "last_score": 10,
-        "last_reason": "Quizzes and trivia content are excluded from publication."
+        "last_reason": "The item is a routine football quiz and trivia article, which is excluded from publication."
       },
       "title:friday football quiz episode 148 can you get 20 correct answers": {
-        "count": 1,
+        "count": 2,
         "title": "Friday Football Quiz, episode 148: Can you get 20 correct answers?",
         "link": "https://www.fourfourtwo.com/quiz/friday-football-quiz-010127",
         "last_score": 10,
-        "last_reason": "Quizzes and trivia content are excluded from publication."
+        "last_reason": "The item is a routine football quiz and trivia article, which is excluded from publication."
       },
       "url:https://www.101greatgoals.com/news/tip-of-the-day-middlesbrough-vs-preston-and-colchester-vs-rotherham": {
         "count": 3,
@@ -31318,6 +31318,34 @@
         "link": "https://www.101greatgoals.com/news/tip-of-the-day-middlesbrough-vs-preston-and-colchester-vs-rotherham",
         "last_score": 10,
         "last_reason": "Match preview and betting tips are excluded from publication."
+      },
+      "url:https://www.footballfancast.com/the-best-talisman-since-kane-spurs-enter-talks-to-sign-big-money-talent": {
+        "count": 1,
+        "title": "The best talisman since Kane: Spurs enter talks to sign big-money talent",
+        "link": "https://www.footballfancast.com/the-best-talisman-since-kane-spurs-enter-talks-to-sign-big-money-talent",
+        "last_score": 45,
+        "last_reason": "Vague transfer speculation about entering talks without concrete details of a signed contract or confirmed bid."
+      },
+      "title:the best talisman since kane spurs enter talks to sign big-money talent": {
+        "count": 1,
+        "title": "The best talisman since Kane: Spurs enter talks to sign big-money talent",
+        "link": "https://www.footballfancast.com/the-best-talisman-since-kane-spurs-enter-talks-to-sign-big-money-talent",
+        "last_score": 45,
+        "last_reason": "Vague transfer speculation about entering talks without concrete details of a signed contract or confirmed bid."
+      },
+      "url:https://www.footballfancast.com/lawrence-shankland-completely-finished-at-rangers-after-naderi-emergence": {
+        "count": 1,
+        "title": "McInnes favourite is now completely finished at Rangers after Naderi emergence",
+        "link": "https://www.footballfancast.com/lawrence-shankland-completely-finished-at-rangers-after-naderi-emergence",
+        "last_score": 40,
+        "last_reason": "Opinion-based piece discussing squad dynamics and player status rather than hard news."
+      },
+      "title:mcinnes favourite is now completely finished at rangers after naderi emergence": {
+        "count": 1,
+        "title": "McInnes favourite is now completely finished at Rangers after Naderi emergence",
+        "link": "https://www.footballfancast.com/lawrence-shankland-completely-finished-at-rangers-after-naderi-emergence",
+        "last_score": 40,
+        "last_reason": "Opinion-based piece discussing squad dynamics and player status rather than hard news."
       }
     },
     "blacklist": {
@@ -57366,6 +57394,30 @@
         "link": "https://www.101greatgoals.com/news/tip-of-the-day-middlesbrough-vs-preston-and-colchester-vs-rotherham",
         "rejections": 3,
         "reason": "Match preview and betting tips are excluded from publication."
+      },
+      "url:https://thehardtackle.com/transfer-news/2027/01/01/everton-table-bid-to-sign-ola-aina-from-nottingham-forest": {
+        "title": "Everton table bid to sign Ola Aina from Nottingham Forest",
+        "link": "https://thehardtackle.com/transfer-news/2027/01/01/everton-table-bid-to-sign-ola-aina-from-nottingham-forest",
+        "rejections": 2,
+        "reason": "Routine transfer speculation regarding a bid without confirmation of a completed deal."
+      },
+      "title:everton table bid to sign ola aina from nottingham forest": {
+        "title": "Everton table bid to sign Ola Aina from Nottingham Forest",
+        "link": "https://thehardtackle.com/transfer-news/2027/01/01/everton-table-bid-to-sign-ola-aina-from-nottingham-forest",
+        "rejections": 2,
+        "reason": "Routine transfer speculation regarding a bid without confirmation of a completed deal."
+      },
+      "url:https://www.fourfourtwo.com/quiz/friday-football-quiz-010127": {
+        "title": "Friday Football Quiz, episode 148: Can you get 20 correct answers?",
+        "link": "https://www.fourfourtwo.com/quiz/friday-football-quiz-010127",
+        "rejections": 2,
+        "reason": "The item is a routine football quiz and trivia article, which is excluded from publication."
+      },
+      "title:friday football quiz episode 148 can you get 20 correct answers": {
+        "title": "Friday Football Quiz, episode 148: Can you get 20 correct answers?",
+        "link": "https://www.fourfourtwo.com/quiz/friday-football-quiz-010127",
+        "rejections": 2,
+        "reason": "The item is a routine football quiz and trivia article, which is excluded from publication."
       }
     }
   },
