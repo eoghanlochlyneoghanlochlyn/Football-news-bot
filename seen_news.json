@@ -32272,18 +32272,18 @@
         "last_reason": "Promotional content for a magazine issue and retrospective interviews, which falls under routine promotional or opinion material."
       },
       "url:https://thehardtackle.com/round-up/2027/01/01/brighton-vs-manchester-united-preview-prediction-probable-lineups-tactics-team-news-key-stats": {
-        "count": 1,
+        "count": 2,
         "title": "Brighton vs Manchester United Preview: Prediction, Probable Lineups, Tactics, Team News & Key Stats",
         "link": "https://thehardtackle.com/round-up/2027/01/01/brighton-vs-manchester-united-preview-prediction-probable-lineups-tactics-team-news-key-stats",
-        "last_score": 18,
-        "last_reason": "This is a routine match preview containing predictions, probable lineups, and tactics, which is explicitly excluded from publication."
+        "last_score": 28,
+        "last_reason": "Routine match preview, prediction, and team news guide, which is explicitly excluded from publication."
       },
       "title:brighton vs manchester united preview prediction probable lineups tactics team news & key stats": {
-        "count": 1,
+        "count": 2,
         "title": "Brighton vs Manchester United Preview: Prediction, Probable Lineups, Tactics, Team News & Key Stats",
         "link": "https://thehardtackle.com/round-up/2027/01/01/brighton-vs-manchester-united-preview-prediction-probable-lineups-tactics-team-news-key-stats",
-        "last_score": 18,
-        "last_reason": "This is a routine match preview containing predictions, probable lineups, and tactics, which is explicitly excluded from publication."
+        "last_score": 28,
+        "last_reason": "Routine match preview, prediction, and team news guide, which is explicitly excluded from publication."
       }
     },
     "blacklist": {
@@ -59160,6 +59160,18 @@
         "link": "https://www.fourfourtwo.com/team/new-issue-eric-cantona-exclusive-i-regret-nothing-from-my-career-plus-alan-shearer-looks-back-on-his-goals-michael-owen-and-harry-redknapp-on-crossing-divides-on-the-road-with-non-leagues-biggest-character-also-brad-friedel-answers-your-questions",
         "rejections": 2,
         "reason": "Promotional content for a magazine issue and retrospective interviews, which falls under routine promotional or opinion material."
+      },
+      "url:https://thehardtackle.com/round-up/2027/01/01/brighton-vs-manchester-united-preview-prediction-probable-lineups-tactics-team-news-key-stats": {
+        "title": "Brighton vs Manchester United Preview: Prediction, Probable Lineups, Tactics, Team News & Key Stats",
+        "link": "https://thehardtackle.com/round-up/2027/01/01/brighton-vs-manchester-united-preview-prediction-probable-lineups-tactics-team-news-key-stats",
+        "rejections": 2,
+        "reason": "Routine match preview, prediction, and team news guide, which is explicitly excluded from publication."
+      },
+      "title:brighton vs manchester united preview prediction probable lineups tactics team news & key stats": {
+        "title": "Brighton vs Manchester United Preview: Prediction, Probable Lineups, Tactics, Team News & Key Stats",
+        "link": "https://thehardtackle.com/round-up/2027/01/01/brighton-vs-manchester-united-preview-prediction-probable-lineups-tactics-team-news-key-stats",
+        "rejections": 2,
+        "reason": "Routine match preview, prediction, and team news guide, which is explicitly excluded from publication."
       }
     }
   },
