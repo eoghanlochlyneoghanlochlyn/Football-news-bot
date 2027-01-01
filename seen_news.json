@@ -33105,32 +33105,32 @@
         "last_reason": "Routine match preview, expected line-ups, and watch guide, which are explicitly excluded from publication."
       },
       "url:https://www.football365.com/news/ryan-gravenberch-offered-bayern-munich-liverpool-exit": {
-        "count": 1,
+        "count": 2,
         "title": "Ryan Gravenberch offered to Bayern Munich amid two Liverpool exit routes – report",
         "link": "https://www.football365.com/news/ryan-gravenberch-offered-bayern-munich-liverpool-exit",
-        "last_score": 53,
-        "last_reason": "Routine transfer speculation regarding a player being offered to clubs, lacking a confirmed official bid or signed contract."
+        "last_score": 58,
+        "last_reason": "Routine transfer speculation about a player being offered to clubs without a confirmed bid, signed contract, or decisive negotiation."
       },
       "title:ryan gravenberch offered to bayern munich amid two liverpool exit routes – report": {
-        "count": 1,
+        "count": 2,
         "title": "Ryan Gravenberch offered to Bayern Munich amid two Liverpool exit routes – report",
         "link": "https://www.football365.com/news/ryan-gravenberch-offered-bayern-munich-liverpool-exit",
-        "last_score": 53,
-        "last_reason": "Routine transfer speculation regarding a player being offered to clubs, lacking a confirmed official bid or signed contract."
+        "last_score": 58,
+        "last_reason": "Routine transfer speculation about a player being offered to clubs without a confirmed bid, signed contract, or decisive negotiation."
       },
       "url:https://www.101greatgoals.com/match-previews/premier-league-matches/liverpool-vs-coventry-city-team-news-line-ups-stats-preview-where-to-watch-tv-channel-live-online-stream-prediction": {
-        "count": 1,
+        "count": 2,
         "title": "Liverpool vs Coventry: Preview, expected line-ups, stats and where to watch",
         "link": "https://www.101greatgoals.com/match-previews/premier-league-matches/liverpool-vs-coventry-city-team-news-line-ups-stats-preview-where-to-watch-tv-channel-live-online-stream-prediction",
         "last_score": 18,
-        "last_reason": "Routine match preview, expected line-ups, and watch guide, which are explicitly excluded from publication."
+        "last_reason": "Routine match preview, expected line-ups, and viewing guide, which are explicitly excluded from publication."
       },
       "title:liverpool vs coventry preview expected line-ups stats and where to watch": {
-        "count": 1,
+        "count": 2,
         "title": "Liverpool vs Coventry: Preview, expected line-ups, stats and where to watch",
         "link": "https://www.101greatgoals.com/match-previews/premier-league-matches/liverpool-vs-coventry-city-team-news-line-ups-stats-preview-where-to-watch-tv-channel-live-online-stream-prediction",
         "last_score": 18,
-        "last_reason": "Routine match preview, expected line-ups, and watch guide, which are explicitly excluded from publication."
+        "last_reason": "Routine match preview, expected line-ups, and viewing guide, which are explicitly excluded from publication."
       }
     },
     "blacklist": {
@@ -60715,6 +60715,30 @@
         "link": "https://www.101greatgoals.com/match-previews/premier-league-matches/arsenal-vs-ipswich-town-team-news-line-ups-stats-preview-where-to-watch-tv-channel-live-online-stream-prediction",
         "rejections": 2,
         "reason": "Routine match preview, expected line-ups, and watch guide, which are explicitly excluded from publication."
+      },
+      "url:https://www.football365.com/news/ryan-gravenberch-offered-bayern-munich-liverpool-exit": {
+        "title": "Ryan Gravenberch offered to Bayern Munich amid two Liverpool exit routes – report",
+        "link": "https://www.football365.com/news/ryan-gravenberch-offered-bayern-munich-liverpool-exit",
+        "rejections": 2,
+        "reason": "Routine transfer speculation about a player being offered to clubs without a confirmed bid, signed contract, or decisive negotiation."
+      },
+      "title:ryan gravenberch offered to bayern munich amid two liverpool exit routes – report": {
+        "title": "Ryan Gravenberch offered to Bayern Munich amid two Liverpool exit routes – report",
+        "link": "https://www.football365.com/news/ryan-gravenberch-offered-bayern-munich-liverpool-exit",
+        "rejections": 2,
+        "reason": "Routine transfer speculation about a player being offered to clubs without a confirmed bid, signed contract, or decisive negotiation."
+      },
+      "url:https://www.101greatgoals.com/match-previews/premier-league-matches/liverpool-vs-coventry-city-team-news-line-ups-stats-preview-where-to-watch-tv-channel-live-online-stream-prediction": {
+        "title": "Liverpool vs Coventry: Preview, expected line-ups, stats and where to watch",
+        "link": "https://www.101greatgoals.com/match-previews/premier-league-matches/liverpool-vs-coventry-city-team-news-line-ups-stats-preview-where-to-watch-tv-channel-live-online-stream-prediction",
+        "rejections": 2,
+        "reason": "Routine match preview, expected line-ups, and viewing guide, which are explicitly excluded from publication."
+      },
+      "title:liverpool vs coventry preview expected line-ups stats and where to watch": {
+        "title": "Liverpool vs Coventry: Preview, expected line-ups, stats and where to watch",
+        "link": "https://www.101greatgoals.com/match-previews/premier-league-matches/liverpool-vs-coventry-city-team-news-line-ups-stats-preview-where-to-watch-tv-channel-live-online-stream-prediction",
+        "rejections": 2,
+        "reason": "Routine match preview, expected line-ups, and viewing guide, which are explicitly excluded from publication."
       }
     }
   },
