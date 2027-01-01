@@ -31348,32 +31348,32 @@
         "last_reason": "Opinion-based commentary on squad dynamics and player status rather than hard news."
       },
       "url:https://thehardtackle.com/transfer-news/2027/01/01/newcastle-united-unwilling-to-sell-bazoumana-toure-in-january-loan-exit-possible": {
-        "count": 1,
+        "count": 2,
         "title": "Newcastle United unwilling to sell Bazoumana Toure in January, loan exit possible",
         "link": "https://thehardtackle.com/transfer-news/2027/01/01/newcastle-united-unwilling-to-sell-bazoumana-toure-in-january-loan-exit-possible",
         "last_score": 65,
-        "last_reason": "Routine transfer speculation regarding a potential loan exit without decisive negotiations or official confirmation."
+        "last_reason": "The item discusses routine transfer speculation and stance regarding a young player without a confirmed bid or decisive negotiation."
       },
       "title:newcastle united unwilling to sell bazoumana toure in january loan exit possible": {
-        "count": 1,
+        "count": 2,
         "title": "Newcastle United unwilling to sell Bazoumana Toure in January, loan exit possible",
         "link": "https://thehardtackle.com/transfer-news/2027/01/01/newcastle-united-unwilling-to-sell-bazoumana-toure-in-january-loan-exit-possible",
         "last_score": 65,
-        "last_reason": "Routine transfer speculation regarding a potential loan exit without decisive negotiations or official confirmation."
+        "last_reason": "The item discusses routine transfer speculation and stance regarding a young player without a confirmed bid or decisive negotiation."
       },
       "url:https://www.footballfancast.com/how-will-osula-became-newcastles-biggest-problem-under-jaissle": {
-        "count": 1,
+        "count": 2,
         "title": "How £15m dud went from future star to Newcastle's biggest problem under Jaissle",
         "link": "https://www.footballfancast.com/how-will-osula-became-newcastles-biggest-problem-under-jaissle",
-        "last_score": 35,
-        "last_reason": "Generic tactical and player performance analysis following a match rather than significant breaking news."
+        "last_score": 30,
+        "last_reason": "Generic opinion and match analysis piece discussing team form rather than a significant standalone news event."
       },
       "title:how £15m dud went from future star to newcastles biggest problem under jaissle": {
-        "count": 1,
+        "count": 2,
         "title": "How £15m dud went from future star to Newcastle's biggest problem under Jaissle",
         "link": "https://www.footballfancast.com/how-will-osula-became-newcastles-biggest-problem-under-jaissle",
-        "last_score": 35,
-        "last_reason": "Generic tactical and player performance analysis following a match rather than significant breaking news."
+        "last_score": 30,
+        "last_reason": "Generic opinion and match analysis piece discussing team form rather than a significant standalone news event."
       }
     },
     "blacklist": {
@@ -57470,6 +57470,30 @@
         "link": "https://www.footballfancast.com/lawrence-shankland-completely-finished-at-rangers-after-naderi-emergence",
         "rejections": 2,
         "reason": "Opinion-based commentary on squad dynamics and player status rather than hard news."
+      },
+      "url:https://thehardtackle.com/transfer-news/2027/01/01/newcastle-united-unwilling-to-sell-bazoumana-toure-in-january-loan-exit-possible": {
+        "title": "Newcastle United unwilling to sell Bazoumana Toure in January, loan exit possible",
+        "link": "https://thehardtackle.com/transfer-news/2027/01/01/newcastle-united-unwilling-to-sell-bazoumana-toure-in-january-loan-exit-possible",
+        "rejections": 2,
+        "reason": "The item discusses routine transfer speculation and stance regarding a young player without a confirmed bid or decisive negotiation."
+      },
+      "title:newcastle united unwilling to sell bazoumana toure in january loan exit possible": {
+        "title": "Newcastle United unwilling to sell Bazoumana Toure in January, loan exit possible",
+        "link": "https://thehardtackle.com/transfer-news/2027/01/01/newcastle-united-unwilling-to-sell-bazoumana-toure-in-january-loan-exit-possible",
+        "rejections": 2,
+        "reason": "The item discusses routine transfer speculation and stance regarding a young player without a confirmed bid or decisive negotiation."
+      },
+      "url:https://www.footballfancast.com/how-will-osula-became-newcastles-biggest-problem-under-jaissle": {
+        "title": "How £15m dud went from future star to Newcastle's biggest problem under Jaissle",
+        "link": "https://www.footballfancast.com/how-will-osula-became-newcastles-biggest-problem-under-jaissle",
+        "rejections": 2,
+        "reason": "Generic opinion and match analysis piece discussing team form rather than a significant standalone news event."
+      },
+      "title:how £15m dud went from future star to newcastles biggest problem under jaissle": {
+        "title": "How £15m dud went from future star to Newcastle's biggest problem under Jaissle",
+        "link": "https://www.footballfancast.com/how-will-osula-became-newcastles-biggest-problem-under-jaissle",
+        "rejections": 2,
+        "reason": "Generic opinion and match analysis piece discussing team form rather than a significant standalone news event."
       }
     }
   },
