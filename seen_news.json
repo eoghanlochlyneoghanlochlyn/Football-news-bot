@@ -31157,6 +31157,20 @@
         "link": "https://www.football365.com/news/donnarumma-replacement-man-city-options-ranked-trafford-kobel-and-verbruggen",
         "last_score": 43,
         "last_reason": "Routine transfer speculation and rankings of potential targets without confirmed bids or decisive negotiations."
+      },
+      "url:https://frenchfootballweekly.com/2027/01/01/pl-hull-city-catches-liverpool": {
+        "count": 1,
+        "title": "PL: Hull City catches Liverpool",
+        "link": "https://frenchfootballweekly.com/2027/01/01/pl-hull-city-catches-liverpool",
+        "last_score": 28,
+        "last_reason": "Routine match result summary lacking significant standalone news value."
+      },
+      "title:pl hull city catches liverpool": {
+        "count": 1,
+        "title": "PL: Hull City catches Liverpool",
+        "link": "https://frenchfootballweekly.com/2027/01/01/pl-hull-city-catches-liverpool",
+        "last_score": 28,
+        "last_reason": "Routine match result summary lacking significant standalone news value."
       }
     },
     "blacklist": {
@@ -59326,5 +59340,12 @@
     "source": "French Football Weekly",
     "published": "2027-01-01T07:20:21+00:00",
     "sent_at": "2027-01-01T07:21:15.940343+00:00"
+  },
+  "https://as.com/futbol/primera/montjuic-en-el-horizonte-f202701-n": {
+    "title": "Montjuïc, en el horizonte",
+    "normalized_title": "montjuïc en el horizonte",
+    "source": "AS - Barcelona",
+    "published": "2027-01-01T07:26:09+00:00",
+    "sent_at": "2027-01-01T07:31:33.395500+00:00"
   }
 }
