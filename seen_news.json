@@ -33147,18 +33147,32 @@
         "last_reason": "The supplied text contains generic commentary and does not report a major transfer, club decision, or significant news event."
       },
       "url:https://www.football365.com/match-preview/bournemouth-vs-aston-villa-prediction-unai-emerys-side-to-bounce-back-with-a-win": {
-        "count": 1,
+        "count": 2,
         "title": "Bournemouth vs Aston Villa prediction: Unai Emery’s side to bounce back with a win",
         "link": "https://www.football365.com/match-preview/bournemouth-vs-aston-villa-prediction-unai-emerys-side-to-bounce-back-with-a-win",
-        "last_score": 15,
-        "last_reason": "This is a routine match preview and prediction article, which is excluded from publication."
+        "last_score": 10,
+        "last_reason": "Match prediction and preview content, which is explicitly excluded from publication."
       },
       "title:bournemouth vs aston villa prediction unai emerys side to bounce back with a win": {
-        "count": 1,
+        "count": 2,
         "title": "Bournemouth vs Aston Villa prediction: Unai Emery’s side to bounce back with a win",
         "link": "https://www.football365.com/match-preview/bournemouth-vs-aston-villa-prediction-unai-emerys-side-to-bounce-back-with-a-win",
-        "last_score": 15,
-        "last_reason": "This is a routine match preview and prediction article, which is excluded from publication."
+        "last_score": 10,
+        "last_reason": "Match prediction and preview content, which is explicitly excluded from publication."
+      },
+      "url:https://www.caughtoffside.com/2027/01/01/tottenham-eye-e85m-rated-frenchman-as-contract-negotiations-hit-stumbling-block": {
+        "count": 1,
+        "title": "Tottenham eye €85m-rated Frenchman as contract negotiations hit stumbling block",
+        "link": "https://www.caughtoffside.com/2027/01/01/tottenham-eye-e85m-rated-frenchman-as-contract-negotiations-hit-stumbling-block",
+        "last_score": 55,
+        "last_reason": "Routine transfer speculation regarding contract negotiations and monitoring interest without a confirmed bid or agreement."
+      },
+      "title:tottenham eye €85m-rated frenchman as contract negotiations hit stumbling block": {
+        "count": 1,
+        "title": "Tottenham eye €85m-rated Frenchman as contract negotiations hit stumbling block",
+        "link": "https://www.caughtoffside.com/2027/01/01/tottenham-eye-e85m-rated-frenchman-as-contract-negotiations-hit-stumbling-block",
+        "last_score": 55,
+        "last_reason": "Routine transfer speculation regarding contract negotiations and monitoring interest without a confirmed bid or agreement."
       }
     },
     "blacklist": {
@@ -60779,6 +60793,18 @@
         "link": "https://frenchfootballweekly.com/2027/01/01/tottenham-roberto-de-zerbi-puts-a-new-spin-on-omar-marmoush",
         "rejections": 2,
         "reason": "The supplied text contains generic commentary and does not report a major transfer, club decision, or significant news event."
+      },
+      "url:https://www.football365.com/match-preview/bournemouth-vs-aston-villa-prediction-unai-emerys-side-to-bounce-back-with-a-win": {
+        "title": "Bournemouth vs Aston Villa prediction: Unai Emery’s side to bounce back with a win",
+        "link": "https://www.football365.com/match-preview/bournemouth-vs-aston-villa-prediction-unai-emerys-side-to-bounce-back-with-a-win",
+        "rejections": 2,
+        "reason": "Match prediction and preview content, which is explicitly excluded from publication."
+      },
+      "title:bournemouth vs aston villa prediction unai emerys side to bounce back with a win": {
+        "title": "Bournemouth vs Aston Villa prediction: Unai Emery’s side to bounce back with a win",
+        "link": "https://www.football365.com/match-preview/bournemouth-vs-aston-villa-prediction-unai-emerys-side-to-bounce-back-with-a-win",
+        "rejections": 2,
+        "reason": "Match prediction and preview content, which is explicitly excluded from publication."
       }
     }
   },
