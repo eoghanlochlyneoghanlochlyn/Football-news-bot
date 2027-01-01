@@ -31698,18 +31698,46 @@
         "last_reason": "Speculative listicle and opinion piece about potential future free transfers, containing no actual news or confirmed moves."
       },
       "url:https://www.footballfancast.com/jacob-steinberg-chelsea-transfers-january-update": {
-        "count": 1,
+        "count": 2,
         "title": "Jacob Steinberg: Chelsea in pole position to sign forward duo after January update",
         "link": "https://www.footballfancast.com/jacob-steinberg-chelsea-transfers-january-update",
-        "last_score": 48,
-        "last_reason": "Vague transfer speculation regarding unnamed teenage attackers with no concrete details, bids, or official announcements."
+        "last_score": 58,
+        "last_reason": "Vague transfer speculation regarding unspecified teenage attackers without concrete negotiations or agreements."
       },
       "title:jacob steinberg chelsea in pole position to sign forward duo after january update": {
-        "count": 1,
+        "count": 2,
         "title": "Jacob Steinberg: Chelsea in pole position to sign forward duo after January update",
         "link": "https://www.footballfancast.com/jacob-steinberg-chelsea-transfers-january-update",
-        "last_score": 48,
-        "last_reason": "Vague transfer speculation regarding unnamed teenage attackers with no concrete details, bids, or official announcements."
+        "last_score": 58,
+        "last_reason": "Vague transfer speculation regarding unspecified teenage attackers without concrete negotiations or agreements."
+      },
+      "url:https://www.caughtoffside.com/2027/01/01/man-united-eye-nico-schlotterbeck-with-160m-transfer-budget": {
+        "count": 1,
+        "title": "Man United have £160m transfer budget and know they need this top class Bundesliga star",
+        "link": "https://www.caughtoffside.com/2027/01/01/man-united-eye-nico-schlotterbeck-with-160m-transfer-budget",
+        "last_score": 68,
+        "last_reason": "Routine transfer speculation regarding budgets and general interest without concrete bids or agreements."
+      },
+      "title:man united have £160m transfer budget and know they need this top class bundesliga star": {
+        "count": 1,
+        "title": "Man United have £160m transfer budget and know they need this top class Bundesliga star",
+        "link": "https://www.caughtoffside.com/2027/01/01/man-united-eye-nico-schlotterbeck-with-160m-transfer-budget",
+        "last_score": 68,
+        "last_reason": "Routine transfer speculation regarding budgets and general interest without concrete bids or agreements."
+      },
+      "url:https://as.com/futbol/videos/el-proposito-de-bellingham-para-2027-que-ha-sorprendido-a-propios-y-extranos-f202701-v": {
+        "count": 1,
+        "title": "El propósito de Bellingham para 2027 que ha sorprendido a propios y extraños",
+        "link": "https://as.com/futbol/videos/el-proposito-de-bellingham-para-2027-que-ha-sorprendido-a-propios-y-extranos-f202701-v",
+        "last_score": 30,
+        "last_reason": "Routine promotional or social media content from a player without significant news value."
+      },
+      "title:el propósito de bellingham para 2027 que ha sorprendido a propios y extraños": {
+        "count": 1,
+        "title": "El propósito de Bellingham para 2027 que ha sorprendido a propios y extraños",
+        "link": "https://as.com/futbol/videos/el-proposito-de-bellingham-para-2027-que-ha-sorprendido-a-propios-y-extranos-f202701-v",
+        "last_score": 30,
+        "last_reason": "Routine promotional or social media content from a player without significant news value."
       }
     },
     "blacklist": {
@@ -58106,15 +58134,20 @@
         "link": "https://football-italia.net/3-players-watch-potential-free-2027-moves",
         "rejections": 2,
         "reason": "Speculative listicle and opinion piece about potential future free transfers, containing no actual news or confirmed moves."
+      },
+      "url:https://www.footballfancast.com/jacob-steinberg-chelsea-transfers-january-update": {
+        "title": "Jacob Steinberg: Chelsea in pole position to sign forward duo after January update",
+        "link": "https://www.footballfancast.com/jacob-steinberg-chelsea-transfers-january-update",
+        "rejections": 2,
+        "reason": "Vague transfer speculation regarding unspecified teenage attackers without concrete negotiations or agreements."
+      },
+      "title:jacob steinberg chelsea in pole position to sign forward duo after january update": {
+        "title": "Jacob Steinberg: Chelsea in pole position to sign forward duo after January update",
+        "link": "https://www.footballfancast.com/jacob-steinberg-chelsea-transfers-january-update",
+        "rejections": 2,
+        "reason": "Vague transfer speculation regarding unspecified teenage attackers without concrete negotiations or agreements."
       }
     }
-  },
-  "https://www.caughtoffside.com/2026/12/25/liverpool-make-contact-over-cut-price-deal-for-27-year-old-premier-league-midfielder": {
-    "title": "Liverpool make contact over cut-price deal for 27-year-old Premier League midfielder",
-    "normalized_title": "liverpool make contact over cut-price deal for 27-year-old premier league midfielder",
-    "source": "CaughtOffside",
-    "published": "2026-12-25T11:00:00+00:00",
-    "sent_at": "2026-12-25T11:06:15.744487+00:00"
   },
   "https://football-italia.net/serie-a-top-goalscorers-of-2026-calendar-year": {
     "title": "Serie A top goalscorers of 2026 calendar year: Nobody comes close to Malen",
