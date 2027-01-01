@@ -33217,18 +33217,18 @@
         "last_reason": "Vague transfer speculation regarding Real Madrid looking at Marcus Rashford and Cody Gakpo."
       },
       "url:https://www.101greatgoals.com/match-previews/la-liga-matches/espanyol-vs-barcelona-team-news-line-ups-stats-preview-where-to-watch-tv-channel-live-online-stream-prediction": {
-        "count": 1,
+        "count": 2,
         "title": "Espanyol vs Barcelona: Preview, predicted line ups, stats and where to watch",
         "link": "https://www.101greatgoals.com/match-previews/la-liga-matches/espanyol-vs-barcelona-team-news-line-ups-stats-preview-where-to-watch-tv-channel-live-online-stream-prediction",
-        "last_score": 28,
-        "last_reason": "Routine match preview containing predicted lineups and where-to-watch guides."
+        "last_score": 18,
+        "last_reason": "Routine match preview and lineup predictions, which are excluded from publication."
       },
       "title:espanyol vs barcelona preview predicted line ups stats and where to watch": {
-        "count": 1,
+        "count": 2,
         "title": "Espanyol vs Barcelona: Preview, predicted line ups, stats and where to watch",
         "link": "https://www.101greatgoals.com/match-previews/la-liga-matches/espanyol-vs-barcelona-team-news-line-ups-stats-preview-where-to-watch-tv-channel-live-online-stream-prediction",
-        "last_score": 28,
-        "last_reason": "Routine match preview containing predicted lineups and where-to-watch guides."
+        "last_score": 18,
+        "last_reason": "Routine match preview and lineup predictions, which are excluded from publication."
       }
     },
     "blacklist": {
@@ -60909,6 +60909,18 @@
         "link": "https://www.football365.com/news/real-madrid-choose-marcus-rashford-cody-gakpo",
         "rejections": 2,
         "reason": "Vague transfer speculation regarding Real Madrid looking at Marcus Rashford and Cody Gakpo."
+      },
+      "url:https://www.101greatgoals.com/match-previews/la-liga-matches/espanyol-vs-barcelona-team-news-line-ups-stats-preview-where-to-watch-tv-channel-live-online-stream-prediction": {
+        "title": "Espanyol vs Barcelona: Preview, predicted line ups, stats and where to watch",
+        "link": "https://www.101greatgoals.com/match-previews/la-liga-matches/espanyol-vs-barcelona-team-news-line-ups-stats-preview-where-to-watch-tv-channel-live-online-stream-prediction",
+        "rejections": 2,
+        "reason": "Routine match preview and lineup predictions, which are excluded from publication."
+      },
+      "title:espanyol vs barcelona preview predicted line ups stats and where to watch": {
+        "title": "Espanyol vs Barcelona: Preview, predicted line ups, stats and where to watch",
+        "link": "https://www.101greatgoals.com/match-previews/la-liga-matches/espanyol-vs-barcelona-team-news-line-ups-stats-preview-where-to-watch-tv-channel-live-online-stream-prediction",
+        "rejections": 2,
+        "reason": "Routine match preview and lineup predictions, which are excluded from publication."
       }
     }
   },
@@ -63277,5 +63289,12 @@
     "source": "CaughtOffside",
     "published": "2027-01-01T22:00:00+00:00",
     "sent_at": "2027-01-01T22:01:21.264874+00:00"
+  },
+  "https://www.bbc.co.uk/sport/football/videos/cwkggnxm5n25o": {
+    "title": "Leeds beat struggling Everton to jump into top four",
+    "normalized_title": "leeds beat struggling everton to jump into top four",
+    "source": "BBC Sport",
+    "published": "2027-01-01T22:39:12+00:00",
+    "sent_at": "2027-01-01T22:46:05.095696+00:00"
   }
 }
