@@ -33287,18 +33287,46 @@
         "last_reason": "Generic historical list of players who played for both Espanyol and Barcelona, lacking current news value."
       },
       "url:https://as.com/futbol/primera/el-derbi-de-las-ideas-f202701-n": {
-        "count": 1,
+        "count": 2,
         "title": "El derbi de las ideas",
         "link": "https://as.com/futbol/primera/el-derbi-de-las-ideas-f202701-n",
         "last_score": 30,
-        "last_reason": "Routine match preview and tactical comparison between Espanyol and Barcelona, which is excluded by editorial rules."
+        "last_reason": "Routine match preview and tactical comparison for an upcoming derby."
       },
       "title:el derbi de las ideas": {
-        "count": 1,
+        "count": 2,
         "title": "El derbi de las ideas",
         "link": "https://as.com/futbol/primera/el-derbi-de-las-ideas-f202701-n",
         "last_score": 30,
-        "last_reason": "Routine match preview and tactical comparison between Espanyol and Barcelona, which is excluded by editorial rules."
+        "last_reason": "Routine match preview and tactical comparison for an upcoming derby."
+      },
+      "url:https://as.com/futbol/posible-alineacion-del-barca-ante-el-espanyol-lamine-con-ganas-de-derbi-f202701-n": {
+        "count": 1,
+        "title": "Posible alineación del Barça ante el Espanyol: Lamine, con ganas de derbi",
+        "link": "https://as.com/futbol/posible-alineacion-del-barca-ante-el-espanyol-lamine-con-ganas-de-derbi-f202701-n",
+        "last_score": 58,
+        "last_reason": "Routine match preview focusing on a player's probable returning lineup and fitness status."
+      },
+      "title:posible alineación del barça ante el espanyol lamine con ganas de derbi": {
+        "count": 1,
+        "title": "Posible alineación del Barça ante el Espanyol: Lamine, con ganas de derbi",
+        "link": "https://as.com/futbol/posible-alineacion-del-barca-ante-el-espanyol-lamine-con-ganas-de-derbi-f202701-n",
+        "last_score": 58,
+        "last_reason": "Routine match preview focusing on a player's probable returning lineup and fitness status."
+      },
+      "url:https://as.com/futbol/primera/alineacion-posible-del-espanyol-ante-el-barcelona-en-laliga-ea-sports-f202701-n": {
+        "count": 1,
+        "title": "Alineación posible del Espanyol ante el Barcelona en LaLiga EA Sports",
+        "link": "https://as.com/futbol/primera/alineacion-posible-del-espanyol-ante-el-barcelona-en-laliga-ea-sports-f202701-n",
+        "last_score": 53,
+        "last_reason": "Routine match preview detailing team lineup news and a player injury ahead of a game."
+      },
+      "title:alineación posible del espanyol ante el barcelona en laliga ea sports": {
+        "count": 1,
+        "title": "Alineación posible del Espanyol ante el Barcelona en LaLiga EA Sports",
+        "link": "https://as.com/futbol/primera/alineacion-posible-del-espanyol-ante-el-barcelona-en-laliga-ea-sports-f202701-n",
+        "last_score": 53,
+        "last_reason": "Routine match preview detailing team lineup news and a player injury ahead of a game."
       }
     },
     "blacklist": {
@@ -61039,6 +61067,18 @@
         "link": "https://as.com/futbol/fotorrelato/jugadores-que-militaron-en-el-espanyol-y-en-el-barcelona-f202701-f",
         "rejections": 2,
         "reason": "Generic historical list of players who played for both Espanyol and Barcelona, lacking current news value."
+      },
+      "url:https://as.com/futbol/primera/el-derbi-de-las-ideas-f202701-n": {
+        "title": "El derbi de las ideas",
+        "link": "https://as.com/futbol/primera/el-derbi-de-las-ideas-f202701-n",
+        "rejections": 2,
+        "reason": "Routine match preview and tactical comparison for an upcoming derby."
+      },
+      "title:el derbi de las ideas": {
+        "title": "El derbi de las ideas",
+        "link": "https://as.com/futbol/primera/el-derbi-de-las-ideas-f202701-n",
+        "rejections": 2,
+        "reason": "Routine match preview and tactical comparison for an upcoming derby."
       }
     }
   },
