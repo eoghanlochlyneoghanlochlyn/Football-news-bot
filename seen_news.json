@@ -31544,18 +31544,32 @@
         "last_reason": "Opinion and fan perspectives on potential transfer policy rather than a confirmed transfer or concrete club decision."
       },
       "url:https://www.caughtoffside.com/2027/01/01/arsenal-tipped-to-replace-mikel-arteta-with-cesc-fabregas": {
-        "count": 1,
+        "count": 2,
         "title": "Journalist tips Mikel Arteta to be replaced by this Arsenal legend in bold 2027 prediction",
         "link": "https://www.caughtoffside.com/2027/01/01/arsenal-tipped-to-replace-mikel-arteta-with-cesc-fabregas",
-        "last_score": 43,
-        "last_reason": "This is a journalist's bold speculative prediction and opinion regarding a potential managerial change in 2027 rather than a confirmed club decision."
+        "last_score": 38,
+        "last_reason": "This is a journalist's bold prediction and opinion about a potential future managerial change rather than a concrete club decision or news event."
       },
       "title:journalist tips mikel arteta to be replaced by this arsenal legend in bold 2027 prediction": {
-        "count": 1,
+        "count": 2,
         "title": "Journalist tips Mikel Arteta to be replaced by this Arsenal legend in bold 2027 prediction",
         "link": "https://www.caughtoffside.com/2027/01/01/arsenal-tipped-to-replace-mikel-arteta-with-cesc-fabregas",
-        "last_score": 43,
-        "last_reason": "This is a journalist's bold speculative prediction and opinion regarding a potential managerial change in 2027 rather than a confirmed club decision."
+        "last_score": 38,
+        "last_reason": "This is a journalist's bold prediction and opinion about a potential future managerial change rather than a concrete club decision or news event."
+      },
+      "url:https://www.football365.com/news/liverpool-react-virgil-van-dijk-reaches-decision-future": {
+        "count": 1,
+        "title": "Liverpool react as Virgil van Dijk reaches decision on future",
+        "link": "https://www.football365.com/news/liverpool-react-virgil-van-dijk-reaches-decision-future",
+        "last_score": 68,
+        "last_reason": "The summary is too vague and lacks specific details on Virgil van Dijk's actual decision or Liverpool's reaction, falling short of the required threshold."
+      },
+      "title:liverpool react as virgil van dijk reaches decision on future": {
+        "count": 1,
+        "title": "Liverpool react as Virgil van Dijk reaches decision on future",
+        "link": "https://www.football365.com/news/liverpool-react-virgil-van-dijk-reaches-decision-future",
+        "last_score": 68,
+        "last_reason": "The summary is too vague and lacks specific details on Virgil van Dijk's actual decision or Liverpool's reaction, falling short of the required threshold."
       }
     },
     "blacklist": {
@@ -57820,6 +57834,18 @@
         "link": "https://www.football365.com/news/manchester-united-must-resist-january-transfer-u-turn-warning-sent",
         "rejections": 2,
         "reason": "Opinion and fan perspectives on potential transfer policy rather than a confirmed transfer or concrete club decision."
+      },
+      "url:https://www.caughtoffside.com/2027/01/01/arsenal-tipped-to-replace-mikel-arteta-with-cesc-fabregas": {
+        "title": "Journalist tips Mikel Arteta to be replaced by this Arsenal legend in bold 2027 prediction",
+        "link": "https://www.caughtoffside.com/2027/01/01/arsenal-tipped-to-replace-mikel-arteta-with-cesc-fabregas",
+        "rejections": 2,
+        "reason": "This is a journalist's bold prediction and opinion about a potential future managerial change rather than a concrete club decision or news event."
+      },
+      "title:journalist tips mikel arteta to be replaced by this arsenal legend in bold 2027 prediction": {
+        "title": "Journalist tips Mikel Arteta to be replaced by this Arsenal legend in bold 2027 prediction",
+        "link": "https://www.caughtoffside.com/2027/01/01/arsenal-tipped-to-replace-mikel-arteta-with-cesc-fabregas",
+        "rejections": 2,
+        "reason": "This is a journalist's bold prediction and opinion about a potential future managerial change rather than a concrete club decision or news event."
       }
     }
   },
