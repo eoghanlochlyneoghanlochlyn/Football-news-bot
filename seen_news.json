@@ -31684,18 +31684,32 @@
         "last_reason": "The summary is too vague and lacks concrete news, serving merely as a repetitive update on ongoing speculation."
       },
       "url:https://football-italia.net/3-players-watch-potential-free-2027-moves": {
-        "count": 1,
+        "count": 2,
         "title": "Three players to watch for potential free Serie A transfers in 2027",
         "link": "https://football-italia.net/3-players-watch-potential-free-2027-moves",
-        "last_score": 40,
-        "last_reason": "Generic speculation and listicle about potential future free transfers."
+        "last_score": 30,
+        "last_reason": "Speculative listicle and opinion piece about potential future free transfers, containing no actual news or confirmed moves."
       },
       "title:three players to watch for potential free serie a transfers in 2027": {
-        "count": 1,
+        "count": 2,
         "title": "Three players to watch for potential free Serie A transfers in 2027",
         "link": "https://football-italia.net/3-players-watch-potential-free-2027-moves",
-        "last_score": 40,
-        "last_reason": "Generic speculation and listicle about potential future free transfers."
+        "last_score": 30,
+        "last_reason": "Speculative listicle and opinion piece about potential future free transfers, containing no actual news or confirmed moves."
+      },
+      "url:https://www.footballfancast.com/jacob-steinberg-chelsea-transfers-january-update": {
+        "count": 1,
+        "title": "Jacob Steinberg: Chelsea in pole position to sign forward duo after January update",
+        "link": "https://www.footballfancast.com/jacob-steinberg-chelsea-transfers-january-update",
+        "last_score": 48,
+        "last_reason": "Vague transfer speculation regarding unnamed teenage attackers with no concrete details, bids, or official announcements."
+      },
+      "title:jacob steinberg chelsea in pole position to sign forward duo after january update": {
+        "count": 1,
+        "title": "Jacob Steinberg: Chelsea in pole position to sign forward duo after January update",
+        "link": "https://www.footballfancast.com/jacob-steinberg-chelsea-transfers-january-update",
+        "last_score": 48,
+        "last_reason": "Vague transfer speculation regarding unnamed teenage attackers with no concrete details, bids, or official announcements."
       }
     },
     "blacklist": {
@@ -58080,6 +58094,18 @@
         "link": "https://www.football365.com/news/exciting-kenan-yildiz-to-arsenal-update-has-just-dropped-significant-progress-made",
         "rejections": 2,
         "reason": "The summary is too vague and lacks concrete news, serving merely as a repetitive update on ongoing speculation."
+      },
+      "url:https://football-italia.net/3-players-watch-potential-free-2027-moves": {
+        "title": "Three players to watch for potential free Serie A transfers in 2027",
+        "link": "https://football-italia.net/3-players-watch-potential-free-2027-moves",
+        "rejections": 2,
+        "reason": "Speculative listicle and opinion piece about potential future free transfers, containing no actual news or confirmed moves."
+      },
+      "title:three players to watch for potential free serie a transfers in 2027": {
+        "title": "Three players to watch for potential free Serie A transfers in 2027",
+        "link": "https://football-italia.net/3-players-watch-potential-free-2027-moves",
+        "rejections": 2,
+        "reason": "Speculative listicle and opinion piece about potential future free transfers, containing no actual news or confirmed moves."
       }
     }
   },
@@ -60343,5 +60369,12 @@
     "source": "CaughtOffside",
     "published": "2027-01-01T10:36:15+00:00",
     "sent_at": "2027-01-01T10:41:03.936936+00:00"
+  },
+  "https://www.caughtoffside.com/2027/01/01/man-united-eye-nico-schlotterbeck-with-160m-transfer-budget": {
+    "title": "Man United have £160m transfer budget and know they need this top class Bundesliga star",
+    "normalized_title": "man united have £160m transfer budget and know they need this top class bundesliga star",
+    "source": "CaughtOffside",
+    "published": "2027-01-01T11:02:18+00:00",
+    "sent_at": "2027-01-01T11:06:10.255258+00:00"
   }
 }
