@@ -31243,18 +31243,18 @@
         "last_reason": "The report covers routine transfer speculation and interest regarding a player without indicating a confirmed bid, decisive negotiation, or signed contract."
       },
       "url:https://thehardtackle.com/transfer-news/2027/01/01/liverpool-manchester-united-barcelona-vying-for-paul-wanner": {
-        "count": 1,
+        "count": 2,
         "title": "Liverpool, Manchester United, Barcelona vying for Paul Wanner",
         "link": "https://thehardtackle.com/transfer-news/2027/01/01/liverpool-manchester-united-barcelona-vying-for-paul-wanner",
         "last_score": 53,
-        "last_reason": "Routine transfer speculation involving multiple clubs without a confirmed bid, signed contract, or decisive negotiation."
+        "last_reason": "Routine transfer speculation regarding general interest from multiple clubs without any official bids or concrete negotiations."
       },
       "title:liverpool manchester united barcelona vying for paul wanner": {
-        "count": 1,
+        "count": 2,
         "title": "Liverpool, Manchester United, Barcelona vying for Paul Wanner",
         "link": "https://thehardtackle.com/transfer-news/2027/01/01/liverpool-manchester-united-barcelona-vying-for-paul-wanner",
         "last_score": 53,
-        "last_reason": "Routine transfer speculation involving multiple clubs without a confirmed bid, signed contract, or decisive negotiation."
+        "last_reason": "Routine transfer speculation regarding general interest from multiple clubs without any official bids or concrete negotiations."
       },
       "url:https://www.football365.com/news/jeremie-frimpong-borussia-dortmund-liverpool-january-transfer-latest": {
         "count": 1,
@@ -31269,6 +31269,20 @@
         "link": "https://www.football365.com/news/jeremie-frimpong-borussia-dortmund-liverpool-january-transfer-latest",
         "last_score": 58,
         "last_reason": "Vague transfer development regarding a decision to sell without official confirmation or concrete details of a completed deal."
+      },
+      "url:https://www.101greatgoals.com/free-bets/tip-of-the-day-english-football-betting-tips-today-efl-championship-league-two": {
+        "count": 1,
+        "title": "Tip of the Day: Middlesbrough vs Preston and Colchester vs Rotherham",
+        "link": "https://www.101greatgoals.com/free-bets/tip-of-the-day-english-football-betting-tips-today-efl-championship-league-two",
+        "last_score": 10,
+        "last_reason": "Match tips and betting advice, which violates the rule against match previews, predictions, and promotional content."
+      },
+      "title:tip of the day middlesbrough vs preston and colchester vs rotherham": {
+        "count": 1,
+        "title": "Tip of the Day: Middlesbrough vs Preston and Colchester vs Rotherham",
+        "link": "https://www.101greatgoals.com/free-bets/tip-of-the-day-english-football-betting-tips-today-efl-championship-league-two",
+        "last_score": 10,
+        "last_reason": "Match tips and betting advice, which violates the rule against match previews, predictions, and promotional content."
       }
     },
     "blacklist": {
@@ -57275,6 +57289,18 @@
         "link": "https://www.footballfancast.com/everton-enter-january-transfer-race-to-sign-vitor-reis-john-stones",
         "rejections": 2,
         "reason": "The report covers routine transfer speculation and interest regarding a player without indicating a confirmed bid, decisive negotiation, or signed contract."
+      },
+      "url:https://thehardtackle.com/transfer-news/2027/01/01/liverpool-manchester-united-barcelona-vying-for-paul-wanner": {
+        "title": "Liverpool, Manchester United, Barcelona vying for Paul Wanner",
+        "link": "https://thehardtackle.com/transfer-news/2027/01/01/liverpool-manchester-united-barcelona-vying-for-paul-wanner",
+        "rejections": 2,
+        "reason": "Routine transfer speculation regarding general interest from multiple clubs without any official bids or concrete negotiations."
+      },
+      "title:liverpool manchester united barcelona vying for paul wanner": {
+        "title": "Liverpool, Manchester United, Barcelona vying for Paul Wanner",
+        "link": "https://thehardtackle.com/transfer-news/2027/01/01/liverpool-manchester-united-barcelona-vying-for-paul-wanner",
+        "rejections": 2,
+        "reason": "Routine transfer speculation regarding general interest from multiple clubs without any official bids or concrete negotiations."
       }
     }
   },
@@ -59517,5 +59543,12 @@
     "source": "AS - Barcelona",
     "published": "2027-01-01T07:26:09+00:00",
     "sent_at": "2027-01-01T07:31:33.395500+00:00"
+  },
+  "https://www.football365.com/news/jeremie-frimpong-borussia-dortmund-liverpool-january-transfer-latest": {
+    "title": "Liverpool reach decision on selling Jeremie Frimpong to Borussia Dortmund in January",
+    "normalized_title": "liverpool reach decision on selling jeremie frimpong to borussia dortmund in january",
+    "source": "Football365",
+    "published": "2027-01-01T07:52:45+00:00",
+    "sent_at": "2027-01-01T08:01:30.387546+00:00"
   }
 }
