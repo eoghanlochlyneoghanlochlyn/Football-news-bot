@@ -31502,18 +31502,46 @@
         "last_reason": "Routine retrospective reporting on a past transfer discussion without official confirmation or major new contract development."
       },
       "url:https://www.football365.com/news/tottenham-fans-new-arsenal-brain-melting-2026": {
-        "count": 1,
+        "count": 2,
         "title": "Are Tottenham fans the new Arsenal fans after the brain-melting weirdness of Spurs’ 2026?",
         "link": "https://www.football365.com/news/tottenham-fans-new-arsenal-brain-melting-2026",
         "last_score": 28,
-        "last_reason": "Generic opinion piece and fan commentary without material news value."
+        "last_reason": "Generic opinion piece about Tottenham fans without any concrete news value."
       },
       "title:are tottenham fans the new arsenal fans after the brain-melting weirdness of spurs 2026": {
-        "count": 1,
+        "count": 2,
         "title": "Are Tottenham fans the new Arsenal fans after the brain-melting weirdness of Spurs’ 2026?",
         "link": "https://www.football365.com/news/tottenham-fans-new-arsenal-brain-melting-2026",
         "last_score": 28,
-        "last_reason": "Generic opinion piece and fan commentary without material news value."
+        "last_reason": "Generic opinion piece about Tottenham fans without any concrete news value."
+      },
+      "url:https://www.football365.com/news/how-pochettino-has-turned-corner-man-utd-surprise-key-man": {
+        "count": 1,
+        "title": "How Pochettino has turned corner with Man Utd: surprise key man and three huge factors",
+        "link": "https://www.football365.com/news/how-pochettino-has-turned-corner-man-utd-surprise-key-man",
+        "last_score": 33,
+        "last_reason": "Generic tactical analysis and opinion piece on Mauricio Pochettino at Manchester United."
+      },
+      "title:how pochettino has turned corner with man utd surprise key man and three huge factors": {
+        "count": 1,
+        "title": "How Pochettino has turned corner with Man Utd: surprise key man and three huge factors",
+        "link": "https://www.football365.com/news/how-pochettino-has-turned-corner-man-utd-surprise-key-man",
+        "last_score": 33,
+        "last_reason": "Generic tactical analysis and opinion piece on Mauricio Pochettino at Manchester United."
+      },
+      "url:https://www.football365.com/news/manchester-united-must-resist-january-transfer-u-turn-warning-sent": {
+        "count": 1,
+        "title": "Manchester United must resist January transfer U-turn as warning sent over ‘procrastination’",
+        "link": "https://www.football365.com/news/manchester-united-must-resist-january-transfer-u-turn-warning-sent",
+        "last_score": 28,
+        "last_reason": "Fan opinion article discussing potential January transfer approach without material official news."
+      },
+      "title:manchester united must resist january transfer u-turn as warning sent over procrastination": {
+        "count": 1,
+        "title": "Manchester United must resist January transfer U-turn as warning sent over ‘procrastination’",
+        "link": "https://www.football365.com/news/manchester-united-must-resist-january-transfer-u-turn-warning-sent",
+        "last_score": 28,
+        "last_reason": "Fan opinion article discussing potential January transfer approach without material official news."
       }
     },
     "blacklist": {
@@ -57730,6 +57758,18 @@
         "link": "https://frenchfootballweekly.com/2027/01/01/coupe-de-france-the-complete-draw-for-the-round-of-16-2",
         "rejections": 2,
         "reason": "Routine tournament fixture draw announcement, which is excluded from coverage."
+      },
+      "url:https://www.football365.com/news/tottenham-fans-new-arsenal-brain-melting-2026": {
+        "title": "Are Tottenham fans the new Arsenal fans after the brain-melting weirdness of Spurs’ 2026?",
+        "link": "https://www.football365.com/news/tottenham-fans-new-arsenal-brain-melting-2026",
+        "rejections": 2,
+        "reason": "Generic opinion piece about Tottenham fans without any concrete news value."
+      },
+      "title:are tottenham fans the new arsenal fans after the brain-melting weirdness of spurs 2026": {
+        "title": "Are Tottenham fans the new Arsenal fans after the brain-melting weirdness of Spurs’ 2026?",
+        "link": "https://www.football365.com/news/tottenham-fans-new-arsenal-brain-melting-2026",
+        "rejections": 2,
+        "reason": "Generic opinion piece about Tottenham fans without any concrete news value."
       }
     }
   },
