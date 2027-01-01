@@ -31131,32 +31131,32 @@
         "last_reason": "Speculative transfer report regarding a potential signing without a concrete bid or official negotiation."
       },
       "url:https://thehardtackle.com/opinion/szoboszlai-and-more-tht-fpl-top-transfer-tips-gameweek-19": {
-        "count": 1,
+        "count": 2,
         "title": "Szoboszlai and more – THT FPL Top Transfer Tips: Gameweek 19",
         "link": "https://thehardtackle.com/opinion/szoboszlai-and-more-tht-fpl-top-transfer-tips-gameweek-19",
         "last_score": 20,
-        "last_reason": "Fantasy football tips and transfer advice do not meet the news value threshold."
+        "last_reason": "Fantasy football tips and guides are excluded from publication."
       },
       "title:szoboszlai and more – tht fpl top transfer tips gameweek 19": {
-        "count": 1,
+        "count": 2,
         "title": "Szoboszlai and more – THT FPL Top Transfer Tips: Gameweek 19",
         "link": "https://thehardtackle.com/opinion/szoboszlai-and-more-tht-fpl-top-transfer-tips-gameweek-19",
         "last_score": 20,
-        "last_reason": "Fantasy football tips and transfer advice do not meet the news value threshold."
+        "last_reason": "Fantasy football tips and guides are excluded from publication."
       },
       "url:https://www.football365.com/news/donnarumma-replacement-man-city-options-ranked-trafford-kobel-and-verbruggen": {
-        "count": 1,
+        "count": 2,
         "title": "Trafford, Kobel and Verbruggen among top Man City targets to replace Donnarumma ranked",
         "link": "https://www.football365.com/news/donnarumma-replacement-man-city-options-ranked-trafford-kobel-and-verbruggen",
-        "last_score": 38,
-        "last_reason": "Speculative ranking and list of potential goalkeeper targets rather than concrete transfer news."
+        "last_score": 43,
+        "last_reason": "Routine transfer speculation and rankings of potential targets without confirmed bids or decisive negotiations."
       },
       "title:trafford kobel and verbruggen among top man city targets to replace donnarumma ranked": {
-        "count": 1,
+        "count": 2,
         "title": "Trafford, Kobel and Verbruggen among top Man City targets to replace Donnarumma ranked",
         "link": "https://www.football365.com/news/donnarumma-replacement-man-city-options-ranked-trafford-kobel-and-verbruggen",
-        "last_score": 38,
-        "last_reason": "Speculative ranking and list of potential goalkeeper targets rather than concrete transfer news."
+        "last_score": 43,
+        "last_reason": "Routine transfer speculation and rankings of potential targets without confirmed bids or decisive negotiations."
       }
     },
     "blacklist": {
@@ -57067,15 +57067,32 @@
         "link": "https://www.footballfancast.com/man-utd-eyeing-deal-to-sign-the-perfect-amad-replacement",
         "rejections": 2,
         "reason": "Speculative transfer report regarding a potential signing without a concrete bid or official negotiation."
+      },
+      "url:https://thehardtackle.com/opinion/szoboszlai-and-more-tht-fpl-top-transfer-tips-gameweek-19": {
+        "title": "Szoboszlai and more – THT FPL Top Transfer Tips: Gameweek 19",
+        "link": "https://thehardtackle.com/opinion/szoboszlai-and-more-tht-fpl-top-transfer-tips-gameweek-19",
+        "rejections": 2,
+        "reason": "Fantasy football tips and guides are excluded from publication."
+      },
+      "title:szoboszlai and more – tht fpl top transfer tips gameweek 19": {
+        "title": "Szoboszlai and more – THT FPL Top Transfer Tips: Gameweek 19",
+        "link": "https://thehardtackle.com/opinion/szoboszlai-and-more-tht-fpl-top-transfer-tips-gameweek-19",
+        "rejections": 2,
+        "reason": "Fantasy football tips and guides are excluded from publication."
+      },
+      "url:https://www.football365.com/news/donnarumma-replacement-man-city-options-ranked-trafford-kobel-and-verbruggen": {
+        "title": "Trafford, Kobel and Verbruggen among top Man City targets to replace Donnarumma ranked",
+        "link": "https://www.football365.com/news/donnarumma-replacement-man-city-options-ranked-trafford-kobel-and-verbruggen",
+        "rejections": 2,
+        "reason": "Routine transfer speculation and rankings of potential targets without confirmed bids or decisive negotiations."
+      },
+      "title:trafford kobel and verbruggen among top man city targets to replace donnarumma ranked": {
+        "title": "Trafford, Kobel and Verbruggen among top Man City targets to replace Donnarumma ranked",
+        "link": "https://www.football365.com/news/donnarumma-replacement-man-city-options-ranked-trafford-kobel-and-verbruggen",
+        "rejections": 2,
+        "reason": "Routine transfer speculation and rankings of potential targets without confirmed bids or decisive negotiations."
       }
     }
-  },
-  "https://frenchfootballweekly.com/2026/12/25/newcastle-announces-a-new-stadium-project-costing-more-than-2-billion-euros-and-the-probable-end-of-st-james-park": {
-    "title": "Newcastle announces a new stadium project costing more than 2 billion euros and the probable end of St. James’ Park!",
-    "normalized_title": "newcastle announces a new stadium project costing more than 2 billion euros and the probable end of st james park",
-    "source": "French Football Weekly",
-    "published": "2026-12-25T07:20:21+00:00",
-    "sent_at": "2026-12-25T07:21:06.199074+00:00"
   },
   "https://as.com/futbol/el-madrid-no-contempla-el-regreso-de-mastantuono-f202612-n": {
     "title": "El Madrid no contempla el regreso de Mastantuono",
