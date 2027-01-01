@@ -33273,18 +33273,32 @@
         "last_reason": "Routine manager quotes about league position and survival prospects are generic opinion."
       },
       "url:https://as.com/futbol/fotorrelato/jugadores-que-militaron-en-el-espanyol-y-en-el-barcelona-f202701-f": {
-        "count": 1,
+        "count": 2,
         "title": "Jugadores que militaron en el Espanyol y en el Barcelona",
         "link": "https://as.com/futbol/fotorrelato/jugadores-que-militaron-en-el-espanyol-y-en-el-barcelona-f202701-f",
-        "last_score": 18,
-        "last_reason": "An evergreen historical list of players who played for both Espanyol and Barcelona is routine content without a current news event."
+        "last_score": 28,
+        "last_reason": "Generic historical list of players who played for both Espanyol and Barcelona, lacking current news value."
       },
       "title:jugadores que militaron en el espanyol y en el barcelona": {
-        "count": 1,
+        "count": 2,
         "title": "Jugadores que militaron en el Espanyol y en el Barcelona",
         "link": "https://as.com/futbol/fotorrelato/jugadores-que-militaron-en-el-espanyol-y-en-el-barcelona-f202701-f",
-        "last_score": 18,
-        "last_reason": "An evergreen historical list of players who played for both Espanyol and Barcelona is routine content without a current news event."
+        "last_score": 28,
+        "last_reason": "Generic historical list of players who played for both Espanyol and Barcelona, lacking current news value."
+      },
+      "url:https://as.com/futbol/primera/el-derbi-de-las-ideas-f202701-n": {
+        "count": 1,
+        "title": "El derbi de las ideas",
+        "link": "https://as.com/futbol/primera/el-derbi-de-las-ideas-f202701-n",
+        "last_score": 30,
+        "last_reason": "Routine match preview and tactical comparison between Espanyol and Barcelona, which is excluded by editorial rules."
+      },
+      "title:el derbi de las ideas": {
+        "count": 1,
+        "title": "El derbi de las ideas",
+        "link": "https://as.com/futbol/primera/el-derbi-de-las-ideas-f202701-n",
+        "last_score": 30,
+        "last_reason": "Routine match preview and tactical comparison between Espanyol and Barcelona, which is excluded by editorial rules."
       }
     },
     "blacklist": {
@@ -61013,6 +61027,18 @@
         "link": "https://www.bbc.co.uk/sport/football/videos/c63rrle3dwq8o",
         "rejections": 2,
         "reason": "Routine manager quotes about league position and survival prospects are generic opinion."
+      },
+      "url:https://as.com/futbol/fotorrelato/jugadores-que-militaron-en-el-espanyol-y-en-el-barcelona-f202701-f": {
+        "title": "Jugadores que militaron en el Espanyol y en el Barcelona",
+        "link": "https://as.com/futbol/fotorrelato/jugadores-que-militaron-en-el-espanyol-y-en-el-barcelona-f202701-f",
+        "rejections": 2,
+        "reason": "Generic historical list of players who played for both Espanyol and Barcelona, lacking current news value."
+      },
+      "title:jugadores que militaron en el espanyol y en el barcelona": {
+        "title": "Jugadores que militaron en el Espanyol y en el Barcelona",
+        "link": "https://as.com/futbol/fotorrelato/jugadores-que-militaron-en-el-espanyol-y-en-el-barcelona-f202701-f",
+        "rejections": 2,
+        "reason": "Generic historical list of players who played for both Espanyol and Barcelona, lacking current news value."
       }
     }
   },
