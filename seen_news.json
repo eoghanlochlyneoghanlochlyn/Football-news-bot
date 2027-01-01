@@ -31950,18 +31950,46 @@
         "last_reason": "Routine press conference quotes and manager opinions do not meet the publication threshold."
       },
       "url:https://football-italia.net/inter-2026-in-review-chivus-double-big-game": {
-        "count": 1,
+        "count": 2,
         "title": "Inter: 2026 in review – Chivu’s double and the big-game problem",
         "link": "https://football-italia.net/inter-2026-in-review-chivus-double-big-game",
-        "last_score": 48,
-        "last_reason": "Retrospective season review and opinion piece looking back at past matches and results."
+        "last_score": 43,
+        "last_reason": "End-of-year review article summarizing past results and season achievements rather than breaking news."
       },
       "title:inter 2026 in review – chivus double and the big-game problem": {
-        "count": 1,
+        "count": 2,
         "title": "Inter: 2026 in review – Chivu’s double and the big-game problem",
         "link": "https://football-italia.net/inter-2026-in-review-chivus-double-big-game",
-        "last_score": 48,
-        "last_reason": "Retrospective season review and opinion piece looking back at past matches and results."
+        "last_score": 43,
+        "last_reason": "End-of-year review article summarizing past results and season achievements rather than breaking news."
+      },
+      "url:https://www.football365.com/news/leverkusen-reach-decision-selling-jarell-quansah-man-utd": {
+        "count": 1,
+        "title": "Leverkusen reach decision on selling Jarell Quansah to Man Utd after new move made",
+        "link": "https://www.football365.com/news/leverkusen-reach-decision-selling-jarell-quansah-man-utd",
+        "last_score": 68,
+        "last_reason": "Routine transfer speculation regarding fresh attempts to sign a player without an official agreement or completion."
+      },
+      "title:leverkusen reach decision on selling jarell quansah to man utd after new move made": {
+        "count": 1,
+        "title": "Leverkusen reach decision on selling Jarell Quansah to Man Utd after new move made",
+        "link": "https://www.football365.com/news/leverkusen-reach-decision-selling-jarell-quansah-man-utd",
+        "last_score": 68,
+        "last_reason": "Routine transfer speculation regarding fresh attempts to sign a player without an official agreement or completion."
+      },
+      "url:https://www.fourfourtwo.com/person/coaches-managers/i-was-only-relegated-once-in-my-final-year-at-burnley-when-i-didnt-make-a-league-appearance-phil-bardsley-looks-back-on-over-10-years-in-the-top-flight-and-the-wembley-final-he-wishes-he-could-have-played-in": {
+        "count": 1,
+        "title": "'I was only relegated once - in my final year at Burnley, when I didn’t make a league appearance' Phil Bardsley looks back on over 10 years in the top flight and the Wembley final he wishes he could have played in",
+        "link": "https://www.fourfourtwo.com/person/coaches-managers/i-was-only-relegated-once-in-my-final-year-at-burnley-when-i-didnt-make-a-league-appearance-phil-bardsley-looks-back-on-over-10-years-in-the-top-flight-and-the-wembley-final-he-wishes-he-could-have-played-in",
+        "last_score": 20,
+        "last_reason": "Retrospective player interview and career lookback, lacking current hard news value."
+      },
+      "title:i was only relegated once - in my final year at burnley when i didnt make a league appearance phil bardsley looks back on over 10 years in the top flight and the wembley final he wishes he could have played in": {
+        "count": 1,
+        "title": "'I was only relegated once - in my final year at Burnley, when I didn’t make a league appearance' Phil Bardsley looks back on over 10 years in the top flight and the Wembley final he wishes he could have played in",
+        "link": "https://www.fourfourtwo.com/person/coaches-managers/i-was-only-relegated-once-in-my-final-year-at-burnley-when-i-didnt-make-a-league-appearance-phil-bardsley-looks-back-on-over-10-years-in-the-top-flight-and-the-wembley-final-he-wishes-he-could-have-played-in",
+        "last_score": 20,
+        "last_reason": "Retrospective player interview and career lookback, lacking current hard news value."
       }
     },
     "blacklist": {
@@ -58574,6 +58602,18 @@
         "link": "https://www.bbc.co.uk/sport/football/articles/c6r77zny7jd7o",
         "rejections": 2,
         "reason": "Routine press conference quotes and manager opinions do not meet the publication threshold."
+      },
+      "url:https://football-italia.net/inter-2026-in-review-chivus-double-big-game": {
+        "title": "Inter: 2026 in review – Chivu’s double and the big-game problem",
+        "link": "https://football-italia.net/inter-2026-in-review-chivus-double-big-game",
+        "rejections": 2,
+        "reason": "End-of-year review article summarizing past results and season achievements rather than breaking news."
+      },
+      "title:inter 2026 in review – chivus double and the big-game problem": {
+        "title": "Inter: 2026 in review – Chivu’s double and the big-game problem",
+        "link": "https://football-italia.net/inter-2026-in-review-chivus-double-big-game",
+        "rejections": 2,
+        "reason": "End-of-year review article summarizing past results and season achievements rather than breaking news."
       }
     }
   },
