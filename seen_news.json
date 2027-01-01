@@ -33189,32 +33189,46 @@
         "last_reason": "Routine match result and report which falls under excluded match coverage."
       },
       "url:https://www.caughtoffside.com/2027/01/01/arsenals-piero-hincapie-can-score-more-goals-says-arteta": {
-        "count": 1,
+        "count": 2,
         "title": "“He has that intuition” – Arteta names surprise Arsenal star who can score more goals",
         "link": "https://www.caughtoffside.com/2027/01/01/arsenals-piero-hincapie-can-score-more-goals-says-arteta",
-        "last_score": 43,
-        "last_reason": "Item consists of routine manager press conference comments and praise, lacking significant news value."
+        "last_score": 48,
+        "last_reason": "Routine press conference quotes and manager praise without major news value."
       },
       "title:he has that intuition – arteta names surprise arsenal star who can score more goals": {
-        "count": 1,
+        "count": 2,
         "title": "“He has that intuition” – Arteta names surprise Arsenal star who can score more goals",
         "link": "https://www.caughtoffside.com/2027/01/01/arsenals-piero-hincapie-can-score-more-goals-says-arteta",
-        "last_score": 43,
-        "last_reason": "Item consists of routine manager press conference comments and praise, lacking significant news value."
+        "last_score": 48,
+        "last_reason": "Routine press conference quotes and manager praise without major news value."
       },
       "url:https://www.football365.com/news/real-madrid-choose-marcus-rashford-cody-gakpo": {
-        "count": 1,
+        "count": 2,
         "title": "Real Madrid choose between Marcus Rashford and Liverpool forward in shock transfer call",
         "link": "https://www.football365.com/news/real-madrid-choose-marcus-rashford-cody-gakpo",
         "last_score": 53,
-        "last_reason": "Summary is incomplete and cuts off while discussing vague transfer speculation regarding Real Madrid."
+        "last_reason": "Vague transfer speculation regarding Real Madrid looking at Marcus Rashford and Cody Gakpo."
       },
       "title:real madrid choose between marcus rashford and liverpool forward in shock transfer call": {
-        "count": 1,
+        "count": 2,
         "title": "Real Madrid choose between Marcus Rashford and Liverpool forward in shock transfer call",
         "link": "https://www.football365.com/news/real-madrid-choose-marcus-rashford-cody-gakpo",
         "last_score": 53,
-        "last_reason": "Summary is incomplete and cuts off while discussing vague transfer speculation regarding Real Madrid."
+        "last_reason": "Vague transfer speculation regarding Real Madrid looking at Marcus Rashford and Cody Gakpo."
+      },
+      "url:https://www.101greatgoals.com/match-previews/la-liga-matches/espanyol-vs-barcelona-team-news-line-ups-stats-preview-where-to-watch-tv-channel-live-online-stream-prediction": {
+        "count": 1,
+        "title": "Espanyol vs Barcelona: Preview, predicted line ups, stats and where to watch",
+        "link": "https://www.101greatgoals.com/match-previews/la-liga-matches/espanyol-vs-barcelona-team-news-line-ups-stats-preview-where-to-watch-tv-channel-live-online-stream-prediction",
+        "last_score": 28,
+        "last_reason": "Routine match preview containing predicted lineups and where-to-watch guides."
+      },
+      "title:espanyol vs barcelona preview predicted line ups stats and where to watch": {
+        "count": 1,
+        "title": "Espanyol vs Barcelona: Preview, predicted line ups, stats and where to watch",
+        "link": "https://www.101greatgoals.com/match-previews/la-liga-matches/espanyol-vs-barcelona-team-news-line-ups-stats-preview-where-to-watch-tv-channel-live-online-stream-prediction",
+        "last_score": 28,
+        "last_reason": "Routine match preview containing predicted lineups and where-to-watch guides."
       }
     },
     "blacklist": {
@@ -60871,6 +60885,30 @@
         "link": "https://www.101greatgoals.com/football/premier-league/leeds-everton-report-result-goals",
         "rejections": 2,
         "reason": "Routine match result and report which falls under excluded match coverage."
+      },
+      "url:https://www.caughtoffside.com/2027/01/01/arsenals-piero-hincapie-can-score-more-goals-says-arteta": {
+        "title": "“He has that intuition” – Arteta names surprise Arsenal star who can score more goals",
+        "link": "https://www.caughtoffside.com/2027/01/01/arsenals-piero-hincapie-can-score-more-goals-says-arteta",
+        "rejections": 2,
+        "reason": "Routine press conference quotes and manager praise without major news value."
+      },
+      "title:he has that intuition – arteta names surprise arsenal star who can score more goals": {
+        "title": "“He has that intuition” – Arteta names surprise Arsenal star who can score more goals",
+        "link": "https://www.caughtoffside.com/2027/01/01/arsenals-piero-hincapie-can-score-more-goals-says-arteta",
+        "rejections": 2,
+        "reason": "Routine press conference quotes and manager praise without major news value."
+      },
+      "url:https://www.football365.com/news/real-madrid-choose-marcus-rashford-cody-gakpo": {
+        "title": "Real Madrid choose between Marcus Rashford and Liverpool forward in shock transfer call",
+        "link": "https://www.football365.com/news/real-madrid-choose-marcus-rashford-cody-gakpo",
+        "rejections": 2,
+        "reason": "Vague transfer speculation regarding Real Madrid looking at Marcus Rashford and Cody Gakpo."
+      },
+      "title:real madrid choose between marcus rashford and liverpool forward in shock transfer call": {
+        "title": "Real Madrid choose between Marcus Rashford and Liverpool forward in shock transfer call",
+        "link": "https://www.football365.com/news/real-madrid-choose-marcus-rashford-cody-gakpo",
+        "rejections": 2,
+        "reason": "Vague transfer speculation regarding Real Madrid looking at Marcus Rashford and Cody Gakpo."
       }
     }
   },
