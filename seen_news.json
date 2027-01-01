@@ -33175,18 +33175,18 @@
         "last_reason": "Routine transfer speculation and contract monitoring without an official bid or confirmed agreement."
       },
       "url:https://www.101greatgoals.com/football/premier-league/leeds-everton-report-result-goals": {
-        "count": 1,
+        "count": 2,
         "title": "Leeds 3-1 Everton: Report, result, goals as ‘magnificent’ hosts go fourth in Premier League",
         "link": "https://www.101greatgoals.com/football/premier-league/leeds-everton-report-result-goals",
-        "last_score": 40,
-        "last_reason": "Routine match result and report which is excluded per editorial guidelines."
+        "last_score": 30,
+        "last_reason": "Routine match result and report which falls under excluded match coverage."
       },
       "title:leeds 3-1 everton report result goals as magnificent hosts go fourth in premier league": {
-        "count": 1,
+        "count": 2,
         "title": "Leeds 3-1 Everton: Report, result, goals as ‘magnificent’ hosts go fourth in Premier League",
         "link": "https://www.101greatgoals.com/football/premier-league/leeds-everton-report-result-goals",
-        "last_score": 40,
-        "last_reason": "Routine match result and report which is excluded per editorial guidelines."
+        "last_score": 30,
+        "last_reason": "Routine match result and report which falls under excluded match coverage."
       }
     },
     "blacklist": {
@@ -60831,6 +60831,18 @@
         "link": "https://www.caughtoffside.com/2027/01/01/tottenham-eye-e85m-rated-frenchman-as-contract-negotiations-hit-stumbling-block",
         "rejections": 2,
         "reason": "Routine transfer speculation and contract monitoring without an official bid or confirmed agreement."
+      },
+      "url:https://www.101greatgoals.com/football/premier-league/leeds-everton-report-result-goals": {
+        "title": "Leeds 3-1 Everton: Report, result, goals as ‘magnificent’ hosts go fourth in Premier League",
+        "link": "https://www.101greatgoals.com/football/premier-league/leeds-everton-report-result-goals",
+        "rejections": 2,
+        "reason": "Routine match result and report which falls under excluded match coverage."
+      },
+      "title:leeds 3-1 everton report result goals as magnificent hosts go fourth in premier league": {
+        "title": "Leeds 3-1 Everton: Report, result, goals as ‘magnificent’ hosts go fourth in Premier League",
+        "link": "https://www.101greatgoals.com/football/premier-league/leeds-everton-report-result-goals",
+        "rejections": 2,
+        "reason": "Routine match result and report which falls under excluded match coverage."
       }
     }
   },
