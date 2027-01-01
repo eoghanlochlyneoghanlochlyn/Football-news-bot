@@ -31922,18 +31922,18 @@
         "last_reason": "Routine training absence due to flu ahead of an upcoming match, which does not meet the high threshold for significant long-term injuries or suspensions."
       },
       "url:https://as.com/futbol/primera/rueda-de-prensa-de-flick-en-directo-declaraciones-previas-al-espanyol-barcelona-de-laliga-en-vivo-f202701-d": {
-        "count": 1,
+        "count": 2,
         "title": "Rueda de prensa de Flick, en directo: declaraciones previas al Espanyol - Barcelona de LaLiga, en vivo",
         "link": "https://as.com/futbol/primera/rueda-de-prensa-de-flick-en-directo-declaraciones-previas-al-espanyol-barcelona-de-laliga-en-vivo-f202701-d",
         "last_score": 23,
-        "last_reason": "This is a live press conference preview and routine pre-match coverage, which is excluded from publication according to editorial rules."
+        "last_reason": "This is a routine pre-match press conference preview and live-blog prompt, which does not meet the publication threshold."
       },
       "title:rueda de prensa de flick en directo declaraciones previas al espanyol - barcelona de laliga en vivo": {
-        "count": 1,
+        "count": 2,
         "title": "Rueda de prensa de Flick, en directo: declaraciones previas al Espanyol - Barcelona de LaLiga, en vivo",
         "link": "https://as.com/futbol/primera/rueda-de-prensa-de-flick-en-directo-declaraciones-previas-al-espanyol-barcelona-de-laliga-en-vivo-f202701-d",
         "last_score": 23,
-        "last_reason": "This is a live press conference preview and routine pre-match coverage, which is excluded from publication according to editorial rules."
+        "last_reason": "This is a routine pre-match press conference preview and live-blog prompt, which does not meet the publication threshold."
       }
     },
     "blacklist": {
@@ -58522,6 +58522,18 @@
         "link": "https://as.com/futbol/eric-garcia-baja-por-gripe-en-el-primer-entrenamiento-del-ano-f202701-n",
         "rejections": 2,
         "reason": "Routine training absence due to flu ahead of an upcoming match, which does not meet the high threshold for significant long-term injuries or suspensions."
+      },
+      "url:https://as.com/futbol/primera/rueda-de-prensa-de-flick-en-directo-declaraciones-previas-al-espanyol-barcelona-de-laliga-en-vivo-f202701-d": {
+        "title": "Rueda de prensa de Flick, en directo: declaraciones previas al Espanyol - Barcelona de LaLiga, en vivo",
+        "link": "https://as.com/futbol/primera/rueda-de-prensa-de-flick-en-directo-declaraciones-previas-al-espanyol-barcelona-de-laliga-en-vivo-f202701-d",
+        "rejections": 2,
+        "reason": "This is a routine pre-match press conference preview and live-blog prompt, which does not meet the publication threshold."
+      },
+      "title:rueda de prensa de flick en directo declaraciones previas al espanyol - barcelona de laliga en vivo": {
+        "title": "Rueda de prensa de Flick, en directo: declaraciones previas al Espanyol - Barcelona de LaLiga, en vivo",
+        "link": "https://as.com/futbol/primera/rueda-de-prensa-de-flick-en-directo-declaraciones-previas-al-espanyol-barcelona-de-laliga-en-vivo-f202701-d",
+        "rejections": 2,
+        "reason": "This is a routine pre-match press conference preview and live-blog prompt, which does not meet the publication threshold."
       }
     }
   },
