@@ -32774,6 +32774,20 @@
         "link": "https://www.footballfancast.com/lamine-camara-dreaming-of-joining-liverpool-new-years-day-update",
         "last_score": 53,
         "last_reason": "The summary relies on speculation and vague interest rather than confirmed bids, negotiations, or signed contracts."
+      },
+      "url:https://www.101greatgoals.com/football/premier-league/leeds-vs-everton-live-team-news-line-ups-where-to-watch-tv-channel-online-stream": {
+        "count": 1,
+        "title": "Leeds vs Everton live: Confirmed Premier League teams and line ups",
+        "link": "https://www.101greatgoals.com/football/premier-league/leeds-vs-everton-live-team-news-line-ups-where-to-watch-tv-channel-online-stream",
+        "last_score": 15,
+        "last_reason": "Routine match lineup and team news coverage, which is explicitly excluded from publication."
+      },
+      "title:leeds vs everton live confirmed premier league teams and line ups": {
+        "count": 1,
+        "title": "Leeds vs Everton live: Confirmed Premier League teams and line ups",
+        "link": "https://www.101greatgoals.com/football/premier-league/leeds-vs-everton-live-team-news-line-ups-where-to-watch-tv-channel-online-stream",
+        "last_score": 15,
+        "last_reason": "Routine match lineup and team news coverage, which is explicitly excluded from publication."
       }
     },
     "blacklist": {
@@ -62415,5 +62429,12 @@
     "source": "Football365",
     "published": "2027-01-01T17:59:14+00:00",
     "sent_at": "2027-01-01T18:01:28.884648+00:00"
+  },
+  "https://as.com/opinion/turno-para-brahim-y-rodrygo-f202701-n": {
+    "title": "Turno para Brahim... y Rodrygo",
+    "normalized_title": "turno para brahim y rodrygo",
+    "source": "AS - Real Madrid",
+    "published": "2027-01-01T18:20:08+00:00",
+    "sent_at": "2027-01-01T18:51:05.390058+00:00"
   }
 }
