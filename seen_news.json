@@ -34785,18 +34785,18 @@
         "last_reason": "Vague transfer reports and speculative claims about a move being off and a manager's plea."
       },
       "url:https://as.com/futbol/primera/lamine-eric-y-joan-garcia-ok-para-el-derbi-f202701-n": {
-        "count": 1,
+        "count": 2,
         "title": "Lamine, Eric y Joan García, OK para el derbi",
         "link": "https://as.com/futbol/primera/lamine-eric-y-joan-garcia-ok-para-el-derbi-f202701-n",
-        "last_score": 68,
-        "last_reason": "Pre-match squad availability news for a derby, which falls under routine team news rather than a major long-term injury or governance development."
+        "last_score": 65,
+        "last_reason": "Match availability and lineup speculation for an upcoming derby, failing to reach the high news threshold."
       },
       "title:lamine eric y joan garcía ok para el derbi": {
-        "count": 1,
+        "count": 2,
         "title": "Lamine, Eric y Joan García, OK para el derbi",
         "link": "https://as.com/futbol/primera/lamine-eric-y-joan-garcia-ok-para-el-derbi-f202701-n",
-        "last_score": 68,
-        "last_reason": "Pre-match squad availability news for a derby, which falls under routine team news rather than a major long-term injury or governance development."
+        "last_score": 65,
+        "last_reason": "Match availability and lineup speculation for an upcoming derby, failing to reach the high news threshold."
       },
       "url:https://www.101greatgoals.com/football/premier-league/watch-maxim-de-cuyper-stuns-manchester-united-brighton": {
         "count": 2,
@@ -63903,6 +63903,18 @@
         "link": "https://www.fourfourtwo.com/person/player/when-youre-in-league-one-for-leyton-orient-you-dont-expect-one-of-your-team-mates-to-go-on-and-win-the-ballon-dor-harry-kanes-former-team-mate-on-the-england-legends-early-days",
         "rejections": 2,
         "reason": "An evergreen retrospective article about Harry Kane's early career and former teammates, lacking immediate hard news."
+      },
+      "url:https://as.com/futbol/primera/lamine-eric-y-joan-garcia-ok-para-el-derbi-f202701-n": {
+        "title": "Lamine, Eric y Joan García, OK para el derbi",
+        "link": "https://as.com/futbol/primera/lamine-eric-y-joan-garcia-ok-para-el-derbi-f202701-n",
+        "rejections": 2,
+        "reason": "Match availability and lineup speculation for an upcoming derby, failing to reach the high news threshold."
+      },
+      "title:lamine eric y joan garcía ok para el derbi": {
+        "title": "Lamine, Eric y Joan García, OK para el derbi",
+        "link": "https://as.com/futbol/primera/lamine-eric-y-joan-garcia-ok-para-el-derbi-f202701-n",
+        "rejections": 2,
+        "reason": "Match availability and lineup speculation for an upcoming derby, failing to reach the high news threshold."
       }
     }
   },
