@@ -34197,32 +34197,46 @@
         "last_reason": "Match preview, historical trivia and betting predictions, which are excluded under editorial rules."
       },
       "url:https://www.caughtoffside.com/2027/01/02/chelsea-transfer-news-valentin-barco-eyed-by-trio": {
-        "count": 1,
+        "count": 2,
         "title": "Three clubs on alert as Chelsea already open to letting summer signing leave",
         "link": "https://www.caughtoffside.com/2027/01/02/chelsea-transfer-news-valentin-barco-eyed-by-trio",
-        "last_score": 63,
-        "last_reason": "Routine transfer speculation regarding a potential loan move without a confirmed deal or formal bid."
+        "last_score": 68,
+        "last_reason": "Routine transfer speculation regarding a potential loan move for a fringe player."
       },
       "title:three clubs on alert as chelsea already open to letting summer signing leave": {
-        "count": 1,
+        "count": 2,
         "title": "Three clubs on alert as Chelsea already open to letting summer signing leave",
         "link": "https://www.caughtoffside.com/2027/01/02/chelsea-transfer-news-valentin-barco-eyed-by-trio",
-        "last_score": 63,
-        "last_reason": "Routine transfer speculation regarding a potential loan move without a confirmed deal or formal bid."
+        "last_score": 68,
+        "last_reason": "Routine transfer speculation regarding a potential loan move for a fringe player."
       },
       "url:https://as.com/futbol/primera/espanyol-barcelona-en-directo-laliga-ea-sports-hoy-en-vivo-f202701-d": {
-        "count": 1,
+        "count": 2,
         "title": "Espanyol - Barcelona, en directo: LaLiga EA Sports, hoy en vivo",
         "link": "https://as.com/futbol/primera/espanyol-barcelona-en-directo-laliga-ea-sports-hoy-en-vivo-f202701-d",
         "last_score": 18,
-        "last_reason": "Live match blog and retransmissions are explicitly excluded from publication."
+        "last_reason": "Live match coverage/blog which is explicitly excluded from publication."
       },
       "title:espanyol - barcelona en directo laliga ea sports hoy en vivo": {
-        "count": 1,
+        "count": 2,
         "title": "Espanyol - Barcelona, en directo: LaLiga EA Sports, hoy en vivo",
         "link": "https://as.com/futbol/primera/espanyol-barcelona-en-directo-laliga-ea-sports-hoy-en-vivo-f202701-d",
         "last_score": 18,
-        "last_reason": "Live match blog and retransmissions are explicitly excluded from publication."
+        "last_reason": "Live match coverage/blog which is explicitly excluded from publication."
+      },
+      "url:https://www.football365.com/news/romano-predicts-liverpool-here-we-go-soon-bid-launched-second-deal-midfielder-wants-move": {
+        "count": 1,
+        "title": "Romano predicts Liverpool ‘here we go’ soon; bid launched for second deal as midfielder wants move",
+        "link": "https://www.football365.com/news/romano-predicts-liverpool-here-we-go-soon-bid-launched-second-deal-midfielder-wants-move",
+        "last_score": 63,
+        "last_reason": "Speculative predictions and early transfer talk without confirmed bids or agreements."
+      },
+      "title:romano predicts liverpool here we go soon bid launched for second deal as midfielder wants move": {
+        "count": 1,
+        "title": "Romano predicts Liverpool ‘here we go’ soon; bid launched for second deal as midfielder wants move",
+        "link": "https://www.football365.com/news/romano-predicts-liverpool-here-we-go-soon-bid-launched-second-deal-midfielder-wants-move",
+        "last_score": 63,
+        "last_reason": "Speculative predictions and early transfer talk without confirmed bids or agreements."
       }
     },
     "blacklist": {
@@ -62731,6 +62745,30 @@
         "link": "https://as.com/futbol/videos/la-gran-deuda-del-espanyol-en-el-derbi-catalan-f202701-v",
         "rejections": 2,
         "reason": "Match preview, historical trivia and betting predictions, which are excluded under editorial rules."
+      },
+      "url:https://www.caughtoffside.com/2027/01/02/chelsea-transfer-news-valentin-barco-eyed-by-trio": {
+        "title": "Three clubs on alert as Chelsea already open to letting summer signing leave",
+        "link": "https://www.caughtoffside.com/2027/01/02/chelsea-transfer-news-valentin-barco-eyed-by-trio",
+        "rejections": 2,
+        "reason": "Routine transfer speculation regarding a potential loan move for a fringe player."
+      },
+      "title:three clubs on alert as chelsea already open to letting summer signing leave": {
+        "title": "Three clubs on alert as Chelsea already open to letting summer signing leave",
+        "link": "https://www.caughtoffside.com/2027/01/02/chelsea-transfer-news-valentin-barco-eyed-by-trio",
+        "rejections": 2,
+        "reason": "Routine transfer speculation regarding a potential loan move for a fringe player."
+      },
+      "url:https://as.com/futbol/primera/espanyol-barcelona-en-directo-laliga-ea-sports-hoy-en-vivo-f202701-d": {
+        "title": "Espanyol - Barcelona, en directo: LaLiga EA Sports, hoy en vivo",
+        "link": "https://as.com/futbol/primera/espanyol-barcelona-en-directo-laliga-ea-sports-hoy-en-vivo-f202701-d",
+        "rejections": 2,
+        "reason": "Live match coverage/blog which is explicitly excluded from publication."
+      },
+      "title:espanyol - barcelona en directo laliga ea sports hoy en vivo": {
+        "title": "Espanyol - Barcelona, en directo: LaLiga EA Sports, hoy en vivo",
+        "link": "https://as.com/futbol/primera/espanyol-barcelona-en-directo-laliga-ea-sports-hoy-en-vivo-f202701-d",
+        "rejections": 2,
+        "reason": "Live match coverage/blog which is explicitly excluded from publication."
       }
     }
   },
@@ -65176,5 +65214,12 @@
     "source": "CaughtOffside",
     "published": "2027-01-02T09:47:33+00:00",
     "sent_at": "2027-01-02T09:51:34.907435+00:00"
+  },
+  "https://football-italia.net/endrick-transfer-ruled-out-for-milan": {
+    "title": "Endrick transfer ruled out for Milan after serious injury diagnosis",
+    "normalized_title": "endrick transfer ruled out for milan after serious injury diagnosis",
+    "source": "Football Italia",
+    "published": "2027-01-02T10:08:22+00:00",
+    "sent_at": "2027-01-02T10:11:25.733415+00:00"
   }
 }
