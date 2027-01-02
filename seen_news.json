@@ -33679,32 +33679,74 @@
         "last_reason": "Speculative report regarding a player stance on a potential transfer."
       },
       "url:https://thehardtackle.com/reactions/filipe-luis-confident-of-lamine-camara-stay-amid-liverpool-links": {
-        "count": 1,
+        "count": 2,
         "title": "Filipe Luis confident of Lamine Camara stay amid Liverpool links",
         "link": "https://thehardtackle.com/reactions/filipe-luis-confident-of-lamine-camara-stay-amid-liverpool-links",
-        "last_score": 43,
-        "last_reason": "Routine transfer speculation and a manager's hope regarding player retention, lacking a confirmed bid, agreement, or signed contract."
+        "last_score": 48,
+        "last_reason": "Routine manager comment expressing confidence about retaining a player amidst vague links."
       },
       "title:filipe luis confident of lamine camara stay amid liverpool links": {
-        "count": 1,
+        "count": 2,
         "title": "Filipe Luis confident of Lamine Camara stay amid Liverpool links",
         "link": "https://thehardtackle.com/reactions/filipe-luis-confident-of-lamine-camara-stay-amid-liverpool-links",
-        "last_score": 43,
-        "last_reason": "Routine transfer speculation and a manager's hope regarding player retention, lacking a confirmed bid, agreement, or signed contract."
+        "last_score": 48,
+        "last_reason": "Routine manager comment expressing confidence about retaining a player amidst vague links."
       },
       "url:https://www.fourfourtwo.com/person/weve-never-had-it-better-with-transfer-news-even-if-you-miss-the-magic-of-ceefax": {
-        "count": 1,
+        "count": 2,
         "title": "We’ve never had it better with transfer news, even if you miss the magic of Ceefax",
         "link": "https://www.fourfourtwo.com/person/weve-never-had-it-better-with-transfer-news-even-if-you-miss-the-magic-of-ceefax",
         "last_score": 15,
-        "last_reason": "Generic opinion piece about the evolution of transfer news coverage, containing no factual news event."
+        "last_reason": "An opinion piece reflecting on how transfer news coverage has changed over time, containing no actual current news."
       },
       "title:weve never had it better with transfer news even if you miss the magic of ceefax": {
-        "count": 1,
+        "count": 2,
         "title": "We’ve never had it better with transfer news, even if you miss the magic of Ceefax",
         "link": "https://www.fourfourtwo.com/person/weve-never-had-it-better-with-transfer-news-even-if-you-miss-the-magic-of-ceefax",
         "last_score": 15,
-        "last_reason": "Generic opinion piece about the evolution of transfer news coverage, containing no factual news event."
+        "last_reason": "An opinion piece reflecting on how transfer news coverage has changed over time, containing no actual current news."
+      },
+      "url:https://www.football365.com/news/moyes-sacked-manchester-city-relegated-arsenal-pain-2027-predictions": {
+        "count": 1,
+        "title": "Moyes sacked, Manchester City relegated, Arsenal ‘pain’ repeated and other football predictions for 2027",
+        "link": "https://www.football365.com/news/moyes-sacked-manchester-city-relegated-arsenal-pain-2027-predictions",
+        "last_score": 18,
+        "last_reason": "Long-range speculative predictions for the year 2027, containing no actual current news."
+      },
+      "title:moyes sacked manchester city relegated arsenal pain repeated and other football predictions for 2027": {
+        "count": 1,
+        "title": "Moyes sacked, Manchester City relegated, Arsenal ‘pain’ repeated and other football predictions for 2027",
+        "link": "https://www.football365.com/news/moyes-sacked-manchester-city-relegated-arsenal-pain-2027-predictions",
+        "last_score": 18,
+        "last_reason": "Long-range speculative predictions for the year 2027, containing no actual current news."
+      },
+      "url:https://www.footballfancast.com/man-utd-held-talks-to-sign-quansah-better-than-maguire": {
+        "count": 1,
+        "title": "Man Utd have held talks to sign a £59m star who's even better than Maguire",
+        "link": "https://www.footballfancast.com/man-utd-held-talks-to-sign-quansah-better-than-maguire",
+        "last_score": 58,
+        "last_reason": "Vague transfer interest and preliminary talks without an official bid or completed agreement."
+      },
+      "title:man utd have held talks to sign a £59m star whos even better than maguire": {
+        "count": 1,
+        "title": "Man Utd have held talks to sign a £59m star who's even better than Maguire",
+        "link": "https://www.footballfancast.com/man-utd-held-talks-to-sign-quansah-better-than-maguire",
+        "last_score": 58,
+        "last_reason": "Vague transfer interest and preliminary talks without an official bid or completed agreement."
+      },
+      "url:https://www.footballfancast.com/liverpool-interest-premier-league-lewis-skelly-bad-news-for-mac-allister": {
+        "count": 1,
+        "title": "Why Liverpool's interest in Premier League winner is bad news for Mac Allister",
+        "link": "https://www.footballfancast.com/liverpool-interest-premier-league-lewis-skelly-bad-news-for-mac-allister",
+        "last_score": 20,
+        "last_reason": "Opinion-based speculation on how a potential transfer target might impact existing players, lacking concrete news."
+      },
+      "title:why liverpools interest in premier league winner is bad news for mac allister": {
+        "count": 1,
+        "title": "Why Liverpool's interest in Premier League winner is bad news for Mac Allister",
+        "link": "https://www.footballfancast.com/liverpool-interest-premier-league-lewis-skelly-bad-news-for-mac-allister",
+        "last_score": 20,
+        "last_reason": "Opinion-based speculation on how a potential transfer target might impact existing players, lacking concrete news."
       }
     },
     "blacklist": {
@@ -61769,6 +61811,30 @@
         "link": "https://thehardtackle.com/transfer-news/2027/01/02/darwin-nunez-stance-on-surprise-manchester-united-move-revealed",
         "rejections": 2,
         "reason": "Speculative report regarding a player stance on a potential transfer."
+      },
+      "url:https://thehardtackle.com/reactions/filipe-luis-confident-of-lamine-camara-stay-amid-liverpool-links": {
+        "title": "Filipe Luis confident of Lamine Camara stay amid Liverpool links",
+        "link": "https://thehardtackle.com/reactions/filipe-luis-confident-of-lamine-camara-stay-amid-liverpool-links",
+        "rejections": 2,
+        "reason": "Routine manager comment expressing confidence about retaining a player amidst vague links."
+      },
+      "title:filipe luis confident of lamine camara stay amid liverpool links": {
+        "title": "Filipe Luis confident of Lamine Camara stay amid Liverpool links",
+        "link": "https://thehardtackle.com/reactions/filipe-luis-confident-of-lamine-camara-stay-amid-liverpool-links",
+        "rejections": 2,
+        "reason": "Routine manager comment expressing confidence about retaining a player amidst vague links."
+      },
+      "url:https://www.fourfourtwo.com/person/weve-never-had-it-better-with-transfer-news-even-if-you-miss-the-magic-of-ceefax": {
+        "title": "We’ve never had it better with transfer news, even if you miss the magic of Ceefax",
+        "link": "https://www.fourfourtwo.com/person/weve-never-had-it-better-with-transfer-news-even-if-you-miss-the-magic-of-ceefax",
+        "rejections": 2,
+        "reason": "An opinion piece reflecting on how transfer news coverage has changed over time, containing no actual current news."
+      },
+      "title:weve never had it better with transfer news even if you miss the magic of ceefax": {
+        "title": "We’ve never had it better with transfer news, even if you miss the magic of Ceefax",
+        "link": "https://www.fourfourtwo.com/person/weve-never-had-it-better-with-transfer-news-even-if-you-miss-the-magic-of-ceefax",
+        "rejections": 2,
+        "reason": "An opinion piece reflecting on how transfer news coverage has changed over time, containing no actual current news."
       }
     }
   },
@@ -64165,5 +64231,12 @@
     "source": "CaughtOffside",
     "published": "2027-01-02T06:25:54+00:00",
     "sent_at": "2027-01-02T06:31:17.746558+00:00"
+  },
+  "https://www.caughtoffside.com/2027/01/02/liverpools-harvey-elliott-eyed-for-hull-city-transfer": {
+    "title": "Talks held: Forgotten Liverpool ace discussing Premier League loan-to-buy transfer deal",
+    "normalized_title": "talks held forgotten liverpool ace discussing premier league loan-to-buy transfer deal",
+    "source": "CaughtOffside",
+    "published": "2027-01-02T07:08:12+00:00",
+    "sent_at": "2027-01-02T07:11:12.721605+00:00"
   }
 }
