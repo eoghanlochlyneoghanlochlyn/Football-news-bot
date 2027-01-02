@@ -34267,18 +34267,18 @@
         "last_reason": "Vague and non-specific summary lacking concrete news value regarding club decisions or confirmed transfers."
       },
       "url:https://www.caughtoffside.com/2027/01/02/arsenal-concerns-over-antonio-nusa-transfer": {
-        "count": 1,
+        "count": 2,
         "title": "Three concerns Arsenal have about spending big on Antonio Nusa transfer",
         "link": "https://www.caughtoffside.com/2027/01/02/arsenal-concerns-over-antonio-nusa-transfer",
         "last_score": 48,
-        "last_reason": "Speculative transfer report detailing general concerns and hesitation by Arsenal regarding a potential move for Antonio Nusa, without a concrete bid or agreement."
+        "last_reason": "Routine speculation and analysis regarding Arsenal's concerns over a potential Antonio Nusa transfer."
       },
       "title:three concerns arsenal have about spending big on antonio nusa transfer": {
-        "count": 1,
+        "count": 2,
         "title": "Three concerns Arsenal have about spending big on Antonio Nusa transfer",
         "link": "https://www.caughtoffside.com/2027/01/02/arsenal-concerns-over-antonio-nusa-transfer",
         "last_score": 48,
-        "last_reason": "Speculative transfer report detailing general concerns and hesitation by Arsenal regarding a potential move for Antonio Nusa, without a concrete bid or agreement."
+        "last_reason": "Routine speculation and analysis regarding Arsenal's concerns over a potential Antonio Nusa transfer."
       }
     },
     "blacklist": {
@@ -62847,6 +62847,18 @@
         "link": "https://frenchfootballweekly.com/2027/01/02/targeted-by-ol-youssouf-fofana-is-snatching-everything-from-sevilla-fc",
         "rejections": 2,
         "reason": "Vague and non-specific summary lacking concrete news value regarding club decisions or confirmed transfers."
+      },
+      "url:https://www.caughtoffside.com/2027/01/02/arsenal-concerns-over-antonio-nusa-transfer": {
+        "title": "Three concerns Arsenal have about spending big on Antonio Nusa transfer",
+        "link": "https://www.caughtoffside.com/2027/01/02/arsenal-concerns-over-antonio-nusa-transfer",
+        "rejections": 2,
+        "reason": "Routine speculation and analysis regarding Arsenal's concerns over a potential Antonio Nusa transfer."
+      },
+      "title:three concerns arsenal have about spending big on antonio nusa transfer": {
+        "title": "Three concerns Arsenal have about spending big on Antonio Nusa transfer",
+        "link": "https://www.caughtoffside.com/2027/01/02/arsenal-concerns-over-antonio-nusa-transfer",
+        "rejections": 2,
+        "reason": "Routine speculation and analysis regarding Arsenal's concerns over a potential Antonio Nusa transfer."
       }
     }
   },
@@ -65306,5 +65318,26 @@
     "source": "AS - Real Madrid",
     "published": "2027-01-02T10:18:02+00:00",
     "sent_at": "2027-01-02T10:21:31.954787+00:00"
+  },
+  "https://as.com/futbol/primera/el-plan-con-jj-gabriel-f202701-n": {
+    "title": "El plan con JJ Gabriel",
+    "normalized_title": "el plan con jj gabriel",
+    "source": "AS - Real Madrid",
+    "published": "2027-01-02T10:25:14+00:00",
+    "sent_at": "2027-01-02T10:31:18.288284+00:00"
+  },
+  "https://bulinews.com/official-hoffenheim-send-max-moerstedt-loan-high-flying-hertha-bsc": {
+    "title": "Official: Hoffenheim send Max Moerstedt on loan to high-flying Hertha BSC",
+    "normalized_title": "official hoffenheim send max moerstedt on loan to high-flying hertha bsc",
+    "source": "Bulinews",
+    "published": "2027-01-02T10:27:00+00:00",
+    "sent_at": "2027-01-02T10:31:25.920303+00:00"
+  },
+  "https://football-italia.net/yildiz-latest-juventus-await-formal-psg-offer": {
+    "title": "Yildiz latest: Juventus await formal PSG offer, issues on personal terms",
+    "normalized_title": "yildiz latest juventus await formal psg offer issues on personal terms",
+    "source": "Football Italia",
+    "published": "2027-01-02T10:28:18+00:00",
+    "sent_at": "2027-01-02T10:31:33.915119+00:00"
   }
 }
