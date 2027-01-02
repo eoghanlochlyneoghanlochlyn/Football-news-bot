@@ -34449,32 +34449,46 @@
         "last_reason": "Routine post-match manager reaction quote after a heavy defeat, lacking major strategic or club news value."
       },
       "url:https://www.football365.com/news/arsenal-tipped-sign-real-madrid-superstar-vinicius-junior-january": {
-        "count": 1,
+        "count": 2,
         "title": "Arsenal tipped to sign Real Madrid superstar Vinicius Junior in January – ‘they’ve got a better chance’",
         "link": "https://www.football365.com/news/arsenal-tipped-sign-real-madrid-superstar-vinicius-junior-january",
-        "last_score": 48,
-        "last_reason": "Pure pundit speculation and tipping regarding a loan move, unsupported by any official club or player confirmation."
+        "last_score": 38,
+        "last_reason": "Speculative punditry and opinion piece regarding a potential loan move, lacking concrete club confirmation or official bids."
       },
       "title:arsenal tipped to sign real madrid superstar vinicius junior in january – theyve got a better chance": {
-        "count": 1,
+        "count": 2,
         "title": "Arsenal tipped to sign Real Madrid superstar Vinicius Junior in January – ‘they’ve got a better chance’",
         "link": "https://www.football365.com/news/arsenal-tipped-sign-real-madrid-superstar-vinicius-junior-january",
-        "last_score": 48,
-        "last_reason": "Pure pundit speculation and tipping regarding a loan move, unsupported by any official club or player confirmation."
+        "last_score": 38,
+        "last_reason": "Speculative punditry and opinion piece regarding a potential loan move, lacking concrete club confirmation or official bids."
       },
       "url:https://as.com/futbol/primera/joan-garcia-el-fuego-aun-no-ha-apagado-en-cornella-f202701-n": {
-        "count": 1,
+        "count": 2,
         "title": "Joan García: el fuego aún no ha apagado en Cornellà",
         "link": "https://as.com/futbol/primera/joan-garcia-el-fuego-aun-no-ha-apagado-en-cornella-f202701-n",
-        "last_score": 65,
-        "last_reason": "Match availability update regarding a player wearing a mask after a broken nose, falling short of a major long-term injury or transfer development."
+        "last_score": 50,
+        "last_reason": "Routine fitness and availability update regarding a player wearing a mask after a nasal injury, lacking major long-term significance."
       },
       "title:joan garcía el fuego aún no ha apagado en cornellà": {
-        "count": 1,
+        "count": 2,
         "title": "Joan García: el fuego aún no ha apagado en Cornellà",
         "link": "https://as.com/futbol/primera/joan-garcia-el-fuego-aun-no-ha-apagado-en-cornella-f202701-n",
-        "last_score": 65,
-        "last_reason": "Match availability update regarding a player wearing a mask after a broken nose, falling short of a major long-term injury or transfer development."
+        "last_score": 50,
+        "last_reason": "Routine fitness and availability update regarding a player wearing a mask after a nasal injury, lacking major long-term significance."
+      },
+      "url:https://football-italia.net/iraola-normal-chiesa-wants-to-leave-liverpool": {
+        "count": 1,
+        "title": "Iraola admits ‘it’s normal’ for Chiesa to want to leave Liverpool: ‘Players need to play’",
+        "link": "https://football-italia.net/iraola-normal-chiesa-wants-to-leave-liverpool",
+        "last_score": 53,
+        "last_reason": "Manager press conference comments discussing a player's lack of playing time and future speculation, lacking a definitive transfer or disciplinary decision."
+      },
+      "title:iraola admits its normal for chiesa to want to leave liverpool players need to play": {
+        "count": 1,
+        "title": "Iraola admits ‘it’s normal’ for Chiesa to want to leave Liverpool: ‘Players need to play’",
+        "link": "https://football-italia.net/iraola-normal-chiesa-wants-to-leave-liverpool",
+        "last_score": 53,
+        "last_reason": "Manager press conference comments discussing a player's lack of playing time and future speculation, lacking a definitive transfer or disciplinary decision."
       }
     },
     "blacklist": {
@@ -63187,15 +63201,32 @@
         "link": "https://frenchfootballweekly.com/2027/01/02/fulham-arbeloa-our-worst-match-of-the-season",
         "rejections": 2,
         "reason": "Routine post-match manager reaction quote after a heavy defeat, lacking major strategic or club news value."
+      },
+      "url:https://www.football365.com/news/arsenal-tipped-sign-real-madrid-superstar-vinicius-junior-january": {
+        "title": "Arsenal tipped to sign Real Madrid superstar Vinicius Junior in January – ‘they’ve got a better chance’",
+        "link": "https://www.football365.com/news/arsenal-tipped-sign-real-madrid-superstar-vinicius-junior-january",
+        "rejections": 2,
+        "reason": "Speculative punditry and opinion piece regarding a potential loan move, lacking concrete club confirmation or official bids."
+      },
+      "title:arsenal tipped to sign real madrid superstar vinicius junior in january – theyve got a better chance": {
+        "title": "Arsenal tipped to sign Real Madrid superstar Vinicius Junior in January – ‘they’ve got a better chance’",
+        "link": "https://www.football365.com/news/arsenal-tipped-sign-real-madrid-superstar-vinicius-junior-january",
+        "rejections": 2,
+        "reason": "Speculative punditry and opinion piece regarding a potential loan move, lacking concrete club confirmation or official bids."
+      },
+      "url:https://as.com/futbol/primera/joan-garcia-el-fuego-aun-no-ha-apagado-en-cornella-f202701-n": {
+        "title": "Joan García: el fuego aún no ha apagado en Cornellà",
+        "link": "https://as.com/futbol/primera/joan-garcia-el-fuego-aun-no-ha-apagado-en-cornella-f202701-n",
+        "rejections": 2,
+        "reason": "Routine fitness and availability update regarding a player wearing a mask after a nasal injury, lacking major long-term significance."
+      },
+      "title:joan garcía el fuego aún no ha apagado en cornellà": {
+        "title": "Joan García: el fuego aún no ha apagado en Cornellà",
+        "link": "https://as.com/futbol/primera/joan-garcia-el-fuego-aun-no-ha-apagado-en-cornella-f202701-n",
+        "rejections": 2,
+        "reason": "Routine fitness and availability update regarding a player wearing a mask after a nasal injury, lacking major long-term significance."
       }
     }
-  },
-  "https://as.com/futbol/primera/dumfries-juego-menos-de-lo-que-me-gustaria-f202612-n": {
-    "title": "Dumfries: “Juego menos de lo que me gustaría”",
-    "normalized_title": "dumfries juego menos de lo que me gustaría",
-    "source": "AS - Real Madrid",
-    "published": "2026-12-26T11:30:06+00:00",
-    "sent_at": "2026-12-26T11:31:14.259275+00:00"
   },
   "https://www.football365.com/news/man-city-ffp-punishment-nuclear-option-two-conditions-points-deduction-not-enough": {
     "title": "Man City FFP: Punishment will be ‘nuclear option’ on two conditions as points deduction ‘not enough’",
@@ -65695,5 +65726,12 @@
     "source": "BBC Sport",
     "published": "2027-01-02T11:19:28+00:00",
     "sent_at": "2027-01-02T11:26:14.182967+00:00"
+  },
+  "https://www.101greatgoals.com/football/premier-league/rafael-benitez-ipswich-manager-premier-league-return": {
+    "title": "BREAKING: Rafael Benitez makes Premier League return as new Ipswich boss",
+    "normalized_title": "breaking rafael benitez makes premier league return as new ipswich boss",
+    "source": "101 Great Goals",
+    "published": "2027-01-02T11:27:58+00:00",
+    "sent_at": "2027-01-02T11:31:30.300507+00:00"
   }
 }
