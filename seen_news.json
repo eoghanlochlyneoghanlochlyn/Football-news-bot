@@ -33903,18 +33903,32 @@
         "last_reason": "Weekend crossword puzzle and trivia content, which is explicitly excluded as non-news."
       },
       "url:https://www.footballfancast.com/talks-newcastle-can-make-fernandez-pardo-explode-in-deal-gallagher": {
-        "count": 1,
+        "count": 2,
         "title": "Talks held: Newcastle can make Fernandez-Pardo explode in deal for \"machine\"",
         "link": "https://www.footballfancast.com/talks-newcastle-can-make-fernandez-pardo-explode-in-deal-gallagher",
-        "last_score": 30,
-        "last_reason": "Speculative piece about potential future transfers and hypothetical player impact rather than concrete news."
+        "last_score": 40,
+        "last_reason": "The item discusses vague transfer speculation and historical links without any confirmed bids, decisive negotiations, or official developments."
       },
       "title:talks held newcastle can make fernandez-pardo explode in deal for machine": {
-        "count": 1,
+        "count": 2,
         "title": "Talks held: Newcastle can make Fernandez-Pardo explode in deal for \"machine\"",
         "link": "https://www.footballfancast.com/talks-newcastle-can-make-fernandez-pardo-explode-in-deal-gallagher",
-        "last_score": 30,
-        "last_reason": "Speculative piece about potential future transfers and hypothetical player impact rather than concrete news."
+        "last_score": 40,
+        "last_reason": "The item discusses vague transfer speculation and historical links without any confirmed bids, decisive negotiations, or official developments."
+      },
+      "url:https://www.footballfancast.com/rangers-mccallion-is-on-course-to-dethrone-raskin": {
+        "count": 1,
+        "title": "Rangers wonderkid who can \"excite you\" is on course to dethrone Raskin",
+        "link": "https://www.footballfancast.com/rangers-mccallion-is-on-course-to-dethrone-raskin",
+        "last_score": 35,
+        "last_reason": "The summary focuses on general opinion and speculation regarding an academy player rather than a significant news event."
+      },
+      "title:rangers wonderkid who can excite you is on course to dethrone raskin": {
+        "count": 1,
+        "title": "Rangers wonderkid who can \"excite you\" is on course to dethrone Raskin",
+        "link": "https://www.footballfancast.com/rangers-mccallion-is-on-course-to-dethrone-raskin",
+        "last_score": 35,
+        "last_reason": "The summary focuses on general opinion and speculation regarding an academy player rather than a significant news event."
       }
     },
     "blacklist": {
@@ -62171,6 +62185,18 @@
         "link": "https://www.fourfourtwo.com/quiz/fourfourtwo-weekend-crossword-86",
         "rejections": 2,
         "reason": "Weekend crossword puzzle and trivia content, which is explicitly excluded as non-news."
+      },
+      "url:https://www.footballfancast.com/talks-newcastle-can-make-fernandez-pardo-explode-in-deal-gallagher": {
+        "title": "Talks held: Newcastle can make Fernandez-Pardo explode in deal for \"machine\"",
+        "link": "https://www.footballfancast.com/talks-newcastle-can-make-fernandez-pardo-explode-in-deal-gallagher",
+        "rejections": 2,
+        "reason": "The item discusses vague transfer speculation and historical links without any confirmed bids, decisive negotiations, or official developments."
+      },
+      "title:talks held newcastle can make fernandez-pardo explode in deal for machine": {
+        "title": "Talks held: Newcastle can make Fernandez-Pardo explode in deal for \"machine\"",
+        "link": "https://www.footballfancast.com/talks-newcastle-can-make-fernandez-pardo-explode-in-deal-gallagher",
+        "rejections": 2,
+        "reason": "The item discusses vague transfer speculation and historical links without any confirmed bids, decisive negotiations, or official developments."
       }
     }
   },
