@@ -35023,46 +35023,74 @@
         "last_reason": "Routine match team news and confirmed lineups, which are excluded from publication."
       },
       "url:https://football-italia.net/gattuso-lazio-and-fans-must-find-common-ground": {
-        "count": 1,
+        "count": 2,
         "title": "Gattuso: ‘Lazio and fans must find common ground, boycott hurting everyone’",
         "link": "https://football-italia.net/gattuso-lazio-and-fans-must-find-common-ground",
-        "last_score": 50,
-        "last_reason": "Routine pre-match press conference quotes and general commentary from a manager."
+        "last_score": 55,
+        "last_reason": "Routine pre-match press conference quotes and comments regarding fan boycotts tied directly to an upcoming match."
       },
       "title:gattuso lazio and fans must find common ground boycott hurting everyone": {
-        "count": 1,
+        "count": 2,
         "title": "Gattuso: ‘Lazio and fans must find common ground, boycott hurting everyone’",
         "link": "https://football-italia.net/gattuso-lazio-and-fans-must-find-common-ground",
-        "last_score": 50,
-        "last_reason": "Routine pre-match press conference quotes and general commentary from a manager."
+        "last_score": 55,
+        "last_reason": "Routine pre-match press conference quotes and comments regarding fan boycotts tied directly to an upcoming match."
       },
       "url:https://www.101greatgoals.com/football/premier-league/liverpool-v-coventry-confirmed-team-news-and-line-ups": {
-        "count": 1,
+        "count": 2,
         "title": "Liverpool v Coventry: Confirmed team news and line-ups",
         "link": "https://www.101greatgoals.com/football/premier-league/liverpool-v-coventry-confirmed-team-news-and-line-ups",
-        "last_score": 48,
-        "last_reason": "Routine match team news and confirmed lineups, which are excluded from publication."
+        "last_score": 28,
+        "last_reason": "Confirmed team news and lineups for an upcoming match, which is explicitly excluded from publication."
       },
       "title:liverpool v coventry confirmed team news and line-ups": {
-        "count": 1,
+        "count": 2,
         "title": "Liverpool v Coventry: Confirmed team news and line-ups",
         "link": "https://www.101greatgoals.com/football/premier-league/liverpool-v-coventry-confirmed-team-news-and-line-ups",
-        "last_score": 48,
-        "last_reason": "Routine match team news and confirmed lineups, which are excluded from publication."
+        "last_score": 28,
+        "last_reason": "Confirmed team news and lineups for an upcoming match, which is explicitly excluded from publication."
       },
       "url:https://bulinews.com/dynamo-dresden-hoping-speed-deal-for-hertha-bsc-winger-ndi": {
-        "count": 1,
+        "count": 2,
         "title": "Dynamo Dresden hoping to speed up deal for Hertha BSC winger Jelani Ndi",
         "link": "https://bulinews.com/dynamo-dresden-hoping-speed-deal-for-hertha-bsc-winger-ndi",
-        "last_score": 60,
-        "last_reason": "Early-stage transfer negotiations and hoping to speed up a deal, lacking a finalized agreement."
+        "last_score": 45,
+        "last_reason": "Speculative report about a club hoping to speed up a deal without confirmation of an agreement."
       },
       "title:dynamo dresden hoping to speed up deal for hertha bsc winger jelani ndi": {
-        "count": 1,
+        "count": 2,
         "title": "Dynamo Dresden hoping to speed up deal for Hertha BSC winger Jelani Ndi",
         "link": "https://bulinews.com/dynamo-dresden-hoping-speed-deal-for-hertha-bsc-winger-ndi",
-        "last_score": 60,
-        "last_reason": "Early-stage transfer negotiations and hoping to speed up a deal, lacking a finalized agreement."
+        "last_score": 45,
+        "last_reason": "Speculative report about a club hoping to speed up a deal without confirmation of an agreement."
+      },
+      "url:https://thehardtackle.com/transfer-news/2027/01/02/atletico-madrid-valencia-villarreal-make-approach-for-mateo-kovacic-move": {
+        "count": 1,
+        "title": "Atletico Madrid, Valencia, Villarreal make approach for Mateo Kovacic move",
+        "link": "https://thehardtackle.com/transfer-news/2027/01/02/atletico-madrid-valencia-villarreal-make-approach-for-mateo-kovacic-move",
+        "last_score": 45,
+        "last_reason": "Routine transfer speculation regarding interest from multiple clubs without a confirmed bid or decisive negotiation."
+      },
+      "title:atletico madrid valencia villarreal make approach for mateo kovacic move": {
+        "count": 1,
+        "title": "Atletico Madrid, Valencia, Villarreal make approach for Mateo Kovacic move",
+        "link": "https://thehardtackle.com/transfer-news/2027/01/02/atletico-madrid-valencia-villarreal-make-approach-for-mateo-kovacic-move",
+        "last_score": 45,
+        "last_reason": "Routine transfer speculation regarding interest from multiple clubs without a confirmed bid or decisive negotiation."
+      },
+      "url:https://thehardtackle.com/transfer-news/2027/01/02/tottenham-join-race-to-sign-yeremay-hernandez-price-revealed": {
+        "count": 1,
+        "title": "Tottenham join race to sign Yeremay Hernandez, price revealed",
+        "link": "https://thehardtackle.com/transfer-news/2027/01/02/tottenham-join-race-to-sign-yeremay-hernandez-price-revealed",
+        "last_score": 40,
+        "last_reason": "Routine transfer interest and pricing speculation without an advanced or official negotiation stage."
+      },
+      "title:tottenham join race to sign yeremay hernandez price revealed": {
+        "count": 1,
+        "title": "Tottenham join race to sign Yeremay Hernandez, price revealed",
+        "link": "https://thehardtackle.com/transfer-news/2027/01/02/tottenham-join-race-to-sign-yeremay-hernandez-price-revealed",
+        "last_score": 40,
+        "last_reason": "Routine transfer interest and pricing speculation without an advanced or official negotiation stage."
       }
     },
     "blacklist": {
@@ -64243,6 +64271,42 @@
         "link": "https://www.101greatgoals.com/football/premier-league/arsenal-v-ipswich-confirmed-team-news-line-ups",
         "rejections": 2,
         "reason": "Routine match team news and confirmed lineups, which are excluded from publication."
+      },
+      "url:https://football-italia.net/gattuso-lazio-and-fans-must-find-common-ground": {
+        "title": "Gattuso: ‘Lazio and fans must find common ground, boycott hurting everyone’",
+        "link": "https://football-italia.net/gattuso-lazio-and-fans-must-find-common-ground",
+        "rejections": 2,
+        "reason": "Routine pre-match press conference quotes and comments regarding fan boycotts tied directly to an upcoming match."
+      },
+      "title:gattuso lazio and fans must find common ground boycott hurting everyone": {
+        "title": "Gattuso: ‘Lazio and fans must find common ground, boycott hurting everyone’",
+        "link": "https://football-italia.net/gattuso-lazio-and-fans-must-find-common-ground",
+        "rejections": 2,
+        "reason": "Routine pre-match press conference quotes and comments regarding fan boycotts tied directly to an upcoming match."
+      },
+      "url:https://www.101greatgoals.com/football/premier-league/liverpool-v-coventry-confirmed-team-news-and-line-ups": {
+        "title": "Liverpool v Coventry: Confirmed team news and line-ups",
+        "link": "https://www.101greatgoals.com/football/premier-league/liverpool-v-coventry-confirmed-team-news-and-line-ups",
+        "rejections": 2,
+        "reason": "Confirmed team news and lineups for an upcoming match, which is explicitly excluded from publication."
+      },
+      "title:liverpool v coventry confirmed team news and line-ups": {
+        "title": "Liverpool v Coventry: Confirmed team news and line-ups",
+        "link": "https://www.101greatgoals.com/football/premier-league/liverpool-v-coventry-confirmed-team-news-and-line-ups",
+        "rejections": 2,
+        "reason": "Confirmed team news and lineups for an upcoming match, which is explicitly excluded from publication."
+      },
+      "url:https://bulinews.com/dynamo-dresden-hoping-speed-deal-for-hertha-bsc-winger-ndi": {
+        "title": "Dynamo Dresden hoping to speed up deal for Hertha BSC winger Jelani Ndi",
+        "link": "https://bulinews.com/dynamo-dresden-hoping-speed-deal-for-hertha-bsc-winger-ndi",
+        "rejections": 2,
+        "reason": "Speculative report about a club hoping to speed up a deal without confirmation of an agreement."
+      },
+      "title:dynamo dresden hoping to speed up deal for hertha bsc winger jelani ndi": {
+        "title": "Dynamo Dresden hoping to speed up deal for Hertha BSC winger Jelani Ndi",
+        "link": "https://bulinews.com/dynamo-dresden-hoping-speed-deal-for-hertha-bsc-winger-ndi",
+        "rejections": 2,
+        "reason": "Speculative report about a club hoping to speed up a deal without confirmation of an agreement."
       }
     }
   },
