@@ -34981,18 +34981,32 @@
         "last_reason": "Routine match result and summary coverage, which is excluded under channel editorial policy."
       },
       "url:https://football-italia.net/vanoli-fiorentina-fans-angry-mastantuono-case": {
-        "count": 1,
+        "count": 2,
         "title": "Vanoli: ‘Fiorentina fans angry, Mastantuono case is closed’ after controversy",
         "link": "https://football-italia.net/vanoli-fiorentina-fans-angry-mastantuono-case",
         "last_score": 50,
-        "last_reason": "Routine pre-match manager interview and press conference comments regarding fan protests and team form."
+        "last_reason": "Contains manager pre-match press conference quotes and general team form discussion rather than major club decisions or official news."
       },
       "title:vanoli fiorentina fans angry mastantuono case is closed after controversy": {
-        "count": 1,
+        "count": 2,
         "title": "Vanoli: ‘Fiorentina fans angry, Mastantuono case is closed’ after controversy",
         "link": "https://football-italia.net/vanoli-fiorentina-fans-angry-mastantuono-case",
         "last_score": 50,
-        "last_reason": "Routine pre-match manager interview and press conference comments regarding fan protests and team form."
+        "last_reason": "Contains manager pre-match press conference quotes and general team form discussion rather than major club decisions or official news."
+      },
+      "url:https://www.caughtoffside.com/2027/01/02/arsenal-transfer-update-on-antonio-nusa-and-vinicius-junior": {
+        "count": 1,
+        "title": "Video: David Ornstein provides update on two exciting Arsenal transfer targets",
+        "link": "https://www.caughtoffside.com/2027/01/02/arsenal-transfer-update-on-antonio-nusa-and-vinicius-junior",
+        "last_score": 53,
+        "last_reason": "Routine transfer speculation and commentary about difficult January targets without any concrete bids or completed deals."
+      },
+      "title:video david ornstein provides update on two exciting arsenal transfer targets": {
+        "count": 1,
+        "title": "Video: David Ornstein provides update on two exciting Arsenal transfer targets",
+        "link": "https://www.caughtoffside.com/2027/01/02/arsenal-transfer-update-on-antonio-nusa-and-vinicius-junior",
+        "last_score": 53,
+        "last_reason": "Routine transfer speculation and commentary about difficult January targets without any concrete bids or completed deals."
       }
     },
     "blacklist": {
@@ -64137,6 +64151,18 @@
         "link": "https://football-italia.net/serie-a-cagliari-2-1-genoa-sugamele-nets-brace",
         "rejections": 2,
         "reason": "Routine match result and summary coverage, which is excluded under channel editorial policy."
+      },
+      "url:https://football-italia.net/vanoli-fiorentina-fans-angry-mastantuono-case": {
+        "title": "Vanoli: ‘Fiorentina fans angry, Mastantuono case is closed’ after controversy",
+        "link": "https://football-italia.net/vanoli-fiorentina-fans-angry-mastantuono-case",
+        "rejections": 2,
+        "reason": "Contains manager pre-match press conference quotes and general team form discussion rather than major club decisions or official news."
+      },
+      "title:vanoli fiorentina fans angry mastantuono case is closed after controversy": {
+        "title": "Vanoli: ‘Fiorentina fans angry, Mastantuono case is closed’ after controversy",
+        "link": "https://football-italia.net/vanoli-fiorentina-fans-angry-mastantuono-case",
+        "rejections": 2,
+        "reason": "Contains manager pre-match press conference quotes and general team form discussion rather than major club decisions or official news."
       }
     }
   },
