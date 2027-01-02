@@ -33413,18 +33413,18 @@
         "last_reason": "The text contains vague speculation about a potential winter transfer and does not report a confirmed deal or official development."
       },
       "url:https://frenchfootballweekly.com/2027/01/01/bayern-munich-lennart-karl-already-loses-his-driving-license": {
-        "count": 1,
+        "count": 2,
         "title": "Bayern Munich: Lennart Karl already loses his driving license",
         "link": "https://frenchfootballweekly.com/2027/01/01/bayern-munich-lennart-karl-already-loses-his-driving-license",
         "last_score": 43,
-        "last_reason": "The story is an off-field anecdote about a young player losing a driving license, lacking significant sporting or club news value."
+        "last_reason": "The story is a minor off-field incident involving a young player and lacks significant football news value."
       },
       "title:bayern munich lennart karl already loses his driving license": {
-        "count": 1,
+        "count": 2,
         "title": "Bayern Munich: Lennart Karl already loses his driving license",
         "link": "https://frenchfootballweekly.com/2027/01/01/bayern-munich-lennart-karl-already-loses-his-driving-license",
         "last_score": 43,
-        "last_reason": "The story is an off-field anecdote about a young player losing a driving license, lacking significant sporting or club news value."
+        "last_reason": "The story is a minor off-field incident involving a young player and lacks significant football news value."
       }
     },
     "blacklist": {
@@ -61273,6 +61273,18 @@
         "link": "https://frenchfootballweekly.com/2027/01/01/psg-donnarumma-threatens-the-transfer-of-lucas-chevalier",
         "rejections": 2,
         "reason": "The text contains vague speculation about a potential winter transfer and does not report a confirmed deal or official development."
+      },
+      "url:https://frenchfootballweekly.com/2027/01/01/bayern-munich-lennart-karl-already-loses-his-driving-license": {
+        "title": "Bayern Munich: Lennart Karl already loses his driving license",
+        "link": "https://frenchfootballweekly.com/2027/01/01/bayern-munich-lennart-karl-already-loses-his-driving-license",
+        "rejections": 2,
+        "reason": "The story is a minor off-field incident involving a young player and lacks significant football news value."
+      },
+      "title:bayern munich lennart karl already loses his driving license": {
+        "title": "Bayern Munich: Lennart Karl already loses his driving license",
+        "link": "https://frenchfootballweekly.com/2027/01/01/bayern-munich-lennart-karl-already-loses-his-driving-license",
+        "rejections": 2,
+        "reason": "The story is a minor off-field incident involving a young player and lacks significant football news value."
       }
     }
   },
