@@ -33509,6 +33509,34 @@
         "link": "https://thehardtackle.com/transfer-news/2027/01/02/hull-city-keen-on-signing-harvey-elliott-amid-valencia-struggles",
         "last_score": 50,
         "last_reason": "The report only discusses routine transfer interest and speculation regarding a loan struggle without any official bids, negotiations, or confirmed agreements."
+      },
+      "url:https://thehardtackle.com/transfer-news/2027/01/02/mauricio-pochettino-pushing-manchester-united-to-sign-antonio-rudiger": {
+        "count": 1,
+        "title": "Mauricio Pochettino pushing Manchester United to sign Antonio Rudiger",
+        "link": "https://thehardtackle.com/transfer-news/2027/01/02/mauricio-pochettino-pushing-manchester-united-to-sign-antonio-rudiger",
+        "last_score": 53,
+        "last_reason": "Routine transfer speculation about potential signings without a confirmed bid or advanced negotiation."
+      },
+      "title:mauricio pochettino pushing manchester united to sign antonio rudiger": {
+        "count": 1,
+        "title": "Mauricio Pochettino pushing Manchester United to sign Antonio Rudiger",
+        "link": "https://thehardtackle.com/transfer-news/2027/01/02/mauricio-pochettino-pushing-manchester-united-to-sign-antonio-rudiger",
+        "last_score": 53,
+        "last_reason": "Routine transfer speculation about potential signings without a confirmed bid or advanced negotiation."
+      },
+      "url:https://thehardtackle.com/transfer-news/2027/01/02/barcelona-make-approach-for-micky-van-de-ven-move": {
+        "count": 1,
+        "title": "Barcelona make approach for Micky van de Ven move",
+        "link": "https://thehardtackle.com/transfer-news/2027/01/02/barcelona-make-approach-for-micky-van-de-ven-move",
+        "last_score": 58,
+        "last_reason": "Early-stage approach report lacking details of advanced negotiations or a concrete bid."
+      },
+      "title:barcelona make approach for micky van de ven move": {
+        "count": 1,
+        "title": "Barcelona make approach for Micky van de Ven move",
+        "link": "https://thehardtackle.com/transfer-news/2027/01/02/barcelona-make-approach-for-micky-van-de-ven-move",
+        "last_score": 58,
+        "last_reason": "Early-stage approach report lacking details of advanced negotiations or a concrete bid."
       }
     },
     "blacklist": {
@@ -61444,13 +61472,6 @@
       }
     }
   },
-  "https://frenchfootballweekly.com/2026/12/25/arsenal-manchester-city-var-audios-reveal-a-big-refereeing-error": {
-    "title": "Arsenal-Manchester City: VAR audios reveal a big refereeing error",
-    "normalized_title": "arsenal-manchester city var audios reveal a big refereeing error",
-    "source": "French Football Weekly",
-    "published": "2026-12-26T04:20:21+00:00",
-    "sent_at": "2026-12-26T04:21:06.795142+00:00"
-  },
   "https://frenchfootballweekly.com/2026/12/26/senegal-the-cas-case-turns-into-controversy": {
     "title": "Senegal, the CAS case turns into controversy",
     "normalized_title": "senegal the cas case turns into controversy",
@@ -63823,5 +63844,12 @@
     "source": "BBC Sport",
     "published": "2027-01-01T22:44:00+00:00",
     "sent_at": "2027-01-01T22:51:09.216654+00:00"
+  },
+  "https://thehardtackle.com/transfer-news/2027/01/02/liverpool-inching-closer-to-alisson-becker-contract-agreement-as-talks-progress": {
+    "title": "Liverpool inching closer to Alisson Becker contract agreement as talks progress",
+    "normalized_title": "liverpool inching closer to alisson becker contract agreement as talks progress",
+    "source": "The Hard Tackle",
+    "published": "2027-01-02T06:03:15+00:00",
+    "sent_at": "2027-01-02T06:06:08.806643+00:00"
   }
 }
