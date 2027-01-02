@@ -33581,32 +33581,46 @@
         "last_reason": "Opinion column evaluating a past transfer and current defensive performances rather than breaking official news."
       },
       "url:https://as.com/futbol/monchi-en-el-nombre-de-manolas-f202701-n": {
-        "count": 1,
+        "count": 2,
         "title": "Monchi, en el nombre de Manolas",
         "link": "https://as.com/futbol/monchi-en-el-nombre-de-manolas-f202701-n",
         "last_score": 40,
-        "last_reason": "Opinion/feature piece about a sporting director and historical match memories, lacking current hard news value."
+        "last_reason": "Historical retrospective piece about past matches and club figures rather than current news."
       },
       "title:monchi en el nombre de manolas": {
-        "count": 1,
+        "count": 2,
         "title": "Monchi, en el nombre de Manolas",
         "link": "https://as.com/futbol/monchi-en-el-nombre-de-manolas-f202701-n",
         "last_score": 40,
-        "last_reason": "Opinion/feature piece about a sporting director and historical match memories, lacking current hard news value."
+        "last_reason": "Historical retrospective piece about past matches and club figures rather than current news."
       },
       "url:https://as.com/futbol/primera/roberto-me-recuerda-a-santillana-f202701-n": {
-        "count": 1,
+        "count": 2,
         "title": "“Roberto me recuerda a Santillana”",
         "link": "https://as.com/futbol/primera/roberto-me-recuerda-a-santillana-f202701-n",
-        "last_score": 30,
-        "last_reason": "Routine pre-match interview and book promotion lacking major news significance."
+        "last_score": 20,
+        "last_reason": "Routine interview previewing an upcoming derby with no major news value."
       },
       "title:roberto me recuerda a santillana": {
-        "count": 1,
+        "count": 2,
         "title": "“Roberto me recuerda a Santillana”",
         "link": "https://as.com/futbol/primera/roberto-me-recuerda-a-santillana-f202701-n",
-        "last_score": 30,
-        "last_reason": "Routine pre-match interview and book promotion lacking major news significance."
+        "last_score": 20,
+        "last_reason": "Routine interview previewing an upcoming derby with no major news value."
+      },
+      "url:https://frenchfootballweekly.com/2027/01/02/psg-victim-of-computer-hacking": {
+        "count": 1,
+        "title": "PSG victim of computer hacking",
+        "link": "https://frenchfootballweekly.com/2027/01/02/psg-victim-of-computer-hacking",
+        "last_score": 63,
+        "last_reason": "Brief mention of a subscriber email regarding a computer hacking incident without substantial details of significant impact."
+      },
+      "title:psg victim of computer hacking": {
+        "count": 1,
+        "title": "PSG victim of computer hacking",
+        "link": "https://frenchfootballweekly.com/2027/01/02/psg-victim-of-computer-hacking",
+        "last_score": 63,
+        "last_reason": "Brief mention of a subscriber email regarding a computer hacking incident without substantial details of significant impact."
       }
     },
     "blacklist": {
@@ -61587,6 +61601,30 @@
         "link": "https://as.com/futbol/cucu-es-un-coco-f202701-n",
         "rejections": 2,
         "reason": "Opinion column evaluating a past transfer and current defensive performances rather than breaking official news."
+      },
+      "url:https://as.com/futbol/monchi-en-el-nombre-de-manolas-f202701-n": {
+        "title": "Monchi, en el nombre de Manolas",
+        "link": "https://as.com/futbol/monchi-en-el-nombre-de-manolas-f202701-n",
+        "rejections": 2,
+        "reason": "Historical retrospective piece about past matches and club figures rather than current news."
+      },
+      "title:monchi en el nombre de manolas": {
+        "title": "Monchi, en el nombre de Manolas",
+        "link": "https://as.com/futbol/monchi-en-el-nombre-de-manolas-f202701-n",
+        "rejections": 2,
+        "reason": "Historical retrospective piece about past matches and club figures rather than current news."
+      },
+      "url:https://as.com/futbol/primera/roberto-me-recuerda-a-santillana-f202701-n": {
+        "title": "“Roberto me recuerda a Santillana”",
+        "link": "https://as.com/futbol/primera/roberto-me-recuerda-a-santillana-f202701-n",
+        "rejections": 2,
+        "reason": "Routine interview previewing an upcoming derby with no major news value."
+      },
+      "title:roberto me recuerda a santillana": {
+        "title": "“Roberto me recuerda a Santillana”",
+        "link": "https://as.com/futbol/primera/roberto-me-recuerda-a-santillana-f202701-n",
+        "rejections": 2,
+        "reason": "Routine interview previewing an upcoming derby with no major news value."
       }
     }
   },
