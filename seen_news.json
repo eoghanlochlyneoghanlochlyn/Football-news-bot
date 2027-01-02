@@ -33385,18 +33385,18 @@
         "last_reason": "This is a routine match prediction and preview, which falls under explicitly excluded content."
       },
       "url:https://www.bbc.co.uk/sport/football/articles/cv1jj5w51450o": {
-        "count": 1,
+        "count": 2,
         "title": "Moyes 'knows Everton DNA' - but can he stop their slump?",
         "link": "https://www.bbc.co.uk/sport/football/articles/cv1jj5w51450o",
         "last_score": 45,
-        "last_reason": "The article discusses routine fan frustration, team performance, and quotes from a manager rather than a definitive club decision, major management change, or other high-threshold news event."
+        "last_reason": "The article discusses routine opinion and manager speculation regarding Everton's current poor form and does not report a confirmed club decision or official news."
       },
       "title:moyes knows everton dna - but can he stop their slump": {
-        "count": 1,
+        "count": 2,
         "title": "Moyes 'knows Everton DNA' - but can he stop their slump?",
         "link": "https://www.bbc.co.uk/sport/football/articles/cv1jj5w51450o",
         "last_score": 45,
-        "last_reason": "The article discusses routine fan frustration, team performance, and quotes from a manager rather than a definitive club decision, major management change, or other high-threshold news event."
+        "last_reason": "The article discusses routine opinion and manager speculation regarding Everton's current poor form and does not report a confirmed club decision or official news."
       }
     },
     "blacklist": {
@@ -61221,6 +61221,18 @@
         "link": "https://www.football365.com/match-preview/chelsea-vs-newcastle-prediction-joao-pedro-and-barnes-to-score-at-stamford-bridge",
         "rejections": 2,
         "reason": "This is a routine match prediction and preview, which falls under explicitly excluded content."
+      },
+      "url:https://www.bbc.co.uk/sport/football/articles/cv1jj5w51450o": {
+        "title": "Moyes 'knows Everton DNA' - but can he stop their slump?",
+        "link": "https://www.bbc.co.uk/sport/football/articles/cv1jj5w51450o",
+        "rejections": 2,
+        "reason": "The article discusses routine opinion and manager speculation regarding Everton's current poor form and does not report a confirmed club decision or official news."
+      },
+      "title:moyes knows everton dna - but can he stop their slump": {
+        "title": "Moyes 'knows Everton DNA' - but can he stop their slump?",
+        "link": "https://www.bbc.co.uk/sport/football/articles/cv1jj5w51450o",
+        "rejections": 2,
+        "reason": "The article discusses routine opinion and manager speculation regarding Everton's current poor form and does not report a confirmed club decision or official news."
       }
     }
   },
