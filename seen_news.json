@@ -34113,46 +34113,46 @@
         "last_reason": "Routine contract extension for a youth product at a lower-profile club, lacking broad international news significance."
       },
       "url:https://as.com/futbol/primera/mourinho-lo-de-mano-negra-no-me-gusto-f202701-n": {
-        "count": 1,
+        "count": 2,
         "title": "Mourinho: “Lo de ‘mano negra’ no me gustó”",
         "link": "https://as.com/futbol/primera/mourinho-lo-de-mano-negra-no-me-gusto-f202701-n",
         "last_score": 40,
-        "last_reason": "Routine press conference comments from Jose Mourinho about refereeing and Endrick."
+        "last_reason": "Routine press-conference comments from Jose Mourinho about referees and Endrick's sadness, lacking a major official club decision."
       },
       "title:mourinho lo de mano negra no me gustó": {
-        "count": 1,
+        "count": 2,
         "title": "Mourinho: “Lo de ‘mano negra’ no me gustó”",
         "link": "https://as.com/futbol/primera/mourinho-lo-de-mano-negra-no-me-gusto-f202701-n",
         "last_score": 40,
-        "last_reason": "Routine press conference comments from Jose Mourinho about refereeing and Endrick."
+        "last_reason": "Routine press-conference comments from Jose Mourinho about referees and Endrick's sadness, lacking a major official club decision."
       },
       "url:https://football-italia.net/serie-a-roma-vs-frosinone-probable-line-ups-2": {
-        "count": 1,
+        "count": 2,
         "title": "Serie A: Roma vs. Frosinone – Probable line-ups and where to watch on TV",
         "link": "https://football-italia.net/serie-a-roma-vs-frosinone-probable-line-ups-2",
         "last_score": 30,
-        "last_reason": "Match preview containing probable line-ups and TV broadcast information."
+        "last_reason": "Match preview, probable lineups, and television broadcast information for an upcoming Serie A fixture."
       },
       "title:serie a roma vs frosinone – probable line-ups and where to watch on tv": {
-        "count": 1,
+        "count": 2,
         "title": "Serie A: Roma vs. Frosinone – Probable line-ups and where to watch on TV",
         "link": "https://football-italia.net/serie-a-roma-vs-frosinone-probable-line-ups-2",
         "last_score": 30,
-        "last_reason": "Match preview containing probable line-ups and TV broadcast information."
+        "last_reason": "Match preview, probable lineups, and television broadcast information for an upcoming Serie A fixture."
       },
       "url:https://www.football365.com/news/mikel-arteta-tipped-definitely-leave-arsenal-2027-one-condition-obvious-successor-named": {
-        "count": 1,
+        "count": 2,
         "title": "Mikel Arteta tipped to ‘definitely’ LEAVE Arsenal in 2027 on one condition as ‘obvious’ successor named",
         "link": "https://www.football365.com/news/mikel-arteta-tipped-definitely-leave-arsenal-2027-one-condition-obvious-successor-named",
-        "last_score": 43,
-        "last_reason": "Speculative opinion piece tipping Mikel Arteta to leave Arsenal based on conditions."
+        "last_score": 53,
+        "last_reason": "Speculative opinion piece tipping Mikel Arteta to leave Arsenal under hypothetical conditions."
       },
       "title:mikel arteta tipped to definitely leave arsenal in 2027 on one condition as obvious successor named": {
-        "count": 1,
+        "count": 2,
         "title": "Mikel Arteta tipped to ‘definitely’ LEAVE Arsenal in 2027 on one condition as ‘obvious’ successor named",
         "link": "https://www.football365.com/news/mikel-arteta-tipped-definitely-leave-arsenal-2027-one-condition-obvious-successor-named",
-        "last_score": 43,
-        "last_reason": "Speculative opinion piece tipping Mikel Arteta to leave Arsenal based on conditions."
+        "last_score": 53,
+        "last_reason": "Speculative opinion piece tipping Mikel Arteta to leave Arsenal under hypothetical conditions."
       }
     },
     "blacklist": {
@@ -62577,6 +62577,42 @@
         "link": "https://frenchfootballweekly.com/2027/01/02/juventus-the-three-reasons-to-believe-in-the-transfer-of-kenan-yildiz-to-psg",
         "rejections": 2,
         "reason": "Analytical breakdown of ongoing transfer speculation without providing definitive new agreement facts."
+      },
+      "url:https://as.com/futbol/primera/mourinho-lo-de-mano-negra-no-me-gusto-f202701-n": {
+        "title": "Mourinho: “Lo de ‘mano negra’ no me gustó”",
+        "link": "https://as.com/futbol/primera/mourinho-lo-de-mano-negra-no-me-gusto-f202701-n",
+        "rejections": 2,
+        "reason": "Routine press-conference comments from Jose Mourinho about referees and Endrick's sadness, lacking a major official club decision."
+      },
+      "title:mourinho lo de mano negra no me gustó": {
+        "title": "Mourinho: “Lo de ‘mano negra’ no me gustó”",
+        "link": "https://as.com/futbol/primera/mourinho-lo-de-mano-negra-no-me-gusto-f202701-n",
+        "rejections": 2,
+        "reason": "Routine press-conference comments from Jose Mourinho about referees and Endrick's sadness, lacking a major official club decision."
+      },
+      "url:https://football-italia.net/serie-a-roma-vs-frosinone-probable-line-ups-2": {
+        "title": "Serie A: Roma vs. Frosinone – Probable line-ups and where to watch on TV",
+        "link": "https://football-italia.net/serie-a-roma-vs-frosinone-probable-line-ups-2",
+        "rejections": 2,
+        "reason": "Match preview, probable lineups, and television broadcast information for an upcoming Serie A fixture."
+      },
+      "title:serie a roma vs frosinone – probable line-ups and where to watch on tv": {
+        "title": "Serie A: Roma vs. Frosinone – Probable line-ups and where to watch on TV",
+        "link": "https://football-italia.net/serie-a-roma-vs-frosinone-probable-line-ups-2",
+        "rejections": 2,
+        "reason": "Match preview, probable lineups, and television broadcast information for an upcoming Serie A fixture."
+      },
+      "url:https://www.football365.com/news/mikel-arteta-tipped-definitely-leave-arsenal-2027-one-condition-obvious-successor-named": {
+        "title": "Mikel Arteta tipped to ‘definitely’ LEAVE Arsenal in 2027 on one condition as ‘obvious’ successor named",
+        "link": "https://www.football365.com/news/mikel-arteta-tipped-definitely-leave-arsenal-2027-one-condition-obvious-successor-named",
+        "rejections": 2,
+        "reason": "Speculative opinion piece tipping Mikel Arteta to leave Arsenal under hypothetical conditions."
+      },
+      "title:mikel arteta tipped to definitely leave arsenal in 2027 on one condition as obvious successor named": {
+        "title": "Mikel Arteta tipped to ‘definitely’ LEAVE Arsenal in 2027 on one condition as ‘obvious’ successor named",
+        "link": "https://www.football365.com/news/mikel-arteta-tipped-definitely-leave-arsenal-2027-one-condition-obvious-successor-named",
+        "rejections": 2,
+        "reason": "Speculative opinion piece tipping Mikel Arteta to leave Arsenal under hypothetical conditions."
       }
     }
   },
