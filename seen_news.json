@@ -34029,32 +34029,46 @@
         "last_reason": "Routine match schedule and broadcast information guide, explicitly excluded by editorial rules."
       },
       "url:https://www.fourfourtwo.com/team/against-all-odds-the-30-most-unlikely-league-champions-in-football-history": {
-        "count": 1,
+        "count": 2,
         "title": "The 30 most unlikely league champions in football history",
         "link": "https://www.fourfourtwo.com/team/against-all-odds-the-30-most-unlikely-league-champions-in-football-history",
-        "last_score": 30,
-        "last_reason": "Generic editorial ranking and list of historical league champions without a current news event."
+        "last_score": 15,
+        "last_reason": "Historical rankings/listicle feature without a meaningful current news event."
       },
       "title:the 30 most unlikely league champions in football history": {
-        "count": 1,
+        "count": 2,
         "title": "The 30 most unlikely league champions in football history",
         "link": "https://www.fourfourtwo.com/team/against-all-odds-the-30-most-unlikely-league-champions-in-football-history",
-        "last_score": 30,
-        "last_reason": "Generic editorial ranking and list of historical league champions without a current news event."
+        "last_score": 15,
+        "last_reason": "Historical rankings/listicle feature without a meaningful current news event."
       },
       "url:https://www.fourfourtwo.com/competition/watch-brighton-vs-manchester-united-free-premier-league-2026-27": {
-        "count": 1,
+        "count": 2,
         "title": "Watch Brighton vs Manchester United for FREE: Live streams",
         "link": "https://www.fourfourtwo.com/competition/watch-brighton-vs-manchester-united-free-premier-league-2026-27",
         "last_score": 18,
-        "last_reason": "Routine match preview and where-to-watch guide."
+        "last_reason": "Routine match preview and where-to-watch guide, which is explicitly excluded from publication."
       },
       "title:watch brighton vs manchester united for free live streams": {
-        "count": 1,
+        "count": 2,
         "title": "Watch Brighton vs Manchester United for FREE: Live streams",
         "link": "https://www.fourfourtwo.com/competition/watch-brighton-vs-manchester-united-free-premier-league-2026-27",
         "last_score": 18,
-        "last_reason": "Routine match preview and where-to-watch guide."
+        "last_reason": "Routine match preview and where-to-watch guide, which is explicitly excluded from publication."
+      },
+      "url:https://www.footballfancast.com/because-okafor-calvert-lewin-no-one-talking-about-elvedi-leeds": {
+        "count": 1,
+        "title": "Because of Okafor & Calvert-Lewin: No one is talking about 8/10 Leeds star",
+        "link": "https://www.footballfancast.com/because-okafor-calvert-lewin-no-one-talking-about-elvedi-leeds",
+        "last_score": 20,
+        "last_reason": "Generic player performance commentary following a match, lacking significant news value."
+      },
+      "title:because of okafor & calvert-lewin no one is talking about 8/10 leeds star": {
+        "count": 1,
+        "title": "Because of Okafor & Calvert-Lewin: No one is talking about 8/10 Leeds star",
+        "link": "https://www.footballfancast.com/because-okafor-calvert-lewin-no-one-talking-about-elvedi-leeds",
+        "last_score": 20,
+        "last_reason": "Generic player performance commentary following a match, lacking significant news value."
       }
     },
     "blacklist": {
@@ -62407,15 +62421,32 @@
         "link": "https://as.com/futbol/primera/a-que-hora-es-el-espanyol-barcelona-horario-tv-canal-y-como-ver-online-laliga-ea-sports-f202701-n",
         "rejections": 2,
         "reason": "Routine match schedule and broadcast information guide, explicitly excluded by editorial rules."
+      },
+      "url:https://www.fourfourtwo.com/competition/watch-brighton-vs-manchester-united-free-premier-league-2026-27": {
+        "title": "Watch Brighton vs Manchester United for FREE: Live streams",
+        "link": "https://www.fourfourtwo.com/competition/watch-brighton-vs-manchester-united-free-premier-league-2026-27",
+        "rejections": 2,
+        "reason": "Routine match preview and where-to-watch guide, which is explicitly excluded from publication."
+      },
+      "title:watch brighton vs manchester united for free live streams": {
+        "title": "Watch Brighton vs Manchester United for FREE: Live streams",
+        "link": "https://www.fourfourtwo.com/competition/watch-brighton-vs-manchester-united-free-premier-league-2026-27",
+        "rejections": 2,
+        "reason": "Routine match preview and where-to-watch guide, which is explicitly excluded from publication."
+      },
+      "url:https://www.fourfourtwo.com/team/against-all-odds-the-30-most-unlikely-league-champions-in-football-history": {
+        "title": "The 30 most unlikely league champions in football history",
+        "link": "https://www.fourfourtwo.com/team/against-all-odds-the-30-most-unlikely-league-champions-in-football-history",
+        "rejections": 2,
+        "reason": "Historical rankings/listicle feature without a meaningful current news event."
+      },
+      "title:the 30 most unlikely league champions in football history": {
+        "title": "The 30 most unlikely league champions in football history",
+        "link": "https://www.fourfourtwo.com/team/against-all-odds-the-30-most-unlikely-league-champions-in-football-history",
+        "rejections": 2,
+        "reason": "Historical rankings/listicle feature without a meaningful current news event."
       }
     }
-  },
-  "https://football-italia.net/serie-a-standings-for-the-2026-calendar-year-juventus-and-milan-out-of-top-4": {
-    "title": "Serie A standings for the 2026 calendar year: Juventus and Milan out of top 4",
-    "normalized_title": "serie a standings for the 2026 calendar year juventus and milan out of top 4",
-    "source": "Football Italia",
-    "published": "2026-12-26T09:00:00+00:00",
-    "sent_at": "2026-12-26T09:06:19.806827+00:00"
   },
   "https://www.football365.com/news/liverpool-stars-contract-talks-hit-deadlock-reds-accept-offer-january-one-condition": {
     "title": "Liverpool star’s contract talks hit deadlock as Reds decide to accept offer in January on one condition",
@@ -64831,5 +64862,12 @@
     "source": "Football365",
     "published": "2027-01-02T09:03:46+00:00",
     "sent_at": "2027-01-02T09:06:01.753196+00:00"
+  },
+  "https://football-italia.net/todays-papers-yildiz-negotiations-underway": {
+    "title": "Today’s Papers: Yildiz negotiations underway, Endrick dream over for Milan",
+    "normalized_title": "todays papers yildiz negotiations underway endrick dream over for milan",
+    "source": "Football Italia",
+    "published": "2027-01-02T08:51:30+00:00",
+    "sent_at": "2027-01-02T09:11:13.748176+00:00"
   }
 }
