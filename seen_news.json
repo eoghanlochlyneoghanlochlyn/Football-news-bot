@@ -33539,18 +33539,46 @@
         "last_reason": "Vague transfer approach report lacking official confirmation or decisive negotiation details."
       },
       "url:https://www.footballfancast.com/arsenal-in-talks-to-sign-scott-zubimendi-upgrade": {
-        "count": 1,
+        "count": 2,
         "title": "Arsenal are in talks to sign £100m star who'd be a Zubimendi upgrade",
         "link": "https://www.footballfancast.com/arsenal-in-talks-to-sign-scott-zubimendi-upgrade",
-        "last_score": 48,
-        "last_reason": "Speculative transfer report without confirmed bids or advanced official negotiations."
+        "last_score": 53,
+        "last_reason": "Vague transfer interest and speculation regarding an unnamed star without concrete bids or negotiations."
       },
       "title:arsenal are in talks to sign £100m star whod be a zubimendi upgrade": {
-        "count": 1,
+        "count": 2,
         "title": "Arsenal are in talks to sign £100m star who'd be a Zubimendi upgrade",
         "link": "https://www.footballfancast.com/arsenal-in-talks-to-sign-scott-zubimendi-upgrade",
-        "last_score": 48,
-        "last_reason": "Speculative transfer report without confirmed bids or advanced official negotiations."
+        "last_score": 53,
+        "last_reason": "Vague transfer interest and speculation regarding an unnamed star without concrete bids or negotiations."
+      },
+      "url:https://thehardtackle.com/transfer-news/2027/01/02/liverpool-inching-closer-to-alisson-becker-contract-agreement-as-talks-progress": {
+        "count": 1,
+        "title": "Liverpool inching closer to Alisson Becker contract agreement as talks progress",
+        "link": "https://thehardtackle.com/transfer-news/2027/01/02/liverpool-inching-closer-to-alisson-becker-contract-agreement-as-talks-progress",
+        "last_score": 68,
+        "last_reason": "Routine contract speculation reporting that talks are progressing, does not meet the definitive threshold."
+      },
+      "title:liverpool inching closer to alisson becker contract agreement as talks progress": {
+        "count": 1,
+        "title": "Liverpool inching closer to Alisson Becker contract agreement as talks progress",
+        "link": "https://thehardtackle.com/transfer-news/2027/01/02/liverpool-inching-closer-to-alisson-becker-contract-agreement-as-talks-progress",
+        "last_score": 68,
+        "last_reason": "Routine contract speculation reporting that talks are progressing, does not meet the definitive threshold."
+      },
+      "url:https://as.com/futbol/cucu-es-un-coco-f202701-n": {
+        "count": 1,
+        "title": "‘Cucu’ es un ‘coco’",
+        "link": "https://as.com/futbol/cucu-es-un-coco-f202701-n",
+        "last_score": 40,
+        "last_reason": "Opinion piece analyzing a player's performance rather than reporting a major official news event."
+      },
+      "title:cucu es un coco": {
+        "count": 1,
+        "title": "‘Cucu’ es un ‘coco’",
+        "link": "https://as.com/futbol/cucu-es-un-coco-f202701-n",
+        "last_score": 40,
+        "last_reason": "Opinion piece analyzing a player's performance rather than reporting a major official news event."
       }
     },
     "blacklist": {
@@ -61507,6 +61535,18 @@
         "link": "https://thehardtackle.com/transfer-news/2027/01/02/barcelona-make-approach-for-micky-van-de-ven-move",
         "rejections": 2,
         "reason": "Vague transfer approach report lacking official confirmation or decisive negotiation details."
+      },
+      "url:https://www.footballfancast.com/arsenal-in-talks-to-sign-scott-zubimendi-upgrade": {
+        "title": "Arsenal are in talks to sign £100m star who'd be a Zubimendi upgrade",
+        "link": "https://www.footballfancast.com/arsenal-in-talks-to-sign-scott-zubimendi-upgrade",
+        "rejections": 2,
+        "reason": "Vague transfer interest and speculation regarding an unnamed star without concrete bids or negotiations."
+      },
+      "title:arsenal are in talks to sign £100m star whod be a zubimendi upgrade": {
+        "title": "Arsenal are in talks to sign £100m star who'd be a Zubimendi upgrade",
+        "link": "https://www.footballfancast.com/arsenal-in-talks-to-sign-scott-zubimendi-upgrade",
+        "rejections": 2,
+        "reason": "Vague transfer interest and speculation regarding an unnamed star without concrete bids or negotiations."
       }
     }
   },
