@@ -34253,18 +34253,32 @@
         "last_reason": "Routine speculative report about potential future summer transfer valuations without a concrete offer or agreement."
       },
       "url:https://frenchfootballweekly.com/2027/01/02/targeted-by-ol-youssouf-fofana-is-snatching-everything-from-sevilla-fc": {
-        "count": 1,
+        "count": 2,
         "title": "Targeted by OL, Youssouf Fofana is snatching everything from Sevilla FC!",
         "link": "https://frenchfootballweekly.com/2027/01/02/targeted-by-ol-youssouf-fofana-is-snatching-everything-from-sevilla-fc",
-        "last_score": 40,
-        "last_reason": "Vague transfer speculation and general commentary regarding interest from Lyon and Sevilla without substantial news of a confirmed deal."
+        "last_score": 35,
+        "last_reason": "Vague and non-specific summary lacking concrete news value regarding club decisions or confirmed transfers."
       },
       "title:targeted by ol youssouf fofana is snatching everything from sevilla fc": {
-        "count": 1,
+        "count": 2,
         "title": "Targeted by OL, Youssouf Fofana is snatching everything from Sevilla FC!",
         "link": "https://frenchfootballweekly.com/2027/01/02/targeted-by-ol-youssouf-fofana-is-snatching-everything-from-sevilla-fc",
-        "last_score": 40,
-        "last_reason": "Vague transfer speculation and general commentary regarding interest from Lyon and Sevilla without substantial news of a confirmed deal."
+        "last_score": 35,
+        "last_reason": "Vague and non-specific summary lacking concrete news value regarding club decisions or confirmed transfers."
+      },
+      "url:https://www.caughtoffside.com/2027/01/02/arsenal-concerns-over-antonio-nusa-transfer": {
+        "count": 1,
+        "title": "Three concerns Arsenal have about spending big on Antonio Nusa transfer",
+        "link": "https://www.caughtoffside.com/2027/01/02/arsenal-concerns-over-antonio-nusa-transfer",
+        "last_score": 48,
+        "last_reason": "Speculative transfer report detailing general concerns and hesitation by Arsenal regarding a potential move for Antonio Nusa, without a concrete bid or agreement."
+      },
+      "title:three concerns arsenal have about spending big on antonio nusa transfer": {
+        "count": 1,
+        "title": "Three concerns Arsenal have about spending big on Antonio Nusa transfer",
+        "link": "https://www.caughtoffside.com/2027/01/02/arsenal-concerns-over-antonio-nusa-transfer",
+        "last_score": 48,
+        "last_reason": "Speculative transfer report detailing general concerns and hesitation by Arsenal regarding a potential move for Antonio Nusa, without a concrete bid or agreement."
       }
     },
     "blacklist": {
@@ -62821,6 +62835,18 @@
         "link": "https://bulinews.com/koln-reportedly-expect-offers-65m-more-for-said-mala",
         "rejections": 2,
         "reason": "Routine speculative report about potential future summer transfer valuations without a concrete offer or agreement."
+      },
+      "url:https://frenchfootballweekly.com/2027/01/02/targeted-by-ol-youssouf-fofana-is-snatching-everything-from-sevilla-fc": {
+        "title": "Targeted by OL, Youssouf Fofana is snatching everything from Sevilla FC!",
+        "link": "https://frenchfootballweekly.com/2027/01/02/targeted-by-ol-youssouf-fofana-is-snatching-everything-from-sevilla-fc",
+        "rejections": 2,
+        "reason": "Vague and non-specific summary lacking concrete news value regarding club decisions or confirmed transfers."
+      },
+      "title:targeted by ol youssouf fofana is snatching everything from sevilla fc": {
+        "title": "Targeted by OL, Youssouf Fofana is snatching everything from Sevilla FC!",
+        "link": "https://frenchfootballweekly.com/2027/01/02/targeted-by-ol-youssouf-fofana-is-snatching-everything-from-sevilla-fc",
+        "rejections": 2,
+        "reason": "Vague and non-specific summary lacking concrete news value regarding club decisions or confirmed transfers."
       }
     }
   },
