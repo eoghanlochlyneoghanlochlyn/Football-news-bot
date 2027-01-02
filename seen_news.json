@@ -35163,18 +35163,74 @@
         "last_reason": "The summary only contains pundit opinions and reactions regarding a managerial appointment rather than an official announcement or hard news."
       },
       "url:https://www.caughtoffside.com/2027/01/02/arsenal-leave-myles-lewis-skelly-out-vs-ipswich": {
-        "count": 1,
+        "count": 2,
         "title": "Mikel Arteta bizarrely leaves Myles Lewis-Skelly out of Arsenal squad again in clear transfer signal",
         "link": "https://www.caughtoffside.com/2027/01/02/arsenal-leave-myles-lewis-skelly-out-vs-ipswich",
-        "last_score": 48,
-        "last_reason": "The article speculates on the meaning of a player's squad omission based on fan concerns and opinion, falling under routine team selection and speculation."
+        "last_score": 58,
+        "last_reason": "Speculation and fan reaction regarding a player's squad omission."
       },
       "title:mikel arteta bizarrely leaves myles lewis-skelly out of arsenal squad again in clear transfer signal": {
-        "count": 1,
+        "count": 2,
         "title": "Mikel Arteta bizarrely leaves Myles Lewis-Skelly out of Arsenal squad again in clear transfer signal",
         "link": "https://www.caughtoffside.com/2027/01/02/arsenal-leave-myles-lewis-skelly-out-vs-ipswich",
-        "last_score": 48,
-        "last_reason": "The article speculates on the meaning of a player's squad omission based on fan concerns and opinion, falling under routine team selection and speculation."
+        "last_score": 58,
+        "last_reason": "Speculation and fan reaction regarding a player's squad omission."
+      },
+      "url:https://www.cbssports.com/soccer/news/don-garber-leaves-mls-with-strong-base-for-future-growth": {
+        "count": 1,
+        "title": "Don Garber leaves MLS with strong base for future growth",
+        "link": "https://www.cbssports.com/soccer/news/don-garber-leaves-mls-with-strong-base-for-future-growth",
+        "last_score": 60,
+        "last_reason": "MLS commissioner transition is general league administration news rather than a major sporting development."
+      },
+      "title:don garber leaves mls with strong base for future growth": {
+        "count": 1,
+        "title": "Don Garber leaves MLS with strong base for future growth",
+        "link": "https://www.cbssports.com/soccer/news/don-garber-leaves-mls-with-strong-base-for-future-growth",
+        "last_score": 60,
+        "last_reason": "MLS commissioner transition is general league administration news rather than a major sporting development."
+      },
+      "url:https://www.cbssports.com/soccer/news/rangers-vs-celtic-live-stream-projected-lineups-how-to-watch-old-firm-derby-prediction-odds-pick": {
+        "count": 1,
+        "title": "Rangers vs. Celtic live stream, projected lineups: How to watch Old Firm Derby, prediction, odds, pick",
+        "link": "https://www.cbssports.com/soccer/news/rangers-vs-celtic-live-stream-projected-lineups-how-to-watch-old-firm-derby-prediction-odds-pick",
+        "last_score": 20,
+        "last_reason": "Routine match preview, live stream guide and predictions."
+      },
+      "title:rangers vs celtic live stream projected lineups how to watch old firm derby prediction odds pick": {
+        "count": 1,
+        "title": "Rangers vs. Celtic live stream, projected lineups: How to watch Old Firm Derby, prediction, odds, pick",
+        "link": "https://www.cbssports.com/soccer/news/rangers-vs-celtic-live-stream-projected-lineups-how-to-watch-old-firm-derby-prediction-odds-pick",
+        "last_score": 20,
+        "last_reason": "Routine match preview, live stream guide and predictions."
+      },
+      "url:https://www.bbc.co.uk/sport/football/articles/c84ggr56pq2do": {
+        "count": 1,
+        "title": "Who shone on 100th appearance and who was rusty? Brighton v Man Utd player ratings",
+        "link": "https://www.bbc.co.uk/sport/football/articles/c84ggr56pq2do",
+        "last_score": 38,
+        "last_reason": "Routine player ratings after a match."
+      },
+      "title:who shone on 100th appearance and who was rusty brighton v man utd player ratings": {
+        "count": 1,
+        "title": "Who shone on 100th appearance and who was rusty? Brighton v Man Utd player ratings",
+        "link": "https://www.bbc.co.uk/sport/football/articles/c84ggr56pq2do",
+        "last_score": 38,
+        "last_reason": "Routine player ratings after a match."
+      },
+      "url:https://www.fourfourtwo.com/competition/watch-bournemouth-vs-aston-villa-free-premier-league-2026-27": {
+        "count": 1,
+        "title": "Watch Bournemouth vs Aston Villa for Free: Live streams",
+        "link": "https://www.fourfourtwo.com/competition/watch-bournemouth-vs-aston-villa-free-premier-league-2026-27",
+        "last_score": 10,
+        "last_reason": "Routine match viewing and streaming guide."
+      },
+      "title:watch bournemouth vs aston villa for free live streams": {
+        "count": 1,
+        "title": "Watch Bournemouth vs Aston Villa for Free: Live streams",
+        "link": "https://www.fourfourtwo.com/competition/watch-bournemouth-vs-aston-villa-free-premier-league-2026-27",
+        "last_score": 10,
+        "last_reason": "Routine match viewing and streaming guide."
       }
     },
     "blacklist": {
@@ -64463,15 +64519,20 @@
         "link": "https://frenchfootballweekly.com/2027/01/02/french-team-a-fight-between-two-executives-revealed",
         "rejections": 2,
         "reason": "Describes an old personal altercation from when players were 16 years old, lacking current news value."
+      },
+      "url:https://www.caughtoffside.com/2027/01/02/arsenal-leave-myles-lewis-skelly-out-vs-ipswich": {
+        "title": "Mikel Arteta bizarrely leaves Myles Lewis-Skelly out of Arsenal squad again in clear transfer signal",
+        "link": "https://www.caughtoffside.com/2027/01/02/arsenal-leave-myles-lewis-skelly-out-vs-ipswich",
+        "rejections": 2,
+        "reason": "Speculation and fan reaction regarding a player's squad omission."
+      },
+      "title:mikel arteta bizarrely leaves myles lewis-skelly out of arsenal squad again in clear transfer signal": {
+        "title": "Mikel Arteta bizarrely leaves Myles Lewis-Skelly out of Arsenal squad again in clear transfer signal",
+        "link": "https://www.caughtoffside.com/2027/01/02/arsenal-leave-myles-lewis-skelly-out-vs-ipswich",
+        "rejections": 2,
+        "reason": "Speculation and fan reaction regarding a player's squad omission."
       }
     }
-  },
-  "https://www.caughtoffside.com/2026/12/26/alejandro-balde-transfer-talks-planned-amid-liverpool-links": {
-    "title": "Meeting in next few days: Liverpool transfer target available as Premier League “preference” revealed",
-    "normalized_title": "meeting in next few days liverpool transfer target available as premier league preference revealed",
-    "source": "CaughtOffside",
-    "published": "2026-12-26T14:24:38+00:00",
-    "sent_at": "2026-12-26T14:31:22.918909+00:00"
   },
   "https://football-italia.net/why-the-2027-serie-a-winter-transfer-window": {
     "title": "Why the 2027 Serie A winter transfer window opens earlier than usual",
@@ -67020,5 +67081,12 @@
     "source": "Football365",
     "published": "2027-01-02T14:12:11+00:00",
     "sent_at": "2027-01-02T14:16:09.969175+00:00"
+  },
+  "https://football-italia.net/chivu-inter-want-to-create-a-legacy": {
+    "title": "Chivu: ‘Inter want to create a legacy, but can’t plan too far ahead’",
+    "normalized_title": "chivu inter want to create a legacy but cant plan too far ahead",
+    "source": "Football Italia",
+    "published": "2027-01-02T14:28:26+00:00",
+    "sent_at": "2027-01-02T14:36:18.913436+00:00"
   }
 }
