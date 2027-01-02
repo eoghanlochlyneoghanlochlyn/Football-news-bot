@@ -33749,32 +33749,60 @@
         "last_reason": "Speculative opinion piece regarding hypothetical transfer interest and its impact on a player."
       },
       "url:https://www.transfermarkt.co.uk/top-20-most-valuable-premier-league-goalkeepers-ranked-trafford-2nd-raya-10th/view/news/493083": {
-        "count": 1,
+        "count": 2,
         "title": "Top 20 most valuable Premier League goalkeepers ranked: Trafford 2nd, Raya 10th",
         "link": "https://www.transfermarkt.co.uk/top-20-most-valuable-premier-league-goalkeepers-ranked-trafford-2nd-raya-10th/view/news/493083",
-        "last_score": 20,
-        "last_reason": "The item is a rankings/lists article without a meaningful news event."
+        "last_score": 25,
+        "last_reason": "Rankings and market value lists without a major breaking news event are excluded."
       },
       "title:top 20 most valuable premier league goalkeepers ranked trafford 2nd raya 10th": {
-        "count": 1,
+        "count": 2,
         "title": "Top 20 most valuable Premier League goalkeepers ranked: Trafford 2nd, Raya 10th",
         "link": "https://www.transfermarkt.co.uk/top-20-most-valuable-premier-league-goalkeepers-ranked-trafford-2nd-raya-10th/view/news/493083",
-        "last_score": 20,
-        "last_reason": "The item is a rankings/lists article without a meaningful news event."
+        "last_score": 25,
+        "last_reason": "Rankings and market value lists without a major breaking news event are excluded."
       },
       "url:https://www.footballfancast.com/spurs-have-better-striker-than-marmoush-boast-hotspur-way": {
-        "count": 1,
+        "count": 2,
         "title": "Spurs already have a better striker than Marmoush brewing at Hotspur Way",
         "link": "https://www.footballfancast.com/spurs-have-better-striker-than-marmoush-boast-hotspur-way",
-        "last_score": 25,
-        "last_reason": "Opinion piece comparing an academy player to a striker, lacking material news."
+        "last_score": 20,
+        "last_reason": "Opinion and speculation regarding academy prospects compared to other players."
       },
       "title:spurs already have a better striker than marmoush brewing at hotspur way": {
-        "count": 1,
+        "count": 2,
         "title": "Spurs already have a better striker than Marmoush brewing at Hotspur Way",
         "link": "https://www.footballfancast.com/spurs-have-better-striker-than-marmoush-boast-hotspur-way",
-        "last_score": 25,
-        "last_reason": "Opinion piece comparing an academy player to a striker, lacking material news."
+        "last_score": 20,
+        "last_reason": "Opinion and speculation regarding academy prospects compared to other players."
+      },
+      "url:https://thehardtackle.com/round-up/2027/01/02/leeds-united-3-1-everton-report-and-player-ratings-as-farkes-men-climb-into-the-top-four": {
+        "count": 1,
+        "title": "Leeds United 3-1 Everton: Report and Player Ratings as Farke’s men climb into the top four",
+        "link": "https://thehardtackle.com/round-up/2027/01/02/leeds-united-3-1-everton-report-and-player-ratings-as-farkes-men-climb-into-the-top-four",
+        "last_score": 30,
+        "last_reason": "Match report containing player ratings, which is excluded from publication."
+      },
+      "title:leeds united 3-1 everton report and player ratings as farkes men climb into the top four": {
+        "count": 1,
+        "title": "Leeds United 3-1 Everton: Report and Player Ratings as Farke’s men climb into the top four",
+        "link": "https://thehardtackle.com/round-up/2027/01/02/leeds-united-3-1-everton-report-and-player-ratings-as-farkes-men-climb-into-the-top-four",
+        "last_score": 30,
+        "last_reason": "Match report containing player ratings, which is excluded from publication."
+      },
+      "url:https://frenchfootballweekly.com/2027/01/02/big-news-for-the-champions-league": {
+        "count": 1,
+        "title": "Big news for the Champions League!",
+        "link": "https://frenchfootballweekly.com/2027/01/02/big-news-for-the-champions-league",
+        "last_score": 20,
+        "last_reason": "Summary is too vague and lacks substantial factual details about the Champions League development."
+      },
+      "title:big news for the champions league": {
+        "count": 1,
+        "title": "Big news for the Champions League!",
+        "link": "https://frenchfootballweekly.com/2027/01/02/big-news-for-the-champions-league",
+        "last_score": 20,
+        "last_reason": "Summary is too vague and lacks substantial factual details about the Champions League development."
       }
     },
     "blacklist": {
@@ -61899,6 +61927,30 @@
         "link": "https://www.footballfancast.com/liverpool-interest-premier-league-lewis-skelly-bad-news-for-mac-allister",
         "rejections": 2,
         "reason": "Speculative opinion piece regarding hypothetical transfer interest and its impact on a player."
+      },
+      "url:https://www.transfermarkt.co.uk/top-20-most-valuable-premier-league-goalkeepers-ranked-trafford-2nd-raya-10th/view/news/493083": {
+        "title": "Top 20 most valuable Premier League goalkeepers ranked: Trafford 2nd, Raya 10th",
+        "link": "https://www.transfermarkt.co.uk/top-20-most-valuable-premier-league-goalkeepers-ranked-trafford-2nd-raya-10th/view/news/493083",
+        "rejections": 2,
+        "reason": "Rankings and market value lists without a major breaking news event are excluded."
+      },
+      "title:top 20 most valuable premier league goalkeepers ranked trafford 2nd raya 10th": {
+        "title": "Top 20 most valuable Premier League goalkeepers ranked: Trafford 2nd, Raya 10th",
+        "link": "https://www.transfermarkt.co.uk/top-20-most-valuable-premier-league-goalkeepers-ranked-trafford-2nd-raya-10th/view/news/493083",
+        "rejections": 2,
+        "reason": "Rankings and market value lists without a major breaking news event are excluded."
+      },
+      "url:https://www.footballfancast.com/spurs-have-better-striker-than-marmoush-boast-hotspur-way": {
+        "title": "Spurs already have a better striker than Marmoush brewing at Hotspur Way",
+        "link": "https://www.footballfancast.com/spurs-have-better-striker-than-marmoush-boast-hotspur-way",
+        "rejections": 2,
+        "reason": "Opinion and speculation regarding academy prospects compared to other players."
+      },
+      "title:spurs already have a better striker than marmoush brewing at hotspur way": {
+        "title": "Spurs already have a better striker than Marmoush brewing at Hotspur Way",
+        "link": "https://www.footballfancast.com/spurs-have-better-striker-than-marmoush-boast-hotspur-way",
+        "rejections": 2,
+        "reason": "Opinion and speculation regarding academy prospects compared to other players."
       }
     }
   },
