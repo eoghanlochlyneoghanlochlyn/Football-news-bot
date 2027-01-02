@@ -33777,32 +33777,32 @@
         "last_reason": "Opinion and speculation regarding academy prospects compared to other players."
       },
       "url:https://thehardtackle.com/round-up/2027/01/02/leeds-united-3-1-everton-report-and-player-ratings-as-farkes-men-climb-into-the-top-four": {
-        "count": 1,
+        "count": 2,
         "title": "Leeds United 3-1 Everton: Report and Player Ratings as Farke’s men climb into the top four",
         "link": "https://thehardtackle.com/round-up/2027/01/02/leeds-united-3-1-everton-report-and-player-ratings-as-farkes-men-climb-into-the-top-four",
         "last_score": 30,
-        "last_reason": "Match report containing player ratings, which is excluded from publication."
+        "last_reason": "Routine match report and player ratings which do not meet the criteria for major news."
       },
       "title:leeds united 3-1 everton report and player ratings as farkes men climb into the top four": {
-        "count": 1,
+        "count": 2,
         "title": "Leeds United 3-1 Everton: Report and Player Ratings as Farke’s men climb into the top four",
         "link": "https://thehardtackle.com/round-up/2027/01/02/leeds-united-3-1-everton-report-and-player-ratings-as-farkes-men-climb-into-the-top-four",
         "last_score": 30,
-        "last_reason": "Match report containing player ratings, which is excluded from publication."
+        "last_reason": "Routine match report and player ratings which do not meet the criteria for major news."
       },
       "url:https://frenchfootballweekly.com/2027/01/02/big-news-for-the-champions-league": {
-        "count": 1,
+        "count": 2,
         "title": "Big news for the Champions League!",
         "link": "https://frenchfootballweekly.com/2027/01/02/big-news-for-the-champions-league",
-        "last_score": 20,
-        "last_reason": "Summary is too vague and lacks substantial factual details about the Champions League development."
+        "last_score": 40,
+        "last_reason": "Vague summary lacking specific factual details about a Champions League development."
       },
       "title:big news for the champions league": {
-        "count": 1,
+        "count": 2,
         "title": "Big news for the Champions League!",
         "link": "https://frenchfootballweekly.com/2027/01/02/big-news-for-the-champions-league",
-        "last_score": 20,
-        "last_reason": "Summary is too vague and lacks substantial factual details about the Champions League development."
+        "last_score": 40,
+        "last_reason": "Vague summary lacking specific factual details about a Champions League development."
       }
     },
     "blacklist": {
@@ -61951,15 +61951,32 @@
         "link": "https://www.footballfancast.com/spurs-have-better-striker-than-marmoush-boast-hotspur-way",
         "rejections": 2,
         "reason": "Opinion and speculation regarding academy prospects compared to other players."
+      },
+      "url:https://thehardtackle.com/round-up/2027/01/02/leeds-united-3-1-everton-report-and-player-ratings-as-farkes-men-climb-into-the-top-four": {
+        "title": "Leeds United 3-1 Everton: Report and Player Ratings as Farke’s men climb into the top four",
+        "link": "https://thehardtackle.com/round-up/2027/01/02/leeds-united-3-1-everton-report-and-player-ratings-as-farkes-men-climb-into-the-top-four",
+        "rejections": 2,
+        "reason": "Routine match report and player ratings which do not meet the criteria for major news."
+      },
+      "title:leeds united 3-1 everton report and player ratings as farkes men climb into the top four": {
+        "title": "Leeds United 3-1 Everton: Report and Player Ratings as Farke’s men climb into the top four",
+        "link": "https://thehardtackle.com/round-up/2027/01/02/leeds-united-3-1-everton-report-and-player-ratings-as-farkes-men-climb-into-the-top-four",
+        "rejections": 2,
+        "reason": "Routine match report and player ratings which do not meet the criteria for major news."
+      },
+      "url:https://frenchfootballweekly.com/2027/01/02/big-news-for-the-champions-league": {
+        "title": "Big news for the Champions League!",
+        "link": "https://frenchfootballweekly.com/2027/01/02/big-news-for-the-champions-league",
+        "rejections": 2,
+        "reason": "Vague summary lacking specific factual details about a Champions League development."
+      },
+      "title:big news for the champions league": {
+        "title": "Big news for the Champions League!",
+        "link": "https://frenchfootballweekly.com/2027/01/02/big-news-for-the-champions-league",
+        "rejections": 2,
+        "reason": "Vague summary lacking specific factual details about a Champions League development."
       }
     }
-  },
-  "https://frenchfootballweekly.com/2026/12/26/senegal-the-cas-case-turns-into-controversy": {
-    "title": "Senegal, the CAS case turns into controversy",
-    "normalized_title": "senegal the cas case turns into controversy",
-    "source": "French Football Weekly",
-    "published": "2026-12-26T07:20:20+00:00",
-    "sent_at": "2026-12-26T07:21:06.080441+00:00"
   },
   "https://www.caughtoffside.com/2026/12/26/manchester-city-likely-punishment-for-charges-in-february": {
     "title": "“There’s an expectation…” – Journalist reveals when Man City will be handed devastating punishment",
