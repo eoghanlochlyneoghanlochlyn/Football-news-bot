@@ -34519,18 +34519,18 @@
         "last_reason": "Recycled transfer speculation and commentary on potential January targets without a confirmed bid or deal."
       },
       "url:https://www.caughtoffside.com/2027/01/02/man-united-tipped-for-conor-gallagher-transfer": {
-        "count": 1,
+        "count": 2,
         "title": "Man United tipped as potential suitors for £35m Tottenham star",
         "link": "https://www.caughtoffside.com/2027/01/02/man-united-tipped-for-conor-gallagher-transfer",
-        "last_score": 43,
-        "last_reason": "Unsupported transfer speculation and opinion from a blog source regarding potential interest in a player."
+        "last_score": 38,
+        "last_reason": "Routine transfer speculation and pundit opinion without an official bid or agreement."
       },
       "title:man united tipped as potential suitors for £35m tottenham star": {
-        "count": 1,
+        "count": 2,
         "title": "Man United tipped as potential suitors for £35m Tottenham star",
         "link": "https://www.caughtoffside.com/2027/01/02/man-united-tipped-for-conor-gallagher-transfer",
-        "last_score": 43,
-        "last_reason": "Unsupported transfer speculation and opinion from a blog source regarding potential interest in a player."
+        "last_score": 38,
+        "last_reason": "Routine transfer speculation and pundit opinion without an official bid or agreement."
       }
     },
     "blacklist": {
@@ -63303,6 +63303,18 @@
         "link": "https://www.football365.com/news/fabrizio-romano-man-utd-dusan-vlahovic-jean-philippe-mateta-january",
         "rejections": 2,
         "reason": "Recycled transfer speculation and commentary on potential January targets without a confirmed bid or deal."
+      },
+      "url:https://www.caughtoffside.com/2027/01/02/man-united-tipped-for-conor-gallagher-transfer": {
+        "title": "Man United tipped as potential suitors for £35m Tottenham star",
+        "link": "https://www.caughtoffside.com/2027/01/02/man-united-tipped-for-conor-gallagher-transfer",
+        "rejections": 2,
+        "reason": "Routine transfer speculation and pundit opinion without an official bid or agreement."
+      },
+      "title:man united tipped as potential suitors for £35m tottenham star": {
+        "title": "Man United tipped as potential suitors for £35m Tottenham star",
+        "link": "https://www.caughtoffside.com/2027/01/02/man-united-tipped-for-conor-gallagher-transfer",
+        "rejections": 2,
+        "reason": "Routine transfer speculation and pundit opinion without an official bid or agreement."
       }
     }
   },
