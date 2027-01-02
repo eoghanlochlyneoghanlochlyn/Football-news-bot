@@ -35107,18 +35107,18 @@
         "last_reason": "Vague transfer speculation linking a player with a club move based on general interest."
       },
       "url:https://www.caughtoffside.com/2027/01/02/rayan-cherki-manchester-city-january-exit-premier-league-rivals": {
-        "count": 1,
+        "count": 2,
         "title": "‘This could get messy’: Man City star reportedly wants January exit and is open to joining Premier League rival",
         "link": "https://www.caughtoffside.com/2027/01/02/rayan-cherki-manchester-city-january-exit-premier-league-rivals",
-        "last_score": 68,
-        "last_reason": "Relies on unverified social media claims and speculation regarding a player wanting a mid-season exit."
+        "last_score": 53,
+        "last_reason": "Relies on unverified social media claims and routine transfer speculation about a potential January exit."
       },
       "title:this could get messy man city star reportedly wants january exit and is open to joining premier league rival": {
-        "count": 1,
+        "count": 2,
         "title": "‘This could get messy’: Man City star reportedly wants January exit and is open to joining Premier League rival",
         "link": "https://www.caughtoffside.com/2027/01/02/rayan-cherki-manchester-city-january-exit-premier-league-rivals",
-        "last_score": 68,
-        "last_reason": "Relies on unverified social media claims and speculation regarding a player wanting a mid-season exit."
+        "last_score": 53,
+        "last_reason": "Relies on unverified social media claims and routine transfer speculation about a potential January exit."
       },
       "url:https://www.caughtoffside.com/2027/01/02/crystal-palace-given-price-for-baris-alper-yilmaz-transfer": {
         "count": 2,
@@ -35135,18 +35135,18 @@
         "last_reason": "Routine transfer speculation regarding a quoted price tag and speculative interest from Crystal Palace."
       },
       "url:https://frenchfootballweekly.com/2027/01/02/french-team-a-fight-between-two-executives-revealed": {
-        "count": 1,
+        "count": 2,
         "title": "French team, a fight between two executives revealed",
         "link": "https://frenchfootballweekly.com/2027/01/02/french-team-a-fight-between-two-executives-revealed",
-        "last_score": 40,
-        "last_reason": "An anecdote about an old youth-academy altercation from years ago, lacking current news significance."
+        "last_score": 30,
+        "last_reason": "Describes an old personal altercation from when players were 16 years old, lacking current news value."
       },
       "title:french team a fight between two executives revealed": {
-        "count": 1,
+        "count": 2,
         "title": "French team, a fight between two executives revealed",
         "link": "https://frenchfootballweekly.com/2027/01/02/french-team-a-fight-between-two-executives-revealed",
-        "last_score": 40,
-        "last_reason": "An anecdote about an old youth-academy altercation from years ago, lacking current news significance."
+        "last_score": 30,
+        "last_reason": "Describes an old personal altercation from when players were 16 years old, lacking current news value."
       }
     },
     "blacklist": {
@@ -64411,6 +64411,30 @@
         "link": "https://www.caughtoffside.com/2027/01/02/crystal-palace-given-price-for-baris-alper-yilmaz-transfer",
         "rejections": 2,
         "reason": "Routine transfer speculation regarding a quoted price tag and speculative interest from Crystal Palace."
+      },
+      "url:https://www.caughtoffside.com/2027/01/02/rayan-cherki-manchester-city-january-exit-premier-league-rivals": {
+        "title": "‘This could get messy’: Man City star reportedly wants January exit and is open to joining Premier League rival",
+        "link": "https://www.caughtoffside.com/2027/01/02/rayan-cherki-manchester-city-january-exit-premier-league-rivals",
+        "rejections": 2,
+        "reason": "Relies on unverified social media claims and routine transfer speculation about a potential January exit."
+      },
+      "title:this could get messy man city star reportedly wants january exit and is open to joining premier league rival": {
+        "title": "‘This could get messy’: Man City star reportedly wants January exit and is open to joining Premier League rival",
+        "link": "https://www.caughtoffside.com/2027/01/02/rayan-cherki-manchester-city-january-exit-premier-league-rivals",
+        "rejections": 2,
+        "reason": "Relies on unverified social media claims and routine transfer speculation about a potential January exit."
+      },
+      "url:https://frenchfootballweekly.com/2027/01/02/french-team-a-fight-between-two-executives-revealed": {
+        "title": "French team, a fight between two executives revealed",
+        "link": "https://frenchfootballweekly.com/2027/01/02/french-team-a-fight-between-two-executives-revealed",
+        "rejections": 2,
+        "reason": "Describes an old personal altercation from when players were 16 years old, lacking current news value."
+      },
+      "title:french team a fight between two executives revealed": {
+        "title": "French team, a fight between two executives revealed",
+        "link": "https://frenchfootballweekly.com/2027/01/02/french-team-a-fight-between-two-executives-revealed",
+        "rejections": 2,
+        "reason": "Describes an old personal altercation from when players were 16 years old, lacking current news value."
       }
     }
   },
