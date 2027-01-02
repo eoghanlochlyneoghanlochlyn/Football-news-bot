@@ -34239,18 +34239,32 @@
         "last_reason": "The summary only contains speculation and predictions by a journalist regarding future deals and player retention without any confirmed agreements or bids."
       },
       "url:https://bulinews.com/koln-reportedly-expect-offers-65m-more-for-said-mala": {
-        "count": 1,
+        "count": 2,
         "title": "Köln reportedly expect offers of €65m or more for Said El Mala in summer",
         "link": "https://bulinews.com/koln-reportedly-expect-offers-65m-more-for-said-mala",
-        "last_score": 40,
-        "last_reason": "The item discusses speculative future valuation and summer transfer expectations rather than a concrete offer, signed contract, or decisive negotiation."
+        "last_score": 45,
+        "last_reason": "Routine speculative report about potential future summer transfer valuations without a concrete offer or agreement."
       },
       "title:köln reportedly expect offers of €65m or more for said el mala in summer": {
-        "count": 1,
+        "count": 2,
         "title": "Köln reportedly expect offers of €65m or more for Said El Mala in summer",
         "link": "https://bulinews.com/koln-reportedly-expect-offers-65m-more-for-said-mala",
+        "last_score": 45,
+        "last_reason": "Routine speculative report about potential future summer transfer valuations without a concrete offer or agreement."
+      },
+      "url:https://frenchfootballweekly.com/2027/01/02/targeted-by-ol-youssouf-fofana-is-snatching-everything-from-sevilla-fc": {
+        "count": 1,
+        "title": "Targeted by OL, Youssouf Fofana is snatching everything from Sevilla FC!",
+        "link": "https://frenchfootballweekly.com/2027/01/02/targeted-by-ol-youssouf-fofana-is-snatching-everything-from-sevilla-fc",
         "last_score": 40,
-        "last_reason": "The item discusses speculative future valuation and summer transfer expectations rather than a concrete offer, signed contract, or decisive negotiation."
+        "last_reason": "Vague transfer speculation and general commentary regarding interest from Lyon and Sevilla without substantial news of a confirmed deal."
+      },
+      "title:targeted by ol youssouf fofana is snatching everything from sevilla fc": {
+        "count": 1,
+        "title": "Targeted by OL, Youssouf Fofana is snatching everything from Sevilla FC!",
+        "link": "https://frenchfootballweekly.com/2027/01/02/targeted-by-ol-youssouf-fofana-is-snatching-everything-from-sevilla-fc",
+        "last_score": 40,
+        "last_reason": "Vague transfer speculation and general commentary regarding interest from Lyon and Sevilla without substantial news of a confirmed deal."
       }
     },
     "blacklist": {
@@ -62795,6 +62809,18 @@
         "link": "https://www.football365.com/news/romano-predicts-liverpool-here-we-go-soon-bid-launched-second-deal-midfielder-wants-move",
         "rejections": 2,
         "reason": "The summary only contains speculation and predictions by a journalist regarding future deals and player retention without any confirmed agreements or bids."
+      },
+      "url:https://bulinews.com/koln-reportedly-expect-offers-65m-more-for-said-mala": {
+        "title": "Köln reportedly expect offers of €65m or more for Said El Mala in summer",
+        "link": "https://bulinews.com/koln-reportedly-expect-offers-65m-more-for-said-mala",
+        "rejections": 2,
+        "reason": "Routine speculative report about potential future summer transfer valuations without a concrete offer or agreement."
+      },
+      "title:köln reportedly expect offers of €65m or more for said el mala in summer": {
+        "title": "Köln reportedly expect offers of €65m or more for Said El Mala in summer",
+        "link": "https://bulinews.com/koln-reportedly-expect-offers-65m-more-for-said-mala",
+        "rejections": 2,
+        "reason": "Routine speculative report about potential future summer transfer valuations without a concrete offer or agreement."
       }
     }
   },
@@ -65247,5 +65273,12 @@
     "source": "Football Italia",
     "published": "2027-01-02T10:08:22+00:00",
     "sent_at": "2027-01-02T10:11:25.733415+00:00"
+  },
+  "https://as.com/futbol/primera/sin-trent-boost-para-cestero-f202701-n": {
+    "title": "Sin Trent, ‘boost’ para Cestero",
+    "normalized_title": "sin trent boost para cestero",
+    "source": "AS - Real Madrid",
+    "published": "2027-01-02T10:18:02+00:00",
+    "sent_at": "2027-01-02T10:21:31.954787+00:00"
   }
 }
