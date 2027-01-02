@@ -35233,18 +35233,18 @@
         "last_reason": "Routine watch guide and streaming information."
       },
       "url:https://football-italia.net/chivu-inter-want-to-create-a-legacy": {
-        "count": 1,
+        "count": 2,
         "title": "Chivu: ‘Inter want to create a legacy, but can’t plan too far ahead’",
         "link": "https://football-italia.net/chivu-inter-want-to-create-a-legacy",
-        "last_score": 48,
-        "last_reason": "Routine pre-match press conference with standard team updates, though it mentions Calhanoglu returning from injury, it is part of a routine presser."
+        "last_score": 68,
+        "last_reason": "Routine pre-match press conference quotes, though it mentions Calhanoglu returning from injury."
       },
       "title:chivu inter want to create a legacy but cant plan too far ahead": {
-        "count": 1,
+        "count": 2,
         "title": "Chivu: ‘Inter want to create a legacy, but can’t plan too far ahead’",
         "link": "https://football-italia.net/chivu-inter-want-to-create-a-legacy",
-        "last_score": 48,
-        "last_reason": "Routine pre-match press conference with standard team updates, though it mentions Calhanoglu returning from injury, it is part of a routine presser."
+        "last_score": 68,
+        "last_reason": "Routine pre-match press conference quotes, though it mentions Calhanoglu returning from injury."
       },
       "url:https://www.101greatgoals.com/match-reports/brighton-4-2-manchester-united-report-result-goals": {
         "count": 2,
@@ -35275,18 +35275,18 @@
         "last_reason": "Speculative transfer report regarding potential loan moves without a confirmed deal or official agreement."
       },
       "url:https://www.football365.com/news/liverpool-takeover-expert-huge-400m-signings-claim-jeff-bezos-tipped-buy-fsg-out": {
-        "count": 1,
+        "count": 2,
         "title": "Liverpool takeover: Expert makes huge ‘£400m on signings’ claim as Jeff Bezos tipped to buy FSG out",
         "link": "https://www.football365.com/news/liverpool-takeover-expert-huge-400m-signings-claim-jeff-bezos-tipped-buy-fsg-out",
-        "last_score": 58,
-        "last_reason": "Speculative expert claim and tip regarding a potential takeover rather than a confirmed corporate transaction."
+        "last_score": 48,
+        "last_reason": "Speculative expert claim and tip about a potential club takeover rather than a confirmed development."
       },
       "title:liverpool takeover expert makes huge £400m on signings claim as jeff bezos tipped to buy fsg out": {
-        "count": 1,
+        "count": 2,
         "title": "Liverpool takeover: Expert makes huge ‘£400m on signings’ claim as Jeff Bezos tipped to buy FSG out",
         "link": "https://www.football365.com/news/liverpool-takeover-expert-huge-400m-signings-claim-jeff-bezos-tipped-buy-fsg-out",
-        "last_score": 58,
-        "last_reason": "Speculative expert claim and tip regarding a potential takeover rather than a confirmed corporate transaction."
+        "last_score": 48,
+        "last_reason": "Speculative expert claim and tip about a potential club takeover rather than a confirmed development."
       }
     },
     "blacklist": {
@@ -64659,6 +64659,30 @@
         "link": "https://www.football365.com/news/rafael-benitez-three-pundits-blast-ipswich-town-appointment-perfect-alternative",
         "rejections": 2,
         "reason": "Pundit commentary on a manager appointment does not represent an official club announcement or decisive negotiation."
+      },
+      "url:https://football-italia.net/chivu-inter-want-to-create-a-legacy": {
+        "title": "Chivu: ‘Inter want to create a legacy, but can’t plan too far ahead’",
+        "link": "https://football-italia.net/chivu-inter-want-to-create-a-legacy",
+        "rejections": 2,
+        "reason": "Routine pre-match press conference quotes, though it mentions Calhanoglu returning from injury."
+      },
+      "title:chivu inter want to create a legacy but cant plan too far ahead": {
+        "title": "Chivu: ‘Inter want to create a legacy, but can’t plan too far ahead’",
+        "link": "https://football-italia.net/chivu-inter-want-to-create-a-legacy",
+        "rejections": 2,
+        "reason": "Routine pre-match press conference quotes, though it mentions Calhanoglu returning from injury."
+      },
+      "url:https://www.football365.com/news/liverpool-takeover-expert-huge-400m-signings-claim-jeff-bezos-tipped-buy-fsg-out": {
+        "title": "Liverpool takeover: Expert makes huge ‘£400m on signings’ claim as Jeff Bezos tipped to buy FSG out",
+        "link": "https://www.football365.com/news/liverpool-takeover-expert-huge-400m-signings-claim-jeff-bezos-tipped-buy-fsg-out",
+        "rejections": 2,
+        "reason": "Speculative expert claim and tip about a potential club takeover rather than a confirmed development."
+      },
+      "title:liverpool takeover expert makes huge £400m on signings claim as jeff bezos tipped to buy fsg out": {
+        "title": "Liverpool takeover: Expert makes huge ‘£400m on signings’ claim as Jeff Bezos tipped to buy FSG out",
+        "link": "https://www.football365.com/news/liverpool-takeover-expert-huge-400m-signings-claim-jeff-bezos-tipped-buy-fsg-out",
+        "rejections": 2,
+        "reason": "Speculative expert claim and tip about a potential club takeover rather than a confirmed development."
       }
     }
   },
@@ -67216,5 +67240,19 @@
     "source": "Football Italia",
     "published": "2027-01-02T14:28:26+00:00",
     "sent_at": "2027-01-02T14:36:18.913436+00:00"
+  },
+  "https://www.caughtoffside.com/2027/01/02/leeds-united-harvey-elliott-transfer": {
+    "title": "Deal close: Leeds United on alert for opportunity to sign Liverpool playmaker",
+    "normalized_title": "deal close leeds united on alert for opportunity to sign liverpool playmaker",
+    "source": "CaughtOffside",
+    "published": "2027-01-02T14:46:13+00:00",
+    "sent_at": "2027-01-02T14:56:08.934475+00:00"
+  },
+  "https://www.football365.com/news/kenan-yildiz-agrees-personal-terms-picking-between-arsenal-psg": {
+    "title": "Kenan Yildiz AGREES personal terms after picking between Arsenal and PSG",
+    "normalized_title": "kenan yildiz agrees personal terms after picking between arsenal and psg",
+    "source": "Football365",
+    "published": "2027-01-02T14:51:37+00:00",
+    "sent_at": "2027-01-02T14:56:15.566853+00:00"
   }
 }
