@@ -35387,18 +35387,18 @@
         "last_reason": "Vague transfer contact report regarding Bayern Munich and Liverpool's Rio Ngumoha without a completed deal or bid."
       },
       "url:https://www.bbc.co.uk/sport/football/videos/c64gg2kp5rwvo": {
-        "count": 1,
+        "count": 2,
         "title": "Pochettino sees 'a lot of positives' despite Brighton defeat",
         "link": "https://www.bbc.co.uk/sport/football/videos/c64gg2kp5rwvo",
-        "last_score": 45,
-        "last_reason": "Routine post-match manager quotes and reaction following a defeat."
+        "last_score": 40,
+        "last_reason": "Routine post-match manager quotes and reaction following a standard league defeat."
       },
       "title:pochettino sees a lot of positives despite brighton defeat": {
-        "count": 1,
+        "count": 2,
         "title": "Pochettino sees 'a lot of positives' despite Brighton defeat",
         "link": "https://www.bbc.co.uk/sport/football/videos/c64gg2kp5rwvo",
-        "last_score": 45,
-        "last_reason": "Routine post-match manager quotes and reaction following a defeat."
+        "last_score": 40,
+        "last_reason": "Routine post-match manager quotes and reaction following a standard league defeat."
       }
     },
     "blacklist": {
@@ -64855,6 +64855,18 @@
         "link": "https://www.caughtoffside.com/2027/01/02/marcus-rashford-brighton-performance-manchester-united-transfer-stance",
         "rejections": 2,
         "reason": "Generic player performance analysis and opinion piece following a match."
+      },
+      "url:https://www.bbc.co.uk/sport/football/videos/c64gg2kp5rwvo": {
+        "title": "Pochettino sees 'a lot of positives' despite Brighton defeat",
+        "link": "https://www.bbc.co.uk/sport/football/videos/c64gg2kp5rwvo",
+        "rejections": 2,
+        "reason": "Routine post-match manager quotes and reaction following a standard league defeat."
+      },
+      "title:pochettino sees a lot of positives despite brighton defeat": {
+        "title": "Pochettino sees 'a lot of positives' despite Brighton defeat",
+        "link": "https://www.bbc.co.uk/sport/football/videos/c64gg2kp5rwvo",
+        "rejections": 2,
+        "reason": "Routine post-match manager quotes and reaction following a standard league defeat."
       }
     }
   },
