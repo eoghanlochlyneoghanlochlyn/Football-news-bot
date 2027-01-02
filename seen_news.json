@@ -34085,18 +34085,32 @@
         "last_reason": "Routine match preview containing probable line-ups and where to watch information, which is excluded by editorial rules."
       },
       "url:https://frenchfootballweekly.com/2027/01/02/juventus-the-three-reasons-to-believe-in-the-transfer-of-kenan-yildiz-to-psg": {
-        "count": 1,
+        "count": 2,
         "title": "Juventus: the three reasons to believe in the transfer of Kenan Yildiz to PSG",
         "link": "https://frenchfootballweekly.com/2027/01/02/juventus-the-three-reasons-to-believe-in-the-transfer-of-kenan-yildiz-to-psg",
         "last_score": 68,
-        "last_reason": "Discusses speculative reasons behind a potential transfer of Kenan Yildiz to PSG without adding decisive new negotiation facts compared to other reports."
+        "last_reason": "Analytical breakdown of ongoing transfer speculation without providing definitive new agreement facts."
       },
       "title:juventus the three reasons to believe in the transfer of kenan yildiz to psg": {
-        "count": 1,
+        "count": 2,
         "title": "Juventus: the three reasons to believe in the transfer of Kenan Yildiz to PSG",
         "link": "https://frenchfootballweekly.com/2027/01/02/juventus-the-three-reasons-to-believe-in-the-transfer-of-kenan-yildiz-to-psg",
         "last_score": 68,
-        "last_reason": "Discusses speculative reasons behind a potential transfer of Kenan Yildiz to PSG without adding decisive new negotiation facts compared to other reports."
+        "last_reason": "Analytical breakdown of ongoing transfer speculation without providing definitive new agreement facts."
+      },
+      "url:https://as.com/futbol/primera/salinas-acepta-renovar-con-el-racing-f202701-n": {
+        "count": 1,
+        "title": "Salinas acepta renovar con el Racing",
+        "link": "https://as.com/futbol/primera/salinas-acepta-renovar-con-el-racing-f202701-n",
+        "last_score": 50,
+        "last_reason": "Routine contract extension for a youth product at a lower-profile club, lacking broad international news significance."
+      },
+      "title:salinas acepta renovar con el racing": {
+        "count": 1,
+        "title": "Salinas acepta renovar con el Racing",
+        "link": "https://as.com/futbol/primera/salinas-acepta-renovar-con-el-racing-f202701-n",
+        "last_score": 50,
+        "last_reason": "Routine contract extension for a youth product at a lower-profile club, lacking broad international news significance."
       }
     },
     "blacklist": {
@@ -62509,6 +62523,18 @@
         "link": "https://as.com/futbol/primera/al-madrid-le-vale-con-lo-que-hay-f202701-n",
         "rejections": 2,
         "reason": "The report discusses Real Madrid's internal stance not to enter the transfer market despite injuries, lacking a concrete transfer action or official decision."
+      },
+      "url:https://frenchfootballweekly.com/2027/01/02/juventus-the-three-reasons-to-believe-in-the-transfer-of-kenan-yildiz-to-psg": {
+        "title": "Juventus: the three reasons to believe in the transfer of Kenan Yildiz to PSG",
+        "link": "https://frenchfootballweekly.com/2027/01/02/juventus-the-three-reasons-to-believe-in-the-transfer-of-kenan-yildiz-to-psg",
+        "rejections": 2,
+        "reason": "Analytical breakdown of ongoing transfer speculation without providing definitive new agreement facts."
+      },
+      "title:juventus the three reasons to believe in the transfer of kenan yildiz to psg": {
+        "title": "Juventus: the three reasons to believe in the transfer of Kenan Yildiz to PSG",
+        "link": "https://frenchfootballweekly.com/2027/01/02/juventus-the-three-reasons-to-believe-in-the-transfer-of-kenan-yildiz-to-psg",
+        "rejections": 2,
+        "reason": "Analytical breakdown of ongoing transfer speculation without providing definitive new agreement facts."
       }
     }
   },
