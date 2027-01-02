@@ -35093,18 +35093,46 @@
         "last_reason": "Routine transfer interest and speculation regarding Tottenham joining the race for Yeremay Hernandez."
       },
       "url:https://thehardtackle.com/transfer-news/2027/01/02/coventry-city-line-up-tammy-abraham-move-as-frank-lampard-eyes-reunion": {
-        "count": 1,
+        "count": 2,
         "title": "Coventry City line up Tammy Abraham move as Frank Lampard eyes reunion",
         "link": "https://thehardtackle.com/transfer-news/2027/01/02/coventry-city-line-up-tammy-abraham-move-as-frank-lampard-eyes-reunion",
         "last_score": 40,
-        "last_reason": "Speculative transfer link between Coventry City and Tammy Abraham based on manager reunion interest."
+        "last_reason": "Vague transfer speculation linking a player with a club move based on general interest."
       },
       "title:coventry city line up tammy abraham move as frank lampard eyes reunion": {
-        "count": 1,
+        "count": 2,
         "title": "Coventry City line up Tammy Abraham move as Frank Lampard eyes reunion",
         "link": "https://thehardtackle.com/transfer-news/2027/01/02/coventry-city-line-up-tammy-abraham-move-as-frank-lampard-eyes-reunion",
         "last_score": 40,
-        "last_reason": "Speculative transfer link between Coventry City and Tammy Abraham based on manager reunion interest."
+        "last_reason": "Vague transfer speculation linking a player with a club move based on general interest."
+      },
+      "url:https://www.caughtoffside.com/2027/01/02/rayan-cherki-manchester-city-january-exit-premier-league-rivals": {
+        "count": 1,
+        "title": "‘This could get messy’: Man City star reportedly wants January exit and is open to joining Premier League rival",
+        "link": "https://www.caughtoffside.com/2027/01/02/rayan-cherki-manchester-city-january-exit-premier-league-rivals",
+        "last_score": 68,
+        "last_reason": "Relies on unverified social media claims and speculation regarding a player wanting a mid-season exit."
+      },
+      "title:this could get messy man city star reportedly wants january exit and is open to joining premier league rival": {
+        "count": 1,
+        "title": "‘This could get messy’: Man City star reportedly wants January exit and is open to joining Premier League rival",
+        "link": "https://www.caughtoffside.com/2027/01/02/rayan-cherki-manchester-city-january-exit-premier-league-rivals",
+        "last_score": 68,
+        "last_reason": "Relies on unverified social media claims and speculation regarding a player wanting a mid-season exit."
+      },
+      "url:https://www.caughtoffside.com/2027/01/02/crystal-palace-given-price-for-baris-alper-yilmaz-transfer": {
+        "count": 1,
+        "title": "Crystal Palace quoted £35m transfer fee for goal-scoring winger",
+        "link": "https://www.caughtoffside.com/2027/01/02/crystal-palace-given-price-for-baris-alper-yilmaz-transfer",
+        "last_score": 50,
+        "last_reason": "Routine transfer valuation report without a confirmed bid or decisive negotiation."
+      },
+      "title:crystal palace quoted £35m transfer fee for goal-scoring winger": {
+        "count": 1,
+        "title": "Crystal Palace quoted £35m transfer fee for goal-scoring winger",
+        "link": "https://www.caughtoffside.com/2027/01/02/crystal-palace-given-price-for-baris-alper-yilmaz-transfer",
+        "last_score": 50,
+        "last_reason": "Routine transfer valuation report without a confirmed bid or decisive negotiation."
       }
     },
     "blacklist": {
@@ -64345,6 +64373,18 @@
         "link": "https://thehardtackle.com/transfer-news/2027/01/02/tottenham-join-race-to-sign-yeremay-hernandez-price-revealed",
         "rejections": 2,
         "reason": "Routine transfer interest and speculation regarding Tottenham joining the race for Yeremay Hernandez."
+      },
+      "url:https://thehardtackle.com/transfer-news/2027/01/02/coventry-city-line-up-tammy-abraham-move-as-frank-lampard-eyes-reunion": {
+        "title": "Coventry City line up Tammy Abraham move as Frank Lampard eyes reunion",
+        "link": "https://thehardtackle.com/transfer-news/2027/01/02/coventry-city-line-up-tammy-abraham-move-as-frank-lampard-eyes-reunion",
+        "rejections": 2,
+        "reason": "Vague transfer speculation linking a player with a club move based on general interest."
+      },
+      "title:coventry city line up tammy abraham move as frank lampard eyes reunion": {
+        "title": "Coventry City line up Tammy Abraham move as Frank Lampard eyes reunion",
+        "link": "https://thehardtackle.com/transfer-news/2027/01/02/coventry-city-line-up-tammy-abraham-move-as-frank-lampard-eyes-reunion",
+        "rejections": 2,
+        "reason": "Vague transfer speculation linking a player with a club move based on general interest."
       }
     }
   },
