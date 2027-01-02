@@ -34631,18 +34631,46 @@
         "last_reason": "Routine training video content and player lightheartedness, lacking news value."
       },
       "url:https://www.football365.com/news/liverpool-interest-real-madrid-alvaro-carreras-real-consider-anfield-move": {
-        "count": 1,
+        "count": 2,
         "title": "Liverpool interest in Real Madrid star is ‘real’ and he’ll ‘consider’ Anfield move",
         "link": "https://www.football365.com/news/liverpool-interest-real-madrid-alvaro-carreras-real-consider-anfield-move",
-        "last_score": 53,
-        "last_reason": "Vague and speculative transfer interest report without a concrete bid or official stance."
+        "last_score": 48,
+        "last_reason": "Routine transfer speculation regarding vague interest in a Real Madrid player."
       },
       "title:liverpool interest in real madrid star is real and hell consider anfield move": {
-        "count": 1,
+        "count": 2,
         "title": "Liverpool interest in Real Madrid star is ‘real’ and he’ll ‘consider’ Anfield move",
         "link": "https://www.football365.com/news/liverpool-interest-real-madrid-alvaro-carreras-real-consider-anfield-move",
-        "last_score": 53,
-        "last_reason": "Vague and speculative transfer interest report without a concrete bid or official stance."
+        "last_score": 48,
+        "last_reason": "Routine transfer speculation regarding vague interest in a Real Madrid player."
+      },
+      "url:https://as.com/futbol/primera/bordalas-el-real-madrid-es-un-equipazo-f202701-n": {
+        "count": 1,
+        "title": "Bordalás: “El Real Madrid es un equipazo”",
+        "link": "https://as.com/futbol/primera/bordalas-el-real-madrid-es-un-equipazo-f202701-n",
+        "last_score": 38,
+        "last_reason": "Routine pre-match press conference quotes and general manager comments."
+      },
+      "title:bordalás el real madrid es un equipazo": {
+        "count": 1,
+        "title": "Bordalás: “El Real Madrid es un equipazo”",
+        "link": "https://as.com/futbol/primera/bordalas-el-real-madrid-es-un-equipazo-f202701-n",
+        "last_score": 38,
+        "last_reason": "Routine pre-match press conference quotes and general manager comments."
+      },
+      "url:https://www.fourfourtwo.com/competition/brentford-vs-crystal-palace-premier-league-2026-27": {
+        "count": 1,
+        "title": "Watch Brentford vs Crystal Palace: Free Streams",
+        "link": "https://www.fourfourtwo.com/competition/brentford-vs-crystal-palace-premier-league-2026-27",
+        "last_score": 10,
+        "last_reason": "Where-to-watch guide and promotional VPN content for a routine match."
+      },
+      "title:watch brentford vs crystal palace free streams": {
+        "count": 1,
+        "title": "Watch Brentford vs Crystal Palace: Free Streams",
+        "link": "https://www.fourfourtwo.com/competition/brentford-vs-crystal-palace-premier-league-2026-27",
+        "last_score": 10,
+        "last_reason": "Where-to-watch guide and promotional VPN content for a routine match."
       }
     },
     "blacklist": {
@@ -63511,6 +63539,18 @@
         "link": "https://as.com/futbol/videos/el-ambiente-en-el-madrid-es-tremendo-vean-esto-de-guler-y-brahim-que-les-hara-estallar-a-carcajadas-f202701-v",
         "rejections": 2,
         "reason": "Routine training video content and player lightheartedness, lacking news value."
+      },
+      "url:https://www.football365.com/news/liverpool-interest-real-madrid-alvaro-carreras-real-consider-anfield-move": {
+        "title": "Liverpool interest in Real Madrid star is ‘real’ and he’ll ‘consider’ Anfield move",
+        "link": "https://www.football365.com/news/liverpool-interest-real-madrid-alvaro-carreras-real-consider-anfield-move",
+        "rejections": 2,
+        "reason": "Routine transfer speculation regarding vague interest in a Real Madrid player."
+      },
+      "title:liverpool interest in real madrid star is real and hell consider anfield move": {
+        "title": "Liverpool interest in Real Madrid star is ‘real’ and he’ll ‘consider’ Anfield move",
+        "link": "https://www.football365.com/news/liverpool-interest-real-madrid-alvaro-carreras-real-consider-anfield-move",
+        "rejections": 2,
+        "reason": "Routine transfer speculation regarding vague interest in a Real Madrid player."
       }
     }
   },
