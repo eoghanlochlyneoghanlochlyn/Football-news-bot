@@ -34377,6 +34377,34 @@
         "link": "https://bulinews.com/bayern-cool-interest-rashford-man-united-stand-firm-transfer-demands",
         "last_score": 68,
         "last_reason": "Speculative report about cooled interest and valuation differences regarding a potential Marcus Rashford transfer."
+      },
+      "url:https://bulinews.com/mainz-closing-wolfsberger-prodigy-niklas-ramsbacher": {
+        "count": 1,
+        "title": "Mainz closing in on Wolfsberger AC prodigy Niklas Ramsbacher",
+        "link": "https://bulinews.com/mainz-closing-wolfsberger-prodigy-niklas-ramsbacher",
+        "last_score": 70,
+        "last_reason": "Reports that Mainz is closing in on Niklas Ramsbacher, lacking a formal completion or official announcement yet."
+      },
+      "title:mainz closing in on wolfsberger ac prodigy niklas ramsbacher": {
+        "count": 1,
+        "title": "Mainz closing in on Wolfsberger AC prodigy Niklas Ramsbacher",
+        "link": "https://bulinews.com/mainz-closing-wolfsberger-prodigy-niklas-ramsbacher",
+        "last_score": 70,
+        "last_reason": "Reports that Mainz is closing in on Niklas Ramsbacher, lacking a formal completion or official announcement yet."
+      },
+      "url:https://www.caughtoffside.com/2027/01/02/arsenal-eye-alex-scott-transfer-as-trio-could-leave": {
+        "count": 1,
+        "title": "£100m star is genuine Arsenal transfer target and casts doubt over future of three Gunners players",
+        "link": "https://www.caughtoffside.com/2027/01/02/arsenal-eye-alex-scott-transfer-as-trio-could-leave",
+        "last_score": 68,
+        "last_reason": "General transfer speculation and links regarding Alex Scott and Arsenal without a concrete bid or official negotiation."
+      },
+      "title:£100m star is genuine arsenal transfer target and casts doubt over future of three gunners players": {
+        "count": 1,
+        "title": "£100m star is genuine Arsenal transfer target and casts doubt over future of three Gunners players",
+        "link": "https://www.caughtoffside.com/2027/01/02/arsenal-eye-alex-scott-transfer-as-trio-could-leave",
+        "last_score": 68,
+        "last_reason": "General transfer speculation and links regarding Alex Scott and Arsenal without a concrete bid or official negotiation."
       }
     },
     "blacklist": {
@@ -65511,5 +65539,12 @@
     "source": "Bulinews",
     "published": "2027-01-02T11:02:00+00:00",
     "sent_at": "2027-01-02T11:06:22.859335+00:00"
+  },
+  "https://www.bbc.co.uk/sport/football/articles/c52ee3v8wdxgo": {
+    "title": "Ipswich reject Forest's bid for defender Davis",
+    "normalized_title": "ipswich reject forests bid for defender davis",
+    "source": "BBC Sport",
+    "published": "2027-01-02T11:11:40+00:00",
+    "sent_at": "2027-01-02T11:16:14.032595+00:00"
   }
 }
