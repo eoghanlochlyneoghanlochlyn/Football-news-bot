@@ -34841,32 +34841,32 @@
         "last_reason": "Matchday starting lineup announcement and routine preview."
       },
       "url:https://www.fourfourtwo.com/competition/watch-sunderland-vs-hull-city-premier-league-2026-27": {
-        "count": 1,
+        "count": 2,
         "title": "How to watch Sunderland vs Hull City: Full broadcast details for Premier League 3pm kick-off",
         "link": "https://www.fourfourtwo.com/competition/watch-sunderland-vs-hull-city-premier-league-2026-27",
-        "last_score": 15,
-        "last_reason": "Routine broadcast guide and watch preview for a match."
+        "last_score": 10,
+        "last_reason": "A routine where-to-watch and streaming guide for a match, which is excluded from publication."
       },
       "title:how to watch sunderland vs hull city full broadcast details for premier league 3pm kick-off": {
-        "count": 1,
+        "count": 2,
         "title": "How to watch Sunderland vs Hull City: Full broadcast details for Premier League 3pm kick-off",
         "link": "https://www.fourfourtwo.com/competition/watch-sunderland-vs-hull-city-premier-league-2026-27",
-        "last_score": 15,
-        "last_reason": "Routine broadcast guide and watch preview for a match."
+        "last_score": 10,
+        "last_reason": "A routine where-to-watch and streaming guide for a match, which is excluded from publication."
       },
       "url:https://www.fourfourtwo.com/person/player/when-youre-in-league-one-for-leyton-orient-you-dont-expect-one-of-your-team-mates-to-go-on-and-win-the-ballon-dor-harry-kanes-former-team-mate-on-the-england-legends-early-days": {
-        "count": 1,
+        "count": 2,
         "title": "Harry Kane’s former team-mate on the England legends' early days",
         "link": "https://www.fourfourtwo.com/person/player/when-youre-in-league-one-for-leyton-orient-you-dont-expect-one-of-your-team-mates-to-go-on-and-win-the-ballon-dor-harry-kanes-former-team-mate-on-the-england-legends-early-days",
-        "last_score": 30,
-        "last_reason": "Retrospective feature and interview about a player's early career rather than current hard news."
+        "last_score": 35,
+        "last_reason": "An evergreen retrospective article about Harry Kane's early career and former teammates, lacking immediate hard news."
       },
       "title:harry kanes former team-mate on the england legends early days": {
-        "count": 1,
+        "count": 2,
         "title": "Harry Kane’s former team-mate on the England legends' early days",
         "link": "https://www.fourfourtwo.com/person/player/when-youre-in-league-one-for-leyton-orient-you-dont-expect-one-of-your-team-mates-to-go-on-and-win-the-ballon-dor-harry-kanes-former-team-mate-on-the-england-legends-early-days",
-        "last_score": 30,
-        "last_reason": "Retrospective feature and interview about a player's early career rather than current hard news."
+        "last_score": 35,
+        "last_reason": "An evergreen retrospective article about Harry Kane's early career and former teammates, lacking immediate hard news."
       }
     },
     "blacklist": {
@@ -63879,6 +63879,30 @@
         "link": "https://football-italia.net/serie-a-official-line-ups-fiorentina-lazio-17",
         "rejections": 2,
         "reason": "Matchday starting lineup announcement and routine preview."
+      },
+      "url:https://www.fourfourtwo.com/competition/watch-sunderland-vs-hull-city-premier-league-2026-27": {
+        "title": "How to watch Sunderland vs Hull City: Full broadcast details for Premier League 3pm kick-off",
+        "link": "https://www.fourfourtwo.com/competition/watch-sunderland-vs-hull-city-premier-league-2026-27",
+        "rejections": 2,
+        "reason": "A routine where-to-watch and streaming guide for a match, which is excluded from publication."
+      },
+      "title:how to watch sunderland vs hull city full broadcast details for premier league 3pm kick-off": {
+        "title": "How to watch Sunderland vs Hull City: Full broadcast details for Premier League 3pm kick-off",
+        "link": "https://www.fourfourtwo.com/competition/watch-sunderland-vs-hull-city-premier-league-2026-27",
+        "rejections": 2,
+        "reason": "A routine where-to-watch and streaming guide for a match, which is excluded from publication."
+      },
+      "url:https://www.fourfourtwo.com/person/player/when-youre-in-league-one-for-leyton-orient-you-dont-expect-one-of-your-team-mates-to-go-on-and-win-the-ballon-dor-harry-kanes-former-team-mate-on-the-england-legends-early-days": {
+        "title": "Harry Kane’s former team-mate on the England legends' early days",
+        "link": "https://www.fourfourtwo.com/person/player/when-youre-in-league-one-for-leyton-orient-you-dont-expect-one-of-your-team-mates-to-go-on-and-win-the-ballon-dor-harry-kanes-former-team-mate-on-the-england-legends-early-days",
+        "rejections": 2,
+        "reason": "An evergreen retrospective article about Harry Kane's early career and former teammates, lacking immediate hard news."
+      },
+      "title:harry kanes former team-mate on the england legends early days": {
+        "title": "Harry Kane’s former team-mate on the England legends' early days",
+        "link": "https://www.fourfourtwo.com/person/player/when-youre-in-league-one-for-leyton-orient-you-dont-expect-one-of-your-team-mates-to-go-on-and-win-the-ballon-dor-harry-kanes-former-team-mate-on-the-england-legends-early-days",
+        "rejections": 2,
+        "reason": "An evergreen retrospective article about Harry Kane's early career and former teammates, lacking immediate hard news."
       }
     }
   },
