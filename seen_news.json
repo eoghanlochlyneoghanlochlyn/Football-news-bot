@@ -35121,18 +35121,18 @@
         "last_reason": "Relies on unverified social media claims and speculation regarding a player wanting a mid-season exit."
       },
       "url:https://www.caughtoffside.com/2027/01/02/crystal-palace-given-price-for-baris-alper-yilmaz-transfer": {
-        "count": 1,
+        "count": 2,
         "title": "Crystal Palace quoted £35m transfer fee for goal-scoring winger",
         "link": "https://www.caughtoffside.com/2027/01/02/crystal-palace-given-price-for-baris-alper-yilmaz-transfer",
         "last_score": 50,
-        "last_reason": "Routine transfer valuation report without a confirmed bid or decisive negotiation."
+        "last_reason": "Routine transfer speculation regarding a quoted price tag and speculative interest from Crystal Palace."
       },
       "title:crystal palace quoted £35m transfer fee for goal-scoring winger": {
-        "count": 1,
+        "count": 2,
         "title": "Crystal Palace quoted £35m transfer fee for goal-scoring winger",
         "link": "https://www.caughtoffside.com/2027/01/02/crystal-palace-given-price-for-baris-alper-yilmaz-transfer",
         "last_score": 50,
-        "last_reason": "Routine transfer valuation report without a confirmed bid or decisive negotiation."
+        "last_reason": "Routine transfer speculation regarding a quoted price tag and speculative interest from Crystal Palace."
       }
     },
     "blacklist": {
@@ -64385,15 +64385,20 @@
         "link": "https://thehardtackle.com/transfer-news/2027/01/02/coventry-city-line-up-tammy-abraham-move-as-frank-lampard-eyes-reunion",
         "rejections": 2,
         "reason": "Vague transfer speculation linking a player with a club move based on general interest."
+      },
+      "url:https://www.caughtoffside.com/2027/01/02/crystal-palace-given-price-for-baris-alper-yilmaz-transfer": {
+        "title": "Crystal Palace quoted £35m transfer fee for goal-scoring winger",
+        "link": "https://www.caughtoffside.com/2027/01/02/crystal-palace-given-price-for-baris-alper-yilmaz-transfer",
+        "rejections": 2,
+        "reason": "Routine transfer speculation regarding a quoted price tag and speculative interest from Crystal Palace."
+      },
+      "title:crystal palace quoted £35m transfer fee for goal-scoring winger": {
+        "title": "Crystal Palace quoted £35m transfer fee for goal-scoring winger",
+        "link": "https://www.caughtoffside.com/2027/01/02/crystal-palace-given-price-for-baris-alper-yilmaz-transfer",
+        "rejections": 2,
+        "reason": "Routine transfer speculation regarding a quoted price tag and speculative interest from Crystal Palace."
       }
     }
-  },
-  "https://www.football365.com/news/five-man-utd-first-team-stars-leave-january-one-condition-revealed-sales-required": {
-    "title": "FIVE Man Utd first-team stars to leave in January on one condition revealed with ‘sales required’",
-    "normalized_title": "five man utd first-team stars to leave in january on one condition revealed with sales required",
-    "source": "Football365",
-    "published": "2026-12-26T14:02:09+00:00",
-    "sent_at": "2026-12-26T14:11:32.706110+00:00"
   },
   "https://www.caughtoffside.com/2026/12/26/alejandro-balde-transfer-talks-planned-amid-liverpool-links": {
     "title": "Meeting in next few days: Liverpool transfer target available as Premier League “preference” revealed",
@@ -66942,5 +66947,12 @@
     "source": "CaughtOffside",
     "published": "2027-01-02T14:04:12+00:00",
     "sent_at": "2027-01-02T14:06:14.833422+00:00"
+  },
+  "https://www.football365.com/news/rafael-benitez-three-pundits-blast-ipswich-town-appointment-perfect-alternative": {
+    "title": "Rafael Benitez: Three pundits blast Ipswich Town for shock appointment as perfect alternative named",
+    "normalized_title": "rafael benitez three pundits blast ipswich town for shock appointment as perfect alternative named",
+    "source": "Football365",
+    "published": "2027-01-02T14:12:11+00:00",
+    "sent_at": "2027-01-02T14:16:09.969175+00:00"
   }
 }
