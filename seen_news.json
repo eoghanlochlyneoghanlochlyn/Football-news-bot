@@ -34155,32 +34155,46 @@
         "last_reason": "Speculative opinion piece tipping Mikel Arteta to leave Arsenal under hypothetical conditions."
       },
       "url:https://www.football-espana.net/2027/01/02/barcelona-plan-a-calm-january-as-yuste-backs-balde-and-lines-up-martin-and-farinas-renewals": {
-        "count": 1,
+        "count": 2,
         "title": "Barcelona plan a calm January as Yuste backs Balde and lines up Martín and Fariñas renewals",
         "link": "https://www.football-espana.net/2027/01/02/barcelona-plan-a-calm-january-as-yuste-backs-balde-and-lines-up-martin-and-farinas-renewals",
         "last_score": 68,
-        "last_reason": "Routine comments from a club official about a quiet transfer window and prioritizing contract renewals do not meet the major news threshold."
+        "last_reason": "Routine update on Barcelona's plans for a quiet January transfer window and prioritizing contract renewals."
       },
       "title:barcelona plan a calm january as yuste backs balde and lines up martín and fariñas renewals": {
-        "count": 1,
+        "count": 2,
         "title": "Barcelona plan a calm January as Yuste backs Balde and lines up Martín and Fariñas renewals",
         "link": "https://www.football-espana.net/2027/01/02/barcelona-plan-a-calm-january-as-yuste-backs-balde-and-lines-up-martin-and-farinas-renewals",
         "last_score": 68,
-        "last_reason": "Routine comments from a club official about a quiet transfer window and prioritizing contract renewals do not meet the major news threshold."
+        "last_reason": "Routine update on Barcelona's plans for a quiet January transfer window and prioritizing contract renewals."
       },
       "url:https://football-italia.net/serie-a-monza-vs-milan-probable-line-ups-2": {
-        "count": 1,
+        "count": 2,
         "title": "Serie A: Monza vs. Milan – Probable line-ups and where to watch on TV",
         "link": "https://football-italia.net/serie-a-monza-vs-milan-probable-line-ups-2",
         "last_score": 58,
-        "last_reason": "This is a routine match preview containing probable line-ups, where-to-watch information, and general fixture context, which are explicitly excluded."
+        "last_reason": "Match preview covering probable lineups and where to watch, which is excluded from publication."
       },
       "title:serie a monza vs milan – probable line-ups and where to watch on tv": {
-        "count": 1,
+        "count": 2,
         "title": "Serie A: Monza vs. Milan – Probable line-ups and where to watch on TV",
         "link": "https://football-italia.net/serie-a-monza-vs-milan-probable-line-ups-2",
         "last_score": 58,
-        "last_reason": "This is a routine match preview containing probable line-ups, where-to-watch information, and general fixture context, which are explicitly excluded."
+        "last_reason": "Match preview covering probable lineups and where to watch, which is excluded from publication."
+      },
+      "url:https://as.com/futbol/videos/la-gran-deuda-del-espanyol-en-el-derbi-catalan-f202701-v": {
+        "count": 1,
+        "title": "La gran ‘deuda’ del Espanyol en el derbi catalán",
+        "link": "https://as.com/futbol/videos/la-gran-deuda-del-espanyol-en-el-derbi-catalan-f202701-v",
+        "last_score": 30,
+        "last_reason": "General match preview and predictions regarding a historical derby stat, lacking concrete news value."
+      },
+      "title:la gran deuda del espanyol en el derbi catalán": {
+        "count": 1,
+        "title": "La gran ‘deuda’ del Espanyol en el derbi catalán",
+        "link": "https://as.com/futbol/videos/la-gran-deuda-del-espanyol-en-el-derbi-catalan-f202701-v",
+        "last_score": 30,
+        "last_reason": "General match preview and predictions regarding a historical derby stat, lacking concrete news value."
       }
     },
     "blacklist": {
@@ -62653,6 +62667,30 @@
         "link": "https://as.com/futbol/primera/salinas-acepta-renovar-con-el-racing-f202701-n",
         "rejections": 2,
         "reason": "Contract renewal for a youth player at Racing de Santander does not meet the major international importance threshold."
+      },
+      "url:https://www.football-espana.net/2027/01/02/barcelona-plan-a-calm-january-as-yuste-backs-balde-and-lines-up-martin-and-farinas-renewals": {
+        "title": "Barcelona plan a calm January as Yuste backs Balde and lines up Martín and Fariñas renewals",
+        "link": "https://www.football-espana.net/2027/01/02/barcelona-plan-a-calm-january-as-yuste-backs-balde-and-lines-up-martin-and-farinas-renewals",
+        "rejections": 2,
+        "reason": "Routine update on Barcelona's plans for a quiet January transfer window and prioritizing contract renewals."
+      },
+      "title:barcelona plan a calm january as yuste backs balde and lines up martín and fariñas renewals": {
+        "title": "Barcelona plan a calm January as Yuste backs Balde and lines up Martín and Fariñas renewals",
+        "link": "https://www.football-espana.net/2027/01/02/barcelona-plan-a-calm-january-as-yuste-backs-balde-and-lines-up-martin-and-farinas-renewals",
+        "rejections": 2,
+        "reason": "Routine update on Barcelona's plans for a quiet January transfer window and prioritizing contract renewals."
+      },
+      "url:https://football-italia.net/serie-a-monza-vs-milan-probable-line-ups-2": {
+        "title": "Serie A: Monza vs. Milan – Probable line-ups and where to watch on TV",
+        "link": "https://football-italia.net/serie-a-monza-vs-milan-probable-line-ups-2",
+        "rejections": 2,
+        "reason": "Match preview covering probable lineups and where to watch, which is excluded from publication."
+      },
+      "title:serie a monza vs milan – probable line-ups and where to watch on tv": {
+        "title": "Serie A: Monza vs. Milan – Probable line-ups and where to watch on TV",
+        "link": "https://football-italia.net/serie-a-monza-vs-milan-probable-line-ups-2",
+        "rejections": 2,
+        "reason": "Match preview covering probable lineups and where to watch, which is excluded from publication."
       }
     }
   },
