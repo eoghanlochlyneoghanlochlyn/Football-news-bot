@@ -35401,18 +35401,32 @@
         "last_reason": "Routine post-match manager quotes and reaction following a standard league defeat."
       },
       "url:https://www.101greatgoals.com/football/premier-league/mauricio-pochettino-man-utd-brighton-defeat-squad-struggles": {
-        "count": 1,
+        "count": 2,
         "title": "Mauricio Pochettino insists Man Utd are ‘moving in the right direction’ despite Brighton defeat",
         "link": "https://www.101greatgoals.com/football/premier-league/mauricio-pochettino-man-utd-brighton-defeat-squad-struggles",
-        "last_score": 48,
-        "last_reason": "Routine post-match manager quotes and generic reflections following a defeat."
+        "last_score": 58,
+        "last_reason": "Routine post-match manager comments and generic reaction."
       },
       "title:mauricio pochettino insists man utd are moving in the right direction despite brighton defeat": {
-        "count": 1,
+        "count": 2,
         "title": "Mauricio Pochettino insists Man Utd are ‘moving in the right direction’ despite Brighton defeat",
         "link": "https://www.101greatgoals.com/football/premier-league/mauricio-pochettino-man-utd-brighton-defeat-squad-struggles",
-        "last_score": 48,
-        "last_reason": "Routine post-match manager quotes and generic reflections following a defeat."
+        "last_score": 58,
+        "last_reason": "Routine post-match manager comments and generic reaction."
+      },
+      "url:https://as.com/futbol/videos/va-a-tocar-la-fibra-a-muchos-madridistas-un-momento-para-guardar-de-mourinho-hoy-en-valdebebas-f202701-v": {
+        "count": 1,
+        "title": "Va a tocar la fibra a muchos madridistas: un momento para guardar de Mourinho hoy en Valdebebas",
+        "link": "https://as.com/futbol/videos/va-a-tocar-la-fibra-a-muchos-madridistas-un-momento-para-guardar-de-mourinho-hoy-en-valdebebas-f202701-v",
+        "last_score": 40,
+        "last_reason": "Routine training ground attendance and general press observation without major news value."
+      },
+      "title:va a tocar la fibra a muchos madridistas un momento para guardar de mourinho hoy en valdebebas": {
+        "count": 1,
+        "title": "Va a tocar la fibra a muchos madridistas: un momento para guardar de Mourinho hoy en Valdebebas",
+        "link": "https://as.com/futbol/videos/va-a-tocar-la-fibra-a-muchos-madridistas-un-momento-para-guardar-de-mourinho-hoy-en-valdebebas-f202701-v",
+        "last_score": 40,
+        "last_reason": "Routine training ground attendance and general press observation without major news value."
       }
     },
     "blacklist": {
@@ -64893,6 +64907,18 @@
         "link": "https://frenchfootballweekly.com/2027/01/02/bayern-contacts-liverpool-for-rio-ngumoha",
         "rejections": 2,
         "reason": "Vague initial contact and interest report regarding Rio Ngumoha without concrete bids, agreements, or decisive negotiations."
+      },
+      "url:https://www.101greatgoals.com/football/premier-league/mauricio-pochettino-man-utd-brighton-defeat-squad-struggles": {
+        "title": "Mauricio Pochettino insists Man Utd are ‘moving in the right direction’ despite Brighton defeat",
+        "link": "https://www.101greatgoals.com/football/premier-league/mauricio-pochettino-man-utd-brighton-defeat-squad-struggles",
+        "rejections": 2,
+        "reason": "Routine post-match manager comments and generic reaction."
+      },
+      "title:mauricio pochettino insists man utd are moving in the right direction despite brighton defeat": {
+        "title": "Mauricio Pochettino insists Man Utd are ‘moving in the right direction’ despite Brighton defeat",
+        "link": "https://www.101greatgoals.com/football/premier-league/mauricio-pochettino-man-utd-brighton-defeat-squad-struggles",
+        "rejections": 2,
+        "reason": "Routine post-match manager comments and generic reaction."
       }
     }
   },
