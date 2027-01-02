@@ -34533,46 +34533,46 @@
         "last_reason": "Routine transfer speculation and pundit opinion without an official bid or agreement."
       },
       "url:https://thehardtackle.com/transfer-news/2027/01/02/alvaro-carreras-open-to-joining-chelsea-liverpool-next-summer": {
-        "count": 1,
+        "count": 2,
         "title": "Alvaro Carreras open to joining Chelsea, Liverpool next summer",
         "link": "https://thehardtackle.com/transfer-news/2027/01/02/alvaro-carreras-open-to-joining-chelsea-liverpool-next-summer",
         "last_score": 53,
-        "last_reason": "Vague transfer speculation about a player's future plans for next summer."
+        "last_reason": "Vague transfer speculation regarding a player's openness to a future move next summer."
       },
       "title:alvaro carreras open to joining chelsea liverpool next summer": {
-        "count": 1,
+        "count": 2,
         "title": "Alvaro Carreras open to joining Chelsea, Liverpool next summer",
         "link": "https://thehardtackle.com/transfer-news/2027/01/02/alvaro-carreras-open-to-joining-chelsea-liverpool-next-summer",
         "last_score": 53,
-        "last_reason": "Vague transfer speculation about a player's future plans for next summer."
+        "last_reason": "Vague transfer speculation regarding a player's openness to a future move next summer."
       },
       "url:https://football-italia.net/iraola-offers-encouragement-to-leoni-epl-debut": {
-        "count": 1,
+        "count": 2,
         "title": "Iraola offers encouragement to Leoni after Premier League debut: ‘He’s a lovely kid’",
         "link": "https://football-italia.net/iraola-offers-encouragement-to-leoni-epl-debut",
         "last_score": 50,
-        "last_reason": "Routine press conference quotes and manager's encouraging comments about a young player."
+        "last_reason": "Routine manager press conference quotes and praise following a late substitute appearance."
       },
       "title:iraola offers encouragement to leoni after premier league debut hes a lovely kid": {
-        "count": 1,
+        "count": 2,
         "title": "Iraola offers encouragement to Leoni after Premier League debut: ‘He’s a lovely kid’",
         "link": "https://football-italia.net/iraola-offers-encouragement-to-leoni-epl-debut",
         "last_score": 50,
-        "last_reason": "Routine press conference quotes and manager's encouraging comments about a young player."
+        "last_reason": "Routine manager press conference quotes and praise following a late substitute appearance."
       },
       "url:https://bulinews.com/schalke-tracking-jamaican-international-lighting-serbian-league": {
-        "count": 1,
+        "count": 2,
         "title": "Schalke tracking Jamaican international Dixon lighting up Serbian league",
         "link": "https://bulinews.com/schalke-tracking-jamaican-international-lighting-serbian-league",
         "last_score": 40,
-        "last_reason": "Routine transfer tracking and scouting interest without concrete negotiations."
+        "last_reason": "Routine scouting rumor and speculation about a player's performance in another league."
       },
       "title:schalke tracking jamaican international dixon lighting up serbian league": {
-        "count": 1,
+        "count": 2,
         "title": "Schalke tracking Jamaican international Dixon lighting up Serbian league",
         "link": "https://bulinews.com/schalke-tracking-jamaican-international-lighting-serbian-league",
         "last_score": 40,
-        "last_reason": "Routine transfer tracking and scouting interest without concrete negotiations."
+        "last_reason": "Routine scouting rumor and speculation about a player's performance in another league."
       }
     },
     "blacklist": {
@@ -63357,6 +63357,42 @@
         "link": "https://www.caughtoffside.com/2027/01/02/man-united-tipped-for-conor-gallagher-transfer",
         "rejections": 2,
         "reason": "Routine transfer speculation and pundit opinion without an official bid or agreement."
+      },
+      "url:https://thehardtackle.com/transfer-news/2027/01/02/alvaro-carreras-open-to-joining-chelsea-liverpool-next-summer": {
+        "title": "Alvaro Carreras open to joining Chelsea, Liverpool next summer",
+        "link": "https://thehardtackle.com/transfer-news/2027/01/02/alvaro-carreras-open-to-joining-chelsea-liverpool-next-summer",
+        "rejections": 2,
+        "reason": "Vague transfer speculation regarding a player's openness to a future move next summer."
+      },
+      "title:alvaro carreras open to joining chelsea liverpool next summer": {
+        "title": "Alvaro Carreras open to joining Chelsea, Liverpool next summer",
+        "link": "https://thehardtackle.com/transfer-news/2027/01/02/alvaro-carreras-open-to-joining-chelsea-liverpool-next-summer",
+        "rejections": 2,
+        "reason": "Vague transfer speculation regarding a player's openness to a future move next summer."
+      },
+      "url:https://football-italia.net/iraola-offers-encouragement-to-leoni-epl-debut": {
+        "title": "Iraola offers encouragement to Leoni after Premier League debut: ‘He’s a lovely kid’",
+        "link": "https://football-italia.net/iraola-offers-encouragement-to-leoni-epl-debut",
+        "rejections": 2,
+        "reason": "Routine manager press conference quotes and praise following a late substitute appearance."
+      },
+      "title:iraola offers encouragement to leoni after premier league debut hes a lovely kid": {
+        "title": "Iraola offers encouragement to Leoni after Premier League debut: ‘He’s a lovely kid’",
+        "link": "https://football-italia.net/iraola-offers-encouragement-to-leoni-epl-debut",
+        "rejections": 2,
+        "reason": "Routine manager press conference quotes and praise following a late substitute appearance."
+      },
+      "url:https://bulinews.com/schalke-tracking-jamaican-international-lighting-serbian-league": {
+        "title": "Schalke tracking Jamaican international Dixon lighting up Serbian league",
+        "link": "https://bulinews.com/schalke-tracking-jamaican-international-lighting-serbian-league",
+        "rejections": 2,
+        "reason": "Routine scouting rumor and speculation about a player's performance in another league."
+      },
+      "title:schalke tracking jamaican international dixon lighting up serbian league": {
+        "title": "Schalke tracking Jamaican international Dixon lighting up Serbian league",
+        "link": "https://bulinews.com/schalke-tracking-jamaican-international-lighting-serbian-league",
+        "rejections": 2,
+        "reason": "Routine scouting rumor and speculation about a player's performance in another league."
       }
     }
   },
@@ -65872,5 +65908,12 @@
     "source": "Bulinews",
     "published": "2027-01-02T11:31:00+00:00",
     "sent_at": "2027-01-02T11:36:11.157609+00:00"
+  },
+  "https://www.football365.com/news/rafael-benitez-three-reasons-shock-ipswich-town-appointment-revealed": {
+    "title": "Rafael Benitez: Three reasons for shock Ipswich Town appointment revealed amid key contract detail",
+    "normalized_title": "rafael benitez three reasons for shock ipswich town appointment revealed amid key contract detail",
+    "source": "Football365",
+    "published": "2027-01-02T11:51:58+00:00",
+    "sent_at": "2027-01-02T11:56:05.561772+00:00"
   }
 }
