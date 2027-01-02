@@ -34295,18 +34295,18 @@
         "last_reason": "Routine squad promotion and temporary injury cover for a minor matchday squad."
       },
       "url:https://as.com/futbol/internacional/el-discurso-viral-de-luis-enrique-el-que-llora-y-se-queja-f202701-n": {
-        "count": 1,
+        "count": 2,
         "title": "El discurso viral de Luis Enrique: “El que llora y se queja...”",
         "link": "https://as.com/futbol/internacional/el-discurso-viral-de-luis-enrique-el-que-llora-y-se-queja-f202701-n",
         "last_score": 40,
-        "last_reason": "Generic podcast interview quotes and philosophical remarks by a manager rather than concrete club news."
+        "last_reason": "Routine podcast interview and generic quotes from PSG coach Luis Enrique without major official news."
       },
       "title:el discurso viral de luis enrique el que llora y se queja": {
-        "count": 1,
+        "count": 2,
         "title": "El discurso viral de Luis Enrique: “El que llora y se queja...”",
         "link": "https://as.com/futbol/internacional/el-discurso-viral-de-luis-enrique-el-que-llora-y-se-queja-f202701-n",
         "last_score": 40,
-        "last_reason": "Generic podcast interview quotes and philosophical remarks by a manager rather than concrete club news."
+        "last_reason": "Routine podcast interview and generic quotes from PSG coach Luis Enrique without major official news."
       }
     },
     "blacklist": {
@@ -62887,6 +62887,18 @@
         "link": "https://www.caughtoffside.com/2027/01/02/arsenal-concerns-over-antonio-nusa-transfer",
         "rejections": 2,
         "reason": "Routine speculation and analysis regarding Arsenal's concerns over a potential Antonio Nusa transfer."
+      },
+      "url:https://as.com/futbol/internacional/el-discurso-viral-de-luis-enrique-el-que-llora-y-se-queja-f202701-n": {
+        "title": "El discurso viral de Luis Enrique: “El que llora y se queja...”",
+        "link": "https://as.com/futbol/internacional/el-discurso-viral-de-luis-enrique-el-que-llora-y-se-queja-f202701-n",
+        "rejections": 2,
+        "reason": "Routine podcast interview and generic quotes from PSG coach Luis Enrique without major official news."
+      },
+      "title:el discurso viral de luis enrique el que llora y se queja": {
+        "title": "El discurso viral de Luis Enrique: “El que llora y se queja...”",
+        "link": "https://as.com/futbol/internacional/el-discurso-viral-de-luis-enrique-el-que-llora-y-se-queja-f202701-n",
+        "rejections": 2,
+        "reason": "Routine podcast interview and generic quotes from PSG coach Luis Enrique without major official news."
       }
     }
   },
