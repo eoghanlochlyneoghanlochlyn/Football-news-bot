@@ -35301,6 +35301,20 @@
         "link": "https://www.bbc.co.uk/sport/football/videos/cmrrr5g5v8qro",
         "last_score": 20,
         "last_reason": "Routine manager comments and praise, lacking significant news value."
+      },
+      "url:https://as.com/futbol/primera-rfef/sigue-en-directo-el-real-madrid-castilla-europa-de-primera-rfef-f202701-d": {
+        "count": 1,
+        "title": "Sigue en directo el Real Madrid Castilla - Europa de Primera RFEF",
+        "link": "https://as.com/futbol/primera-rfef/sigue-en-directo-el-real-madrid-castilla-europa-de-primera-rfef-f202701-d",
+        "last_score": 28,
+        "last_reason": "Routine live match coverage for Real Madrid Castilla, which falls under excluded match-day content."
+      },
+      "title:sigue en directo el real madrid castilla - europa de primera rfef": {
+        "count": 1,
+        "title": "Sigue en directo el Real Madrid Castilla - Europa de Primera RFEF",
+        "link": "https://as.com/futbol/primera-rfef/sigue-en-directo-el-real-madrid-castilla-europa-de-primera-rfef-f202701-d",
+        "last_score": 28,
+        "last_reason": "Routine live match coverage for Real Madrid Castilla, which falls under excluded match-day content."
       }
     },
     "blacklist": {
@@ -64724,13 +64738,6 @@
       }
     }
   },
-  "https://as.com/futbol/primera/asencio-endrick-si-mourinho-te-pide-que-te-quedes-no-puedes-hacer-oidos-sordos-f202612-n": {
-    "title": "Asencio: “¿Endrick? Si Mourinho te pide que te quedes, no puedes hacer oídos sordos”",
-    "normalized_title": "asencio ¿endrick si mourinho te pide que te quedes no puedes hacer oídos sordos",
-    "source": "AS - Real Madrid",
-    "published": "2026-12-26T15:06:26+00:00",
-    "sent_at": "2026-12-26T15:11:13.376687+00:00"
-  },
   "https://www.caughtoffside.com/2026/12/26/manchester-united-double-injury-blow-lisandro-martinez-matthijs-de-ligt-nottingham-forest": {
     "title": "Manchester United suffer double injury blow as Mauricio Pochettino rules two stars out of Nottingham Forest clash",
     "normalized_title": "manchester united suffer double injury blow as mauricio pochettino rules two stars out of nottingham forest clash",
@@ -67306,5 +67313,12 @@
     "source": "Football Italia",
     "published": "2027-01-02T15:06:43+00:00",
     "sent_at": "2027-01-02T15:11:20.658838+00:00"
+  },
+  "https://www.caughtoffside.com/2027/01/02/arsenals-mikel-arteta-on-myles-lewis-skelly-absence-vs-ipswich": {
+    "title": "“I wanted to start him” – Arteta explains why Lewis-Skelly is out of Arsenal squad again",
+    "normalized_title": "i wanted to start him – arteta explains why lewis-skelly is out of arsenal squad again",
+    "source": "CaughtOffside",
+    "published": "2027-01-02T15:13:11+00:00",
+    "sent_at": "2027-01-02T15:16:16.551112+00:00"
   }
 }
