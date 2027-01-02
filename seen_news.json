@@ -34729,18 +34729,18 @@
         "last_reason": "Recycled transfer speculation and discussions regarding Amad Diallo's potential move to Milan."
       },
       "url:https://www.fourfourtwo.com/competition/watch-nottingham-forest-vs-fulham-premier-league-2026-27": {
-        "count": 1,
+        "count": 2,
         "title": "Watch Nottingham Forest vs Fulham: Free Streams",
         "link": "https://www.fourfourtwo.com/competition/watch-nottingham-forest-vs-fulham-premier-league-2026-27",
         "last_score": 10,
-        "last_reason": "Where-to-watch guide and VPN promotion for a match, which does not meet the publication threshold."
+        "last_reason": "Routine watch guide and streaming information for a Premier League match, explicitly excluded."
       },
       "title:watch nottingham forest vs fulham free streams": {
-        "count": 1,
+        "count": 2,
         "title": "Watch Nottingham Forest vs Fulham: Free Streams",
         "link": "https://www.fourfourtwo.com/competition/watch-nottingham-forest-vs-fulham-premier-league-2026-27",
         "last_score": 10,
-        "last_reason": "Where-to-watch guide and VPN promotion for a match, which does not meet the publication threshold."
+        "last_reason": "Routine watch guide and streaming information for a Premier League match, explicitly excluded."
       }
     },
     "blacklist": {
@@ -63681,6 +63681,18 @@
         "link": "https://www.101greatgoals.com/news/tip-of-the-day-premier-league-treble",
         "rejections": 2,
         "reason": "Betting tips and predictions article, excluded per editorial guidelines."
+      },
+      "url:https://www.fourfourtwo.com/competition/watch-nottingham-forest-vs-fulham-premier-league-2026-27": {
+        "title": "Watch Nottingham Forest vs Fulham: Free Streams",
+        "link": "https://www.fourfourtwo.com/competition/watch-nottingham-forest-vs-fulham-premier-league-2026-27",
+        "rejections": 2,
+        "reason": "Routine watch guide and streaming information for a Premier League match, explicitly excluded."
+      },
+      "title:watch nottingham forest vs fulham free streams": {
+        "title": "Watch Nottingham Forest vs Fulham: Free Streams",
+        "link": "https://www.fourfourtwo.com/competition/watch-nottingham-forest-vs-fulham-premier-league-2026-27",
+        "rejections": 2,
+        "reason": "Routine watch guide and streaming information for a Premier League match, explicitly excluded."
       }
     }
   },
