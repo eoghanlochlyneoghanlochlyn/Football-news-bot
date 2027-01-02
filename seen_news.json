@@ -34351,18 +34351,32 @@
         "last_reason": "Pending registration details for a previously announced signing (JJ Gabriel), lacking a new decisive transfer development."
       },
       "url:https://www.fourfourtwo.com/person/player/i-sat-on-the-wembley-bench-praying-fabio-capello-would-call-me-over-making-my-england-debut-was-my-proudest-career-moment-bobby-zamora-on-his-three-lions-bow": {
-        "count": 1,
+        "count": 2,
         "title": "Bobby Zamora on what it was like to make his England debut",
         "link": "https://www.fourfourtwo.com/person/player/i-sat-on-the-wembley-bench-praying-fabio-capello-would-call-me-over-making-my-england-debut-was-my-proudest-career-moment-bobby-zamora-on-his-three-lions-bow",
-        "last_score": 20,
-        "last_reason": "Retrospective interview with Bobby Zamora about his past England debut, containing no current news value."
+        "last_score": 40,
+        "last_reason": "Routine retrospective interview with a former player about past career highlights, lacking current news value."
       },
       "title:bobby zamora on what it was like to make his england debut": {
-        "count": 1,
+        "count": 2,
         "title": "Bobby Zamora on what it was like to make his England debut",
         "link": "https://www.fourfourtwo.com/person/player/i-sat-on-the-wembley-bench-praying-fabio-capello-would-call-me-over-making-my-england-debut-was-my-proudest-career-moment-bobby-zamora-on-his-three-lions-bow",
-        "last_score": 20,
-        "last_reason": "Retrospective interview with Bobby Zamora about his past England debut, containing no current news value."
+        "last_score": 40,
+        "last_reason": "Routine retrospective interview with a former player about past career highlights, lacking current news value."
+      },
+      "url:https://bulinews.com/bayern-cool-interest-rashford-man-united-stand-firm-transfer-demands": {
+        "count": 1,
+        "title": "Bayern cool January interest in Rashford as Man United stand firm on transfer demands",
+        "link": "https://bulinews.com/bayern-cool-interest-rashford-man-united-stand-firm-transfer-demands",
+        "last_score": 68,
+        "last_reason": "Speculative report about cooled interest and valuation differences regarding a potential Marcus Rashford transfer."
+      },
+      "title:bayern cool january interest in rashford as man united stand firm on transfer demands": {
+        "count": 1,
+        "title": "Bayern cool January interest in Rashford as Man United stand firm on transfer demands",
+        "link": "https://bulinews.com/bayern-cool-interest-rashford-man-united-stand-firm-transfer-demands",
+        "last_score": 68,
+        "last_reason": "Speculative report about cooled interest and valuation differences regarding a potential Marcus Rashford transfer."
       }
     },
     "blacklist": {
@@ -62991,6 +63005,18 @@
         "link": "https://www.football365.com/news/man-city-ffp-devastating-ripple-effect-tipped-pl-city-monumental-punishment-appeal",
         "rejections": 2,
         "reason": "Speculative commentary and warnings regarding potential FFP punishments for Manchester City without new official developments."
+      },
+      "url:https://www.fourfourtwo.com/person/player/i-sat-on-the-wembley-bench-praying-fabio-capello-would-call-me-over-making-my-england-debut-was-my-proudest-career-moment-bobby-zamora-on-his-three-lions-bow": {
+        "title": "Bobby Zamora on what it was like to make his England debut",
+        "link": "https://www.fourfourtwo.com/person/player/i-sat-on-the-wembley-bench-praying-fabio-capello-would-call-me-over-making-my-england-debut-was-my-proudest-career-moment-bobby-zamora-on-his-three-lions-bow",
+        "rejections": 2,
+        "reason": "Routine retrospective interview with a former player about past career highlights, lacking current news value."
+      },
+      "title:bobby zamora on what it was like to make his england debut": {
+        "title": "Bobby Zamora on what it was like to make his England debut",
+        "link": "https://www.fourfourtwo.com/person/player/i-sat-on-the-wembley-bench-praying-fabio-capello-would-call-me-over-making-my-england-debut-was-my-proudest-career-moment-bobby-zamora-on-his-three-lions-bow",
+        "rejections": 2,
+        "reason": "Routine retrospective interview with a former player about past career highlights, lacking current news value."
       }
     }
   },
