@@ -33511,32 +33511,46 @@
         "last_reason": "The report only discusses routine transfer interest and speculation regarding a loan struggle without any official bids, negotiations, or confirmed agreements."
       },
       "url:https://thehardtackle.com/transfer-news/2027/01/02/mauricio-pochettino-pushing-manchester-united-to-sign-antonio-rudiger": {
-        "count": 1,
+        "count": 2,
         "title": "Mauricio Pochettino pushing Manchester United to sign Antonio Rudiger",
         "link": "https://thehardtackle.com/transfer-news/2027/01/02/mauricio-pochettino-pushing-manchester-united-to-sign-antonio-rudiger",
-        "last_score": 53,
-        "last_reason": "Routine transfer speculation about potential signings without a confirmed bid or advanced negotiation."
+        "last_score": 58,
+        "last_reason": "Routine transfer speculation about manager demands and player acquisition."
       },
       "title:mauricio pochettino pushing manchester united to sign antonio rudiger": {
-        "count": 1,
+        "count": 2,
         "title": "Mauricio Pochettino pushing Manchester United to sign Antonio Rudiger",
         "link": "https://thehardtackle.com/transfer-news/2027/01/02/mauricio-pochettino-pushing-manchester-united-to-sign-antonio-rudiger",
-        "last_score": 53,
-        "last_reason": "Routine transfer speculation about potential signings without a confirmed bid or advanced negotiation."
+        "last_score": 58,
+        "last_reason": "Routine transfer speculation about manager demands and player acquisition."
       },
       "url:https://thehardtackle.com/transfer-news/2027/01/02/barcelona-make-approach-for-micky-van-de-ven-move": {
-        "count": 1,
+        "count": 2,
         "title": "Barcelona make approach for Micky van de Ven move",
         "link": "https://thehardtackle.com/transfer-news/2027/01/02/barcelona-make-approach-for-micky-van-de-ven-move",
         "last_score": 58,
-        "last_reason": "Early-stage approach report lacking details of advanced negotiations or a concrete bid."
+        "last_reason": "Vague transfer approach report lacking official confirmation or decisive negotiation details."
       },
       "title:barcelona make approach for micky van de ven move": {
-        "count": 1,
+        "count": 2,
         "title": "Barcelona make approach for Micky van de Ven move",
         "link": "https://thehardtackle.com/transfer-news/2027/01/02/barcelona-make-approach-for-micky-van-de-ven-move",
         "last_score": 58,
-        "last_reason": "Early-stage approach report lacking details of advanced negotiations or a concrete bid."
+        "last_reason": "Vague transfer approach report lacking official confirmation or decisive negotiation details."
+      },
+      "url:https://www.footballfancast.com/arsenal-in-talks-to-sign-scott-zubimendi-upgrade": {
+        "count": 1,
+        "title": "Arsenal are in talks to sign £100m star who'd be a Zubimendi upgrade",
+        "link": "https://www.footballfancast.com/arsenal-in-talks-to-sign-scott-zubimendi-upgrade",
+        "last_score": 48,
+        "last_reason": "Speculative transfer report without confirmed bids or advanced official negotiations."
+      },
+      "title:arsenal are in talks to sign £100m star whod be a zubimendi upgrade": {
+        "count": 1,
+        "title": "Arsenal are in talks to sign £100m star who'd be a Zubimendi upgrade",
+        "link": "https://www.footballfancast.com/arsenal-in-talks-to-sign-scott-zubimendi-upgrade",
+        "last_score": 48,
+        "last_reason": "Speculative transfer report without confirmed bids or advanced official negotiations."
       }
     },
     "blacklist": {
@@ -61469,6 +61483,30 @@
         "link": "https://thehardtackle.com/transfer-news/2027/01/02/hull-city-keen-on-signing-harvey-elliott-amid-valencia-struggles",
         "rejections": 2,
         "reason": "The report only discusses routine transfer interest and speculation regarding a loan struggle without any official bids, negotiations, or confirmed agreements."
+      },
+      "url:https://thehardtackle.com/transfer-news/2027/01/02/mauricio-pochettino-pushing-manchester-united-to-sign-antonio-rudiger": {
+        "title": "Mauricio Pochettino pushing Manchester United to sign Antonio Rudiger",
+        "link": "https://thehardtackle.com/transfer-news/2027/01/02/mauricio-pochettino-pushing-manchester-united-to-sign-antonio-rudiger",
+        "rejections": 2,
+        "reason": "Routine transfer speculation about manager demands and player acquisition."
+      },
+      "title:mauricio pochettino pushing manchester united to sign antonio rudiger": {
+        "title": "Mauricio Pochettino pushing Manchester United to sign Antonio Rudiger",
+        "link": "https://thehardtackle.com/transfer-news/2027/01/02/mauricio-pochettino-pushing-manchester-united-to-sign-antonio-rudiger",
+        "rejections": 2,
+        "reason": "Routine transfer speculation about manager demands and player acquisition."
+      },
+      "url:https://thehardtackle.com/transfer-news/2027/01/02/barcelona-make-approach-for-micky-van-de-ven-move": {
+        "title": "Barcelona make approach for Micky van de Ven move",
+        "link": "https://thehardtackle.com/transfer-news/2027/01/02/barcelona-make-approach-for-micky-van-de-ven-move",
+        "rejections": 2,
+        "reason": "Vague transfer approach report lacking official confirmation or decisive negotiation details."
+      },
+      "title:barcelona make approach for micky van de ven move": {
+        "title": "Barcelona make approach for Micky van de Ven move",
+        "link": "https://thehardtackle.com/transfer-news/2027/01/02/barcelona-make-approach-for-micky-van-de-ven-move",
+        "rejections": 2,
+        "reason": "Vague transfer approach report lacking official confirmation or decisive negotiation details."
       }
     }
   },
