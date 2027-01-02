@@ -34575,18 +34575,60 @@
         "last_reason": "Routine scouting rumor and speculation about a player's performance in another league."
       },
       "url:https://www.caughtoffside.com/2027/01/02/tottenham-urged-to-allow-lucas-bergvall-transfer-away": {
-        "count": 1,
+        "count": 2,
         "title": "“Bite their hand off” – Tottenham urged to sell first-team star",
         "link": "https://www.caughtoffside.com/2027/01/02/tottenham-urged-to-allow-lucas-bergvall-transfer-away",
-        "last_score": 40,
-        "last_reason": "The article consists of generic opinion and speculation from a former scout urging the club to sell a player, lacking official transfer news."
+        "last_score": 30,
+        "last_reason": "Pundit opinion and speculation urging a club to sell a player, not a concrete transfer development."
       },
       "title:bite their hand off – tottenham urged to sell first-team star": {
-        "count": 1,
+        "count": 2,
         "title": "“Bite their hand off” – Tottenham urged to sell first-team star",
         "link": "https://www.caughtoffside.com/2027/01/02/tottenham-urged-to-allow-lucas-bergvall-transfer-away",
+        "last_score": 30,
+        "last_reason": "Pundit opinion and speculation urging a club to sell a player, not a concrete transfer development."
+      },
+      "url:https://thehardtackle.com/transfer-news/2027/01/02/ac-milan-make-move-to-sign-amad-diallo-from-manchester-united": {
+        "count": 1,
+        "title": "AC Milan make move to sign Amad Diallo from Manchester United",
+        "link": "https://thehardtackle.com/transfer-news/2027/01/02/ac-milan-make-move-to-sign-amad-diallo-from-manchester-united",
+        "last_score": 53,
+        "last_reason": "Routine transfer speculation without a confirmed bid or agreement."
+      },
+      "title:ac milan make move to sign amad diallo from manchester united": {
+        "count": 1,
+        "title": "AC Milan make move to sign Amad Diallo from Manchester United",
+        "link": "https://thehardtackle.com/transfer-news/2027/01/02/ac-milan-make-move-to-sign-amad-diallo-from-manchester-united",
+        "last_score": 53,
+        "last_reason": "Routine transfer speculation without a confirmed bid or agreement."
+      },
+      "url:https://bulinews.com/gladbach-terminate-young-goalkeeper-loan-before-sending-him-swiss-club-wil-1900": {
+        "count": 1,
+        "title": "Gladbach terminate young goalkeeper's loan before sending him to Swiss club FC Wil 1900",
+        "link": "https://bulinews.com/gladbach-terminate-young-goalkeeper-loan-before-sending-him-swiss-club-wil-1900",
         "last_score": 40,
-        "last_reason": "The article consists of generic opinion and speculation from a former scout urging the club to sell a player, lacking official transfer news."
+        "last_reason": "Minor loan termination and reassignment for a youth player, lacking major news value."
+      },
+      "title:gladbach terminate young goalkeepers loan before sending him to swiss club fc wil 1900": {
+        "count": 1,
+        "title": "Gladbach terminate young goalkeeper's loan before sending him to Swiss club FC Wil 1900",
+        "link": "https://bulinews.com/gladbach-terminate-young-goalkeeper-loan-before-sending-him-swiss-club-wil-1900",
+        "last_score": 40,
+        "last_reason": "Minor loan termination and reassignment for a youth player, lacking major news value."
+      },
+      "url:https://as.com/futbol/videos/el-ambiente-en-el-madrid-es-tremendo-vean-esto-de-guler-y-brahim-que-les-hara-estallar-a-carcajadas-f202701-v": {
+        "count": 1,
+        "title": "El ambiente en el Madrid es tremendo: vean esto de Güler y Brahim que les hará estallar a carcajadas",
+        "link": "https://as.com/futbol/videos/el-ambiente-en-el-madrid-es-tremendo-vean-esto-de-guler-y-brahim-que-les-hara-estallar-a-carcajadas-f202701-v",
+        "last_score": 20,
+        "last_reason": "Routine training ground anecdote and generic team spirit coverage."
+      },
+      "title:el ambiente en el madrid es tremendo vean esto de güler y brahim que les hará estallar a carcajadas": {
+        "count": 1,
+        "title": "El ambiente en el Madrid es tremendo: vean esto de Güler y Brahim que les hará estallar a carcajadas",
+        "link": "https://as.com/futbol/videos/el-ambiente-en-el-madrid-es-tremendo-vean-esto-de-guler-y-brahim-que-les-hara-estallar-a-carcajadas-f202701-v",
+        "last_score": 20,
+        "last_reason": "Routine training ground anecdote and generic team spirit coverage."
       }
     },
     "blacklist": {
@@ -63407,6 +63449,18 @@
         "link": "https://bulinews.com/schalke-tracking-jamaican-international-lighting-serbian-league",
         "rejections": 2,
         "reason": "Routine scouting rumor and speculation about a player's performance in another league."
+      },
+      "url:https://www.caughtoffside.com/2027/01/02/tottenham-urged-to-allow-lucas-bergvall-transfer-away": {
+        "title": "“Bite their hand off” – Tottenham urged to sell first-team star",
+        "link": "https://www.caughtoffside.com/2027/01/02/tottenham-urged-to-allow-lucas-bergvall-transfer-away",
+        "rejections": 2,
+        "reason": "Pundit opinion and speculation urging a club to sell a player, not a concrete transfer development."
+      },
+      "title:bite their hand off – tottenham urged to sell first-team star": {
+        "title": "“Bite their hand off” – Tottenham urged to sell first-team star",
+        "link": "https://www.caughtoffside.com/2027/01/02/tottenham-urged-to-allow-lucas-bergvall-transfer-away",
+        "rejections": 2,
+        "reason": "Pundit opinion and speculation urging a club to sell a player, not a concrete transfer development."
       }
     }
   },
@@ -65929,5 +65983,12 @@
     "source": "Football365",
     "published": "2027-01-02T11:51:58+00:00",
     "sent_at": "2027-01-02T11:56:05.561772+00:00"
+  },
+  "https://as.com/futbol/primera/oro-incienso-y-lunin-f202701-n": {
+    "title": "Oro, incienso y Lunin",
+    "normalized_title": "oro incienso y lunin",
+    "source": "AS - Real Madrid",
+    "published": "2027-01-02T11:59:04+00:00",
+    "sent_at": "2027-01-02T12:06:14.055175+00:00"
   }
 }
