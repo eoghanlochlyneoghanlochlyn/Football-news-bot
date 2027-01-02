@@ -35247,18 +35247,18 @@
         "last_reason": "Routine pre-match press conference with standard team updates, though it mentions Calhanoglu returning from injury, it is part of a routine presser."
       },
       "url:https://www.101greatgoals.com/match-reports/brighton-4-2-manchester-united-report-result-goals": {
-        "count": 1,
+        "count": 2,
         "title": "Brighton 4-2 Manchester United: Red Devils’ resurgence halted in six-goal thriller",
         "link": "https://www.101greatgoals.com/match-reports/brighton-4-2-manchester-united-report-result-goals",
-        "last_score": 43,
-        "last_reason": "Routine post-match report and summary of a completed game."
+        "last_score": 48,
+        "last_reason": "Routine match report and summary of a played fixture."
       },
       "title:brighton 4-2 manchester united red devils resurgence halted in six-goal thriller": {
-        "count": 1,
+        "count": 2,
         "title": "Brighton 4-2 Manchester United: Red Devils’ resurgence halted in six-goal thriller",
         "link": "https://www.101greatgoals.com/match-reports/brighton-4-2-manchester-united-report-result-goals",
-        "last_score": 43,
-        "last_reason": "Routine post-match report and summary of a completed game."
+        "last_score": 48,
+        "last_reason": "Routine match report and summary of a played fixture."
       }
     },
     "blacklist": {
@@ -64607,6 +64607,18 @@
         "link": "https://www.fourfourtwo.com/competition/watch-bournemouth-vs-aston-villa-free-premier-league-2026-27",
         "rejections": 2,
         "reason": "Routine watch guide and streaming information."
+      },
+      "url:https://www.101greatgoals.com/match-reports/brighton-4-2-manchester-united-report-result-goals": {
+        "title": "Brighton 4-2 Manchester United: Red Devils’ resurgence halted in six-goal thriller",
+        "link": "https://www.101greatgoals.com/match-reports/brighton-4-2-manchester-united-report-result-goals",
+        "rejections": 2,
+        "reason": "Routine match report and summary of a played fixture."
+      },
+      "title:brighton 4-2 manchester united red devils resurgence halted in six-goal thriller": {
+        "title": "Brighton 4-2 Manchester United: Red Devils’ resurgence halted in six-goal thriller",
+        "link": "https://www.101greatgoals.com/match-reports/brighton-4-2-manchester-united-report-result-goals",
+        "rejections": 2,
+        "reason": "Routine match report and summary of a played fixture."
       }
     }
   },
