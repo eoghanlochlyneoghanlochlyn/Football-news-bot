@@ -35149,18 +35149,18 @@
         "last_reason": "Describes an old personal altercation from when players were 16 years old, lacking current news value."
       },
       "url:https://www.football365.com/news/rafael-benitez-three-pundits-blast-ipswich-town-appointment-perfect-alternative": {
-        "count": 1,
+        "count": 2,
         "title": "Rafael Benitez: Three pundits blast Ipswich Town for shock appointment as perfect alternative named",
         "link": "https://www.football365.com/news/rafael-benitez-three-pundits-blast-ipswich-town-appointment-perfect-alternative",
-        "last_score": 35,
-        "last_reason": "The summary only contains pundit opinions and reactions regarding a managerial appointment rather than an official announcement or hard news."
+        "last_score": 60,
+        "last_reason": "Pundit commentary on a manager appointment does not represent an official club announcement or decisive negotiation."
       },
       "title:rafael benitez three pundits blast ipswich town for shock appointment as perfect alternative named": {
-        "count": 1,
+        "count": 2,
         "title": "Rafael Benitez: Three pundits blast Ipswich Town for shock appointment as perfect alternative named",
         "link": "https://www.football365.com/news/rafael-benitez-three-pundits-blast-ipswich-town-appointment-perfect-alternative",
-        "last_score": 35,
-        "last_reason": "The summary only contains pundit opinions and reactions regarding a managerial appointment rather than an official announcement or hard news."
+        "last_score": 60,
+        "last_reason": "Pundit commentary on a manager appointment does not represent an official club announcement or decisive negotiation."
       },
       "url:https://www.caughtoffside.com/2027/01/02/arsenal-leave-myles-lewis-skelly-out-vs-ipswich": {
         "count": 2,
@@ -35259,6 +35259,34 @@
         "link": "https://www.101greatgoals.com/match-reports/brighton-4-2-manchester-united-report-result-goals",
         "last_score": 48,
         "last_reason": "Routine match report and summary of a played fixture."
+      },
+      "url:https://www.caughtoffside.com/2027/01/02/leeds-united-harvey-elliott-transfer": {
+        "count": 1,
+        "title": "Deal close: Leeds United on alert for opportunity to sign Liverpool playmaker",
+        "link": "https://www.caughtoffside.com/2027/01/02/leeds-united-harvey-elliott-transfer",
+        "last_score": 63,
+        "last_reason": "Speculative transfer report regarding potential loan moves without a confirmed deal or official agreement."
+      },
+      "title:deal close leeds united on alert for opportunity to sign liverpool playmaker": {
+        "count": 1,
+        "title": "Deal close: Leeds United on alert for opportunity to sign Liverpool playmaker",
+        "link": "https://www.caughtoffside.com/2027/01/02/leeds-united-harvey-elliott-transfer",
+        "last_score": 63,
+        "last_reason": "Speculative transfer report regarding potential loan moves without a confirmed deal or official agreement."
+      },
+      "url:https://www.football365.com/news/liverpool-takeover-expert-huge-400m-signings-claim-jeff-bezos-tipped-buy-fsg-out": {
+        "count": 1,
+        "title": "Liverpool takeover: Expert makes huge ‘£400m on signings’ claim as Jeff Bezos tipped to buy FSG out",
+        "link": "https://www.football365.com/news/liverpool-takeover-expert-huge-400m-signings-claim-jeff-bezos-tipped-buy-fsg-out",
+        "last_score": 58,
+        "last_reason": "Speculative expert claim and tip regarding a potential takeover rather than a confirmed corporate transaction."
+      },
+      "title:liverpool takeover expert makes huge £400m on signings claim as jeff bezos tipped to buy fsg out": {
+        "count": 1,
+        "title": "Liverpool takeover: Expert makes huge ‘£400m on signings’ claim as Jeff Bezos tipped to buy FSG out",
+        "link": "https://www.football365.com/news/liverpool-takeover-expert-huge-400m-signings-claim-jeff-bezos-tipped-buy-fsg-out",
+        "last_score": 58,
+        "last_reason": "Speculative expert claim and tip regarding a potential takeover rather than a confirmed corporate transaction."
       }
     },
     "blacklist": {
@@ -64619,6 +64647,18 @@
         "link": "https://www.101greatgoals.com/match-reports/brighton-4-2-manchester-united-report-result-goals",
         "rejections": 2,
         "reason": "Routine match report and summary of a played fixture."
+      },
+      "url:https://www.football365.com/news/rafael-benitez-three-pundits-blast-ipswich-town-appointment-perfect-alternative": {
+        "title": "Rafael Benitez: Three pundits blast Ipswich Town for shock appointment as perfect alternative named",
+        "link": "https://www.football365.com/news/rafael-benitez-three-pundits-blast-ipswich-town-appointment-perfect-alternative",
+        "rejections": 2,
+        "reason": "Pundit commentary on a manager appointment does not represent an official club announcement or decisive negotiation."
+      },
+      "title:rafael benitez three pundits blast ipswich town for shock appointment as perfect alternative named": {
+        "title": "Rafael Benitez: Three pundits blast Ipswich Town for shock appointment as perfect alternative named",
+        "link": "https://www.football365.com/news/rafael-benitez-three-pundits-blast-ipswich-town-appointment-perfect-alternative",
+        "rejections": 2,
+        "reason": "Pundit commentary on a manager appointment does not represent an official club announcement or decisive negotiation."
       }
     }
   },
