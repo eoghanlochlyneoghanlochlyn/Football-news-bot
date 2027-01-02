@@ -33999,6 +33999,34 @@
         "link": "https://as.com/futbol/primera/al-madrid-le-vale-con-lo-que-hay-f202701-n",
         "last_score": 60,
         "last_reason": "While it mentions injuries and the club's current stance on the transfer market, it lacks sufficient verified official club announcements or major formal decisions to clear the strict publication threshold."
+      },
+      "url:https://as.com/futbol/primera/carvajal-vuelve-a-casa-f202701-n": {
+        "count": 1,
+        "title": "Carvajal vuelve a casa",
+        "link": "https://as.com/futbol/primera/carvajal-vuelve-a-casa-f202701-n",
+        "last_score": 45,
+        "last_reason": "Routine match preview and returning player feature lacking major news value."
+      },
+      "title:carvajal vuelve a casa": {
+        "count": 1,
+        "title": "Carvajal vuelve a casa",
+        "link": "https://as.com/futbol/primera/carvajal-vuelve-a-casa-f202701-n",
+        "last_score": 45,
+        "last_reason": "Routine match preview and returning player feature lacking major news value."
+      },
+      "url:https://as.com/futbol/primera/a-que-hora-es-el-espanyol-barcelona-horario-tv-canal-y-como-ver-online-laliga-ea-sports-f202701-n": {
+        "count": 1,
+        "title": "¿A qué hora es el Espanyol - Barcelona? Horario, TV, canal y cómo ver online LaLiga EA Sports",
+        "link": "https://as.com/futbol/primera/a-que-hora-es-el-espanyol-barcelona-horario-tv-canal-y-como-ver-online-laliga-ea-sports-f202701-n",
+        "last_score": 23,
+        "last_reason": "Routine match schedule and broadcast guide information."
+      },
+      "title:¿a qué hora es el espanyol - barcelona horario tv canal y cómo ver online laliga ea sports": {
+        "count": 1,
+        "title": "¿A qué hora es el Espanyol - Barcelona? Horario, TV, canal y cómo ver online LaLiga EA Sports",
+        "link": "https://as.com/futbol/primera/a-que-hora-es-el-espanyol-barcelona-horario-tv-canal-y-como-ver-online-laliga-ea-sports-f202701-n",
+        "last_score": 23,
+        "last_reason": "Routine match schedule and broadcast guide information."
       }
     },
     "blacklist": {
@@ -64730,5 +64758,19 @@
     "source": "Football365",
     "published": "2027-01-02T08:23:58+00:00",
     "sent_at": "2027-01-02T08:31:35.090219+00:00"
+  },
+  "https://as.com/futbol/primera/al-madrid-le-vale-con-lo-que-hay-f202701-n": {
+    "title": "Al Madrid le vale con lo que hay",
+    "normalized_title": "al madrid le vale con lo que hay",
+    "source": "AS - Real Madrid",
+    "published": "2027-01-02T08:40:07+00:00",
+    "sent_at": "2027-01-02T08:51:05.873527+00:00"
+  },
+  "https://www.caughtoffside.com/2027/01/02/man-uniteds-stance-on-marcus-rashford-transfer": {
+    "title": "“Very clear” Manchester United stance on potential January transfer exit explained by Fabrizio Romano",
+    "normalized_title": "very clear manchester united stance on potential january transfer exit explained by fabrizio romano",
+    "source": "CaughtOffside",
+    "published": "2027-01-02T08:50:37+00:00",
+    "sent_at": "2027-01-02T08:51:13.851081+00:00"
   }
 }
