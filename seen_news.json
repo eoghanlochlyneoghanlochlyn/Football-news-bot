@@ -33819,32 +33819,32 @@
         "last_reason": "The article is a general career status update on a player currently without a club, lacking a major news development or official announcement."
       },
       "url:https://www.football365.com/news/man-utd-romano-rashford-very-good-chances-exit-update-attacker-deal-advancing": {
-        "count": 1,
+        "count": 2,
         "title": "Man Utd: Romano reveals Rashford ‘very good chances’ January exit update as attacker deal ‘advancing’",
         "link": "https://www.football365.com/news/man-utd-romano-rashford-very-good-chances-exit-update-attacker-deal-advancing",
         "last_score": 68,
-        "last_reason": "The summary lacks specific details on an agreement or decisive negotiation, serving mostly as a teaser for a transfer update."
+        "last_reason": "The summary only teases an upcoming update from Fabrizio Romano without detailing specific confirmed developments."
       },
       "title:man utd romano reveals rashford very good chances january exit update as attacker deal advancing": {
-        "count": 1,
+        "count": 2,
         "title": "Man Utd: Romano reveals Rashford ‘very good chances’ January exit update as attacker deal ‘advancing’",
         "link": "https://www.football365.com/news/man-utd-romano-rashford-very-good-chances-exit-update-attacker-deal-advancing",
         "last_score": 68,
-        "last_reason": "The summary lacks specific details on an agreement or decisive negotiation, serving mostly as a teaser for a transfer update."
+        "last_reason": "The summary only teases an upcoming update from Fabrizio Romano without detailing specific confirmed developments."
       },
       "url:https://as.com/futbol/internacional/jacobo-ramon-ruta-clara-f202701-n": {
-        "count": 1,
+        "count": 2,
         "title": "Jacobo Ramón, ruta clara",
         "link": "https://as.com/futbol/internacional/jacobo-ramon-ruta-clara-f202701-n",
-        "last_score": 45,
-        "last_reason": "General scouting and interest report regarding Jacobo Ramón without concrete bids or advanced negotiations."
+        "last_score": 40,
+        "last_reason": "Speculative feature article regarding Jacobo Ramón's future and general interest from big clubs without a concrete transfer bid."
       },
       "title:jacobo ramón ruta clara": {
-        "count": 1,
+        "count": 2,
         "title": "Jacobo Ramón, ruta clara",
         "link": "https://as.com/futbol/internacional/jacobo-ramon-ruta-clara-f202701-n",
-        "last_score": 45,
-        "last_reason": "General scouting and interest report regarding Jacobo Ramón without concrete bids or advanced negotiations."
+        "last_score": 40,
+        "last_reason": "Speculative feature article regarding Jacobo Ramón's future and general interest from big clubs without a concrete transfer bid."
       },
       "url:https://www.football365.com/news/alejandro-garnacho-aston-villa-now-buy-chelsea-outcast-shock-u-turn-transfer-very-close": {
         "count": 1,
@@ -33861,18 +33861,32 @@
         "last_reason": "Confusing and contradictory speculative transfer claim involving Alejandro Garnacho and Chelsea/Aston Villa without confirmed official talks."
       },
       "url:https://www.caughtoffside.com/2027/01/02/man-united-transfer-links-with-dusan-vlahovic-played-down": {
-        "count": 1,
+        "count": 2,
         "title": "“In the last 24-48 hours…” – Fabrizio Romano discusses Man United striker links",
         "link": "https://www.caughtoffside.com/2027/01/02/man-united-transfer-links-with-dusan-vlahovic-played-down",
-        "last_score": 58,
-        "last_reason": "The report explicitly plays down and denies concrete links between Dusan Vlahovic and Manchester United."
+        "last_score": 63,
+        "last_reason": "Transfer rumour regarding Dusan Vlahovic and Manchester United which is explicitly played down as not concrete by the cited journalist."
       },
       "title:in the last 24-48 hours… – fabrizio romano discusses man united striker links": {
-        "count": 1,
+        "count": 2,
         "title": "“In the last 24-48 hours…” – Fabrizio Romano discusses Man United striker links",
         "link": "https://www.caughtoffside.com/2027/01/02/man-united-transfer-links-with-dusan-vlahovic-played-down",
-        "last_score": 58,
-        "last_reason": "The report explicitly plays down and denies concrete links between Dusan Vlahovic and Manchester United."
+        "last_score": 63,
+        "last_reason": "Transfer rumour regarding Dusan Vlahovic and Manchester United which is explicitly played down as not concrete by the cited journalist."
+      },
+      "url:https://as.com/futbol/primera/flick-trece-veces-mas-ganador-que-mourinho-f202701-n": {
+        "count": 1,
+        "title": "Flick, trece veces más ganador que Mourinho",
+        "link": "https://as.com/futbol/primera/flick-trece-veces-mas-ganador-que-mourinho-f202701-n",
+        "last_score": 30,
+        "last_reason": "Statistical comparison of managerial win records, which falls under generic opinion and analytical content."
+      },
+      "title:flick trece veces más ganador que mourinho": {
+        "count": 1,
+        "title": "Flick, trece veces más ganador que Mourinho",
+        "link": "https://as.com/futbol/primera/flick-trece-veces-mas-ganador-que-mourinho-f202701-n",
+        "last_score": 30,
+        "last_reason": "Statistical comparison of managerial win records, which falls under generic opinion and analytical content."
       }
     },
     "blacklist": {
@@ -62057,6 +62071,42 @@
         "link": "https://as.com/futbol/donde-esta-benzema-f202701-n",
         "rejections": 2,
         "reason": "The article is a general career status update on a player currently without a club, lacking a major news development or official announcement."
+      },
+      "url:https://www.football365.com/news/man-utd-romano-rashford-very-good-chances-exit-update-attacker-deal-advancing": {
+        "title": "Man Utd: Romano reveals Rashford ‘very good chances’ January exit update as attacker deal ‘advancing’",
+        "link": "https://www.football365.com/news/man-utd-romano-rashford-very-good-chances-exit-update-attacker-deal-advancing",
+        "rejections": 2,
+        "reason": "The summary only teases an upcoming update from Fabrizio Romano without detailing specific confirmed developments."
+      },
+      "title:man utd romano reveals rashford very good chances january exit update as attacker deal advancing": {
+        "title": "Man Utd: Romano reveals Rashford ‘very good chances’ January exit update as attacker deal ‘advancing’",
+        "link": "https://www.football365.com/news/man-utd-romano-rashford-very-good-chances-exit-update-attacker-deal-advancing",
+        "rejections": 2,
+        "reason": "The summary only teases an upcoming update from Fabrizio Romano without detailing specific confirmed developments."
+      },
+      "url:https://as.com/futbol/internacional/jacobo-ramon-ruta-clara-f202701-n": {
+        "title": "Jacobo Ramón, ruta clara",
+        "link": "https://as.com/futbol/internacional/jacobo-ramon-ruta-clara-f202701-n",
+        "rejections": 2,
+        "reason": "Speculative feature article regarding Jacobo Ramón's future and general interest from big clubs without a concrete transfer bid."
+      },
+      "title:jacobo ramón ruta clara": {
+        "title": "Jacobo Ramón, ruta clara",
+        "link": "https://as.com/futbol/internacional/jacobo-ramon-ruta-clara-f202701-n",
+        "rejections": 2,
+        "reason": "Speculative feature article regarding Jacobo Ramón's future and general interest from big clubs without a concrete transfer bid."
+      },
+      "url:https://www.caughtoffside.com/2027/01/02/man-united-transfer-links-with-dusan-vlahovic-played-down": {
+        "title": "“In the last 24-48 hours…” – Fabrizio Romano discusses Man United striker links",
+        "link": "https://www.caughtoffside.com/2027/01/02/man-united-transfer-links-with-dusan-vlahovic-played-down",
+        "rejections": 2,
+        "reason": "Transfer rumour regarding Dusan Vlahovic and Manchester United which is explicitly played down as not concrete by the cited journalist."
+      },
+      "title:in the last 24-48 hours… – fabrizio romano discusses man united striker links": {
+        "title": "“In the last 24-48 hours…” – Fabrizio Romano discusses Man United striker links",
+        "link": "https://www.caughtoffside.com/2027/01/02/man-united-transfer-links-with-dusan-vlahovic-played-down",
+        "rejections": 2,
+        "reason": "Transfer rumour regarding Dusan Vlahovic and Manchester United which is explicitly played down as not concrete by the cited journalist."
       }
     }
   },
@@ -64460,5 +64510,12 @@
     "source": "CaughtOffside",
     "published": "2027-01-02T07:36:36+00:00",
     "sent_at": "2027-01-02T07:41:17.858341+00:00"
+  },
+  "https://www.football365.com/news/alejandro-garnacho-aston-villa-now-buy-chelsea-outcast-shock-u-turn-transfer-very-close": {
+    "title": "Alejandro Garnacho: Aston Villa could now buy Chelsea outcast in shock U-turn with transfer ‘very close’",
+    "normalized_title": "alejandro garnacho aston villa could now buy chelsea outcast in shock u-turn with transfer very close",
+    "source": "Football365",
+    "published": "2027-01-02T07:51:36+00:00",
+    "sent_at": "2027-01-02T08:01:33.499209+00:00"
   }
 }
