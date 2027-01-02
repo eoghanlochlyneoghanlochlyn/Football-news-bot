@@ -33497,18 +33497,18 @@
         "last_reason": "The report covers routine transfer interest and a rejected approach without official confirmation of a completed deal."
       },
       "url:https://thehardtackle.com/transfer-news/2027/01/02/hull-city-keen-on-signing-harvey-elliott-amid-valencia-struggles": {
-        "count": 1,
+        "count": 2,
         "title": "Hull City keen on signing Harvey Elliott amid Valencia struggles",
         "link": "https://thehardtackle.com/transfer-news/2027/01/02/hull-city-keen-on-signing-harvey-elliott-amid-valencia-struggles",
-        "last_score": 45,
-        "last_reason": "The item discusses routine transfer speculation and interest rather than a confirmed transfer or decisive negotiation."
+        "last_score": 50,
+        "last_reason": "The report only discusses routine transfer interest and speculation regarding a loan struggle without any official bids, negotiations, or confirmed agreements."
       },
       "title:hull city keen on signing harvey elliott amid valencia struggles": {
-        "count": 1,
+        "count": 2,
         "title": "Hull City keen on signing Harvey Elliott amid Valencia struggles",
         "link": "https://thehardtackle.com/transfer-news/2027/01/02/hull-city-keen-on-signing-harvey-elliott-amid-valencia-struggles",
-        "last_score": 45,
-        "last_reason": "The item discusses routine transfer speculation and interest rather than a confirmed transfer or decisive negotiation."
+        "last_score": 50,
+        "last_reason": "The report only discusses routine transfer interest and speculation regarding a loan struggle without any official bids, negotiations, or confirmed agreements."
       }
     },
     "blacklist": {
@@ -61429,6 +61429,18 @@
         "link": "https://thehardtackle.com/transfer-news/2027/01/02/everton-leeds-united-in-transfer-tussle-to-sign-jack-moylan-west-ham-united-have-approched-rejected",
         "rejections": 2,
         "reason": "The report covers routine transfer interest and a rejected approach without official confirmation of a completed deal."
+      },
+      "url:https://thehardtackle.com/transfer-news/2027/01/02/hull-city-keen-on-signing-harvey-elliott-amid-valencia-struggles": {
+        "title": "Hull City keen on signing Harvey Elliott amid Valencia struggles",
+        "link": "https://thehardtackle.com/transfer-news/2027/01/02/hull-city-keen-on-signing-harvey-elliott-amid-valencia-struggles",
+        "rejections": 2,
+        "reason": "The report only discusses routine transfer interest and speculation regarding a loan struggle without any official bids, negotiations, or confirmed agreements."
+      },
+      "title:hull city keen on signing harvey elliott amid valencia struggles": {
+        "title": "Hull City keen on signing Harvey Elliott amid Valencia struggles",
+        "link": "https://thehardtackle.com/transfer-news/2027/01/02/hull-city-keen-on-signing-harvey-elliott-amid-valencia-struggles",
+        "rejections": 2,
+        "reason": "The report only discusses routine transfer interest and speculation regarding a loan struggle without any official bids, negotiations, or confirmed agreements."
       }
     }
   },
