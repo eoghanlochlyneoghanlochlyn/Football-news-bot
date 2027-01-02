@@ -34071,18 +34071,18 @@
         "last_reason": "Generic opinion and player performance commentary without hard news value."
       },
       "url:https://football-italia.net/serie-a-fiorentina-lazio-probable-line-ups-2": {
-        "count": 1,
+        "count": 2,
         "title": "Serie A: Fiorentina vs. Lazio – Probable line-ups and where to watch on TV",
         "link": "https://football-italia.net/serie-a-fiorentina-lazio-probable-line-ups-2",
-        "last_score": 15,
-        "last_reason": "Routine match preview and probable lineups, which are explicitly excluded from publication."
+        "last_score": 25,
+        "last_reason": "Routine match preview containing probable line-ups and where to watch information, which is excluded by editorial rules."
       },
       "title:serie a fiorentina vs lazio – probable line-ups and where to watch on tv": {
-        "count": 1,
+        "count": 2,
         "title": "Serie A: Fiorentina vs. Lazio – Probable line-ups and where to watch on TV",
         "link": "https://football-italia.net/serie-a-fiorentina-lazio-probable-line-ups-2",
-        "last_score": 15,
-        "last_reason": "Routine match preview and probable lineups, which are explicitly excluded from publication."
+        "last_score": 25,
+        "last_reason": "Routine match preview containing probable line-ups and where to watch information, which is excluded by editorial rules."
       }
     },
     "blacklist": {
@@ -62471,6 +62471,18 @@
         "link": "https://www.footballfancast.com/because-okafor-calvert-lewin-no-one-talking-about-elvedi-leeds",
         "rejections": 2,
         "reason": "Generic opinion and player performance commentary without hard news value."
+      },
+      "url:https://football-italia.net/serie-a-fiorentina-lazio-probable-line-ups-2": {
+        "title": "Serie A: Fiorentina vs. Lazio – Probable line-ups and where to watch on TV",
+        "link": "https://football-italia.net/serie-a-fiorentina-lazio-probable-line-ups-2",
+        "rejections": 2,
+        "reason": "Routine match preview containing probable line-ups and where to watch information, which is excluded by editorial rules."
+      },
+      "title:serie a fiorentina vs lazio – probable line-ups and where to watch on tv": {
+        "title": "Serie A: Fiorentina vs. Lazio – Probable line-ups and where to watch on TV",
+        "link": "https://football-italia.net/serie-a-fiorentina-lazio-probable-line-ups-2",
+        "rejections": 2,
+        "reason": "Routine match preview containing probable line-ups and where to watch information, which is excluded by editorial rules."
       }
     }
   },
@@ -64895,5 +64907,12 @@
     "source": "Football Italia",
     "published": "2027-01-02T08:51:30+00:00",
     "sent_at": "2027-01-02T09:11:13.748176+00:00"
+  },
+  "https://frenchfootballweekly.com/2027/01/02/juventus-the-three-reasons-to-believe-in-the-transfer-of-kenan-yildiz-to-psg": {
+    "title": "Juventus: the three reasons to believe in the transfer of Kenan Yildiz to PSG",
+    "normalized_title": "juventus the three reasons to believe in the transfer of kenan yildiz to psg",
+    "source": "French Football Weekly",
+    "published": "2027-01-02T09:20:21+00:00",
+    "sent_at": "2027-01-02T09:21:05.080490+00:00"
   }
 }
