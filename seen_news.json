@@ -34925,46 +34925,60 @@
         "last_reason": "Routine referee analysis and match controversy commentary for La Liga."
       },
       "url:https://www.football365.com/news/man-utd-tipped-sign-perfect-35m-tottenham-star-january": {
-        "count": 1,
+        "count": 2,
         "title": "Man Utd tipped to sign ‘perfect’ £35m Tottenham star in January – ‘it could move quite quickly’",
         "link": "https://www.football365.com/news/man-utd-tipped-sign-perfect-35m-tottenham-star-january",
         "last_score": 38,
-        "last_reason": "Routine transfer speculation and pundit tips regarding a potential move."
+        "last_reason": "Routine speculative transfer tip without a confirmed bid, contract, or agreement."
       },
       "title:man utd tipped to sign perfect £35m tottenham star in january – it could move quite quickly": {
-        "count": 1,
+        "count": 2,
         "title": "Man Utd tipped to sign ‘perfect’ £35m Tottenham star in January – ‘it could move quite quickly’",
         "link": "https://www.football365.com/news/man-utd-tipped-sign-perfect-35m-tottenham-star-january",
         "last_score": 38,
-        "last_reason": "Routine transfer speculation and pundit tips regarding a potential move."
+        "last_reason": "Routine speculative transfer tip without a confirmed bid, contract, or agreement."
       },
       "url:https://as.com/resultados/futbol/primera/clasificacion": {
-        "count": 1,
+        "count": 2,
         "title": "Clasificación de LaLiga EA Sports 2026/2027, en directo: jornada 18, ahora en vivo",
         "link": "https://as.com/resultados/futbol/primera/clasificacion",
         "last_score": 10,
-        "last_reason": "Live table standings and promotional content for an app."
+        "last_reason": "Live league table and standings update, which is excluded from coverage."
       },
       "title:clasificación de laliga ea sports 2026/2027 en directo jornada 18 ahora en vivo": {
-        "count": 1,
+        "count": 2,
         "title": "Clasificación de LaLiga EA Sports 2026/2027, en directo: jornada 18, ahora en vivo",
         "link": "https://as.com/resultados/futbol/primera/clasificacion",
         "last_score": 10,
-        "last_reason": "Live table standings and promotional content for an app."
+        "last_reason": "Live league table and standings update, which is excluded from coverage."
       },
       "url:https://www.fourfourtwo.com/competition/watch-arsenal-vs-ipswich-town-free-premier-league-2026-27": {
-        "count": 1,
+        "count": 2,
         "title": "How to watch Arsenal vs Ipswich Town: Live Streams",
         "link": "https://www.fourfourtwo.com/competition/watch-arsenal-vs-ipswich-town-free-premier-league-2026-27",
         "last_score": 18,
-        "last_reason": "Match preview and where-to-watch guide for a fixture."
+        "last_reason": "Match preview and where-to-watch viewing guide, which is explicitly excluded."
       },
       "title:how to watch arsenal vs ipswich town live streams": {
-        "count": 1,
+        "count": 2,
         "title": "How to watch Arsenal vs Ipswich Town: Live Streams",
         "link": "https://www.fourfourtwo.com/competition/watch-arsenal-vs-ipswich-town-free-premier-league-2026-27",
         "last_score": 18,
-        "last_reason": "Match preview and where-to-watch guide for a fixture."
+        "last_reason": "Match preview and where-to-watch viewing guide, which is explicitly excluded."
+      },
+      "url:https://football-italia.net/serie-a-cagliari-2-1-genoa-sugamele-nets-brace": {
+        "count": 1,
+        "title": "Serie A | Cagliari 2-1 Genoa: Sugamele nets match-winning brace on full debut",
+        "link": "https://football-italia.net/serie-a-cagliari-2-1-genoa-sugamele-nets-brace",
+        "last_score": 50,
+        "last_reason": "Routine match report covering a standard league fixture result."
+      },
+      "title:serie a | cagliari 2-1 genoa sugamele nets match-winning brace on full debut": {
+        "count": 1,
+        "title": "Serie A | Cagliari 2-1 Genoa: Sugamele nets match-winning brace on full debut",
+        "link": "https://football-italia.net/serie-a-cagliari-2-1-genoa-sugamele-nets-brace",
+        "last_score": 50,
+        "last_reason": "Routine match report covering a standard league fixture result."
       }
     },
     "blacklist": {
@@ -64061,6 +64075,42 @@
         "link": "https://as.com/futbol/primera/las-polemicas-de-la-jornada-18-de-laliga-ea-sports-penaltis-expulsiones-y-jugadas-controvertidas-f202701-n",
         "rejections": 2,
         "reason": "Routine referee analysis and match controversy commentary for La Liga."
+      },
+      "url:https://www.football365.com/news/man-utd-tipped-sign-perfect-35m-tottenham-star-january": {
+        "title": "Man Utd tipped to sign ‘perfect’ £35m Tottenham star in January – ‘it could move quite quickly’",
+        "link": "https://www.football365.com/news/man-utd-tipped-sign-perfect-35m-tottenham-star-january",
+        "rejections": 2,
+        "reason": "Routine speculative transfer tip without a confirmed bid, contract, or agreement."
+      },
+      "title:man utd tipped to sign perfect £35m tottenham star in january – it could move quite quickly": {
+        "title": "Man Utd tipped to sign ‘perfect’ £35m Tottenham star in January – ‘it could move quite quickly’",
+        "link": "https://www.football365.com/news/man-utd-tipped-sign-perfect-35m-tottenham-star-january",
+        "rejections": 2,
+        "reason": "Routine speculative transfer tip without a confirmed bid, contract, or agreement."
+      },
+      "url:https://as.com/resultados/futbol/primera/clasificacion": {
+        "title": "Clasificación de LaLiga EA Sports 2026/2027, en directo: jornada 18, ahora en vivo",
+        "link": "https://as.com/resultados/futbol/primera/clasificacion",
+        "rejections": 2,
+        "reason": "Live league table and standings update, which is excluded from coverage."
+      },
+      "title:clasificación de laliga ea sports 2026/2027 en directo jornada 18 ahora en vivo": {
+        "title": "Clasificación de LaLiga EA Sports 2026/2027, en directo: jornada 18, ahora en vivo",
+        "link": "https://as.com/resultados/futbol/primera/clasificacion",
+        "rejections": 2,
+        "reason": "Live league table and standings update, which is excluded from coverage."
+      },
+      "url:https://www.fourfourtwo.com/competition/watch-arsenal-vs-ipswich-town-free-premier-league-2026-27": {
+        "title": "How to watch Arsenal vs Ipswich Town: Live Streams",
+        "link": "https://www.fourfourtwo.com/competition/watch-arsenal-vs-ipswich-town-free-premier-league-2026-27",
+        "rejections": 2,
+        "reason": "Match preview and where-to-watch viewing guide, which is explicitly excluded."
+      },
+      "title:how to watch arsenal vs ipswich town live streams": {
+        "title": "How to watch Arsenal vs Ipswich Town: Live Streams",
+        "link": "https://www.fourfourtwo.com/competition/watch-arsenal-vs-ipswich-town-free-premier-league-2026-27",
+        "rejections": 2,
+        "reason": "Match preview and where-to-watch viewing guide, which is explicitly excluded."
       }
     }
   },
