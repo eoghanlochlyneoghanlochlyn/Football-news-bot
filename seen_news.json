@@ -33945,32 +33945,46 @@
         "last_reason": "Routine contract extension speculation and positive talks without an official agreement or signed contract."
       },
       "url:https://www.football365.com/news/romano-confirms-tottenham-agreement-struck-spurs-choose-four-top-priority-january-signings": {
-        "count": 1,
+        "count": 2,
         "title": "Romano confirms Tottenham agreement struck as Spurs choose FOUR top priority January signings",
         "link": "https://www.football365.com/news/romano-confirms-tottenham-agreement-struck-spurs-choose-four-top-priority-january-signings",
-        "last_score": 60,
-        "last_reason": "Vague reporting regarding January targets and unconfirmed internal appointments without official club confirmation."
+        "last_score": 55,
+        "last_reason": "The summary discusses routine transfer target selections and upcoming January plans rather than a confirmed signing or decisive negotiation."
       },
       "title:romano confirms tottenham agreement struck as spurs choose four top priority january signings": {
-        "count": 1,
+        "count": 2,
         "title": "Romano confirms Tottenham agreement struck as Spurs choose FOUR top priority January signings",
         "link": "https://www.football365.com/news/romano-confirms-tottenham-agreement-struck-spurs-choose-four-top-priority-january-signings",
-        "last_score": 60,
-        "last_reason": "Vague reporting regarding January targets and unconfirmed internal appointments without official club confirmation."
+        "last_score": 55,
+        "last_reason": "The summary discusses routine transfer target selections and upcoming January plans rather than a confirmed signing or decisive negotiation."
       },
       "url:https://as.com/futbol/primera/rueda-de-prensa-de-mourinho-previa-al-real-madrid-getafe-en-directo-f202701-d": {
-        "count": 1,
+        "count": 2,
         "title": "Rueda de prensa de Mourinho previa al Real Madrid-Getafe, en directo",
         "link": "https://as.com/futbol/primera/rueda-de-prensa-de-mourinho-previa-al-real-madrid-getafe-en-directo-f202701-d",
-        "last_score": 53,
-        "last_reason": "Routine pre-match press conference coverage, which is excluded from publication according to editorial guidelines."
+        "last_score": 48,
+        "last_reason": "This is a routine pre-match press conference coverage, which is excluded from publication."
       },
       "title:rueda de prensa de mourinho previa al real madrid-getafe en directo": {
-        "count": 1,
+        "count": 2,
         "title": "Rueda de prensa de Mourinho previa al Real Madrid-Getafe, en directo",
         "link": "https://as.com/futbol/primera/rueda-de-prensa-de-mourinho-previa-al-real-madrid-getafe-en-directo-f202701-d",
-        "last_score": 53,
-        "last_reason": "Routine pre-match press conference coverage, which is excluded from publication according to editorial guidelines."
+        "last_score": 48,
+        "last_reason": "This is a routine pre-match press conference coverage, which is excluded from publication."
+      },
+      "url:https://as.com/futbol/primera/cesc-y-el-pentagono-de-yokohama-f202701-n": {
+        "count": 1,
+        "title": "Cesc y el pentágono de Yokohama",
+        "link": "https://as.com/futbol/primera/cesc-y-el-pentagono-de-yokohama-f202701-n",
+        "last_score": 45,
+        "last_reason": "The article is a general opinion piece and retrospective analysis regarding Cesc Fabregas and Nico Paz, lacking immediate hard news value."
+      },
+      "title:cesc y el pentágono de yokohama": {
+        "count": 1,
+        "title": "Cesc y el pentágono de Yokohama",
+        "link": "https://as.com/futbol/primera/cesc-y-el-pentagono-de-yokohama-f202701-n",
+        "last_score": 45,
+        "last_reason": "The article is a general opinion piece and retrospective analysis regarding Cesc Fabregas and Nico Paz, lacking immediate hard news value."
       }
     },
     "blacklist": {
@@ -62263,6 +62277,30 @@
         "link": "https://www.caughtoffside.com/2027/01/02/liverpool-could-agree-new-alisson-becker-contract-soon-romano",
         "rejections": 2,
         "reason": "Routine contract extension speculation and positive talks without an official agreement or signed contract."
+      },
+      "url:https://www.football365.com/news/romano-confirms-tottenham-agreement-struck-spurs-choose-four-top-priority-january-signings": {
+        "title": "Romano confirms Tottenham agreement struck as Spurs choose FOUR top priority January signings",
+        "link": "https://www.football365.com/news/romano-confirms-tottenham-agreement-struck-spurs-choose-four-top-priority-january-signings",
+        "rejections": 2,
+        "reason": "The summary discusses routine transfer target selections and upcoming January plans rather than a confirmed signing or decisive negotiation."
+      },
+      "title:romano confirms tottenham agreement struck as spurs choose four top priority january signings": {
+        "title": "Romano confirms Tottenham agreement struck as Spurs choose FOUR top priority January signings",
+        "link": "https://www.football365.com/news/romano-confirms-tottenham-agreement-struck-spurs-choose-four-top-priority-january-signings",
+        "rejections": 2,
+        "reason": "The summary discusses routine transfer target selections and upcoming January plans rather than a confirmed signing or decisive negotiation."
+      },
+      "url:https://as.com/futbol/primera/rueda-de-prensa-de-mourinho-previa-al-real-madrid-getafe-en-directo-f202701-d": {
+        "title": "Rueda de prensa de Mourinho previa al Real Madrid-Getafe, en directo",
+        "link": "https://as.com/futbol/primera/rueda-de-prensa-de-mourinho-previa-al-real-madrid-getafe-en-directo-f202701-d",
+        "rejections": 2,
+        "reason": "This is a routine pre-match press conference coverage, which is excluded from publication."
+      },
+      "title:rueda de prensa de mourinho previa al real madrid-getafe en directo": {
+        "title": "Rueda de prensa de Mourinho previa al Real Madrid-Getafe, en directo",
+        "link": "https://as.com/futbol/primera/rueda-de-prensa-de-mourinho-previa-al-real-madrid-getafe-en-directo-f202701-d",
+        "rejections": 2,
+        "reason": "This is a routine pre-match press conference coverage, which is excluded from publication."
       }
     }
   },
