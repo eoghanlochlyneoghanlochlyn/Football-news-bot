@@ -33847,18 +33847,18 @@
         "last_reason": "Speculative feature article regarding Jacobo Ramón's future and general interest from big clubs without a concrete transfer bid."
       },
       "url:https://www.football365.com/news/alejandro-garnacho-aston-villa-now-buy-chelsea-outcast-shock-u-turn-transfer-very-close": {
-        "count": 1,
+        "count": 2,
         "title": "Alejandro Garnacho: Aston Villa could now buy Chelsea outcast in shock U-turn with transfer ‘very close’",
         "link": "https://www.football365.com/news/alejandro-garnacho-aston-villa-now-buy-chelsea-outcast-shock-u-turn-transfer-very-close",
-        "last_score": 48,
-        "last_reason": "Confusing and contradictory speculative transfer claim involving Alejandro Garnacho and Chelsea/Aston Villa without confirmed official talks."
+        "last_score": 58,
+        "last_reason": "Speculative transfer report about a potential move without official confirmation or a completed deal."
       },
       "title:alejandro garnacho aston villa could now buy chelsea outcast in shock u-turn with transfer very close": {
-        "count": 1,
+        "count": 2,
         "title": "Alejandro Garnacho: Aston Villa could now buy Chelsea outcast in shock U-turn with transfer ‘very close’",
         "link": "https://www.football365.com/news/alejandro-garnacho-aston-villa-now-buy-chelsea-outcast-shock-u-turn-transfer-very-close",
-        "last_score": 48,
-        "last_reason": "Confusing and contradictory speculative transfer claim involving Alejandro Garnacho and Chelsea/Aston Villa without confirmed official talks."
+        "last_score": 58,
+        "last_reason": "Speculative transfer report about a potential move without official confirmation or a completed deal."
       },
       "url:https://www.caughtoffside.com/2027/01/02/man-united-transfer-links-with-dusan-vlahovic-played-down": {
         "count": 2,
@@ -33889,18 +33889,32 @@
         "last_reason": "Statistical comparison of managerial win records is a general opinion or trivia piece rather than hard breaking news."
       },
       "url:https://www.fourfourtwo.com/quiz/fourfourtwo-weekend-crossword-86": {
-        "count": 1,
+        "count": 2,
         "title": "FourFourTwo’s Weekend Crossword 86: Cannons, can-cans and the Capocannoniere",
         "link": "https://www.fourfourtwo.com/quiz/fourfourtwo-weekend-crossword-86",
         "last_score": 10,
-        "last_reason": "This is a weekly crossword puzzle and promotional content for quizzes, not a news story."
+        "last_reason": "Weekend crossword puzzle and trivia content, which is explicitly excluded as non-news."
       },
       "title:fourfourtwos weekend crossword 86 cannons can-cans and the capocannoniere": {
-        "count": 1,
+        "count": 2,
         "title": "FourFourTwo’s Weekend Crossword 86: Cannons, can-cans and the Capocannoniere",
         "link": "https://www.fourfourtwo.com/quiz/fourfourtwo-weekend-crossword-86",
         "last_score": 10,
-        "last_reason": "This is a weekly crossword puzzle and promotional content for quizzes, not a news story."
+        "last_reason": "Weekend crossword puzzle and trivia content, which is explicitly excluded as non-news."
+      },
+      "url:https://www.footballfancast.com/talks-newcastle-can-make-fernandez-pardo-explode-in-deal-gallagher": {
+        "count": 1,
+        "title": "Talks held: Newcastle can make Fernandez-Pardo explode in deal for \"machine\"",
+        "link": "https://www.footballfancast.com/talks-newcastle-can-make-fernandez-pardo-explode-in-deal-gallagher",
+        "last_score": 30,
+        "last_reason": "Speculative piece about potential future transfers and hypothetical player impact rather than concrete news."
+      },
+      "title:talks held newcastle can make fernandez-pardo explode in deal for machine": {
+        "count": 1,
+        "title": "Talks held: Newcastle can make Fernandez-Pardo explode in deal for \"machine\"",
+        "link": "https://www.footballfancast.com/talks-newcastle-can-make-fernandez-pardo-explode-in-deal-gallagher",
+        "last_score": 30,
+        "last_reason": "Speculative piece about potential future transfers and hypothetical player impact rather than concrete news."
       }
     },
     "blacklist": {
@@ -62133,6 +62147,30 @@
         "link": "https://as.com/futbol/primera/flick-trece-veces-mas-ganador-que-mourinho-f202701-n",
         "rejections": 2,
         "reason": "Statistical comparison of managerial win records is a general opinion or trivia piece rather than hard breaking news."
+      },
+      "url:https://www.football365.com/news/alejandro-garnacho-aston-villa-now-buy-chelsea-outcast-shock-u-turn-transfer-very-close": {
+        "title": "Alejandro Garnacho: Aston Villa could now buy Chelsea outcast in shock U-turn with transfer ‘very close’",
+        "link": "https://www.football365.com/news/alejandro-garnacho-aston-villa-now-buy-chelsea-outcast-shock-u-turn-transfer-very-close",
+        "rejections": 2,
+        "reason": "Speculative transfer report about a potential move without official confirmation or a completed deal."
+      },
+      "title:alejandro garnacho aston villa could now buy chelsea outcast in shock u-turn with transfer very close": {
+        "title": "Alejandro Garnacho: Aston Villa could now buy Chelsea outcast in shock U-turn with transfer ‘very close’",
+        "link": "https://www.football365.com/news/alejandro-garnacho-aston-villa-now-buy-chelsea-outcast-shock-u-turn-transfer-very-close",
+        "rejections": 2,
+        "reason": "Speculative transfer report about a potential move without official confirmation or a completed deal."
+      },
+      "url:https://www.fourfourtwo.com/quiz/fourfourtwo-weekend-crossword-86": {
+        "title": "FourFourTwo’s Weekend Crossword 86: Cannons, can-cans and the Capocannoniere",
+        "link": "https://www.fourfourtwo.com/quiz/fourfourtwo-weekend-crossword-86",
+        "rejections": 2,
+        "reason": "Weekend crossword puzzle and trivia content, which is explicitly excluded as non-news."
+      },
+      "title:fourfourtwos weekend crossword 86 cannons can-cans and the capocannoniere": {
+        "title": "FourFourTwo’s Weekend Crossword 86: Cannons, can-cans and the Capocannoniere",
+        "link": "https://www.fourfourtwo.com/quiz/fourfourtwo-weekend-crossword-86",
+        "rejections": 2,
+        "reason": "Weekend crossword puzzle and trivia content, which is explicitly excluded as non-news."
       }
     }
   },
