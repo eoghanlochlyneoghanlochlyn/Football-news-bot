@@ -34057,18 +34057,32 @@
         "last_reason": "Routine match preview and where-to-watch guide, which is explicitly excluded from publication."
       },
       "url:https://www.footballfancast.com/because-okafor-calvert-lewin-no-one-talking-about-elvedi-leeds": {
-        "count": 1,
+        "count": 2,
         "title": "Because of Okafor & Calvert-Lewin: No one is talking about 8/10 Leeds star",
         "link": "https://www.footballfancast.com/because-okafor-calvert-lewin-no-one-talking-about-elvedi-leeds",
         "last_score": 20,
-        "last_reason": "Generic player performance commentary following a match, lacking significant news value."
+        "last_reason": "Generic opinion and player performance commentary without hard news value."
       },
       "title:because of okafor & calvert-lewin no one is talking about 8/10 leeds star": {
-        "count": 1,
+        "count": 2,
         "title": "Because of Okafor & Calvert-Lewin: No one is talking about 8/10 Leeds star",
         "link": "https://www.footballfancast.com/because-okafor-calvert-lewin-no-one-talking-about-elvedi-leeds",
         "last_score": 20,
-        "last_reason": "Generic player performance commentary following a match, lacking significant news value."
+        "last_reason": "Generic opinion and player performance commentary without hard news value."
+      },
+      "url:https://football-italia.net/serie-a-fiorentina-lazio-probable-line-ups-2": {
+        "count": 1,
+        "title": "Serie A: Fiorentina vs. Lazio – Probable line-ups and where to watch on TV",
+        "link": "https://football-italia.net/serie-a-fiorentina-lazio-probable-line-ups-2",
+        "last_score": 15,
+        "last_reason": "Routine match preview and probable lineups, which are explicitly excluded from publication."
+      },
+      "title:serie a fiorentina vs lazio – probable line-ups and where to watch on tv": {
+        "count": 1,
+        "title": "Serie A: Fiorentina vs. Lazio – Probable line-ups and where to watch on TV",
+        "link": "https://football-italia.net/serie-a-fiorentina-lazio-probable-line-ups-2",
+        "last_score": 15,
+        "last_reason": "Routine match preview and probable lineups, which are explicitly excluded from publication."
       }
     },
     "blacklist": {
@@ -62445,6 +62459,18 @@
         "link": "https://www.fourfourtwo.com/team/against-all-odds-the-30-most-unlikely-league-champions-in-football-history",
         "rejections": 2,
         "reason": "Historical rankings/listicle feature without a meaningful current news event."
+      },
+      "url:https://www.footballfancast.com/because-okafor-calvert-lewin-no-one-talking-about-elvedi-leeds": {
+        "title": "Because of Okafor & Calvert-Lewin: No one is talking about 8/10 Leeds star",
+        "link": "https://www.footballfancast.com/because-okafor-calvert-lewin-no-one-talking-about-elvedi-leeds",
+        "rejections": 2,
+        "reason": "Generic opinion and player performance commentary without hard news value."
+      },
+      "title:because of okafor & calvert-lewin no one is talking about 8/10 leeds star": {
+        "title": "Because of Okafor & Calvert-Lewin: No one is talking about 8/10 Leeds star",
+        "link": "https://www.footballfancast.com/because-okafor-calvert-lewin-no-one-talking-about-elvedi-leeds",
+        "rejections": 2,
+        "reason": "Generic opinion and player performance commentary without hard news value."
       }
     }
   },
