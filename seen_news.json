@@ -34897,32 +34897,74 @@
         "last_reason": "A coach's reaction to a cup draw is generic reaction content rather than major match news."
       },
       "url:https://www.caughtoffside.com/2027/01/02/arsenal-transfer-stance-on-martin-zubimendi": {
-        "count": 1,
+        "count": 2,
         "title": "Talks held: Arsenal chief has recently met with Chelsea & Liverpool transfer target",
         "link": "https://www.caughtoffside.com/2027/01/02/arsenal-transfer-stance-on-martin-zubimendi",
-        "last_score": 48,
-        "last_reason": "Routine transfer speculation and discussions regarding Martin Zubimendi's future and interest from multiple clubs."
+        "last_score": 58,
+        "last_reason": "Speculative report regarding meetings and interest without a confirmed transfer bid or completed deal."
       },
       "title:talks held arsenal chief has recently met with chelsea & liverpool transfer target": {
-        "count": 1,
+        "count": 2,
         "title": "Talks held: Arsenal chief has recently met with Chelsea & Liverpool transfer target",
         "link": "https://www.caughtoffside.com/2027/01/02/arsenal-transfer-stance-on-martin-zubimendi",
-        "last_score": 48,
-        "last_reason": "Routine transfer speculation and discussions regarding Martin Zubimendi's future and interest from multiple clubs."
+        "last_score": 58,
+        "last_reason": "Speculative report regarding meetings and interest without a confirmed transfer bid or completed deal."
       },
       "url:https://as.com/futbol/primera/las-polemicas-de-la-jornada-18-de-laliga-ea-sports-penaltis-expulsiones-y-jugadas-controvertidas-f202701-n": {
-        "count": 1,
+        "count": 2,
         "title": "Las polémicas de la jornada 18 de LaLiga EA Sports: penaltis, expulsiones y jugadas controvertidas",
         "link": "https://as.com/futbol/primera/las-polemicas-de-la-jornada-18-de-laliga-ea-sports-penaltis-expulsiones-y-jugadas-controvertidas-f202701-n",
-        "last_score": 30,
-        "last_reason": "Routine referee analysis and controversial decisions review from a league match, which falls under generic punditry."
+        "last_score": 20,
+        "last_reason": "Routine referee analysis and match controversy commentary for La Liga."
       },
       "title:las polémicas de la jornada 18 de laliga ea sports penaltis expulsiones y jugadas controvertidas": {
-        "count": 1,
+        "count": 2,
         "title": "Las polémicas de la jornada 18 de LaLiga EA Sports: penaltis, expulsiones y jugadas controvertidas",
         "link": "https://as.com/futbol/primera/las-polemicas-de-la-jornada-18-de-laliga-ea-sports-penaltis-expulsiones-y-jugadas-controvertidas-f202701-n",
-        "last_score": 30,
-        "last_reason": "Routine referee analysis and controversial decisions review from a league match, which falls under generic punditry."
+        "last_score": 20,
+        "last_reason": "Routine referee analysis and match controversy commentary for La Liga."
+      },
+      "url:https://www.football365.com/news/man-utd-tipped-sign-perfect-35m-tottenham-star-january": {
+        "count": 1,
+        "title": "Man Utd tipped to sign ‘perfect’ £35m Tottenham star in January – ‘it could move quite quickly’",
+        "link": "https://www.football365.com/news/man-utd-tipped-sign-perfect-35m-tottenham-star-january",
+        "last_score": 38,
+        "last_reason": "Routine transfer speculation and pundit tips regarding a potential move."
+      },
+      "title:man utd tipped to sign perfect £35m tottenham star in january – it could move quite quickly": {
+        "count": 1,
+        "title": "Man Utd tipped to sign ‘perfect’ £35m Tottenham star in January – ‘it could move quite quickly’",
+        "link": "https://www.football365.com/news/man-utd-tipped-sign-perfect-35m-tottenham-star-january",
+        "last_score": 38,
+        "last_reason": "Routine transfer speculation and pundit tips regarding a potential move."
+      },
+      "url:https://as.com/resultados/futbol/primera/clasificacion": {
+        "count": 1,
+        "title": "Clasificación de LaLiga EA Sports 2026/2027, en directo: jornada 18, ahora en vivo",
+        "link": "https://as.com/resultados/futbol/primera/clasificacion",
+        "last_score": 10,
+        "last_reason": "Live table standings and promotional content for an app."
+      },
+      "title:clasificación de laliga ea sports 2026/2027 en directo jornada 18 ahora en vivo": {
+        "count": 1,
+        "title": "Clasificación de LaLiga EA Sports 2026/2027, en directo: jornada 18, ahora en vivo",
+        "link": "https://as.com/resultados/futbol/primera/clasificacion",
+        "last_score": 10,
+        "last_reason": "Live table standings and promotional content for an app."
+      },
+      "url:https://www.fourfourtwo.com/competition/watch-arsenal-vs-ipswich-town-free-premier-league-2026-27": {
+        "count": 1,
+        "title": "How to watch Arsenal vs Ipswich Town: Live Streams",
+        "link": "https://www.fourfourtwo.com/competition/watch-arsenal-vs-ipswich-town-free-premier-league-2026-27",
+        "last_score": 18,
+        "last_reason": "Match preview and where-to-watch guide for a fixture."
+      },
+      "title:how to watch arsenal vs ipswich town live streams": {
+        "count": 1,
+        "title": "How to watch Arsenal vs Ipswich Town: Live Streams",
+        "link": "https://www.fourfourtwo.com/competition/watch-arsenal-vs-ipswich-town-free-premier-league-2026-27",
+        "last_score": 18,
+        "last_reason": "Match preview and where-to-watch guide for a fixture."
       }
     },
     "blacklist": {
@@ -63995,6 +64037,30 @@
         "link": "https://frenchfootballweekly.com/2027/01/02/coupe-de-france-the-concarneau-coach-is-over-the-moon-after-the-draw-against-psg",
         "rejections": 2,
         "reason": "A coach's reaction to a cup draw is generic reaction content rather than major match news."
+      },
+      "url:https://www.caughtoffside.com/2027/01/02/arsenal-transfer-stance-on-martin-zubimendi": {
+        "title": "Talks held: Arsenal chief has recently met with Chelsea & Liverpool transfer target",
+        "link": "https://www.caughtoffside.com/2027/01/02/arsenal-transfer-stance-on-martin-zubimendi",
+        "rejections": 2,
+        "reason": "Speculative report regarding meetings and interest without a confirmed transfer bid or completed deal."
+      },
+      "title:talks held arsenal chief has recently met with chelsea & liverpool transfer target": {
+        "title": "Talks held: Arsenal chief has recently met with Chelsea & Liverpool transfer target",
+        "link": "https://www.caughtoffside.com/2027/01/02/arsenal-transfer-stance-on-martin-zubimendi",
+        "rejections": 2,
+        "reason": "Speculative report regarding meetings and interest without a confirmed transfer bid or completed deal."
+      },
+      "url:https://as.com/futbol/primera/las-polemicas-de-la-jornada-18-de-laliga-ea-sports-penaltis-expulsiones-y-jugadas-controvertidas-f202701-n": {
+        "title": "Las polémicas de la jornada 18 de LaLiga EA Sports: penaltis, expulsiones y jugadas controvertidas",
+        "link": "https://as.com/futbol/primera/las-polemicas-de-la-jornada-18-de-laliga-ea-sports-penaltis-expulsiones-y-jugadas-controvertidas-f202701-n",
+        "rejections": 2,
+        "reason": "Routine referee analysis and match controversy commentary for La Liga."
+      },
+      "title:las polémicas de la jornada 18 de laliga ea sports penaltis expulsiones y jugadas controvertidas": {
+        "title": "Las polémicas de la jornada 18 de LaLiga EA Sports: penaltis, expulsiones y jugadas controvertidas",
+        "link": "https://as.com/futbol/primera/las-polemicas-de-la-jornada-18-de-laliga-ea-sports-penaltis-expulsiones-y-jugadas-controvertidas-f202701-n",
+        "rejections": 2,
+        "reason": "Routine referee analysis and match controversy commentary for La Liga."
       }
     }
   },
@@ -66538,5 +66604,12 @@
     "source": "Football Italia",
     "published": "2027-01-02T13:25:05+00:00",
     "sent_at": "2027-01-02T13:26:10.487440+00:00"
+  },
+  "https://bulinews.com/magdeburg-set-finalize-deal-for-bayern-talent-magnus-dalpiaz": {
+    "title": "Magdeburg set to finalize deal for Bayern talent Magnus Dalpiaz",
+    "normalized_title": "magdeburg set to finalize deal for bayern talent magnus dalpiaz",
+    "source": "Bulinews",
+    "published": "2027-01-02T13:27:00+00:00",
+    "sent_at": "2027-01-02T13:31:24.265989+00:00"
   }
 }
