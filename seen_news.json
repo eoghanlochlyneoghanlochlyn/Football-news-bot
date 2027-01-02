@@ -34771,18 +34771,18 @@
         "last_reason": "Routine injury report regarding Courtois and training details for Lunin, lacking a major definitive club announcement or official long-term transfer development."
       },
       "url:https://www.football365.com/news/arsenal-transfer-off-breakthrough-40m-deal-arteta-gives-answer-60m-star-leaving": {
-        "count": 1,
+        "count": 2,
         "title": "Arsenal transfer OFF after breakthrough with £40m deal as Arteta gives answer on Zubimendi leaving",
         "link": "https://www.football365.com/news/arsenal-transfer-off-breakthrough-40m-deal-arteta-gives-answer-60m-star-leaving",
-        "last_score": 58,
-        "last_reason": "Vague and speculative transfer reports regarding a proposed move being off and manager comments, lacking official confirmation."
+        "last_score": 53,
+        "last_reason": "Vague transfer reports and speculative claims about a move being off and a manager's plea."
       },
       "title:arsenal transfer off after breakthrough with £40m deal as arteta gives answer on zubimendi leaving": {
-        "count": 1,
+        "count": 2,
         "title": "Arsenal transfer OFF after breakthrough with £40m deal as Arteta gives answer on Zubimendi leaving",
         "link": "https://www.football365.com/news/arsenal-transfer-off-breakthrough-40m-deal-arteta-gives-answer-60m-star-leaving",
-        "last_score": 58,
-        "last_reason": "Vague and speculative transfer reports regarding a proposed move being off and manager comments, lacking official confirmation."
+        "last_score": 53,
+        "last_reason": "Vague transfer reports and speculative claims about a move being off and a manager's plea."
       },
       "url:https://as.com/futbol/primera/lamine-eric-y-joan-garcia-ok-para-el-derbi-f202701-n": {
         "count": 1,
@@ -34799,18 +34799,46 @@
         "last_reason": "Pre-match squad availability news for a derby, which falls under routine team news rather than a major long-term injury or governance development."
       },
       "url:https://www.101greatgoals.com/football/premier-league/watch-maxim-de-cuyper-stuns-manchester-united-brighton": {
-        "count": 1,
+        "count": 2,
         "title": "WATCH: Maxim De Cuyper stuns Manchester United with early goal for Brighton",
         "link": "https://www.101greatgoals.com/football/premier-league/watch-maxim-de-cuyper-stuns-manchester-united-brighton",
-        "last_score": 48,
-        "last_reason": "Match video highlights and live-event coverage, which are excluded per channel guidelines."
+        "last_score": 38,
+        "last_reason": "Routine in-game match action and goal alert, excluded per editorial guidelines covering live events separately."
       },
       "title:watch maxim de cuyper stuns manchester united with early goal for brighton": {
-        "count": 1,
+        "count": 2,
         "title": "WATCH: Maxim De Cuyper stuns Manchester United with early goal for Brighton",
         "link": "https://www.101greatgoals.com/football/premier-league/watch-maxim-de-cuyper-stuns-manchester-united-brighton",
-        "last_score": 48,
-        "last_reason": "Match video highlights and live-event coverage, which are excluded per channel guidelines."
+        "last_score": 38,
+        "last_reason": "Routine in-game match action and goal alert, excluded per editorial guidelines covering live events separately."
+      },
+      "url:https://football-italia.net/serie-a-liveblog-fior-lazio-roma-fro-mon-milan": {
+        "count": 1,
+        "title": "Serie A Liveblog including Fiorentina-Lazio, Roma-Frosinone, Monza-Milan",
+        "link": "https://football-italia.net/serie-a-liveblog-fior-lazio-roma-fro-mon-milan",
+        "last_score": 18,
+        "last_reason": "Liveblog coverage of ongoing matches, explicitly excluded by editorial rules."
+      },
+      "title:serie a liveblog including fiorentina-lazio roma-frosinone monza-milan": {
+        "count": 1,
+        "title": "Serie A Liveblog including Fiorentina-Lazio, Roma-Frosinone, Monza-Milan",
+        "link": "https://football-italia.net/serie-a-liveblog-fior-lazio-roma-fro-mon-milan",
+        "last_score": 18,
+        "last_reason": "Liveblog coverage of ongoing matches, explicitly excluded by editorial rules."
+      },
+      "url:https://football-italia.net/serie-a-official-line-ups-fiorentina-lazio-17": {
+        "count": 1,
+        "title": "Serie A official line-ups: Fiorentina vs. Lazio",
+        "link": "https://football-italia.net/serie-a-official-line-ups-fiorentina-lazio-17",
+        "last_score": 20,
+        "last_reason": "Routine match starting lineups and tactical previews, explicitly excluded by editorial rules."
+      },
+      "title:serie a official line-ups fiorentina vs lazio": {
+        "count": 1,
+        "title": "Serie A official line-ups: Fiorentina vs. Lazio",
+        "link": "https://football-italia.net/serie-a-official-line-ups-fiorentina-lazio-17",
+        "last_score": 20,
+        "last_reason": "Routine match starting lineups and tactical previews, explicitly excluded by editorial rules."
       }
     },
     "blacklist": {
@@ -63775,6 +63803,30 @@
         "link": "https://www.fourfourtwo.com/competition/west-broms-wild-week-in-the-whiplash-league-sums-up-everything-brilliant-about-the-championship",
         "rejections": 2,
         "reason": "Generic opinion and retrospective overview of West Brom's league form rather than hard news."
+      },
+      "url:https://www.football365.com/news/arsenal-transfer-off-breakthrough-40m-deal-arteta-gives-answer-60m-star-leaving": {
+        "title": "Arsenal transfer OFF after breakthrough with £40m deal as Arteta gives answer on Zubimendi leaving",
+        "link": "https://www.football365.com/news/arsenal-transfer-off-breakthrough-40m-deal-arteta-gives-answer-60m-star-leaving",
+        "rejections": 2,
+        "reason": "Vague transfer reports and speculative claims about a move being off and a manager's plea."
+      },
+      "title:arsenal transfer off after breakthrough with £40m deal as arteta gives answer on zubimendi leaving": {
+        "title": "Arsenal transfer OFF after breakthrough with £40m deal as Arteta gives answer on Zubimendi leaving",
+        "link": "https://www.football365.com/news/arsenal-transfer-off-breakthrough-40m-deal-arteta-gives-answer-60m-star-leaving",
+        "rejections": 2,
+        "reason": "Vague transfer reports and speculative claims about a move being off and a manager's plea."
+      },
+      "url:https://www.101greatgoals.com/football/premier-league/watch-maxim-de-cuyper-stuns-manchester-united-brighton": {
+        "title": "WATCH: Maxim De Cuyper stuns Manchester United with early goal for Brighton",
+        "link": "https://www.101greatgoals.com/football/premier-league/watch-maxim-de-cuyper-stuns-manchester-united-brighton",
+        "rejections": 2,
+        "reason": "Routine in-game match action and goal alert, excluded per editorial guidelines covering live events separately."
+      },
+      "title:watch maxim de cuyper stuns manchester united with early goal for brighton": {
+        "title": "WATCH: Maxim De Cuyper stuns Manchester United with early goal for Brighton",
+        "link": "https://www.101greatgoals.com/football/premier-league/watch-maxim-de-cuyper-stuns-manchester-united-brighton",
+        "rejections": 2,
+        "reason": "Routine in-game match action and goal alert, excluded per editorial guidelines covering live events separately."
       }
     }
   },
