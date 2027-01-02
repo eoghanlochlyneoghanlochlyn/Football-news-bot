@@ -33637,46 +33637,46 @@
         "last_reason": "Involves routine transfer speculation and discussion of potential interest rather than a confirmed bid or decisive negotiation."
       },
       "url:https://www.caughtoffside.com/2027/01/02/alvaro-carreras-chelsea-liverpool-transfer": {
-        "count": 1,
+        "count": 2,
         "title": "Xabi Alonso’s former player open to Chelsea reunion & Liverpool also eyeing transfer",
         "link": "https://www.caughtoffside.com/2027/01/02/alvaro-carreras-chelsea-liverpool-transfer",
-        "last_score": 58,
-        "last_reason": "Recycled transfer speculation regarding summer interest and potential moves."
+        "last_score": 68,
+        "last_reason": "Vague summer transfer interest and speculation without a confirmed bid or decisive negotiation."
       },
       "title:xabi alonsos former player open to chelsea reunion & liverpool also eyeing transfer": {
-        "count": 1,
+        "count": 2,
         "title": "Xabi Alonso’s former player open to Chelsea reunion & Liverpool also eyeing transfer",
         "link": "https://www.caughtoffside.com/2027/01/02/alvaro-carreras-chelsea-liverpool-transfer",
-        "last_score": 58,
-        "last_reason": "Recycled transfer speculation regarding summer interest and potential moves."
+        "last_score": 68,
+        "last_reason": "Vague summer transfer interest and speculation without a confirmed bid or decisive negotiation."
       },
       "url:https://thehardtackle.com/transfer-news/2027/01/02/manchester-united-make-fresh-approach-for-jarell-quansah-move-receive-response-amid-chelsea-links": {
-        "count": 1,
+        "count": 2,
         "title": "Manchester United make fresh approach for Jarell Quansah move, receive response amid Chelsea links",
         "link": "https://thehardtackle.com/transfer-news/2027/01/02/manchester-united-make-fresh-approach-for-jarell-quansah-move-receive-response-amid-chelsea-links",
         "last_score": 63,
-        "last_reason": "Speculative transfer approach report without a completed agreement."
+        "last_reason": "Speculative future transfer approach and response without confirmed agreement."
       },
       "title:manchester united make fresh approach for jarell quansah move receive response amid chelsea links": {
-        "count": 1,
+        "count": 2,
         "title": "Manchester United make fresh approach for Jarell Quansah move, receive response amid Chelsea links",
         "link": "https://thehardtackle.com/transfer-news/2027/01/02/manchester-united-make-fresh-approach-for-jarell-quansah-move-receive-response-amid-chelsea-links",
         "last_score": 63,
-        "last_reason": "Speculative transfer approach report without a completed agreement."
+        "last_reason": "Speculative future transfer approach and response without confirmed agreement."
       },
       "url:https://thehardtackle.com/transfer-news/2027/01/02/darwin-nunez-stance-on-surprise-manchester-united-move-revealed": {
-        "count": 1,
+        "count": 2,
         "title": "Darwin Nunez stance on surprise Manchester United move revealed",
         "link": "https://thehardtackle.com/transfer-news/2027/01/02/darwin-nunez-stance-on-surprise-manchester-united-move-revealed",
-        "last_score": 48,
-        "last_reason": "Speculative report about a player stance on a surprise move."
+        "last_score": 58,
+        "last_reason": "Speculative report regarding a player stance on a potential transfer."
       },
       "title:darwin nunez stance on surprise manchester united move revealed": {
-        "count": 1,
+        "count": 2,
         "title": "Darwin Nunez stance on surprise Manchester United move revealed",
         "link": "https://thehardtackle.com/transfer-news/2027/01/02/darwin-nunez-stance-on-surprise-manchester-united-move-revealed",
-        "last_score": 48,
-        "last_reason": "Speculative report about a player stance on a surprise move."
+        "last_score": 58,
+        "last_reason": "Speculative report regarding a player stance on a potential transfer."
       }
     },
     "blacklist": {
@@ -61705,6 +61705,42 @@
         "link": "https://frenchfootballweekly.com/2027/01/02/psg-victim-of-computer-hacking",
         "rejections": 2,
         "reason": "Brief report regarding a cyber incident affecting subscribers without major sporting or governance consequence."
+      },
+      "url:https://www.caughtoffside.com/2027/01/02/alvaro-carreras-chelsea-liverpool-transfer": {
+        "title": "Xabi Alonso’s former player open to Chelsea reunion & Liverpool also eyeing transfer",
+        "link": "https://www.caughtoffside.com/2027/01/02/alvaro-carreras-chelsea-liverpool-transfer",
+        "rejections": 2,
+        "reason": "Vague summer transfer interest and speculation without a confirmed bid or decisive negotiation."
+      },
+      "title:xabi alonsos former player open to chelsea reunion & liverpool also eyeing transfer": {
+        "title": "Xabi Alonso’s former player open to Chelsea reunion & Liverpool also eyeing transfer",
+        "link": "https://www.caughtoffside.com/2027/01/02/alvaro-carreras-chelsea-liverpool-transfer",
+        "rejections": 2,
+        "reason": "Vague summer transfer interest and speculation without a confirmed bid or decisive negotiation."
+      },
+      "url:https://thehardtackle.com/transfer-news/2027/01/02/manchester-united-make-fresh-approach-for-jarell-quansah-move-receive-response-amid-chelsea-links": {
+        "title": "Manchester United make fresh approach for Jarell Quansah move, receive response amid Chelsea links",
+        "link": "https://thehardtackle.com/transfer-news/2027/01/02/manchester-united-make-fresh-approach-for-jarell-quansah-move-receive-response-amid-chelsea-links",
+        "rejections": 2,
+        "reason": "Speculative future transfer approach and response without confirmed agreement."
+      },
+      "title:manchester united make fresh approach for jarell quansah move receive response amid chelsea links": {
+        "title": "Manchester United make fresh approach for Jarell Quansah move, receive response amid Chelsea links",
+        "link": "https://thehardtackle.com/transfer-news/2027/01/02/manchester-united-make-fresh-approach-for-jarell-quansah-move-receive-response-amid-chelsea-links",
+        "rejections": 2,
+        "reason": "Speculative future transfer approach and response without confirmed agreement."
+      },
+      "url:https://thehardtackle.com/transfer-news/2027/01/02/darwin-nunez-stance-on-surprise-manchester-united-move-revealed": {
+        "title": "Darwin Nunez stance on surprise Manchester United move revealed",
+        "link": "https://thehardtackle.com/transfer-news/2027/01/02/darwin-nunez-stance-on-surprise-manchester-united-move-revealed",
+        "rejections": 2,
+        "reason": "Speculative report regarding a player stance on a potential transfer."
+      },
+      "title:darwin nunez stance on surprise manchester united move revealed": {
+        "title": "Darwin Nunez stance on surprise Manchester United move revealed",
+        "link": "https://thehardtackle.com/transfer-news/2027/01/02/darwin-nunez-stance-on-surprise-manchester-united-move-revealed",
+        "rejections": 2,
+        "reason": "Speculative report regarding a player stance on a potential transfer."
       }
     }
   },
