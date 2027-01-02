@@ -34001,32 +34001,32 @@
         "last_reason": "While it mentions injuries and the club's current stance on the transfer market, it lacks sufficient verified official club announcements or major formal decisions to clear the strict publication threshold."
       },
       "url:https://as.com/futbol/primera/carvajal-vuelve-a-casa-f202701-n": {
-        "count": 1,
+        "count": 2,
         "title": "Carvajal vuelve a casa",
         "link": "https://as.com/futbol/primera/carvajal-vuelve-a-casa-f202701-n",
         "last_score": 45,
-        "last_reason": "Routine match preview and returning player feature lacking major news value."
+        "last_reason": "Routine player return to face a former club as an opponent, lacks major news value."
       },
       "title:carvajal vuelve a casa": {
-        "count": 1,
+        "count": 2,
         "title": "Carvajal vuelve a casa",
         "link": "https://as.com/futbol/primera/carvajal-vuelve-a-casa-f202701-n",
         "last_score": 45,
-        "last_reason": "Routine match preview and returning player feature lacking major news value."
+        "last_reason": "Routine player return to face a former club as an opponent, lacks major news value."
       },
       "url:https://as.com/futbol/primera/a-que-hora-es-el-espanyol-barcelona-horario-tv-canal-y-como-ver-online-laliga-ea-sports-f202701-n": {
-        "count": 1,
+        "count": 2,
         "title": "¿A qué hora es el Espanyol - Barcelona? Horario, TV, canal y cómo ver online LaLiga EA Sports",
         "link": "https://as.com/futbol/primera/a-que-hora-es-el-espanyol-barcelona-horario-tv-canal-y-como-ver-online-laliga-ea-sports-f202701-n",
         "last_score": 23,
-        "last_reason": "Routine match schedule and broadcast guide information."
+        "last_reason": "Routine match schedule and broadcast information guide, explicitly excluded by editorial rules."
       },
       "title:¿a qué hora es el espanyol - barcelona horario tv canal y cómo ver online laliga ea sports": {
-        "count": 1,
+        "count": 2,
         "title": "¿A qué hora es el Espanyol - Barcelona? Horario, TV, canal y cómo ver online LaLiga EA Sports",
         "link": "https://as.com/futbol/primera/a-que-hora-es-el-espanyol-barcelona-horario-tv-canal-y-como-ver-online-laliga-ea-sports-f202701-n",
         "last_score": 23,
-        "last_reason": "Routine match schedule and broadcast guide information."
+        "last_reason": "Routine match schedule and broadcast information guide, explicitly excluded by editorial rules."
       }
     },
     "blacklist": {
@@ -62355,6 +62355,30 @@
         "link": "https://as.com/futbol/primera/cesc-y-el-pentagono-de-yokohama-f202701-n",
         "rejections": 2,
         "reason": "The item is primarily an opinion piece and speculative column discussing Cesc Fàbregas's coaching and past Barcelona inquiries, lacking concrete official transfer developments or major club decisions."
+      },
+      "url:https://as.com/futbol/primera/carvajal-vuelve-a-casa-f202701-n": {
+        "title": "Carvajal vuelve a casa",
+        "link": "https://as.com/futbol/primera/carvajal-vuelve-a-casa-f202701-n",
+        "rejections": 2,
+        "reason": "Routine player return to face a former club as an opponent, lacks major news value."
+      },
+      "title:carvajal vuelve a casa": {
+        "title": "Carvajal vuelve a casa",
+        "link": "https://as.com/futbol/primera/carvajal-vuelve-a-casa-f202701-n",
+        "rejections": 2,
+        "reason": "Routine player return to face a former club as an opponent, lacks major news value."
+      },
+      "url:https://as.com/futbol/primera/a-que-hora-es-el-espanyol-barcelona-horario-tv-canal-y-como-ver-online-laliga-ea-sports-f202701-n": {
+        "title": "¿A qué hora es el Espanyol - Barcelona? Horario, TV, canal y cómo ver online LaLiga EA Sports",
+        "link": "https://as.com/futbol/primera/a-que-hora-es-el-espanyol-barcelona-horario-tv-canal-y-como-ver-online-laliga-ea-sports-f202701-n",
+        "rejections": 2,
+        "reason": "Routine match schedule and broadcast information guide, explicitly excluded by editorial rules."
+      },
+      "title:¿a qué hora es el espanyol - barcelona horario tv canal y cómo ver online laliga ea sports": {
+        "title": "¿A qué hora es el Espanyol - Barcelona? Horario, TV, canal y cómo ver online LaLiga EA Sports",
+        "link": "https://as.com/futbol/primera/a-que-hora-es-el-espanyol-barcelona-horario-tv-canal-y-como-ver-online-laliga-ea-sports-f202701-n",
+        "rejections": 2,
+        "reason": "Routine match schedule and broadcast information guide, explicitly excluded by editorial rules."
       }
     }
   },
