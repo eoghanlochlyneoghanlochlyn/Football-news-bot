@@ -33931,18 +33931,32 @@
         "last_reason": "The item is a speculative opinion piece comparing an academy player to an existing squad member, lacking a major concrete news event."
       },
       "url:https://www.caughtoffside.com/2027/01/02/liverpool-could-agree-new-alisson-becker-contract-soon-romano": {
-        "count": 1,
+        "count": 2,
         "title": "“Going well” – Fabrizio Romano expects Liverpool talks could lead to “here we go” for deal soon",
         "link": "https://www.caughtoffside.com/2027/01/02/liverpool-could-agree-new-alisson-becker-contract-soon-romano",
         "last_score": 63,
-        "last_reason": "The report discusses ongoing contract discussions and speculative expectations from a journalist rather than a finalized official agreement."
+        "last_reason": "Routine contract extension speculation and positive talks without an official agreement or signed contract."
       },
       "title:going well – fabrizio romano expects liverpool talks could lead to here we go for deal soon": {
-        "count": 1,
+        "count": 2,
         "title": "“Going well” – Fabrizio Romano expects Liverpool talks could lead to “here we go” for deal soon",
         "link": "https://www.caughtoffside.com/2027/01/02/liverpool-could-agree-new-alisson-becker-contract-soon-romano",
         "last_score": 63,
-        "last_reason": "The report discusses ongoing contract discussions and speculative expectations from a journalist rather than a finalized official agreement."
+        "last_reason": "Routine contract extension speculation and positive talks without an official agreement or signed contract."
+      },
+      "url:https://www.football365.com/news/romano-confirms-tottenham-agreement-struck-spurs-choose-four-top-priority-january-signings": {
+        "count": 1,
+        "title": "Romano confirms Tottenham agreement struck as Spurs choose FOUR top priority January signings",
+        "link": "https://www.football365.com/news/romano-confirms-tottenham-agreement-struck-spurs-choose-four-top-priority-january-signings",
+        "last_score": 60,
+        "last_reason": "Vague reporting regarding January targets and unconfirmed internal appointments without official club confirmation."
+      },
+      "title:romano confirms tottenham agreement struck as spurs choose four top priority january signings": {
+        "count": 1,
+        "title": "Romano confirms Tottenham agreement struck as Spurs choose FOUR top priority January signings",
+        "link": "https://www.football365.com/news/romano-confirms-tottenham-agreement-struck-spurs-choose-four-top-priority-january-signings",
+        "last_score": 60,
+        "last_reason": "Vague reporting regarding January targets and unconfirmed internal appointments without official club confirmation."
       }
     },
     "blacklist": {
@@ -62223,6 +62237,18 @@
         "link": "https://www.footballfancast.com/rangers-mccallion-is-on-course-to-dethrone-raskin",
         "rejections": 2,
         "reason": "The item is a speculative opinion piece comparing an academy player to an existing squad member, lacking a major concrete news event."
+      },
+      "url:https://www.caughtoffside.com/2027/01/02/liverpool-could-agree-new-alisson-becker-contract-soon-romano": {
+        "title": "“Going well” – Fabrizio Romano expects Liverpool talks could lead to “here we go” for deal soon",
+        "link": "https://www.caughtoffside.com/2027/01/02/liverpool-could-agree-new-alisson-becker-contract-soon-romano",
+        "rejections": 2,
+        "reason": "Routine contract extension speculation and positive talks without an official agreement or signed contract."
+      },
+      "title:going well – fabrizio romano expects liverpool talks could lead to here we go for deal soon": {
+        "title": "“Going well” – Fabrizio Romano expects Liverpool talks could lead to “here we go” for deal soon",
+        "link": "https://www.caughtoffside.com/2027/01/02/liverpool-could-agree-new-alisson-becker-contract-soon-romano",
+        "rejections": 2,
+        "reason": "Routine contract extension speculation and positive talks without an official agreement or signed contract."
       }
     }
   },
