@@ -33805,18 +33805,18 @@
         "last_reason": "Vague summary lacking specific factual details about a Champions League development."
       },
       "url:https://as.com/futbol/donde-esta-benzema-f202701-n": {
-        "count": 1,
+        "count": 2,
         "title": "¿Dónde está Benzema?",
         "link": "https://as.com/futbol/donde-esta-benzema-f202701-n",
         "last_score": 50,
-        "last_reason": "Retrospective lifestyle or status update on a former player without a major active career announcement."
+        "last_reason": "The article is a general career status update on a player currently without a club, lacking a major news development or official announcement."
       },
       "title:¿dónde está benzema": {
-        "count": 1,
+        "count": 2,
         "title": "¿Dónde está Benzema?",
         "link": "https://as.com/futbol/donde-esta-benzema-f202701-n",
         "last_score": 50,
-        "last_reason": "Retrospective lifestyle or status update on a former player without a major active career announcement."
+        "last_reason": "The article is a general career status update on a player currently without a club, lacking a major news development or official announcement."
       }
     },
     "blacklist": {
@@ -61989,6 +61989,18 @@
         "link": "https://frenchfootballweekly.com/2027/01/02/big-news-for-the-champions-league",
         "rejections": 2,
         "reason": "Vague summary lacking specific factual details about a Champions League development."
+      },
+      "url:https://as.com/futbol/donde-esta-benzema-f202701-n": {
+        "title": "¿Dónde está Benzema?",
+        "link": "https://as.com/futbol/donde-esta-benzema-f202701-n",
+        "rejections": 2,
+        "reason": "The article is a general career status update on a player currently without a club, lacking a major news development or official announcement."
+      },
+      "title:¿dónde está benzema": {
+        "title": "¿Dónde está Benzema?",
+        "link": "https://as.com/futbol/donde-esta-benzema-f202701-n",
+        "rejections": 2,
+        "reason": "The article is a general career status update on a player currently without a club, lacking a major news development or official announcement."
       }
     }
   },
