@@ -33567,18 +33567,46 @@
         "last_reason": "Routine contract speculation reporting that talks are progressing, does not meet the definitive threshold."
       },
       "url:https://as.com/futbol/cucu-es-un-coco-f202701-n": {
-        "count": 1,
+        "count": 2,
         "title": "‘Cucu’ es un ‘coco’",
         "link": "https://as.com/futbol/cucu-es-un-coco-f202701-n",
-        "last_score": 40,
-        "last_reason": "Opinion piece analyzing a player's performance rather than reporting a major official news event."
+        "last_score": 45,
+        "last_reason": "Opinion column evaluating a past transfer and current defensive performances rather than breaking official news."
       },
       "title:cucu es un coco": {
-        "count": 1,
+        "count": 2,
         "title": "‘Cucu’ es un ‘coco’",
         "link": "https://as.com/futbol/cucu-es-un-coco-f202701-n",
+        "last_score": 45,
+        "last_reason": "Opinion column evaluating a past transfer and current defensive performances rather than breaking official news."
+      },
+      "url:https://as.com/futbol/monchi-en-el-nombre-de-manolas-f202701-n": {
+        "count": 1,
+        "title": "Monchi, en el nombre de Manolas",
+        "link": "https://as.com/futbol/monchi-en-el-nombre-de-manolas-f202701-n",
         "last_score": 40,
-        "last_reason": "Opinion piece analyzing a player's performance rather than reporting a major official news event."
+        "last_reason": "Opinion/feature piece about a sporting director and historical match memories, lacking current hard news value."
+      },
+      "title:monchi en el nombre de manolas": {
+        "count": 1,
+        "title": "Monchi, en el nombre de Manolas",
+        "link": "https://as.com/futbol/monchi-en-el-nombre-de-manolas-f202701-n",
+        "last_score": 40,
+        "last_reason": "Opinion/feature piece about a sporting director and historical match memories, lacking current hard news value."
+      },
+      "url:https://as.com/futbol/primera/roberto-me-recuerda-a-santillana-f202701-n": {
+        "count": 1,
+        "title": "“Roberto me recuerda a Santillana”",
+        "link": "https://as.com/futbol/primera/roberto-me-recuerda-a-santillana-f202701-n",
+        "last_score": 30,
+        "last_reason": "Routine pre-match interview and book promotion lacking major news significance."
+      },
+      "title:roberto me recuerda a santillana": {
+        "count": 1,
+        "title": "“Roberto me recuerda a Santillana”",
+        "link": "https://as.com/futbol/primera/roberto-me-recuerda-a-santillana-f202701-n",
+        "last_score": 30,
+        "last_reason": "Routine pre-match interview and book promotion lacking major news significance."
       }
     },
     "blacklist": {
@@ -61547,6 +61575,18 @@
         "link": "https://www.footballfancast.com/arsenal-in-talks-to-sign-scott-zubimendi-upgrade",
         "rejections": 2,
         "reason": "Vague transfer interest and speculation regarding an unnamed star without concrete bids or negotiations."
+      },
+      "url:https://as.com/futbol/cucu-es-un-coco-f202701-n": {
+        "title": "‘Cucu’ es un ‘coco’",
+        "link": "https://as.com/futbol/cucu-es-un-coco-f202701-n",
+        "rejections": 2,
+        "reason": "Opinion column evaluating a past transfer and current defensive performances rather than breaking official news."
+      },
+      "title:cucu es un coco": {
+        "title": "‘Cucu’ es un ‘coco’",
+        "link": "https://as.com/futbol/cucu-es-un-coco-f202701-n",
+        "rejections": 2,
+        "reason": "Opinion column evaluating a past transfer and current defensive performances rather than breaking official news."
       }
     }
   },
@@ -63929,5 +63969,12 @@
     "source": "The Hard Tackle",
     "published": "2027-01-02T06:03:15+00:00",
     "sent_at": "2027-01-02T06:06:08.806643+00:00"
+  },
+  "https://frenchfootballweekly.com/2027/01/02/psg-victim-of-computer-hacking": {
+    "title": "PSG victim of computer hacking",
+    "normalized_title": "psg victim of computer hacking",
+    "source": "French Football Weekly",
+    "published": "2027-01-02T06:20:22+00:00",
+    "sent_at": "2027-01-02T06:21:15.970632+00:00"
   }
 }
