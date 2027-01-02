@@ -33803,6 +33803,20 @@
         "link": "https://frenchfootballweekly.com/2027/01/02/big-news-for-the-champions-league",
         "last_score": 40,
         "last_reason": "Vague summary lacking specific factual details about a Champions League development."
+      },
+      "url:https://as.com/futbol/donde-esta-benzema-f202701-n": {
+        "count": 1,
+        "title": "¿Dónde está Benzema?",
+        "link": "https://as.com/futbol/donde-esta-benzema-f202701-n",
+        "last_score": 50,
+        "last_reason": "Retrospective lifestyle or status update on a former player without a major active career announcement."
+      },
+      "title:¿dónde está benzema": {
+        "count": 1,
+        "title": "¿Dónde está Benzema?",
+        "link": "https://as.com/futbol/donde-esta-benzema-f202701-n",
+        "last_score": 50,
+        "last_reason": "Retrospective lifestyle or status update on a former player without a major active career announcement."
       }
     },
     "blacklist": {
@@ -64371,5 +64385,12 @@
     "source": "CaughtOffside",
     "published": "2027-01-02T07:08:12+00:00",
     "sent_at": "2027-01-02T07:11:12.721605+00:00"
+  },
+  "https://www.football365.com/news/man-utd-romano-rashford-very-good-chances-exit-update-attacker-deal-advancing": {
+    "title": "Man Utd: Romano reveals Rashford ‘very good chances’ January exit update as attacker deal ‘advancing’",
+    "normalized_title": "man utd romano reveals rashford very good chances january exit update as attacker deal advancing",
+    "source": "Football365",
+    "published": "2027-01-02T07:27:58+00:00",
+    "sent_at": "2027-01-02T07:31:16.503858+00:00"
   }
 }
