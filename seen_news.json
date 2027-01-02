@@ -33707,46 +33707,74 @@
         "last_reason": "An opinion piece reflecting on how transfer news coverage has changed over time, containing no actual current news."
       },
       "url:https://www.football365.com/news/moyes-sacked-manchester-city-relegated-arsenal-pain-2027-predictions": {
-        "count": 1,
+        "count": 2,
         "title": "Moyes sacked, Manchester City relegated, Arsenal ‘pain’ repeated and other football predictions for 2027",
         "link": "https://www.football365.com/news/moyes-sacked-manchester-city-relegated-arsenal-pain-2027-predictions",
         "last_score": 18,
-        "last_reason": "Long-range speculative predictions for the year 2027, containing no actual current news."
+        "last_reason": "The item is a predictions piece for future years, lacking current news value."
       },
       "title:moyes sacked manchester city relegated arsenal pain repeated and other football predictions for 2027": {
-        "count": 1,
+        "count": 2,
         "title": "Moyes sacked, Manchester City relegated, Arsenal ‘pain’ repeated and other football predictions for 2027",
         "link": "https://www.football365.com/news/moyes-sacked-manchester-city-relegated-arsenal-pain-2027-predictions",
         "last_score": 18,
-        "last_reason": "Long-range speculative predictions for the year 2027, containing no actual current news."
+        "last_reason": "The item is a predictions piece for future years, lacking current news value."
       },
       "url:https://www.footballfancast.com/man-utd-held-talks-to-sign-quansah-better-than-maguire": {
-        "count": 1,
+        "count": 2,
         "title": "Man Utd have held talks to sign a £59m star who's even better than Maguire",
         "link": "https://www.footballfancast.com/man-utd-held-talks-to-sign-quansah-better-than-maguire",
-        "last_score": 58,
-        "last_reason": "Vague transfer interest and preliminary talks without an official bid or completed agreement."
+        "last_score": 38,
+        "last_reason": "Vague transfer interest and speculation without concrete bids or decisive negotiations."
       },
       "title:man utd have held talks to sign a £59m star whos even better than maguire": {
-        "count": 1,
+        "count": 2,
         "title": "Man Utd have held talks to sign a £59m star who's even better than Maguire",
         "link": "https://www.footballfancast.com/man-utd-held-talks-to-sign-quansah-better-than-maguire",
-        "last_score": 58,
-        "last_reason": "Vague transfer interest and preliminary talks without an official bid or completed agreement."
+        "last_score": 38,
+        "last_reason": "Vague transfer interest and speculation without concrete bids or decisive negotiations."
       },
       "url:https://www.footballfancast.com/liverpool-interest-premier-league-lewis-skelly-bad-news-for-mac-allister": {
-        "count": 1,
+        "count": 2,
         "title": "Why Liverpool's interest in Premier League winner is bad news for Mac Allister",
         "link": "https://www.footballfancast.com/liverpool-interest-premier-league-lewis-skelly-bad-news-for-mac-allister",
-        "last_score": 20,
-        "last_reason": "Opinion-based speculation on how a potential transfer target might impact existing players, lacking concrete news."
+        "last_score": 15,
+        "last_reason": "Speculative opinion piece regarding hypothetical transfer interest and its impact on a player."
       },
       "title:why liverpools interest in premier league winner is bad news for mac allister": {
-        "count": 1,
+        "count": 2,
         "title": "Why Liverpool's interest in Premier League winner is bad news for Mac Allister",
         "link": "https://www.footballfancast.com/liverpool-interest-premier-league-lewis-skelly-bad-news-for-mac-allister",
+        "last_score": 15,
+        "last_reason": "Speculative opinion piece regarding hypothetical transfer interest and its impact on a player."
+      },
+      "url:https://www.transfermarkt.co.uk/top-20-most-valuable-premier-league-goalkeepers-ranked-trafford-2nd-raya-10th/view/news/493083": {
+        "count": 1,
+        "title": "Top 20 most valuable Premier League goalkeepers ranked: Trafford 2nd, Raya 10th",
+        "link": "https://www.transfermarkt.co.uk/top-20-most-valuable-premier-league-goalkeepers-ranked-trafford-2nd-raya-10th/view/news/493083",
         "last_score": 20,
-        "last_reason": "Opinion-based speculation on how a potential transfer target might impact existing players, lacking concrete news."
+        "last_reason": "The item is a rankings/lists article without a meaningful news event."
+      },
+      "title:top 20 most valuable premier league goalkeepers ranked trafford 2nd raya 10th": {
+        "count": 1,
+        "title": "Top 20 most valuable Premier League goalkeepers ranked: Trafford 2nd, Raya 10th",
+        "link": "https://www.transfermarkt.co.uk/top-20-most-valuable-premier-league-goalkeepers-ranked-trafford-2nd-raya-10th/view/news/493083",
+        "last_score": 20,
+        "last_reason": "The item is a rankings/lists article without a meaningful news event."
+      },
+      "url:https://www.footballfancast.com/spurs-have-better-striker-than-marmoush-boast-hotspur-way": {
+        "count": 1,
+        "title": "Spurs already have a better striker than Marmoush brewing at Hotspur Way",
+        "link": "https://www.footballfancast.com/spurs-have-better-striker-than-marmoush-boast-hotspur-way",
+        "last_score": 25,
+        "last_reason": "Opinion piece comparing an academy player to a striker, lacking material news."
+      },
+      "title:spurs already have a better striker than marmoush brewing at hotspur way": {
+        "count": 1,
+        "title": "Spurs already have a better striker than Marmoush brewing at Hotspur Way",
+        "link": "https://www.footballfancast.com/spurs-have-better-striker-than-marmoush-boast-hotspur-way",
+        "last_score": 25,
+        "last_reason": "Opinion piece comparing an academy player to a striker, lacking material news."
       }
     },
     "blacklist": {
@@ -61835,6 +61863,42 @@
         "link": "https://www.fourfourtwo.com/person/weve-never-had-it-better-with-transfer-news-even-if-you-miss-the-magic-of-ceefax",
         "rejections": 2,
         "reason": "An opinion piece reflecting on how transfer news coverage has changed over time, containing no actual current news."
+      },
+      "url:https://www.football365.com/news/moyes-sacked-manchester-city-relegated-arsenal-pain-2027-predictions": {
+        "title": "Moyes sacked, Manchester City relegated, Arsenal ‘pain’ repeated and other football predictions for 2027",
+        "link": "https://www.football365.com/news/moyes-sacked-manchester-city-relegated-arsenal-pain-2027-predictions",
+        "rejections": 2,
+        "reason": "The item is a predictions piece for future years, lacking current news value."
+      },
+      "title:moyes sacked manchester city relegated arsenal pain repeated and other football predictions for 2027": {
+        "title": "Moyes sacked, Manchester City relegated, Arsenal ‘pain’ repeated and other football predictions for 2027",
+        "link": "https://www.football365.com/news/moyes-sacked-manchester-city-relegated-arsenal-pain-2027-predictions",
+        "rejections": 2,
+        "reason": "The item is a predictions piece for future years, lacking current news value."
+      },
+      "url:https://www.footballfancast.com/man-utd-held-talks-to-sign-quansah-better-than-maguire": {
+        "title": "Man Utd have held talks to sign a £59m star who's even better than Maguire",
+        "link": "https://www.footballfancast.com/man-utd-held-talks-to-sign-quansah-better-than-maguire",
+        "rejections": 2,
+        "reason": "Vague transfer interest and speculation without concrete bids or decisive negotiations."
+      },
+      "title:man utd have held talks to sign a £59m star whos even better than maguire": {
+        "title": "Man Utd have held talks to sign a £59m star who's even better than Maguire",
+        "link": "https://www.footballfancast.com/man-utd-held-talks-to-sign-quansah-better-than-maguire",
+        "rejections": 2,
+        "reason": "Vague transfer interest and speculation without concrete bids or decisive negotiations."
+      },
+      "url:https://www.footballfancast.com/liverpool-interest-premier-league-lewis-skelly-bad-news-for-mac-allister": {
+        "title": "Why Liverpool's interest in Premier League winner is bad news for Mac Allister",
+        "link": "https://www.footballfancast.com/liverpool-interest-premier-league-lewis-skelly-bad-news-for-mac-allister",
+        "rejections": 2,
+        "reason": "Speculative opinion piece regarding hypothetical transfer interest and its impact on a player."
+      },
+      "title:why liverpools interest in premier league winner is bad news for mac allister": {
+        "title": "Why Liverpool's interest in Premier League winner is bad news for Mac Allister",
+        "link": "https://www.footballfancast.com/liverpool-interest-premier-league-lewis-skelly-bad-news-for-mac-allister",
+        "rejections": 2,
+        "reason": "Speculative opinion piece regarding hypothetical transfer interest and its impact on a player."
       }
     }
   },
