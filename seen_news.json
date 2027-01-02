@@ -34659,18 +34659,60 @@
         "last_reason": "Routine pre-match press conference quotes and general manager comments."
       },
       "url:https://www.fourfourtwo.com/competition/brentford-vs-crystal-palace-premier-league-2026-27": {
-        "count": 1,
+        "count": 2,
         "title": "Watch Brentford vs Crystal Palace: Free Streams",
         "link": "https://www.fourfourtwo.com/competition/brentford-vs-crystal-palace-premier-league-2026-27",
         "last_score": 10,
-        "last_reason": "Where-to-watch guide and promotional VPN content for a routine match."
+        "last_reason": "Where-to-watch guide and promotional content for a match, strictly excluded under editorial rules."
       },
       "title:watch brentford vs crystal palace free streams": {
-        "count": 1,
+        "count": 2,
         "title": "Watch Brentford vs Crystal Palace: Free Streams",
         "link": "https://www.fourfourtwo.com/competition/brentford-vs-crystal-palace-premier-league-2026-27",
         "last_score": 10,
-        "last_reason": "Where-to-watch guide and promotional VPN content for a routine match."
+        "last_reason": "Where-to-watch guide and promotional content for a match, strictly excluded under editorial rules."
+      },
+      "url:https://thehardtackle.com/transfer-news/2027/01/02/sevilla-ready-to-sell-ruben-vargas-amid-newcastle-united-links": {
+        "count": 1,
+        "title": "Sevilla ready to sell Ruben Vargas amid Newcastle United links",
+        "link": "https://thehardtackle.com/transfer-news/2027/01/02/sevilla-ready-to-sell-ruben-vargas-amid-newcastle-united-links",
+        "last_score": 60,
+        "last_reason": "Routine transfer speculation linking Ruben Vargas to Newcastle United and Sevilla's willingness to sell."
+      },
+      "title:sevilla ready to sell ruben vargas amid newcastle united links": {
+        "count": 1,
+        "title": "Sevilla ready to sell Ruben Vargas amid Newcastle United links",
+        "link": "https://thehardtackle.com/transfer-news/2027/01/02/sevilla-ready-to-sell-ruben-vargas-amid-newcastle-united-links",
+        "last_score": 60,
+        "last_reason": "Routine transfer speculation linking Ruben Vargas to Newcastle United and Sevilla's willingness to sell."
+      },
+      "url:https://www.fourfourtwo.com/competition/watch-liverpool-vs-coventry-city-premier-league-2026-27-free": {
+        "count": 1,
+        "title": "Watch Liverpool vs Coventry City: Free Streams",
+        "link": "https://www.fourfourtwo.com/competition/watch-liverpool-vs-coventry-city-premier-league-2026-27-free",
+        "last_score": 18,
+        "last_reason": "Where-to-watch guide and promotional streaming links, which are excluded from publication."
+      },
+      "title:watch liverpool vs coventry city free streams": {
+        "count": 1,
+        "title": "Watch Liverpool vs Coventry City: Free Streams",
+        "link": "https://www.fourfourtwo.com/competition/watch-liverpool-vs-coventry-city-premier-league-2026-27-free",
+        "last_score": 18,
+        "last_reason": "Where-to-watch guide and promotional streaming links, which are excluded from publication."
+      },
+      "url:https://www.101greatgoals.com/news/tip-of-the-day-premier-league-treble": {
+        "count": 1,
+        "title": "Tip of the Day: Brentford, Sunderland and Nottingham Forest feature in Premier League treble",
+        "link": "https://www.101greatgoals.com/news/tip-of-the-day-premier-league-treble",
+        "last_score": 10,
+        "last_reason": "Betting tips and match predictions, which are strictly excluded under editorial rules."
+      },
+      "title:tip of the day brentford sunderland and nottingham forest feature in premier league treble": {
+        "count": 1,
+        "title": "Tip of the Day: Brentford, Sunderland and Nottingham Forest feature in Premier League treble",
+        "link": "https://www.101greatgoals.com/news/tip-of-the-day-premier-league-treble",
+        "last_score": 10,
+        "last_reason": "Betting tips and match predictions, which are strictly excluded under editorial rules."
       }
     },
     "blacklist": {
@@ -63551,6 +63593,18 @@
         "link": "https://www.football365.com/news/liverpool-interest-real-madrid-alvaro-carreras-real-consider-anfield-move",
         "rejections": 2,
         "reason": "Routine transfer speculation regarding vague interest in a Real Madrid player."
+      },
+      "url:https://www.fourfourtwo.com/competition/brentford-vs-crystal-palace-premier-league-2026-27": {
+        "title": "Watch Brentford vs Crystal Palace: Free Streams",
+        "link": "https://www.fourfourtwo.com/competition/brentford-vs-crystal-palace-premier-league-2026-27",
+        "rejections": 2,
+        "reason": "Where-to-watch guide and promotional content for a match, strictly excluded under editorial rules."
+      },
+      "title:watch brentford vs crystal palace free streams": {
+        "title": "Watch Brentford vs Crystal Palace: Free Streams",
+        "link": "https://www.fourfourtwo.com/competition/brentford-vs-crystal-palace-premier-league-2026-27",
+        "rejections": 2,
+        "reason": "Where-to-watch guide and promotional content for a match, strictly excluded under editorial rules."
       }
     }
   },
@@ -66080,5 +66134,12 @@
     "source": "AS - Real Madrid",
     "published": "2027-01-02T11:59:04+00:00",
     "sent_at": "2027-01-02T12:06:14.055175+00:00"
+  },
+  "https://football-italia.net/diallo-left-out-man-united-milan-asking-price": {
+    "title": "Diallo left out by Manchester United as Milan learn January asking price",
+    "normalized_title": "diallo left out by manchester united as milan learn january asking price",
+    "source": "Football Italia",
+    "published": "2027-01-02T12:11:21+00:00",
+    "sent_at": "2027-01-02T12:21:35.371678+00:00"
   }
 }
