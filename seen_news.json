@@ -35289,18 +35289,18 @@
         "last_reason": "Speculative expert claim and tip about a potential club takeover rather than a confirmed development."
       },
       "url:https://www.bbc.co.uk/sport/football/videos/cmrrr5g5v8qro": {
-        "count": 1,
-        "title": "35-year-old Gross ageing like good wine - Hurzeler",
+        "count": 2,
+        "title": "35-year-old Gross ageing like 'good wine' - Hurzeler",
         "link": "https://www.bbc.co.uk/sport/football/videos/cmrrr5g5v8qro",
-        "last_score": 40,
-        "last_reason": "Generic manager praise after a match without major news value."
+        "last_score": 20,
+        "last_reason": "Routine manager comments and praise, lacking significant news value."
       },
       "title:35-year-old gross ageing like good wine - hurzeler": {
-        "count": 1,
-        "title": "35-year-old Gross ageing like good wine - Hurzeler",
+        "count": 2,
+        "title": "35-year-old Gross ageing like 'good wine' - Hurzeler",
         "link": "https://www.bbc.co.uk/sport/football/videos/cmrrr5g5v8qro",
-        "last_score": 40,
-        "last_reason": "Generic manager praise after a match without major news value."
+        "last_score": 20,
+        "last_reason": "Routine manager comments and praise, lacking significant news value."
       }
     },
     "blacklist": {
@@ -64709,6 +64709,18 @@
         "link": "https://www.caughtoffside.com/2027/01/02/leeds-united-harvey-elliott-transfer",
         "rejections": 2,
         "reason": "Routine transfer speculation regarding a potential loan move and interest from multiple clubs without a confirmed agreement."
+      },
+      "url:https://www.bbc.co.uk/sport/football/videos/cmrrr5g5v8qro": {
+        "title": "35-year-old Gross ageing like 'good wine' - Hurzeler",
+        "link": "https://www.bbc.co.uk/sport/football/videos/cmrrr5g5v8qro",
+        "rejections": 2,
+        "reason": "Routine manager comments and praise, lacking significant news value."
+      },
+      "title:35-year-old gross ageing like good wine - hurzeler": {
+        "title": "35-year-old Gross ageing like 'good wine' - Hurzeler",
+        "link": "https://www.bbc.co.uk/sport/football/videos/cmrrr5g5v8qro",
+        "rejections": 2,
+        "reason": "Routine manager comments and praise, lacking significant news value."
       }
     }
   },
@@ -67280,5 +67292,19 @@
     "source": "Football Italia",
     "published": "2027-01-02T14:52:50+00:00",
     "sent_at": "2027-01-02T15:01:28.675120+00:00"
+  },
+  "https://bulinews.com/can-returns-dortmund-team-training-kobel-doubt-for-mainz-clash": {
+    "title": "Can returns to Dortmund team training, Kobel a doubt for Mainz clash",
+    "normalized_title": "can returns to dortmund team training kobel a doubt for mainz clash",
+    "source": "Bulinews",
+    "published": "2027-01-02T15:05:00+00:00",
+    "sent_at": "2027-01-02T15:11:12.551486+00:00"
+  },
+  "https://football-italia.net/mourinho-hits-out-endrick-injury-milan-links": {
+    "title": "Mourinho hits out after Endrick injury and Milan links: ‘Now stop talking about his departure’",
+    "normalized_title": "mourinho hits out after endrick injury and milan links now stop talking about his departure",
+    "source": "Football Italia",
+    "published": "2027-01-02T15:06:43+00:00",
+    "sent_at": "2027-01-02T15:11:20.658838+00:00"
   }
 }
