@@ -35345,32 +35345,32 @@
         "last_reason": "Recycled transfer valuation and speculation regarding Kenan Yildiz and PSG/Arsenal."
       },
       "url:https://www.football365.com/news/manchester-united-prove-undeniable-trransfer-truth-worst-defence": {
-        "count": 1,
+        "count": 2,
         "title": "Manchester United prove undeniable transfer truth as Europe’s worst defence lets them down",
         "link": "https://www.football365.com/news/manchester-united-prove-undeniable-trransfer-truth-worst-defence",
-        "last_score": 38,
-        "last_reason": "Opinion piece and generic commentary about Manchester United's defense."
+        "last_score": 48,
+        "last_reason": "Routine opinion and commentary on team performance rather than hard news."
       },
       "title:manchester united prove undeniable transfer truth as europes worst defence lets them down": {
-        "count": 1,
+        "count": 2,
         "title": "Manchester United prove undeniable transfer truth as Europe’s worst defence lets them down",
         "link": "https://www.football365.com/news/manchester-united-prove-undeniable-trransfer-truth-worst-defence",
-        "last_score": 38,
-        "last_reason": "Opinion piece and generic commentary about Manchester United's defense."
+        "last_score": 48,
+        "last_reason": "Routine opinion and commentary on team performance rather than hard news."
       },
       "url:https://www.caughtoffside.com/2027/01/02/marcus-rashford-brighton-performance-manchester-united-transfer-stance": {
-        "count": 1,
+        "count": 2,
         "title": "Marcus Rashford’s impressive stats against Brighton show why Man United must keep him this January",
         "link": "https://www.caughtoffside.com/2027/01/02/marcus-rashford-brighton-performance-manchester-united-transfer-stance",
-        "last_score": 33,
-        "last_reason": "Player performance review and match stats analysis article."
+        "last_score": 43,
+        "last_reason": "Generic player performance analysis and opinion piece following a match."
       },
       "title:marcus rashfords impressive stats against brighton show why man united must keep him this january": {
-        "count": 1,
+        "count": 2,
         "title": "Marcus Rashford’s impressive stats against Brighton show why Man United must keep him this January",
         "link": "https://www.caughtoffside.com/2027/01/02/marcus-rashford-brighton-performance-manchester-united-transfer-stance",
-        "last_score": 33,
-        "last_reason": "Player performance review and match stats analysis article."
+        "last_score": 43,
+        "last_reason": "Generic player performance analysis and opinion piece following a match."
       },
       "url:https://frenchfootballweekly.com/2027/01/02/bayern-contacts-liverpool-for-rio-ngumoha": {
         "count": 1,
@@ -35385,6 +35385,20 @@
         "link": "https://frenchfootballweekly.com/2027/01/02/bayern-contacts-liverpool-for-rio-ngumoha",
         "last_score": 58,
         "last_reason": "Vague transfer contact report regarding Bayern Munich and Liverpool's Rio Ngumoha without a completed deal or bid."
+      },
+      "url:https://www.bbc.co.uk/sport/football/videos/c64gg2kp5rwvo": {
+        "count": 1,
+        "title": "Pochettino sees 'a lot of positives' despite Brighton defeat",
+        "link": "https://www.bbc.co.uk/sport/football/videos/c64gg2kp5rwvo",
+        "last_score": 45,
+        "last_reason": "Routine post-match manager quotes and reaction following a defeat."
+      },
+      "title:pochettino sees a lot of positives despite brighton defeat": {
+        "count": 1,
+        "title": "Pochettino sees 'a lot of positives' despite Brighton defeat",
+        "link": "https://www.bbc.co.uk/sport/football/videos/c64gg2kp5rwvo",
+        "last_score": 45,
+        "last_reason": "Routine post-match manager quotes and reaction following a defeat."
       }
     },
     "blacklist": {
@@ -64817,6 +64831,30 @@
         "link": "https://as.com/futbol/primera-rfef/sigue-en-directo-el-real-madrid-castilla-europa-de-primera-rfef-f202701-d",
         "rejections": 2,
         "reason": "Live match coverage/blog link, which is excluded by editorial rules."
+      },
+      "url:https://www.football365.com/news/manchester-united-prove-undeniable-trransfer-truth-worst-defence": {
+        "title": "Manchester United prove undeniable transfer truth as Europe’s worst defence lets them down",
+        "link": "https://www.football365.com/news/manchester-united-prove-undeniable-trransfer-truth-worst-defence",
+        "rejections": 2,
+        "reason": "Routine opinion and commentary on team performance rather than hard news."
+      },
+      "title:manchester united prove undeniable transfer truth as europes worst defence lets them down": {
+        "title": "Manchester United prove undeniable transfer truth as Europe’s worst defence lets them down",
+        "link": "https://www.football365.com/news/manchester-united-prove-undeniable-trransfer-truth-worst-defence",
+        "rejections": 2,
+        "reason": "Routine opinion and commentary on team performance rather than hard news."
+      },
+      "url:https://www.caughtoffside.com/2027/01/02/marcus-rashford-brighton-performance-manchester-united-transfer-stance": {
+        "title": "Marcus Rashford’s impressive stats against Brighton show why Man United must keep him this January",
+        "link": "https://www.caughtoffside.com/2027/01/02/marcus-rashford-brighton-performance-manchester-united-transfer-stance",
+        "rejections": 2,
+        "reason": "Generic player performance analysis and opinion piece following a match."
+      },
+      "title:marcus rashfords impressive stats against brighton show why man united must keep him this january": {
+        "title": "Marcus Rashford’s impressive stats against Brighton show why Man United must keep him this January",
+        "link": "https://www.caughtoffside.com/2027/01/02/marcus-rashford-brighton-performance-manchester-united-transfer-stance",
+        "rejections": 2,
+        "reason": "Generic player performance analysis and opinion piece following a match."
       }
     }
   },
@@ -67402,5 +67440,12 @@
     "source": "CaughtOffside",
     "published": "2027-01-02T15:13:11+00:00",
     "sent_at": "2027-01-02T15:16:16.551112+00:00"
+  },
+  "https://frenchfootballweekly.com/2027/01/02/bayern-contacts-liverpool-for-rio-ngumoha": {
+    "title": "Bayern contacts Liverpool for Rio Ngumoha!",
+    "normalized_title": "bayern contacts liverpool for rio ngumoha",
+    "source": "French Football Weekly",
+    "published": "2027-01-02T15:20:22+00:00",
+    "sent_at": "2027-01-02T15:26:14.279232+00:00"
   }
 }
