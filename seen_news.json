@@ -34477,18 +34477,46 @@
         "last_reason": "Routine fitness and availability update regarding a player wearing a mask after a nasal injury, lacking major long-term significance."
       },
       "url:https://football-italia.net/iraola-normal-chiesa-wants-to-leave-liverpool": {
-        "count": 1,
+        "count": 2,
         "title": "Iraola admits ‘it’s normal’ for Chiesa to want to leave Liverpool: ‘Players need to play’",
         "link": "https://football-italia.net/iraola-normal-chiesa-wants-to-leave-liverpool",
-        "last_score": 53,
-        "last_reason": "Manager press conference comments discussing a player's lack of playing time and future speculation, lacking a definitive transfer or disciplinary decision."
+        "last_score": 58,
+        "last_reason": "Routine manager press conference quotes discussing a player's lack of playing time and future speculation, lacking a definitive transfer or club decision."
       },
       "title:iraola admits its normal for chiesa to want to leave liverpool players need to play": {
-        "count": 1,
+        "count": 2,
         "title": "Iraola admits ‘it’s normal’ for Chiesa to want to leave Liverpool: ‘Players need to play’",
         "link": "https://football-italia.net/iraola-normal-chiesa-wants-to-leave-liverpool",
-        "last_score": 53,
-        "last_reason": "Manager press conference comments discussing a player's lack of playing time and future speculation, lacking a definitive transfer or disciplinary decision."
+        "last_score": 58,
+        "last_reason": "Routine manager press conference quotes discussing a player's lack of playing time and future speculation, lacking a definitive transfer or club decision."
+      },
+      "url:https://thehardtackle.com/transfer-news/2027/01/02/aston-villa-everton-newcastle-united-vying-for-assane-diao": {
+        "count": 1,
+        "title": "Aston Villa, Everton, Newcastle United vying for Assane Diao",
+        "link": "https://thehardtackle.com/transfer-news/2027/01/02/aston-villa-everton-newcastle-united-vying-for-assane-diao",
+        "last_score": 40,
+        "last_reason": "Vague transfer speculation regarding multiple clubs keeping tabs on a player, lacking a confirmed bid or concrete negotiation."
+      },
+      "title:aston villa everton newcastle united vying for assane diao": {
+        "count": 1,
+        "title": "Aston Villa, Everton, Newcastle United vying for Assane Diao",
+        "link": "https://thehardtackle.com/transfer-news/2027/01/02/aston-villa-everton-newcastle-united-vying-for-assane-diao",
+        "last_score": 40,
+        "last_reason": "Vague transfer speculation regarding multiple clubs keeping tabs on a player, lacking a confirmed bid or concrete negotiation."
+      },
+      "url:https://www.football365.com/news/fabrizio-romano-man-utd-dusan-vlahovic-jean-philippe-mateta-january": {
+        "count": 1,
+        "title": "Romano reveals all on Man Utd signing Vlahovic or Mateta in January after ‘meeting’",
+        "link": "https://www.football365.com/news/fabrizio-romano-man-utd-dusan-vlahovic-jean-philippe-mateta-january",
+        "last_score": 43,
+        "last_reason": "Routine transfer speculation and rumour reporting on potential January targets for Manchester United without a confirmed bid or agreement."
+      },
+      "title:romano reveals all on man utd signing vlahovic or mateta in january after meeting": {
+        "count": 1,
+        "title": "Romano reveals all on Man Utd signing Vlahovic or Mateta in January after ‘meeting’",
+        "link": "https://www.football365.com/news/fabrizio-romano-man-utd-dusan-vlahovic-jean-philippe-mateta-january",
+        "last_score": 43,
+        "last_reason": "Routine transfer speculation and rumour reporting on potential January targets for Manchester United without a confirmed bid or agreement."
       }
     },
     "blacklist": {
@@ -63225,6 +63253,18 @@
         "link": "https://as.com/futbol/primera/joan-garcia-el-fuego-aun-no-ha-apagado-en-cornella-f202701-n",
         "rejections": 2,
         "reason": "Routine fitness and availability update regarding a player wearing a mask after a nasal injury, lacking major long-term significance."
+      },
+      "url:https://football-italia.net/iraola-normal-chiesa-wants-to-leave-liverpool": {
+        "title": "Iraola admits ‘it’s normal’ for Chiesa to want to leave Liverpool: ‘Players need to play’",
+        "link": "https://football-italia.net/iraola-normal-chiesa-wants-to-leave-liverpool",
+        "rejections": 2,
+        "reason": "Routine manager press conference quotes discussing a player's lack of playing time and future speculation, lacking a definitive transfer or club decision."
+      },
+      "title:iraola admits its normal for chiesa to want to leave liverpool players need to play": {
+        "title": "Iraola admits ‘it’s normal’ for Chiesa to want to leave Liverpool: ‘Players need to play’",
+        "link": "https://football-italia.net/iraola-normal-chiesa-wants-to-leave-liverpool",
+        "rejections": 2,
+        "reason": "Routine manager press conference quotes discussing a player's lack of playing time and future speculation, lacking a definitive transfer or club decision."
       }
     }
   },
@@ -65733,5 +65773,12 @@
     "source": "101 Great Goals",
     "published": "2027-01-02T11:27:58+00:00",
     "sent_at": "2027-01-02T11:31:30.300507+00:00"
+  },
+  "https://bulinews.com/gladbach-terminate-young-goalkeeper-loan-before-sending-him-swiss-club-wil-1900": {
+    "title": "Gladbach terminate young goalkeeper's loan before sending him to Swiss club FC Wil 1900",
+    "normalized_title": "gladbach terminate young goalkeepers loan before sending him to swiss club fc wil 1900",
+    "source": "Bulinews",
+    "published": "2027-01-02T11:31:00+00:00",
+    "sent_at": "2027-01-02T11:36:11.157609+00:00"
   }
 }
