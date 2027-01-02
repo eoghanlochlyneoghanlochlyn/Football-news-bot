@@ -35009,18 +35009,60 @@
         "last_reason": "Speculative transfer update regarding difficult potential targets and general interest without a confirmed bid or agreement."
       },
       "url:https://www.101greatgoals.com/football/premier-league/arsenal-v-ipswich-confirmed-team-news-line-ups": {
-        "count": 1,
+        "count": 2,
         "title": "Arsenal v Ipswich: Confirmed team news and line-ups as Saka returns",
         "link": "https://www.101greatgoals.com/football/premier-league/arsenal-v-ipswich-confirmed-team-news-line-ups",
-        "last_score": 28,
-        "last_reason": "Routine match team news and confirmed lineups, which are excluded from coverage."
+        "last_score": 48,
+        "last_reason": "Routine match team news and confirmed lineups, which are excluded from publication."
       },
       "title:arsenal v ipswich confirmed team news and line-ups as saka returns": {
-        "count": 1,
+        "count": 2,
         "title": "Arsenal v Ipswich: Confirmed team news and line-ups as Saka returns",
         "link": "https://www.101greatgoals.com/football/premier-league/arsenal-v-ipswich-confirmed-team-news-line-ups",
-        "last_score": 28,
-        "last_reason": "Routine match team news and confirmed lineups, which are excluded from coverage."
+        "last_score": 48,
+        "last_reason": "Routine match team news and confirmed lineups, which are excluded from publication."
+      },
+      "url:https://football-italia.net/gattuso-lazio-and-fans-must-find-common-ground": {
+        "count": 1,
+        "title": "Gattuso: ‘Lazio and fans must find common ground, boycott hurting everyone’",
+        "link": "https://football-italia.net/gattuso-lazio-and-fans-must-find-common-ground",
+        "last_score": 50,
+        "last_reason": "Routine pre-match press conference quotes and general commentary from a manager."
+      },
+      "title:gattuso lazio and fans must find common ground boycott hurting everyone": {
+        "count": 1,
+        "title": "Gattuso: ‘Lazio and fans must find common ground, boycott hurting everyone’",
+        "link": "https://football-italia.net/gattuso-lazio-and-fans-must-find-common-ground",
+        "last_score": 50,
+        "last_reason": "Routine pre-match press conference quotes and general commentary from a manager."
+      },
+      "url:https://www.101greatgoals.com/football/premier-league/liverpool-v-coventry-confirmed-team-news-and-line-ups": {
+        "count": 1,
+        "title": "Liverpool v Coventry: Confirmed team news and line-ups",
+        "link": "https://www.101greatgoals.com/football/premier-league/liverpool-v-coventry-confirmed-team-news-and-line-ups",
+        "last_score": 48,
+        "last_reason": "Routine match team news and confirmed lineups, which are excluded from publication."
+      },
+      "title:liverpool v coventry confirmed team news and line-ups": {
+        "count": 1,
+        "title": "Liverpool v Coventry: Confirmed team news and line-ups",
+        "link": "https://www.101greatgoals.com/football/premier-league/liverpool-v-coventry-confirmed-team-news-and-line-ups",
+        "last_score": 48,
+        "last_reason": "Routine match team news and confirmed lineups, which are excluded from publication."
+      },
+      "url:https://bulinews.com/dynamo-dresden-hoping-speed-deal-for-hertha-bsc-winger-ndi": {
+        "count": 1,
+        "title": "Dynamo Dresden hoping to speed up deal for Hertha BSC winger Jelani Ndi",
+        "link": "https://bulinews.com/dynamo-dresden-hoping-speed-deal-for-hertha-bsc-winger-ndi",
+        "last_score": 60,
+        "last_reason": "Early-stage transfer negotiations and hoping to speed up a deal, lacking a finalized agreement."
+      },
+      "title:dynamo dresden hoping to speed up deal for hertha bsc winger jelani ndi": {
+        "count": 1,
+        "title": "Dynamo Dresden hoping to speed up deal for Hertha BSC winger Jelani Ndi",
+        "link": "https://bulinews.com/dynamo-dresden-hoping-speed-deal-for-hertha-bsc-winger-ndi",
+        "last_score": 60,
+        "last_reason": "Early-stage transfer negotiations and hoping to speed up a deal, lacking a finalized agreement."
       }
     },
     "blacklist": {
@@ -64189,6 +64231,18 @@
         "link": "https://www.caughtoffside.com/2027/01/02/arsenal-transfer-update-on-antonio-nusa-and-vinicius-junior",
         "rejections": 2,
         "reason": "Speculative transfer update regarding difficult potential targets and general interest without a confirmed bid or agreement."
+      },
+      "url:https://www.101greatgoals.com/football/premier-league/arsenal-v-ipswich-confirmed-team-news-line-ups": {
+        "title": "Arsenal v Ipswich: Confirmed team news and line-ups as Saka returns",
+        "link": "https://www.101greatgoals.com/football/premier-league/arsenal-v-ipswich-confirmed-team-news-line-ups",
+        "rejections": 2,
+        "reason": "Routine match team news and confirmed lineups, which are excluded from publication."
+      },
+      "title:arsenal v ipswich confirmed team news and line-ups as saka returns": {
+        "title": "Arsenal v Ipswich: Confirmed team news and line-ups as Saka returns",
+        "link": "https://www.101greatgoals.com/football/premier-league/arsenal-v-ipswich-confirmed-team-news-line-ups",
+        "rejections": 2,
+        "reason": "Routine match team news and confirmed lineups, which are excluded from publication."
       }
     }
   },
