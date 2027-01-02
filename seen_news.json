@@ -33875,18 +33875,32 @@
         "last_reason": "Transfer rumour regarding Dusan Vlahovic and Manchester United which is explicitly played down as not concrete by the cited journalist."
       },
       "url:https://as.com/futbol/primera/flick-trece-veces-mas-ganador-que-mourinho-f202701-n": {
-        "count": 1,
+        "count": 2,
         "title": "Flick, trece veces más ganador que Mourinho",
         "link": "https://as.com/futbol/primera/flick-trece-veces-mas-ganador-que-mourinho-f202701-n",
-        "last_score": 30,
-        "last_reason": "Statistical comparison of managerial win records, which falls under generic opinion and analytical content."
+        "last_score": 40,
+        "last_reason": "Statistical comparison of managerial win records is a general opinion or trivia piece rather than hard breaking news."
       },
       "title:flick trece veces más ganador que mourinho": {
-        "count": 1,
+        "count": 2,
         "title": "Flick, trece veces más ganador que Mourinho",
         "link": "https://as.com/futbol/primera/flick-trece-veces-mas-ganador-que-mourinho-f202701-n",
-        "last_score": 30,
-        "last_reason": "Statistical comparison of managerial win records, which falls under generic opinion and analytical content."
+        "last_score": 40,
+        "last_reason": "Statistical comparison of managerial win records is a general opinion or trivia piece rather than hard breaking news."
+      },
+      "url:https://www.fourfourtwo.com/quiz/fourfourtwo-weekend-crossword-86": {
+        "count": 1,
+        "title": "FourFourTwo’s Weekend Crossword 86: Cannons, can-cans and the Capocannoniere",
+        "link": "https://www.fourfourtwo.com/quiz/fourfourtwo-weekend-crossword-86",
+        "last_score": 10,
+        "last_reason": "This is a weekly crossword puzzle and promotional content for quizzes, not a news story."
+      },
+      "title:fourfourtwos weekend crossword 86 cannons can-cans and the capocannoniere": {
+        "count": 1,
+        "title": "FourFourTwo’s Weekend Crossword 86: Cannons, can-cans and the Capocannoniere",
+        "link": "https://www.fourfourtwo.com/quiz/fourfourtwo-weekend-crossword-86",
+        "last_score": 10,
+        "last_reason": "This is a weekly crossword puzzle and promotional content for quizzes, not a news story."
       }
     },
     "blacklist": {
@@ -62107,6 +62121,18 @@
         "link": "https://www.caughtoffside.com/2027/01/02/man-united-transfer-links-with-dusan-vlahovic-played-down",
         "rejections": 2,
         "reason": "Transfer rumour regarding Dusan Vlahovic and Manchester United which is explicitly played down as not concrete by the cited journalist."
+      },
+      "url:https://as.com/futbol/primera/flick-trece-veces-mas-ganador-que-mourinho-f202701-n": {
+        "title": "Flick, trece veces más ganador que Mourinho",
+        "link": "https://as.com/futbol/primera/flick-trece-veces-mas-ganador-que-mourinho-f202701-n",
+        "rejections": 2,
+        "reason": "Statistical comparison of managerial win records is a general opinion or trivia piece rather than hard breaking news."
+      },
+      "title:flick trece veces más ganador que mourinho": {
+        "title": "Flick, trece veces más ganador que Mourinho",
+        "link": "https://as.com/futbol/primera/flick-trece-veces-mas-ganador-que-mourinho-f202701-n",
+        "rejections": 2,
+        "reason": "Statistical comparison of managerial win records is a general opinion or trivia piece rather than hard breaking news."
       }
     }
   },
