@@ -34225,18 +34225,32 @@
         "last_reason": "Live match coverage/blog which is explicitly excluded from publication."
       },
       "url:https://www.football365.com/news/romano-predicts-liverpool-here-we-go-soon-bid-launched-second-deal-midfielder-wants-move": {
-        "count": 1,
+        "count": 2,
         "title": "Romano predicts Liverpool ‘here we go’ soon; bid launched for second deal as midfielder wants move",
         "link": "https://www.football365.com/news/romano-predicts-liverpool-here-we-go-soon-bid-launched-second-deal-midfielder-wants-move",
-        "last_score": 63,
-        "last_reason": "Speculative predictions and early transfer talk without confirmed bids or agreements."
+        "last_score": 53,
+        "last_reason": "The summary only contains speculation and predictions by a journalist regarding future deals and player retention without any confirmed agreements or bids."
       },
       "title:romano predicts liverpool here we go soon bid launched for second deal as midfielder wants move": {
-        "count": 1,
+        "count": 2,
         "title": "Romano predicts Liverpool ‘here we go’ soon; bid launched for second deal as midfielder wants move",
         "link": "https://www.football365.com/news/romano-predicts-liverpool-here-we-go-soon-bid-launched-second-deal-midfielder-wants-move",
-        "last_score": 63,
-        "last_reason": "Speculative predictions and early transfer talk without confirmed bids or agreements."
+        "last_score": 53,
+        "last_reason": "The summary only contains speculation and predictions by a journalist regarding future deals and player retention without any confirmed agreements or bids."
+      },
+      "url:https://bulinews.com/koln-reportedly-expect-offers-65m-more-for-said-mala": {
+        "count": 1,
+        "title": "Köln reportedly expect offers of €65m or more for Said El Mala in summer",
+        "link": "https://bulinews.com/koln-reportedly-expect-offers-65m-more-for-said-mala",
+        "last_score": 40,
+        "last_reason": "The item discusses speculative future valuation and summer transfer expectations rather than a concrete offer, signed contract, or decisive negotiation."
+      },
+      "title:köln reportedly expect offers of €65m or more for said el mala in summer": {
+        "count": 1,
+        "title": "Köln reportedly expect offers of €65m or more for Said El Mala in summer",
+        "link": "https://bulinews.com/koln-reportedly-expect-offers-65m-more-for-said-mala",
+        "last_score": 40,
+        "last_reason": "The item discusses speculative future valuation and summer transfer expectations rather than a concrete offer, signed contract, or decisive negotiation."
       }
     },
     "blacklist": {
@@ -62769,6 +62783,18 @@
         "link": "https://as.com/futbol/primera/espanyol-barcelona-en-directo-laliga-ea-sports-hoy-en-vivo-f202701-d",
         "rejections": 2,
         "reason": "Live match coverage/blog which is explicitly excluded from publication."
+      },
+      "url:https://www.football365.com/news/romano-predicts-liverpool-here-we-go-soon-bid-launched-second-deal-midfielder-wants-move": {
+        "title": "Romano predicts Liverpool ‘here we go’ soon; bid launched for second deal as midfielder wants move",
+        "link": "https://www.football365.com/news/romano-predicts-liverpool-here-we-go-soon-bid-launched-second-deal-midfielder-wants-move",
+        "rejections": 2,
+        "reason": "The summary only contains speculation and predictions by a journalist regarding future deals and player retention without any confirmed agreements or bids."
+      },
+      "title:romano predicts liverpool here we go soon bid launched for second deal as midfielder wants move": {
+        "title": "Romano predicts Liverpool ‘here we go’ soon; bid launched for second deal as midfielder wants move",
+        "link": "https://www.football365.com/news/romano-predicts-liverpool-here-we-go-soon-bid-launched-second-deal-midfielder-wants-move",
+        "rejections": 2,
+        "reason": "The summary only contains speculation and predictions by a journalist regarding future deals and player retention without any confirmed agreements or bids."
       }
     }
   },
