@@ -34967,18 +34967,32 @@
         "last_reason": "Match preview and where-to-watch viewing guide, which is explicitly excluded."
       },
       "url:https://football-italia.net/serie-a-cagliari-2-1-genoa-sugamele-nets-brace": {
-        "count": 1,
+        "count": 2,
         "title": "Serie A | Cagliari 2-1 Genoa: Sugamele nets match-winning brace on full debut",
         "link": "https://football-italia.net/serie-a-cagliari-2-1-genoa-sugamele-nets-brace",
-        "last_score": 50,
-        "last_reason": "Routine match report covering a standard league fixture result."
+        "last_score": 60,
+        "last_reason": "Routine match result and summary coverage, which is excluded under channel editorial policy."
       },
       "title:serie a | cagliari 2-1 genoa sugamele nets match-winning brace on full debut": {
-        "count": 1,
+        "count": 2,
         "title": "Serie A | Cagliari 2-1 Genoa: Sugamele nets match-winning brace on full debut",
         "link": "https://football-italia.net/serie-a-cagliari-2-1-genoa-sugamele-nets-brace",
+        "last_score": 60,
+        "last_reason": "Routine match result and summary coverage, which is excluded under channel editorial policy."
+      },
+      "url:https://football-italia.net/vanoli-fiorentina-fans-angry-mastantuono-case": {
+        "count": 1,
+        "title": "Vanoli: ‘Fiorentina fans angry, Mastantuono case is closed’ after controversy",
+        "link": "https://football-italia.net/vanoli-fiorentina-fans-angry-mastantuono-case",
         "last_score": 50,
-        "last_reason": "Routine match report covering a standard league fixture result."
+        "last_reason": "Routine pre-match manager interview and press conference comments regarding fan protests and team form."
+      },
+      "title:vanoli fiorentina fans angry mastantuono case is closed after controversy": {
+        "count": 1,
+        "title": "Vanoli: ‘Fiorentina fans angry, Mastantuono case is closed’ after controversy",
+        "link": "https://football-italia.net/vanoli-fiorentina-fans-angry-mastantuono-case",
+        "last_score": 50,
+        "last_reason": "Routine pre-match manager interview and press conference comments regarding fan protests and team form."
       }
     },
     "blacklist": {
@@ -64111,6 +64125,18 @@
         "link": "https://www.fourfourtwo.com/competition/watch-arsenal-vs-ipswich-town-free-premier-league-2026-27",
         "rejections": 2,
         "reason": "Match preview and where-to-watch viewing guide, which is explicitly excluded."
+      },
+      "url:https://football-italia.net/serie-a-cagliari-2-1-genoa-sugamele-nets-brace": {
+        "title": "Serie A | Cagliari 2-1 Genoa: Sugamele nets match-winning brace on full debut",
+        "link": "https://football-italia.net/serie-a-cagliari-2-1-genoa-sugamele-nets-brace",
+        "rejections": 2,
+        "reason": "Routine match result and summary coverage, which is excluded under channel editorial policy."
+      },
+      "title:serie a | cagliari 2-1 genoa sugamele nets match-winning brace on full debut": {
+        "title": "Serie A | Cagliari 2-1 Genoa: Sugamele nets match-winning brace on full debut",
+        "link": "https://football-italia.net/serie-a-cagliari-2-1-genoa-sugamele-nets-brace",
+        "rejections": 2,
+        "reason": "Routine match result and summary coverage, which is excluded under channel editorial policy."
       }
     }
   },
