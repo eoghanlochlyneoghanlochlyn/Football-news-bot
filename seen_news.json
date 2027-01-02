@@ -34813,32 +34813,60 @@
         "last_reason": "Routine in-game match action and goal alert, excluded per editorial guidelines covering live events separately."
       },
       "url:https://football-italia.net/serie-a-liveblog-fior-lazio-roma-fro-mon-milan": {
-        "count": 1,
+        "count": 2,
         "title": "Serie A Liveblog including Fiorentina-Lazio, Roma-Frosinone, Monza-Milan",
         "link": "https://football-italia.net/serie-a-liveblog-fior-lazio-roma-fro-mon-milan",
         "last_score": 18,
-        "last_reason": "Liveblog coverage of ongoing matches, explicitly excluded by editorial rules."
+        "last_reason": "Liveblog container link with no distinct news content."
       },
       "title:serie a liveblog including fiorentina-lazio roma-frosinone monza-milan": {
-        "count": 1,
+        "count": 2,
         "title": "Serie A Liveblog including Fiorentina-Lazio, Roma-Frosinone, Monza-Milan",
         "link": "https://football-italia.net/serie-a-liveblog-fior-lazio-roma-fro-mon-milan",
         "last_score": 18,
-        "last_reason": "Liveblog coverage of ongoing matches, explicitly excluded by editorial rules."
+        "last_reason": "Liveblog container link with no distinct news content."
       },
       "url:https://football-italia.net/serie-a-official-line-ups-fiorentina-lazio-17": {
-        "count": 1,
+        "count": 2,
         "title": "Serie A official line-ups: Fiorentina vs. Lazio",
         "link": "https://football-italia.net/serie-a-official-line-ups-fiorentina-lazio-17",
-        "last_score": 20,
-        "last_reason": "Routine match starting lineups and tactical previews, explicitly excluded by editorial rules."
+        "last_score": 25,
+        "last_reason": "Matchday starting lineup announcement and routine preview."
       },
       "title:serie a official line-ups fiorentina vs lazio": {
-        "count": 1,
+        "count": 2,
         "title": "Serie A official line-ups: Fiorentina vs. Lazio",
         "link": "https://football-italia.net/serie-a-official-line-ups-fiorentina-lazio-17",
-        "last_score": 20,
-        "last_reason": "Routine match starting lineups and tactical previews, explicitly excluded by editorial rules."
+        "last_score": 25,
+        "last_reason": "Matchday starting lineup announcement and routine preview."
+      },
+      "url:https://www.fourfourtwo.com/competition/watch-sunderland-vs-hull-city-premier-league-2026-27": {
+        "count": 1,
+        "title": "How to watch Sunderland vs Hull City: Full broadcast details for Premier League 3pm kick-off",
+        "link": "https://www.fourfourtwo.com/competition/watch-sunderland-vs-hull-city-premier-league-2026-27",
+        "last_score": 15,
+        "last_reason": "Routine broadcast guide and watch preview for a match."
+      },
+      "title:how to watch sunderland vs hull city full broadcast details for premier league 3pm kick-off": {
+        "count": 1,
+        "title": "How to watch Sunderland vs Hull City: Full broadcast details for Premier League 3pm kick-off",
+        "link": "https://www.fourfourtwo.com/competition/watch-sunderland-vs-hull-city-premier-league-2026-27",
+        "last_score": 15,
+        "last_reason": "Routine broadcast guide and watch preview for a match."
+      },
+      "url:https://www.fourfourtwo.com/person/player/when-youre-in-league-one-for-leyton-orient-you-dont-expect-one-of-your-team-mates-to-go-on-and-win-the-ballon-dor-harry-kanes-former-team-mate-on-the-england-legends-early-days": {
+        "count": 1,
+        "title": "Harry Kane’s former team-mate on the England legends' early days",
+        "link": "https://www.fourfourtwo.com/person/player/when-youre-in-league-one-for-leyton-orient-you-dont-expect-one-of-your-team-mates-to-go-on-and-win-the-ballon-dor-harry-kanes-former-team-mate-on-the-england-legends-early-days",
+        "last_score": 30,
+        "last_reason": "Retrospective feature and interview about a player's early career rather than current hard news."
+      },
+      "title:harry kanes former team-mate on the england legends early days": {
+        "count": 1,
+        "title": "Harry Kane’s former team-mate on the England legends' early days",
+        "link": "https://www.fourfourtwo.com/person/player/when-youre-in-league-one-for-leyton-orient-you-dont-expect-one-of-your-team-mates-to-go-on-and-win-the-ballon-dor-harry-kanes-former-team-mate-on-the-england-legends-early-days",
+        "last_score": 30,
+        "last_reason": "Retrospective feature and interview about a player's early career rather than current hard news."
       }
     },
     "blacklist": {
@@ -63827,6 +63855,30 @@
         "link": "https://www.101greatgoals.com/football/premier-league/watch-maxim-de-cuyper-stuns-manchester-united-brighton",
         "rejections": 2,
         "reason": "Routine in-game match action and goal alert, excluded per editorial guidelines covering live events separately."
+      },
+      "url:https://football-italia.net/serie-a-liveblog-fior-lazio-roma-fro-mon-milan": {
+        "title": "Serie A Liveblog including Fiorentina-Lazio, Roma-Frosinone, Monza-Milan",
+        "link": "https://football-italia.net/serie-a-liveblog-fior-lazio-roma-fro-mon-milan",
+        "rejections": 2,
+        "reason": "Liveblog container link with no distinct news content."
+      },
+      "title:serie a liveblog including fiorentina-lazio roma-frosinone monza-milan": {
+        "title": "Serie A Liveblog including Fiorentina-Lazio, Roma-Frosinone, Monza-Milan",
+        "link": "https://football-italia.net/serie-a-liveblog-fior-lazio-roma-fro-mon-milan",
+        "rejections": 2,
+        "reason": "Liveblog container link with no distinct news content."
+      },
+      "url:https://football-italia.net/serie-a-official-line-ups-fiorentina-lazio-17": {
+        "title": "Serie A official line-ups: Fiorentina vs. Lazio",
+        "link": "https://football-italia.net/serie-a-official-line-ups-fiorentina-lazio-17",
+        "rejections": 2,
+        "reason": "Matchday starting lineup announcement and routine preview."
+      },
+      "title:serie a official line-ups fiorentina vs lazio": {
+        "title": "Serie A official line-ups: Fiorentina vs. Lazio",
+        "link": "https://football-italia.net/serie-a-official-line-ups-fiorentina-lazio-17",
+        "rejections": 2,
+        "reason": "Matchday starting lineup announcement and routine preview."
       }
     }
   },
@@ -66363,5 +66415,12 @@
     "source": "Football Italia",
     "published": "2027-01-02T12:11:21+00:00",
     "sent_at": "2027-01-02T12:21:35.371678+00:00"
+  },
+  "https://www.caughtoffside.com/2027/01/02/rafa-benitez-ipswich-town-manager-premier-league-return": {
+    "title": "Former Liverpool and Chelsea boss Rafa Benitez makes shock Premier League return five years after Everton exit",
+    "normalized_title": "former liverpool and chelsea boss rafa benitez makes shock premier league return five years after everton exit",
+    "source": "CaughtOffside",
+    "published": "2027-01-02T12:56:42+00:00",
+    "sent_at": "2027-01-02T13:08:12.221053+00:00"
   }
 }
