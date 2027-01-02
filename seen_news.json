@@ -35261,18 +35261,18 @@
         "last_reason": "Routine match report and summary of a played fixture."
       },
       "url:https://www.caughtoffside.com/2027/01/02/leeds-united-harvey-elliott-transfer": {
-        "count": 1,
+        "count": 2,
         "title": "Deal close: Leeds United on alert for opportunity to sign Liverpool playmaker",
         "link": "https://www.caughtoffside.com/2027/01/02/leeds-united-harvey-elliott-transfer",
         "last_score": 63,
-        "last_reason": "Speculative transfer report regarding potential loan moves without a confirmed deal or official agreement."
+        "last_reason": "Routine transfer speculation regarding a potential loan move and interest from multiple clubs without a confirmed agreement."
       },
       "title:deal close leeds united on alert for opportunity to sign liverpool playmaker": {
-        "count": 1,
+        "count": 2,
         "title": "Deal close: Leeds United on alert for opportunity to sign Liverpool playmaker",
         "link": "https://www.caughtoffside.com/2027/01/02/leeds-united-harvey-elliott-transfer",
         "last_score": 63,
-        "last_reason": "Speculative transfer report regarding potential loan moves without a confirmed deal or official agreement."
+        "last_reason": "Routine transfer speculation regarding a potential loan move and interest from multiple clubs without a confirmed agreement."
       },
       "url:https://www.football365.com/news/liverpool-takeover-expert-huge-400m-signings-claim-jeff-bezos-tipped-buy-fsg-out": {
         "count": 2,
@@ -64683,6 +64683,18 @@
         "link": "https://www.football365.com/news/liverpool-takeover-expert-huge-400m-signings-claim-jeff-bezos-tipped-buy-fsg-out",
         "rejections": 2,
         "reason": "Speculative expert claim and tip about a potential club takeover rather than a confirmed development."
+      },
+      "url:https://www.caughtoffside.com/2027/01/02/leeds-united-harvey-elliott-transfer": {
+        "title": "Deal close: Leeds United on alert for opportunity to sign Liverpool playmaker",
+        "link": "https://www.caughtoffside.com/2027/01/02/leeds-united-harvey-elliott-transfer",
+        "rejections": 2,
+        "reason": "Routine transfer speculation regarding a potential loan move and interest from multiple clubs without a confirmed agreement."
+      },
+      "title:deal close leeds united on alert for opportunity to sign liverpool playmaker": {
+        "title": "Deal close: Leeds United on alert for opportunity to sign Liverpool playmaker",
+        "link": "https://www.caughtoffside.com/2027/01/02/leeds-united-harvey-elliott-transfer",
+        "rejections": 2,
+        "reason": "Routine transfer speculation regarding a potential loan move and interest from multiple clubs without a confirmed agreement."
       }
     }
   },
@@ -67254,5 +67266,12 @@
     "source": "Football365",
     "published": "2027-01-02T14:51:37+00:00",
     "sent_at": "2027-01-02T14:56:15.566853+00:00"
+  },
+  "https://football-italia.net/psv-latest-de-bruyne-bid-not-enough-for-napoli": {
+    "title": "PSV’s latest De Bruyne offer not enough to convince Napoli into selling",
+    "normalized_title": "psvs latest de bruyne offer not enough to convince napoli into selling",
+    "source": "Football Italia",
+    "published": "2027-01-02T14:52:50+00:00",
+    "sent_at": "2027-01-02T15:01:28.675120+00:00"
   }
 }
