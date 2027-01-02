@@ -34743,18 +34743,18 @@
         "last_reason": "Routine watch guide and streaming information for a Premier League match, explicitly excluded."
       },
       "url:https://www.fourfourtwo.com/competition/west-broms-wild-week-in-the-whiplash-league-sums-up-everything-brilliant-about-the-championship": {
-        "count": 1,
+        "count": 2,
         "title": "West Brom’s wild week in the whiplash league sums up everything brilliant about the Championship",
         "link": "https://www.fourfourtwo.com/competition/west-broms-wild-week-in-the-whiplash-league-sums-up-everything-brilliant-about-the-championship",
-        "last_score": 40,
-        "last_reason": "General editorial feature and review of West Brom's recent form in the Championship rather than a singular breaking news event."
+        "last_score": 30,
+        "last_reason": "Generic opinion and retrospective overview of West Brom's league form rather than hard news."
       },
       "title:west broms wild week in the whiplash league sums up everything brilliant about the championship": {
-        "count": 1,
+        "count": 2,
         "title": "West Brom’s wild week in the whiplash league sums up everything brilliant about the Championship",
         "link": "https://www.fourfourtwo.com/competition/west-broms-wild-week-in-the-whiplash-league-sums-up-everything-brilliant-about-the-championship",
-        "last_score": 40,
-        "last_reason": "General editorial feature and review of West Brom's recent form in the Championship rather than a singular breaking news event."
+        "last_score": 30,
+        "last_reason": "Generic opinion and retrospective overview of West Brom's league form rather than hard news."
       }
     },
     "blacklist": {
@@ -63707,6 +63707,18 @@
         "link": "https://www.fourfourtwo.com/competition/watch-nottingham-forest-vs-fulham-premier-league-2026-27",
         "rejections": 2,
         "reason": "Routine watch guide and streaming information for a Premier League match, explicitly excluded."
+      },
+      "url:https://www.fourfourtwo.com/competition/west-broms-wild-week-in-the-whiplash-league-sums-up-everything-brilliant-about-the-championship": {
+        "title": "West Brom’s wild week in the whiplash league sums up everything brilliant about the Championship",
+        "link": "https://www.fourfourtwo.com/competition/west-broms-wild-week-in-the-whiplash-league-sums-up-everything-brilliant-about-the-championship",
+        "rejections": 2,
+        "reason": "Generic opinion and retrospective overview of West Brom's league form rather than hard news."
+      },
+      "title:west broms wild week in the whiplash league sums up everything brilliant about the championship": {
+        "title": "West Brom’s wild week in the whiplash league sums up everything brilliant about the Championship",
+        "link": "https://www.fourfourtwo.com/competition/west-broms-wild-week-in-the-whiplash-league-sums-up-everything-brilliant-about-the-championship",
+        "rejections": 2,
+        "reason": "Generic opinion and retrospective overview of West Brom's league form rather than hard news."
       }
     }
   },
