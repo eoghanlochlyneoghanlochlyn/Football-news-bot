@@ -33917,18 +33917,32 @@
         "last_reason": "The item discusses vague transfer speculation and historical links without any confirmed bids, decisive negotiations, or official developments."
       },
       "url:https://www.footballfancast.com/rangers-mccallion-is-on-course-to-dethrone-raskin": {
-        "count": 1,
+        "count": 2,
         "title": "Rangers wonderkid who can \"excite you\" is on course to dethrone Raskin",
         "link": "https://www.footballfancast.com/rangers-mccallion-is-on-course-to-dethrone-raskin",
-        "last_score": 35,
-        "last_reason": "The summary focuses on general opinion and speculation regarding an academy player rather than a significant news event."
+        "last_score": 30,
+        "last_reason": "The item is a speculative opinion piece comparing an academy player to an existing squad member, lacking a major concrete news event."
       },
       "title:rangers wonderkid who can excite you is on course to dethrone raskin": {
-        "count": 1,
+        "count": 2,
         "title": "Rangers wonderkid who can \"excite you\" is on course to dethrone Raskin",
         "link": "https://www.footballfancast.com/rangers-mccallion-is-on-course-to-dethrone-raskin",
-        "last_score": 35,
-        "last_reason": "The summary focuses on general opinion and speculation regarding an academy player rather than a significant news event."
+        "last_score": 30,
+        "last_reason": "The item is a speculative opinion piece comparing an academy player to an existing squad member, lacking a major concrete news event."
+      },
+      "url:https://www.caughtoffside.com/2027/01/02/liverpool-could-agree-new-alisson-becker-contract-soon-romano": {
+        "count": 1,
+        "title": "“Going well” – Fabrizio Romano expects Liverpool talks could lead to “here we go” for deal soon",
+        "link": "https://www.caughtoffside.com/2027/01/02/liverpool-could-agree-new-alisson-becker-contract-soon-romano",
+        "last_score": 63,
+        "last_reason": "The report discusses ongoing contract discussions and speculative expectations from a journalist rather than a finalized official agreement."
+      },
+      "title:going well – fabrizio romano expects liverpool talks could lead to here we go for deal soon": {
+        "count": 1,
+        "title": "“Going well” – Fabrizio Romano expects Liverpool talks could lead to “here we go” for deal soon",
+        "link": "https://www.caughtoffside.com/2027/01/02/liverpool-could-agree-new-alisson-becker-contract-soon-romano",
+        "last_score": 63,
+        "last_reason": "The report discusses ongoing contract discussions and speculative expectations from a journalist rather than a finalized official agreement."
       }
     },
     "blacklist": {
@@ -62197,6 +62211,18 @@
         "link": "https://www.footballfancast.com/talks-newcastle-can-make-fernandez-pardo-explode-in-deal-gallagher",
         "rejections": 2,
         "reason": "The item discusses vague transfer speculation and historical links without any confirmed bids, decisive negotiations, or official developments."
+      },
+      "url:https://www.footballfancast.com/rangers-mccallion-is-on-course-to-dethrone-raskin": {
+        "title": "Rangers wonderkid who can \"excite you\" is on course to dethrone Raskin",
+        "link": "https://www.footballfancast.com/rangers-mccallion-is-on-course-to-dethrone-raskin",
+        "rejections": 2,
+        "reason": "The item is a speculative opinion piece comparing an academy player to an existing squad member, lacking a major concrete news event."
+      },
+      "title:rangers wonderkid who can excite you is on course to dethrone raskin": {
+        "title": "Rangers wonderkid who can \"excite you\" is on course to dethrone Raskin",
+        "link": "https://www.footballfancast.com/rangers-mccallion-is-on-course-to-dethrone-raskin",
+        "rejections": 2,
+        "reason": "The item is a speculative opinion piece comparing an academy player to an existing squad member, lacking a major concrete news event."
       }
     }
   },
