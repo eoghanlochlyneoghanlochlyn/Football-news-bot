@@ -33987,18 +33987,18 @@
         "last_reason": "The item is primarily an opinion piece and speculative column discussing Cesc Fàbregas's coaching and past Barcelona inquiries, lacking concrete official transfer developments or major club decisions."
       },
       "url:https://as.com/futbol/primera/al-madrid-le-vale-con-lo-que-hay-f202701-n": {
-        "count": 1,
+        "count": 2,
         "title": "Al Madrid le vale con lo que hay",
         "link": "https://as.com/futbol/primera/al-madrid-le-vale-con-lo-que-hay-f202701-n",
-        "last_score": 60,
-        "last_reason": "While it mentions injuries and the club's current stance on the transfer market, it lacks sufficient verified official club announcements or major formal decisions to clear the strict publication threshold."
+        "last_score": 45,
+        "last_reason": "The report discusses Real Madrid's internal stance not to enter the transfer market despite injuries, lacking a concrete transfer action or official decision."
       },
       "title:al madrid le vale con lo que hay": {
-        "count": 1,
+        "count": 2,
         "title": "Al Madrid le vale con lo que hay",
         "link": "https://as.com/futbol/primera/al-madrid-le-vale-con-lo-que-hay-f202701-n",
-        "last_score": 60,
-        "last_reason": "While it mentions injuries and the club's current stance on the transfer market, it lacks sufficient verified official club announcements or major formal decisions to clear the strict publication threshold."
+        "last_score": 45,
+        "last_reason": "The report discusses Real Madrid's internal stance not to enter the transfer market despite injuries, lacking a concrete transfer action or official decision."
       },
       "url:https://as.com/futbol/primera/carvajal-vuelve-a-casa-f202701-n": {
         "count": 2,
@@ -34083,6 +34083,20 @@
         "link": "https://football-italia.net/serie-a-fiorentina-lazio-probable-line-ups-2",
         "last_score": 25,
         "last_reason": "Routine match preview containing probable line-ups and where to watch information, which is excluded by editorial rules."
+      },
+      "url:https://frenchfootballweekly.com/2027/01/02/juventus-the-three-reasons-to-believe-in-the-transfer-of-kenan-yildiz-to-psg": {
+        "count": 1,
+        "title": "Juventus: the three reasons to believe in the transfer of Kenan Yildiz to PSG",
+        "link": "https://frenchfootballweekly.com/2027/01/02/juventus-the-three-reasons-to-believe-in-the-transfer-of-kenan-yildiz-to-psg",
+        "last_score": 68,
+        "last_reason": "Discusses speculative reasons behind a potential transfer of Kenan Yildiz to PSG without adding decisive new negotiation facts compared to other reports."
+      },
+      "title:juventus the three reasons to believe in the transfer of kenan yildiz to psg": {
+        "count": 1,
+        "title": "Juventus: the three reasons to believe in the transfer of Kenan Yildiz to PSG",
+        "link": "https://frenchfootballweekly.com/2027/01/02/juventus-the-three-reasons-to-believe-in-the-transfer-of-kenan-yildiz-to-psg",
+        "last_score": 68,
+        "last_reason": "Discusses speculative reasons behind a potential transfer of Kenan Yildiz to PSG without adding decisive new negotiation facts compared to other reports."
       }
     },
     "blacklist": {
@@ -62483,6 +62497,18 @@
         "link": "https://football-italia.net/serie-a-fiorentina-lazio-probable-line-ups-2",
         "rejections": 2,
         "reason": "Routine match preview containing probable line-ups and where to watch information, which is excluded by editorial rules."
+      },
+      "url:https://as.com/futbol/primera/al-madrid-le-vale-con-lo-que-hay-f202701-n": {
+        "title": "Al Madrid le vale con lo que hay",
+        "link": "https://as.com/futbol/primera/al-madrid-le-vale-con-lo-que-hay-f202701-n",
+        "rejections": 2,
+        "reason": "The report discusses Real Madrid's internal stance not to enter the transfer market despite injuries, lacking a concrete transfer action or official decision."
+      },
+      "title:al madrid le vale con lo que hay": {
+        "title": "Al Madrid le vale con lo que hay",
+        "link": "https://as.com/futbol/primera/al-madrid-le-vale-con-lo-que-hay-f202701-n",
+        "rejections": 2,
+        "reason": "The report discusses Real Madrid's internal stance not to enter the transfer market despite injuries, lacking a concrete transfer action or official decision."
       }
     }
   },
@@ -64914,5 +64940,12 @@
     "source": "French Football Weekly",
     "published": "2027-01-02T09:20:21+00:00",
     "sent_at": "2027-01-02T09:21:05.080490+00:00"
+  },
+  "https://as.com/futbol/primera/salinas-acepta-renovar-con-el-racing-f202701-n": {
+    "title": "Salinas acepta renovar con el Racing",
+    "normalized_title": "salinas acepta renovar con el racing",
+    "source": "AS - Barcelona",
+    "published": "2027-01-02T09:01:37+00:00",
+    "sent_at": "2027-01-02T09:26:46.024686+00:00"
   }
 }
