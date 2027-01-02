@@ -34491,32 +34491,46 @@
         "last_reason": "Routine manager press conference quotes discussing a player's lack of playing time and future speculation, lacking a definitive transfer or club decision."
       },
       "url:https://thehardtackle.com/transfer-news/2027/01/02/aston-villa-everton-newcastle-united-vying-for-assane-diao": {
-        "count": 1,
+        "count": 2,
         "title": "Aston Villa, Everton, Newcastle United vying for Assane Diao",
         "link": "https://thehardtackle.com/transfer-news/2027/01/02/aston-villa-everton-newcastle-united-vying-for-assane-diao",
         "last_score": 40,
-        "last_reason": "Vague transfer speculation regarding multiple clubs keeping tabs on a player, lacking a confirmed bid or concrete negotiation."
+        "last_reason": "Routine transfer speculation regarding multiple clubs keeping tabs on a player without a concrete bid or negotiation."
       },
       "title:aston villa everton newcastle united vying for assane diao": {
-        "count": 1,
+        "count": 2,
         "title": "Aston Villa, Everton, Newcastle United vying for Assane Diao",
         "link": "https://thehardtackle.com/transfer-news/2027/01/02/aston-villa-everton-newcastle-united-vying-for-assane-diao",
         "last_score": 40,
-        "last_reason": "Vague transfer speculation regarding multiple clubs keeping tabs on a player, lacking a confirmed bid or concrete negotiation."
+        "last_reason": "Routine transfer speculation regarding multiple clubs keeping tabs on a player without a concrete bid or negotiation."
       },
       "url:https://www.football365.com/news/fabrizio-romano-man-utd-dusan-vlahovic-jean-philippe-mateta-january": {
-        "count": 1,
+        "count": 2,
         "title": "Romano reveals all on Man Utd signing Vlahovic or Mateta in January after ‘meeting’",
         "link": "https://www.football365.com/news/fabrizio-romano-man-utd-dusan-vlahovic-jean-philippe-mateta-january",
-        "last_score": 43,
-        "last_reason": "Routine transfer speculation and rumour reporting on potential January targets for Manchester United without a confirmed bid or agreement."
+        "last_score": 58,
+        "last_reason": "Recycled transfer speculation and commentary on potential January targets without a confirmed bid or deal."
       },
       "title:romano reveals all on man utd signing vlahovic or mateta in january after meeting": {
-        "count": 1,
+        "count": 2,
         "title": "Romano reveals all on Man Utd signing Vlahovic or Mateta in January after ‘meeting’",
         "link": "https://www.football365.com/news/fabrizio-romano-man-utd-dusan-vlahovic-jean-philippe-mateta-january",
+        "last_score": 58,
+        "last_reason": "Recycled transfer speculation and commentary on potential January targets without a confirmed bid or deal."
+      },
+      "url:https://www.caughtoffside.com/2027/01/02/man-united-tipped-for-conor-gallagher-transfer": {
+        "count": 1,
+        "title": "Man United tipped as potential suitors for £35m Tottenham star",
+        "link": "https://www.caughtoffside.com/2027/01/02/man-united-tipped-for-conor-gallagher-transfer",
         "last_score": 43,
-        "last_reason": "Routine transfer speculation and rumour reporting on potential January targets for Manchester United without a confirmed bid or agreement."
+        "last_reason": "Unsupported transfer speculation and opinion from a blog source regarding potential interest in a player."
+      },
+      "title:man united tipped as potential suitors for £35m tottenham star": {
+        "count": 1,
+        "title": "Man United tipped as potential suitors for £35m Tottenham star",
+        "link": "https://www.caughtoffside.com/2027/01/02/man-united-tipped-for-conor-gallagher-transfer",
+        "last_score": 43,
+        "last_reason": "Unsupported transfer speculation and opinion from a blog source regarding potential interest in a player."
       }
     },
     "blacklist": {
@@ -63265,6 +63279,30 @@
         "link": "https://football-italia.net/iraola-normal-chiesa-wants-to-leave-liverpool",
         "rejections": 2,
         "reason": "Routine manager press conference quotes discussing a player's lack of playing time and future speculation, lacking a definitive transfer or club decision."
+      },
+      "url:https://thehardtackle.com/transfer-news/2027/01/02/aston-villa-everton-newcastle-united-vying-for-assane-diao": {
+        "title": "Aston Villa, Everton, Newcastle United vying for Assane Diao",
+        "link": "https://thehardtackle.com/transfer-news/2027/01/02/aston-villa-everton-newcastle-united-vying-for-assane-diao",
+        "rejections": 2,
+        "reason": "Routine transfer speculation regarding multiple clubs keeping tabs on a player without a concrete bid or negotiation."
+      },
+      "title:aston villa everton newcastle united vying for assane diao": {
+        "title": "Aston Villa, Everton, Newcastle United vying for Assane Diao",
+        "link": "https://thehardtackle.com/transfer-news/2027/01/02/aston-villa-everton-newcastle-united-vying-for-assane-diao",
+        "rejections": 2,
+        "reason": "Routine transfer speculation regarding multiple clubs keeping tabs on a player without a concrete bid or negotiation."
+      },
+      "url:https://www.football365.com/news/fabrizio-romano-man-utd-dusan-vlahovic-jean-philippe-mateta-january": {
+        "title": "Romano reveals all on Man Utd signing Vlahovic or Mateta in January after ‘meeting’",
+        "link": "https://www.football365.com/news/fabrizio-romano-man-utd-dusan-vlahovic-jean-philippe-mateta-january",
+        "rejections": 2,
+        "reason": "Recycled transfer speculation and commentary on potential January targets without a confirmed bid or deal."
+      },
+      "title:romano reveals all on man utd signing vlahovic or mateta in january after meeting": {
+        "title": "Romano reveals all on Man Utd signing Vlahovic or Mateta in January after ‘meeting’",
+        "link": "https://www.football365.com/news/fabrizio-romano-man-utd-dusan-vlahovic-jean-philippe-mateta-january",
+        "rejections": 2,
+        "reason": "Recycled transfer speculation and commentary on potential January targets without a confirmed bid or deal."
       }
     }
   },
