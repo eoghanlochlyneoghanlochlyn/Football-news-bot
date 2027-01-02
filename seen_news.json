@@ -34869,32 +34869,60 @@
         "last_reason": "An evergreen retrospective article about Harry Kane's early career and former teammates, lacking immediate hard news."
       },
       "url:https://www.football365.com/news/jose-mourinho-reaches-decision-selling-vinicius-junior-arsenal-january": {
-        "count": 1,
+        "count": 2,
         "title": "Jose Mourinho reaches decision on selling Vinicius Junior to Arsenal in January",
         "link": "https://www.football365.com/news/jose-mourinho-reaches-decision-selling-vinicius-junior-arsenal-january",
-        "last_score": 48,
-        "last_reason": "Speculative transfer report regarding potential January moves without a confirmed agreement."
+        "last_score": 53,
+        "last_reason": "Routine transfer speculation regarding Vinicius Junior and potential moves without a confirmed agreement."
       },
       "title:jose mourinho reaches decision on selling vinicius junior to arsenal in january": {
-        "count": 1,
+        "count": 2,
         "title": "Jose Mourinho reaches decision on selling Vinicius Junior to Arsenal in January",
         "link": "https://www.football365.com/news/jose-mourinho-reaches-decision-selling-vinicius-junior-arsenal-january",
-        "last_score": 48,
-        "last_reason": "Speculative transfer report regarding potential January moves without a confirmed agreement."
+        "last_score": 53,
+        "last_reason": "Routine transfer speculation regarding Vinicius Junior and potential moves without a confirmed agreement."
       },
       "url:https://frenchfootballweekly.com/2027/01/02/coupe-de-france-the-concarneau-coach-is-over-the-moon-after-the-draw-against-psg": {
-        "count": 1,
+        "count": 2,
         "title": "Coupe de France: the Concarneau coach is over the moon after the draw against PSG",
         "link": "https://frenchfootballweekly.com/2027/01/02/coupe-de-france-the-concarneau-coach-is-over-the-moon-after-the-draw-against-psg",
-        "last_score": 38,
-        "last_reason": "Routine reaction to a cup draw and generic coach comments."
+        "last_score": 58,
+        "last_reason": "A coach's reaction to a cup draw is generic reaction content rather than major match news."
       },
       "title:coupe de france the concarneau coach is over the moon after the draw against psg": {
-        "count": 1,
+        "count": 2,
         "title": "Coupe de France: the Concarneau coach is over the moon after the draw against PSG",
         "link": "https://frenchfootballweekly.com/2027/01/02/coupe-de-france-the-concarneau-coach-is-over-the-moon-after-the-draw-against-psg",
-        "last_score": 38,
-        "last_reason": "Routine reaction to a cup draw and generic coach comments."
+        "last_score": 58,
+        "last_reason": "A coach's reaction to a cup draw is generic reaction content rather than major match news."
+      },
+      "url:https://www.caughtoffside.com/2027/01/02/arsenal-transfer-stance-on-martin-zubimendi": {
+        "count": 1,
+        "title": "Talks held: Arsenal chief has recently met with Chelsea & Liverpool transfer target",
+        "link": "https://www.caughtoffside.com/2027/01/02/arsenal-transfer-stance-on-martin-zubimendi",
+        "last_score": 48,
+        "last_reason": "Routine transfer speculation and discussions regarding Martin Zubimendi's future and interest from multiple clubs."
+      },
+      "title:talks held arsenal chief has recently met with chelsea & liverpool transfer target": {
+        "count": 1,
+        "title": "Talks held: Arsenal chief has recently met with Chelsea & Liverpool transfer target",
+        "link": "https://www.caughtoffside.com/2027/01/02/arsenal-transfer-stance-on-martin-zubimendi",
+        "last_score": 48,
+        "last_reason": "Routine transfer speculation and discussions regarding Martin Zubimendi's future and interest from multiple clubs."
+      },
+      "url:https://as.com/futbol/primera/las-polemicas-de-la-jornada-18-de-laliga-ea-sports-penaltis-expulsiones-y-jugadas-controvertidas-f202701-n": {
+        "count": 1,
+        "title": "Las polémicas de la jornada 18 de LaLiga EA Sports: penaltis, expulsiones y jugadas controvertidas",
+        "link": "https://as.com/futbol/primera/las-polemicas-de-la-jornada-18-de-laliga-ea-sports-penaltis-expulsiones-y-jugadas-controvertidas-f202701-n",
+        "last_score": 30,
+        "last_reason": "Routine referee analysis and controversial decisions review from a league match, which falls under generic punditry."
+      },
+      "title:las polémicas de la jornada 18 de laliga ea sports penaltis expulsiones y jugadas controvertidas": {
+        "count": 1,
+        "title": "Las polémicas de la jornada 18 de LaLiga EA Sports: penaltis, expulsiones y jugadas controvertidas",
+        "link": "https://as.com/futbol/primera/las-polemicas-de-la-jornada-18-de-laliga-ea-sports-penaltis-expulsiones-y-jugadas-controvertidas-f202701-n",
+        "last_score": 30,
+        "last_reason": "Routine referee analysis and controversial decisions review from a league match, which falls under generic punditry."
       }
     },
     "blacklist": {
@@ -63943,15 +63971,32 @@
         "link": "https://as.com/futbol/primera/lamine-eric-y-joan-garcia-ok-para-el-derbi-f202701-n",
         "rejections": 2,
         "reason": "Match availability and lineup speculation for an upcoming derby, failing to reach the high news threshold."
+      },
+      "url:https://www.football365.com/news/jose-mourinho-reaches-decision-selling-vinicius-junior-arsenal-january": {
+        "title": "Jose Mourinho reaches decision on selling Vinicius Junior to Arsenal in January",
+        "link": "https://www.football365.com/news/jose-mourinho-reaches-decision-selling-vinicius-junior-arsenal-january",
+        "rejections": 2,
+        "reason": "Routine transfer speculation regarding Vinicius Junior and potential moves without a confirmed agreement."
+      },
+      "title:jose mourinho reaches decision on selling vinicius junior to arsenal in january": {
+        "title": "Jose Mourinho reaches decision on selling Vinicius Junior to Arsenal in January",
+        "link": "https://www.football365.com/news/jose-mourinho-reaches-decision-selling-vinicius-junior-arsenal-january",
+        "rejections": 2,
+        "reason": "Routine transfer speculation regarding Vinicius Junior and potential moves without a confirmed agreement."
+      },
+      "url:https://frenchfootballweekly.com/2027/01/02/coupe-de-france-the-concarneau-coach-is-over-the-moon-after-the-draw-against-psg": {
+        "title": "Coupe de France: the Concarneau coach is over the moon after the draw against PSG",
+        "link": "https://frenchfootballweekly.com/2027/01/02/coupe-de-france-the-concarneau-coach-is-over-the-moon-after-the-draw-against-psg",
+        "rejections": 2,
+        "reason": "A coach's reaction to a cup draw is generic reaction content rather than major match news."
+      },
+      "title:coupe de france the concarneau coach is over the moon after the draw against psg": {
+        "title": "Coupe de France: the Concarneau coach is over the moon after the draw against PSG",
+        "link": "https://frenchfootballweekly.com/2027/01/02/coupe-de-france-the-concarneau-coach-is-over-the-moon-after-the-draw-against-psg",
+        "rejections": 2,
+        "reason": "A coach's reaction to a cup draw is generic reaction content rather than major match news."
       }
     }
-  },
-  "https://www.football365.com/news/man-city-ffp-punishment-nuclear-option-two-conditions-points-deduction-not-enough": {
-    "title": "Man City FFP: Punishment will be ‘nuclear option’ on two conditions as points deduction ‘not enough’",
-    "normalized_title": "man city ffp punishment will be nuclear option on two conditions as points deduction not enough",
-    "source": "Football365",
-    "published": "2026-12-26T13:18:23+00:00",
-    "sent_at": "2026-12-26T13:21:12.689087+00:00"
   },
   "https://www.football365.com/news/five-man-utd-first-team-stars-leave-january-one-condition-revealed-sales-required": {
     "title": "FIVE Man Utd first-team stars to leave in January on one condition revealed with ‘sales required’",
@@ -66486,5 +66531,12 @@
     "source": "CaughtOffside",
     "published": "2027-01-02T12:56:42+00:00",
     "sent_at": "2027-01-02T13:08:12.221053+00:00"
+  },
+  "https://football-italia.net/serie-a-cagliari-2-1-genoa-sugamele-nets-brace": {
+    "title": "Serie A | Cagliari 2-1 Genoa: Sugamele nets match-winning brace on full debut",
+    "normalized_title": "serie a | cagliari 2-1 genoa sugamele nets match-winning brace on full debut",
+    "source": "Football Italia",
+    "published": "2027-01-02T13:25:05+00:00",
+    "sent_at": "2027-01-02T13:26:10.487440+00:00"
   }
 }
