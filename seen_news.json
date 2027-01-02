@@ -33973,18 +33973,32 @@
         "last_reason": "This is a routine pre-match press conference coverage, which is excluded from publication."
       },
       "url:https://as.com/futbol/primera/cesc-y-el-pentagono-de-yokohama-f202701-n": {
-        "count": 1,
+        "count": 2,
         "title": "Cesc y el pentágono de Yokohama",
         "link": "https://as.com/futbol/primera/cesc-y-el-pentagono-de-yokohama-f202701-n",
         "last_score": 45,
-        "last_reason": "The article is a general opinion piece and retrospective analysis regarding Cesc Fabregas and Nico Paz, lacking immediate hard news value."
+        "last_reason": "The item is primarily an opinion piece and speculative column discussing Cesc Fàbregas's coaching and past Barcelona inquiries, lacking concrete official transfer developments or major club decisions."
       },
       "title:cesc y el pentágono de yokohama": {
-        "count": 1,
+        "count": 2,
         "title": "Cesc y el pentágono de Yokohama",
         "link": "https://as.com/futbol/primera/cesc-y-el-pentagono-de-yokohama-f202701-n",
         "last_score": 45,
-        "last_reason": "The article is a general opinion piece and retrospective analysis regarding Cesc Fabregas and Nico Paz, lacking immediate hard news value."
+        "last_reason": "The item is primarily an opinion piece and speculative column discussing Cesc Fàbregas's coaching and past Barcelona inquiries, lacking concrete official transfer developments or major club decisions."
+      },
+      "url:https://as.com/futbol/primera/al-madrid-le-vale-con-lo-que-hay-f202701-n": {
+        "count": 1,
+        "title": "Al Madrid le vale con lo que hay",
+        "link": "https://as.com/futbol/primera/al-madrid-le-vale-con-lo-que-hay-f202701-n",
+        "last_score": 60,
+        "last_reason": "While it mentions injuries and the club's current stance on the transfer market, it lacks sufficient verified official club announcements or major formal decisions to clear the strict publication threshold."
+      },
+      "title:al madrid le vale con lo que hay": {
+        "count": 1,
+        "title": "Al Madrid le vale con lo que hay",
+        "link": "https://as.com/futbol/primera/al-madrid-le-vale-con-lo-que-hay-f202701-n",
+        "last_score": 60,
+        "last_reason": "While it mentions injuries and the club's current stance on the transfer market, it lacks sufficient verified official club announcements or major formal decisions to clear the strict publication threshold."
       }
     },
     "blacklist": {
@@ -62301,6 +62315,18 @@
         "link": "https://as.com/futbol/primera/rueda-de-prensa-de-mourinho-previa-al-real-madrid-getafe-en-directo-f202701-d",
         "rejections": 2,
         "reason": "This is a routine pre-match press conference coverage, which is excluded from publication."
+      },
+      "url:https://as.com/futbol/primera/cesc-y-el-pentagono-de-yokohama-f202701-n": {
+        "title": "Cesc y el pentágono de Yokohama",
+        "link": "https://as.com/futbol/primera/cesc-y-el-pentagono-de-yokohama-f202701-n",
+        "rejections": 2,
+        "reason": "The item is primarily an opinion piece and speculative column discussing Cesc Fàbregas's coaching and past Barcelona inquiries, lacking concrete official transfer developments or major club decisions."
+      },
+      "title:cesc y el pentágono de yokohama": {
+        "title": "Cesc y el pentágono de Yokohama",
+        "link": "https://as.com/futbol/primera/cesc-y-el-pentagono-de-yokohama-f202701-n",
+        "rejections": 2,
+        "reason": "The item is primarily an opinion piece and speculative column discussing Cesc Fàbregas's coaching and past Barcelona inquiries, lacking concrete official transfer developments or major club decisions."
       }
     }
   },
